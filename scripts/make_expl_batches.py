@@ -21,9 +21,6 @@ def record(q):
 
 batches = []
 if mode == "full":
-    done = set()
-    if os.path.exists("data/tasks/expl_sample_ids.json"):
-        done = set()  # sample questions are re-done in the full run with the final instructions
     by_topic = collections.defaultdict(list)
     for q in sorted(m, key=newest, reverse=True):
         by_topic[q["topic"]].append(q)

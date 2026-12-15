@@ -14,12 +14,16 @@ L = ["# Biblioteka prawa (research/law)", "",
      "Kolumna „Stan prawny” = data stanu prawnego tekstu jednolitego (PL) lub wersji skonsolidowanej (UE).", "",
      "| Folder (slug) | Akt | Źródło | Stan prawny | Późniejsze zmiany (wejście w życie) | Obowiązuje |", "|---|---|---|---|---|---|"]
 for m in sorted(metas, key=lambda m: (m["kind"], m["slug"])):
-    am = "; ".join(f"{a.get('eli') or a.get('celex')} ({a['effectiveDate']})" for a in m.get("laterAmendments", [])) or "—"
+    am = "; ".join(f"{a.get('eli') or a.get('celex')} ({a['effectiveDate']})" for a in m.get("laterAmendments", []))
+    am = "; ".join(x for x in [am] + [f"{e} (bez daty – sprawdzić)" for e in m.get("undatedAmendments", [])] if x) or "—"
+    force = 'tak' if m.get('inForce') else ('nie' if m.get('inForce') is False else '?')
+    if m.get("statusNote"):
+        force += f" ({m['statusNote']})"
     ref = m.get("displayAddress") or m.get("celex")
     cons = f" — t.j. {m['consolidatedText']}" if m.get("consolidatedText") else (f" — wersja skonsolidowana {m['consolidatedCelex']}" if m.get("consolidatedCelex") else "")
     src = m.get("eliUrl") or m["sourceUrl"]
     L.append(f"| `{m['slug']}` | {m.get('title') or m['name']} ({ref}{cons}) | [{'ELI' if m['kind'] == 'PL' else 'EUR-Lex'}]({src}) | "
-             f"{m.get('legalStatusDate')} | {am} | {'tak' if m.get('inForce') else ('nie' if m.get('inForce') is False else '?')} |")
+             f"{m.get('legalStatusDate')} | {am} | {force} |")
 L += ["", f"Aktów: {len(metas)}. Pobrano: {metas[0]['fetchedOn'] if metas else '-'}."]
 if problems or missing:
     L += ["", "## Braki", ""] + [f"- {p}" for p in problems] + [f"- nie pobrano: {s}" for s in missing]

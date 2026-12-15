@@ -128,10 +128,10 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 - `shuffleOptions: false`: 168 (regex + ocena agenta).
 
 ## Biblioteka prawa (Etap 5) — indeks: `research/law/INDEX.md`
-- 89 aktów: 78 PL (ELI API Sejmu: najnowszy tekst jednolity, PDF→tekst) + 11 UE (Cellar/EUR-Lex, PL XHTML, najnowsza wersja skonsolidowana obowiązująca dziś).
+- 109 aktów: 96 PL (ELI API Sejmu: najnowszy tekst jednolity, PDF→tekst) + 13 UE (Cellar/EUR-Lex, PL XHTML, najnowsza wersja skonsolidowana obowiązująca dziś).
 - Rdzeń z PROMPT.md + akty wskazane w pytaniach + 34 obowiązujące rozporządzenia MF o ubezpieczeniach obowiązkowych (lista z rocznych wykazów ELI 2000–2026).
 - Każdy akt: `meta.json` (źródło, ELI/ISAP/EUR-Lex, data stanu prawnego, status, `laterAmendments` = 113 zmian wchodzących w życie po dacie t.j., z tekstami w `amendments/`).
-- Wszystkie 89 obowiązują (ELI status / Cellar in-force). Konwencja warszawska: DU/1933/49.
+- Status na dziś: ELI inForce + data wejścia w życie + uchylenia (np. rozp. OC radców DU/2026/1652 wchodzi 2026-12-19, uchyla DU/2003/2135). 2 ustawy historyczne z 2003 r. (uchylone) dla starych pytań. Brakujące akty wykryte regexem nazw ustaw w pytaniach i dopisane.
 - Skrypty: `scripts/fetch_law.py`, `scripts/law_fix_urls.py`, `scripts/law_index.py` (walidacja: 0 braków).
 - Najmocniejszy model do sprawdzania (docs, 2026-12-16): Claude Fable 5.2 (`fable`).
 

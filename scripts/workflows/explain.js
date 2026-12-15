@@ -57,15 +57,18 @@ const EXPL_RULES = `Explanation rules (Polish language, plain words; explain any
 - "whyCorrect": 3-6 sentences: why the correct option is right, naming the concrete provision.
 - "whyOthersWrong": an object with EVERY other option id (3 entries), 1-3 sentences each, explaining why that option is wrong.
 - Refer to options ONLY by their content (quote or paraphrase it). NEVER write "odpowiedź A/B/C/D", "a)", "pierwsza/ostatnia odpowiedź" or any letter/position: the app shuffles options. If an option itself says e.g. "odpowiedzi a i b są prawidłowe", describe the options it refers to by content.
-- "sources": list of {"act", "provision", "url", "checkedOn"}: the exact act name, the exact unit ("art. 805 § 1", "art. 30 ust. 1 pkt 2", "§ 3 ust. 2"), a working URL (ISAP/ELI link from the library index, EUR-Lex link for EU acts, or the official web page for non-legal sources), checkedOn = "${TODAY}". Never cite a provision you have not read in the library or at the URL. Never invent article numbers.
+- "sources": list of {"act", "slug", "provision", "url", "checkedOn"}: the exact act name, "slug" = the library folder name of the act (e.g. "kodeks_cywilny"; null for sources outside the library), the exact unit ("art. 805 § 1", "art. 30 ust. 1 pkt 2", "§ 3 ust. 2"), a working URL (ISAP/ELI link from the library index, EUR-Lex link for EU acts, or the official web page for non-legal sources), checkedOn = "${TODAY}". Never cite a provision you have not read in the library or at the URL. Never invent article numbers.
 - For questions not governed by a legal provision (insurance practice, general terms of insurance, risk management, market statistics, history), give a reliable, verifiable source (KNF, UFG, PIU, Rzecznik Finansowy, EIOPA, Lloyd's, official OWU of a named insurer, a recognised textbook) with a URL, and set "nonLegal": true.`
 
-const LIBRARY = `Law library: ${ROOT}/research/law/INDEX.md lists every act with its folder, consolidated-text date, later amendments and in-force status. Texts: ${ROOT}/research/law/<slug>/text.txt (search with Grep for "Art. 805", key phrases, etc. and Read the surrounding lines); amendments made after the consolidated text: research/law/<slug>/amendments/*.txt and research/law/<slug>/meta.json ("laterAmendments"). Work from these texts, not from memory. Web tools (WebSearch/WebFetch, load via ToolSearch) may be used for non-legal sources or acts missing from the library; prefer official sites (isap.sejm.gov.pl, eli.gov.pl, eur-lex.europa.eu, knf.gov.pl, ufg.pl, piu.org.pl, rf.gov.pl).`
+const LIBRARY = `Law library: ${ROOT}/research/law/INDEX.md lists every act with its folder, consolidated-text date, later amendments and in-force status. Texts: ${ROOT}/research/law/<slug>/text.txt (search with Grep for "Art. 805", key phrases, etc. and Read the surrounding lines); amendments made after the consolidated text: research/law/<slug>/amendments/*.txt and research/law/<slug>/meta.json ("laterAmendments"). Work from these texts, not from memory. Note the "Obowiązuje" column: some acts enter into force or are repealed soon; decide under the law in force today. Web tools (WebSearch/WebFetch, load via ToolSearch) may be used for non-legal sources or acts missing from the library; prefer official sites (isap.sejm.gov.pl, eli.gov.pl, eur-lex.europa.eu, knf.gov.pl, ufg.pl, piu.org.pl, rf.gov.pl).`
+
+const BLIND = `Blind work: read ONLY your input file and files under research/law/ (plus official web sources). Do NOT open, list or grep anything else under data/ (other files there contain the answer keys; looking at them invalidates your work) and do not read other agents' drafts.`
 
 function writerPrompt(b) {
   return `You write study explanations for questions from the Polish KNF exam for insurance brokers (exams 2019-2026). People will learn from them for the real exam, so legal accuracy matters more than anything; never guess.
 
 Input (no answer key is given to you on purpose): ${IN(b)}
+${BLIND}
 ${LIBRARY}
 
 For EACH question:
@@ -83,6 +86,7 @@ Cover every question of the batch. Re-read the file once written and fix any mis
 function solver2Prompt(b, ids) {
   return `Independently determine the correct answers to questions from the Polish KNF exam for insurance brokers. Nobody has given you an answer key; work from the sources.
 Input: ${IN(b)} — answer ONLY the questions with these ids: ${ids.join(', ')}.
+${BLIND}
 ${LIBRARY}
 For each question find the governing provision (or reliable non-legal source), read it, and choose the option correct under the law in force today (${TODAY}).
 Write with the Write tool to ${D(b, 'solver2')}: {"batch": ${b}, "answers": [{"id": "...", "optionId": "o3", "confidence": "high|medium|low", "basis": "act + provision or source URL + one-sentence reasoning"}]}
@@ -140,7 +144,7 @@ Return the answers (id, optionId = finalOptionId, confidence).`
 }
 
 function lawPrompt(b, items) {
-  const list = items.map(i => `- ${i.id}: KNF key (exam date ${i.dates}): ${i.key}; proposed current answer: ${i.final}; proposed status: ${i.verdict}; claim in ${D(b, 'reconcile')}`).join('\n')
+  const list = items.map(i => `- ${i.id}: KNF key (exam dates: see "examDates" in the input file): ${i.key}; proposed current answer: ${i.final}; proposed status: ${i.verdict}; claim in ${D(b, 'reconcile')}`).join('\n')
   return `Independently verify claimed changes of law for KNF exam questions. A second reviewer already looked at them; you must reach your own conclusion from the sources.
 Questions: ${IN(b)}
 ${LIBRARY}
@@ -153,15 +157,15 @@ Return the results.`
 
 async function runBatch(bt) {
   const b = bt.b, keys = bt.keys, ids = Object.keys(keys)
-  const W = await agent(writerPrompt(b), { label: `write ${b}`, phase: 'Write', schema: ANSWERS })
+  const solveIds = args.solveAll ? ids : ids.filter(id => !keys[id])
+  const [W, S] = await Promise.all([
+    agent(writerPrompt(b), { label: `write ${b}`, phase: 'Write', schema: ANSWERS }),
+    solveIds.length ? agent(solver2Prompt(b, solveIds), { label: `solve2 ${b}`, phase: 'Solve2', schema: ANSWERS }) : Promise.resolve(null),
+  ])
   if (!W) return { b, failed: 'writer' }
   const wa = Object.fromEntries(W.answers.map(a => [a.id, a.optionId]))
-  const keyless = ids.filter(id => !keys[id])
-  let s2 = {}
-  if (keyless.length) {
-    const S = await agent(solver2Prompt(b, keyless), { label: `solve2 ${b}`, phase: 'Solve2', schema: ANSWERS })
-    if (S) s2 = Object.fromEntries(S.answers.map(a => [a.id, a.optionId]))
-  }
+  const s2all = S ? Object.fromEntries(S.answers.map(a => [a.id, a.optionId])) : {}
+  const s2 = Object.fromEntries(Object.entries(s2all).filter(([id]) => !keys[id]))
   const disputes = []
   for (const id of ids) {
     if (keys[id] && wa[id] !== keys[id]) disputes.push({ id, writer: wa[id], other: keys[id], otherLabel: 'the official KNF key' })
@@ -195,7 +199,7 @@ async function runBatch(bt) {
     .map(id => ({ id, key: keys[id], final: final[id], verdict: verdict[id], dates: '' }))
   let law = null
   if (lawItems.length) law = await agent(lawPrompt(b, lawItems), { label: `lawcheck ${b}`, phase: 'LawCheck', schema: LAW, model: CHECKER_MODEL })
-  return { b, final, verdict, unresolved: pending, checks: checkLog, law: law && law.results, solver2: s2, writer: wa }
+  return { b, final, verdict, unresolved: pending, checks: checkLog, law: law && law.results, solver2: s2all, writer: wa }
 }
 
 const B = args.batches || []
