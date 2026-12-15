@@ -10,8 +10,8 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 | 1 | Repozytorium | GOTOWY 2026-12-15 | `gh repo view` = PRIVATE |
 | 2 | Pobranie testów | GOTOWY 2026-12-15 | każda sesja ma 2 zestawy, braki opisane |
 | 3 | Odczyt pytań | GOTOWY 2026-12-16 | walidator OK + 100 losowych pytań bez błędów sensu |
-| 4 | Scalanie i działy | w toku | raport: przed/po, na dział, rozbieżności kluczy |
-| 5 | Biblioteka prawa | — | każdy akt: źródło, data, status |
+| 4 | Scalanie i działy | GOTOWY 2026-12-16 | raport: przed/po, na dział, rozbieżności kluczy |
+| 5 | Biblioteka prawa | w toku | każdy akt: źródło, data, status |
 | 6 | Próbka wyjaśnień | — | 30 pytań bez błędów merytorycznych |
 | 7 | Aplikacja | — | testy+lint, emulator API 35, zrzuty obu motywów |
 | 8 | Wyjaśnienia (30 agentów) | — | 100% pytań, audyt 150 < 2% błędów |
@@ -113,8 +113,22 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 - Audyt 100 losowych pytań (ziarno 20261215, 10 świeżych agentów, `ocr_audit.js`): 100 „exact”, 0 kosmetycznych,
   0 zmieniających sens → `data/ocr_audit_100.json`.
 
+## Scalanie i działy (Etap 4) — raport: `docs/RAPORT_ETAP4.md`
+- `merge_questions.py`: scalanie po treści pytania i ZBIORZE treści odpowiedzi (kolejność bez znaczenia), po
+  normalizacji wielkości liter, cudzysłowów, spacji, interpunkcji i polskich znaków; dodatkowo scalenie wariantów
+  literówek KNF (zmiana ≤2 znaków w słowie ≥4 liter, bez cyfr i bez słów typu „nie”/„tylko”/„zawsze”) — 14 scaleń.
+  Wszystkie inne różnice (liczby, „jest”/„była”, „w”/„na”, „KNF”/„PIU”) → osobne pytania (72 pary w raporcie).
+- 6000 → 2123 pytań. Zestawy I i II tej samej sesji zawierają te same pytania w innej kolejności.
+- Klucze porównane po treści: 1212 pytań z kluczem w ≥2 wystąpieniach (410 z ≥2 sesji) — 0 rozbieżności.
+  To dodatkowa niezależna kontrola odczytu klucza.
+- Bez klucza KNF (tylko sesje 2025+): 908 pytań; 49 pytań z sesji 2025+ ma klucz z wcześniejszych sesji.
+- Działy: agenci (54 × 40 pytań, `topics.js`) wg wytycznych w skrypcie. Rozkład skośny, zgodny z treścią testów
+  (II.6: 868, I.10: 317, I.9: 227, I.6: 153, II.1: 142, I.5: 125, I.7: 110; VAT, bilans, dokumenty brokerskie ~0
+  — potwierdzone wyszukiwaniem słów kluczowych).
+- `shuffleOptions: false`: 168 (regex + ocena agenta).
+
 ## Liczby
-(uzupełniane w kolejnych etapach)
+- Pytania: 6000 surowych → 2123 unikalnych; bez klucza KNF: 908.
 
 ## Problemy
 
