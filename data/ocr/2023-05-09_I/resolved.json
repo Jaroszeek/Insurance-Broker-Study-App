@@ -1,0 +1,18 @@
+{
+ "stem": "2023-05-09_I",
+ "questions": {
+  "4": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'P&I'"]},
+  "15": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'jest:'"]},
+  "22": {"fields": {}, "decisions": ["diff 1: vision correct, printed '1 050 000' with space"]},
+  "24": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'P&I'"]},
+  "35": {"fields": {}, "decisions": ["diff 1: vision correct, Tesseract 'M' is scan noise, nothing printed"]},
+  "42": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'IDD to:'", "diff 2: vision correct, Tesseract 'u;u\"' is noise, D ends with 'ubezpieczeniowej'"]},
+  "44": {"fields": {"text": "Na koniec 2021 roku, wg. danych KNF, łączna liczba zakładów ubezpieczeń na życie zorganizowanych w formie spólki akcyjnej wynosiła:"}, "decisions": ["diff 1: Tesseract correct, printed 'spólki' (KNF typo, no ł stroke; verified by zoom)"]},
+  "68": {"fields": {}, "decisions": ["diff 1: vision correct, printed lowercase 'wykonywania'"]},
+  "79": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'II'", "diff 2: vision correct, printed 'II'", "diff 3: vision correct, printed 'II'"]},
+  "80": {"fields": {}, "decisions": ["diff 1: vision correct, Tesseract 'I\"' is noise, D is 'z zamieszek'; 'starty' typo is printed and kept"]},
+  "87": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'P&I'"]},
+  "96": {"fields": {}, "decisions": ["diff 1: vision correct, the mark before 'wyłącznie' is a scan speck, not a hyphen"]},
+  "100": {"fields": {}, "decisions": ["diff 1: vision correct, printed '(D&O)'"]}
+ }
+}

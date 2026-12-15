@@ -22,7 +22,7 @@ function prompt(task) {
 Task file (read it first with the Read tool): ${ROOT}/data/ocr/${task.s}/resolve_task.json
 It lists ${task.nq} questions. For each item: "n" = question number, "pg" = page with its label, "pg2" = next page (it may continue there), "q" = current transcription (text and options A-D), "d" = differences: "f" field (text or A-D), "v" vision reading, "t" Tesseract reading, "c" context words around it.
 
-Page images (each page split into top _a and bottom _b crops that overlap). Read the pages you need with the Read tool; if a spot is hard to see, zoom by cropping with Python/PIL (save zoomed crops only in your scratchpad/temp directory):
+Page images (each page split into top _a and bottom _b crops that overlap). Read the pages you need with the Read tool; if a spot is hard to see, zoom by cropping with Python/PIL using the project venv ".venv/Scripts/python" (save zoomed crops only in your scratchpad/temp directory):
 ${imgs.join('\n')}
 
 Reading "v" (vision) is the current transcription. Reading "t" (Tesseract) is machine OCR, which often misreads (e.g. "Il" for "II", "O" for "0", joined words, stray header text, skipped lines). Neither is trusted: the printed scan decides.

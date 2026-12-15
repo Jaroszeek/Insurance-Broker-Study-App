@@ -1,0 +1,17 @@
+{
+ "stem": "2023-05-09_II",
+ "questions": {
+  "15": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'P&I' (Tesseract 'P8:1' is a misread); rest of question matches scan"]},
+  "19": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'integralną' (Tesseract 'torowy' is garbage); rest of question matches scan"]},
+  "21": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'P&I' (Tesseract 'P8l' is a misread); rest of question matches scan"]},
+  "24": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'P&I' (Tesseract 'P8' is a misread); rest of question matches scan"]},
+  "27": {"fields": {"text": "Na koniec 2021 roku, wg. danych KNF, łączna liczzba zakładów ubezpieczeń na życie zorganizowanych w formie spólki akcyjnej, wynosiła:"}, "decisions": ["diff 1: Tesseract correct, printed 'spólki' without the stroke on l (zoomed: no stroke, unlike the ł in 'wynosiła' on the same line); KNF typo kept. 'liczzba' is also printed as-is"]},
+  "48": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'ubezpieczonego' (Tesseract 'OSZPKSCZOWSEO' is garbage); rest of question matches scan"]},
+  "55": {"fields": {}, "decisions": ["diff 1: vision correct, printed '1 050 000' with a space as thousands separator, same as the other options; rest of question matches scan"]},
+  "63": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'Działu II' (Roman numeral, Tesseract 'Il')", "diff 2: vision correct, printed 'Działu II'", "diff 3: vision correct, printed 'Działu II'"]},
+  "69": {"fields": {}, "decisions": ["diff 1: vision correct, printed '(D&O)' (Tesseract 'D8O' is a misread); rest of question matches scan"]},
+  "80": {"fields": {}, "decisions": ["diff 1: vision correct, printed 'BI' (Tesseract 'Bl' is a misread); rest of question matches scan"]},
+  "83": {"fields": {}, "decisions": ["diff 1: vision correct, D ends with 'Ministrów'; Tesseract 'I\"' is stray text from the next question's quote mark"]},
+  "84": {"fields": {}, "decisions": ["diff 1: vision correct, the text ends with '(postojów):'; Tesseract 'A' is the option-A label, which sits on its own line in the scan's layout. The scan uses Polish quotes „hull”, kept as straight quotes per dataset convention; options A-D match scan"]}
+ }
+}

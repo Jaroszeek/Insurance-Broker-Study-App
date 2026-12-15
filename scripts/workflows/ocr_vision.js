@@ -76,8 +76,16 @@ Before finishing, re-check every row against the images once more and fix mistak
 Return: path written, number of rows (should be 100), notes.`
 }
 
-const T = args.t || []
-const K = args.k || []
+// Compact form: args.files = [{s: stem, q: number of question pages, kp: [key pages]}] -> chunks of 4 pages
+const T = (args.t || []).slice()
+const K = (args.k || []).slice()
+for (const f of args.files || []) {
+  const pages = Array.from({ length: f.q }, (_, i) => i + 1)
+  const chunks = []
+  for (let i = 0; i < pages.length; i += 4) chunks.push(pages.slice(i, i + 4))
+  chunks.forEach((p, c) => T.push({ s: f.s, c, p, n: c + 1 < chunks.length ? chunks[c + 1][0] : null }))
+  if (f.kp && f.kp.length) for (const r of ['A', 'B']) K.push({ s: f.s, r, kp: f.kp })
+}
 log(`${T.length} transcription tasks, ${K.length} key-read tasks`)
 
 const results = await parallel([

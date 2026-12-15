@@ -1,0 +1,44 @@
+{
+ "stem": "2024-09-17_II",
+ "questions": {
+  "23": {
+   "fields": {},
+   "decisions": [
+    "diff 1: vision correct, printed '1 000 zł' (space as thousands separator)",
+    "diff 2: vision correct, printed '9 000 zł'"
+   ]
+  },
+  "30": {
+   "fields": {
+    "text": "Według danych PIU, na koniec 2023 roku, składka przypisana brutto z  ubezpieczeń OC komunikacyjnego, wynosiła w zaakrągleniu:"
+   },
+   "decisions": [
+    "diff 1: Tesseract correct, printed 'zaakrągleniu:' (KNF typo, kept as printed)"
+   ]
+  },
+  "79": {
+   "fields": {},
+   "decisions": [
+    "diff 1: vision correct, D ends at 'ubezpieczeniowego'; 'PYTA Data' is the next page header, not part of the option"
+   ]
+  },
+  "80": {
+   "fields": {},
+   "decisions": [
+    "diff 1: vision correct, printed 'II' (both strokes at capital height, Roman numeral); 'wyniosiła  w zaaokrągleniu' typos and double space are as printed"
+   ]
+  },
+  "83": {
+   "fields": {},
+   "decisions": [
+    "diff 1: vision correct, D ends at 'w tym zakresie'; 'PYTA Data' is the next page header, not part of the option"
+   ]
+  },
+  "96": {
+   "fields": {},
+   "decisions": [
+    "diff 1: vision correct, printed 'BI' (I at capital height, shorter than k/d ascenders)"
+   ]
+  }
+ }
+}

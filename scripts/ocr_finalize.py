@@ -7,7 +7,10 @@ manifest = {f["file"][:-4]: f for f in json.load(open("data/manifest.json", enco
 stems = sys.argv[1:] or list(manifest)
 os.makedirs("data/questions_raw", exist_ok=True)
 
+QUOTES = str.maketrans({"„": '"', "”": '"', "“": '"', "‘": "'", "’": "'"})
+
 def clean(s):
+    s = s.translate(QUOTES)  # one quote style everywhere (agents/resolvers mixed „” and "")
     lines = [re.sub(r"[ \t ]+", " ", ln).strip() for ln in s.replace("\\n", "\n").split("\n")]
     return "\n".join(ln for ln in lines if ln)
 
@@ -20,17 +23,18 @@ def settle_key(stem, plan):
             reads[r] = {str(k): v for k, v in json.load(open(p, encoding="utf-8"))["rows"].items()}
     key, problems, deviations = {}, [], []
     for n in map(str, range(1, 101)):
-        vals = [v.get(n) for v in reads.values()]
+        # third read C only covers disputed rows; it joins the vote for the rows it contains
+        vals = [v.get(n) for k, v in reads.items() if k != "C" or n in v]
         c = collections.Counter(vals)
         top, cnt = c.most_common(1)[0]
-        # all reads agree, or (after a third vision read C) a clear majority incl. C
-        if cnt == len(vals) or ("C" in reads and cnt >= len(vals) - 1):
+        third = "C" in reads and n in reads["C"]
+        if cnt == len(vals) or (third and cnt >= len(vals) - 1 and reads["C"][n] == top):
             if top is not None and len(top) == 1:
                 key[n] = top
             else:
                 key[n] = None; deviations.append(f"Q{n}: key row marks = '{top}' (no single answer marked)")
         else:
-            key[n] = None; problems.append(f"Q{n}: key reads disagree {dict(zip(reads, vals))}")
+            key[n] = None; problems.append(f"Q{n}: key reads disagree {dict(zip([k for k in reads if k != 'C' or n in reads[k]], vals))}")
     return key, problems, deviations, reads
 
 report = {}
