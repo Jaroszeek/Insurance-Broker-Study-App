@@ -17,6 +17,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -47,12 +48,12 @@ class StudyViewModel(private val repo: Repository, val mode: String, val topic: 
     var loading by mutableStateOf(true); private set
     var title by mutableStateOf(""); private set
     var queue by mutableStateOf<List<String>>(emptyList()); private set
-    var index by mutableStateOf(0); private set
+    var index by mutableIntStateOf(0); private set
     var question by mutableStateOf<QuestionView?>(null); private set
     var order by mutableStateOf<List<String>>(emptyList()); private set
     var selected by mutableStateOf<String?>(null); private set
-    var answeredCount by mutableStateOf(0); private set
-    var correctCount by mutableStateOf(0); private set
+    var answeredCount by mutableIntStateOf(0); private set
+    var correctCount by mutableIntStateOf(0); private set
 
     init {
         viewModelScope.launch {

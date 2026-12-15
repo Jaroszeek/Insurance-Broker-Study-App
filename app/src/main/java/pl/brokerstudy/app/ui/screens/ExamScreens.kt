@@ -40,6 +40,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -98,10 +99,10 @@ fun ExamSetupScreen(vm: ExamSetupViewModel, onOpenExam: (Long) -> Unit) {
     LaunchedEffect(Unit) { vm.refresh() }
     var confirmStart by remember { mutableStateOf<(() -> Unit)?>(null) }
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
-        Text("Egzamin prĂłbny", style = MaterialTheme.typography.headlineSmall)
-        Text("${Exam.QUESTIONS} pytaĹ„, ${Exam.MINUTES} minut, prĂłg zaliczenia ${Exam.PASS_MARK} poprawnych odpowiedzi. Bez podpowiedzi w trakcie. MoĹĽesz oznaczaÄ‡ pytania i wracaÄ‡ do nich. Czas biegnie takĹĽe po zamkniÄ™ciu aplikacji.", style = MaterialTheme.typography.bodyLarge)
+        Text("Egzamin próbny", style = MaterialTheme.typography.headlineSmall)
+        Text("${Exam.QUESTIONS} pytań, ${Exam.MINUTES} minut, próg zaliczenia ${Exam.PASS_MARK} poprawnych odpowiedzi. Bez podpowiedzi w trakcie. Możesz oznaczać pytania i wracać do nich. Czas biegnie także po zamknięciu aplikacji.", style = MaterialTheme.typography.bodyLarge)
         vm.openExamId?.let { id ->
-            Button(onClick = { onOpenExam(id) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text("WrĂłÄ‡ do trwajÄ…cego egzaminu: ${vm.openExamLabel}") }
+            Button(onClick = { onOpenExam(id) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text("Wróć do trwającego egzaminu: ${vm.openExamLabel}") }
         }
         val start: (() -> Unit) -> Unit = { action -> if (vm.openExamId != null) confirmStart = action else action() }
         FilledTonalButton(onClick = { start { vm.startRandom(onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("startRandom")) {
@@ -109,12 +110,12 @@ fun ExamSetupScreen(vm: ExamSetupViewModel, onOpenExam: (Long) -> Unit) {
         }
         HorizontalDivider()
         SectionTitle("Archiwalne sesje KNF")
-        Text("Pytania i odpowiedzi w oryginalnej kolejnoĹ›ci. Wynik liczony wedĹ‚ug klucza KNF z dnia egzaminu.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text("Pytania i odpowiedzi w oryginalnej kolejności. Wynik liczony według klucza KNF z dnia egzaminu.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         vm.sessions.forEach { s ->
             OutlinedButton(onClick = { start { vm.startSession(s, onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
                 Column(Modifier.fillMaxWidth()) {
                     Text(sessionLabel(s.examDate, s.examSet), style = MaterialTheme.typography.labelLarge)
-                    if (s.keyed == 0) Text("bez klucza KNF â€“ liczone wedĹ‚ug odpowiedzi ustalonych z przepisĂłw", style = MaterialTheme.typography.bodySmall)
+                    if (s.keyed == 0) Text("bez klucza KNF – liczone według odpowiedzi ustalonych z przepisów", style = MaterialTheme.typography.bodySmall)
                 }
             }
         }
@@ -122,8 +123,8 @@ fun ExamSetupScreen(vm: ExamSetupViewModel, onOpenExam: (Long) -> Unit) {
     confirmStart?.let { action ->
         AlertDialog(
             onDismissRequest = { confirmStart = null },
-            title = { Text("RozpoczÄ…Ä‡ nowy egzamin?") },
-            text = { Text("TrwajÄ…cy egzamin zostanie porzucony.") },
+            title = { Text("Rozpocząć nowy egzamin?") },
+            text = { Text("Trwający egzamin zostanie porzucony.") },
             confirmButton = { TextButton(onClick = { confirmStart = null; action() }) { Text("Rozpocznij") } },
             dismissButton = { TextButton(onClick = { confirmStart = null }) { Text("Anuluj") } },
         )
@@ -134,7 +135,7 @@ fun ExamSetupScreen(vm: ExamSetupViewModel, onOpenExam: (Long) -> Unit) {
 
 class ExamViewModel(private val repo: Repository, val examId: Long) : ViewModel() {
     var view by mutableStateOf<ExamView?>(null); private set
-    var index by mutableStateOf(0); private set
+    var index by mutableIntStateOf(0); private set
     var finished by mutableStateOf(false); private set
 
     init {
@@ -212,15 +213,32 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
                     mmss(remaining),
                     style = MaterialTheme.typography.titleMedium.copy(fontFeatureSettings = "tnum"),
                     color = if (remaining < 10 * 60_000) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface,
-                    modifier = Modifier.semantics { contentDescription = "PozostaĹ‚y czas ${remaining / 60000} minut" }.testTag("timer"),
+                    modifier = Modifier.semantics { contentDescription = "Pozostały czas ${remaining / 60000} minut" }.testTag("timer"),
                 )
                 IconToggleButton(checked = item.flagged, onCheckedChange = { vm.toggleFlag() }, modifier = Modifier.testTag("flag")) {
-                    Icon(if (item.flagged) Icons.Filled.Flag else Icons.Outlined.Flag, contentDescription = if (item.flagged) "UsuĹ„ oznaczenie pytania" else "Oznacz pytanie, aby do niego wrĂłciÄ‡", tint = if (item.flagged) MaterialTheme.colorScheme.tertiary else MaterialTheme.colorScheme.onSurfaceVariant)
+                    Icon(if (item.flagged) Icons.Filled.Flag else Icons.Outlined.Flag, contentDescription = if (item.flagged) "Usuń oznaczenie pytania" else "Oznacz pytanie, aby do niego wrócić", tint = if (item.flagged) MaterialTheme.colorScheme.tertiary else MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
         }
         LinearProgressIndicator(progress = { answered / v.items.size.toFloat() }, modifier = Modifier.fillMaxWidth())
-        Column(Modifier.weight(1f).verticalScroll(scroll).padding(Spacing.l)) {
+        if (showGrid) Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+            Text("Przegląd pytań", style = MaterialTheme.typography.titleLarge)
+            Text("Wypełniony przycisk = odpowiedź zaznaczona, F = pytanie oznaczone. Dotknij numeru, aby przejść do pytania.", style = MaterialTheme.typography.bodyMedium)
+            Row(horizontalArrangement = Arrangement.spacedBy(Spacing.s)) {
+                OutlinedButton(onClick = { showGrid = false }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Wróć do pytania") }
+                Button(onClick = { showGrid = false; confirmFinish = true }, modifier = Modifier.heightIn(min = 48.dp).testTag("finishFromOverview")) { Text("Zakończ egzamin") }
+            }
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.xs), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                v.items.forEach { it ->
+                    val answeredIt = it.selected != null
+                    val label = "${it.position + 1}${if (it.flagged) " F" else ""}"
+                    val desc = "Pytanie ${it.position + 1}, ${if (answeredIt) "z odpowiedzią" else "bez odpowiedzi"}${if (it.flagged) ", oznaczone" else ""}"
+                    val go = { vm.goTo(it.position); showGrid = false }
+                    if (answeredIt) Button(onClick = go, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = desc }) { Text(label) }
+                    else OutlinedButton(onClick = go, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = desc }) { Text(label) }
+                }
+            }
+        } else Column(Modifier.weight(1f).verticalScroll(scroll).padding(Spacing.l)) {
             ReadingColumn {
                 Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
                     if (item.flagged) Text("Oznaczone do powrotu", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.tertiary)
@@ -237,7 +255,7 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
                 OutlinedButton(onClick = { vm.goTo(vm.index - 1) }, enabled = vm.index > 0, modifier = Modifier.heightIn(min = 48.dp)) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null); Spacer(Modifier.width(Spacing.xs)); Text("Wstecz")
                 }
-                OutlinedButton(onClick = { showGrid = true }, modifier = Modifier.heightIn(min = 48.dp).testTag("overview")) {
+                OutlinedButton(onClick = { showGrid = !showGrid }, modifier = Modifier.heightIn(min = 48.dp).testTag("overview")) {
                     Icon(Icons.Filled.GridView, contentDescription = null); Spacer(Modifier.width(Spacing.xs)); Text("Lista")
                 }
                 Spacer(Modifier.weight(1f))
@@ -246,43 +264,20 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
                         Text("Dalej"); Spacer(Modifier.width(Spacing.xs)); Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null)
                     }
                 } else {
-                    Button(onClick = { confirmFinish = true }, modifier = Modifier.heightIn(min = 48.dp).testTag("finish")) { Text("ZakoĹ„cz") }
+                    Button(onClick = { confirmFinish = true }, modifier = Modifier.heightIn(min = 48.dp).testTag("finish")) { Text("Zakończ") }
                 }
             }
         }
-    }
-    if (showGrid) {
-        AlertDialog(
-            onDismissRequest = { showGrid = false },
-            title = { Text("PrzeglÄ…d pytaĹ„") },
-            text = {
-                Column(Modifier.verticalScroll(rememberScrollState())) {
-                    Text("WypeĹ‚nione = odpowiedĹş zaznaczona, F = oznaczone.", style = MaterialTheme.typography.bodySmall)
-                    Spacer(Modifier.size(Spacing.s))
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.xs), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                        v.items.forEach { it ->
-                            val answeredIt = it.selected != null
-                            val label = "${it.position + 1}${if (it.flagged) " F" else ""}"
-                            val desc = "Pytanie ${it.position + 1}, ${if (answeredIt) "z odpowiedziÄ…" else "bez odpowiedzi"}${if (it.flagged) ", oznaczone" else ""}"
-                            if (answeredIt) Button(onClick = { vm.goTo(it.position); showGrid = false }, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = desc }) { Text(label) }
-                            else OutlinedButton(onClick = { vm.goTo(it.position); showGrid = false }, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = desc }) { Text(label) }
-                        }
-                    }
-                }
-            },
-            confirmButton = { TextButton(onClick = { showGrid = false; confirmFinish = true }) { Text("ZakoĹ„cz egzamin") } },
-            dismissButton = { TextButton(onClick = { showGrid = false }) { Text("Zamknij") } },
-        )
     }
     if (confirmFinish) {
         val unanswered = v.items.size - answered
         val flagged = v.items.count { it.flagged }
         AlertDialog(
             onDismissRequest = { confirmFinish = false },
-            title = { Text("ZakoĹ„czyÄ‡ egzamin?") },
+            title = { Text("Zakończyć egzamin?") },
             text = { Text("Bez odpowiedzi: $unanswered. Oznaczone: $flagged.") },
-            confirmButton = { TextButton(onClick = { confirmFinish = false; vm.finish(onFinished) }, modifier = Modifier.testTag("confirmFinish")) { Text("ZakoĹ„cz") } },
-            dismissButton = { TextButton(onClick = { confirmFinish = false }) { Text("WrĂłÄ‡ do pytaĹ„") } },
+            confirmButton = { TextButton(onClick = { confirmFinish = false; vm.finish(onFinished) }, modifier = Modifier.testTag("confirmFinish")) { Text("Zakończ") } },
+            dismissButton = { TextButton(onClick = { confirmFinish = false }) { Text("Wróć do pytań") } },
         )
     }
 }
@@ -318,15 +313,15 @@ fun ExamResultScreen(vm: ExamResultViewModel, onReview: (Int) -> Unit, onDone: (
         Banner(
             if (r.passed) Icons.Filled.CheckCircle else Icons.Filled.Cancel,
             if (r.passed) "Zdany: ${r.score}/${r.total}" else "Niezdany: ${r.score}/${r.total}",
-            "PrĂłg zaliczenia: ${Exam.PASS_MARK} poprawnych odpowiedzi.",
+            "Próg zaliczenia: ${Exam.PASS_MARK} poprawnych odpowiedzi.",
             if (r.passed) sc.correctContainer else sc.incorrectContainer,
             if (r.passed) sc.onCorrectContainer else sc.onIncorrectContainer,
             modifier = Modifier.testTag("examResult"),
         )
         if (v.exam.mode == "session" && v.items.all { it.question.officialOptionId == null }) {
-            Banner(Icons.Filled.Info, "Sesja bez klucza KNF", "Wynik liczony wedĹ‚ug odpowiedzi ustalonych na podstawie przepisĂłw, nie wedĹ‚ug klucza KNF.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
+            Banner(Icons.Filled.Info, "Sesja bez klucza KNF", "Wynik liczony według odpowiedzi ustalonych na podstawie przepisów, nie według klucza KNF.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
         }
-        SectionTitle("Wynik wedĹ‚ug dziaĹ‚Ăłw")
+        SectionTitle("Wynik według działów")
         r.byTopic.forEach { t ->
             Column(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}) {
                 Row(Modifier.fillMaxWidth()) {
@@ -336,12 +331,12 @@ fun ExamResultScreen(vm: ExamResultViewModel, onReview: (Int) -> Unit, onDone: (
                 LinearProgressIndicator(progress = { t.correct / t.total.toFloat() }, modifier = Modifier.fillMaxWidth())
             }
         }
-        SectionTitle("OmĂłwienie bĹ‚Ä™dĂłw (${r.mistakes.size})")
-        if (r.mistakes.isEmpty()) Text("Brak bĹ‚Ä™dĂłw.", style = MaterialTheme.typography.bodyLarge)
+        SectionTitle("Omówienie błędów (${r.mistakes.size})")
+        if (r.mistakes.isEmpty()) Text("Brak błędów.", style = MaterialTheme.typography.bodyLarge)
         v.items.filter { it.selected != it.scoring }.forEach { it ->
             Card(onClick = { onReview(it.position) }, modifier = Modifier.fillMaxWidth(), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)) {
                 Column(Modifier.padding(Spacing.m)) {
-                    Text("Pytanie ${it.position + 1}${if (it.selected == null) " Â· bez odpowiedzi" else ""}", style = MaterialTheme.typography.labelMedium, color = sc.incorrect)
+                    Text("Pytanie ${it.position + 1}${if (it.selected == null) " · bez odpowiedzi" else ""}", style = MaterialTheme.typography.labelMedium, color = sc.incorrect)
                     Text(it.question.text, style = MaterialTheme.typography.bodyMedium, maxLines = 3)
                 }
             }
@@ -357,7 +352,7 @@ fun ExamReviewScreen(vm: ExamResultViewModel, position: Int) {
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l)) {
         ReadingColumn {
             Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
-                Text("Pytanie ${position + 1} Â· dziaĹ‚ ${item.question.topic}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text("Pytanie ${position + 1} · dział ${item.question.topic}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 Text(item.question.text, style = MaterialTheme.typography.titleLarge)
                 item.order.forEach { id ->
                     val o = item.question.option(id) ?: return@forEach

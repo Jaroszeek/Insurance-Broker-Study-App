@@ -1,0 +1,224 @@
+{
+ "batch": 9003,
+ "questions": [
+  {
+   "id": "q_000531",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu mienia zapasy (środki obrotowe) wycenia się zwykle według ceny nabycia lub kosztu wytworzenia, czyli tak samo, jak ujmuje je księgowość przedsiębiorstwa.",
+    "whyCorrect": "Środki obrotowe to rzeczowe aktywa obrotowe firmy: materiały, towary, produkcja w toku i wyroby gotowe. Ogólne warunki ubezpieczenia (OWU) mienia przyjmują dla nich wycenę według ceny nabycia (dla rzeczy kupionych) lub kosztu wytworzenia (dla rzeczy wyprodukowanych przez ubezpieczonego): np. w OWU Mienia od Wszystkich Ryzyk Chubb (I/2026) sumę ubezpieczenia środków obrotowych ustala się według ceny nabycia lub kosztu wytworzenia (§ 6 ust. 3 pkt 2), a wysokość szkody – jako cenę nabycia lub koszty wytworzenia przez ubezpieczającego (§ 15 ust. 6). Odpowiada to zasadzie z art. 28 ust. 1 pkt 6 ustawy o rachunkowości, według której rzeczowe składniki aktywów obrotowych wycenia się według cen nabycia lub kosztów wytworzenia, nie wyższych od cen sprzedaży netto. Dzięki temu odszkodowanie pokrywa rzeczywisty koszt odtworzenia zapasu, a nie marżę czy zysk ze sprzedaży. Ponieważ stan zapasów się zmienia, sumę ubezpieczenia ustala się zwykle na poziomie najwyższej przewidywanej wartości dziennej w okresie ubezpieczenia.",
+    "whyOthersWrong": {
+     "o2": "Wartość likwidacyjna to kwota, którą można by uzyskać przy wyprzedaży mienia, zwykle znacznie niższa od kosztu jego odtworzenia. OWU mienia nie przyjmują jej jako podstawy wyceny zapasów, bo takie odszkodowanie nie pozwoliłoby odtworzyć zapasu.",
+     "o3": "Wycena zapasów opiera się na dokumentach ubezpieczonego (fakturach zakupu, kalkulacji kosztów produkcji), a nie na opinii biegłego o cenie rynkowej. Cena rynkowa, czyli cena sprzedaży, zawierałaby też marżę, a utratę zysku obejmuje odrębne ubezpieczenie, nie ubezpieczenie mienia.",
+     "o4": "Wartość odtworzeniowa nowa, czyli koszt odbudowy lub zakupu nowej rzeczy tego samego rodzaju, to typowa podstawa wyceny budynków, maszyn i wyposażenia (środków trwałych), a nie zapasów. Słowo „zawsze” jest tu dodatkowo błędne, bo OWU przewidują różne podstawy wyceny dla różnych kategorii mienia."
+    },
+    "sources": [
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026)", "slug": null, "provision": "§ 6 ust. 3 pkt 2; § 15 ust. 6", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 29 września 1994 r. o rachunkowości", "slug": "ustawa_rachunkowosc", "provision": "art. 28 ust. 1 pkt 6", "url": "https://eli.gov.pl/eli/DU/1994/591", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie z praktyki ubezpieczeniowej (brak przepisu regulującego wycenę w umowie ubezpieczenia); ustawa o rachunkowości cytowana tylko pomocniczo jako źródło zasady wyceny aktywów obrotowych. Późniejsze nowelizacje ustawy o rachunkowości z biblioteki nie zmieniają art. 28 ust. 1 pkt 6."
+  },
+  {
+   "id": "q_000459",
+   "answerOptionId": "o1",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Franszyza czasowa, wyrażona w dniach, jest typowa dla ubezpieczeń utraty zysku – wskutek przerwy w działalności (BI) oraz wskutek opóźnionego rozpoczęcia działalności po szkodzie na budowie (ALOP).",
+    "whyCorrect": "Franszyza czasowa to liczba dni od zdarzenia, za które ubezpieczyciel nie wypłaca odszkodowania, więc skutki krótkich przestojów ponosi sam ubezpieczony. Mechanizm ten pasuje do ubezpieczeń, w których szkodą jest strata narastająca w czasie: utrata zysku wskutek przerwy w działalności (business interruption, BI) oraz utrata przyszłego zysku inwestora wskutek opóźnienia rozpoczęcia działalności po szkodzie w budowie (advance loss of profit, ALOP). Np. OWU ryzyk budowy-montażu Warty (C 8390) dla Sekcji III, czyli utraty przyszłego zysku brutto inwestora, przewidują franszyzę czasową (w dniach), liczoną jako iloczyn średniej dziennej utraty zysku brutto i liczby dni wskazanej w polisie – tak stanowi § 2 ust. 2 pkt 10 lit. c tych OWU. Tak samo OWU Warty dla maszyn i urządzeń (C8042) przewidują czasową franszyzę w ubezpieczeniu utraty zysku wskutek szkody w maszynach (§ 9 ust. 2 pkt 2), a OWU Chubb utraty zysku wskutek awarii maszyn – okres wyczekiwania o tej samej funkcji (§ 2 ust. 1 pkt 16).",
+    "whyOthersWrong": {
+     "o2": "Okres gwarancyjny (maintenance) w ubezpieczeniu CAR to przedłużenie ochrony szkód materialnych na pewien czas po odbiorze robót; szkodą jest tu koszt naprawy, więc stosuje się zwykle franszyzę kwotową lub procentową. Franszyza liczona w dniach nie jest dla tego zakresu typowa.",
+     "o3": "Sekcja I ubezpieczenia CAR/EAR obejmuje szkody materialne w robotach budowlano-montażowych i standardowo stosuje się w niej franszyzę kwotową lub procentową. Niektóre OWU, np. Warty C 8390 w § 2 ust. 2 pkt 10 lit. a, dopuszczają w tej sekcji także franszyzę w dniach, ale jest to rozwiązanie wyjątkowe, a nie najczęstsze.",
+     "o4": "Szkody powstałe podczas testów i rozruchu to szkody materialne w montowanym mieniu; ubezpieczyciele zwykle podwyższają dla nich franszyzę kwotową lub procentową, a nie stosują franszyzy czasowej."
+    },
+    "sources": [
+     {"act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy-montażu (C 8390), obowiązują od 01.01.2025", "slug": null, "provision": "§ 2 ust. 2 pkt 10 lit. a i lit. c", "url": "https://www.warta.pl/documents/oferta_dla_firmy/Ogolne_Warunki_Ubezpieczenia_ryzyk_budowy_montazu_C_8390.pdf", "checkedOn": "2026-12-16"},
+     {"act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń (C8042), obowiązują od 17.05.2026", "slug": null, "provision": "§ 9 ust. 2 pkt 2", "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku wskutek Awarii Maszyn (I/2026)", "slug": null, "provision": "§ 2 ust. 1 pkt 16", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-utraty-zysku-wskutek-awarii-maszyn.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie z praktyki rynkowej. Uwaga: OWU Warty C 8390 formalnie dopuszczają franszyzę „czasową w dniach” także w Sekcji I (liczoną od kosztów w okresie odszkodowawczym), dlatego odpowiedź opiera się na słowie „najczęściej”. Twierdzenia o typowej formie franszyzy w okresie gwarancyjnym CAR i przy testach EAR opierają się na praktyce rynkowej, nie na konkretnym zapisie OWU. Pojęcia „franszyza czasowa” i „okres wyczekiwania” są w praktyce używane zamiennie."
+  },
+  {
+   "id": "q_000103",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Zabezpieczenia pasywne (bierne) to rozwiązania budowlane działające bez uruchamiania, takie jak ściana oddzielenia przeciwpożarowego, a tryskacze, sygnalizacja pożaru i hydranty to zabezpieczenia aktywne (czynne).",
+    "whyCorrect": "Pasywna ochrona przeciwpożarowa to elementy budynku, które same z siebie, bez zadziałania urządzenia ani człowieka, ograniczają rozprzestrzenianie się ognia i dymu. Ściana oddzielenia przeciwpożarowego o wymaganej odporności ogniowej (czyli zachowująca przez określony czas nośność, szczelność i izolacyjność w pożarze) dzieli budynek na strefy pożarowe i zatrzymuje pożar w jednej z nich. Raport Fire Protection Research Foundation (NFPA) „Economic Impact of Fire” z 2022 r. zalicza do pasywnej ochrony właśnie elementy oddzielenia pożarowego (ściany, drzwi, stropy), a do aktywnej – środki uruchamiane po wybuchu pożaru, takie jak tryskacze i automatyczne czujki. W ocenie ryzyka ubezpieczeniowego ma to znaczenie, bo zabezpieczenia pasywne uznaje się za bardziej niezawodne niż aktywne, które mogą nie zadziałać.",
+    "whyOthersWrong": {
+     "o1": "Instalacja tryskaczowa to stałe urządzenie gaśnicze, które musi się uruchomić (tryskacz otwiera się pod wpływem temperatury) i podać wodę, więc jest zabezpieczeniem aktywnym. Może też zawieść, np. przy braku wody lub zamkniętym zaworze.",
+     "o2": "System sygnalizacji pożarowej z czujkami dymu wykrywa pożar i uruchamia alarm, czyli działa dopiero po zadziałaniu czujek – to zabezpieczenie aktywne. Sam nie hamuje rozprzestrzeniania się ognia.",
+     "o3": "Hydranty wewnętrzne to sprzęt do gaszenia pożaru, który trzeba uruchomić i użyć (rozwinąć wąż i podać wodę), dlatego zalicza się je do zabezpieczeń aktywnych, a nie pasywnych."
+    },
+    "sources": [
+     {"act": "Fire Protection Research Foundation (NFPA), Economic Impact of Fire: Cost and Impact of Fire Protection in Buildings, raport końcowy, sierpień 2022", "slug": null, "provision": "rozdz. 3.2 (Literature Review – Micro Level), s. 21", "url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/Research-Foundation/Reports/RFEconomicIImpact.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Raport NFPA nie wymienia hydrantów wewnętrznych wprost; zaliczenie ich do zabezpieczeń aktywnych wynika z tego, że wymagają uruchomienia i obsługi przez człowieka (sprzęt gaśniczy). Polskie przepisy przeciwpożarowe nie posługują się podziałem na zabezpieczenia aktywne i pasywne; nie ma ich w bibliotece."
+  },
+  {
+   "id": "q_000767",
+   "answerOptionId": "o1",
+   "confidence": "low",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W klasycznej definicji londyńskiego rynku reasekuracyjnego EML (Estimated Maximum Loss) to szacunek największej szkody przy założeniu, że zawodzą zabezpieczenia aktywne (np. tryskacze), a działają tylko pasywne (np. ściany oddzielenia pożarowego).",
+    "whyCorrect": "EML, czyli szacowana maksymalna szkoda, to jedna z miar ekspozycji (narażenia ubezpieczyciela na stratę) stosowanych przy ocenie dużych ryzyk majątkowych oraz przy ustalaniu udziału własnego ubezpieczyciela i reasekuracji. Artykuł WTW „The great confusion in loss estimation” (2022) wskazuje, że rynek opiera się na definicji Reinsurance Offices' Association z Londynu: EML to szacunek straty mieszczącej się w granicach prawdopodobieństwa, poniesionej na jednym ryzyku wskutek jednego pożaru lub wybuchu, z pominięciem katastrof i bardzo mało prawdopodobnych zbiegów okoliczności. Przy liczeniu EML zakłada się, że automatyczne systemy sygnalizacji i gaszenia (tryskacze, instalacje gazowe i pianowe) nie zadziałają, a pomoc straży pożarnej będzie opóźniona, natomiast szczelne ściany oddzielenia pożarowego wytrzymają. Jest to więc scenariusz najmniej korzystny w granicach rozsądku: zabezpieczenia aktywne zawodzą, a szkodę ograniczają tylko zabezpieczenia pasywne. Terminologia nie jest jednak ujednolicona i poszczególni ubezpieczyciele mogą stosować własne definicje.",
+    "whyOthersWrong": {
+     "o2": "Scenariusz, w którym działają wszystkie zabezpieczenia aktywne i pasywne, opisuje miarę łagodniejszą: w zestawieniu WTW jest to NLE (Normal Loss Expectancy, normalnie oczekiwana szkoda), a Polska Izba Ubezpieczeń w ten sposób definiuje PML (Probable Maximum Loss). Klasyczna definicja EML zakłada natomiast awarię tryskaczy i innych systemów aktywnych.",
+     "o3": "Taki scenariusz nie odpowiada żadnej ze standardowych miar szkody maksymalnej. Zabezpieczenia pasywne uznaje się za bardziej niezawodne niż aktywne, więc miary szkody zakładają raczej awarię aktywnych przy zachowanych pasywnych, a nie odwrotnie.",
+     "o4": "Scenariusz, w którym nie działa żadne zabezpieczenie i ogień płonie, aż wyczerpie materiał palny albo trafi na nieprzekraczalną przeszkodę, opisuje MPL (Maximum Possible Loss), czyli maksymalną możliwą szkodę. EML jest od niej niższa, bo zakłada, że ściany oddzielenia pożarowego wytrzymają."
+    },
+    "sources": [
+     {"act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022", "slug": null, "provision": "części „Estimated Maximum Loss (EML)”, „Normal Loss Expectancy (NLE)”, „Possible Maximum Loss (PML) or Maximum Possible Loss (MPL)”", "url": "https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation", "checkedOn": "2026-12-16"},
+     {"act": "Polska Izba Ubezpieczeń – Słownik pojęć", "slug": null, "provision": "hasło „PML (Probable Maximum Loss)”", "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/", "checkedOn": "2026-12-16"},
+     {"act": "Learisk, 03.25 Understanding PML & EML – Selecting the appropriate loss metric for underwriting decisions", "slug": null, "provision": "części „Estimated Maximum Loss (EML)” i „Maximum Foreseeable Loss (MFL)”", "url": "https://www.learisk.com/uploads/circulares/2026/09/03_25_Selecting_the_Appropriate_Insurance_Metric.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "PYTANIE SPORNE – do weryfikacji. Terminologia EML/PML/MFL/MPL nie jest ujednolicona i nie ma jej w polskich przepisach. Schemat przyjęty w odpowiedzi (definicja ROA, opisana przez WTW wraz z wytycznymi LIRMA i dawnego niemieckiego związku ubezpieczycieli majątkowych): NLE – wszystkie zabezpieczenia działają; EML – zawodzą aktywne, działają pasywne (ściany ogniowe); Possible ML/MPL – nic nie działa. Learisk również opisuje EML jako scenariusz, w którym zabezpieczenia przeciwpożarowe zawodzą lub są niewystarczające. Konkurencyjny schemat (m.in. Versicherungswiki; HGH opisuje EML jako scenariusz, w którym działa większość, ale nie wszystkie zabezpieczenia): EML – działają zabezpieczenia, PML – zawodzą tryskacze, MPL – nic nie działa; w tym ujęciu poprawna byłaby odpowiedź o „najbardziej prawdopodobnym scenariuszu, w którym zadziałają zabezpieczenia aktywne i wszystkie pasywne”. W sieci widziałem komentarze kursów przygotowujących do egzaminu (blog.drpawelsikora.pl, bartoszszuber.substack.com), które skłaniają się ku temu drugiemu ujęciu i opisują odpowiedzi KNF na odwołania w podobnych pytaniach o PML/MPL; nie opierałem na nich odpowiedzi. Bezpośredni adres artykułu WTW może blokować pobieranie automatyczne – kopia: http://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation."
+  },
+  {
+   "id": "q_001490",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Wykonywanie czynności brokerskich w zakresie ubezpieczeń bez upoważnienia jest przestępstwem z art. 89 ust. 1 pkt 4 ustawy o dystrybucji ubezpieczeń, więc grozi za nie odpowiedzialność karna.",
+    "whyCorrect": "Art. 89 ust. 1 ustawy z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń, umieszczony w rozdziale 7 „Przepisy karne”, stanowi, że kto wykonuje czynności brokerskie w zakresie ubezpieczeń lub reasekuracji, nie będąc do tego upoważnionym (pkt 4), podlega grzywnie, karze ograniczenia wolności albo karze pozbawienia wolności do lat 2. Grzywna, ograniczenie wolności i pozbawienie wolności to kary orzekane przez sąd karny, więc chodzi o odpowiedzialność karną. Ten sam przepis penalizuje też m.in. wykonywanie czynności agencyjnych bez upoważnienia (pkt 2) i prowadzenie działalności brokerskiej bez wymaganego zezwolenia (pkt 3).",
+    "whyOthersWrong": {
+     "o1": "Ustawa wprost przewiduje za ten czyn sankcję karną (art. 89 ust. 1 pkt 4), więc odpowiedzialność nie ogranicza się do sankcji administracyjnych. Słowo „wyłącznie” przesądza o błędności tej odpowiedzi.",
+     "o3": "Odpowiedzialność dyscyplinarna dotyczy naruszenia obowiązków pracowniczych lub zawodowych, np. w ramach samorządu zawodowego; ustawa o dystrybucji ubezpieczeń nie przewiduje jej za wykonywanie czynności brokerskich bez upoważnienia. Przewiduje natomiast grzywnę, karę ograniczenia wolności albo pozbawienia wolności.",
+     "o4": "Odpowiedzialność moralna nie jest odpowiedzialnością prawną i nie wiąże się z żadną sankcją. Ustawa przewiduje za ten czyn konkretne kary określone w przepisach karnych."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)", "slug": "ustawa_dystrybucja_ubezpieczen", "provision": "art. 89 ust. 1 pkt 4", "url": "https://eli.gov.pl/eli/DU/2017/2486", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Jedyna późniejsza zmiana ustawy w bibliotece (Dz.U. 2026 poz. 644, wejście w życie 2030-01-10) nie dotyczy art. 89 tej ustawy (fragment „w art. 89 dodaje się ust. 4” w tej nowelizacji zmienia inną ustawę). Brzmienia art. 89 na dzień egzaminu (2023-12-05) nie porównywałem z tekstem historycznym, ale nic nie wskazuje na zmianę."
+  },
+  {
+   "id": "q_002075",
+   "answerOptionId": "o3",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Gwarancja dziesięcioletnia (decennial insurance, ubezpieczenie wad ukrytych – IDI) to odrębny produkt ubezpieczeniowy związany z procesem inwestycyjnym, który chroni obiekt zwykle przez 10 lat od zakończenia budowy.",
+    "whyCorrect": "Decennial warranty wywodzi się z dziesięcioletniej odpowiedzialności wykonawców i projektantów za wady konstrukcyjne budynku, znanej z prawa francuskiego; jej ubezpieczeniowym odpowiednikiem jest ubezpieczenie wad ukrytych (Inherent Defects Insurance, IDI, zwane też Decennial Liability Insurance, DLI). Według opracowania Marsh „Inherent Defects Insurance” (2018) IDI pokrywa koszty naprawy szkód w konstrukcji nośnej, ścianach zewnętrznych i dachu spowodowanych ukrytą wadą projektu, materiałów lub wykonawstwa, ujawnioną zwykle w ciągu 10 lat od zakończenia budowy. Umowę zawiera się już na początku inwestycji, bo ubezpieczyciel przez cały czas budowy kontroluje projekt i roboty za pośrednictwem niezależnej inspekcji technicznej, choć sama ochrona zaczyna się dopiero od odbioru obiektu. Jest to więc osobny produkt, odróżniany od polisy CAR/EAR, od ubezpieczenia mienia w fazie eksploatacji i od OC zawodowego; Munich Re również wymienia „Latent/Inherent Defect Insurance (IDI/Decennial)” jako odrębne pokrycie, obok CAR i EAR.",
+    "whyOthersWrong": {
+     "o1": "Polisa budowlano-montażowa (CAR/EAR) obejmuje okres budowy i co najwyżej okres gwarancyjny po odbiorze, trwający zwykle 12–24 miesiące, a nie 10 lat. Munich Re oferuje ubezpieczenie dziesięcioletnie jako odrębne pokrycie (IDI/Decennial), a nie jako klauzulę do polisy budowlano-montażowej.",
+     "o2": "Gwarancja dobrego wykonania kontraktu (performance bond) to gwarancja bankowa lub ubezpieczeniowa, w której gwarant płaci inwestorowi określoną kwotę, gdy wykonawca nie wykona lub źle wykona umowę. Decennial warranty nie jest takim zobowiązaniem gwaranta, lecz ubezpieczeniem szkód w gotowym obiekcie spowodowanych wadami ukrytymi.",
+     "o4": "Rozszerzony okres gwarancyjny (extended maintenance) w polisie CAR/EAR to ograniczone przedłużenie ochrony po odbiorze, obejmujące według Marsh tylko szkody wynikłe z prac na placu budowy, a nie ubezpieczenie dziesięcioletnie. Ponadto IDI zwykle nie da się kupić dopiero po zakończeniu inwestycji: zawiera się je na początku budowy, a od odbioru obiektu jedynie zaczyna biec ochrona."
+    },
+    "sources": [
+     {"act": "Marsh, Inherent Defects Insurance: An Overlooked Tool in GCC Construction Projects, wrzesień 2018", "slug": null, "provision": "części „Inherent defects”, „Where IDI fits” i tabela 1", "url": "https://www.marsh.com/content/dam/marsh/Documents/PDF/UK-en/Inherent%20Defects%20Insurance.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Munich Re – Covers and services for construction projects (strona produktowa)", "slug": null, "provision": "sekcja „Special cover”: Latent/Inherent Defect Insurance (IDI/Decennial)", "url": "https://www.munichre.com/en/solutions/for-industry-clients/covers-and-services-for-construction-projects.hsb.html", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie z 2019 r., słabo sformułowane (słowo „gwarancja” to kalka z angielskiego „warranty”; chodzi o ubezpieczenie). Konflikt źródeł: w wynikach wyszukiwania pojawił się fragment opracowania HFW (nie czytałem go w całości), że ochrona odpowiedzialności dziesięcioletniej wykonawców i projektantów bywa udzielana jako rozszerzenie (endorsement) do polisy CAR; to mogłoby przemawiać za odpowiedzią o klauzuli do polisy budowlano-montażowej. Przeczytane źródła (Marsh, Munich Re) traktują IDI/Decennial jako odrębny produkt. Nie znalazłem standardowej klauzuli Munich Re do polis CAR dotyczącej ochrony dziesięcioletniej."
+  },
+  {
+   "id": "q_001645",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu przerwy w działalności (BI) można zastrzec okres wyczekiwania, czyli liczbę dni od szkody, za które ubezpieczyciel nie płaci – działa on jak franszyza czasowa.",
+    "whyCorrect": "Okres wyczekiwania to okres liczony od dnia szkody, po którego upływie dopiero zaczyna się odpowiedzialność ubezpieczyciela za skutki przerwy w działalności; tak definiują go np. OWU Chubb utraty zysku wskutek awarii maszyn (§ 2 ust. 1 pkt 16). Według § 6 ust. 2 pkt 7 tych OWU ubezpieczyciel nie odpowiada za przerwę nie dłuższą niż okres wyczekiwania, a według § 20 ust. 6, jeżeli w polisie wskazano okres wyczekiwania, odszkodowanie pomniejsza się o średnią dzienną stratę pomnożoną przez liczbę dni tego okresu. Jest to więc postanowienie stosowane, gdy strony wpiszą je do umowy – stąd poprawne jest stwierdzenie, że okres wyczekiwania „może mieć zastosowanie”. Tę samą funkcję pełni czasowa franszyza redukcyjna w ubezpieczeniu utraty zysku w OWU Warty (C8042, § 9 ust. 2 pkt 2).",
+    "whyOthersWrong": {
+     "o2": "Maksymalny okres odszkodowawczy (najdłuższy okres, za który ubezpieczyciel pokrywa skutki szkody) i okres wyczekiwania biegną od tego samego dnia – dnia powstania szkody (Chubb, § 2 ust. 1 pkt 15 i 16). Okres wyczekiwania mieści się więc w okresie odszkodowawczym i zmniejsza odszkodowanie, a nie wydłuża ochrony.",
+     "o3": "Okres wyczekiwania jest typowym elementem ubezpieczeń przerwy w działalności – OWU wprost go definiują i opisują jego wpływ na odszkodowanie. Twierdzenie, że nie jest stosowany, jest sprzeczne z praktyką rynku.",
+     "o4": "Okres wyczekiwania nie zależy od branży; OWU utraty zysku stosują go do każdej ubezpieczonej działalności gospodarczej, jeśli strony wpiszą go do polisy."
+    },
+    "sources": [
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku wskutek Awarii Maszyn (I/2026)", "slug": null, "provision": "§ 2 ust. 1 pkt 15 i 16; § 6 ust. 2 pkt 7; § 20 ust. 6", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-utraty-zysku-wskutek-awarii-maszyn.pdf", "checkedOn": "2026-12-16"},
+     {"act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń (C8042), obowiązują od 17.05.2026", "slug": null, "provision": "§ 9 ust. 2 pkt 2", "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie z praktyki ubezpieczeniowej; odpowiedź potwierdzona wprost treścią OWU."
+  },
+  {
+   "id": "q_002116",
+   "answerOptionId": "o4",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn budowlanych (CPM) stosuje się sumę ubezpieczenia w wartości odtworzeniowej, udział własny i zasadę proporcji, natomiast okres wyczekiwania – typowy dla ubezpieczeń utraty zysku – nie ma tu zastosowania.",
+    "whyCorrect": "CPM (Contractors' Plant and Machinery) to ubezpieczenie szkód materialnych w maszynach i urządzeniach budowlanych, takich jak koparki, dźwigi czy ładowarki. Szkodą jest tu zniszczenie lub uszkodzenie maszyny, a odszkodowanie pokrywa koszt jej naprawy lub odtworzenia, więc nie ma straty narastającej w czasie, od której odliczałoby się dni. Okres wyczekiwania, czyli liczba dni od szkody, za które ubezpieczyciel nie płaci, należy do ubezpieczeń utraty zysku (przerwy w działalności), a nie do ubezpieczenia samej maszyny. W OWU Warty dla maszyn i urządzeń budowlanych (C8030) występują natomiast pozostałe wymienione mechanizmy: suma ubezpieczenia według wartości odtworzeniowej (§ 7 ust. 3), zasada proporcji (§ 7 ust. 10) i franszyza redukcyjna, czyli udział własny (§ 2 ust. 2 pkt 5).",
+    "whyOthersWrong": {
+     "o1": "Zasada proporcji polega na tym, że przy niedoubezpieczeniu odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do rzeczywistej wartości maszyny. W CPM jest stosowana – przewiduje ją np. § 7 ust. 10 OWU Warty C8030.",
+     "o2": "Udział własny (franszyza redukcyjna), czyli kwota odliczana od każdego odszkodowania, to standard w ubezpieczeniu maszyn budowlanych – przewiduje go np. § 2 ust. 2 pkt 5 OWU Warty C8030.",
+     "o3": "Maszyny budowlane ubezpiecza się zwykle w wartości odtworzeniowej, czyli według kosztu nabycia nowej maszyny tego samego typu; OWU Warty C8030 przewidują ją jako jedną z dwóch podstaw ustalania sumy ubezpieczenia (§ 7 ust. 3)."
+    },
+    "sources": [
+     {"act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń budowlanych (C8030), obowiązują od 13.09.2021", "slug": null, "provision": "§ 2 ust. 2 pkt 5; § 7 ust. 3; § 7 ust. 10", "url": "https://www.warta.pl/documents/oferta_dla_firmy/Ogolne_Warunki_Ubezpieczenia_Maszyn_i_Urzadzen_budowlanych__C8030_.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Odpowiedź wynika z eliminacji dla podstawowego zakresu (szkody materialne w maszynach). Uwaga: OWU Warty C8030 dopuszczają franszyzę „czasową w dniach” (§ 2 ust. 2 pkt 5) i stosują franszyzę czasową w klauzulach dodatkowych (koszty wynajmu maszyn zastępczych, zwiększone koszty działalności), ale nie posługują się okresem wyczekiwania. Archiwum Warty podaje, że wersja C8030 z 13.09.2021 obowiązywała do 18.10.2025; pod podanym adresem dostępna jest ta wersja – nowszej nie sprawdzałem."
+  },
+  {
+   "id": "q_001368",
+   "answerOptionId": "o4",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie cyber standardowo pokrywa koszty reagowania na incydent, w tym koszty zarządzania kryzysowego i public relations po ataku cybernetycznym.",
+    "whyCorrect": "Podstawowym elementem polis cyber jest reakcja na incydent: ubezpieczyciel organizuje i opłaca ekspertów bezpieczeństwa IT, informatykę śledczą, prawników, powiadomienie osób, których dane wyciekły, a także działania PR i zarządzanie kryzysowe. Np. OWU Cyber Warty (C8401) obejmują „Usługi reagowania na naruszenie” po naruszeniu danych lub bezpieczeństwa systemów (§ 3 ust. 2 pkt 1), do których należą m.in. koszty public relations i zarządzania kryzysowego bezpośrednio związane z łagodzeniem szkód ubezpieczonego (§ 2 ust. 51 pkt 7). Koszty te pojawiają się praktycznie przy każdym poważnym ataku, dlatego zarządzanie kryzysowe jest zwyczajowym elementem zakresu cyber.",
+    "whyOthersWrong": {
+     "o1": "Kradzież laptopa czy serwera to szkoda w mieniu, którą obejmuje ubezpieczenie sprzętu elektronicznego lub mienia; OWU cyber wyłączają kradzież dóbr materialnych (Warta C8401, § 4 pkt 24), a koszty odzyskania danych pokrywają tylko po naruszeniu bezpieczeństwa systemów, np. włamaniu lub złośliwym oprogramowaniu (§ 3 ust. 2 pkt 4). Przy takiej kradzieży polisa cyber może zadziałać co najwyżej w zakresie skutków wycieku danych osobowych (np. kosztów powiadomień), a nie samej utraty danych.",
+     "o2": "Fizyczne uszkodzenie sprzętu (np. przez pożar, zalanie, przepięcie) to domena ubezpieczeń mienia i sprzętu elektronicznego. Polisa cyber wyłącza szkody wynikające z fizycznego uszkodzenia dóbr materialnych (Warta C8401, § 4 pkt 2), a odzyskanie danych pokrywa tylko po cyberincydencie.",
+     "o3": "Polisy cyber mogą obejmować utratę dochodu z powodu przerwy w działaniu systemów po ataku (Warta C8401, § 3 ust. 2 pkt 2), ale tylko za czas przestoju i po upływie okresu wyczekiwania. Nie pokrywają ogólnego spadku sprzedaży, np. wskutek odejścia klientów lub utraty reputacji – OWU wyłączają straty z niekorzystnych warunków biznesowych, utraty rynku i inne straty następcze (§ 2 ust. 41)."
+    },
+    "sources": [
+     {"act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia od zagrożeń w cyberprzestrzeni (Cyber, C8401), obowiązują od 17.05.2026", "slug": null, "provision": "§ 2 ust. 41 i ust. 51 pkt 7; § 3 ust. 2 pkt 1, 2 i 4; § 4 pkt 2 i 24", "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Cyber_C8401.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Odpowiedź o spadku sprzedaży jest częściowo dyskusyjna: wiele polis cyber standardowo obejmuje utratę dochodu z przerwy w działalności spowodowanej atakiem; za błędną uznano ją dlatego, że mowa o „spadku sprzedaży”, a nie o przestoju systemów, a OWU wyłączają utratę rynku i straty następcze. Także przy kradzieży sprzętu z danymi osobowymi polisa cyber może pokryć koszty reakcji na naruszenie danych (definicja naruszenia danych w § 2 ust. 21 obejmuje kradzież lub utratę danych osobowych)."
+  },
+  {
+   "id": "q_000068",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn od awarii (MB) szkody, za które odpowiada producent lub dostawca z tytułu gwarancji lub rękojmi, są standardowo wyłączone, bo ubezpieczenie nie zastępuje odpowiedzialności gwarancyjnej.",
+    "whyCorrect": "Ubezpieczenie maszyn od awarii (machinery breakdown, MB) chroni przed nagłymi uszkodzeniami maszyn w czasie eksploatacji, ale nie przejmuje ryzyka, które ponosi już producent, sprzedawca lub serwis. Dlatego OWU je wyłączają: np. OWU Maszyn i Urządzeń Warty (C8042) wyłączają szkody, za które na podstawie umowy lub przepisów prawa, w tym z tytułu gwarancji lub rękojmi, odpowiada producent, sprzedawca, dostawca lub wykonawca usługi (§ 6 ust. 2 pkt 1), a podobne wyłączenie zawierają OWU Chubb ubezpieczenia maszyn i urządzeń od awarii (§ 7 ust. 1 pkt 2). Rękojmia to ustawowa odpowiedzialność sprzedawcy za wady rzeczy (art. 556 Kodeksu cywilnego), a gwarancja – dobrowolne zobowiązanie gwaranta, określone w oświadczeniu gwarancyjnym (art. 577 § 1 Kodeksu cywilnego). Warta przewiduje wyjątki: ochrona działa, gdy odpowiedzialny podmiot pisemnie zakwestionował swoją odpowiedzialność, jest w upadłości likwidacyjnej albo nie występuje już w obrocie.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczyciel nie odpowiada równolegle z gwarantem – OWU MB wprost wyłączają szkody objęte gwarancją lub rękojmią. Ochrona działa dopiero wtedy, gdy nie ma podmiotu odpowiedzialnego z tego tytułu albo ten odmówił, upadł lub przestał istnieć.",
+     "o3": "Standardowe OWU MB nie przewidują objęcia ochroną szkód gwarancyjnych w zamian za przelew (cesję) uprawnień z gwarancji na ubezpieczyciela. Szkoda gwarancyjna pozostaje wyłączona, a roszczeń wobec gwaranta dochodzi sam ubezpieczony.",
+     "o4": "Wyłączenie nie zależy od wieku maszyny, lecz od tego, czy za szkodę odpowiada producent lub dostawca. Na początku eksploatacji maszyna jest zwykle właśnie na gwarancji, więc szkody gwarancyjne są wtedy wyłączone, a nie objęte ochroną."
+    },
+    "sources": [
+     {"act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń (C8042), obowiązują od 17.05.2026", "slug": null, "provision": "§ 6 ust. 2 pkt 1", "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026)", "slug": null, "provision": "§ 7 ust. 1 pkt 2", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 556; art. 577 § 1", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie z praktyki ubezpieczeniowej; Kodeks cywilny cytowany tylko dla definicji rękojmi i gwarancji. Wyłączenie w OWU Chubb mówi o odpowiedzialności dostawcy, producenta, sprzedawcy lub serwisu „na podstawie obowiązujących przepisów”, bez słowa „gwarancja”; OWU Warty wymieniają wprost gwarancję i rękojmię."
+  }
+ ]
+}

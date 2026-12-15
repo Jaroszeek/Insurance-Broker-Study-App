@@ -18,6 +18,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.style.TextOverflow
@@ -119,7 +120,7 @@ fun AppNav(repo: Repository, nav: NavHostController = rememberNavController()) {
             }
             composable("examReview/{id}/{pos}", arguments = listOf(navArgument("id") { type = NavType.LongType }, navArgument("pos") { type = NavType.IntType })) { e ->
                 val id = e.arguments!!.getLong("id")
-                val parent = nav.getBackStackEntry("examResult/{id}")
+                val parent = remember(e) { nav.getBackStackEntry("examResult/{id}") }
                 val resultVm: ExamResultViewModel = viewModel(parent, key = "result-$id", factory = viewModelFactory { initializer { ExamResultViewModel(repo, id) } })
                 ExamReviewScreen(resultVm, e.arguments!!.getInt("pos"))
             }

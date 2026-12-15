@@ -159,7 +159,7 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier) {
 
 /** Explanation: summary, why correct, why each other option is wrong, provisions with links. */
 @Composable
-fun ExplanationView(q: QuestionView, order: List<String>, scoringId: String = q.currentOptionId, modifier: Modifier = Modifier) {
+fun ExplanationView(q: QuestionView, order: List<String>, modifier: Modifier = Modifier, scoringId: String = q.currentOptionId) {
     val uri = LocalUriHandler.current
     Card(
         modifier = modifier.fillMaxWidth(),

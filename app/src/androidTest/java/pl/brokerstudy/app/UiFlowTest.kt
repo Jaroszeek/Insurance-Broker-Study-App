@@ -6,6 +6,7 @@ import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -45,7 +46,7 @@ class UiFlowTest {
     @Test fun studyShowsResultAndExplanationImmediately() {
         rule.onNodeWithTag("continue").performClick()
         waitFor("questionText")
-        rule.onAllNodes(hasTestTag("option_o1")).onFirst().performClick()
+        rule.onAllNodes(hasTestTag("option_o1")).onFirst().performScrollTo().performClick()
         waitFor("resultText")
         rule.onNodeWithTag("resultText").assertIsDisplayed()
         rule.onNodeWithText("W skrócie").performScrollTo().assertIsDisplayed()
@@ -61,17 +62,21 @@ class UiFlowTest {
         rule.onNodeWithTag("startRandom").performClick()
         waitFor("timer")
         rule.onNodeWithText("Pytanie 1 z 100").assertIsDisplayed()
-        rule.onNodeWithTag("option_o2").performClick()
+        rule.onNodeWithTag("option_o2").performScrollTo().performClick()
         rule.onNodeWithTag("flag").performClick()
         rule.onNodeWithText("Oznaczone do powrotu").assertIsDisplayed()
         rule.onNodeWithTag("next").performClick()
         rule.onNodeWithText("Pytanie 2 z 100").assertIsDisplayed()
         rule.onNodeWithText("Odpowiedzi: 1/100").assertIsDisplayed()
         rule.onNodeWithTag("overview").performClick()
-        rule.onNodeWithText("Zakończ egzamin").performClick()
-        rule.onNodeWithTag("confirmFinish").performClick()
+        rule.onNodeWithContentDescription("Pytanie 1, z odpowiedzią, oznaczone").assertExists()
+        rule.onNodeWithTag("finishFromOverview").performClick()
+        rule.waitForIdle()
+        rule.mainClock.advanceTimeBy(1_000)
+        rule.onNodeWithTag("confirmFinish").assertIsDisplayed().performClick()
         waitFor("examResult")
         rule.onNodeWithText("Niezdany", substring = true).assertIsDisplayed()
-        rule.onNodeWithText("Wynik według działów").assertIsDisplayed()
+        rule.waitForIdle()
+        rule.onNodeWithText("Wynik według działów").performScrollTo().assertIsDisplayed()
     }
 }

@@ -29,6 +29,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -57,7 +58,7 @@ class HomeViewModel(private val repo: Repository) : ViewModel() {
     val due = repo.dueCount()
     val progress = repo.observeProgress()
     val exams = repo.finishedExams()
-    var total by mutableStateOf(0); private set
+    var total by mutableIntStateOf(0); private set
     var openExam by mutableStateOf<ExamEntity?>(null); private set
 
     fun refresh() = viewModelScope.launch {
