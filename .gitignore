@@ -1,0 +1,39 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded sources and rendered pages (large, re-downloadable)
+data/pdf/
+data/pages/
+data/crops/
+research/law/raw/
+tools/tessdata_best/
+
+# Signing and secrets
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+*.pem
+*.p12
+.env
+
+# Android Studio
+.idea/
