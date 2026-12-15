@@ -1,0 +1,232 @@
+package pl.brokerstudy.app.ui.components
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.OpenInNew
+import androidx.compose.material.icons.filled.Cancel
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Gavel
+import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.RadioButtonChecked
+import androidx.compose.material.icons.filled.RadioButtonUnchecked
+import androidx.compose.material.icons.filled.ReportProblem
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.dp
+import pl.brokerstudy.app.data.QuestionView
+import pl.brokerstudy.app.domain.Status
+import pl.brokerstudy.app.ui.theme.LocalStatusColors
+import pl.brokerstudy.app.ui.theme.Spacing
+
+enum class OptionState { Neutral, Selected, Correct, Incorrect, MissedCorrect }
+
+/** One answer option. Result states use colour + icon + text label. */
+@Composable
+fun AnswerOption(text: String, state: OptionState, enabled: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    val sc = LocalStatusColors.current
+    val cs = MaterialTheme.colorScheme
+    val (container, content, border, icon, label) = when (state) {
+        OptionState.Neutral -> Style(cs.surface, cs.onSurface, cs.outline, Icons.Filled.RadioButtonUnchecked, null)
+        OptionState.Selected -> Style(cs.primaryContainer, cs.onPrimaryContainer, cs.primary, Icons.Filled.RadioButtonChecked, "Zaznaczona")
+        OptionState.Correct -> Style(sc.correctContainer, sc.onCorrectContainer, sc.correct, Icons.Filled.CheckCircle, "Twoja odpowiedź – poprawna")
+        OptionState.Incorrect -> Style(sc.incorrectContainer, sc.onIncorrectContainer, sc.incorrect, Icons.Filled.Cancel, "Twoja odpowiedź – błędna")
+        OptionState.MissedCorrect -> Style(sc.correctContainer, sc.onCorrectContainer, sc.correct, Icons.Filled.CheckCircle, "Poprawna odpowiedź")
+    }
+    val iconTint = when (state) {
+        OptionState.Correct, OptionState.MissedCorrect -> sc.correct
+        OptionState.Incorrect -> sc.incorrect
+        OptionState.Selected -> cs.primary
+        OptionState.Neutral -> cs.outline
+    }
+    Surface(
+        color = container, contentColor = content, shape = MaterialTheme.shapes.medium,
+        border = BorderStroke(if (state == OptionState.Neutral) 1.dp else 2.dp, border),
+        modifier = modifier
+            .fillMaxWidth()
+            .heightIn(min = 56.dp)
+            .selectable(selected = state != OptionState.Neutral && state != OptionState.MissedCorrect, enabled = enabled, role = Role.RadioButton, onClick = onClick),
+    ) {
+        Row(Modifier.padding(horizontal = Spacing.l, vertical = Spacing.m), verticalAlignment = Alignment.Top) {
+            Icon(icon, contentDescription = null, tint = iconTint, modifier = Modifier.padding(top = 2.dp).size(22.dp))
+            Spacer(Modifier.width(Spacing.m))
+            Column(Modifier.weight(1f)) {
+                if (label != null && state != OptionState.Selected) {
+                    Text(label, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.SemiBold)
+                }
+                Text(text, style = MaterialTheme.typography.bodyLarge)
+            }
+        }
+    }
+}
+
+private data class Style(val container: Color, val content: Color, val border: Color, val icon: ImageVector, val label: String?)
+
+@Composable
+fun Banner(icon: ImageVector, title: String, body: String?, container: Color, content: Color, modifier: Modifier = Modifier) {
+    Surface(color = container, contentColor = content, shape = MaterialTheme.shapes.medium, modifier = modifier.fillMaxWidth()) {
+        Row(Modifier.padding(Spacing.m)) {
+            Icon(icon, contentDescription = null, modifier = Modifier.size(22.dp))
+            Spacer(Modifier.width(Spacing.m))
+            Column {
+                Text(title, style = MaterialTheme.typography.titleSmall)
+                if (!body.isNullOrBlank()) Text(body, style = MaterialTheme.typography.bodyMedium)
+            }
+        }
+    }
+}
+
+/** Small "do sprawdzenia" chip: icon + text. */
+@Composable
+fun ReviewBadge(modifier: Modifier = Modifier) {
+    val sc = LocalStatusColors.current
+    Surface(color = sc.reviewContainer, contentColor = sc.onReviewContainer, shape = MaterialTheme.shapes.small, modifier = modifier) {
+        Row(Modifier.padding(horizontal = Spacing.s, vertical = Spacing.xs), verticalAlignment = Alignment.CenterVertically) {
+            Icon(Icons.Filled.ReportProblem, contentDescription = null, modifier = Modifier.size(16.dp))
+            Spacer(Modifier.width(Spacing.xs))
+            Text("do sprawdzenia", style = MaterialTheme.typography.labelMedium)
+        }
+    }
+}
+
+/** Status notices shown with a question (key from KNF, law changes, review state). */
+@Composable
+fun StatusNotices(q: QuestionView, modifier: Modifier = Modifier) {
+    val sc = LocalStatusColors.current
+    Column(modifier, verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
+        if (q.status == Status.CHANGED_BY_LAW) {
+            val lc = q.lawChange
+            val official = q.option(q.officialOptionId)?.text
+            Banner(
+                Icons.Filled.Gavel, "Zmiana prawa – odpowiedź według obecnych przepisów",
+                buildString {
+                    if (official != null) append("Klucz KNF z dnia egzaminu: „$official”.\n")
+                    if (lc != null) append("${lc.description} (${lc.amendingAct}, ${lc.reference}, w mocy od ${lc.effectiveDate}).")
+                },
+                sc.infoContainer, sc.onInfoContainer,
+            )
+        }
+        if (Status.needsBadge(q.status)) {
+            Banner(
+                Icons.Filled.ReportProblem, "Do sprawdzenia",
+                (if (q.officialOptionId != null) "Zaliczana jest odpowiedź z klucza KNF. " else "") + (q.statusNote ?: ""),
+                sc.reviewContainer, sc.onReviewContainer,
+            )
+        }
+        if (q.status == Status.OBSOLETE) {
+            Banner(Icons.Filled.Info, "Pytanie nieaktualne", q.statusNote ?: "Po zmianach prawa żadna odpowiedź nie jest dziś poprawna. Wynik liczony według klucza KNF z dnia egzaminu.", sc.infoContainer, sc.onInfoContainer)
+        }
+        if (q.officialOptionId == null) {
+            Banner(Icons.Filled.Info, "KNF nie opublikowała klucza", "Od 2025 r. KNF publikuje pytania bez klucza odpowiedzi. Odpowiedź ustalono na podstawie przepisów i sprawdzono niezależnie.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+}
+
+@Composable
+fun SectionTitle(text: String, modifier: Modifier = Modifier) {
+    Text(text, style = MaterialTheme.typography.titleMedium, modifier = modifier.semantics { heading() })
+}
+
+/** Explanation: summary, why correct, why each other option is wrong, provisions with links. */
+@Composable
+fun ExplanationView(q: QuestionView, order: List<String>, scoringId: String = q.currentOptionId, modifier: Modifier = Modifier) {
+    val uri = LocalUriHandler.current
+    Card(
+        modifier = modifier.fillMaxWidth(),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+    ) {
+        Column(Modifier.padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+            SectionTitle("W skrócie")
+            Text(q.summary, style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
+            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+            SectionTitle("Dlaczego ta odpowiedź")
+            if (scoringId != q.currentOptionId) {
+                Text(
+                    if (q.status == Status.CHANGED_BY_LAW || q.status == Status.OBSOLETE)
+                        "W tej sesji liczy się klucz KNF z dnia egzaminu. Wyjaśnienie opisuje obecny stan prawny."
+                    else "Analiza przepisów wskazuje inną odpowiedź niż klucz KNF (patrz uwaga „Do sprawdzenia”).",
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
+            q.option(q.currentOptionId)?.let { Text("„${it.text}”", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold) }
+            Text(q.whyCorrect, style = MaterialTheme.typography.bodyLarge)
+            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+            SectionTitle("Dlaczego nie pozostałe")
+            order.filter { it != q.currentOptionId }.mapNotNull { q.option(it) }.forEach { o ->
+                Column(verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                    Text("„${o.text}”", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
+                    Text(o.whyWrong ?: "", style = MaterialTheme.typography.bodyLarge)
+                }
+            }
+            if (q.sources.isNotEmpty()) {
+                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                SectionTitle("Przepisy i źródła")
+                q.sources.forEach { s ->
+                    Row(
+                        Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 48.dp)
+                            .selectable(selected = false, role = Role.Button, onClick = { runCatching { uri.openUri(s.url) } }),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(Modifier.weight(1f)) {
+                            Text(
+                                buildAnnotatedString {
+                                    withStyle(SpanStyle(fontWeight = FontWeight.SemiBold)) { append(s.provision.ifBlank { "Źródło" }) }
+                                    append(" – ")
+                                    append(s.act)
+                                },
+                                style = MaterialTheme.typography.bodyMedium,
+                            )
+                            Text(
+                                s.url, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary,
+                                textDecoration = TextDecoration.Underline, maxLines = 2,
+                            )
+                        }
+                        Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = "Otwórz źródło w przeglądarce", tint = MaterialTheme.colorScheme.primary)
+                    }
+                }
+                Text("Stan prawny sprawdzony: ${q.sources.first().checkedOn}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
+    }
+}
+
+/** Centers long text with a readable max width. */
+@Composable
+fun ReadingColumn(modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    Box(modifier.fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
+        Box(Modifier.widthIn(max = Spacing.readingMaxWidth).fillMaxWidth()) { content() }
+    }
+}

@@ -1,0 +1,378 @@
+package pl.brokerstudy.app.ui.screens
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.filled.Cancel
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Flag
+import androidx.compose.material.icons.filled.GridView
+import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.outlined.Flag
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.FilledTonalButton
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconToggleButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.viewModelScope
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import pl.brokerstudy.app.data.ExamView
+import pl.brokerstudy.app.data.Repository
+import pl.brokerstudy.app.data.SessionRow
+import pl.brokerstudy.app.domain.Exam
+import pl.brokerstudy.app.ui.components.AnswerOption
+import pl.brokerstudy.app.ui.components.Banner
+import pl.brokerstudy.app.ui.components.ExplanationView
+import pl.brokerstudy.app.ui.components.OptionState
+import pl.brokerstudy.app.ui.components.ReadingColumn
+import pl.brokerstudy.app.ui.components.SectionTitle
+import pl.brokerstudy.app.ui.components.StatusNotices
+import pl.brokerstudy.app.ui.theme.LocalStatusColors
+import pl.brokerstudy.app.ui.theme.Spacing
+
+fun sessionLabel(date: String?, set: String?): String {
+    if (date == null) return "Egzamin losowy"
+    val (y, m, d) = date.split("-")
+    return "Sesja KNF $d.$m.$y, zestaw $set"
+}
+
+// ---------------- Setup ----------------
+
+class ExamSetupViewModel(private val repo: Repository) : ViewModel() {
+    var sessions by mutableStateOf<List<SessionRow>>(emptyList()); private set
+    var openExamId by mutableStateOf<Long?>(null); private set
+    var openExamLabel by mutableStateOf(""); private set
+
+    fun refresh() = viewModelScope.launch {
+        sessions = repo.sessions()
+        val open = repo.openExam()
+        openExamId = open?.id
+        openExamLabel = open?.let { sessionLabel(it.examDate, it.examSet) } ?: ""
+    }
+
+    fun startRandom(onStarted: (Long) -> Unit) = viewModelScope.launch { onStarted(repo.startRandomExam()) }
+    fun startSession(s: SessionRow, onStarted: (Long) -> Unit) = viewModelScope.launch { onStarted(repo.startSessionExam(s.examDate, s.examSet)) }
+}
+
+@Composable
+fun ExamSetupScreen(vm: ExamSetupViewModel, onOpenExam: (Long) -> Unit) {
+    LaunchedEffect(Unit) { vm.refresh() }
+    var confirmStart by remember { mutableStateOf<(() -> Unit)?>(null) }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+        Text("Egzamin prĂłbny", style = MaterialTheme.typography.headlineSmall)
+        Text("${Exam.QUESTIONS} pytaĹ„, ${Exam.MINUTES} minut, prĂłg zaliczenia ${Exam.PASS_MARK} poprawnych odpowiedzi. Bez podpowiedzi w trakcie. MoĹĽesz oznaczaÄ‡ pytania i wracaÄ‡ do nich. Czas biegnie takĹĽe po zamkniÄ™ciu aplikacji.", style = MaterialTheme.typography.bodyLarge)
+        vm.openExamId?.let { id ->
+            Button(onClick = { onOpenExam(id) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text("WrĂłÄ‡ do trwajÄ…cego egzaminu: ${vm.openExamLabel}") }
+        }
+        val start: (() -> Unit) -> Unit = { action -> if (vm.openExamId != null) confirmStart = action else action() }
+        FilledTonalButton(onClick = { start { vm.startRandom(onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("startRandom")) {
+            Text("Rozpocznij egzamin losowy")
+        }
+        HorizontalDivider()
+        SectionTitle("Archiwalne sesje KNF")
+        Text("Pytania i odpowiedzi w oryginalnej kolejnoĹ›ci. Wynik liczony wedĹ‚ug klucza KNF z dnia egzaminu.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        vm.sessions.forEach { s ->
+            OutlinedButton(onClick = { start { vm.startSession(s, onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+                Column(Modifier.fillMaxWidth()) {
+                    Text(sessionLabel(s.examDate, s.examSet), style = MaterialTheme.typography.labelLarge)
+                    if (s.keyed == 0) Text("bez klucza KNF â€“ liczone wedĹ‚ug odpowiedzi ustalonych z przepisĂłw", style = MaterialTheme.typography.bodySmall)
+                }
+            }
+        }
+    }
+    confirmStart?.let { action ->
+        AlertDialog(
+            onDismissRequest = { confirmStart = null },
+            title = { Text("RozpoczÄ…Ä‡ nowy egzamin?") },
+            text = { Text("TrwajÄ…cy egzamin zostanie porzucony.") },
+            confirmButton = { TextButton(onClick = { confirmStart = null; action() }) { Text("Rozpocznij") } },
+            dismissButton = { TextButton(onClick = { confirmStart = null }) { Text("Anuluj") } },
+        )
+    }
+}
+
+// ---------------- Running exam ----------------
+
+class ExamViewModel(private val repo: Repository, val examId: Long) : ViewModel() {
+    var view by mutableStateOf<ExamView?>(null); private set
+    var index by mutableStateOf(0); private set
+    var finished by mutableStateOf(false); private set
+
+    init {
+        viewModelScope.launch {
+            val v = repo.exam(examId)
+            view = v
+            index = v?.exam?.currentIndex ?: 0
+            finished = v?.exam?.finishedAt != null
+        }
+    }
+
+    fun select(optionId: String) {
+        val v = view ?: return
+        view = v.copy(items = v.items.map { if (it.position == index) it.copy(selected = optionId) else it })
+        viewModelScope.launch { repo.select(examId, index, optionId) }
+    }
+
+    fun toggleFlag() {
+        val v = view ?: return
+        val now = !v.items[index].flagged
+        view = v.copy(items = v.items.map { if (it.position == index) it.copy(flagged = now) else it })
+        viewModelScope.launch { repo.flag(examId, index, now) }
+    }
+
+    fun goTo(i: Int) {
+        val v = view ?: return
+        index = i.coerceIn(0, v.items.lastIndex)
+        viewModelScope.launch { repo.setCurrent(examId, index) }
+    }
+
+    fun finish(onDone: () -> Unit) = viewModelScope.launch {
+        repo.finishExam(examId)
+        finished = true
+        onDone()
+    }
+}
+
+private fun mmss(ms: Long): String {
+    val s = ms / 1000
+    return "%d:%02d:%02d".format(s / 3600, (s % 3600) / 60, s % 60)
+}
+
+@Composable
+fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
+    val v = vm.view
+    if (v == null) {
+        Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) { CircularProgressIndicator() }
+        return
+    }
+    if (vm.finished) { LaunchedEffect(Unit) { onFinished() }; return }
+    var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            now = System.currentTimeMillis()
+            if (now >= v.exam.deadlineAt) { vm.finish(onFinished); break }
+            delay(1000)
+        }
+    }
+    var showGrid by remember { mutableStateOf(false) }
+    var confirmFinish by remember { mutableStateOf(false) }
+    val item = v.items[vm.index]
+    val remaining = Exam.remainingMs(v.exam.deadlineAt, now)
+    val answered = v.items.count { it.selected != null }
+    val scroll = rememberScrollState()
+    LaunchedEffect(vm.index) { scroll.scrollTo(0) }
+
+    Column(Modifier.fillMaxSize()) {
+        Surface(tonalElevation = 2.dp) {
+            Row(Modifier.fillMaxWidth().padding(horizontal = Spacing.l, vertical = Spacing.s), verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("Pytanie ${vm.index + 1} z ${v.items.size}", style = MaterialTheme.typography.titleSmall)
+                    Text("Odpowiedzi: $answered/${v.items.size}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                Text(
+                    mmss(remaining),
+                    style = MaterialTheme.typography.titleMedium.copy(fontFeatureSettings = "tnum"),
+                    color = if (remaining < 10 * 60_000) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier.semantics { contentDescription = "PozostaĹ‚y czas ${remaining / 60000} minut" }.testTag("timer"),
+                )
+                IconToggleButton(checked = item.flagged, onCheckedChange = { vm.toggleFlag() }, modifier = Modifier.testTag("flag")) {
+                    Icon(if (item.flagged) Icons.Filled.Flag else Icons.Outlined.Flag, contentDescription = if (item.flagged) "UsuĹ„ oznaczenie pytania" else "Oznacz pytanie, aby do niego wrĂłciÄ‡", tint = if (item.flagged) MaterialTheme.colorScheme.tertiary else MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+        }
+        LinearProgressIndicator(progress = { answered / v.items.size.toFloat() }, modifier = Modifier.fillMaxWidth())
+        Column(Modifier.weight(1f).verticalScroll(scroll).padding(Spacing.l)) {
+            ReadingColumn {
+                Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                    if (item.flagged) Text("Oznaczone do powrotu", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.tertiary)
+                    Text(item.question.text, style = MaterialTheme.typography.titleLarge, modifier = Modifier.testTag("questionText"))
+                    item.order.forEach { id ->
+                        val o = item.question.option(id) ?: return@forEach
+                        AnswerOption(o.text, if (item.selected == id) OptionState.Selected else OptionState.Neutral, enabled = true, onClick = { vm.select(id) }, modifier = Modifier.testTag("option_$id"))
+                    }
+                }
+            }
+        }
+        Surface(tonalElevation = 2.dp) {
+            Row(Modifier.fillMaxWidth().padding(Spacing.s), horizontalArrangement = Arrangement.spacedBy(Spacing.s), verticalAlignment = Alignment.CenterVertically) {
+                OutlinedButton(onClick = { vm.goTo(vm.index - 1) }, enabled = vm.index > 0, modifier = Modifier.heightIn(min = 48.dp)) {
+                    Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null); Spacer(Modifier.width(Spacing.xs)); Text("Wstecz")
+                }
+                OutlinedButton(onClick = { showGrid = true }, modifier = Modifier.heightIn(min = 48.dp).testTag("overview")) {
+                    Icon(Icons.Filled.GridView, contentDescription = null); Spacer(Modifier.width(Spacing.xs)); Text("Lista")
+                }
+                Spacer(Modifier.weight(1f))
+                if (vm.index < v.items.lastIndex) {
+                    Button(onClick = { vm.goTo(vm.index + 1) }, modifier = Modifier.heightIn(min = 48.dp).testTag("next")) {
+                        Text("Dalej"); Spacer(Modifier.width(Spacing.xs)); Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null)
+                    }
+                } else {
+                    Button(onClick = { confirmFinish = true }, modifier = Modifier.heightIn(min = 48.dp).testTag("finish")) { Text("ZakoĹ„cz") }
+                }
+            }
+        }
+    }
+    if (showGrid) {
+        AlertDialog(
+            onDismissRequest = { showGrid = false },
+            title = { Text("PrzeglÄ…d pytaĹ„") },
+            text = {
+                Column(Modifier.verticalScroll(rememberScrollState())) {
+                    Text("WypeĹ‚nione = odpowiedĹş zaznaczona, F = oznaczone.", style = MaterialTheme.typography.bodySmall)
+                    Spacer(Modifier.size(Spacing.s))
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.xs), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                        v.items.forEach { it ->
+                            val answeredIt = it.selected != null
+                            val label = "${it.position + 1}${if (it.flagged) " F" else ""}"
+                            val desc = "Pytanie ${it.position + 1}, ${if (answeredIt) "z odpowiedziÄ…" else "bez odpowiedzi"}${if (it.flagged) ", oznaczone" else ""}"
+                            if (answeredIt) Button(onClick = { vm.goTo(it.position); showGrid = false }, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = desc }) { Text(label) }
+                            else OutlinedButton(onClick = { vm.goTo(it.position); showGrid = false }, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = desc }) { Text(label) }
+                        }
+                    }
+                }
+            },
+            confirmButton = { TextButton(onClick = { showGrid = false; confirmFinish = true }) { Text("ZakoĹ„cz egzamin") } },
+            dismissButton = { TextButton(onClick = { showGrid = false }) { Text("Zamknij") } },
+        )
+    }
+    if (confirmFinish) {
+        val unanswered = v.items.size - answered
+        val flagged = v.items.count { it.flagged }
+        AlertDialog(
+            onDismissRequest = { confirmFinish = false },
+            title = { Text("ZakoĹ„czyÄ‡ egzamin?") },
+            text = { Text("Bez odpowiedzi: $unanswered. Oznaczone: $flagged.") },
+            confirmButton = { TextButton(onClick = { confirmFinish = false; vm.finish(onFinished) }, modifier = Modifier.testTag("confirmFinish")) { Text("ZakoĹ„cz") } },
+            dismissButton = { TextButton(onClick = { confirmFinish = false }) { Text("WrĂłÄ‡ do pytaĹ„") } },
+        )
+    }
+}
+
+// ---------------- Result and review ----------------
+
+class ExamResultViewModel(private val repo: Repository, val examId: Long) : ViewModel() {
+    var view by mutableStateOf<ExamView?>(null); private set
+    var result by mutableStateOf<Exam.Result?>(null); private set
+    var topicNames by mutableStateOf<Map<String, String>>(emptyMap()); private set
+
+    init {
+        viewModelScope.launch {
+            val v = repo.exam(examId)
+            view = v
+            result = v?.let { repo.result(it) }
+            topicNames = repo.topics().associate { it.code to it.name }
+        }
+    }
+}
+
+@Composable
+fun ExamResultScreen(vm: ExamResultViewModel, onReview: (Int) -> Unit, onDone: () -> Unit) {
+    val r = vm.result
+    val v = vm.view
+    if (r == null || v == null) {
+        Column(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) { CircularProgressIndicator() }
+        return
+    }
+    val sc = LocalStatusColors.current
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+        Text(sessionLabel(v.exam.examDate, v.exam.examSet), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Banner(
+            if (r.passed) Icons.Filled.CheckCircle else Icons.Filled.Cancel,
+            if (r.passed) "Zdany: ${r.score}/${r.total}" else "Niezdany: ${r.score}/${r.total}",
+            "PrĂłg zaliczenia: ${Exam.PASS_MARK} poprawnych odpowiedzi.",
+            if (r.passed) sc.correctContainer else sc.incorrectContainer,
+            if (r.passed) sc.onCorrectContainer else sc.onIncorrectContainer,
+            modifier = Modifier.testTag("examResult"),
+        )
+        if (v.exam.mode == "session" && v.items.all { it.question.officialOptionId == null }) {
+            Banner(Icons.Filled.Info, "Sesja bez klucza KNF", "Wynik liczony wedĹ‚ug odpowiedzi ustalonych na podstawie przepisĂłw, nie wedĹ‚ug klucza KNF.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+        SectionTitle("Wynik wedĹ‚ug dziaĹ‚Ăłw")
+        r.byTopic.forEach { t ->
+            Column(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}) {
+                Row(Modifier.fillMaxWidth()) {
+                    Text("${t.topic} ${vm.topicNames[t.topic] ?: ""}", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+                    Text("${t.correct}/${t.total}", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
+                }
+                LinearProgressIndicator(progress = { t.correct / t.total.toFloat() }, modifier = Modifier.fillMaxWidth())
+            }
+        }
+        SectionTitle("OmĂłwienie bĹ‚Ä™dĂłw (${r.mistakes.size})")
+        if (r.mistakes.isEmpty()) Text("Brak bĹ‚Ä™dĂłw.", style = MaterialTheme.typography.bodyLarge)
+        v.items.filter { it.selected != it.scoring }.forEach { it ->
+            Card(onClick = { onReview(it.position) }, modifier = Modifier.fillMaxWidth(), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)) {
+                Column(Modifier.padding(Spacing.m)) {
+                    Text("Pytanie ${it.position + 1}${if (it.selected == null) " Â· bez odpowiedzi" else ""}", style = MaterialTheme.typography.labelMedium, color = sc.incorrect)
+                    Text(it.question.text, style = MaterialTheme.typography.bodyMedium, maxLines = 3)
+                }
+            }
+        }
+        Button(onClick = onDone, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text("Gotowe") }
+    }
+}
+
+@Composable
+fun ExamReviewScreen(vm: ExamResultViewModel, position: Int) {
+    val v = vm.view ?: return
+    val item = v.items.getOrNull(position) ?: return
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l)) {
+        ReadingColumn {
+            Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                Text("Pytanie ${position + 1} Â· dziaĹ‚ ${item.question.topic}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(item.question.text, style = MaterialTheme.typography.titleLarge)
+                item.order.forEach { id ->
+                    val o = item.question.option(id) ?: return@forEach
+                    val state = when {
+                        id == item.selected && id == item.scoring -> OptionState.Correct
+                        id == item.selected -> OptionState.Incorrect
+                        id == item.scoring -> OptionState.MissedCorrect
+                        else -> OptionState.Neutral
+                    }
+                    AnswerOption(o.text, state, enabled = false, onClick = {})
+                }
+                if (item.selected == null) Text("Nie zaznaczono odpowiedzi.", style = MaterialTheme.typography.titleSmall, color = LocalStatusColors.current.incorrect)
+                StatusNotices(item.question)
+                ExplanationView(item.question, item.order, scoringId = item.scoring)
+            }
+        }
+    }
+}
