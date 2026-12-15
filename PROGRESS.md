@@ -65,6 +65,40 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 - Dz.U. 2019 poz. 879 — ELI (2026-12-15): status „obowiązujący”, w mocy od 2019-05-26, bez aktów zmieniających.
 - 22 tematy (zał. nr 2 cz. I: 15, cz. II: 7) dosłownie w `data/topics.json`.
 
+## Klucze odpowiedzi — ważne ustalenie (Etap 3)
+- Pliki z sesji 2019-02-26 … 2024-11-26 (20 sesji, 40 plików) mają klucz na 2 ostatnich stronach (siatka kratek z „X”).
+- Pliki z sesji 2025-02-11 … 2026-12-01 (10 sesji, 20 plików) NIE mają klucza. Potwierdza to komunikat KNF
+  (https://www.knf.gov.pl/dla_rynku/egzaminy/Informacje_dotyczace_egzaminow_brokerzy): „od 2025 roku na stronie
+  internetowej Urzędu będą publikowane pytania z przeprowadzonych egzaminów bez kluczy odpowiedzi”.
+- DECYZJA:
+  - dla wystąpień z sesji bez klucza `officialLetter: null`;
+  - `officialOptionId` pochodzi wyłącznie z wystąpienia tej samej treści w sesji z kluczem (scalanie w etapie 4),
+    a w przeciwnym razie zostaje `null`; nigdy nie uzupełniamy go ze źródeł innych niż KNF;
+  - dla pytań bez klucza KNF `currentOptionId` ustalają dwa niezależne ślepe rozstrzygnięcia + sprawdzający;
+    każda niezgodność albo pytanie praktyczne bez solidnego źródła → `needs_review`;
+  - aplikacja pokazuje stałą etykietę „KNF nie opublikowała klucza”, gdy `officialOptionId == null`;
+  - w archiwalnej sesji 2025+ wynik liczony jest według `currentOptionId`, z informacją, że to nie klucz KNF.
+- Kalibracja (etap 6): ślepe rozstrzygnięcie pytań z kluczem (bez pokazania klucza) i zgodność z KNF w podziale
+  na działy = niezależna miara błędu agentów.
+
+## Odczyt pytań — proces (Etap 3)
+1. `render_pages.py`: strony 300 DPI (skala szarości) + Tesseract 5.5.3 `pol` (tessdata_best, `--psm 4`).
+2. `prepare_ocr.py`: strony pytań (do strony z „Pyt. 100”) i strony klucza; połówki stron z zakładką (`_a`/`_b`)
+   dla agentów; wycinki klucza (kolumna × połowa); deterministyczny odczyt klucza z pikseli (`key_pixels.py`:
+   pozycje wierszy/kratek z TSV Tesseracta, tusz wewnątrz kratki po usunięciu linii ramki).
+3. Workflow `scripts/workflows/ocr_vision.js`: agent na 4 strony przepisuje pytania z obrazu, NIE widząc Tesseracta;
+   dwa niezależne odczyty klucza przez agentów (A, B).
+4. `ocr_compare.py`: diff słów (cały plik) odczyt agenta ↔ Tesseract; porównanie 3 odczytów klucza.
+5. Workflow `scripts/workflows/ocr_resolve.js`: każda różnica rozstrzygana przez agenta patrzącego na skan.
+6. `ocr_finalize.py`: poprawki, klucz (zgodność wszystkich odczytów, inaczej 3. odczyt), walidator.
+- Pilotaż (2019-02-26 I, 2023-02-07 I, 2026-12-01 I + 2022-10-25 I z odklejonymi etykietami):
+  - zgodność agent↔Tesseract 0,996–0,999 (po odfiltrowaniu nagłówków); 38 pytań z różnicami → w 38/38 rację miał agent
+    (błędy Tesseracta: „Il”/„II”, „O”/„0”, sklejone słowa, „P8:” zamiast „P&I”);
+  - klucz: piksele = agent A = agent B we wszystkich 300 wierszach; margines pikseli ≥0,049 (zaznaczone) vs ≤0,006 (puste);
+  - pełna strona vs połówki (2026-12-01 I, pyt. 1–34): jedyna różnica — przy pełnej stronie agent „poprawił”
+    literówkę KNF „powyższch” → wybrano połówki;
+  - walidator: 4/4 pliki OK.
+
 ## Liczby
 (uzupełniane w kolejnych etapach)
 
