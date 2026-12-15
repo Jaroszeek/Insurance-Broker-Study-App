@@ -11,7 +11,7 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 | 2 | Pobranie testów | GOTOWY 2026-12-15 | każda sesja ma 2 zestawy, braki opisane |
 | 3 | Odczyt pytań | GOTOWY 2026-12-16 | walidator OK + 100 losowych pytań bez błędów sensu |
 | 4 | Scalanie i działy | GOTOWY 2026-12-16 | raport: przed/po, na dział, rozbieżności kluczy |
-| 5 | Biblioteka prawa | w toku | każdy akt: źródło, data, status |
+| 5 | Biblioteka prawa | GOTOWY | każdy akt: źródło, data, status |
 | 6 | Próbka wyjaśnień | — | 30 pytań bez błędów merytorycznych |
 | 7 | Aplikacja | — | testy+lint, emulator API 35, zrzuty obu motywów |
 | 8 | Wyjaśnienia (30 agentów) | — | 100% pytań, audyt 150 < 2% błędów |
@@ -126,6 +126,14 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
   (II.6: 868, I.10: 317, I.9: 227, I.6: 153, II.1: 142, I.5: 125, I.7: 110; VAT, bilans, dokumenty brokerskie ~0
   — potwierdzone wyszukiwaniem słów kluczowych).
 - `shuffleOptions: false`: 168 (regex + ocena agenta).
+
+## Biblioteka prawa (Etap 5) — indeks: `research/law/INDEX.md`
+- 89 aktów: 78 PL (ELI API Sejmu: najnowszy tekst jednolity, PDF→tekst) + 11 UE (Cellar/EUR-Lex, PL XHTML, najnowsza wersja skonsolidowana obowiązująca dziś).
+- Rdzeń z PROMPT.md + akty wskazane w pytaniach + 34 obowiązujące rozporządzenia MF o ubezpieczeniach obowiązkowych (lista z rocznych wykazów ELI 2000–2026).
+- Każdy akt: `meta.json` (źródło, ELI/ISAP/EUR-Lex, data stanu prawnego, status, `laterAmendments` = 113 zmian wchodzących w życie po dacie t.j., z tekstami w `amendments/`).
+- Wszystkie 89 obowiązują (ELI status / Cellar in-force). Konwencja warszawska: DU/1933/49.
+- Skrypty: `scripts/fetch_law.py`, `scripts/law_fix_urls.py`, `scripts/law_index.py` (walidacja: 0 braków).
+- Najmocniejszy model do sprawdzania (docs, 2026-12-16): Claude Fable 5.2 (`fable`).
 
 ## Liczby
 - Pytania: 6000 surowych → 2123 unikalnych; bez klucza KNF: 908.
