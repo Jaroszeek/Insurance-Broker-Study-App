@@ -9,8 +9,8 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 | 0 | Środowisko | GOTOWY 2026-12-15 | `gradlew.bat assembleDebug` przechodzi |
 | 1 | Repozytorium | GOTOWY 2026-12-15 | `gh repo view` = PRIVATE |
 | 2 | Pobranie testów | GOTOWY 2026-12-15 | każda sesja ma 2 zestawy, braki opisane |
-| 3 | Odczyt pytań | w toku | walidator OK + 100 losowych pytań bez błędów sensu |
-| 4 | Scalanie i działy | — | raport: przed/po, na dział, rozbieżności kluczy |
+| 3 | Odczyt pytań | GOTOWY 2026-12-16 | walidator OK + 100 losowych pytań bez błędów sensu |
+| 4 | Scalanie i działy | w toku | raport: przed/po, na dział, rozbieżności kluczy |
 | 5 | Biblioteka prawa | — | każdy akt: źródło, data, status |
 | 6 | Próbka wyjaśnień | — | 30 pytań bez błędów merytorycznych |
 | 7 | Aplikacja | — | testy+lint, emulator API 35, zrzuty obu motywów |
@@ -98,6 +98,20 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
   - pełna strona vs połówki (2026-12-01 I, pyt. 1–34): jedyna różnica — przy pełnej stronie agent „poprawił”
     literówkę KNF „powyższch” → wybrano połówki;
   - walidator: 4/4 pliki OK.
+
+- Pełny przebieg: 412 agentów (338 odczytów stron + 74 odczyty klucza), 56 agentów rozstrzygających
+  (598 pytań z różnicą słów agent↔Tesseract), 1 trzeci odczyt klucza.
+- Rozstrzyganie wykryło m.in., że agent czasem „poprawiał” literówki KNF (np. „państowego”, „Warszawskej”) —
+  przywrócono wersję drukowaną. Cudzysłowy ujednolicone do prostych.
+- Klucz: w 39/40 plików piksele = agent A = agent B dla 100% wierszy. 2019-02-26 II: wiersze 51–53, 76–77 —
+  szum w pikselach (agenci A i B zgodni), trzeci odczyt (C, powiększone wiersze) potwierdził A/B.
+  Brak wierszy z 0 lub 2 znakami.
+- Walidator `ocr_finalize.py` → `data/ocr_validation.json`: 60/60 plików: numery 1–100, po 4 odpowiedzi,
+  po 1 literze klucza (40 plików z kluczem); w 20 plikach 2025+ brak klucza (zgodnie z komunikatem KNF).
+- Odstępstwa wynikające z plików KNF: daty nadrukowane 2025-07-01 (sesja 2025-07-02) i 2021-10-25 (sesja
+  2021-10-26, także na stronach klucza); brak klucza w sesjach 2025+.
+- Audyt 100 losowych pytań (ziarno 20261215, 10 świeżych agentów, `ocr_audit.js`): 100 „exact”, 0 kosmetycznych,
+  0 zmieniających sens → `data/ocr_audit_100.json`.
 
 ## Liczby
 (uzupełniane w kolejnych etapach)
