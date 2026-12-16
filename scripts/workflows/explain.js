@@ -114,6 +114,7 @@ Return the decisions.`
 
 function checkPrompt(b, items, round) {
   const list = items.map(i => `- ${i.id}: final answer ${i.final}; KNF key: ${i.key || 'none published'}; proposed status: ${i.status}; explanation in ${i.file}`).join('\n')
+  // note: needs_review questions are still shown to learners with a "do sprawdzenia" badge, so their explanation must be correct too
   return `You are an adversarial reviewer of study explanations for the Polish KNF exam for insurance brokers. Your job is to find errors, not to approve. Users will learn from these texts for a real exam.
 Questions: ${IN(b)}
 ${LIBRARY}
@@ -126,6 +127,7 @@ For each question:
 3. Check every "whyOthersWrong" entry (all three other options present and correct).
 4. Check the form: summary 1 sentence, whyCorrect 3-6 sentences, Polish plain language, no references to option letters or positions (A/B/C/D, "a)", "pierwsza odpowiedź"), concrete provisions with working URLs, no invented provisions, no wrong numbers/dates/amounts.
 Severity: "critical" = wrong answer, non-existent or misquoted provision, factual error that would mislead a learner; "major" = wrong or missing provision, incomplete/incorrect "why wrong" for an option, letter references, or ANY statement (even one sentence or a parenthetical definition) that is legally imprecise or could mislead a learner; "minor" = wording/style only, with no effect on correctness. ok=false for critical/major. When unsure whether an imprecision matters, treat it as major.
+If the proposed status is needs_review (the answer cannot be confirmed, e.g. no KNF key and conflicting sources), the question may pass (ok=true) when the explanation is accurate, does not overstate certainty and the chosen answer is the best-supported one.
 Write your full review with the Write tool to ${D(b, 'check' + round)}: {"batch": ${b}, "results": [{"id": "...", "ok": true, "severity": "none", "problems": "...", "suggestedFix": "..."}]}
 Return the results (problems: concrete and short, or "none").`
 }
@@ -176,10 +178,19 @@ async function runBatch(bt) {
     const R = await agent(reconcilePrompt(b, disputes), { label: `reconcile ${b}`, phase: 'Reconcile', schema: DECISIONS })
     if (R) for (const d of R.decisions) { final[d.id] = d.finalOptionId; file[d.id] = D(b, 'reconcile'); verdict[d.id] = d.verdict }
   }
+  const lowConf = Object.fromEntries(W.answers.filter(a => a.confidence === 'low').map(a => [a.id, true]))
+  if (S) S.answers.filter(a => a.confidence === 'low').forEach(a => { lowConf[a.id] = true })
+  // Mirrors scripts/assemble_explanations.py (which decides the final status) so the checker reviews the right status.
   const statusOf = id => {
     const v = verdict[id]
-    if (keys[id]) return v === 'law_changed' ? 'changed_by_law' : v === 'obsolete' ? 'obsolete' : v === 'key_disputed' ? 'key_disputed' : v === 'uncertain' ? 'needs_review' : 'confirmed'
-    if (s2[id] === undefined) return 'needs_review'
+    if (keys[id]) {
+      if (v === 'law_changed') return 'changed_by_law'
+      if (v === 'obsolete') return 'obsolete'
+      if (v === 'key_disputed') return 'key_disputed'
+      if (v === 'uncertain') return 'needs_review'
+      return final[id] === keys[id] ? 'confirmed' : 'needs_review'
+    }
+    if (s2[id] === undefined || lowConf[id] || final[id] !== wa[id]) return 'needs_review'
     return disputes.some(d => d.id === id) ? 'needs_review' : 'confirmed'
   }
   let pending = ids, round = 1
