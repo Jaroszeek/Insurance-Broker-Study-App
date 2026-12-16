@@ -12,10 +12,10 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 | 3 | Odczyt pytań | GOTOWY 2026-12-16 | walidator OK + 100 losowych pytań bez błędów sensu |
 | 4 | Scalanie i działy | GOTOWY 2026-12-16 | raport: przed/po, na dział, rozbieżności kluczy |
 | 5 | Biblioteka prawa | GOTOWY | każdy akt: źródło, data, status |
-| 6 | Próbka wyjaśnień | — | 30 pytań bez błędów merytorycznych |
+| 6 | Próbka wyjaśnień | W TOKU: iteracja 2 (9013, 9004) – raport docs/RAPORT_ETAP6.md | 30 pytań bez błędów merytorycznych |
 | 7 | Aplikacja | GOTOWY | testy+lint, emulator API 35, zrzuty obu motywów |
-| 8 | Wyjaśnienia (30 agentów) | — | 100% pytań, audyt 150 < 2% błędów |
-| 9 | Wydanie | — | podpisany APK, release v1.0.0, docs/REVIEW.md |
+| 8 | Wyjaśnienia (30 agentów) | W TOKU: seria 1/3 (paczki 1–74, run wf_d08bd650-655) | 100% pytań, audyt 150 < 2% błędów |
+| 9 | Wydanie | przygotowane: keystore poza repo, APK release (R8) działa | podpisany APK, release v1.0.0, docs/REVIEW.md |
 
 ## Decyzje
 
@@ -149,3 +149,14 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 ## Problemy
 
 (brak)
+
+## Wyjaśnienia (Etap 8) – jak wznowić
+- Wejścia: `data/explanations/input/batch_0001..0222.json` (bez kluczy); argumenty serii (z kluczami, tylko dla workflow):
+  `data/tasks/expl_args_series{1,2,3}.json` (po 74 paczki, od najnowszych sesji).
+- Uruchomienie serii: Workflow `scripts/workflows/explain.js` z args = zawartość pliku serii. Po zakończeniu zapisz wynik
+  workflow (pole `result` z pliku .output zadania) do `data/explanations/runs/<runId>.json`.
+- Składanie: `scripts/assemble_explanations.py` → `data/explanations/batch_XXXX.json`; paczki niekompletne trafiają do
+  `data/explanations/incomplete_batches.json` → usuń ich szkice w `drafts/` i uruchom ponownie tylko te paczki.
+- Potem: `scripts/make_consistency.py groups` + `scripts/workflows/consistency.js`, `scripts/build_db.py` (bez --allow-missing),
+  audyt `scripts/make_audit.py sample <seed>` + `scripts/workflows/audit.js` + `make_audit.py score`, `scripts/make_review.py`.
+- Klucz podpisu: `C:\Users\jasio\Desktop\Claude Projects\BrokerStudyKeystore\` (poza repo).

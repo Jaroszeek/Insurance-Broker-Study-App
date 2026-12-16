@@ -1,0 +1,224 @@
+{
+ "batch": 9013,
+ "questions": [
+  {
+   "id": "q_000531",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu mienia zapasy (środki obrotowe) wycenia się zwykle według ceny nabycia lub kosztu wytworzenia, czyli tak, jak ujmuje je księgowość przedsiębiorcy.",
+    "whyCorrect": "Środki obrotowe to rzeczowe aktywa obrotowe firmy: surowce, materiały, półprodukty, produkty gotowe i towary do odsprzedaży. Ogólne warunki ubezpieczenia (OWU) mienia ustalają dla nich sumę ubezpieczenia według ceny nabycia lub kosztu wytworzenia – np. OWU Mienia od Wszystkich Ryzyk Chubb (I/2026) w § 6 ust. 3 pkt 2, przy czym suma ma odpowiadać najwyższej dziennej wartości zapasów przewidywanej w okresie ubezpieczenia. Według tej samej zasady ustala się wysokość szkody: jako cenę nabycia lub koszty wytworzenia poniesione przez ubezpieczającego (§ 15 ust. 6 tych OWU). Odpowiada to regule z art. 28 ust. 1 pkt 6 ustawy o rachunkowości, według której rzeczowe składniki aktywów obrotowych wycenia się według cen nabycia lub kosztów wytworzenia, nie wyższych od cen sprzedaży netto. Dzięki temu odszkodowanie zwraca koszt, który firma faktycznie poniosła na zapasy, a nie ich przyszłą cenę sprzedaży.",
+    "whyOthersWrong": {
+     "o2": "Wartość likwidacyjna to kwota możliwa do uzyskania z szybkiej wyprzedaży majątku; OWU nie przyjmują jej jako podstawy wyceny zapasów. Zaniżałaby ona odszkodowanie poniżej kosztu, jaki firma poniosła na zakup lub wyprodukowanie zapasów.",
+     "o3": "OWU nie wymagają wyceny zapasów według wartości rynkowej ustalonej przez biegłego; suma ubezpieczenia i szkoda opierają się na udokumentowanej cenie nabycia lub koszcie wytworzenia (faktury, kalkulacje kosztów). Rzeczoznawca może pomóc w ustaleniu rozmiaru szkody, ale nie zmienia zasady wyceny.",
+     "o4": "Wartość odtworzeniowa (nowa) to typowa podstawa dla budynków, budowli, maszyn i wyposażenia – w OWU Chubb przewidziana dla tych kategorii w § 6 ust. 3 pkt 1 – a nie dla zapasów. Słowo „zawsze” czyni to stwierdzenie dodatkowo błędnym, bo dla środków obrotowych OWU przewidują odrębną zasadę."
+    },
+    "sources": [
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.", "slug": null, "provision": "§ 6 ust. 3 pkt 2; § 15 ust. 6", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)", "slug": "ustawa_rachunkowosc", "provision": "art. 28 ust. 1 pkt 6", "url": "https://eli.gov.pl/eli/DU/1994/591", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie dotyczy praktyki (OWU), stąd nonLegal. Zasadę potwierdzają aktualne OWU Chubb (I/2026) i analogiczna reguła bilansowa z ustawy o rachunkowości. Inne OWU (np. PZU UZ/333/2020, § 7 ust. 6 pkt 1 i § 18 ust. 1 pkt 5) stosują to samo kryterium, ale ich aktualności nie potwierdzono, więc nie są cytowane."
+  },
+  {
+   "id": "q_000459",
+   "answerOptionId": "o1",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Franszyzę czasową (okres wyczekiwania liczony w dniach) stosuje się przede wszystkim w ubezpieczeniach utraty zysku, takich jak ubezpieczenie przerwy w działalności (BI) i opóźnionego rozpoczęcia działalności (ALOP).",
+    "whyCorrect": "Franszyza czasowa to udział własny wyrażony w czasie: ubezpieczyciel nie płaci za pierwsze dni przestoju po szkodzie. Ma ona sens tam, gdzie szkoda jest mierzona czasem, czyli w ubezpieczeniach utraty zysku, w których odszkodowanie zależy od długości przerwy lub opóźnienia. Przykładowo OWU Ubezpieczenia Utraty Zysku Chubb (I/2026) definiują okres wyczekiwania jako okres od dnia szkody w mieniu, po którego upływie zaczyna się odpowiedzialność ubezpieczyciela (§ 2 ust. 1 pkt 13), wyłączają przerwy nie dłuższe niż ten okres (§ 8 ust. 2 pkt 5) i pomniejszają odszkodowanie o średnią dzienną utratę zysku pomnożoną przez liczbę dni wyczekiwania (§ 19 ust. 4). Ubezpieczenie ALOP (Advanced Loss of Profit, zwane też DSU – Delay in Start-Up) także chroni utracony zysk, tyle że z powodu opóźnienia uruchomienia nowej inwestycji; Munich Re wymienia je obok BI wśród pokryć utraty zysku dla projektów budowlanych, a szkoda również jest tam liczona za okres opóźnienia.",
+    "whyOthersWrong": {
+     "o2": "Okres gwarancyjny (konserwacji) w ubezpieczeniu CAR (Contractors’ All Risks – ubezpieczenie budowy od wszystkich ryzyk) to przedłużenie ochrony szkód rzeczowych po odbiorze robót; dla takich szkód ustala się franszyzę redukcyjną, czyli kwotę potrącaną z odszkodowania. Przykładowo klauzule 003 i 004 OWU Budowy/Montażu Chubb (I/2026) każą określić w polisie okres konserwacji oraz franszyzę redukcyjną, a nie franszyzę czasową.",
+     "o3": "Sekcja I polis CAR/EAR (budowy i montażu od wszystkich ryzyk) obejmuje szkody rzeczowe w robotach i mieniu na budowie; od odszkodowania potrąca się franszyzę redukcyjną określoną w polisie dla poszczególnych ryzyk lub przedmiotów (np. § 11 ust. 2 pkt 2 OWU Chubb). Wysokość szkody rzeczowej nie zależy od upływu czasu, więc franszyza czasowa nie jest tu typowym rozwiązaniem.",
+     "o4": "Szkody powstałe w trakcie testów (prób) w ubezpieczeniu EAR to również szkody rzeczowe rozliczane w Sekcji I z potrąceniem franszyzy redukcyjnej. Przykładowo klauzula 100 OWU Chubb rozszerza ochronę na próby gorące trwające do 4 tygodni od ich rozpoczęcia, ale nie wprowadza franszyzy czasowej – okres testów jest okresem ochrony, a nie udziałem własnym liczonym w dniach."
+    },
+    "sources": [
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.", "slug": null, "provision": "§ 2 ust. 1 pkt 13; § 8 ust. 2 pkt 5; § 19 ust. 4", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.", "slug": null, "provision": "§ 11 ust. 2 pkt 2; klauzule 003, 004 i 100", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Munich Re – Comprehensive insurance solutions for large-scale construction projects (lista pokryć: CAR, EAR, ALoP, DSU, BI i in.)", "slug": null, "provision": "strona produktowa (lista pokryć)", "url": "https://www.munichre.com/en/solutions/for-industry-clients/covers-and-services-for-construction-projects.html", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Dla BI zasada potwierdzona w aktualnych OWU Chubb (tam pod nazwą „okres wyczekiwania”; inne OWU, np. Wiener, używają nazwy „franszyza czasowa”). Nie odczytano polskich OWU ALOP/DSU z franszyzą czasową – dla ALOP wyjaśnienie opiera się na charakterze pokrycia (utrata zysku liczona za okres opóźnienia), co reviewer może uzupełnić konkretnym wzorcem. Opcja prawidłowa obejmuje BI „lub” ALOP, więc wystarcza potwierdzenie dla BI."
+  },
+  {
+   "id": "q_000103",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Zabezpieczenia pasywne (bierne) to elementy budynku, które bez uruchamiania ograniczają rozprzestrzenianie się ognia – np. ściana oddzielenia przeciwpożarowego o wymaganej odporności ogniowej.",
+    "whyCorrect": "Zabezpieczenia przeciwpożarowe dzieli się na aktywne (czynne), które muszą zadziałać lub zostać uruchomione w chwili pożaru, oraz pasywne (bierne), które działają stale dzięki samej konstrukcji. Ściana oddzielenia przeciwpożarowego o wymaganej odporności ogniowej (czyli zdolności do powstrzymania ognia przez określony czas) dzieli budynek na strefy pożarowe i nie musi niczego „włączać”, by zatrzymać ogień. W raporcie Fire Protection Research Foundation (NFPA) „Economic Impact of Fire” z 2022 r. (rozdz. 3.2) do ochrony pasywnej zaliczono właśnie elementy oddzielenia przeciwpożarowego (ściany, drzwi, stropy) i ochronę ogniową konstrukcji, a do ochrony aktywnej – systemy uruchamiane w razie pożaru, takie jak tryskacze, automatyczne czujki i gaśnice. Dla ubezpieczyciela to rozróżnienie jest ważne m.in. przy szacowaniu szkód maksymalnych, bo w części metodyk zakłada się awarię zabezpieczeń aktywnych przy zachowaniu skuteczności pasywnych.",
+    "whyOthersWrong": {
+     "o1": "Automatyczna instalacja tryskaczowa (zraszacze uruchamiane wzrostem temperatury) to klasyczne zabezpieczenie aktywne – działa dopiero wtedy, gdy zadziała w chwili pożaru; raport NFPA wymienia tryskacze wprost wśród systemów aktywnych.",
+     "o2": "System sygnalizacji pożaru z czujkami dymu musi wykryć pożar i uruchomić alarm, czyli reaguje na zdarzenie – to zabezpieczenie aktywne (raport NFPA zalicza automatyczne czujki do ochrony aktywnej).",
+     "o3": "Hydranty wewnętrzne to urządzenia gaśnicze, których trzeba użyć w czasie pożaru (otworzyć zawór, rozwinąć wąż); podobnie jak gaśnice należą do środków aktywnych, a nie do elementów budynku, które ograniczają pożar samą konstrukcją."
+    },
+    "sources": [
+     {"act": "R. Van Coile i in., Economic Impact of Fire: Cost and Impact of Fire Protection in Buildings, Fire Protection Research Foundation (NFPA), sierpień 2022", "slug": null, "provision": "pkt 3.2 „Literature Review” (podział na passive i active fire protection systems)", "url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/Research-Foundation/Reports/RFEconomicIImpact.pdf?rev=3e28d413efed41dc951985323e176f47", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Podział na zabezpieczenia aktywne i pasywne to pojęcie inżynierii pożarowej i oceny ryzyka, nie przepisu prawa. Raport NFPA nie wymienia hydrantów z nazwy; zaliczenie ich do środków aktywnych wynika z tego, że jak gaśnice wymagają użycia w czasie pożaru. Nie znaleziono polskiego urzędowego źródła z tym podziałem."
+  },
+  {
+   "id": "q_000767",
+   "answerOptionId": "o1",
+   "confidence": "low",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "EML (Estimated Maximum Loss, szacowana maksymalna szkoda) opisuje zwykle bardzo niekorzystny, ale realny scenariusz, w którym zawodzą zabezpieczenia aktywne (np. tryskacze), a działają pasywne (np. drzwi i ściany przeciwpożarowe).",
+    "whyCorrect": "Przy ocenie ryzyka mienia stosuje się kilka scenariuszy szkody: od NLE (normalnie spodziewana szkoda – wszystkie zabezpieczenia działają), przez PML (Probable Maximum Loss – największa prawdopodobna szkoda, gdy zawodzi co najwyżej jedno kluczowe zabezpieczenie) i EML, aż po MPL/MFL (szkoda maksymalna możliwa lub przewidywalna); w kolejności przyjętej np. przez LEA Risk EML jest scenariuszem poważniejszym niż PML. EML jest scenariuszem maksymalnym, ale rozsądnym: według zestawienia pojęć IFoA/CAS (2017) pomija szczególnie mało prawdopodobne zbiegi okoliczności. W praktyce oznacza to założenie awarii zabezpieczeń aktywnych, czyli tych, które muszą zadziałać w chwili pożaru, przy zachowaniu skuteczności barier pasywnych, które ograniczają ogień do strefy pożarowej. Scenariusz, w którym nie działa nic, odpowiada szkodzie maksymalnej możliwej (MPL), którą to samo zestawienie odnosi do 100% wartości budynku i jego zawartości, a scenariusz, w którym działa wszystko – szkodzie normalnej (NLE). Trzeba jednak pamiętać, że definicje tych skrótów nie są na rynku ujednolicone i każdy raport inżynierski powinien podawać przyjęte założenia.",
+    "whyOthersWrong": {
+     "o2": "Scenariusz, w którym działają wszystkie zabezpieczenia aktywne i pasywne, opisuje szkodę „normalną” (NLE – Normal Loss Expectancy); zestawienie IFoA/CAS wprost wiąże NLE z pełnym działaniem wszystkich zabezpieczeń. Nie jest to scenariusz maksymalny, więc nie odpowiada EML.",
+     "o3": "Ten wariant łączy sprzeczne założenia: nazywa scenariusz „najbardziej prawdopodobnym”, a jednocześnie zakłada, że przy działających tryskaczach zawiodą przegrody pasywne. W żadnym z przeanalizowanych zestawień definicji (IFoA/CAS, LEA Risk) ani EML, ani inna miara szkody nie jest tak opisana.",
+     "o4": "Założenie, że nie zadziała żadne zabezpieczenie – ani aktywne, ani pasywne – opisuje przypadek najgorszy, czyli szkodę maksymalną możliwą (MPL), a w części źródeł MFL; zestawienie IFoA/CAS odnosi MPL do 100% wartości mienia. EML jest od niego niższy, bo pomija skrajne zbiegi okoliczności i uwzględnia skuteczność barier pasywnych."
+    },
+    "sources": [
+     {"act": "IFoA / CAS International Pricing Research Working Party, Analysing the disconnect between the reinsurance submission and global underwriters’ needs – Property per risk (reprint, 1 sierpnia 2017)", "slug": null, "provision": "rozdz. 6.2 (Varying Terminology: AOI, TIV, MPL, MFL, PML, SOV) i glosariusz (MPL, MFL, PML, EML, NLE)", "url": "https://www.actuaries.org.uk/system/files/field/document/IFoA-CAS%20Intl%20Pricing%20Research%20GIRO%20WP%202017-08-Property%20Per%20Risk%20(reprint).pdf", "checkedOn": "2026-12-16"},
+     {"act": "LEA Risk, Understanding PML & EML – Selecting the appropriate loss metric for underwriting decisions (okólnik 03.25)", "slug": null, "provision": "sekcje: Probable Maximum Loss (PML), Estimated Maximum Loss (EML), Maximum Foreseeable Loss (MFL)", "url": "https://www.learisk.com/uploads/circulares/2026/09/03_25_Selecting_the_Appropriate_Insurance_Metric.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Źródła są ze sobą sprzeczne, stąd confidence low. IFoA/CAS: EML „ignoruje mało prawdopodobne zbiegi okoliczności”, NLE = wszystkie zabezpieczenia działają, MPL = 100% wartości; ale cytowana tam definicja Sebench Engineering opisuje jako MFL scenariusz „awaria wszystkich zabezpieczeń aktywnych i większości pasywnych, pożar ograniczony ścianą MFL”, czyli bliski opisowi z wybranej odpowiedzi. LEA Risk: PML = zawodzi jedno (najważniejsze) zabezpieczenie aktywne, pasywne działają; EML = poważniejszy scenariusz, w którym zabezpieczenia zawodzą lub są niewystarczające; część rynku utożsamia EML z MFL. Wybór opiera się na tym, że tylko wybrana odpowiedź opisuje scenariusz maksymalny z uwzględnieniem barier pasywnych (wariant „nic nie działa” to MPL). Uwaga: zestawienie IFoA/CAS podaje terminy w przybliżonej odwrotnej kolejności wielkości (MPL, MFL, PML, EML, NLE), czyli stawia EML poniżej PML – odwrotnie niż LEA Risk; kolejność w wyjaśnieniu przypisano więc LEA Risk. Wyszukiwarka wskazywała ponadto RiskHeads z definicją EML „zabezpieczenia i alarmy nie działają, szczelna ściana wytrzymuje” oraz WTW („The great confusion in loss estimation”) z definicją EML według ROA, ale tych stron nie udało się odczytać (błędy 429/500), więc nie są cytowane. Warto, by reviewer porównał z polskim podręcznikiem lub materiałami szkoleniowymi KNF."
+  },
+  {
+   "id": "q_001490",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Kto wykonuje czynności brokerskie bez upoważnienia, popełnia przestępstwo i ponosi odpowiedzialność karną na podstawie art. 89 ust. 1 pkt 4 ustawy o dystrybucji ubezpieczeń.",
+    "whyCorrect": "Rozdział 7 ustawy o dystrybucji ubezpieczeń nosi tytuł „Przepisy karne”. Zgodnie z art. 89 ust. 1 pkt 4 kto wykonuje czynności brokerskie w zakresie ubezpieczeń lub reasekuracji, nie będąc do tego upoważnionym, podlega grzywnie, karze ograniczenia wolności albo karze pozbawienia wolności do lat 2. Są to kary kryminalne orzekane przez sąd w postępowaniu karnym, więc chodzi o odpowiedzialność karną. Ten sam przepis przewiduje identyczne kary m.in. za wykonywanie działalności brokerskiej bez wymaganego zezwolenia (art. 89 ust. 1 pkt 3) oraz za wykonywanie czynności agencyjnych bez upoważnienia (art. 89 ust. 1 pkt 2).",
+    "whyOthersWrong": {
+     "o1": "Ustawa przewiduje wobec dystrybutorów także sankcje administracyjne nakładane decyzją KNF, np. kary pieniężne czy cofnięcie zezwolenia (art. 84), ale za samo wykonywanie czynności brokerskich bez upoważnienia art. 89 ust. 1 pkt 4 przewiduje kary kryminalne. Słowo „wyłącznie” czyni tę odpowiedź błędną.",
+     "o3": "Odpowiedzialność dyscyplinarna dotyczy członków samorządów zawodowych lub pracowników i jest egzekwowana przez organy dyscyplinarne; ustawa o dystrybucji ubezpieczeń nie wiąże jej z nieuprawnionym wykonywaniem czynności brokerskich. Sankcją za ten czyn jest kara z art. 89.",
+     "o4": "Odpowiedzialność moralna nie jest kategorią prawną i nie wiąże się z żadną sankcją ustawową; pytanie dotyczy konsekwencji przewidzianych w ustawie, a ta przewiduje odpowiedzialność karną."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)", "slug": "ustawa_dystrybucja_ubezpieczen", "provision": "art. 89 ust. 1 pkt 4", "url": "https://eli.gov.pl/eli/DU/2017/2486", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)", "slug": "ustawa_dystrybucja_ubezpieczen", "provision": "art. 84 ust. 1", "url": "https://eli.gov.pl/eli/DU/2017/2486", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Jedyna późniejsza zmiana ustawy w bibliotece (Dz.U. 2026 poz. 644, wejście w życie 2030-01-10) nie dotyczy art. 89 tej ustawy – trafienie „w art. 89 dodaje się ust. 4” w tekście nowelizacji dotyczy innej ustawy (art. 16 nowelizacji zmienia ustawę o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym)."
+  },
+  {
+   "id": "q_002075",
+   "answerOptionId": "o3",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Gwarancja dziesięcioletnia (decennial) to odrębny produkt ubezpieczeniowy związany z procesem inwestycyjnym, który przez 10 lat od odbioru budynku chroni przed skutkami poważnych wad konstrukcyjnych.",
+    "whyCorrect": "Nazwa pochodzi z prawa francuskiego, w którym wykonawca odpowiada przez 10 lat od odbioru budynku za poważne wady ukryte (art. 1792 i nast. francuskiego kodeksu cywilnego). Jak opisują E. Kowalewski, M.P. Ziemiak i M. Marszelewski w „Wiadomościach Ubezpieczeniowych” nr 3/2017 (PIU), model francuski opiera się na dwóch odrębnych, obowiązkowych umowach: dziesięcioletnim ubezpieczeniu OC wykonawcy (art. L241-1 francuskiego kodeksu ubezpieczeń) oraz dziesięcioletnim ubezpieczeniu szkód w budynku (dommage ouvrage, art. L242-1), które inwestor zawiera przed rozpoczęciem robót. Munich Re również wymienia ubezpieczenie wad ukrytych (Latent/Inherent Defect Insurance – IDI/Decennial) jako osobną pozycję w swojej ofercie dla projektów budowlanych, obok CAR (ubezpieczenie budowy od wszystkich ryzyk) i EAR (ubezpieczenie montażu od wszystkich ryzyk). Jest to więc samodzielne ubezpieczenie towarzyszące procesowi inwestycyjnemu: zawierane na etapie budowy, a chroniące przez dekadę po jej zakończeniu.",
+    "whyOthersWrong": {
+     "o1": "Klauzule dodatkowe do polis budowlano-montażowych przedłużają ochronę po odbiorze robót tylko na okres konserwacji lub gwarancji wskazany w polisie – np. klauzule 003 i 004 (konserwacja) oraz 201 (pokrycie gwarancji) w OWU Budowy/Montażu Chubb (I/2026). Wśród takich klauzul nie ma dziesięcioletniej ochrony wad budynku; decennial to osobna umowa.",
+     "o2": "Gwarancja dobrego wykonania kontraktu (performance bond) zabezpiecza zamawiającego na wypadek, gdy wykonawca nie wykona lub źle wykona umowę. Decennial nie gwarantuje wykonania kontraktu, tylko pokrywa szkody wynikające z wad budynku ujawnionych w ciągu 10 lat od odbioru.",
+     "o4": "Ochrona dziesięcioletnia nie jest rozszerzeniem polisy budowlano-montażowej ani produktem kupowanym dopiero po zakończeniu inwestycji. W modelu francuskim, opisanym w artykule PIU, ubezpieczenie szkód w budynku zawiera się przed rozpoczęciem robót, a po zakończeniu budowy zaczyna się jedynie dziesięcioletni okres ochrony."
+    },
+    "sources": [
+     {"act": "E. Kowalewski, M.P. Ziemiak, M. Marszelewski, W sprawie obowiązkowego ubezpieczenia budynków od wad ukrytych w obrocie deweloperskim, Wiadomości Ubezpieczeniowe 3/2017 (Polska Izba Ubezpieczeń)", "slug": null, "provision": "pkt 3 „Ubezpieczenie budynków od wad ukrytych w wybranych krajach europejskich…”, podpunkty B „OC dziesięcioletnie” i C „Dziesięcioletnie ubezpieczenie szkód w nieruchomości”", "url": "https://piu.org.pl/wp-content/uploads/2018/02/WU-2017-03-01-Kowalewski-Ziemiak-Marszewski.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Munich Re – Comprehensive insurance solutions for large-scale construction projects (lista pokryć, w tym Latent/Inherent Defect Insurance – IDI/Decennial)", "slug": null, "provision": "strona produktowa (lista pokryć)", "url": "https://www.munichre.com/en/solutions/for-industry-clients/covers-and-services-for-construction-projects.html", "checkedOn": "2026-12-16"},
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026)", "slug": null, "provision": "klauzule 003, 004 i 201", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Przepisy francuskie (art. 1792 Code civil, art. L241-1 i L242-1 Code des assurances) przytoczono za artykułem PIU – Légifrance zwróciło błąd 403, więc nie są cytowane bezpośrednio. Wyszukiwarka sygnalizowała (bez możliwości odczytu – błąd 403 HFW), że na niektórych rynkach (np. Bliski Wschód) dziesięcioletnią odpowiedzialność wykonawcy obejmuje się czasem rozszerzeniem polisy CAR/EAR lub OC zawodowej; w polskim katalogu klauzul CAR/EAR takiej klauzuli nie znaleziono. Stąd confidence medium."
+  },
+  {
+   "id": "q_001645",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu przerwy w działalności można zastosować okres wyczekiwania (franszyzę czasową) – jeżeli wskazano go w polisie, ubezpieczyciel nie płaci za pierwsze dni przestoju po szkodzie.",
+    "whyCorrect": "Okres wyczekiwania to liczba dni (zwykle roboczych) od dnia szkody w mieniu, za które ubezpieczyciel nie odpowiada; dopiero po ich upływie zaczyna się ochrona utraty zysku. OWU Ubezpieczenia Utraty Zysku Chubb (I/2026) definiują go w § 2 ust. 1 pkt 13 i stosują warunkowo: przerwa nie dłuższa niż okres wyczekiwania wskazany w polisie jest wyłączona (§ 8 ust. 2 pkt 5), a jeśli okres wyczekiwania wskazano w polisie, odszkodowanie pomniejsza się o średnią dzienną utratę zysku pomnożoną przez liczbę tych dni (§ 19 ust. 4). Ponieważ zależy to od ustaleń w polisie, okres wyczekiwania „może mieć zastosowanie” – nie jest ani obowiązkowy, ani wykluczony. Pełni rolę udziału własnego wyrażonego w czasie i eliminuje z ochrony krótkie, drobne przestoje.",
+    "whyOthersWrong": {
+     "o2": "Okres wyczekiwania nie wydłuża maksymalnego okresu odszkodowawczego. W OWU Chubb zarówno maksymalny okres odszkodowawczy, jak i okres wyczekiwania biegną od dnia powstania szkody w mieniu (§ 2 ust. 1 pkt 12 i 13), więc dni wyczekiwania mieszczą się w okresie odszkodowawczym i zmniejszają odszkodowanie, a nie dodają czasu ochrony.",
+     "o3": "Twierdzenie, że okresu wyczekiwania się nie stosuje, jest sprzeczne z treścią OWU – warunki ubezpieczenia utraty zysku przewidują go wprost (np. § 8 ust. 2 pkt 5 i § 19 ust. 4 OWU Chubb), a strony ustalają jego długość w polisie.",
+     "o4": "Okres wyczekiwania nie jest zarezerwowany dla jednej branży; OWU utraty zysku przewidują go dla każdego ubezpieczającego, niezależnie od rodzaju prowadzonej działalności, a jego długość ustala się w polisie."
+    },
+    "sources": [
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.", "slug": null, "provision": "§ 2 ust. 1 pkt 12 i 13; § 8 ust. 2 pkt 5; § 19 ust. 4", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Okres wyczekiwania w BI to ta sama instytucja, którą inne OWU nazywają franszyzą czasową (spójnie z q_000459). Zasada potwierdzona w aktualnych OWU Chubb."
+  },
+  {
+   "id": "q_002116",
+   "answerOptionId": "o4",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn budowlanych (CPM) jako ubezpieczeniu szkód rzeczowych stosuje się wartość odtworzeniową, zasadę proporcji i udział własny, ale nie okres wyczekiwania, który jest narzędziem ubezpieczeń utraty zysku.",
+    "whyCorrect": "CPM (Contractors’ Plant and Machinery) to ubezpieczenie mienia: koparek, dźwigów i innego sprzętu budowlanego od utraty, zniszczenia lub uszkodzenia. Odszkodowanie odpowiada kosztowi naprawy lub odtworzenia maszyny, a nie długości przestoju, dlatego okres wyczekiwania – czyli dni od szkody, za które ubezpieczyciel nie płaci, typowe dla ubezpieczeń przerwy w działalności (np. § 2 ust. 1 pkt 13 OWU Utraty Zysku Chubb) – nie jest elementem tego ubezpieczenia. Przykładowo OWU Maszyn i Urządzeń budowlanych Warty (C8032, obowiązujące od 17 maja 2026 r.) przewidują sumę ubezpieczenia według wartości odtworzeniowej albo księgowej brutto (§ 7 ust. 3), zasadę proporcji przy niedoubezpieczeniu (§ 7 ust. 10) i potrącenie franszyzy redukcyjnej od odszkodowania (§ 8 ust. 6 pkt 2). Franszyza liczona w dniach pojawia się w tych OWU tylko przy kosztach ponoszonych w okresie przerwy w działalności (§ 2 ust. 2 pkt 5 i 12), a maksymalny okres odszkodowawczy OWU wiążą z dodatkowymi klauzulami kosztów wynajmu maszyn zastępczych i zwiększonych kosztów działalności (§ 2 ust. 2 pkt 8) – a nie ze szkodami w samych maszynach.",
+    "whyOthersWrong": {
+     "o1": "Zasada proporcji (obniżenie odszkodowania, gdy suma ubezpieczenia jest niższa od wartości maszyny) jest w CPM stosowana – OWU Warty C8032 przewidują ją w § 7 ust. 10 dla maszyn ubezpieczonych w systemie sum stałych, z wyjątkami z § 7 ust. 11 i 12.",
+     "o2": "Udział własny w szkodzie, w OWU zwykle w postaci franszyzy redukcyjnej (kwoty lub procentu potrącanych z każdego odszkodowania), jest w CPM standardem – OWU Warty C8032 nakazują potrącić ją od odszkodowania (§ 8 ust. 6 pkt 2).",
+     "o3": "Ubezpieczenie maszyn budowlanych w wartości odtworzeniowej, czyli według ceny nowej maszyny tego samego rodzaju i o zbliżonych parametrach, jest typową podstawą sumy ubezpieczenia – OWU Warty C8032 przewidują ją w § 7 ust. 3 pkt 1 i definiują w § 2 ust. 2 pkt 29."
+    },
+    "sources": [
+     {"act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń budowlanych, symbol C8032, obowiązujące od 17 maja 2026 r.", "slug": null, "provision": "§ 2 ust. 2 pkt 5, 8, 12 i 29; § 7 ust. 3 i 10–12; § 8 ust. 6 pkt 2", "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_budowlanych_C8032.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026)", "slug": null, "provision": "§ 2 ust. 1 pkt 13", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Niuans: aktualne OWU Warty C8032 dopuszczają franszyzę redukcyjną „czasową w dniach”, liczoną od średnich dziennych kosztów w okresie odszkodowawczym – dotyczy to rozszerzeń kosztowych (wynajem maszyn zastępczych, zwiększone koszty działalności), a nie podstawowej ochrony szkód w maszynach. Pytanie pochodzi z 2019 r. i dotyczy klasycznego CPM. Wcześniejsze OWU Wiener (2016) nie przewidują okresu wyczekiwania wcale. Stąd confidence medium."
+  },
+  {
+   "id": "q_001368",
+   "answerOptionId": "o4",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Typowe ubezpieczenie cyber pokrywa koszty reakcji na incydent, w tym koszty zarządzania kryzysowego i public relations po ataku cybernetycznym.",
+    "whyCorrect": "Ubezpieczenie cyber chroni przed skutkami incydentów w systemach informatycznych (włamanie, złośliwe oprogramowanie, wyciek danych), a jego stałym elementem jest pomoc w opanowaniu takiego incydentu. Przykładowo OWU ubezpieczenia od zagrożeń w cyberprzestrzeni Warty (C8401, obowiązujące od 17 maja 2026 r.) obejmują w § 3 ust. 2 pkt 1 „Usługi reagowania na naruszenie”, do których należą m.in. koszty ekspertów informatyki śledczej, powiadomienia poszkodowanych osób, infolinii oraz – wprost – „koszty public relations i zarządzania kryzysowego” (§ 2 ust. 51 pkt 7). Zarządzanie kryzysowe oznacza tu działania ograniczające szkody organizacyjne i wizerunkowe po ataku, np. komunikację z klientami i mediami. Dlatego koszty zarządzania kryzysowego związane z atakiem są elementem, który zwyczajowo wchodzi w zakres polis cyber.",
+    "whyOthersWrong": {
+     "o1": "Utrata danych wskutek kradzieży sprzętu to skutek fizycznej utraty mienia, a nie incydentu w systemie. W OWU Warty koszty odzyskania danych są pokrywane tylko po „naruszeniu bezpieczeństwa” systemu, czyli nieuprawnionym dostępie, ataku DoS (zablokowaniu systemu masowymi żądaniami) lub złośliwym kodzie (§ 2 ust. 20 i § 3 ust. 2 pkt 4), a kradzież dóbr materialnych jest wyłączona (§ 4 ust. 24). Kradzież laptopa z danymi osobowymi może co najwyżej uruchomić usługi reagowania na wyciek danych, ale odtworzenie utraconych danych po kradzieży sprzętu to zasadniczo domena ubezpieczenia mienia lub sprzętu elektronicznego.",
+     "o2": "Fizyczne uszkodzenie sprzętu i jego skutki są typowo wyłączone z ubezpieczenia cyber – OWU Warty wyłączają straty wynikające z fizycznego uszkodzenia lub zniszczenia dóbr materialnych (§ 4 ust. 2), a koszty odzyskania danych pokrywają tylko po naruszeniu bezpieczeństwa systemu. Utratę danych z powodu uszkodzenia sprzętu obejmuje się zwykle ubezpieczeniem sprzętu elektronicznego.",
+     "o3": "Ubezpieczenie cyber może obejmować utratę dochodu, ale tylko za czas przerwy w działalności spowodowanej naruszeniem bezpieczeństwa systemów i po upływie okresu wyczekiwania (§ 3 ust. 2 pkt 2 i § 2 ust. 41 OWU Warty). Ta sama definicja wyklucza straty z niekorzystnych warunków biznesowych oraz „utratę rynku” i inne straty następcze, więc ogólny spadek sprzedaży po ataku (np. odejście klientów, utrata reputacji) nie jest zwyczajowo pokrywany."
+    },
+    "sources": [
+     {"act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia od zagrożeń w cyberprzestrzeni (cyber), symbol C8401, obowiązujące od 17 maja 2026 r.", "slug": null, "provision": "§ 2 ust. 17, 20, 21, 41 i 51 pkt 7; § 3 ust. 2 pkt 1, 2 i 4; § 4 ust. 2 i 24", "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Cyber_C8401.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Confidence medium: dwie opcje są częściowo bliskie zakresowi cyber. (1) Utrata dochodu z przerwy w działalności po ataku jest objęta (§ 3 ust. 2 pkt 2 OWU Warty), więc opcję o spadku sprzedaży uznano za błędną tylko w wąskim znaczeniu – „spadek sprzedaży” jako utrata rynku/straty następcze jest wyłączony w § 2 ust. 41. (2) „Naruszenie danych” (§ 2 ust. 21) obejmuje kradzież danych osobowych, więc kradzież nośnika z danymi osobowymi może uruchomić usługi reagowania na naruszenie; samo odtworzenie danych po kradzieży sprzętu nie jest jednak pokryte (koszty odzyskania danych tylko po naruszeniu bezpieczeństwa, § 3 ust. 2 pkt 4). Koszty zarządzania kryzysowego są wymienione wprost, dlatego wybrano tę opcję."
+  },
+  {
+   "id": "q_000068",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn od awarii standardowo wyłącza się szkody, za które odpowiada producent, sprzedawca lub dostawca z tytułu gwarancji albo rękojmi – ubezpieczenie nie zastępuje ich odpowiedzialności.",
+    "whyCorrect": "Ubezpieczenie maszyn od awarii (MB – Machinery Breakdown) chroni przed nagłymi uszkodzeniami maszyn, np. z powodu błędów obsługi lub awarii mechanicznej czy elektrycznej. Nie ma ono jednak przejmować odpowiedzialności producenta: OWU Maszyn i Urządzeń Warty (C8042, obowiązujące od 17 maja 2026 r.) w § 6 ust. 2 pkt 1 wyłączają szkody, za które na podstawie umowy lub przepisów prawa (w tym z tytułu gwarancji lub rękojmi) odpowiada producent, sprzedawca, dostawca lub wykonawca usługi. Podobne wyłączenie szkód, za które odpowiadają dostawca, producent, sprzedawca lub wykonawca napraw, zawierają OWU Ubezpieczenia Maszyn i Urządzeń od Awarii Chubb (I/2026) w § 7 ust. 1 pkt 2. Gwarancja to dobrowolne zobowiązanie producenta lub sprzedawcy, a rękojmia – ustawowa odpowiedzialność sprzedawcy za wady rzeczy; jeśli taka ochrona istnieje, szkodę pokrywa zobowiązany z niej podmiot, a nie ubezpieczyciel.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczenie nie działa równolegle do gwarancji – szkoda, za którą odpowiada producent lub dostawca, jest wyłączona (§ 6 ust. 2 pkt 1 OWU Warty). Ubezpieczyciel wchodzi w grę wyjątkowo, gdy ten podmiot pisemnie zakwestionuje swoją odpowiedzialność, nie może jej realizować z powodu upadłości likwidacyjnej albo nie występuje już w obrocie.",
+     "o3": "OWU nie przewidują, by przeniesienie (cesja) uprawnień gwarancyjnych na ubezpieczyciela włączało takie szkody do ochrony; wyłączenie obowiązuje tak długo, jak producent lub dostawca odpowiada za szkodę.",
+     "o4": "Wyłączenie nie zależy od roku eksploatacji, lecz od tego, czy producent lub dostawca odpowiada za szkodę z gwarancji lub rękojmi. Nie ma też reguły, że takie szkody są objęte ochroną tylko w pierwszym roku używania maszyny – to właśnie wtedy zwykle trwa gwarancja, więc szkody są raczej wyłączone."
+    },
+    "sources": [
+     {"act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042, obowiązujące od 17 maja 2026 r.", "slug": null, "provision": "§ 6 ust. 2 pkt 1", "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.", "slug": null, "provision": "§ 7 ust. 1 pkt 2", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Wyłączenie potwierdzone w dwóch aktualnych OWU. W Warcie z wyjątkami (zakwestionowanie odpowiedzialności przez producenta/dostawcę, jego upadłość likwidacyjna lub zniknięcie z obrotu). Chubb formułuje wyłączenie jako odpowiedzialność „na podstawie obowiązujących przepisów” (obejmuje wprost rękojmię; gwarancja umowna wymieniona jest w OWU Warty)."
+  }
+ ]
+}

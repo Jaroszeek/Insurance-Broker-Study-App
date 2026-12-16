@@ -1,0 +1,75 @@
+{
+  "batch": 9004,
+  "results": [
+    {
+      "id": "q_000100",
+      "ok": false,
+      "severity": "major",
+      "problems": "Odpowiedź (utrata ubezpieczonego zysku wskutek późniejszego rozpoczęcia działalności) jest poprawna i potwierdzona: OWU Warty C8392 pobrane (HTTP 200, obowiązują od 17.05.2026) – § 16 ust. 1–2, § 17 ust. 1, § 18 ust. 2 pkt 1 i 15, § 18 ust. 3 pkt 3 lit. b, § 6 ust. 2 pkt 6 istnieją i mówią to, co podano; artykuł Chambers potwierdza ALOP = DSU i warunek szkody objętej sekcją robót. Problemy dotyczą dwóch nietrafionych odesłań do OWU: (1) nawias „(§ 17 ust. 1, definicja w § 2 ust. 2 pkt 64)” stoi przy objaśnieniu okresu odszkodowawczego, tymczasem pkt 64 definiuje „Utratę zysku brutto”; okres odszkodowawczy definiuje § 2 ust. 2 pkt 26 (trwa tak długo, jak szkoda w mieniu obniża obrót, nie dłużej niż maksymalny okres odszkodowawczy) – tego punktu nie ma ani w tekście, ani w źródłach. (2) Przy spadku wartości działki napisano, że OWU „wyłączają utratę wartości rynkowej (§ 18 ust. 2 pkt 11)”. § 18 ust. 2 pkt 11 wyłącza utratę zysku brutto POWSTAŁĄ WSKUTEK opóźnienia lub niewykonania zobowiązań, utraty kontraktów, rynku lub wartości rynkowej; samą utratę wartości rynkowej (oraz kary, grzywny i straty z opóźnienia zobowiązań) wyłącza § 6 ust. 4 pkt 2, którego nie przywołano. Drobne: strona Chambers podaje dwie daty (publikacja 30.01.2024, data strony 25.03.2025).",
+      "suggestedFix": "(1) Zmienić nawias na: „(§ 17 ust. 1; definicje: utrata zysku brutto – § 2 ust. 2 pkt 64, okres odszkodowawczy – § 2 ust. 2 pkt 26)”. (2) Przy spadku wartości działki: „OWU Warty wyłączają utratę wartości rynkowej (§ 6 ust. 4 pkt 2) oraz utratę zysku brutto z innej przyczyny niż szkoda w mieniu, w tym wskutek utraty wartości rynkowej (§ 18 ust. 2 pkt 11 i 15)”. Przy karach za opóźnienie można dodać § 6 ust. 4 pkt 2 obok § 18 ust. 2 pkt 11 i § 18 ust. 3 pkt 3 lit. b. Dopisać § 2 ust. 2 pkt 26 i § 6 ust. 4 pkt 2 w polu provision źródła."
+    },
+    {
+      "id": "q_000770",
+      "ok": true,
+      "severity": "minor",
+      "problems": "Odpowiedź (sposób przeliczania na złote minimalnej sumy gwarancyjnej w euro) potwierdzona tekstem rozp. MF z 21.04.2015 (Dz.U. 2015 poz. 607, obowiązuje, bez zmian): § 1 (zakres: zakres ubezpieczenia, termin, minimalna suma), § 4 ust. 1 (25 000 euro na jedno zdarzenie), § 4 ust. 2 (kurs średni NBP ogłoszony po raz pierwszy w roku zawarcia umowy). Ustawa o charakterystyce energetycznej budynków (t.j. 2024 poz. 101, brak późniejszych zmian): art. 15 ust. 1, art. 20 ust. 1 pkt 2 i ust. 2, art. 41 ust. 1 pkt 4 (grzywna) – zgodne. Art. 16 pkt 7 ustawy o działalności ubezpieczeniowej i reasekuracyjnej istnieje i mówi to, co podano („sposób ustalania i opłacania składki”); zmiany DU/2026/846 (art. 35) i DU/2026/176 (art. 81) go nie dotyczą. Uwaga drobna (opcjonalna): dla wariantu o taryfie bardziej bezpośrednim przepisem dla ubezpieczeń obowiązkowych jest art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK („Taryfy oraz wysokość składek ubezpieczeniowych za ubezpieczenia obowiązkowe ustala zakład ubezpieczeń”).",
+      "suggestedFix": "Opcjonalnie dopisać przy wariancie o taryfie: „Taryfy i wysokość składek w ubezpieczeniach obowiązkowych ustala zakład ubezpieczeń (art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK)” i dodać ten przepis do źródeł (slug ustawa_ubezpieczenia_obowiazkowe, https://eli.gov.pl/eli/DU/2003/1152)."
+    },
+    {
+      "id": "q_000428",
+      "ok": false,
+      "severity": "major",
+      "problems": "Odpowiedź (wadliwy projekt / błędy projektowe) jest najlepiej uzasadniona: PZU § 7 ust. 1 pkt 4 cytowany dosłownie („spowodowane błędami projektowymi”), MSIG przytacza wyłączenie szczególne sekcji 1 lit. c „loss or damage due to faulty design”, CMS potwierdza typowość wyłączeń wad projektu (obie strony otwierają się). Przytoczone jednostki OWU PZU i Warty istnieją. Problemy: (1) Status „confirmed” nie jest uzasadniony – brak klucza KNF, pewność autora „medium”, a własne źródła wyjaśnienia pokazują, że wariant z kradzieżą w dosłownym brzmieniu (zwykła kradzież) JEST wyłączony w obu cytowanych OWU (PZU § 7 ust. 1 pkt 14, Warta § 6 ust. 2 pkt 8), natomiast w aktualnych OWU Warty C8392 szkody wskutek błędów projektowych są objęte ochroną przez klauzulę podstawową 115 (§ 5 ust. 4 pkt 10; warunek z § 5 ust. 9: klauzula musi być wymieniona w dokumencie ubezpieczenia), a wyłączone dopiero po jej wyłączeniu (§ 6 ust. 2 pkt 3). Według samej Warty „wyłączona” jest więc zwykła kradzież, a nie błąd projektowy. Sprawdzone dodatkowo wzorce zagraniczne też nie są jednolite co do kradzieży: prospekt CAR Zurich Kotak wymienia wśród wyłączeń faulty design i „Inventory Losses”, a kradzież traktuje jako zdarzenie zgłaszane policji; polisa CAR Britam ogranicza kradzież do kradzieży z włamaniem (Theft Warranty). Zgodnie z zasadą projektu („czego nie da się potwierdzić – needs_review”) status powinien być needs_review. (2) Zdanie przy kradzieży „kradzież nie jest wyłączona jako taka – inaczej niż błędy projektowe” jest niespójne z cytowaną Wartą (tam błędy projektowe też nie są wyłączone „jako takie”). (3) Przy błędzie pracownika słowo „tylko” jest nieścisłe, a zbitka podmiotów łączy dwa różne OWU: w Warcie § 6 ust. 2 pkt 1 dotyczy wyłącznie Reprezentantów Ubezpieczonego, kierownik budowy występuje tylko w PZU (§ 7 ust. 1 pkt 3). Poza winą umyślną i rażącym niedbalstwem wyłączone są też koszty naprawy lub wymiany elementu źle wykonanego (PZU § 7 ust. 1 pkt 5; Warta § 6 ust. 2 pkt 4 i ust. 3 pkt 1) oraz szkody wyrządzone przez osoby bez wymaganych uprawnień (Warta § 6 ust. 2 pkt 18) – objęte są następstwa błędu w częściach wykonanych poprawnie, a nie koszt poprawienia samego wadliwego wykonania. Uczący się mógłby uznać, że każdy skutek błędu pracownika jest pokryty.",
+      "suggestedFix": "(1) Zmienić status na needs_review; utrzymanie „confirmed” wymagałoby dotarcia do tekstu wzorca standardowego CAR/EAR, z którego wynika zarówno wyłączenie wadliwego projektu, jak i objęcie kradzieży – autor powinien takie źródło wskazać, bo obecne źródła tego nie rozstrzygają. (2) Przy kradzieży napisać wprost: „Kradzież z włamaniem i rabunek mieszczą się w ochronie CAR/EAR. Polskie OWU wyłączają natomiast zwykłą kradzież (bez włamania i przemocy) oraz braki stwierdzone przy inwentaryzacji (§ 7 ust. 1 pkt 14 OWU PZU, § 6 ust. 2 pkt 8 i 9 OWU Warty). Ten wariant nie jest więc całkiem obojętny, ale to wadliwy projekt jest klasycznym, wprost nazwanym wyłączeniem wzorca CAR” – i usunąć „inaczej niż błędy projektowe”. W whyCorrect dopisać, że aktualne OWU Warty włączają ryzyko projektowe klauzulą podstawową 115, co jest odstępstwem od klasycznego standardu. (3) Przy błędzie pracownika zastąpić „Wyłączone są tylko szkody…” przez: „Wyłączone są szkody wyrządzone umyślnie lub wskutek rażącego niedbalstwa ubezpieczającego, ubezpieczonego lub kierownika budowy (§ 7 ust. 1 pkt 2 i 3 OWU PZU) albo reprezentantów ubezpieczonego (§ 6 ust. 2 pkt 1 OWU Warty), a także sam koszt poprawienia wadliwie wykonanego elementu (§ 7 ust. 1 pkt 5 OWU PZU, § 6 ust. 2 pkt 4 OWU Warty); szkody, które taki błąd wyrządzi w poprawnie wykonanych częściach robót, są objęte ochroną”."
+    },
+    {
+      "id": "q_000515",
+      "ok": true,
+      "severity": "none",
+      "problems": "none. § 3 rozp. MRiF z 19.07.2017 (Dz.U. 2017 poz. 1403, obowiązuje, bez zmian) brzmi dosłownie jak wybrana odpowiedź; § 2 ust. 1 i tytuł rozporządzenia (tylko pośrednik, nie kredytodawca) zgodne. Art. 55 ust. 1 i 3 ustawy o kredycie hipotecznym (t.j. 2025 poz. 720) zgodne; zmiana DU/2026/1206 (od 11.01.2027) dotyczy tylko art. 4 pkt 8 lit. b. Trzy błędne opcje omówione poprawnie, brak odwołań do liter, linki ELI działają.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000060",
+      "ok": false,
+      "severity": "major",
+      "problems": "Odpowiedź (przedmiot działalności) potwierdzona: § 3 ust. 1–4 rozp. MRiF z 7.11.2017 (Dz.U. 2017 poz. 2074, obowiązuje, bez zmian) – 400 000 euro dla czynności rewizji finansowej, cytat „zależna jest od przedmiotu działalności firmy audytorskiej” dosłowny, 10 000 / 2000 euro, ust. 3 i 4 zgodne. Problem: w uzasadnieniu wariantu o miejscu rejestracji art. 53 ust. 5 ustawy o biegłych rewidentach oddano nieściśle: (a) przepis dotyczy wyłącznie firmy audytorskiej z art. 58 (zatwierdzonej w innym państwie UE i wpisanej na listę), a nie „firmy działającej na podstawie polisy zawartej w innym państwie UE”; (b) ma dwie przesłanki – niższa suma gwarancyjna LUB umowa nieobejmująca badań ustawowych w Polsce – a wyjaśnienie podaje tylko pierwszą i wzmacnia to słowem „jedynie”; (c) ustawa nie mówi o „polskim ubezpieczeniu”, lecz o umowie ubezpieczenia OC z tytułu wykonywania badań ustawowych na terytorium RP.",
+      "suggestedFix": "Zastąpić drugie zdanie przy miejscu rejestracji: „Ustawa o biegłych rewidentach (art. 53 ust. 5) przewiduje tylko, że firma audytorska zatwierdzona w innym państwie UE (art. 58) musi zawrzeć umowę ubezpieczenia OC z tytułu badań ustawowych wykonywanych w Polsce, jeżeli jej dotychczasowa umowa zawarta w innym państwie UE ma sumę gwarancyjną niższą od wymaganej rozporządzeniem albo nie obejmuje badań ustawowych w Polsce – wymagana suma minimalna pozostaje ta sama.” W źródłach dopisać art. 58."
+    },
+    {
+      "id": "q_001272",
+      "ok": true,
+      "severity": "none",
+      "problems": "none. Zgodne z kluczem KNF. OWU Allianz (PDF pobrany, HTTP 200): § 5 ust. 1 (ochrona tylko przy szkodzie rzeczowej w miejscu ubezpieczenia), ust. 3 pkt 2 (szkody u dostawców i/lub odbiorców – „jeżeli zostało to uzgodnione w umowie”), ust. 4 – zgodne. OWU Generali (PDF pobrany, HTTP 200, od 20.01.2022): § 2 pkt 15, § 3 ust. 2 i 3, § 4 ust. 1 pkt 2 – zgodne. Trzy błędne opcje omówione poprawnie, brak odwołań do liter. Drobiazg bez wpływu na treść: na ostatniej stronie PDF Allianz widnieje sygnatura „PRRM-O04 01/19”, a w adresie i opisie źródła „PRUZ-O04 01/19”; aktualności wersji OWU nie potwierdzono (odnotowane w notes).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001385",
+      "ok": false,
+      "severity": "major",
+      "problems": "Odpowiedź (certyfikat ubezpieczenia ładunku) zgodna z kluczem KNF i z Kodeksem morskim (t.j. 2023 poz. 1309; zmiana DU/2026/1004 dodaje tylko art. 37a): art. 129 § 1, art. 131 § 1, art. 134 § 1, art. 135, art. 144 § 2 istnieją i mówią to, co podano; art. 136 § 1 (treść konosamentu) nie zawiera żadnych danych o ubezpieczeniu. PWN: oba znaczenia potwierdzone („zbywalny papier wartościowy”). Problem: uzasadnienie wariantu „morski list przewozowy” podaje, że to „tłumaczenie ang. bill of lading” i że określenie „opisuje, czym konosament jest”. To nieścisłe: bill of lading to po polsku konosament, a morski list przewozowy to sea waybill. M. Galewska („Konosament: umowa czy jedynie dowód jej zawarcia?”, Prawo Morskie t. XLIV, 2023, https://czasopisma.pan.pl/Content/130161 – PDF pobrany) pisze, że w praktyce konosament „bywa określany rodzajem morskiego listu przewozowego”, ale podobieństwa „nie uzasadniają stanowiska, że konosament jest rodzajem morskiego listu przewozowego”; morskim listem przewozowym jest dokument przewozowy, który nie ma charakteru towarowego papieru wartościowego, a Kodeks morski tej instytucji nie reguluje. Autor odnotował tę rozbieżność w notes, ale w wyjaśnieniu jej nie ma – uczący się wyniesie utożsamienie dwóch różnych dokumentów.",
+      "suggestedFix": "Przepisać uzasadnienie wariantu o morskim liście przewozowym, np.: „Konosament jest morskim dokumentem przewozowym – potwierdza przyjęcie ładunku do przewozu morskiego (art. 129–131 Kodeksu morskiego) – i w praktyce bywa potocznie nazywany morskim listem przewozowym; tak rozumie to pytanie. Uwaga: w ścisłej terminologii prawa morskiego morski list przewozowy (ang. sea waybill) to odrębny dokument przewozowy, który nie jest papierem wartościowym; Kodeks morski go nie reguluje.” Usunąć „(tłumaczenie ang. bill of lading)”, dodać artykuł Galewskiej do źródeł. Opcjonalnie w whyCorrect dodać, że zawarcie umowy ubezpieczenia morskiego potwierdza polisa wydawana przez ubezpieczyciela (art. 294 § 1 Kodeksu morskiego)."
+    },
+    {
+      "id": "q_001133",
+      "ok": true,
+      "severity": "none",
+      "problems": "none. Zgodne z kluczem KNF. UNIQA (strona otwiera się): „Fire, Lightning, EXplosion, Aircraft crash landing”, cztery ryzyka; CUK (strona otwiera się): „elementarna wersja ubezpieczenia, w skład którego wchodzą tylko cztery wybrane zdarzenia losowe”. Definicja upadku statku powietrznego w § 2 ust. 2 pkt 62 OWU Warty C8392 istnieje i jest zgodna (dodatkowo obejmuje awaryjny zrzut paliwa – pominięcie bez znaczenia przy słowie „zwykle”). Trzy błędne zestawy omówione poprawnie, brak odwołań do liter.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001813",
+      "ok": false,
+      "severity": "major",
+      "problems": "Odpowiedź (kara administracyjna) zgodna z kluczem KNF i z ustawą (t.j. 2025 poz. 1891): art. 53 ust. 1, art. 182 ust. 1 pkt 20 (dosłownie: „nie przestrzega przepisów dotyczących ubezpieczenia odpowiedzialności cywilnej, o których mowa w art. 53”), art. 185 (Agencja = PANA) – zgodne; zmiany DU/2026/640 (pkt 4), DU/2026/644 (pkt 15a, od 2030) i DU/2026/1206 nie dotyczą pkt 20 ani art. 183. Problem: whyCorrect przedstawia katalog kar z art. 183 ust. 1 jako pełne wyliczenie, a pomija dwie pozycje: zakaz przeprowadzania atestacji sprawozdawczości zrównoważonego rozwoju (pkt 3 lit. b) oraz zakaz świadczenia usług objętych standardami wykonywania zawodu (pkt 5). Niepełny katalog podany bez „m.in.” może wprowadzić w błąd przy pytaniu o rodzaje kar. Drobne: kara ograniczenia wolności jest orzekana nie tylko za przestępstwa, lecz także za wykroczenia; ustawa zna ją w art. 215a (bezprawne posługiwanie się tytułem biegłego rewidenta), ale nie za brak ubezpieczenia – wniosek wyjaśnienia pozostaje trafny.",
+      "suggestedFix": "Zastąpić zdanie o katalogu: „Kary administracyjne wymienia art. 183 ust. 1: kara upomnienia, kara pieniężna, zakaz przeprowadzania badań lub atestacji sprawozdawczości zrównoważonego rozwoju, zakaz wykonywania czynności rewizji finansowej, zakaz świadczenia usług objętych standardami wykonywania zawodu, zakaz pełnienia funkcji w organach firm audytorskich przez osoby odpowiedzialne za naruszenie oraz skreślenie z listy.” (albo dodać „m.in.”). Przy ograniczeniu wolności: „…kara orzekana przez sąd za przestępstwa lub wykroczenia”."
+    },
+    {
+      "id": "q_000821",
+      "ok": true,
+      "severity": "none",
+      "problems": "none. Zgodne z kluczem KNF. Art. 27 ust. 1 pkt 2, 5 i 6, ust. 3 i 5 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (t.j. 2026 poz. 783) istnieją i mówią to, co podano; zmiana DU/2025/1843 (w mocy od 24.06.2026) dodała pkt 7 i zmieniła ust. 7–8, nie ruszając pkt 2, 5 i 6. Uzasadnienie odwołuje się do treści odpowiedzi („żadna z tych trzech propozycji”), nie do liter. Trzy pozostałe opcje omówione poprawnie.",
+      "suggestedFix": ""
+    }
+  ]
+}

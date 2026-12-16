@@ -1,0 +1,177 @@
+{
+ "batch": 9013,
+ "questions": [
+  {
+   "id": "q_000531",
+   "finalOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "explanation": {
+    "summary": "W ubezpieczeniu mienia zapasy (środki obrotowe) wycenia się zwykle według ceny nabycia lub kosztu wytworzenia, czyli według tego, ile kosztuje ich zakup lub wyprodukowanie.",
+    "whyCorrect": "Środki obrotowe to rzeczowe aktywa obrotowe firmy: surowce, materiały, półprodukty, produkty gotowe i towary do odsprzedaży. Ogólne warunki ubezpieczenia (OWU) mienia ustalają dla nich sumę ubezpieczenia według ceny nabycia lub kosztu wytworzenia – np. OWU Mienia od Wszystkich Ryzyk Chubb (I/2026) w § 6 ust. 3 pkt 2, przy czym suma ma odpowiadać najwyższej dziennej wartości zapasów przewidywanej w okresie ubezpieczenia. Według tej samej zasady ustala się wysokość szkody: jako cenę nabycia lub koszty wytworzenia przez ubezpieczającego (§ 15 ust. 6 tych OWU), liczone według cen z dnia ustalenia odszkodowania (§ 15 ust. 9). Zbliżoną zasadę wyceny zapasów w bilansie przewiduje art. 28 ust. 1 pkt 6 ustawy o rachunkowości, według którego rzeczowe składniki aktywów obrotowych wycenia się według cen nabycia lub kosztów wytworzenia, nie wyższych od cen sprzedaży netto. Dzięki temu odszkodowanie pokrywa koszt ponownego zakupu lub wytworzenia zapasów, a nie ich cenę sprzedaży z marżą.",
+    "whyOthersWrong": {
+     "o2": "Wartość likwidacyjna to kwota możliwa do uzyskania z szybkiej wyprzedaży majątku; OWU nie przyjmują jej jako podstawy wyceny zapasów. Byłaby zwykle niższa od kosztu ponownego zakupu lub wytworzenia zapasów, więc odszkodowanie nie pozwoliłoby ich odtworzyć.",
+     "o3": "OWU nie przewidują wyceny zapasów według wartości rynkowej ustalonej przez biegłego: zarówno sumę ubezpieczenia, jak i wysokość szkody ustala się według ceny nabycia lub kosztu wytworzenia (§ 6 ust. 3 pkt 2 i § 15 ust. 6 OWU Chubb). Zasadę wyceny określają same warunki umowy, a nie opinia rzeczoznawcy.",
+     "o4": "Wartość odtworzeniowa (nowa) to w OWU Chubb jedna z możliwych podstaw ustalenia sumy ubezpieczenia dla budynków, budowli, maszyn, urządzeń, wyposażenia i nakładów adaptacyjnych (§ 6 ust. 3 pkt 1), a nie dla zapasów. Słowo „zawsze” czyni to stwierdzenie dodatkowo błędnym, bo dla środków obrotowych OWU przewidują odrębną zasadę."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 6 ust. 3 pkt 1 i 2; § 15 ust. 6 i 9",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 28 ust. 1 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Zgodnie z recenzją poprawiono oddanie § 15 ust. 6 OWU Chubb (usunięto dopisane słowo „poniesione”) i dodano § 15 ust. 9 („Wysokość szkody określa się na podstawie cen z dnia ustalenia odszkodowania”), także w sources. Ostatnie zdanie whyCorrect mówi teraz o koszcie ponownego zakupu lub wytworzenia, a nie o koszcie historycznie poniesionym. Ten sam błąd usunięto z summary („tak, jak ujmuje je księgowość”), z uzasadnienia przy wartości likwidacyjnej („kosztu, jaki firma poniosła”) i przy wartości rynkowej („udokumentowana cena… faktury”); regułę z ustawy o rachunkowości opisano jako zbliżoną zasadę bilansową, nie jako tożsamą. Przy wartości odtworzeniowej uzupełniono listę kategorii z § 6 ust. 3 pkt 1. PDF OWU pobrany ponownie 16.12.2026 (HTTP 200), § 6 ust. 3 i § 15 ust. 6 i 9 przeczytane; art. 28 ust. 1 pkt 6 przeczytany w bibliotece – zmiany DU/2026/640, 644 i 1206 go nie dotyczą.",
+   "notes": "Pytanie dotyczy praktyki (OWU), stąd nonLegal. Odpowiedź zgodna z kluczem KNF do bliźniaczego q_000994 (wg recenzji)."
+  },
+  {
+   "id": "q_000103",
+   "finalOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "explanation": {
+    "summary": "Zabezpieczenia pasywne (bierne) to elementy budynku, które bez uruchamiania ograniczają rozprzestrzenianie się ognia – np. ściana oddzielenia przeciwpożarowego o wymaganej odporności ogniowej.",
+    "whyCorrect": "Zabezpieczenia przeciwpożarowe dzieli się na aktywne (czynne), które muszą zadziałać lub zostać uruchomione w chwili pożaru, oraz pasywne (bierne), które działają stale dzięki samej konstrukcji. Ściana oddzielenia przeciwpożarowego o wymaganej odporności ogniowej (czyli zdolności do powstrzymania ognia przez określony czas) dzieli budynek na strefy pożarowe i nie musi niczego „włączać”, by zatrzymać ogień. W raporcie Fire Protection Research Foundation (NFPA) „Economic Impact of Fire” z 2022 r. (pkt 3.2) do ochrony pasywnej zaliczono właśnie elementy oddzielenia przeciwpożarowego (ściany, drzwi, stropy) i ochronę ogniową konstrukcji, a do ochrony aktywnej – systemy uruchamiane w razie pożaru, takie jak tryskacze, automatyczne czujki i gaśnice. Dla ubezpieczyciela to rozróżnienie jest ważne m.in. przy szacowaniu szkód maksymalnych, bo część definicji rynkowych (np. MFL – Maximum Foreseeable Loss, czyli maksymalna przewidywalna szkoda – w zestawieniu WTW) zakłada, że podstawowe systemy ochrony są niesprawne lub zadziałają z opóźnieniem, a pożar ograniczają tylko elementy konstrukcji budynku, np. ściany oddzielenia pożarowego.",
+    "whyOthersWrong": {
+     "o1": "Automatyczna instalacja tryskaczowa to klasyczne zabezpieczenie aktywne: tryskacze to dysze zamknięte elementem termoczułym (szklaną ampułką lub topikiem), które otwierają się dopiero pod wpływem temperatury pożaru. Instalacja ogranicza więc pożar tylko wtedy, gdy zadziała w chwili pożaru, a raport NFPA wymienia tryskacze wprost wśród systemów aktywnych.",
+     "o2": "System sygnalizacji pożaru z czujkami dymu musi wykryć pożar i uruchomić alarm, czyli reaguje na zdarzenie – to zabezpieczenie aktywne (raport NFPA zalicza automatyczne czujki do ochrony aktywnej).",
+     "o3": "Hydranty wewnętrzne to urządzenia gaśnicze, których trzeba użyć w czasie pożaru (otworzyć zawór, rozwinąć wąż), więc – podobnie jak wymienione w raporcie NFPA gaśnice – należą do środków aktywnych. Raport nie wymienia hydrantów z nazwy, ale nie są one elementem budynku, który ogranicza pożar samą konstrukcją."
+    },
+    "sources": [
+     {
+      "act": "R. Van Coile i in., Economic Impact of Fire: Cost and Impact of Fire Protection in Buildings, Fire Protection Research Foundation (NFPA), sierpień 2022",
+      "slug": null,
+      "provision": "pkt 3.2 „Literature Review” (podział na passive i active fire protection systems)",
+      "url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/Research-Foundation/Reports/RFEconomicIImpact.pdf?rev=3e28d413efed41dc951985323e176f47",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Zintegrowana Platforma Edukacyjna (zpe.gov.pl), e-materiał do kształcenia zawodowego „Elementy stałych urządzeń gaśniczych”",
+      "slug": null,
+      "provision": "część o tryskaczach (dysze zamknięte z elementem termoczułym; tryskacze topikowe i ampułkowe; różnica między tryskaczami a zraszaczami)",
+      "url": "https://zpe.gov.pl/a/elementy-stalych-urzadzen-gasniczych/DZlFZuLTV",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions: „Maximum Foreseeable Loss (MFL)”",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Zgodnie z recenzją usunięto błędny nawias utożsamiający tryskacze ze zraszaczami (zraszacze nie mają elementu termoczułego i są stale otwarte) i zastąpiono go opisem tryskacza jako dyszy zamkniętej elementem termoczułym (ampułką lub topikiem) – na podstawie e-materiału zpe.gov.pl, dodanego do sources. Usunięto tautologię „działa dopiero wtedy, gdy zadziała”. Przy hydrantach dopisano wprost, że raport NFPA ich nie wymienia, a kwalifikacja wynika z konieczności użycia w czasie pożaru. Ostatnie zdanie whyCorrect (o szacowaniu szkód maksymalnych) oparto na sprawdzonej definicji MFL z Appendix 1 artykułu WTW i dodano to źródło. Raport NFPA pobrany ponownie 16.12.2026 (HTTP 200), pkt 3.2 przeczytany.",
+   "notes": "Podział na zabezpieczenia aktywne i pasywne to pojęcie inżynierii pożarowej i oceny ryzyka, nie przepisu prawa. Nie znaleziono polskiego urzędowego źródła z tym podziałem."
+  },
+  {
+   "id": "q_000767",
+   "finalOptionId": "o2",
+   "confidence": "low",
+   "nonLegal": true,
+   "explanation": {
+    "summary": "W przyjętym tu ujęciu EML (Estimated Maximum Loss, szacowana maksymalna szkoda) to największa szkoda przy normalnych okolicznościach i działających zabezpieczeniach, czyli scenariusz najbardziej prawdopodobny, a nie najgorszy możliwy – z zastrzeżeniem, że pytanie nie ma klucza KNF, a definicje rynkowe są sprzeczne.",
+    "whyCorrect": "EML to miara używana przy ocenie ryzyka pożarowego, czyli przy szacowaniu, jak dużą stratę może spowodować jeden pożar w danym obiekcie; jej znaczenia nie określa żaden przepis, a do tego pytania nie ma oficjalnego klucza KNF. Austriacka encyklopedia ubezpieczeniowa VersicherungsWiki określa EML jako prawdopodobną maksymalną szkodę przy normalnych okolicznościach i działających środkach ograniczających szkodę – np. gdy tryskacze w czasie pożaru spełniają swoje zadanie – z pominięciem nadzwyczajnych okoliczności („szkoda normalna”). Podobnie inżynier Allianz Global Corporate & Specialty (AGCS) w referacie z konferencji IChemE Hazards 29 (2019) opisuje EML jako największą szkodę w normalnych warunkach, z uwzględnieniem czynników ograniczających, takich jak urządzenia zabezpieczające, fizyczne systemy ochrony i czynnik ludzki, a scenariusz najgorszy przypisuje odrębnej mierze MFL (Maximum Foreseeable Loss), zawsze nie niższej od EML. Żadne z tych źródeł nie dzieli zabezpieczeń wprost na aktywne (urządzenia, które muszą zadziałać w chwili pożaru) i pasywne (elementy budynku, które same ograniczają pożar, np. ściany i drzwi oddzielenia pożarowego), więc przypisanie EML działania obu rodzajów jest wnioskiem; spośród podanych odpowiedzi takie ujęcie oddaje jednak tylko opis najbardziej prawdopodobnego scenariusza, w którym zadziałają zabezpieczenia aktywne i wszystkie pasywne. Definicje rynkowe są jednak sprzeczne: definicja londyńska, zaproponowana na początku lat 70. przez Reinsurance Offices' Association (ROA), na której według artykułu WTW rynek na ogół się opiera, też ujmuje EML jako stratę w granicach prawdopodobieństwa, z pominięciem katastrof i rzadkich zbiegów okoliczności, ale każe przy tym założyć awarię tryskaczy i innych automatycznych urządzeń gaśniczych przy zachowaniu szczelnych ścian oddzielenia pożarowego. Ponadto zarówno artykuł WTW, jak i referat AGCS scenariusz, w którym prawidłowo działają wszystkie zabezpieczenia, przypisują osobnej, najłagodniejszej mierze – NLE (Normal Loss Expectancy, szkoda normalnie oczekiwana) – dlatego wskazaną odpowiedź należy traktować jako roboczą, do czasu potwierdzenia.",
+    "whyOthersWrong": {
+     "o1": "Określenie „maksymalnie najmniej korzystny scenariusz” nie pasuje do EML: VersicherungsWiki i definicja ROA wyłączają z EML nadzwyczajne lub katastrofalne zbiegi okoliczności, AGCS przypisuje najbardziej niekorzystny zbieg okoliczności mierze MFL, a artykuł WTW stratę przy najbardziej niekorzystnym zbiegu okoliczności, gdy pożar zatrzymują dopiero przeszkody nie do przejścia, nazywa Possible Maximum Loss (możliwą maksymalną szkodą). W części dotyczącej zabezpieczeń ta treść jest jednak bliska definicji londyńskiej (ROA), według której przy liczeniu EML zakłada się awarię tryskaczy, a szczelne ściany oddzielenia pożarowego wytrzymują, dlatego to pytanie pozostaje sporne.",
+     "o3": "Wśród miar szkody zestawionych w artykule WTW żadna nie zakłada, że zabezpieczenia aktywne, takie jak tryskacze, zadziałają, a zawiodą pasywne; najłagodniejsza z nich (NLE) zakłada działanie wszystkich zabezpieczeń. Także VersicherungsWiki i referat AGCS nie opisują EML jako scenariusza z zawodzącymi zabezpieczeniami pasywnymi.",
+     "o4": "Scenariusz, w którym nie działa żadne zabezpieczenie, ani aktywne, ani pasywne, to najgorszy możliwy przypadek, a cytowane definicje EML wyłączają skrajne zbiegi okoliczności (VersicherungsWiki – nadzwyczajne okoliczności, ROA – katastrofy i rzadkie zbiegi okoliczności), zaś AGCS ujmuje EML jako szkodę w normalnych warunkach. Nawet według ostrzejszej definicji londyńskiej (ROA) przy liczeniu EML szczelne ściany oddzielenia pożarowego co do zasady wytrzymują pożar, więc EML nie zakłada awarii wszystkich zabezpieczeń."
+    },
+    "sources": [
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „EML – Estimated Maximum Loss” (definicja, przykład z tryskaczami, pominięcie nadzwyczajnych okoliczności – „Normalschaden”)",
+      "url": "https://www.versicherungswiki.at/eml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Grammatika (Allianz Global Corporate & Specialty SE), How does the Insurance Industry use the Principles of Management of Process Safety?, IChemE Hazards 29, Symposium Series No 166, 2019",
+      "slug": null,
+      "provision": "s. 1 – definicje MFL, EML i NLE („The EML is defined as the largest loss to occur under normal conditions where limiting factors… are taken into account”)",
+      "url": "https://www.icheme.org/media/19459/hazards-29-poster-11.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions: „Normal Loss Expectancy (NLE)”, „Maximum Foreseeable Loss (MFL)”, „Estimated Maximum Loss (EML)”, „Probable Maximum Loss (PML)”, „Maximum Credible Loss (MCL)”, „Maximum Amount Subject (MAS)”, „Possible Maximum Loss (PML)”, „Catastrophic Loss (CL)”",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Zmieniono odpowiedź roboczą z treści „maksymalnie najmniej korzystny scenariusz, żadne zabezpieczenia aktywne nie działają, działają jedynie pasywne” na „najbardziej prawdopodobny scenariusz, w którym zadziałają zabezpieczenia aktywne i wszystkie pasywne” (powrót do rozstrzygnięcia z batch_9003.fix2, które przeszło kontrolę check3). Podstawa (nonLegal, brak przepisu i klucza KNF): VersicherungsWiki (EML = szkoda przy normalnych okolicznościach i działających środkach ograniczających szkodę) oraz nowo dodany referat AGCS z IChemE Hazards 29 (EML = największa szkoda w normalnych warunkach z uwzględnieniem czynników ograniczających; najgorszy scenariusz to odrębna miara MFL ≥ EML). Usunięto niepoparte źródłami zdanie szkicu, że EML w praktyce zakłada awarię zabezpieczeń aktywnych przy działających pasywnych, oraz sztywne etykiety NLE/MPL przy pozostałych odpowiedziach (kolidowały z q_000826 i q_000583); usunięto źródła IFoA/CAS i LEA Risk, których w tej poprawce nie odczytano. Sprzeczności opisano wprost: definicja ROA wg WTW (awaria tryskaczy, wytrzymują szczelne ściany) przemawia za drugą treścią, a WTW i AGCS przypisują scenariusz „wszystko działa” mierze NLE – stąd confidence low. Dodano przecinek „(ROA), na której”. Wszystkie trzy źródła pobrane i przeczytane 16.12.2026 (VersicherungsWiki, PDF AGCS z icheme.org – HTTP 200, WTW z Internet Archive – HTTP 200, cały Appendix 1 i autorzy/data).",
+   "notes": "NEEDS_REVIEW: brak klucza KNF, definicje rynkowe EML są sprzeczne; o2 to odpowiedź robocza, status nie może być confirmed. Przesłanki dodatkowe spoza sources: (1) klucz KNF do q_001414 – możliwa maksymalna szkoda (PML) to szkoda „na skutek splotu najbardziej niekorzystnych okoliczności”, więc język „maksymalnie najmniej korzystnego scenariusza” należy do Possible Maximum Loss, nie do EML; (2) q_000826 (PML – Possible Maximum Loss) pochodzi z tego samego egzaminu 22.04.2025 (zestaw I nr 85; q_000767 to zestaw I nr 31) i ma te same dwie odpowiedzi „maksymalnie najmniej korzystny scenariusz” (odpowiedzi „najbardziej prawdopodobny scenariusz” różnią się między pytaniami) – treść „żadne aktywne nie działają, działają jedynie pasywne” nie może być prawidłowa w obu pytaniach, więc rozstrzygnięcia muszą być spójne (q_000826 → treść „działają jedynie pasywne”); (3) wg recenzji (check1) nieoficjalny blog dr. P. Sikory o tym egzaminie podaje, że w pytaniu nr 31 w EML działają wszystkie zabezpieczenia, a komentarz zdającego wskazuje, że w pytaniu nr 85 odpowiedź „nic nie działa” dała 0 pkt – tego bloga nie udało się odnaleźć w tej poprawce, więc nie jest cytowany. Uwaga: dosłownie treść „aktywne i wszystkie pasywne zadziałają” odpowiada definicji NLE w WTW i AGCS, a NLE nie występuje wśród odpowiedzi. Rozstrzygać spójnie z q_000826, q_000242, q_000243, q_000297, q_000583."
+  },
+  {
+   "id": "q_001490",
+   "finalOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "explanation": {
+    "summary": "Kto wykonuje czynności brokerskie bez upoważnienia, popełnia przestępstwo i ponosi odpowiedzialność karną na podstawie art. 89 ust. 1 pkt 4 ustawy o dystrybucji ubezpieczeń.",
+    "whyCorrect": "Rozdział 7 ustawy o dystrybucji ubezpieczeń nosi tytuł „Przepisy karne”. Zgodnie z art. 89 ust. 1 pkt 4 kto wykonuje czynności brokerskie w zakresie ubezpieczeń lub reasekuracji, nie będąc do tego upoważnionym, podlega grzywnie, karze ograniczenia wolności albo karze pozbawienia wolności do lat 2. Są to kary kryminalne orzekane przez sąd w postępowaniu karnym, więc chodzi o odpowiedzialność karną. Ten sam przepis przewiduje identyczne kary m.in. za wykonywanie działalności brokerskiej bez wymaganego zezwolenia (art. 89 ust. 1 pkt 3) oraz za wykonywanie czynności agencyjnych bez upoważnienia (art. 89 ust. 1 pkt 2).",
+    "whyOthersWrong": {
+     "o1": "Ustawa przewiduje wobec dystrybutorów także sankcje administracyjne nakładane decyzją KNF, np. kary pieniężne czy cofnięcie zezwolenia (art. 84), ale za samo wykonywanie czynności brokerskich bez upoważnienia art. 89 ust. 1 pkt 4 przewiduje kary kryminalne. Słowo „wyłącznie” czyni tę odpowiedź błędną.",
+     "o3": "Odpowiedzialność dyscyplinarna dotyczy osób podlegających szczególnym przepisom, np. członków samorządów zawodowych, i jest egzekwowana przez organy dyscyplinarne; ustawa o dystrybucji ubezpieczeń nie wiąże jej z nieuprawnionym wykonywaniem czynności brokerskich. Sankcją za ten czyn jest kara z art. 89.",
+     "o4": "Odpowiedzialność moralna nie jest kategorią prawną i nie wiąże się z żadną sankcją ustawową; pytanie dotyczy konsekwencji przewidzianych w ustawie, a ta przewiduje odpowiedzialność karną."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 89 ust. 1 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 84 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Zgodnie z recenzją w uzasadnieniu odpowiedzi „dyscyplinarną” usunięto nieścisłe „lub pracowników” – zwykli pracownicy ponoszą wg Kodeksu pracy odpowiedzialność porządkową (dział IV rozdział VI, art. 108; kary stosuje pracodawca), a nie dyscyplinarną; zdanie mówi teraz o osobach podlegających szczególnym przepisom, np. członkach samorządów zawodowych. Pozostała treść bez zmian; art. 89 ust. 1 pkt 2–4 i art. 84 ust. 1 pkt 4–6 ponownie przeczytane w bibliotece (t.j. DU/2026/12), ustawa nie zawiera słowa „dyscyplinarna”.",
+   "notes": "Jedyna późniejsza zmiana ustawy w bibliotece (Dz.U. 2026 poz. 644, wejście w życie 2030-01-10) nie dotyczy art. 89 tej ustawy – trafienie „w art. 89 dodaje się ust. 4” w tekście nowelizacji (wiersz 2215) należy do art. 16 nowelizacji, który zmienia ustawę o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (sprawdzone 16.12.2026)."
+  },
+  {
+   "id": "q_001645",
+   "finalOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "explanation": {
+    "summary": "W ubezpieczeniu przerwy w działalności można zastosować okres wyczekiwania (franszyzę czasową) – jeżeli wskazano go w polisie, ubezpieczyciel nie płaci za początkowy okres przerwy po szkodzie w mieniu.",
+    "whyCorrect": "Okres wyczekiwania to określony w polisie czas liczony od dnia szkody w mieniu (w OWU Chubb – w dniach roboczych), za który ubezpieczyciel nie odpowiada; dopiero po jego upływie zaczyna się ochrona utraty zysku. OWU Ubezpieczenia Utraty Zysku Chubb (I/2026) definiują go w § 2 ust. 1 pkt 13 i stosują warunkowo: przerwa nie dłuższa niż okres wyczekiwania wskazany w polisie jest wyłączona (§ 8 ust. 2 pkt 5), a jeśli okres wyczekiwania wskazano w polisie, odszkodowanie pomniejsza się o średnią dzienną utratę zysku pomnożoną przez liczbę tych dni (§ 19 ust. 4). Ponieważ zależy to od ustaleń w polisie, okres wyczekiwania „może mieć zastosowanie” – nie jest ani obowiązkowy, ani wykluczony. Pełni rolę udziału własnego wyrażonego w czasie i eliminuje z ochrony krótkie, drobne przestoje.",
+    "whyOthersWrong": {
+     "o2": "Okres wyczekiwania nie wydłuża maksymalnego okresu odszkodowawczego. W OWU Chubb zarówno maksymalny okres odszkodowawczy, jak i okres wyczekiwania biegną od dnia powstania szkody w mieniu (§ 2 ust. 1 pkt 12 i 13), więc dni wyczekiwania mieszczą się w okresie odszkodowawczym i zmniejszają odszkodowanie, a nie dodają czasu ochrony.",
+     "o3": "Twierdzenie, że okresu wyczekiwania się nie stosuje, jest sprzeczne z treścią OWU – warunki ubezpieczenia utraty zysku przewidują go wprost (np. § 8 ust. 2 pkt 5 i § 19 ust. 4 OWU Chubb), a strony ustalają jego długość w polisie.",
+     "o4": "Okres wyczekiwania nie jest zarezerwowany dla jednej branży; OWU utraty zysku przewidują go dla każdego ubezpieczającego, niezależnie od rodzaju prowadzonej działalności, a jego długość ustala się w polisie."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 12 i 13; § 8 ust. 2 pkt 5; § 19 ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Zgodnie z recenzją usunięto uogólnienie „liczba dni (zwykle roboczych)”: pierwsze zdanie whyCorrect mówi teraz o czasie określonym w polisie, a dni robocze przypisano wyłącznie OWU Chubb (§ 2 ust. 1 pkt 13). Analogicznie w summary „pierwsze dni przestoju” zastąpiono „początkowym okresem przerwy”, bo inne OWU mogą liczyć ten okres inaczej. PDF OWU pobrany ponownie 16.12.2026 (HTTP 200); § 2 ust. 1 pkt 12 i 13, § 8 ust. 2 pkt 5 i cały § 19 przeczytane (zdanie o okresie wyczekiwania jest drugim zdaniem § 19 ust. 4).",
+   "notes": "Okres wyczekiwania w BI to ta sama instytucja, którą inne OWU nazywają franszyzą czasową (spójnie z q_000459). Wewnętrzne odesłania w § 19 OWU Chubb są przesunięte względem drukowanej numeracji (np. „ust. 1. – 4.” w samym ust. 4); „§ 19 ust. 4” podano według drukowanego oznaczenia ustępu."
+  }
+ ]
+}

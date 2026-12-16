@@ -75,6 +75,18 @@ def lint(expl):
         out.append(f"możliwe odwołanie do litery/pozycji: '{m.group(0)}'")
     return out + cite_lint(expl.get("sources") or [])
 
+def run_checks():
+    """Structured check results the workflow acted on (data/explanations/runs/*.json, saved workflow returns).
+    They decide ok/severity; the check files only add the problem text. Later runs override earlier ones."""
+    out = {}
+    for f in sorted(glob.glob("data/explanations/runs/*.json"), key=os.path.getmtime):
+        for r in json.load(open(f, encoding="utf-8")) or []:
+            if r and r.get("checks"):
+                out[r["b"]] = r["checks"]
+    return out
+
+RUN_CHECKS = run_checks()
+
 def assemble(b):
     inp = json.load(open(f"data/explanations/input/batch_{b:04d}.json", encoding="utf-8"))
     W = by_id(load(b, "writer"))
@@ -127,6 +139,13 @@ def assemble(b):
             incomplete.append("brak drugiej kontroli zmiany prawa")
         if incomplete:
             INCOMPLETE.append(f"batch {b} {qid}: " + ", ".join(incomplete))
+        rc = RUN_CHECKS.get(b, {}).get(qid)
+        if rc and last is not None:
+            if rc["round"] != last_round:
+                INCOMPLETE.append(f"batch {b} {qid}: runda kontroli w wyniku workflow ({rc['round']}) ≠ w plikach ({last_round})")
+            elif bool(rc["ok"]) != bool(last.get("ok")):
+                MISMATCH.append(f"batch {b} {qid}: plik check{last_round} ok={last.get('ok')}, wynik workflow ok={rc['ok']} – przyjęto wynik workflow")
+            last = dict(last, ok=rc["ok"], severity=rc["severity"], answerUncertain=rc.get("answerUncertain", last.get("answerUncertain")))
         checked_ok = bool(last and last.get("ok"))
         # status; `short` = learner-facing note shown in the app, `notes` = details for docs/REVIEW.md
         short = None
@@ -164,12 +183,20 @@ def assemble(b):
         else:
             if s2 is None:
                 status = "needs_review"; short = "Brak drugiego niezależnego rozwiązania, a KNF nie opublikowała klucza."; notes.append("Brak drugiego niezależnego rozwiązania (KNF nie opublikowała klucza).")
-            elif disputed or answer_changed_by_fix:
+            elif disputed:
                 status = "needs_review"; short = "Niezależne rozwiązania dały różne odpowiedzi, a KNF nie opublikowała klucza."; notes.append("Dwa niezależne rozwiązania różnią się (KNF nie opublikowała klucza).")
+            elif answer_changed_by_fix:
+                status = "needs_review"; short = "Odpowiedź zmieniono po kontroli, a KNF nie opublikowała klucza – źródła nie rozstrzygają jej jednoznacznie."
+                notes.append("Sprawdzający zakwestionował zgodną odpowiedź obu rozwiązujących; poprawka zmieniła odpowiedź (KNF nie opublikowała klucza).")
             elif "low" in (w.get("confidence"), S2.get(qid, {}).get("confidence")):
                 status = "needs_review"; short = "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza."; notes.append("Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie.")
             else:
                 status = "confirmed"
+        if status == "confirmed" and not key and last and last.get("answerUncertain"):
+            status = "needs_review"
+            short = ("Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza."
+                     + " Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.")
+            notes.append("Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – " + (last.get("problems") or ""))
         if status == "obsolete":
             short = (law_change or {}).get("description")
             final = key  # no option correct today; archival sessions use the KNF key
@@ -190,6 +217,7 @@ def assemble(b):
 
 LINTS = []
 INCOMPLETE = []
+MISMATCH = []
 
 def checked_ok_pre(last):
     return bool(last and last.get("ok"))
@@ -208,6 +236,9 @@ if __name__ == "__main__":
     print("statusy:", stat)
     print("lint (do przejrzenia):", len(LINTS))
     for l in LINTS:
+        print("  ", l)
+    print("rozbieżności plik/wynik workflow:", len(MISMATCH))
+    for l in MISMATCH:
         print("  ", l)
     print("niekompletne (do ponownego uruchomienia):", len(INCOMPLETE))
     for l in INCOMPLETE:

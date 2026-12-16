@@ -1,0 +1,75 @@
+{
+  "batch": 9013,
+  "results": [
+    {
+      "id": "q_000531",
+      "ok": false,
+      "severity": "major",
+      "problems": "Odpowiedź (cena nabycia lub koszt wytworzenia) jest poprawna i zgodna z kluczem KNF do bliźniaczego q_000994. Sprawdzono w pobranym PDF OWU Chubb Mienia od Wszystkich Ryzyk (I/2026, HTTP 200, umowy od 13.02.2026): § 6 ust. 3 pkt 1 i 2 oraz § 15 ust. 6 istnieją i mówią to, co podano; art. 28 ust. 1 pkt 6 ustawy o rachunkowości (t.j. DU/2026/522) – brzmienie zgodne, zmiany DU/2026/640, 644 i 1206 go nie dotyczą; oba adresy działają. Błąd: § 15 ust. 6 oddano nieściśle. OWU: „cenę nabycia lub koszty wytworzenia przez Ubezpieczającego”; wyjaśnienie dopisuje słowo „poniesione”, a ostatnie zdanie whyCorrect twierdzi, że odszkodowanie „zwraca koszt, który firma faktycznie poniosła na zapasy”. Jest to sprzeczne z § 15 ust. 9 tych samych OWU: „Wysokość szkody określa się na podstawie cen z dnia ustalenia odszkodowania” – liczy się więc koszt nabycia lub wytworzenia według cen bieżących, a nie koszt historycznie poniesiony. Forma bez zastrzeżeń (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter).",
+      "suggestedFix": "W whyCorrect: „Według tej samej zasady ustala się wysokość szkody: jako cenę nabycia lub koszty wytworzenia przez ubezpieczającego (§ 15 ust. 6), liczone według cen z dnia ustalenia odszkodowania (§ 15 ust. 9)”. Ostatnie zdanie: „Dzięki temu odszkodowanie pokrywa koszt ponownego zakupu lub wytworzenia zapasów, a nie ich cenę sprzedaży z marżą”. Dopisać § 15 ust. 9 do sources."
+    },
+    {
+      "id": "q_000459",
+      "ok": true,
+      "severity": "minor",
+      "problems": "Brak błędów merytorycznych; odpowiedź spójna z pytaniami bliźniaczymi (q_000381, q_000155, q_000522). Sprawdzono w pobranych PDF (HTTP 200, wydania I/2026, umowy od 13.02.2026): Chubb Utrata Zysku § 2 ust. 1 pkt 13, § 8 ust. 2 pkt 5, § 19 ust. 4; Chubb Budowa/Montaż § 11 ust. 2 pkt 2, klauzule 003 i 004 („Okres konserwacji oraz franszyzę redukcyjną określa się w polisie”), klauzula 100 (próby gorące „w okresie nieprzekraczającym 4 tygodni od daty ich rozpoczęcia”). Strona Munich Re (HTTP 200): „ALoP/DSU: Advanced loss of profit/delay in start-up” – rozwinięcie skrótu zgodne ze źródłem. Uwagi drobne: (1) Munich Re wymienia ALoP/DSU pod nagłówkiem „Time element cover/Business interruption (BI)”, a nie „obok BI”; (2) klucz KNF do q_001959 odróżnia w DSU/ALOP „kumulatywny okres wyczekiwania” od „franszyzy czasowej”, a wyjaśnienie utożsamia oba pojęcia bez zastrzeżenia – nie podważa to odpowiedzi; (3) dla ALOP brak wzorca OWU, uzasadnienie opiera się na charakterze pokrycia (odnotowane w notes).",
+      "suggestedFix": "Opcjonalnie: „wymienia je w grupie pokryć BI” zamiast „obok BI”; dopisać pół zdania, że w ALOP/DSU udział własny bywa określany jako (kumulatywny) okres wyczekiwania."
+    },
+    {
+      "id": "q_000103",
+      "ok": false,
+      "severity": "major",
+      "problems": "Odpowiedź (ściana oddzielenia przeciwpożarowego) jest poprawna i spójna z q_000546 i q_000223. Raport FPRF/NFPA (PDF pobrany, HTTP 200; Van Coile i in., sierpień 2022, pkt 3.2) oddano wiernie: pasywne – „means of egress, fire separation elements (walls, doors and slabs) and structural fire protection”; aktywne – „fire sprinklers, ventilation systems, automatic detectors, fire extinguishers and emergency lighting systems”. Błąd w uzasadnieniu odpowiedzi o instalacji tryskaczowej: nawias „(zraszacze uruchamiane wzrostem temperatury)” utożsamia tryskacze ze zraszaczami. W polskiej terminologii to dwa różne urządzenia: tryskacz to dysza zamknięta elementem termoczułym, a zraszacz to dysza stale otwarta, bez elementu termoczułego (zpe.gov.pl, e-materiał „Elementy stałych urządzeń gaśniczych”, pobrany: „Zraszacze różnią się od tryskaczy tym, iż nie posiadają elementu termoczułego i są stale otwarte”; także OWU Chubb Budowy/Montażu rozróżnia „instalację tryskaczową/zraszaczową”). Drobne: zdanie „działa dopiero wtedy, gdy zadziała w chwili pożaru” jest tautologią; raport NFPA nie wymienia hydrantów – zaliczenie ich do zabezpieczeń aktywnych to wniosek przez analogię do gaśnic (zaznaczone tylko w notes, merytorycznie trafne). Forma bez zastrzeżeń.",
+      "suggestedFix": "Zastąpić nawias: „(głowice zamknięte elementem termoczułym – ampułką lub topikiem – które otwierają się pod wpływem temperatury pożaru)” i poprawić dalszy ciąg: „to klasyczne zabezpieczenie aktywne – ogranicza pożar tylko wtedy, gdy zadziała w chwili pożaru”. Opcjonalnie przy hydrantach dopisać, że raport ich nie wymienia, a kwalifikacja wynika z konieczności użycia w czasie pożaru."
+    },
+    {
+      "id": "q_000767",
+      "ok": false,
+      "severity": "critical",
+      "problems": "Wybrana odpowiedź (o1: zawodzą aktywne, działają tylko pasywne) najpewniej nie jest odpowiedzią oczekiwaną i nie jest najlepiej uzasadniona, a kluczowe zdanie wyjaśnienia nie ma oparcia w cytowanych źródłach. (1) Zdanie „W praktyce oznacza to założenie awarii zabezpieczeń aktywnych … przy zachowaniu skuteczności barier pasywnych” oraz „zwykle” w summary nie wynikają z żadnego z dwóch źródeł (oba PDF pobrane, HTTP 200). IFoA/CAS: o EML tylko „ignore any particularly unlikely events or remote coincidences”, a lista jest ułożona w „rough reverse size order” MPL–MFL–PML–EML–NLE, czyli EML poniżej PML. LEA Risk: działanie zabezpieczeń pasywnych przypisuje do PML; EML to scenariusz, w którym „fire protection measures fail, are impaired, or prove insufficient”; MFL (zawodzą wszystkie zabezpieczenia) bywa utożsamiany z EML. (2) Za odpowiedzią o2 (najbardziej prawdopodobny scenariusz, działają aktywne i wszystkie pasywne) przemawiają, sprawdzone w tej kontroli: VersicherungsWiki (EML = szkoda przy normalnych okolicznościach i działających środkach ograniczania szkody, przykład: tryskacze spełniają zadanie); AGCS w IChemE Hazards 29, poster 11 (EML = „largest loss to occur under normal conditions where limiting factors, such as safety devices, physical protection systems and human factors, are taken into account”, MFL ≥ EML); klucz KNF do q_001414 (PML – możliwa maksymalna szkoda = „splot najbardziej niekorzystnych okoliczności”, więc „maksymalnie najmniej korzystny scenariusz” to język Possible Maximum Loss, nie EML); bliźniacze q_000826 z tego samego egzaminu, w którym identyczna treść „żadne zabezpieczenia aktywne nie działają, działają jedynie pasywne” jest odpowiedzią w pytaniu o „PML (Possible Maximum Loss)”; brzmienie q_000242 (EML: aktywne i pasywne działają zgodnie z projektem, z pominięciem skrajnie nieprawdopodobnych zbiegów okoliczności), q_000243 (MPL ≥ PML ≥ EML) i q_000583 (MPL: nieskuteczność wszystkich aktywnych zabezpieczeń); słownik CUK (possible maximum loss: alarmy nie obniżają, obniżają tylko konstrukcje ognioodporne); nieoficjalnie blog dr. P. Sikory o tym egzaminie (pytanie nr 31: w EML działają wszystkie zabezpieczenia; komentarz zdającego: w pytaniu nr 85 odpowiedź „nic nie działa” dała 0 pkt). (3) Za o1 przemawia tylko definicja londyńska ROA (WTW, kopia w Internet Archive: tryskacze zawodzą, szczelne ściany ogniowe wytrzymują, ale drzwi przeciwpożarowe zamykane elektromagnetycznie też zawodzą) – wyjaśnienie jej nie cytuje. (4) W poprzednim obiegu tego pytania (batch 9003: fix1, fix2, check2, check3) odpowiedzią roboczą było już o2 ze statusem needs_review; obecny szkic wraca do odrzuconej odpowiedzi bez nowych argumentów. (5) Uzasadnienia odpowiedzi „wszystko działa” i „nic nie działa” przypisują im sztywne etykiety NLE i MPL, co koliduje z q_000826 i q_000583. Status needs_review jest słuszny (brak klucza KNF). Forma bez zastrzeżeń.",
+      "suggestedFix": "Zmienić odpowiedź roboczą na o2 (treść: najbardziej prawdopodobny scenariusz, w którym zadziałają zabezpieczenia aktywne i wszystkie pasywne), status needs_review, pewność niska. Najprościej przywrócić wyjaśnienie z batch_9003.fix2 (VersicherungsWiki jako podstawa, WTW/ROA jako zastrzeżenie o sprzecznej definicji londyńskiej), ewentualnie uzupełnić o AGCS/IChemE (https://www.icheme.org/media/19459/hazards-29-poster-11.pdf). Nie przypisywać pozostałym odpowiedziom sztywnych etykiet PML/MPL/NLE; napisać wprost, że nie ma klucza KNF i że definicje rynkowe są sprzeczne. Rozstrzygać spójnie z q_000826, q_000242, q_000243, q_000297, q_000220, q_000473, q_000731, q_000562 i q_000583."
+    },
+    {
+      "id": "q_001490",
+      "ok": false,
+      "severity": "major",
+      "problems": "Odpowiedź (karna) zgodna z kluczem KNF i z ustawą o dystrybucji ubezpieczeń (t.j. DU/2026/12): rozdział 7 „Przepisy karne”, art. 89 ust. 1 pkt 2–4 (grzywna, kara ograniczenia wolności albo pozbawienia wolności do lat 2) oraz art. 84 ust. 1 pkt 4–6 (kary pieniężne, cofnięcie zezwolenia) brzmią tak, jak podano; zmiana DU/2026/644 (od 10.01.2030) dotyczy tylko art. 3 i art. 87. Ustawa nie zawiera słowa „dyscyplinarna”. Nieścisłość prawna w uzasadnieniu odpowiedzi „dyscyplinarną”: „Odpowiedzialność dyscyplinarna dotyczy członków samorządów zawodowych lub pracowników i jest egzekwowana przez organy dyscyplinarne”. Zwykli pracownicy ponoszą według Kodeksu pracy „odpowiedzialność porządkową” (dział IV rozdział VI, art. 108), a kary stosuje pracodawca, nie organ dyscyplinarny; odpowiedzialność dyscyplinarna dotyczy tylko grup objętych odrębnymi ustawami. Poza tym brak zastrzeżeń; forma poprawna.",
+      "suggestedFix": "Zastąpić zdanie: „Odpowiedzialność dyscyplinarna dotyczy osób podlegających szczególnym przepisom, np. członków samorządów zawodowych, i jest egzekwowana przez organy dyscyplinarne; ustawa o dystrybucji ubezpieczeń nie wiąże jej z nieuprawnionym wykonywaniem czynności brokerskich.” (usunąć „lub pracowników”)."
+    },
+    {
+      "id": "q_002075",
+      "ok": true,
+      "severity": "minor",
+      "problems": "Odpowiedź zgodna z kluczem KNF; brak błędów merytorycznych. Artykuł PIU (PDF pobrany, HTTP 200; autorzy na stronie tytułowej: E. Kowalewski, M.P. Ziemiak, M. Marszelewski, WU 3/2017): pkt 3.1 lit. B i C – art. L241-1 i L242-1 k.u.f., art. 1792 i nast. k.c.f., dwa „komplementarne produkty ubezpieczeniowe”, ubezpieczenie szkód w nieruchomości zawierane „przed rozpoczęciem robót”, 10 lat od odbioru – zgodne. Munich Re (HTTP 200): „Latent/Inherent Defect Insurance (IDI/Decennial) (in selected markets)” jako osobna pozycja – zgodne. Chubb Budowa/Montaż (I/2026): klauzule 003, 004 i 201 – zgodne. Uwaga drobna: tezę, że w standardzie Munich Re nie ma klauzuli dziesięcioletniej, oparto na katalogu klauzul jednego ubezpieczyciela (Chubb), a nie na wykazie Munich Re; przepisy francuskie przytoczono za artykułem PIU (zaznaczone w tekście).",
+      "suggestedFix": "Opcjonalnie dopisać, że numeracja klauzul 003/004/201 w OWU Chubb odpowiada klauzulom monachijskim, albo złagodzić: „W katalogu klauzul do polis budowlano-montażowych (np. OWU Chubb) nie ma…”."
+    },
+    {
+      "id": "q_001645",
+      "ok": false,
+      "severity": "major",
+      "problems": "Odpowiedź zgodna z kluczem KNF. Chubb Utrata Zysku (I/2026; PDF pobrany, HTTP 200): § 2 ust. 1 pkt 12 i 13, § 8 ust. 2 pkt 5, § 19 ust. 4 mówią to, co podano; uzasadnienia trzech pozostałych odpowiedzi trafne. Nieścisłość w pierwszym zdaniu whyCorrect: „liczba dni (zwykle roboczych)” to uogólnienie z jednego wzorca, niepotwierdzone innymi. Tylko OWU Chubb liczą okres wyczekiwania w dniach roboczych (§ 2 ust. 1 pkt 13); OWU Warty C8042 (sekcja II, utrata zysku: franszyza „czasowa (w dniach)”) i C8032 (§ 2 ust. 2 pkt 5: „czasowa w dniach”) mówią po prostu o dniach, a OWU Warty Cyber C8401 (§ 2 ust. 28) o liczbie godzin. Forma bez zastrzeżeń.",
+      "suggestedFix": "„Okres wyczekiwania to określony w polisie czas liczony od dnia szkody w mieniu (w OWU Chubb – w dniach roboczych), za który ubezpieczyciel nie odpowiada; dopiero po jego upływie zaczyna się ochrona utraty zysku.”"
+    },
+    {
+      "id": "q_002116",
+      "ok": true,
+      "severity": "none",
+      "problems": "none. Odpowiedź zgodna z kluczem KNF i z kluczem do bliźniaczego q_001230 (w CPM stosuje się franszyzę redukcyjną, nie czasową ani okres wyczekiwania). OWU Warty C8032 (PDF pobrany, HTTP 200; obowiązują od 17.05.2026, w archiwum Warty jest tylko C8031 do 16.05.2026): § 2 ust. 2 pkt 5 (franszyza „kwotowa, procentowa lub czasowa w dniach”, liczona od średnich dziennych kosztów w okresie odszkodowawczym), pkt 8, 12 i 29, § 7 ust. 3 i 10–12, § 8 ust. 6 pkt 2 oraz klauzule kosztów wynajmu maszyn zastępczych i zwiększonych kosztów działalności („Franszyzę redukcyjną (czasową)”) – wszystko zgodne z wyjaśnieniem. Chubb Utrata Zysku § 2 ust. 1 pkt 13 – zgodne. Forma poprawna.",
+      "suggestedFix": "Bez zmian."
+    },
+    {
+      "id": "q_001368",
+      "ok": true,
+      "severity": "none",
+      "problems": "none. Odpowiedź zgodna z kluczem KNF. OWU Warty Cyber C8401 (PDF pobrany, HTTP 200; obowiązują od 17.05.2026, w archiwum Warty jest C8400 do 16.05.2026): § 2 ust. 17, 20, 21, 41 (wyłączone m.in. „strat poniesionych w wyniku niekorzystnych warunków biznesowych” i „utraty rynku lub jakichkolwiek innych strat następczych”) i ust. 51 pkt 7 („koszty public relations i zarządzania kryzysowego”), § 3 ust. 2 pkt 1, 2 i 4, § 4 ust. 2 i 24 – cytaty dosłowne i trafnie użyte. Uzasadnienia odpowiedzi o spadku sprzedaży i o kradzieży sprzętu uczciwie pokazują niuanse (utrata dochodu za czas przerwy po upływie okresu wyczekiwania; kradzież nośnika z danymi osobowymi jako „naruszenie danych”). Zastrzeżenie bez wpływu na ocenę: „zwyczajowo” oparto na jednym wzorcu OWU.",
+      "suggestedFix": "Bez zmian."
+    },
+    {
+      "id": "q_000068",
+      "ok": true,
+      "severity": "minor",
+      "problems": "Brak błędów merytorycznych. OWU Warty C8042 (PDF pobrany, HTTP 200; od 17.05.2026) § 6 ust. 2 pkt 1 – wyłączenie szkód, za które „na podstawie umowy lub obowiązujących przepisów prawa (w tym z tytułu gwarancji lub rękojmi)” odpowiada producent, sprzedawca, dostawca lub wykonawca usługi, z trzema wyjątkami – oddane wiernie. Chubb Maszyny od Awarii (I/2026) § 7 ust. 1 pkt 2 – istnieje. Definicje gwarancji i rękojmi zgodne z art. 577 § 1 i art. 556 k.c. Uwagi drobne: (1) wyłączenie Chubb dotyczy odpowiedzialności „na podstawie obowiązujących przepisów” i nie wymienia gwarancji – parafraza pomija to zastrzeżenie (jest tylko w notes); (2) wyjątki (pisemne zakwestionowanie odpowiedzialności, upadłość likwidacyjna, brak w obrocie) pochodzą wyłącznie z OWU Warty, a w uzasadnieniu odpowiedzi o ochronie „równolegle do gwarancji” brzmią jak reguła ogólna; (3) dla definicji gwarancji i rękojmi nie podano przepisu.",
+      "suggestedFix": "Opcjonalnie: przy Chubb dopisać „odpowiadają na podstawie obowiązujących przepisów”; zdanie o wyjątkach zacząć od „Według OWU Warty ubezpieczyciel odpowiada wyjątkowo, gdy…”; dodać do sources art. 556 i art. 577 § 1 Kodeksu cywilnego (slug kodeks_cywilny)."
+    }
+  ]
+}

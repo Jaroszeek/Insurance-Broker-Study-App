@@ -1,0 +1,31 @@
+{
+  "batch": 9013,
+  "questions": [
+    {
+      "id": "q_001645",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W ubezpieczeniu przerwy w działalności można zastosować okres wyczekiwania – jeżeli wskazano go w polisie, ubezpieczyciel nie płaci za początkowy okres przerwy po szkodzie w mieniu.",
+        "whyCorrect": "Okres wyczekiwania to określony w polisie czas liczony od dnia szkody w mieniu (w OWU Chubb – w dniach roboczych), za który ubezpieczyciel nie odpowiada; dopiero po jego upływie zaczyna się ochrona utraty zysku. OWU Ubezpieczenia Utraty Zysku Chubb (I/2026) definiują go w § 2 ust. 1 pkt 13 i stosują warunkowo: przerwa nie dłuższa niż okres wyczekiwania wskazany w polisie jest wyłączona (§ 8 ust. 2 pkt 5), a jeśli okres wyczekiwania wskazano w polisie, odszkodowanie pomniejsza się o średnią dzienną wartość utraty zysku brutto (lub zwiększonych kosztów działalności) w okresie odszkodowawczym pomnożoną przez liczbę tych dni (§ 19 ust. 4). Ponieważ zależy to od ustaleń w polisie, okres wyczekiwania „może mieć zastosowanie” – nie jest ani obowiązkowy, ani wykluczony. Działa podobnie jak udział własny (część szkody, którą ubezpieczony pokrywa sam), tyle że wyrażony w dniach, i eliminuje z ochrony krótkie, drobne przestoje.",
+        "whyOthersWrong": {
+          "o2": "Okres wyczekiwania nie wydłuża maksymalnego okresu odszkodowawczego. W OWU Chubb zarówno maksymalny okres odszkodowawczy, jak i okres wyczekiwania biegną od dnia powstania szkody w mieniu (§ 2 ust. 1 pkt 12 i 13), więc dni wyczekiwania mieszczą się w okresie odszkodowawczym i zmniejszają odszkodowanie, a nie dodają czasu ochrony.",
+          "o3": "Twierdzenie, że okresu wyczekiwania się nie stosuje, jest sprzeczne z treścią OWU – warunki ubezpieczenia utraty zysku przewidują go wprost (np. § 8 ust. 2 pkt 5 i § 19 ust. 4 OWU Chubb), a strony ustalają jego długość w polisie.",
+          "o4": "Okres wyczekiwania nie jest zarezerwowany dla jednej branży; OWU utraty zysku przewidują go dla każdego ubezpieczającego, niezależnie od rodzaju prowadzonej działalności, a jego długość ustala się w polisie."
+        },
+        "sources": [
+          {
+            "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 12 i 13; § 8 ust. 2 pkt 5; § 19 ust. 4",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zgodnie z recenzją usunięto z summary nawias „(franszyzę czasową)”, który bez źródła utożsamiał okres wyczekiwania z franszyzą czasową; cytowane OWU Chubb tego określenia nie używają, a KNF podaje oba pojęcia jako odrębne odpowiedzi (q_001959: prawidłowy „kumulatywny okres wyczekiwania”, błędna „franszyza czasowa”; q_001230: osobne odpowiedzi). Doprecyzowano opis § 19 ust. 4 zgodnie z dosłownym brzmieniem („średnia dzienna wartość utraty zysku brutto lub zwiększonych kosztów działalności w okresie odszkodowawczym”). Ostatnie zdanie whyCorrect przeredagowano, objaśniając termin „udział własny”. PDF OWU pobrany ponownie 16.12.2026 (HTTP 200); § 2 ust. 1 pkt 12 i 13, § 8 ust. 2 pkt 5 i § 19 ust. 4 sprawdzone dosłownie. Odpowiedź bez zmian (o1, zgodna z kluczem KNF).",
+      "notes": "Nie utożsamiamy okresu wyczekiwania z franszyzą czasową: w pytaniach KNF (q_001959, q_001230) są to odrębne odpowiedzi. Wewnętrzne odesłania w § 19 OWU Chubb są przesunięte względem drukowanej numeracji (np. „ust. 1. – 4.” w samym ust. 4); „§ 19 ust. 4” podano według drukowanego oznaczenia ustępu."
+    }
+  ]
+}

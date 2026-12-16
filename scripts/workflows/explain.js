@@ -41,7 +41,8 @@ const CHECKS = {
   type: 'object',
   properties: { results: { type: 'array', items: { type: 'object', properties: {
     id: { type: 'string' }, ok: { type: 'boolean' }, severity: { type: 'string', enum: ['none', 'minor', 'major', 'critical'] },
-    problems: { type: 'string' } }, required: ['id', 'ok', 'severity', 'problems'] } } },
+    answerUncertain: { type: 'boolean' },
+    problems: { type: 'string' } }, required: ['id', 'ok', 'severity', 'answerUncertain', 'problems'] } } },
   required: ['results'],
 }
 const LAW = {
@@ -127,8 +128,8 @@ For each question:
 3. Check every "whyOthersWrong" entry (all three other options present and correct).
 4. Check the form: summary 1 sentence, whyCorrect 3-6 sentences, Polish plain language, no references to option letters or positions (A/B/C/D, "a)", "pierwsza odpowiedź"), concrete provisions with working URLs, no invented provisions, no wrong numbers/dates/amounts.
 Severity: "critical" = wrong answer, non-existent or misquoted provision, factual error that would mislead a learner; "major" = wrong or missing provision, incomplete/incorrect "why wrong" for an option, letter references, or ANY statement (even one sentence or a parenthetical definition) that is legally imprecise or could mislead a learner; "minor" = wording/style only, with no effect on correctness. ok=false for critical/major. When unsure whether an imprecision matters, treat it as major.
-If the proposed status is needs_review (the answer cannot be confirmed, e.g. no KNF key and conflicting sources), the question may pass (ok=true) when the explanation is accurate, does not overstate certainty and the chosen answer is the best-supported one.
-Write your full review with the Write tool to ${D(b, 'check' + round)}: {"batch": ${b}, "results": [{"id": "...", "ok": true, "severity": "none", "problems": "...", "suggestedFix": "..."}]}
+answerUncertain: set true when the chosen answer is the best-supported one but the sources do not settle it (e.g. no KNF key and conflicting market definitions or insurers' OWU) — the question will then be shown to learners as "do sprawdzenia" (needs_review). This is about the ANSWER, not about fixable text errors; do not use ok=false only to change the status: if the text is accurate and does not overstate certainty, set ok=true with answerUncertain=true. Text that presents a debatable answer as certain still needs a fix (ok=false).
+Write your full review with the Write tool to ${D(b, 'check' + round)}: {"batch": ${b}, "results": [{"id": "...", "ok": true, "severity": "none", "answerUncertain": false, "problems": "...", "suggestedFix": "..."}]}
 Return the results (problems: concrete and short, or "none").`
 }
 
@@ -200,7 +201,7 @@ async function runBatch(bt) {
     const C = await agent(checkPrompt(b, items, round), { label: `check${round} ${b}`, phase: 'Check', schema: CHECKS, model: CHECKER_MODEL })
     if (!C) break
     const failed = C.results.filter(r => !r.ok).map(r => r.id).filter(id => pending.includes(id))
-    for (const r of C.results) checkLog[r.id] = { round, ok: r.ok, severity: r.severity }
+    for (const r of C.results) checkLog[r.id] = { round, ok: r.ok, severity: r.severity, answerUncertain: !!r.answerUncertain }
     if (!failed.length || round === 3) { pending = failed; break }
     const F = await agent(fixPrompt(b, failed.map(id => ({ id, file: file[id] })), round), { label: `fix${round} ${b}`, phase: 'Fix', schema: ANSWERS })
     if (F) for (const a of F.answers) { if (failed.includes(a.id)) { final[a.id] = a.optionId; file[a.id] = D(b, 'fix' + round) } }
