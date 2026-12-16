@@ -1,0 +1,310 @@
+{
+ "batch": 10,
+ "questions": [
+  {
+   "id": "q_000083",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Gdy OWU wymagają ubezpieczenia maszyny według wartości odtworzeniowej (nowej), suma ubezpieczenia musi odpowiadać aktualnemu kosztowi zakupu nowej maszyny tego samego rodzaju, powiększonemu o koszty transportu i montażu (oraz ewentualne cła).",
+    "whyCorrect": "Ubezpieczenie maszyn od awarii (ang. machinery breakdown, MB) zwykle opiera się na wartości odtworzeniowej, czyli kwocie potrzebnej, by dziś kupić nowy odpowiednik maszyny i uruchomić go w zakładzie. Przykładowo Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii Chubb (I/2026) w § 2 pkt 7 ppkt 1 definiują wartość odtworzeniową (nową) jako koszt zakupu lub wytworzenia nowego przedmiotu tego samego rodzaju i typu, o tych samych lub możliwie najbardziej zbliżonych parametrach, powiększony o koszty transportu i montażu oraz wszelkie dodatkowe opłaty, w tym celne. Zgodnie z § 8 ust. 2 tych OWU suma ubezpieczenia jest określana właśnie według wartości odtworzeniowej (nowej) na dzień zgłoszenia do ubezpieczenia, a § 8 ust. 3 nakazuje ją dostosować przy istotnych zmianach cen (np. inflacji). Dlatego prawidłowa jest kwota obejmująca bieżący koszt nowego odpowiednika wraz z transportem i montażem. Zaniżenie sumy oznacza niedoubezpieczenie – według § 16 ust. 2 odszkodowanie zmniejsza się wtedy proporcjonalnie (jeśli niedobór przekracza 10%).",
+    "whyOthersWrong": {
+     "o1": "Cena nabycia starej maszyny pomniejszona o amortyzację to wartość historyczna, księgowa, bliższa wartości uwzględniającej zużycie niż kosztowi zakupu nowego odpowiednika dziś. Taka suma byłaby z reguły niższa od wartości odtworzeniowej i prowadziłaby do proporcjonalnego obniżenia odszkodowania.",
+     "o3": "Oczekiwana cena sprzedaży na rynku wtórnym to wartość rynkowa używanej maszyny, a nie koszt zastąpienia jej nową. OWU wymagające wartości odtworzeniowej (nowej) nie pozwalają przyjąć takiej podstawy, a suma byłaby zaniżona.",
+     "o4": "Sama cena nowej maszyny pomija koszty transportu i montażu, które według definicji wartości odtworzeniowej (nowej) wchodzą do sumy ubezpieczenia. Suma bez nich byłaby niższa od wymaganej, co przy szkodzie może skutkować zastosowaniem zasady proporcji."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 pkt 7 ppkt 1, § 8 ust. 2–3, § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie praktyczne; odpowiedź wynika wprost z treści pytania i z typowych OWU MB. Jako przykład wskazano aktualne OWU Chubb (I/2026); inni ubezpieczyciele (np. PZU, Allianz, UNIQA) stosują analogiczną definicję wartości odtworzeniowej (nowej), ale szczegóły (np. cła, próg tolerancji niedoubezpieczenia) mogą się różnić."
+  },
+  {
+   "id": "q_000086",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Przy zapasach o zmiennej wartości stosuje się ubezpieczenie na sumy zmienne: suma ubezpieczenia odpowiada przewidywanej maksymalnej wartości zapasów, a składkę rozlicza się na podstawie okresowo zgłaszanych stanów zapasów.",
+    "whyCorrect": "System sum zmiennych jest przeznaczony dla mienia, którego wartość w okresie ubezpieczenia się zmienia, przede wszystkim dla środków obrotowych (zapasów towarów, surowców, wyrobów). OWU ubezpieczenia mienia od wszystkich ryzyk PZU (uchwała UZ/333/2020 ze zmianami UZ/296/2023) w § 2 pkt 62 definiują ubezpieczenie na sumy zmienne jako system, w którym suma ubezpieczenia ustalana jest na podstawie przewidywanej w okresie ubezpieczenia maksymalnej wartości danej kategorii mienia – to jest uzgodniony limit. Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne (Załącznik nr 1, włączana na podstawie § 4 ust. 6 pkt 12) przewiduje, że na początku ubezpieczający płaci składkę zaliczkową (depozytową), a po zakończeniu okresu ubezpieczenia podaje stany zapasów (remanentów) z poszczególnych miesięcy. Składka ostateczna to iloczyn średniej z tych stanów i stawki taryfowej, więc ubezpieczony płaci za faktyczny, przeciętny poziom zapasów, a nie za wartość szczytową przez cały rok. Dokładnie taki model opisuje pytanie: okresowe deklaracje stanów przy uzgodnionym limicie.",
+    "whyOthersWrong": {
+     "o2": "Ubezpieczenie na pierwsze ryzyko polega na ustaleniu sumy ubezpieczenia niezależnie od całkowitej wartości mienia, w oparciu o szacowaną maksymalną szkodę (§ 2 pkt 60 OWU PZU). Taki limit jest stały w okresie ubezpieczenia – nie zmienia się sam codziennie i nie służy do rozliczania składki według deklarowanych stanów.",
+     "o3": "W systemie sum stałych suma ubezpieczenia odpowiada całkowitej wartości mienia (§ 2 pkt 61 OWU PZU), a składka jest liczona od tej stałej sumy. Brakuje tu mechanizmu okresowego deklarowania stanów i korygowania składki, więc przy mocno wahających się zapasach trzeba by przez cały rok ubezpieczać wartość szczytową albo ryzykować niedoubezpieczenie.",
+     "o4": "Pytanie dotyczy zapasów hurtowni (środków obrotowych), a nie budynku. Wartość księgowa netto budynku to sposób wyceny środka trwałego i nie ma związku z rozliczaniem składki według okresowych deklaracji stanów zapasów."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 60–62; § 4 ust. 6 pkt 12; Załącznik nr 1 – Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pkt 1–4",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie praktyczne. Szczegóły systemu sum zmiennych (częstotliwość deklaracji, rozliczenie po okresie ubezpieczenia, składka depozytowa 50%, minimalna średnia miesięczna wartość 300 000 zł) zależą od OWU danego ubezpieczyciela; wskazano wersję OWU PZU oznaczoną na pzu.pl jako aktualna."
+  },
+  {
+   "id": "q_000094",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie utraty zysku (BI) działa tylko wtedy, gdy przerwa lub zakłócenie działalności wynika ze szkody w mieniu objętej ochroną ubezpieczenia majątkowego, np. z ubezpieczonego pożaru.",
+    "whyCorrect": "Ubezpieczenie utraty zysku (ang. business interruption, BI) chroni zysk, którego firma nie osiągnie, bo jej majątek został fizycznie zniszczony lub uszkodzony i działalność stanęła. Ten warunek nazywa się klauzulą szkody materialnej (ang. material damage proviso): OWU ubezpieczenia utraty zysku PZU (UZ/137/2026, stosowane od 28.07.2026) w § 3 ust. 3 stanowią, że PZU udziela ochrony wyłącznie, gdy przerwa lub zakłócenie działalności zaistniała wskutek szkody w mieniu, za którą PZU odpowiada na podstawie umowy ubezpieczenia mienia. Ubezpieczony pożar, który niszczy linię produkcyjną, jest właśnie taką szkodą w mieniu (§ 2 ust. 1 pkt 10), a wynikający z niego przestój i spadek ubezpieczonego zysku to strata pokrywana przez polisę BI. Analogicznie Ogólne Warunki Ubezpieczenia Utraty Zysku Chubb (I/2026) w § 5 ust. 2 wymagają, by przerwa powstała na skutek szkody w mieniu objętej ważną umową ubezpieczenia majątkowego.",
+    "whyOthersWrong": {
+     "o1": "Utrata klientów na rzecz konkurenta, który obniżył ceny, to zwykłe ryzyko rynkowe (handlowe). Nie doszło do zniszczenia ani uszkodzenia mienia, więc warunek szkody materialnej nie jest spełniony.",
+     "o2": "Spóźniona zapłata odbiorcy to ryzyko kredytowe (zwłoki lub niewypłacalności dłużnika), które pokrywa inny rodzaj ubezpieczenia – ubezpieczenie kredytu kupieckiego, a nie BI. OWU PZU wprost wyłączają też straty wynikające z niemożności ściągnięcia należności (§ 5 ust. 1 pkt 10).",
+     "o4": "Spadek popytu przy nieuszkodzonym majątku to strata wynikająca z sytuacji rynkowej, a nie ze szkody w mieniu. Bez fizycznej szkody w ubezpieczonym mieniu polisa BI w ogóle nie zostaje uruchomiona."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA, ustalone uchwałą nr UZ/137/2026 z 7.07.2026 r. (od 28.07.2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 10, § 3 ust. 3, § 5 ust. 1 pkt 10",
+      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 3 ust. 1, § 5 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie praktyczne; zasada szkody materialnej jest wspólna dla OWU BI na rynku polskim (potwierdzona w OWU PZU 2026 i Chubb I/2026)."
+  },
+  {
+   "id": "q_000095",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Klauzula automatycznego pokrycia chroni nowo kupioną maszynę od chwili nabycia, jeśli jej wartość mieści się w limicie klauzuli, a zakup zostanie zgłoszony ubezpieczycielowi w wymaganym terminie.",
+    "whyCorrect": "Klauzule automatycznego pokrycia (np. klauzula ubezpieczenia nowych inwestycji) służą temu, by majątek kupiony w trakcie trwania umowy był chroniony od razu, bez czekania na aneks do polisy. Zwykle stawiają dwa warunki: wartość nowego mienia mieści się w limicie klauzuli, a ubezpieczający zgłasza zakup w określonym terminie. W opisanym przypadku maszyna za 300 000 zł mieści się w limicie 500 000 zł, a zgłoszenie po 10 dniach nastąpiło przed upływem 30 dni, więc maszyna korzysta z automatycznego pokrycia na warunkach klauzuli. Tak działa np. Klauzula ubezpieczenia nowych inwestycji w OWU mienia od wszystkich ryzyk PZU (Załącznik nr 1, pkt 1–4): nowe maszyny są objęte ochroną automatycznie z chwilą wpisu do rejestru środków trwałych lub udokumentowanego zakupu, pod warunkiem terminowego poinformowania PZU i w granicach ustalonego limitu, a składkę nalicza się za okres udzielonej ochrony.",
+    "whyOthersWrong": {
+     "o2": "Termin 30 dni dotyczy obowiązku zgłoszenia zakupu, a nie odroczenia ochrony. Istotą klauzuli automatycznego pokrycia jest to, że ochrona działa od nabycia (np. w OWU PZU – od wpisu do rejestru środków trwałych lub udokumentowanego zakupu), więc nie trzeba czekać do końca tego terminu.",
+     "o3": "Klauzula automatycznego pokrycia jest stworzona właśnie dla mienia nabywanego w trakcie trwania umowy – mienie posiadane przy zawarciu umowy jest i tak wymienione w polisie. Twierdzenie, że nie może ona dotyczyć takich maszyn, przeczy jej celowi.",
+     "o4": "Limit klauzuli jest z góry ustaloną kwotą (w pytaniu 500 000 zł; w OWU PZU 20% łącznej sumy ubezpieczenia, nie więcej niż 10 mln zł) i kolejne zakupy go nie powiększają. Ochrona nie jest też bezwarunkowa – zależy m.in. od terminowego zgłoszenia, a mienie ponad limit trzeba ubezpieczyć odrębnie, uzgadniając z ubezpieczycielem zwiększenie sumy."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 4 ust. 6 (zdanie końcowe); Załącznik nr 1 – Klauzula ubezpieczenia nowych inwestycji, pkt 1–4",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie opiera się na hipotetycznej klauzuli opisanej w treści; odpowiedź wynika bezpośrednio z jej warunków (limit i termin zgłoszenia spełnione). Klauzula PZU podana jako przykład rynkowy – jej parametry (zgłoszenie do 20. dnia każdego miesiąca, limit 20% sumy ubezpieczenia, maks. 10 mln zł) różnią się od liczb z pytania."
+  },
+  {
+   "id": "q_000096",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu utraty zysku odszkodowanie obejmuje tylko straty powstałe w okresie odszkodowawczym, który nie może być dłuższy niż maksymalny okres odszkodowawczy wskazany w umowie.",
+    "whyCorrect": "Maksymalny okres odszkodowawczy to ustalony w umowie najdłuższy czas, liczony od dnia szkody w mieniu, za który ubezpieczyciel pokrywa utratę zysku. W OWU ubezpieczenia utraty zysku PZU (UZ/137/2026) § 2 ust. 1 pkt 8 stanowi, że okres odszkodowawczy trwa tak długo, jak szkoda wpływa negatywnie na wyniki działalności, „nie dłużej jednak niż maksymalny okres odszkodowawczy”, a § 12 ust. 1 liczy szkodę na podstawie spadku obrotu w okresie odszkodowawczym. Skoro przerwa trwa 7 miesięcy, a maksymalny okres odszkodowawczy wynosi 4 miesiące, ubezpieczyciel płaci tylko za 4 miesiące: 4 × 100 000 zł = 400 000 zł. Stratę z pozostałych 3 miesięcy (300 000 zł) ponosi sam ubezpieczony, dlatego przy zawieraniu umowy trzeba realistycznie oszacować czas odbudowy i powrotu do normalnych obrotów (§ 2 ust. 1 pkt 3).",
+    "whyOthersWrong": {
+     "o2": "700 000 zł to strata za całe 7 miesięcy przerwy. Ubezpieczyciel nie odpowiada jednak za okres dłuższy niż maksymalny okres odszkodowawczy (4 miesiące), więc strata ponad ten okres nie jest pokryta.",
+     "o3": "300 000 zł to strata z 3 miesięcy wykraczających poza maksymalny okres odszkodowawczy – czyli dokładnie ta część, której polisa nie pokrywa. Wynik powstaje z odjęcia 4 miesięcy od 7 zamiast przyjęcia 4 miesięcy ochrony.",
+     "o4": "1 100 000 zł to suma strat z 7 i z 4 miesięcy, co nie ma podstaw: maksymalny okres odszkodowawczy nie dodaje się do czasu przerwy, tylko go ogranicza. Przy braku franszyz i innych ograniczeń wypłata odpowiada stracie z 4 miesięcy."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA, ustalone uchwałą nr UZ/137/2026 z 7.07.2026 r. (od 28.07.2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 3 i 8, § 12 ust. 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 11–12, § 16 ust. 1",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Zadanie rachunkowe; wynik nie zależy od konkretnych OWU, o ile – jak w pytaniu – brak franszyz, okresu wyczekiwania i limitu sumy ubezpieczenia niższego niż 400 000 zł."
+  },
+  {
+   "id": "q_000100",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "ALOP/DSU rekompensuje inwestorowi utratę przewidywanego zysku brutto, gdy objęta ochroną szkoda materialna podczas budowy opóźni rozpoczęcie działalności.",
+    "whyCorrect": "ALOP (ang. advance loss of profits) i DSU (ang. delay in start-up) to dwie nazwy tego samego ubezpieczenia – odpowiednika ubezpieczenia utraty zysku dla inwestycji, która jeszcze nie działa. Swiss Re w publikacji „Delay in start-up insurance” wyjaśnia, że warunkiem ochrony jest fizyczna szkoda w mieniu ubezpieczonym w sekcji szkód materialnych (polisie budowlano-montażowej CAR/EAR) od ubezpieczonego ryzyka, która opóźni rozpoczęcie działalności inwestora. Wówczas inwestor otrzymuje odszkodowanie za rzeczywistą utratę zysku brutto (koszty stałe, obsługę długu i zysk netto, które pokryłby przychód), wynikającą z ukończenia inwestycji po planowanej dacie rozpoczęcia działalności. Dlatego ochrona dotyczy utraty ubezpieczonego zysku wynikającej z późniejszego uruchomienia działalności. Zwykła polisa CAR/EAR takiej straty nie obejmuje – np. OWU CAR/EAR PZU w § 7 ust. 2 wyłączają utratę zysku i straty powstałe wskutek opóźnienia – stąd potrzeba odrębnej sekcji ALOP/DSU.",
+    "whyOthersWrong": {
+     "o1": "ALOP/DSU uruchamia dopiero objęta ochroną szkoda materialna – sama wada projektu bez szkody nie jest zdarzeniem ubezpieczeniowym. Ponadto Swiss Re wymienia wśród wyłączeń DSU opóźnienia spowodowane poprawkami, ulepszeniami i usuwaniem wad lub usterek, a ALOP/DSU w ogóle nie pokrywa kosztów naprawy, tylko utracony zysk.",
+     "o2": "ALOP/DSU nigdy nie działa „bez względu na przyczynę” – opóźnienie musi wynikać z objętej ochroną szkody materialnej. Kary umowne to ryzyko kontraktowe, a Swiss Re wymienia kary umowne i grzywny za naruszenie umowy lub nieterminowe wykonanie wśród wyłączeń DSU.",
+     "o4": "Spadek wartości działki po zmianie miejscowego planu to skutek decyzji planistycznej, a nie fizycznej szkody w budowanym mieniu, i nie jest utratą zysku z opóźnionego uruchomienia działalności. Takiej straty nie pokrywa ani polisa CAR/EAR, ani ALOP/DSU."
+    },
+    "sources": [
+     {
+      "act": "Swiss Re, „Delay in start-up insurance” (Technical publishing, Engineering, 2003)",
+      "slug": null,
+      "provision": "rozdz. „The cover” (s. 8), „The insured” (s. 11), „Special exclusions” (s. 23)",
+      "url": "https://www.swissre.com/dam/jcr%3Ab76d1bbf-2d0b-47f1-911a-509232761aaf/pub_delay_in_startup_insurance_en.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA, uchwała nr UZ/415/2008 ze zmianami (ostatnia: UZ/215/2018 z 6.07.2018 r.), od 15.09.2018 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 2 pkt 1–2",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie praktyczne (ubezpieczenia techniczne). Źródło branżowe: publikacja Swiss Re z 2003 r. – zasady działania DSU/ALOP są od lat niezmienne; konkretne wyłączenia zależą od brzmienia polisy."
+  },
+  {
+   "id": "q_000101",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie gwarantowane przez Skarb Państwa może być realizowane w formie ubezpieczenia bezpośredniego, ubezpieczenia pośredniego (reasekuracji), udzielenia gwarancji ubezpieczeniowej oraz udziału w ubezpieczeniu udzielonym przez agencję kredytów eksportowych.",
+    "whyCorrect": "Formy ubezpieczeń gwarantowanych wylicza art. 1 ust. 3 ustawy z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa. Są to: ubezpieczenie bezpośrednie (pkt 1), ubezpieczenie pośrednie, czyli reasekuracja (pkt 2), udzielenie gwarancji ubezpieczeniowej (pkt 3) oraz udział w ubezpieczeniu udzielonym przez agencję kredytów eksportowych (pkt 4). Odpowiedź wymieniająca ubezpieczenie bezpośrednie, reasekurację i gwarancję ubezpieczeniową jest więc zgodna z ustawą – nie wymienia czwartej formy, ale żaden jej element nie jest błędny, podczas gdy pozostałe odpowiedzi zawężają katalog do jednej formy („tylko”, „wyłącznie”). Ubezpieczenia te prowadzi Korporacja Ubezpieczeń Kredytów Eksportowych SA (KUKE, art. 5 ust. 1), a wypłatę odszkodowań zapewnia Skarb Państwa, przekazując jej niezbędne środki (art. 1 ust. 1).",
+    "whyOthersWrong": {
+     "o1": "Reasekuracja (ubezpieczenie pośrednie) to tylko jedna z form wymienionych w art. 1 ust. 3 (pkt 2). Wyłącznie w formie reasekuracji lub udziału w ubezpieczeniu agencji kredytów eksportowych realizuje się jedynie ubezpieczenia gwarantowane ryzyk z grup 3–7 i 9–16 działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej (art. 1 ust. 4), a nie ubezpieczenia gwarantowane w ogóle.",
+     "o2": "Udzielenie gwarancji ubezpieczeniowej to jedna z form z art. 1 ust. 3 (pkt 3), a nie jedyna. Ustawa dopuszcza także m.in. ubezpieczenie bezpośrednie i reasekurację.",
+     "o3": "Ubezpieczenie bezpośrednie (art. 1 ust. 3 pkt 1) nie jest jedyną formą – ustawa przewiduje także reasekurację, gwarancję ubezpieczeniową i udział w ubezpieczeniu agencji kredytów eksportowych. Słowo „wyłącznie” czyni tę odpowiedź błędną."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa (t.j. Dz.U. 2026 poz. 146)",
+      "slug": "ustawa_ubezpieczenia_eksportowe",
+      "provision": "art. 1 ust. 1, ust. 3 pkt 1–4, ust. 4; art. 5 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1994/398",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Odpowiedź wskazana jako prawidłowa nie wymienia czwartej formy z art. 1 ust. 3 pkt 4 (udział w ubezpieczeniu udzielonym przez agencję kredytów eksportowych), ale jako jedyna nie jest sprzeczna z ustawą. Nowelizacja Dz.U. 2026 poz. 1668 (wejście w życie 26.12.2026) zmienia m.in. art. 1 ust. 2, lecz nie art. 1 ust. 3."
+  },
+  {
+   "id": "q_000102",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu utraty zysku zysk brutto to obrót pomniejszony o koszty zmienne (nieubezpieczone), co odpowiada sumie zysku netto i kosztów stałych.",
+    "whyCorrect": "W metodzie gross profit ubezpiecza się nie sam zysk netto, lecz kwotę, z której firma pokrywa koszty stałe (np. wynagrodzenia, czynsze, raty leasingu) i wypracowuje zysk – bo te koszty biegną dalej mimo przestoju. OWU ubezpieczenia utraty zysku PZU (UZ/137/2026) w § 2 ust. 1 pkt 18 definiują zysk brutto jako różnicę między obrotem (skorygowanym o zmianę stanu produktów gotowych, półproduktów i produkcji w toku) a nieubezpieczonymi kosztami działalności, którymi według § 2 ust. 1 pkt 4 są koszty zmienne, spadające wraz z obrotem. Zgodnie z § 3 ust. 4 tych OWU przewidywany zysk brutto obejmuje wszystkie rodzaje kosztów stałych. Tak samo Ogólne Warunki Ubezpieczenia Utraty Zysku Chubb (I/2026) w § 2 ust. 1 pkt 1 i 4: obrót minus nieubezpieczone koszty wytwarzania (koszty zmienne), przy czym zysk brutto obejmuje wszystkie koszty stałe. Ponieważ obrót = koszty zmienne + koszty stałe + zysk netto, to obrót minus koszty zmienne = zysk netto + koszty stałe – i tak brzmi ta odpowiedź.",
+    "whyOthersWrong": {
+     "o1": "Przychody pomniejszone o wszystkie koszty, stałe i zmienne, dają wynik (zysk) netto działalności, a nie ubezpieczeniowy zysk brutto. Taka definicja pomijałaby koszty stałe, które przy przestoju trzeba nadal ponosić i które właśnie ma pokryć ubezpieczenie.",
+     "o3": "Zysk netto po opodatkowaniu powiększony o amortyzację to uproszczona miara przepływów pieniężnych, a nie zysk brutto w rozumieniu OWU utraty zysku. Nie obejmuje on pozostałych kosztów stałych, takich jak wynagrodzenia czy czynsze, które przy przestoju trzeba dalej płacić.",
+     "o4": "Przychody ze sprzedaży bez potrąceń to obrót, a nie zysk brutto. Ubezpieczenie całego obrotu obejmowałoby także koszty zmienne, których firma w czasie przestoju nie ponosi (np. zakup surowców), więc prowadziłoby do wzbogacenia ubezpieczonego."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA, ustalone uchwałą nr UZ/137/2026 z 7.07.2026 r. (od 28.07.2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 2, 4 i 18, § 3 ust. 4",
+      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 1, 4 i 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Definicje w OWU różnią się szczegółami (PZU i Chubb dodają korektę o zmianę stanu zapasów wyrobów gotowych i produkcji w toku), ale istota – obrót minus koszty zmienne, czyli zysk netto plus koszty stałe – jest wspólna."
+  },
+  {
+   "id": "q_000104",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Według art. 250 § 1 Kodeksu morskiego awarię wspólną stanowią nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa, a straty pośrednie nie są do niej zaliczane.",
+    "whyCorrect": "Awaria wspólna (ang. general average) to instytucja prawa morskiego, w której straty poniesione celowo dla ratowania całej wyprawy morskiej rozdziela się między statek, ładunek i fracht (art. 252 § 1 Kodeksu morskiego). Definicję zawiera art. 250 § 1 Kodeksu morskiego: awarię wspólną stanowią nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku na nim przewożonego oraz frachtu ze wspólnego dla nich niebezpieczeństwa. Ta odpowiedź przytacza przepis dosłownie, bez dodatkowych określeń i rozszerzeń. Zgodnie z art. 250 § 2 do awarii wspólnej zalicza się tylko straty będące bezpośrednim następstwem aktu awarii wspólnej, a strat pośrednich, jak straty z przestoju lub z różnicy cen, się do niej nie zalicza.",
+    "whyOthersWrong": {
+     "o2": "Dodanie słów „bezpośrednie i pośrednie” zmienia sens definicji. Art. 250 § 2 Kodeksu morskiego wprost stanowi, że strat pośrednich nie zalicza się do awarii wspólnej – liczą się tylko straty będące bezpośrednim następstwem aktu awarii wspólnej.",
+     "o3": "Ograniczenie definicji do „pośrednich” poświęceń lub wydatków jest sprzeczne z art. 250 § 2 Kodeksu morskiego, który zalicza do awarii wspólnej wyłącznie straty bezpośrednie, a pośrednie wyłącza.",
+     "o4": "Dopisek o „wyjątkowym” zaliczaniu strat z przestoju lub z różnicy cen jest sprzeczny z art. 250 § 2 Kodeksu morskiego. Przepis podaje te straty jako przykłady strat pośrednich, których nie zalicza się do awarii wspólnej, i nie przewiduje od tej zasady wyjątków."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski (t.j. Dz.U. 2023 poz. 1309 ze zm.)",
+      "slug": "kodeks_morski",
+      "provision": "art. 250 § 1 i § 2, art. 252 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Późniejsza zmiana Kodeksu morskiego (Dz.U. 2026 poz. 1004, w życie od 27.08.2026) nie dotyczy przepisów o awarii wspólnej."
+  },
+  {
+   "id": "q_000107",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "ALOP/DSU chroni inwestora przed utratą planowanego zysku, gdy objęta ochroną szkoda materialna w trakcie budowy lub montażu opóźni ukończenie inwestycji i rozpoczęcie działalności.",
+    "whyCorrect": "Ubezpieczenie ALOP (ang. advance loss of profits), zwane też DSU (ang. delay in start-up), towarzyszy polisie budowlano-montażowej CAR/EAR, czyli ubezpieczeniu szkód w budowanym obiekcie. Według publikacji Swiss Re „Delay in start-up insurance” ochrona działa, gdy mienie ubezpieczone w sekcji szkód materialnych dozna fizycznej szkody od ubezpieczonego ryzyka, a to opóźni rozpoczęcie działalności inwestora. Ubezpieczonym jest wyłącznie inwestor (ang. principal), bo tylko on uzyska przychody z gotowego obiektu; otrzymuje odszkodowanie za utracony zysk brutto (koszty stałe, obsługę długu i zysk netto) za okres opóźnienia. Standardowa polisa CAR/EAR takich strat nie pokrywa – np. OWU CAR/EAR PZU w § 7 ust. 2 wyłączają utratę zysku, straty powstałe wskutek opóźnienia i kary umowne – dlatego potrzebne jest odrębne ubezpieczenie ALOP/DSU.",
+    "whyOthersWrong": {
+     "o1": "Kary umowne za opóźnienie robót obciążają wykonawcę i są jego ryzykiem kontraktowym; Swiss Re zalicza je do ryzyk wykonawcy i wymienia kary umowne wśród wyłączeń DSU. ALOP/DSU chroni przychody inwestora, a nie wykonawcę.",
+     "o2": "Ochrona podwykonawców przed roszczeniami inwestora to dziedzina ubezpieczeń odpowiedzialności cywilnej (OC), a nie ALOP/DSU. W ALOP/DSU ubezpieczony jest tylko inwestor, bo wykonawcy i podwykonawcy nie mają prawa do przychodów z inwestycji.",
+     "o4": "ALOP/DSU nie jest gwarancją spłaty kredytu ani zabezpieczeniem na wypadek niewypłacalności wykonawcy – niewypłacalność nie jest szkodą materialną. Swiss Re wyjaśnia, że bank finansujący nie musi być ubezpieczonym w DSU; może jedynie, na podstawie zapisu w umowie kredytu (tzw. klauzuli loss payee, czyli wskazania banku jako odbiorcy świadczenia), otrzymać odszkodowanie należne inwestorowi."
+    },
+    "sources": [
+     {
+      "act": "Swiss Re, „Delay in start-up insurance” (Technical publishing, Engineering, 2003)",
+      "slug": null,
+      "provision": "rozdz. „The risk” (s. 6), „The cover” (s. 8), „The insured” (s. 11), „Special exclusions” (s. 23)",
+      "url": "https://www.swissre.com/dam/jcr%3Ab76d1bbf-2d0b-47f1-911a-509232761aaf/pub_delay_in_startup_insurance_en.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA, uchwała nr UZ/415/2008 ze zmianami (ostatnia: UZ/215/2018 z 6.07.2018 r.), od 15.09.2018 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 2 pkt 1–2",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie praktyczne (ubezpieczenia techniczne). Źródło branżowe: publikacja Swiss Re; konkretne wyłączenia i zakres zależą od brzmienia polisy."
+  }
+ ]
+}

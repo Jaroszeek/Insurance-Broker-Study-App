@@ -1,0 +1,331 @@
+{
+  "batch": 2,
+  "questions": [
+    {
+      "id": "q_000002",
+      "answerOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Według Biuletynu Kwartalnego KNF „Rynek ubezpieczeń 4/2025” na koniec 2025 r. działalność operacyjną prowadziło 20 zakładów ubezpieczeń na życie, z czego 7 miało przeważający kapitał krajowy.",
+        "whyCorrect": "W biuletynie, w Tablicy A.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji” (stan na 31.12.2025 r.), wiersz podsumowujący zakłady prowadzące działalność wykazuje 20 zakładów: 7 z przeważającym kapitałem krajowym i 13 z przeważającym kapitałem zagranicznym. Przeważający kapitał oznacza tu udział ponad 50% w kapitale zakładowym – tak wyjaśnia przypis do tablicy. Do grupy z przeważającym kapitałem krajowym KNF zaliczyła: Open Life TU Życie, PKO Życie TU, Pocztowe TUnŻ, PZU Życie, TUW Rejent-Life, TU na Życie Europa i TUnŻ Warta. Prawidłowa liczba to więc 7.",
+        "whyOthersWrong": {
+          "o1": "Liczba 20 to wszystkie zakłady ubezpieczeń na życie prowadzące działalność na koniec 2025 r., bez względu na pochodzenie kapitału. Pytanie dotyczy tylko zakładów z przeważającym kapitałem krajowym, których było 7.",
+          "o2": "Liczba 13 to zakłady na życie z przeważającym kapitałem zagranicznym (np. Allianz Życie, Generali Życie, Nationale-Nederlanden). Zakładów z przeważającym kapitałem krajowym było 7.",
+          "o4": "Tablica A.1 biuletynu wykazuje 7, a nie 2 zakłady na życie z przeważającym kapitałem krajowym prowadzące działalność na koniec 2025 r."
+        },
+        "sources": [
+          {
+            "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2025 (publikacja z 26.03.2026 r.)",
+            "slug": null,
+            "provision": "Część A, Tablica A.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2025 r.",
+            "url": "https://www.knf.gov.pl/dane_i_opracowania?articleId=97609&p_id=18",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2025 – część A (plik XLSX)",
+            "slug": null,
+            "provision": "Tablica A.1, wiersz „Zakłady prowadzące działalność”",
+            "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2025_97605.xlsx",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Dane odczytane bezpośrednio z pliku XLSX części A biuletynu: Tablica A.1, wiersz podsumowania – ogółem 20, kapitał krajowy 7, kapitał zagraniczny 13 (sektor prywatny 20, spółki akcyjne 19, TUW 1). Biuletyn 4/2025 opublikowano 26.03.2026 r."
+    },
+    {
+      "id": "q_000010",
+      "answerOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Według Biuletynu Kwartalnego KNF „Rynek ubezpieczeń 4/2025” składka przypisana brutto zakładów ubezpieczeń na życie za 2025 r. wyniosła ok. 24,8 mld zł.",
+        "whyCorrect": "Składka przypisana brutto to suma składek należnych z umów ubezpieczenia za dany okres, przed pomniejszeniem o część przekazaną reasekuratorom. W Tablicy A.3 „Składki zakładów ubezpieczeń na życie” za okres 01.01–31.12.2025 r. łączna składka przypisana brutto wszystkich zakładów na życie wynosi 24 822 027 tys. zł, czyli w zaokrągleniu 24,8 mld zł. Największą część zebrał PZU Życie (ok. 10,7 mld zł). Ta sama tablica podaje też składkę zarobioną na udziale własnym (ok. 24,0 mld zł), ale to inna miara niż składka przypisana brutto, o którą pyta pytanie.",
+        "whyOthersWrong": {
+          "o1": "Kwota 32,4 mld zł znacznie przekracza wartość wykazaną w Tablicy A.3 biuletynu, gdzie składka przypisana brutto zakładów na życie za 2025 r. wynosi ok. 24,8 mld zł.",
+          "o3": "Kwota 23 mld zł jest niższa od wartości z Tablicy A.3 (24 822 027 tys. zł, czyli ok. 24,8 mld zł) i nie odpowiada rocznej składce przypisanej brutto za 2025 r.",
+          "o4": "Kwota 17,8 mld zł nie odpowiada rocznej składce przypisanej brutto zakładów na życie za 2025 r.; biuletyn podaje ok. 24,8 mld zł."
+        },
+        "sources": [
+          {
+            "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2025 (publikacja z 26.03.2026 r.)",
+            "slug": null,
+            "provision": "Część A, Tablica A.3 „Składki zakładów ubezpieczeń na życie”, okres 01.01.2025–31.12.2025",
+            "url": "https://www.knf.gov.pl/dane_i_opracowania?articleId=97609&p_id=18",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2025 – część A (plik XLSX)",
+            "slug": null,
+            "provision": "Tablica A.3, wiersz „Razem”, kolumna „Składka przypisana brutto (w tys. zł)”",
+            "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2025_97605.xlsx",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Tablica A.3, wiersz „Razem”: składka przypisana brutto 24 822 027,32 tys. zł; składka zarobiona na udziale własnym 24 020 542,54 tys. zł. Nie ustalono, skąd pochodzą kwoty z pozostałych wariantów (32,4; 23; 17,8 mld zł) – w wyjaśnieniu nie przypisano im źródła."
+    },
+    {
+      "id": "q_000015",
+      "answerOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Zakład ubezpieczeń odpowiada na reklamację klienta będącego osobą prawną lub spółką nieposiadającą osobowości prawnej w terminie 30 dni od dnia jej otrzymania (art. 16 ust. 1 ustawy o dystrybucji ubezpieczeń).",
+        "whyCorrect": "Reklamacja to wystąpienie klienta, w którym zgłasza on zastrzeżenia do usług podmiotu rynku finansowego. Ustawa o rozpatrywaniu reklamacji przez podmioty rynku finansowego w zakresie ubezpieczeń obejmuje tylko klientów będących osobami fizycznymi (art. 2 pkt 1 lit. a tej ustawy), więc reklamacje osób prawnych i spółek bez osobowości prawnej (np. spółki jawnej) reguluje art. 16 ustawy o dystrybucji ubezpieczeń. Zgodnie z art. 16 ust. 1 zakład ubezpieczeń udziela im odpowiedzi w terminie 30 dni od dnia otrzymania reklamacji, a do zachowania terminu wystarczy wysłanie odpowiedzi przed jego upływem. Wyjątek dotyczy szczególnie skomplikowanych spraw: wtedy zakład wyjaśnia klientowi przyczynę opóźnienia i wskazuje nowy termin, nie dłuższy niż 60 dni od otrzymania reklamacji (art. 16 ust. 3) – stąd w pytaniu „co do zasady”. Jeżeli zakład nie odpowie w terminie, uważa się, że uznał reklamację (art. 16 ust. 4).",
+        "whyOthersWrong": {
+          "o1": "Obowiązek odpowiedzi wynika wprost z art. 16 ust. 1 ustawy o dystrybucji ubezpieczeń i dotyczy także klientów będących osobami prawnymi lub spółkami bez osobowości prawnej. Brak odpowiedzi w terminie oznacza wręcz uznanie reklamacji (art. 16 ust. 4).",
+          "o2": "Obowiązek odpowiedzi nie zależy od tego, czy zakład zobowiązał się do niego w umowie ubezpieczenia – wynika bezpośrednio z ustawy (art. 16 ust. 1 ustawy o dystrybucji ubezpieczeń).",
+          "o3": "Ustawa przewiduje 30 dni, a nie 14 dni – termin 14-dniowy nie występuje w art. 16 ustawy o dystrybucji ubezpieczeń. W sprawach szczególnie skomplikowanych termin może się wydłużyć do 60 dni, a nie skrócić."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+            "slug": "ustawa_dystrybucja_ubezpieczen",
+            "provision": "art. 16 ust. 1, 3 i 4",
+            "url": "https://eli.gov.pl/eli/DU/2017/2486",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+            "slug": "ustawa_reklamacje_rzecznik_finansowy",
+            "provision": "art. 2 pkt 1 lit. a i pkt 2",
+            "url": "https://eli.gov.pl/eli/DU/2015/1348",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Późniejsze zmiany ustawy o reklamacjach (Dz.U. 2026 poz. 1098 i 1206, w życie 2027 r.) nie dotyczą klientów zakładów ubezpieczeń; zmiana ustawy o dystrybucji ubezpieczeń Dz.U. 2026 poz. 644 (w życie 2030 r.) nie dotyczy art. 16."
+    },
+    {
+      "id": "q_000020",
+      "answerOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Pośrednik ubezpieczeniowy to agent ubezpieczeniowy, agent oferujący ubezpieczenia uzupełniające, broker ubezpieczeniowy i broker reasekuracyjny, którzy za wynagrodzeniem wykonują dystrybucję ubezpieczeń albo dystrybucję reasekuracji (art. 3 ust. 1 pkt 15 ustawy o dystrybucji ubezpieczeń).",
+        "whyCorrect": "Art. 3 ust. 1 pkt 15 ustawy o dystrybucji ubezpieczeń definiuje pośrednika ubezpieczeniowego jako agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające, brokera ubezpieczeniowego oraz brokera reasekuracyjnego, którzy wykonują dystrybucję ubezpieczeń albo dystrybucję reasekuracji za wynagrodzeniem. Agent oferujący ubezpieczenia uzupełniające to przedsiębiorca, dla którego sprzedaż ubezpieczeń jest działalnością uboczną i dotyczy ubezpieczeń uzupełniających jego towary lub usługi (art. 3 ust. 1 pkt 1). Broker reasekuracyjny to broker z zezwoleniem KNF na działalność brokerską w zakresie reasekuracji (art. 3 ust. 1 pkt 4). Tylko ten wariant wymienia wszystkie cztery kategorie i oba rodzaje dystrybucji, więc jest definicją kompletną; te same cztery kategorie podlegają wpisowi do rejestru pośredników ubezpieczeniowych (art. 52 ust. 1).",
+        "whyOthersWrong": {
+          "o1": "Wariant ograniczony do agenta ubezpieczeniowego i brokera ubezpieczeniowego jest niepełny: pomija agenta oferującego ubezpieczenia uzupełniające, brokera reasekuracyjnego oraz dystrybucję reasekuracji, które wymienia art. 3 ust. 1 pkt 15.",
+          "o2": "Ustawowa definicja nie wymienia banku jako odrębnej kategorii pośrednika. Wariant z bankiem pomija ponadto brokera reasekuracyjnego i dystrybucję reasekuracji.",
+          "o4": "Zakład ubezpieczeń i zakład reasekuracji nie są pośrednikami – ustawa zalicza je do dystrybutorów ubezpieczeń i dystrybutorów reasekuracji (art. 3 ust. 1 pkt 7 i 8). Ten wariant pomija też agenta oferującego ubezpieczenia uzupełniające."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+            "slug": "ustawa_dystrybucja_ubezpieczen",
+            "provision": "art. 3 ust. 1 pkt 1, 4, 7, 8 i 15; art. 52 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2017/2486",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Zmiana Dz.U. 2026 poz. 644 (w życie 2030-01-10) dodaje w art. 3 ust. 1 tylko pkt 18a (definicja rozporządzenia 2023/2859) i nie zmienia definicji pośrednika."
+    },
+    {
+      "id": "q_000031",
+      "answerOptionId": "o3",
+      "confidence": "low",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Według raportu PIU „Polski rynek bancassurance 4 kw. 2025” kanał bancassurance w Dziale II zanotował w 2025 r. spadek: składka przypisana brutto wyniosła 2,5 mld zł (dynamika 96% r/r), a udział kanału w składce Działu II zmalał o 0,4 punktu procentowego, do 3,8%.",
+        "whyCorrect": "Bancassurance to sprzedaż ubezpieczeń klientom banków przez sieć dystrybucji banku, a Dział II obejmuje ubezpieczenia majątkowe i pozostałe ubezpieczenia osobowe (poza ubezpieczeniami na życie). W podsumowaniu raportu PIU z 6 marca 2026 r. (s. 3) dla Działu II podano, że składka przypisana brutto w kanale bancassurance wynosi 2,5 mld zł, „co odpowiada dynamice 96% r/r”, a udział składki bancassurance w Dziale II wynosi 3,8% („spadek o 0,4 p% w porównaniu do 2024”). Spośród wariantów tylko „spadek o 0,4%” zgadza się zarówno z kierunkiem zmiany, jak i z liczbą podaną w raporcie. Uwaga: 0,4 to spadek udziału kanału w składce Działu II, liczony w punktach procentowych. Sama składka bancassurance w Dziale II spadła o ok. 4% – z 2 620 mln zł w 2024 r. do 2 514 mln zł w 2025 r. (s. 25 raportu). Pytanie najpewniej utożsamia te dwie wielkości, dlatego odpowiedź jest niepewna.",
+        "whyOthersWrong": {
+          "o1": "Raport nie wykazuje wzrostu: składka bancassurance w Dziale II spadła (dynamika 96% r/r, z 2 620 do 2 514 mln zł), a udział kanału w składce Działu II zmalał o 0,4 p.p. Wartość 1,7% nie występuje w podsumowaniu raportu dla Działu II.",
+          "o2": "Kierunek zmiany jest błędny: raport wskazuje spadek – zarówno składki (dynamika 96% r/r), jak i udziału kanału w składce Działu II (o 0,4 p.p.).",
+          "o4": "Kierunek (spadek) się zgadza, ale liczba nie: składka spadła o ok. 4%, a udział kanału w składce Działu II o 0,4 p.p. Wartość 1,7% nie występuje w podsumowaniu raportu dla Działu II."
+        },
+        "sources": [
+          {
+            "act": "Polska Izba Ubezpieczeń, Raport PIU „Polski rynek bancassurance 4 kwartał 2025” (Warszawa, 6 marca 2026 r.)",
+            "slug": null,
+            "provision": "s. 3 „Podsumowanie” (Dział II) oraz s. 25 „Kanał bancassurance Dział II” (składka 2023–2025 w mln zł)",
+            "url": "https://piu.org.pl/wp-content/uploads/2026/03/Raport_BA_4kw2025.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Polska Izba Ubezpieczeń, „Polski rynek bancassurance 4 kw. 2025. Podsumowanie roku” (komunikat z 6 marca 2026 r.)",
+            "slug": null,
+            "provision": "Dział II: „Składka przypisana brutto wynosi 2,5 mld zł, co odpowiada dynamice 96% r/r”; „Udział składki bancassurance w Dziale II wynosi 3,8% (spadek o 0,4 p% w porównaniu do 2024)”",
+            "url": "https://piu.org.pl/polski-rynek-bancassurance-4-kw-2025-podsumowanie-roku/",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "DO WERYFIKACJI (needs_review). Pytanie pyta o zmianę składki przypisanej brutto w Dziale II, a według raportu PIU składka spadła o ok. 4% (2 620 → 2 514 mln zł; dynamika 96% r/r). Żaden wariant nie podaje 4%. Liczba 0,4 występuje w raporcie wyłącznie jako spadek udziału bancassurance w składce Działu II w punktach procentowych (4,2% → 3,8%). Wybrano „spadek o 0,4%” jako jedyny wariant zgodny z kierunkiem i liczbą z raportu – pytanie prawdopodobnie myli zmianę udziału ze zmianą składki (albo 0,4 to błąd zapisu 4%). Wartość 1,7% nie występuje w raporcie w odniesieniu do Działu II. Jeżeli klucz KNF wskaże inny wariant, warto sprawdzić, czy autor pytania korzystał z innej wersji raportu."
+    },
+    {
+      "id": "q_000047",
+      "answerOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Zasady wykonywania zawodu aktuariusza określa ustawa o działalności ubezpieczeniowej i reasekuracyjnej (art. 1 ust. 2 pkt 1).",
+        "whyCorrect": "Art. 1 ust. 2 pkt 1 ustawy z 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej stanowi wprost, że ustawa określa zasady wykonywania zawodu aktuariusza. Szczegóły zawiera art. 68 i kolejne: aktuariuszem jest osoba fizyczna wykonująca czynności z zakresu matematyki ubezpieczeniowej, finansowej i statystyki, wpisana do rejestru aktuariuszy prowadzonego przez organ nadzoru, czyli KNF. Do rejestru może być wpisana m.in. osoba, która ukończyła studia wyższe, co najmniej przez rok wykonywała takie czynności pod kierunkiem aktuariusza i zdała egzamin aktuarialny (art. 68 ust. 3). Ta sama ustawa reguluje też funkcję aktuarialną w zakładzie ubezpieczeń i wymaga, by nadzorował ją aktuariusz (art. 67).",
+        "whyOthersWrong": {
+          "o1": "Ustawa o dystrybucji ubezpieczeń określa zasady dystrybucji ubezpieczeń i reasekuracji (art. 1), czyli działalność agentów, brokerów i zakładów przy sprzedaży ubezpieczeń; nie zawiera przepisów o zawodzie aktuariusza.",
+          "o3": "Ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK reguluje m.in. zasady zawierania i wykonywania umów ubezpieczeń obowiązkowych, np. OC posiadaczy pojazdów (art. 1), oraz działalność UFG i PBUK – nie zawód aktuariusza.",
+          "o4": "W polskim prawie nie obowiązuje odrębna ustawa o zawodzie aktuariusza; zasady tego zawodu zawiera ustawa o działalności ubezpieczeniowej i reasekuracyjnej (art. 1 ust. 2 pkt 1 oraz art. 68 i nast.)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "art. 1 ust. 2 pkt 1; art. 67 ust. 1; art. 68 ust. 1–3",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+            "slug": "ustawa_dystrybucja_ubezpieczen",
+            "provision": "art. 1",
+            "url": "https://eli.gov.pl/eli/DU/2017/2486",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 1",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Brak odrębnej ustawy o zawodzie aktuariusza sprawdzono w API ELI Sejmu (wyszukiwanie aktów z „aktuariusz” w tytule: 45 wyników, żaden nie jest ustawą – są to rozporządzenia wykonawcze, m.in. wydane na podstawie ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Teksty ustawy o dystrybucji ubezpieczeń i ustawy o ubezpieczeniach obowiązkowych nie zawierają słowa „aktuariusz”. Późniejsze zmiany UDUiR (Dz.U. 2026 poz. 846, 176, 644) nie dotyczą art. 1 ani art. 67–68."
+    },
+    {
+      "id": "q_000050",
+      "answerOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Regularny przegląd funkcjonowania produktu ubezpieczeniowego jest obowiązkiem wyłącznie twórcy produktu; broker, który produktu nie stworzył, musi natomiast pozyskać od twórcy informacje o produkcie oraz znać produkt i jego rynek docelowy (art. 11 ustawy o dystrybucji ubezpieczeń).",
+        "whyCorrect": "Twórca produktu to podmiot, który zaprojektował produkt ubezpieczeniowy – zakład ubezpieczeń, a czasem także broker lub agent; rynek docelowy to grupa klientów, dla której produkt jest przeznaczony. Art. 11 ust. 4 ustawy o dystrybucji ubezpieczeń nakłada obowiązek regularnego przeglądu funkcjonowania produktu (czy nadal odpowiada potrzebom rynku docelowego i czy strategia dystrybucji jest nadal odpowiednia) tylko na zakład ubezpieczeń, brokera i agenta, „którzy tworzą produkt ubezpieczeniowy”. Broker niebędący twórcą jest dla tego produktu jedynie dystrybutorem ubezpieczeń (art. 3 ust. 1 pkt 8), a dystrybutora dotyczą art. 11 ust. 6 i 7: pozyskanie informacji od twórcy oraz wiedza o produkcie i rynku docelowym. Rozporządzenie delegowane (UE) 2017/2358 wymaga od dystrybutora tylko regularnego przeglądu własnych rozwiązań w zakresie dystrybucji produktów (art. 10 ust. 6), a nie przeglądu funkcjonowania samego produktu.",
+        "whyOthersWrong": {
+          "o2": "Stosowanie rozwiązań zapewniających uzyskanie od twórcy informacji o produkcie, procesie jego zatwierdzania i rynku docelowym to obowiązek każdego dystrybutora ubezpieczeń, także brokera niebędącego twórcą (art. 11 ust. 6 w zw. z ust. 5 ustawy o dystrybucji ubezpieczeń).",
+          "o3": "Art. 11 ust. 7 ustawy o dystrybucji ubezpieczeń wprost wymaga, by dystrybutor ubezpieczeń posiadał wiedzę o produkcie ubezpieczeniowym – dotyczy to również brokera, który produktu nie stworzył.",
+          "o4": "Ten sam art. 11 ust. 7 wymaga, by dystrybutor ubezpieczeń posiadał wiedzę o określonym rynku docelowym produktu, więc broker niebędący twórcą ma taki obowiązek."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+            "slug": "ustawa_dystrybucja_ubezpieczen",
+            "provision": "art. 11 ust. 4–8; art. 3 ust. 1 pkt 8",
+            "url": "https://eli.gov.pl/eli/DU/2017/2486",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie delegowane Komisji (UE) 2017/2358 z dnia 21 września 2017 r. uzupełniające dyrektywę (UE) 2016/97 w odniesieniu do wymogów w zakresie nadzoru nad produktami i zarządzania produktami (POG)",
+            "slug": "rozporzadzenie_pog",
+            "provision": "art. 10 ust. 6",
+            "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02017R2358-20220802",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Art. 11 ust. 1–7 nie stosuje się do produktów obejmujących duże ryzyka (art. 11 ust. 8) – pytanie tego nie rozróżnia, ale nie wpływa to na wybór odpowiedzi. Zmiana Dz.U. 2026 poz. 644 (w życie 2030 r.) nie dotyczy art. 11."
+    },
+    {
+      "id": "q_000071",
+      "answerOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Do rejestru pośredników ubezpieczeniowych wpisuje się agentów ubezpieczeniowych, agentów oferujących ubezpieczenia uzupełniające, brokerów ubezpieczeniowych i brokerów reasekuracyjnych – nie wpisuje się osób wykonujących czynności dystrybucyjne zakładu ubezpieczeń (art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń).",
+        "whyCorrect": "Art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń wymienia podmioty podlegające wpisowi do rejestru pośredników ubezpieczeniowych: agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające, brokera ubezpieczeniowego i brokera reasekuracyjnego. Rejestr ten prowadzi KNF w systemie rejestracji internetowej i składa się z rejestru agentów oraz rejestru brokerów (art. 52 ust. 2 i 3). Osoba wykonująca czynności dystrybucyjne zakładu ubezpieczeń to osoba fizyczna, przy pomocy której sam zakład sprzedaje swoje ubezpieczenia; musi ona spełniać wymogi z art. 19 ust. 1 (m.in. niekaralność, co najmniej wykształcenie średnie, egzamin przeprowadzony przez zakład), ale ustawa nie przewiduje jej wpisu do rejestru. Potwierdza to art. 12 ust. 2: obowiązek szkoleniowy takiej osoby liczy się od faktycznego rozpoczęcia czynności, a u osób działających dla agentów i brokerów – od wpisu do rejestru.",
+        "whyOthersWrong": {
+          "o1": "Agent oferujący ubezpieczenia uzupełniające jest wymieniony w art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń i jest wpisywany do rejestru agentów (art. 3 ust. 1 pkt 1 i 17).",
+          "o2": "Broker ubezpieczeniowy podlega wpisowi do rejestru pośredników ubezpieczeniowych (art. 52 ust. 1), a dokładnie do rejestru brokerów; wpis jest wręcz elementem ustawowej definicji brokera (art. 3 ust. 1 pkt 5).",
+          "o3": "Broker reasekuracyjny również podlega wpisowi do rejestru pośredników ubezpieczeniowych (art. 52 ust. 1) – do rejestru brokerów (art. 3 ust. 1 pkt 4 i 18)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+            "slug": "ustawa_dystrybucja_ubezpieczen",
+            "provision": "art. 52 ust. 1–3; art. 19 ust. 1; art. 12 ust. 2; art. 3 ust. 1 pkt 1, 4, 5, 17 i 18",
+            "url": "https://eli.gov.pl/eli/DU/2017/2486",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": ""
+    },
+    {
+      "id": "q_000077",
+      "answerOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Zakład ubezpieczeń działu I lub II może zawrzeć umowę o uczestnictwo w informatycznej bazie danych służącej identyfikacji, weryfikacji i przeciwdziałaniu naruszeniu interesów uczestników rynku ubezpieczeniowego z Ubezpieczeniowym Funduszem Gwarancyjnym (art. 97a ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).",
+        "whyCorrect": "Art. 102a ust. 1 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych powierza UFG (w ustawie: „Fundusz”) tworzenie i prowadzenie informatycznej bazy danych w zakresie niezbędnym do identyfikacji, weryfikacji i przeciwdziałania naruszeniu interesów uczestników rynku ubezpieczeniowego; baza obejmuje m.in. informacje o wypłaconych odszkodowaniach i świadczeniach. Zgodnie z art. 97a ust. 1 zakład ubezpieczeń prowadzący działalność w dziale I (ubezpieczenia na życie) lub dziale II (pozostałe ubezpieczenia osobowe i majątkowe) może zawrzeć z Funduszem umowę o uczestnictwo w tej bazie. Przez czas trwania umowy zakład jest uczestnikiem bazy (art. 97a ust. 2), przekazuje do niej dane i otrzymuje od Funduszu dostęp do zgromadzonych informacji (art. 102a ust. 3 i 4).",
+        "whyOthersWrong": {
+          "o1": "Rzecznik Finansowy działa na rzecz klientów rynku finansowego (m.in. rozpatruje ich wnioski po nieuwzględnionej reklamacji), ale nie prowadzi tej bazy – ustawa powierza ją UFG, a umowę o uczestnictwo zawiera się z Funduszem (art. 97a ust. 1, art. 102a ust. 1).",
+          "o2": "Urząd Ochrony Konkurencji i Konsumentów nie prowadzi bazy danych rynku ubezpieczeniowego; art. 97a ust. 1 wskazuje jako stronę umowy o uczestnictwo wyłącznie Fundusz, czyli UFG.",
+          "o3": "KNF jest organem nadzoru nad rynkiem ubezpieczeniowym, ale nie prowadzi tej bazy i nie zawiera umów o uczestnictwo w niej – ustawa powierza to UFG (art. 97a ust. 1, art. 102a ust. 1)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 97a ust. 1 i 2; art. 102a ust. 1, 3 i 4",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+            "slug": "ustawa_reklamacje_rzecznik_finansowy",
+            "provision": "art. 1 pkt 2; art. 10 pkt 3",
+            "url": "https://eli.gov.pl/eli/DU/2015/1348",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Późniejsza zmiana Dz.U. 2025 poz. 1843 (w życie 2026-06-24) dotyczy pojazdów zautomatyzowanych i nie zmienia art. 97a ani 102a."
+    },
+    {
+      "id": "q_000078",
+      "answerOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Informacje o skargach na działalność zakładu ubezpieczeń, zawarte w dodatkowym sprawozdaniu finansowym i statystycznym, zakład przekazuje również Rzecznikowi Finansowemu, który je ujawnia (art. 336 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
+        "whyCorrect": "Art. 336 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej zobowiązuje zakład ubezpieczeń do przedstawiania organowi nadzoru, czyli KNF, dodatkowego sprawozdania finansowego i statystycznego – z informacjami specyficznymi dla Polski, nieobjętymi harmonizacją w Unii Europejskiej. Według art. 336 ust. 2 sprawozdanie zakładu ubezpieczeń obejmuje również informacje o skargach na jego działalność oraz o sporach sądowych z jego udziałem. Ten sam przepis stanowi, że informacje dotyczące skarg zakład przekazuje również Rzecznikowi Finansowemu, a Rzecznik Finansowy ujawnia te informacje. Publiczne ujawnienie jest więc zadaniem Rzecznika Finansowego, a nie KNF ani samego zakładu.",
+        "whyOthersWrong": {
+          "o1": "Przepis wprost przewiduje ujawnienie tych informacji: zgodnie z art. 336 ust. 2 Rzecznik Finansowy ujawnia informacje dotyczące skarg, które otrzymuje od zakładu.",
+          "o2": "Sprawozdanie trafia do KNF, ale ustawa nie każe KNF ujawniać informacji o skargach – według art. 336 ust. 2 robi to Rzecznik Finansowy, któremu zakład również je przekazuje.",
+          "o4": "Ustawa nie uzależnia ujawnienia od żądania organu nadzoru ani nie nakłada obowiązku publikacji na zakład; informacje o skargach ujawnia Rzecznik Finansowy (art. 336 ust. 2)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "art. 336 ust. 1 i 2; art. 3 ust. 1 pkt 23",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Sprawdzono późniejsze zmiany UDUiR: Dz.U. 2026 poz. 846 (art. 35 ust. 6b), poz. 176 (art. 81), poz. 644 (art. 3, 174, 222da; w życie 2030-01-10) – żadna nie dotyczy art. 336."
+    }
+  ]
+}
