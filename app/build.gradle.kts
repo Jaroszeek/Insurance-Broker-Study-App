@@ -7,7 +7,7 @@ plugins {
 }
 
 // Release signing: keystore.properties lives OUTSIDE the repo (path in env BROKER_KEYSTORE_PROPS
-// or ../../keystore/keystore.properties relative to the project). Never commit keys.
+// or ../BrokerStudyKeystore/keystore.properties next to the project folder). Never commit keys.
 val keystorePropsFile = file(System.getenv("BROKER_KEYSTORE_PROPS") ?: "${rootDir}/../BrokerStudyKeystore/keystore.properties")
 val keystoreProps = Properties().apply { if (keystorePropsFile.exists()) keystorePropsFile.inputStream().use { load(it) } }
 
@@ -41,8 +41,9 @@ android {
     buildTypes {
         release {
             optimization {
+                // Full R8 optimization. (Experimental packageScope = androidx/kotlin only crashed at startup
+                // with IllegalAccessError between optimized and non-optimized classes.)
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
             if (keystorePropsFile.exists()) signingConfig = signingConfigs.getByName("release")
         }

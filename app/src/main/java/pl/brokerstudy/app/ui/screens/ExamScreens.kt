@@ -12,6 +12,8 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -245,8 +247,11 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
                     val label = "${it.position + 1}${if (it.flagged) " F" else ""}"
                     val desc = "Pytanie ${it.position + 1}, ${if (answeredIt) "z odpowiedzią" else "bez odpowiedzi"}${if (it.flagged) ", oznaczone" else ""}"
                     val go = { vm.goTo(it.position); showGrid = false }
-                    if (answeredIt) Button(onClick = go, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = desc }) { Text(label) }
-                    else OutlinedButton(onClick = go, modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = desc }) { Text(label) }
+                    // Equal-width cells (widthIn) so one- and two-digit numbers line up in a grid.
+                    val cell = Modifier.heightIn(min = 48.dp).widthIn(min = 72.dp).semantics { contentDescription = desc }
+                    val pad = PaddingValues(horizontal = Spacing.xs)
+                    if (answeredIt) Button(onClick = go, modifier = cell, contentPadding = pad) { Text(label) }
+                    else OutlinedButton(onClick = go, modifier = cell, contentPadding = pad) { Text(label) }
                 }
             }
         } else Column(Modifier.weight(1f).verticalScroll(scroll).padding(Spacing.l)) {

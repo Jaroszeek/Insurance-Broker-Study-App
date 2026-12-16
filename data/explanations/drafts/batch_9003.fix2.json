@@ -1,0 +1,77 @@
+{
+  "batch": 9003,
+  "questions": [
+    {
+      "id": "q_000459",
+      "finalOptionId": "o1",
+      "confidence": "medium",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Franszyza czasowa, wyrażona w dniach, jest typowa dla ubezpieczeń utraty zysku – wskutek przerwy w działalności (business interruption) oraz wskutek opóźnionego rozpoczęcia działalności po szkodzie na budowie (ALOP).",
+        "whyCorrect": "Franszyza czasowa odpowiada określonej liczbie dni od zdarzenia, za które ubezpieczyciel nie płaci odszkodowania, więc skutki krótkich przestojów ponosi sam ubezpieczony. Najlepiej pasuje do ubezpieczeń, w których szkodą jest strata narastająca z każdym dniem przestoju: utrata zysku wskutek przerwy w działalności (business interruption) oraz utrata przyszłego zysku inwestora wskutek opóźnienia rozpoczęcia działalności po szkodzie w budowie (advance loss of profits, ALOP). Na przykład OWU ryzyk budowy-montażu Warty (C8392, obowiązujące od 17 maja 2026 roku) w § 2 ust. 2 pkt 10 lit. c przewidują dla Sekcji III, czyli utraty przyszłego zysku brutto inwestora, franszyzę czasową liczoną jako iloczyn średniej dziennej utraty zysku brutto w okresie odszkodowawczym i liczby dni wskazanej w polisie. Okres odszkodowawczy to według § 2 ust. 2 pkt 26 okres zakłóceń działalności, który zaczyna się w planowanym dniu jej rozpoczęcia i trwa, dopóki szkoda w mieniu wpływa ujemnie na obrót i ubezpieczone koszty, nie dłużej niż maksymalny okres odszkodowawczy wskazany w polisie (§ 2 ust. 2 pkt 19). Podobnie OWU Warty dla maszyn i urządzeń (C8042) przewidują franszyzę czasową w ubezpieczeniu utraty zysku wskutek szkody w maszynach (§ 9 ust. 2 pkt 2), a OWU Chubb ubezpieczenia utraty zysku wskutek awarii maszyn przewidują okres wyczekiwania, czyli liczony w dniach roboczych okres od szkody, po którym dopiero zaczyna się odpowiedzialność ubezpieczyciela (§ 2 ust. 1 pkt 16).",
+        "whyOthersWrong": {
+          "o2": "Okres gwarancyjny w ubezpieczeniu CAR (ubezpieczeniu wszystkich ryzyk budowy) to przedłużenie ochrony szkód materialnych w obiekcie na pewien czas po odbiorze robót; w OWU Warty C8392 robią to klauzule rozszerzające ochronę obiektu (Klauzula 004 o okresie konserwacji rozszerzonej i Klauzula 201 o okresie gwarancji), które pozostawiają wysokość franszyzy do ustalenia w polisie. Szkodą jest tu koszt naprawy obiektu, a nie strata narastająca w czasie, dlatego w praktyce stosuje się zwykle franszyzę kwotową lub procentową, a nie liczoną w dniach.",
+          "o3": "Sekcja I ubezpieczenia CAR/EAR, czyli ubezpieczenia wszystkich ryzyk budowy i montażu, obejmuje szkody materialne w robotach budowlano-montażowych, a szkodą jest koszt naprawy lub odtworzenia mienia. Według § 2 ust. 2 pkt 10 lit. a OWU Warty C8392 franszyza w tej sekcji pomniejsza odszkodowanie za wszystkie szkody z jednego zdarzenia i może być kwotowa, procentowa albo czasowa w dniach (liczona jako iloczyn średniej dziennej wartości poniesionych kosztów i liczby dni określonej w polisie), czyli franszyza w dniach jest tu tylko jedną z trzech dopuszczonych form. W praktyce w Sekcji I stosuje się głównie franszyzę kwotową lub procentową, bo szkodą jest jednorazowy koszt naprawy mienia, a nie strata narastająca z każdym dniem.",
+          "o4": "Szkody powstałe podczas testów, czyli rozruchu i ruchu próbnego montowanych maszyn i instalacji, to szkody materialne w ubezpieczanym mieniu, wyceniane kosztem naprawy lub odtworzenia. W praktyce stosuje się do nich franszyzę kwotową lub procentową, a franszyza liczona w dniach jest typowa dla strat narastających w czasie, takich jak utrata zysku."
+        },
+        "sources": [
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu (C8392), obowiązują od 17.05.2026",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 10 lit. a i lit. c; § 2 ust. 2 pkt 19 lit. a; § 2 ust. 2 pkt 26; Klauzula 004 ust. 5; Klauzula 201 ust. 6",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń (C8042), obowiązują od 17.05.2026",
+            "slug": null,
+            "provision": "§ 9 ust. 2 pkt 2",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku wskutek Awarii Maszyn (I/2026)",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 16",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-utraty-zysku-wskutek-awarii-maszyn.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Odpowiedź bez zmian (o1), zgodnie z recenzją. Uzasadnienie dla treści o Sekcji I CAR/EAR: usunięto niepoparte tekstem OWU zdanie, że franszyza w dniach z § 2 ust. 2 pkt 10 lit. a C8392 'dotyczy kosztów rozłożonych w czasie, a nie samej szkody w mieniu' (lit. a mówi, że franszyza pomniejsza odszkodowanie za wszystkie szkody z jednego zdarzenia w Sekcji I; z kosztów liczy się tylko jej wysokość), oraz własną glosę do 'okresu odszkodowawczego' (lit. a go nie definiuje, a definicja z pkt 26 dotyczy wyłącznie Sekcji III); zdanie przepisano jako wierne streszczenie lit. a. W whyCorrect poprawiono rozwinięcie ALOP na 'advance loss of profits' i doprecyzowano objaśnienie okresu odszkodowawczego w Sekcji III zgodnie z § 2 ust. 2 pkt 26 C8392 (zaczyna się w planowanym dniu rozpoczęcia działalności); przy Chubb dodano, że okres wyczekiwania liczy się w dniach roboczych (§ 2 ust. 1 pkt 16). W źródle C8392 wskazano dokładne ustępy klauzul (004 ust. 5, 201 ust. 6) i dodano § 2 ust. 2 pkt 19 lit. a (maksymalny okres odszkodowawczy określony w dokumencie ubezpieczenia). Długie trzecie zdanie whyCorrect podzielono na dwa. Wszystkie trzy PDF-y pobrane ponownie 16.12.2026 (HTTP 200), cytowane jednostki przeczytane w tekście."
+    },
+    {
+      "id": "q_000767",
+      "finalOptionId": "o2",
+      "confidence": "low",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W ujęciu przyjętym w tym wyjaśnieniu EML (Estimated Maximum Loss, szacowana maksymalna szkoda) to prawdopodobna maksymalna szkoda przy normalnych okolicznościach i działających zabezpieczeniach, czyli scenariusz najbardziej prawdopodobny, a nie najgorszy możliwy, choć pytanie nie ma oficjalnego klucza KNF, a definicje rynkowe są sprzeczne.",
+        "whyCorrect": "EML to jedna z miar używanych przy ocenie ryzyka pożarowego, czyli przy szacowaniu, jak dużą stratę może spowodować jeden pożar w danym obiekcie; jej znaczenia nie określa żaden przepis, a do tego pytania nie ma oficjalnego klucza KNF. Austriacka encyklopedia ubezpieczeniowa VersicherungsWiki określa EML jako prawdopodobną maksymalną szkodę, z którą trzeba się liczyć przy normalnych okolicznościach i przy działających środkach ograniczających szkodę, na przykład gdy tryskacze w czasie pożaru spełniają swoje zadanie, bez uwzględniania nadzwyczajnych okoliczności („szkoda normalna”). Źródło to podaje jako przykład tylko tryskacze, czyli zabezpieczenie aktywne (urządzenie, które musi samo zadziałać), i nie wspomina osobno o zabezpieczeniach pasywnych (elementach budynku, które same ograniczają pożar, np. ścianach i drzwiach oddzielenia pożarowego), więc to, że działają także one, jest wnioskiem. Spośród podanych odpowiedzi tak rozumianą EML oddaje jednak tylko opis najbardziej prawdopodobnego scenariusza z działającymi zabezpieczeniami aktywnymi i pasywnymi. Również definicja londyńska, zaproponowana na początku lat 70. przez Reinsurance Offices' Association (ROA) na której według artykułu WTW rynek na ogół się opiera, ujmuje EML jako stratę mieszczącą się w granicach prawdopodobieństwa, z pominięciem katastrof i rzadkich zbiegów okoliczności, a nie jako najgorszy możliwy przypadek. Ta sama definicja zakłada jednak przy liczeniu EML awarię automatycznych urządzeń gaśniczych, takich jak tryskacze, przy zachowaniu szczelnych ścian oddzielenia pożarowego, więc definicje rynkowe są sprzeczne i wskazaną odpowiedź należy traktować jako roboczą, do czasu potwierdzenia.",
+        "whyOthersWrong": {
+          "o1": "Sformułowanie o „maksymalnie najmniej korzystnym scenariuszu” nie pasuje do EML, bo obie cytowane definicje wyłączają nadzwyczajne lub katastrofalne zbiegi okoliczności, a artykuł WTW opisuje stratę przy najbardziej niekorzystnym zbiegu okoliczności, gdy pożar zatrzymują dopiero przeszkody nie do przejścia, jako Possible Maximum Loss (możliwą maksymalną szkodę). W części dotyczącej zabezpieczeń ta treść jest jednak bliska definicji londyńskiej (ROA), według której przy liczeniu EML zakłada się awarię tryskaczy, a wytrzymują szczelne ściany oddzielenia pożarowego, dlatego to pytanie pozostaje sporne.",
+          "o3": "Wśród miar szkody zestawionych w artykule WTW żadna nie zakłada, że zabezpieczenia aktywne, takie jak tryskacze, zadziałają, a zawiodą pasywne, a najłagodniejsza z nich (Normal Loss Expectancy, oczekiwana szkoda normalna) zakłada działanie wszystkich zabezpieczeń. Także VersicherungsWiki nie opisuje EML jako scenariusza z zawodzącymi zabezpieczeniami pasywnymi.",
+          "o4": "Scenariusz, w którym nie działa żadne zabezpieczenie, ani aktywne, ani pasywne, to najgorszy możliwy przypadek, a obie cytowane definicje EML wyłączają takie skrajne zbiegi okoliczności: VersicherungsWiki pomija nadzwyczajne okoliczności, a definicja londyńska (ROA) – katastrofy i rzadkie zbiegi okoliczności. Nawet w tej ostrzejszej definicji londyńskiej przy liczeniu EML szczelne ściany oddzielenia pożarowego co do zasady wytrzymują pożar, więc EML nie zakłada awarii wszystkich zabezpieczeń."
+        },
+        "sources": [
+          {
+            "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+            "slug": null,
+            "provision": "hasło „EML – Estimated Maximum Loss” (definicja, przykład z tryskaczami, pominięcie nadzwyczajnych okoliczności – „Normalschaden”)",
+            "url": "https://www.versicherungswiki.at/eml/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+            "slug": null,
+            "provision": "Appendix 1 – Definitions: „Normal Loss Expectancy (NLE)”, „Maximum Foreseeable Loss (MFL)”, „Estimated Maximum Loss (EML)”, „Probable Maximum Loss (PML)”, „Maximum Credible Loss (MCL)”, „Maximum Amount Subject (MAS)”, „Possible Maximum Loss (PML)”, „Catastrophic Loss (CL)”",
+            "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Odpowiedź bez zmian (o2), pewność niska, status needs_review (nie confirmed) – brak klucza KNF, pytania pokrewne o EML/PML/MPL (q_000220, q_000242, q_000243, q_000297, q_000388, q_000473, q_000562, q_000686, q_000731, q_000826) też nie mają klucza, a źródła rynkowe są sprzeczne. Jedyny pokrewny punkt z kluczem KNF to q_001414 (klucz: PML – możliwa maksymalna szkoda to największa szkoda „na skutek splotu najbardziej niekorzystnych okoliczności”), co wspiera przypisanie sformułowań o „maksymalnie najmniej korzystnym scenariuszu” do Possible Maximum Loss, a nie do EML; to tylko przesłanka, nie umieszczono jej w źródłach. Zgodnie z recenzją złagodzono kategoryczne twierdzenia: (1) summary mówi teraz o 'ujęciu przyjętym w tym wyjaśnieniu' i wprost wskazuje brak klucza i sprzeczność definicji; (2) w whyCorrect zaznaczono, że VersicherungsWiki mówi tylko o działających środkach ograniczających szkodę z przykładem tryskaczy, a działanie zabezpieczeń pasywnych to wniosek; dodano widoczną dla uczącego się informację o braku klucza i sprzeczności definicji; usunięto niepoparte zdanie, że miary bardziej pesymistyczne dają wyższą szkodę niż EML; (3) przy treści 'działają jedynie pasywne' usunięto twierdzenie, że to scenariusz bardziej pesymistyczny niż EML, oraz argument o drzwiach zamykanych elektromagnetycznie; argumentacja opiera się teraz na tym, że obie definicje EML wyłączają nadzwyczajne zbiegi okoliczności, a WTW przypisuje 'najbardziej niekorzystny zbieg okoliczności' do Possible Maximum Loss, z wyraźnym zastrzeżeniem, że w części o zabezpieczeniach treść ta jest bliska definicji ROA; (4) przy treści 'aktywne działają, pasywne zawodzą' usunięto niepoparte twierdzenie o większej niezawodności zabezpieczeń pasywnych i zdanie 'EML zakłada działanie obu rodzajów zabezpieczeń', zastępując je sprawdzalnym stwierdzeniem, że żadna z miar w Appendix 1 artykułu WTW nie przyjmuje takiego układu, a najłagodniejsza (NLE) zakłada działanie wszystkich zabezpieczeń; definicję ROA opisano jako tę, na której według WTW rynek 'na ogół się opiera' ('generally finds orientation'); (5) przy treści 'nic nie działa' dodano, że nawet według ROA szczelne ściany oddzielenia pożarowego co do zasady wytrzymują. Źródło WTW rozszerzono na Appendix 1 (wszystkie przytoczone miary). Oba URL-e pobrane ponownie 16.12.2026 (HTTP 200), cytowane fragmenty przeczytane.",
+      "notes": "NEEDS_REVIEW: brak klucza KNF, a źródła rynkowe są sprzeczne (VersicherungsWiki: EML przy działających środkach ograniczających szkodę; definicja londyńska ROA wg WTW: EML przy awarii tryskaczy i zachowanych szczelnych ścianach oddzielenia pożarowego). o2 to odpowiedź robocza – status nie może być confirmed. Przesłanki dodatkowe (nie w źródłach): spójność z brzmieniem q_000826 (Possible Maximum Loss), w którym ta sama treść 'działają jedynie pasywne' jest jedną z odpowiedzi, oraz nieoficjalne materiały szkoleniowe opisane w fix1."
+    }
+  ]
+}
