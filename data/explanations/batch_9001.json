@@ -1,0 +1,570 @@
+{
+ "batch": 9001,
+ "questions": [
+  {
+   "id": "q_001433",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Pierwsze towarzystwa ubezpieczeń na życie powstały w Anglii, w Londynie: za pierwsze na świecie uważa się Amicable Society z 1706 r., a w 1762 r. powstało tam towarzystwo wzajemne Equitable, które zaczęło zawierać długoterminowe umowy na życie.",
+    "whyCorrect": "Ubezpieczenia na życie rozwinęły się później niż morskie i ogniowe, bo do obliczenia składki potrzebne były dane o śmiertelności i rachunek prawdopodobieństwa, rozwijane dopiero na przełomie XVII i XVIII w. Według opracowania Polskiej Izby Ubezpieczeń pierwsze profesjonalne zakłady ubezpieczeń na życie powstały właśnie w Anglii, a założone w 1762 r. w Londynie towarzystwo wzajemne Equitable rozpoczęło zawieranie długoterminowych umów na życie. Jeszcze wcześniej, w 1706 r., w Londynie powstało Amicable Society for a Perpetual Assurance Office, uważane za pierwsze na świecie towarzystwo ubezpieczeń na życie. Podobne zakłady powstały dopiero później w USA, Francji i innych krajach Europy.",
+    "whyOthersWrong": {
+     "o2": "Holandia (Niderlandy) była w XV i XVI w. jednym z etapów, przez które centrum żeglugi i ubezpieczeń morskich przesuwało się znad Morza Śródziemnego do Anglii. Nie tam jednak powstało pierwsze towarzystwo ubezpieczeń na życie.",
+     "o3": "Niemcy kojarzą się z wczesnym rozwojem ubezpieczeń ogniowych: od końca XVII w. prowadziły je tam specjalne zakłady zwane socjetami, często przy pomocy państwa. Pierwsze towarzystwo ubezpieczeń na życie powstało jednak w Anglii.",
+     "o4": "Włochy to kolebka ubezpieczenia morskiego: najstarsze zachowane umowy pochodzą z Genui (1347 r.), Pizy i Florencji, a z włoskiego pochodzi też słowo „polisa”. Z ubezpieczeniami na życie i pierwszym towarzystwem tego rodzaju łączy się natomiast Anglia."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, „Historia ubezpieczeń – na świecie i w Polsce”",
+      "slug": null,
+      "provision": "fragmenty o rozwoju ubezpieczeń morskich, ogniowych i na życie (Equitable, Londyn 1762)",
+      "url": "https://piu.org.pl/public/upload/ibrowser/historia_ubezpieczen_-_na_swiecie_i_w_polsce.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia (EN): Amicable Society for a Perpetual Assurance Office (z przypisami do historii firmy publikowanej przez Aviva oraz Encyclopaedia Britannica, 1888)",
+      "slug": null,
+      "provision": "wstęp artykułu: „considered the first life insurance company in the world”, założone w 1706 r. w Londynie",
+      "url": "https://en.wikipedia.org/wiki/Amicable_Society_for_a_Perpetual_Assurance_Office",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "solver2": "o1",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (Anglia) zgodna z kluczem KNF i ze źródłami. Sprawdzono PDF PIU (pobrany, HTTP 200): Equitable w Londynie 1762, pierwsze profesjonalne zakłady na życie „przede wszystkim w Anglii”, później USA i Francja, Holandia jako etap przesuwania się centrum ubezpieczeń morskich w XV–XVI w., socjety ogniowe w Niemczech od końca XVII w., Genua 1347 / Piza / Florencja, „polizza”. Wikipedia EN: Amicable Society „is considered the first life insurance company in the world”, założone 1706 w Londynie – cytat dosłowny. Trzy błędne opcje omówione poprawnie, brak odwołań do liter. Uwagi drobne: (1) drugim źródłem jest Wikipedia, a nie strona oficjalna; (2) PIU pisze „przede wszystkim w Anglii”, wyjaśnienie wzmacnia to do „właśnie w Anglii”."
+    }
+   }
+  },
+  {
+   "id": "q_001929",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Koinonia to starożytne zrzeszenia (opisywane jako greckie lub fenickie), których członkowie wspólnie pokrywali straty powstałe przy przewozie towarów morzem.",
+    "whyCorrect": "Koinonia to jedna z najstarszych form wspólnego ponoszenia ryzyka, poprzedzających właściwe ubezpieczenia; nazwa pochodzi z greki. W. Bednaruk w artykule o historii ubezpieczeń morskich opisuje „zrzeszenia Fenicjan zwane koinonia (ugoda morska, przymierze)”, których celem było wspólne pokrywanie strat poniesionych przy przewożeniu towarów drogą morską. Mechanizm opierał się na wzajemności: stratę jednego uczestnika rozkładano na wszystkich. Podobną myśl wyraża awaria wspólna z prawa rodyjskiego (Lex Rhodia de iactu): wartość towaru wyrzuconego za burtę dla ratowania statku ponoszą wspólnie wszyscy uczestnicy wyprawy.",
+    "whyOthersWrong": {
+     "o1": "Koinonia nie była zrzeszeniem kupców flandryjskich: to instytucja starożytna, którą źródła łączą z Fenicjanami (sama nazwa jest grecka), a nie z Flandrią. Opis wspólnego pokrywania strat w transporcie morskim pasuje, ale przypisuje tę formę niewłaściwemu miejscu i epoce.",
+     "o2": "Koinonia nie ma związku z Hanzą, która działała w północnej Europie i znacznie później niż starożytni Fenicjanie i Grecy. Nazwa koinonia odnosi się do zrzeszeń starożytnych, nie do wspólnoty armatorów hanzeatyckich.",
+     "o4": "Koinonia dotyczyła strat w transporcie morskim, a nie szkód ogniowych, i nie była zakładem w miastach włoskich. Z Włochami łączy się narodziny ubezpieczenia morskiego w formie polis (najstarsza zachowana umowa z Genui z 1347 r.), a zaczątki ubezpieczeń ogniowych opisuje się w związku z gildiami i kasami ogniowymi, zwłaszcza w Niemczech."
+    },
+    "sources": [
+     {
+      "act": "W. Bednaruk, „Wpływ ubezpieczeń na rozwój transportu morskiego w epoce wczesnonowożytnej”, Teka Komisji Prawniczej PAN Oddział w Lublinie, t. XI, 2018, nr 2, s. 19–27",
+      "slug": null,
+      "provision": "rozdział „Początki ubezpieczeń w transporcie morskim”",
+      "url": "https://ojs.academicon.pl/tkppan/article/download/6075/6346/19460",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, „Historia ubezpieczeń – na świecie i w Polsce”",
+      "slug": null,
+      "provision": "fragmenty o awarii wspólnej, ubezpieczeniach morskich (Genua 1347) i ogniowych",
+      "url": "https://piu.org.pl/public/upload/ibrowser/historia_ubezpieczen_-_na_swiecie_i_w_polsce.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "solver2": "o3",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Artykuł W. Bednaruka (Teka Kom. Praw. OL PAN, t. XI, 2018, nr 2, s. 19–27; PDF pobrany, HTTP 200) zawiera w rozdziale „Początki ubezpieczeń w transporcie morskim” dosłownie: „zrzeszenia Fenicjan zwane koinonia (ugoda morska, przymierze)” oraz cel: wspólne pokrywanie strat przy przewozie towarów morzem. Lex Rhodia de iactu, Genua 1347 i kasy ogniowe/Niemcy potwierdzone w opracowaniu PIU. Odpowiedź zgodna z kluczem KNF, trzy błędne opcje omówione trafnie (Flandria, Hanza, włoskie zakłady ogniowe), brak odwołań do liter."
+    }
+   }
+  },
+  {
+   "id": "q_001746",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Przy ubezpieczeniach z grupy 3 działu I (ubezpieczenia na życie z ubezpieczeniowym funduszem kapitałowym lub ze świadczeniem opartym na indeksach) przepisy określają tylko minimalny zakres danych w ankiecie badającej potrzeby klienta; urzędowego wzoru ankiety nie ma.",
+    "whyCorrect": "Grupa 3 działu I załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej to ubezpieczenia na życie związane z ubezpieczeniowym funduszem kapitałowym (UFK, czyli z częścią inwestycyjną) oraz ubezpieczenia na życie, w których świadczenie zależy od indeksów lub innych wartości bazowych. Zgodnie z art. 21 ust. 1 tej ustawy przed zawarciem takiej umowy zakład ubezpieczeń zbiera od ubezpieczającego, w formie ankiety, informacje o jego potrzebach, wiedzy i doświadczeniu w dziedzinie ubezpieczeń na życie oraz o sytuacji finansowej; przy umowie na cudzy rachunek robi to wobec ubezpieczonego (art. 21 ust. 2). Art. 21 ust. 8 upoważnia ministra właściwego do spraw instytucji finansowych do określenia w rozporządzeniu „minimalnego zakresu danych zamieszczanych w ankiecie”. Na tej podstawie wydano rozporządzenie Ministra Finansów z dnia 2 lutego 2016 r. (Dz.U. 2016 poz. 167), które według § 1 „określa minimalny zakres danych zamieszczanych w ankiecie dotyczącej potrzeb, wiedzy i doświadczenia” klienta. Rozporządzenie nie zawiera wzoru ankiety: każdy zakład sam ją projektuje, byle obejmowała co najmniej wymagane dane.",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie delegowane Komisji (UE) 2017/2359 dotyczy ubezpieczeniowych produktów inwestycyjnych, ale nie zawiera wzoru ankiety. W art. 9 ust. 1 zostawia pośrednikom i zakładom ubezpieczeń samodzielne określenie zakresu informacji, jakie trzeba uzyskać od klienta przy doradztwie.",
+     "o3": "Ustawa nie odsyła do żadnego wzoru ankiety w wytycznych EIOPA. Minimalny zakres danych ankiety ustala krajowy minister w rozporządzeniu wydanym na podstawie art. 21 ust. 8 ustawy o działalności ubezpieczeniowej i reasekuracyjnej.",
+     "o4": "Minister Finansów rzeczywiście wydał rozporządzenie, ale określił w nim tylko minimalny zakres danych, a nie wzór ankiety. Art. 21 ust. 8 ustawy nie upoważnia do ustalenia wzoru; treść i układ ankiety ustala zakład ubezpieczeń."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 21 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I, grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 21 ust. 8",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 2 lutego 2016 r. w sprawie minimalnego zakresu danych zamieszczanych w ankiecie dotyczącej potrzeb ubezpieczającego lub ubezpieczonego (Dz.U. 2016 poz. 167)",
+      "slug": null,
+      "provision": "§ 1",
+      "url": "https://eli.gov.pl/eli/DU/2016/167",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie delegowane Komisji (UE) 2017/2359 (IBIP)",
+      "slug": "rozporzadzenie_ibip",
+      "provision": "art. 9 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02017R2359-20220802",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "solver2": "o1",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź zgodna z kluczem KNF i z prawem. Art. 21 ust. 1, 2 i 8 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (t.j. DU/2025/1526) brzmią tak, jak podano; zmiany DU/2026/846 (tylko art. 35), 176 i 644 nie dotyczą art. 21. Grupa 3 działu I załącznika – zgodna. Rozporządzenie MF z 2.02.2016 r. (Dz.U. 2016 poz. 167): tytuł, § 1 (cytat dosłowny) i status „obowiązujący” potwierdzone w api.sejm.gov.pl; akt ma tylko § 1–3, bez załącznika i bez wzoru ankiety. Rozporządzenie 2017/2359: art. 9 ust. 1 zgodny, w tekście brak słów wzór/ankieta/formularz. Trzy błędne opcje omówione poprawnie. Uwaga drobna: cytat z art. 21 ust. 8 podano w cudzysłowie w odmienionej formie („minimalnego zakresu danych zamieszczanych w ankiecie”), ustawa ma mianownik/biernik „minimalny zakres…”."
+    }
+   }
+  },
+  {
+   "id": "q_001518",
+   "officialOptionId": "o3",
+   "currentOptionId": "o1",
+   "status": "changed_by_law",
+   "statusNote": "Klucz KNF (100 000 zł) odpowiadał prawu w dniu egzaminu 2022-06-07 (art. 32 ust. 1 w brzmieniu pierwotnym). Od 2023-01-01 górna granica kary z art. 32 ust. 1 wynosi 1 000 000 zł (Dz.U. 2022 poz. 2640), więc na egzaminie 2023-09-26 klucz był już nieaktualny. Kwota 100 000 zł przetrwała tylko w art. 32 ust. 1b (naruszenie art. 37, obowiązku udziału w pozasądowym postępowaniu); pytanie dotyczy ogólnie obowiązków z ustawy o rozpatrywaniu reklamacji, czyli ust. 1, więc poprawna jest kwota 1 000 000 zł. Kwota 10 000 zł nie występuje w tekście ustawy. Nowelizacje DU/2026/1098 (w życie 2027-01-01) i DU/2026/1206 (w życie 2027-01-11) zmieniają tylko art. 2 ustawy. Brzmienie pierwotne i ustawę zmieniającą sprawdzono w tekstach z api.sejm.gov.pl. Drugi niezależny sprawdzający: Akt zmieniający: ustawa z dnia 1 grudnia 2022 r. o zmianie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o Rzeczniku Finansowym oraz niektórych innych ustaw (Dz.U. 2022 poz. 2640, ogłoszona 2022-12-15), art. 1 pkt 16 lit. a i b; wejście w życie 2023-01-01 (art. 40 – pkt 16 nie jest wśród wyjątków; wyjątki to art. 29 ust. 1, art. 30 ust. 2, art. 31 ust. 2 i art. 35 oraz art. 1 pkt 4 lit. c i pkt 13, art. 12 i art. 20). Źródło: https://api.sejm.gov.pl/eli/acts/DU/2022/2640/text.html (ELI: https://eli.gov.pl/eli/DU/2022/2640). PRZED zmianą: art. 32 ust. 1 w brzmieniu pierwotnym (Dz.U. 2015 poz. 1348, https://api.sejm.gov.pl/eli/acts/DU/2015/1348/text.html) i bez zmian w t.j. Dz.U. 2022 poz. 187: „Na podmiot rynku finansowego, który narusza obowiązki nałożone w art. 4 ust. 1, art. 6–10, art. 30 i art. 31, Rzecznik może, w drodze decyzji, nałożyć karę pieniężną do wysokości 100 000 zł”. Między t.j. 2022 poz. 187 a egzaminem 2022-06-07 żadna nowelizacja nie weszła w życie (kolejna, Dz.U. 2022 poz. 1488, dopiero 2022-07-29). PO zmianie: art. 32 ust. 1 – kara do 1 000 000 zł za naruszenie obowiązków z art. 4, art. 6–10, art. 30 i art. 31; dodano ust. 1a (podmiot z art. 25 ust. 1 pkt 1, naruszenie art. 31 – do kwoty z ust. 1) i ust. 1b (naruszenie art. 37, tj. obowiązkowego udziału w postępowaniu pozasądowym – do 100 000 zł). To samo brzmienie w t.j. Dz.U. 2023 poz. 1809 i w obowiązującym t.j. Dz.U. 2026 poz. 823 (research/law/ustawa_reklamacje_rzecznik_finansowy/text.txt, wiersze 757–762; stan prawny 2026-06-10). Późniejsze zmiany nie dotyczą art. 32 i jeszcze nie obowiązują: Dz.U. 2026 poz. 1098 art. 41 zmienia tylko art. 2 pkt 1 lit. c (w życie 2027-01-01), Dz.U. 2026 poz. 1206 art. 26 zmienia tylko art. 2 pkt 3 lit. b (w życie 2027-01-11). Zakład ubezpieczeń jest podmiotem rynku finansowego (art. 2 pkt 3 lit. f). OCENA: (a) klucz KNF (kara do 100 000 zł) był zgodny z prawem na egzaminie 2022-06-07; na egzaminie 2023-09-26 KNF utrzymała ten sam klucz, choć od 2023-01-01 art. 32 ust. 1 przewidywał już 1 000 000 zł – w tym terminie klucz był więc nieaktualny (rozporządzenie o egzaminie brokerskim nie zawiera reguły o innym stanie prawnym, która by go broniła). Klucz stał się błędny wyłącznie wskutek nowelizacji, więc to zmiana prawa, a nie pierwotny błąd klucza. (b) Na dziś (2026-12-16) poprawna jest kara do 1 000 000 zł (o1). UWAGA dla redakcji wyjaśnienia: kwota 100 000 zł nadal występuje w art. 32 ust. 1b, ale tylko dla naruszenia art. 37; trzon pytania („narusza obowiązki wynikające z ustawy”) odpowiada ust. 1 („narusza obowiązki nałożone w…”), a górna granica uprawnienia Rzecznika wobec zakładu ubezpieczeń to 1 000 000 zł, więc odpowiedź o 100 000 zł nie jest dziś poprawna jako odpowiedź ogólna i pytanie nie jest „obsolete”. Kwota 10 000 zł nie występuje w art. 32. Przepis przejściowy (art. 23 Dz.U. 2022 poz. 2640) dotyczy tylko publikacji informacji o karze (ust. 6) i nie wpływa na odpowiedź. Twierdzenia z reconcile (akt, przepis, data, kwoty) potwierdzone samodzielnie na tekstach źródłowych.",
+   "explanation": {
+    "summary": "Za naruszenie obowiązków związanych z rozpatrywaniem reklamacji Rzecznik Finansowy może nałożyć na zakład ubezpieczeń, w drodze decyzji, karę pieniężną do 1 000 000 zł.",
+    "whyCorrect": "Zakład ubezpieczeń jest „podmiotem rynku finansowego” w rozumieniu art. 2 pkt 3 lit. f ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej. Według art. 32 ust. 1 tej ustawy na podmiot rynku finansowego, który narusza obowiązki z art. 4, art. 6–10, art. 30 i art. 31, Rzecznik może w drodze decyzji (rozstrzygnięcia administracyjnego) nałożyć karę pieniężną do wysokości 1 000 000 zł. Chodzi m.in. o podanie w umowie informacji o tym, gdzie i jak złożyć reklamację (art. 4 ust. 1), odpowiedź na reklamację najpóźniej w 30 dni (art. 6), wymaganą treść odpowiedzi (art. 9 i 10) oraz przekazywanie Rzecznikowi na jego wniosek dokumentów i informacji (art. 30 i 31). Ustalając wysokość kary, Rzecznik bierze pod uwagę stopień i okoliczności naruszenia oraz możliwości finansowe podmiotu (art. 32 ust. 2). Granica 1 000 000 zł obowiązuje od 1 stycznia 2023 r.; wcześniej wynosiła 100 000 zł.",
+    "whyOthersWrong": {
+     "o2": "Rzecznik Finansowy ma wprost przyznane uprawnienie do nakładania kar pieniężnych w art. 32 ust. 1, 1a i 1b ustawy. Od takiej decyzji przysługuje wniosek o ponowne rozpatrzenie sprawy do Rzecznika (art. 32 ust. 5), co potwierdza, że kary są realnym narzędziem nadzoru.",
+     "o3": "Kara do 100 000 zł to dawna górna granica z art. 32 ust. 1, obowiązująca do końca 2022 r.; dlatego taka odpowiedź była poprawna na egzaminie przed tą datą. Dziś do 100 000 zł wynosi tylko odrębna kara z art. 32 ust. 1b, za naruszenie art. 37, czyli obowiązku udziału w pozasądowym postępowaniu przed Rzecznikiem. Za naruszenie obowiązków reklamacyjnych górna granica wynosi 1 000 000 zł.",
+     "o4": "Art. 32 ustawy nie przewiduje kary do 10 000 zł. Występują w nim tylko dwie górne granice: 1 000 000 zł (ust. 1 i 1a) oraz 100 000 zł (ust. 1b)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 32 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 32 ust. 1a",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 32 ust. 1b",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 32 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 32 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 2 pkt 3 lit. f",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 9 i art. 10",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 30 i art. 31",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 35 i art. 37",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (brzmienie pierwotne, Dz.U. 2015 poz. 1348)",
+      "slug": null,
+      "provision": "art. 32 ust. 1 (brzmienie pierwotne: kara do 100 000 zł)",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2015/1348/text.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 1 grudnia 2022 r. o zmianie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o Rzeczniku Finansowym oraz niektórych innych ustaw (Dz.U. 2022 poz. 2640)",
+      "slug": null,
+      "provision": "art. 1 pkt 16 lit. a i b, art. 40",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2022/2640/text.html",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": {
+    "amendingAct": "Ustawa z dnia 1 grudnia 2022 r. o zmianie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o Rzeczniku Finansowym oraz niektórych innych ustaw",
+    "reference": "Dz.U. 2022 poz. 2640, art. 1 pkt 16 lit. a i b (wejście w życie: art. 40)",
+    "effectiveDate": "2023-01-01",
+    "url": "https://eli.gov.pl/eli/DU/2022/2640",
+    "description": "Art. 32 ust. 1 ustawy o rozpatrywaniu reklamacji w brzmieniu pierwotnym pozwalał Rzecznikowi Finansowemu nałożyć na podmiot rynku finansowego karę do 100 000 zł za naruszenie obowiązków z art. 4 ust. 1, art. 6–10, art. 30 i art. 31. Nowelizacja podniosła tę granicę do 1 000 000 zł, rozszerzyła odesłanie z „art. 4 ust. 1” na „art. 4” i dodała ust. 1a (kara do 1 000 000 zł dla podmiotu z art. 25 ust. 1 pkt 1 za naruszenie art. 31) oraz ust. 1b (kara do 100 000 zł za naruszenie art. 37, czyli obowiązku udziału w pozasądowym postępowaniu). Art. 1 pkt 16 nie należy do wyjątków z art. 40, więc zmiana weszła w życie 1 stycznia 2023 r. Późniejsze nowelizacje (DU/2026/1098, DU/2026/1206, w życie w 2027 r.) zmieniają tylko art. 2 ustawy, a nie art. 32."
+   },
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "solver2": "o1",
+    "verdict": "law_changed",
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odstępstwo od klucza KNF (100 000 zł) uzasadnione i udokumentowane. Art. 32 ust. 1 ustawy o rozpatrywaniu reklamacji (t.j. DU/2026/823): kara do 1 000 000 zł za naruszenie art. 4, art. 6–10, art. 30 i 31; ust. 1b: do 100 000 zł tylko za naruszenie art. 37; ust. 2 i 5 oraz art. 2 pkt 3 lit. f – zgodne. Brzmienie pierwotne (Dz.U. 2015 poz. 1348): „art. 4 ust. 1 … do wysokości 100 000 zł” – potwierdzone. Ustawa z 1.12.2022 r. (Dz.U. 2022 poz. 2640): art. 1 pkt 16 lit. a (nowy ust. 1) i lit. b (ust. 1a i 1b) – potwierdzone; art. 40: wejście w życie 1.01.2023 r., wyjątki nie obejmują art. 1 pkt 16. Nowelizacje DU/2026/1098 i 1206 (2027 r.) zmieniają tylko art. 2. W ustawie nie ma kwoty 10 000 zł. Trzy błędne opcje omówione poprawnie, brak liter. Uwagi drobne: (1) przy opcji „nie może nałożyć żadnej kary” dopisek „co potwierdza, że kary są realnym narzędziem nadzoru” jest nieścisły – Rzecznik Finansowy nie jest organem nadzoru (jest nim KNF); (2) klucz KNF wskazywał 100 000 zł także na egzaminie 26.09.2023 r., czyli już po zmianie – wyjaśnienie mówi tylko o egzaminie sprzed zmiany; to nie błąd, ale warto to mieć w nocie."
+    }
+   }
+  },
+  {
+   "id": "q_000166",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Zawieranie przez zakład ubezpieczeń umów reasekuracji (lub zlecanie ich zawarcia brokerom reasekuracyjnym), by przekazać dalej ryzyko z własnych umów ubezpieczenia lub gwarancji ubezpieczeniowych, to reasekuracja bierna.",
+    "whyCorrect": "Art. 4 ust. 7 pkt 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej zalicza do czynności ubezpieczeniowych „zawieranie umów reasekuracji lub zlecanie ich zawierania brokerom reasekuracyjnym (...), a także wykonywanie tych umów, w zakresie cedowania ryzyka z umów ubezpieczenia lub umów gwarancji ubezpieczeniowych” i w nawiasie nazywa to reasekuracją bierną. Cedowanie oznacza przekazanie części ryzyka (wraz z częścią składki) innemu zakładowi, czyli reasekuratorowi. Reasekuracja bierna to więc reasekuracja widziana od strony zakładu ubezpieczeń, który ryzyko oddaje (cedenta). Opis w pytaniu jest niemal dosłownym cytatem tego przepisu.",
+    "whyOthersWrong": {
+     "o1": "Reasekuracja czynna to strona przyjmująca ryzyko: zawieranie i wykonywanie umów, w których zakład przejmuje ryzyko cedowane przez inny zakład. Ustawa wymienia ją w art. 4 ust. 2 pkt 1 jako część działalności reasekuracyjnej, a pytanie opisuje oddawanie ryzyka, nie jego przyjmowanie.",
+     "o3": "Retrocesja dotyczy ryzyka już przyjętego w reasekurację, czyli ryzyka z umów reasekuracji, a nie z umów ubezpieczenia (art. 4 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, art. 30 ust. 4 pkt 4 ustawy o dystrybucji ubezpieczeń). Retrocesja czynna oznacza przyjmowanie takiego ryzyka przez kolejnego reasekuratora, więc tym bardziej nie odpowiada opisowi oddawania ryzyka z własnych umów ubezpieczenia.",
+     "o4": "Retrocesja bierna to dalsze oddawanie przez reasekuratora ryzyka, które sam wcześniej przyjął w reasekurację, czyli cedowanie ryzyka z umów reasekuracji (art. 30 ust. 4 pkt 4 ustawy o dystrybucji ubezpieczeń). Pytanie mówi o cedowaniu ryzyka z umów ubezpieczenia i gwarancji ubezpieczeniowych, a to jest reasekuracja bierna."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 7 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 30 ust. 4 pkt 3 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "solver2": "o2",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Treść pytania to dosłownie art. 4 ust. 7 pkt 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, który kończy się nawiasem „(reasekuracja bierna)”. Art. 4 ust. 2 pkt 1 (reasekuracja czynna i retrocesja jako działalność reasekuracyjna) oraz art. 30 ust. 4 pkt 3 i 4 ustawy o dystrybucji ubezpieczeń (retrocesja = cedowanie ryzyka z umów reasekuracji) – zgodne. Późniejsze zmiany nie dotyczą art. 4 ust. 7 (DU/2026/846 – tylko art. 35; DU/2026/176 i 644 jeszcze nie obowiązują). Brak klucza KNF, ale odpowiedź wynika wprost z przepisu. Trzy błędne opcje omówione poprawnie, brak liter."
+    }
+   }
+  },
+  {
+   "id": "q_001683",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Ryzyko aktuarialne to możliwość straty lub niekorzystnej zmiany wartości zobowiązań z umów ubezpieczenia i gwarancji ubezpieczeniowych z powodu niewłaściwych założeń przyjętych zarówno do wyceny składek, jak i do tworzenia rezerw techniczno-ubezpieczeniowych.",
+    "whyCorrect": "Definicję zawiera art. 3 ust. 1 pkt 43 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: ryzyko aktuarialne to „możliwość poniesienia straty lub niekorzystnej zmiany wartości zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia i umów gwarancji ubezpieczeniowych, w związku z niewłaściwymi założeniami dotyczącymi wyceny składek i tworzenia rezerw techniczno-ubezpieczeniowych”. Rezerwy techniczno-ubezpieczeniowe to środki, które zakład odkłada na pokrycie przyszłych odszkodowań i świadczeń. Definicja obejmuje łącznie oba źródła błędu: zbyt nisko wyliczoną składkę i zbyt nisko oszacowane rezerwy. Tylko treść wymieniająca jednocześnie wycenę składek i tworzenie rezerw oddaje ją w całości.",
+    "whyOthersWrong": {
+     "o1": "Ta treść wymienia tylko błędne założenia co do wyceny składek, a pomija tworzenie rezerw techniczno-ubezpieczeniowych, które art. 3 ust. 1 pkt 43 wymienia obok składek. To definicja niepełna.",
+     "o2": "To opis ryzyka operacyjnego, czyli straty z powodu zawodnych procesów wewnętrznych, błędów ludzi i systemów lub zdarzeń zewnętrznych (por. art. 3 ust. 1 pkt 40 ustawy). Nie dotyczy on założeń przyjętych do wyceny składek i rezerw, więc nie jest ryzykiem aktuarialnym.",
+     "o3": "Ta treść mówi tylko o założeniach dotyczących tworzenia rezerw techniczno-ubezpieczeniowych, a pomija wycenę składek. Ustawowa definicja obejmuje oba elementy łącznie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 43",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 40",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "solver2": "o4",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 3 ust. 1 pkt 43 (ryzyko aktuarialne) zacytowany dosłownie; pkt 40 (ryzyko operacyjne) streszczony poprawnie i z zastrzeżeniem „por.”. Oba punkty są w ust. 1 art. 3; żadna późniejsza zmiana obowiązująca dziś ich nie dotyczy. Odpowiedź zgodna z kluczem KNF; obie niepełne definicje i definicja ryzyka operacyjnego omówione trafnie, brak liter."
+    }
+   }
+  },
+  {
+   "id": "q_000158",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Obowiązek postępowania uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów, wynika z art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń i jest normą prawną bezwzględnie wiążącą, której strony nie mogą wyłączyć ani zmienić umową.",
+    "whyCorrect": "Art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń stanowi: „Dystrybutor ubezpieczeń, wykonując dystrybucję ubezpieczeń, postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów”. Przepis ten wdraża art. 17 ust. 1 dyrektywy IDD, według którego państwa członkowskie zapewniają, by dystrybutorzy „zawsze” tak postępowali. Norma bezwzględnie wiążąca (imperatywna) to taka, której strony nie mogą wyłączyć ani zmienić w umowie, w odróżnieniu od normy względnie wiążącej (dyspozytywnej), stosowanej tylko wtedy, gdy strony nie umówiły się inaczej. Art. 7 ust. 1 ma kategoryczne brzmienie i nie zawiera zastrzeżenia w rodzaju „chyba że umowa stanowi inaczej”. Ustawa opiera na nim kolejne nakazy i zakazy: sposób wynagradzania dystrybutora nie może być sprzeczny z interesem klienta (art. 7 ust. 2), a broker nie może pozostawać w relacjach zagrażających wykonywaniu dystrybucji zgodnie z art. 7 ust. 1 (art. 30 ust. 1 pkt 6).",
+    "whyOthersWrong": {
+     "o1": "Obowiązek ten jest zapisany w ustawie (art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń) i w dyrektywie IDD, więc nie jest wyłącznie normą moralną. Pokrywa się z zasadami etyki zawodowej, ale ma moc prawną i ustawa rozwija go w dalszych przepisach, np. w art. 7 ust. 2 i art. 30 ust. 1 pkt 6.",
+     "o3": "Norma względnie wiążąca (dyspozytywna) działa tylko wtedy, gdy strony nie postanowiły inaczej. Art. 7 ust. 1 nie przewiduje odmiennej umowy: dystrybutor i klient nie mogą uzgodnić, że dystrybutor nie będzie działał w najlepiej pojętym interesie klienta.",
+     "o4": "Źródłem tego obowiązku jest ustawa o dystrybucji ubezpieczeń (art. 7 ust. 1), wdrażająca art. 17 ust. 1 dyrektywy IDD, a nie Konstytucja RP. Jest to więc norma rangi ustawowej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 7 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 7 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 30 ust. 1 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 w sprawie dystrybucji ubezpieczeń (IDD)",
+      "slug": "dyrektywa_idd",
+      "provision": "art. 17 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "solver2": "o2",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Przepisy zgodne: art. 7 ust. 1 i 2 oraz art. 30 ust. 1 pkt 6 ustawy o dystrybucji ubezpieczeń (t.j. DU/2026/12; zmiana DU/2026/644 dopiero od 2030 r.), art. 17 ust. 1 dyrektywy IDD ze słowem „zawsze”. Wykluczenie normy wyłącznie moralnej i konstytucyjnej wynika wprost z ustawy. Uwaga drobna: brak klucza KNF, a kwalifikacja „bezwzględnie wiążąca” nie jest zapisana w żadnym przepisie – to wniosek doktrynalny (kategoryczne brzmienie, charakter publicznoprawny obowiązku, brak klauzuli „chyba że umowa stanowi inaczej”). Wniosek jest poprawny i wyjaśnienie uczciwie go uzasadnia; innej trafnej opcji nie ma."
+    }
+   }
+  },
+  {
+   "id": "q_001624",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "„Soft market” (rynek miękki) to faza cyklu na rynku ubezpieczeniowym, w której ubezpieczyciele konkurują ceną: stawki spadają, a zasady przyjmowania ryzyk do ubezpieczenia łagodnieją.",
+    "whyCorrect": "Rynek ubezpieczeń przechodzi cyklicznie przez fazy rynku miękkiego i twardego (tzw. cykl ubezpieczeniowy). Rynek miękki pojawia się, gdy szkody są niskie, a ubezpieczyciele mają dużo kapitału i wolnej pojemności (zdolności do przyjmowania ryzyk): konkurują o klientów, obniżają składki, łagodzą underwriting (ocenę i przyjmowanie ryzyk do ubezpieczenia) i chętniej zwiększają ekspozycję, czyli łączną wartość przyjętych ryzyk. Podręcznik „Risk Management for Enterprises and Individuals” (rozdz. 8.1) opisuje soft market jako stan, w którym szkody są niskie, a ceny bardzo konkurencyjne, przy luźnych standardach underwritingu. Gdy wyniki się pogarszają, rynek przechodzi w fazę twardą, w której ceny rosną, a pojemność maleje.",
+    "whyOthersWrong": {
+     "o1": "To opis „hard market”, czyli rynku twardego: fazy cyklu, w której ubezpieczyciele zaostrzają politykę, podnoszą stawki i ograniczają ekspozycję. Sama treść mówi zresztą o „twardym rynku”, a więc o przeciwieństwie soft market.",
+     "o2": "Soft market to określenie fazy cyklu rynkowego (poziomu cen i warunków ochrony), a nie obowiązek regulacyjny tworzenia rezerw przy dużych ryzykach. Pojęcie to nie dotyczy rezerw ubezpieczycieli.",
+     "o4": "Soft market nie oznacza obowiązku korzystania z koasekuracji (wspólnego ubezpieczania jednego ryzyka przez kilku ubezpieczycieli) ani z reasekuracji. To opis stanu rynku ze spadającymi stawkami i łagodniejszym underwritingiem, a nie reguła postępowania przy dużych ryzykach."
+    },
+    "sources": [
+     {
+      "act": "Risk Management for Enterprises and Individuals (podręcznik otwarty, wydanie Saylor Academy)",
+      "slug": null,
+      "provision": "rozdz. 8.1 „Insurance Market Conditions” (definicje soft market i hard market)",
+      "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s12-01-insurance-market-conditions.html",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "solver2": "o3",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Źródło (Saylor, „Risk Management for Enterprises and Individuals”, rozdz. 8.1 „Insurance Market Conditions”, HTTP 200) zawiera definicję: soft market – „insurance losses are low and prices are very competitive”, „underwriting standards are loose”; hard market – pojemność spada, ceny rosną. Opis w wyjaśnieniu wierny źródłu. Odpowiedź zgodna z kluczem KNF; opcja o „twardym rynku” oraz opcje o rezerwach i o koasekuracji/reasekuracji omówione poprawnie, brak liter. Termin „underwriting” objaśniony po polsku."
+    }
+   }
+  },
+  {
+   "id": "q_001560",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Podstawowym warunkiem ubezpieczalności ryzyka, także w ubezpieczeniu sprzętu elektronicznego, jest losowy charakter zdarzenia: musi ono być przyszłe, niepewne i niezależne od woli ubezpieczającego lub ubezpieczonego.",
+    "whyCorrect": "Działalność ubezpieczeniowa polega na udzielaniu ochrony „na wypadek ryzyka wystąpienia skutków zdarzeń losowych” (art. 4 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), więc ubezpieczyć można tylko ryzyko zdarzeń losowych. Zdarzenie losowe to według art. 3 ust. 1 pkt 57 tej ustawy „niezależne od woli ubezpieczającego lub ubezpieczonego zdarzenie przyszłe i niepewne”, którego wystąpienie powoduje uszczerbek w dobrach osobistych lub majątkowych albo zwiększenie potrzeb majątkowych. W ubezpieczeniu sprzętu elektronicznego chodzi więc o zdarzenia, które mogą, ale nie muszą nastąpić, i nie zależą od woli ubezpieczonego. Jeśli zdarzenie jest pewne albo zależy od woli ubezpieczonego, ryzyko nie nadaje się do ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczalność ryzyka zależy od cech samego zdarzenia, a nie od opinii brokera po oględzinach. Ocena ryzyka jest czynnością ubezpieczeniową zakładu ubezpieczeń (art. 4 ust. 8 pkt 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), a opinia brokera nie jest warunkiem ubezpieczenia.",
+     "o2": "Umowa z brokerem dotyczy tylko sposobu dystrybucji: ubezpieczenie można zawrzeć także bezpośrednio z zakładem ubezpieczeń lub przez agenta. Nie ma ona wpływu na to, czy samo ryzyko nadaje się do ubezpieczenia.",
+     "o4": "Ustawa wymaga, by zdarzenie było niezależne od woli ubezpieczonego, ale nie wymaga, by ubezpieczony nie miał żadnego wpływu na szansę jego zajścia; właściciel sprzętu zawsze w jakimś stopniu na nią wpływa, choćby przez dbałość o urządzenie. Kodeks cywilny zwalnia ubezpieczyciela z odpowiedzialności za szkodę wyrządzoną umyślnie, a przy rażącym niedbalstwie dopuszcza odszkodowanie, jeśli przewiduje to umowa lub ogólne warunki ubezpieczenia albo przemawiają za tym względy słuszności (art. 827 § 1 k.c.). Pewien wpływ ubezpieczonego nie wyklucza więc ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 57",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 8 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "solver2": "o3",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź zgodna z kluczem KNF (ta sama litera na trzech egzaminach). Art. 4 ust. 1, art. 3 ust. 1 pkt 57 i art. 4 ust. 8 pkt 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej oraz art. 827 § 1 k.c. – istnieją, brzmią tak, jak podano, obowiązują. Rozróżnienie „niezależne od woli” a „brak jakiegokolwiek wpływu” przy opcji o wykluczeniu wpływu ubezpieczonego jest trafne. Uwagi drobne: (1) art. 827 § 1 k.c. mówi o ubezpieczającym, do ubezpieczonego stosuje się go odpowiednio na podstawie § 4 – tego wyjaśnienie nie zaznacza; (2) przy opcji o umowie brokerskiej brak wskazania przepisu (teza oczywista)."
+    }
+   }
+  },
+  {
+   "id": "q_001956",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Uzupełnienie lub zmiana umowy wymaga takiej formy, jaką ustawa lub strony przewidziały do jej zawarcia, więc umowę zawartą w formie aktu notarialnego uzupełnia się również aktem notarialnym.",
+    "whyCorrect": "Art. 77 § 1 Kodeksu cywilnego stanowi: „Uzupełnienie lub zmiana umowy wymaga zachowania takiej formy, jaką ustawa lub strony przewidziały w celu jej zawarcia”. Akt notarialny to dokument sporządzany przez notariusza, obejmujący całą treść czynności prawnej; to najbardziej sformalizowana z form szczególnych. Jeżeli umowa wymagała formy aktu notarialnego, z mocy ustawy albo z woli stron, każde jej uzupełnienie trzeba sporządzić w tej samej formie. Słabsze formy, np. pisemna z poświadczonymi podpisami, nie wystarczą.",
+    "whyOthersWrong": {
+     "o1": "Forma pisemna z urzędowo poświadczonymi podpisami jest słabsza od aktu notarialnego, bo poświadczenie dotyczy tylko podpisów, a nie sporządzenia całego dokumentu przez notariusza. Art. 77 § 1 k.c. wymaga dla uzupełnienia tej samej formy co dla zawarcia umowy, czyli aktu notarialnego.",
+     "o2": "Nie trzeba unieważniać aktu notarialnego i sporządzać go od nowa. Art. 77 § 1 k.c. wprost dopuszcza uzupełnienie lub zmianę umowy, pod warunkiem zachowania tej samej formy, czyli kolejnego aktu notarialnego.",
+     "o4": "Forma pisemna z podpisami notarialnie poświadczonymi nie jest aktem notarialnym: notariusz potwierdza w niej tylko, że podpisy złożyły określone osoby. Do uzupełnienia umowy zawartej w formie aktu notarialnego potrzebny jest akt notarialny (art. 77 § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 77 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "solver2": "o3",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 77 § 1 k.c. (t.j. DU/2026/795) zacytowany dosłownie; zmiana DU/2026/507 (od 2028-11-01) go nie dotyczy. Odpowiedź zgodna z kluczem KNF. Trzy błędne opcje omówione poprawnie (słabsze formy z poświadczeniem podpisów, brak potrzeby „unieważniania” aktu), brak liter. Opis aktu notarialnego i poświadczenia podpisu bez wskazania przepisu Prawa o notariacie – to tylko tło, nie wpływa na ocenę."
+    }
+   }
+  }
+ ]
+}

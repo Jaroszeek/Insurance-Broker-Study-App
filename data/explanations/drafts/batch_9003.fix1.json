@@ -1,0 +1,109 @@
+{
+  "batch": 9003,
+  "questions": [
+    {
+      "id": "q_000459",
+      "finalOptionId": "o1",
+      "confidence": "medium",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Franszyza czasowa, wyrażona w dniach, jest typowa dla ubezpieczeń utraty zysku – wskutek przerwy w działalności (business interruption) oraz wskutek opóźnionego rozpoczęcia działalności po szkodzie na budowie (ALOP).",
+        "whyCorrect": "Franszyza czasowa odpowiada określonej liczbie dni od zdarzenia, za które ubezpieczyciel nie płaci odszkodowania, więc skutki krótkich przestojów ponosi sam ubezpieczony. Najlepiej pasuje do ubezpieczeń, w których szkodą jest strata narastająca z każdym dniem przestoju: utrata zysku wskutek przerwy w działalności (business interruption) oraz utrata przyszłego zysku inwestora wskutek opóźnienia rozpoczęcia działalności po szkodzie w budowie (advance loss of profit, ALOP). Na przykład OWU ryzyk budowy-montażu Warty (C8392, obowiązujące od 17 maja 2026 roku) w § 2 ust. 2 pkt 10 lit. c przewidują dla Sekcji III, czyli utraty przyszłego zysku brutto inwestora, franszyzę czasową liczoną jako iloczyn średniej dziennej utraty zysku brutto w okresie odszkodowawczym (czyli w okresie, w którym szkoda w mieniu negatywnie wpływa na działalność, nie dłuższym niż wskazany w polisie) i liczby dni wskazanej w polisie. Podobnie OWU Warty dla maszyn i urządzeń (C8042) przewidują franszyzę czasową w ubezpieczeniu utraty zysku wskutek szkody w maszynach (§ 9 ust. 2 pkt 2), a OWU Chubb ubezpieczenia utraty zysku wskutek awarii maszyn przewidują okres wyczekiwania, czyli liczony w dniach okres od szkody, po którym dopiero zaczyna się odpowiedzialność ubezpieczyciela (§ 2 ust. 1 pkt 16).",
+        "whyOthersWrong": {
+          "o2": "Okres gwarancyjny w ubezpieczeniu CAR (ubezpieczeniu wszystkich ryzyk budowy) to przedłużenie ochrony szkód materialnych w obiekcie na pewien czas po odbiorze robót; w OWU Warty C8392 robią to klauzule rozszerzające ochronę obiektu (Klauzula 004 o okresie konserwacji rozszerzonej i Klauzula 201 o okresie gwarancji), które pozostawiają wysokość franszyzy do ustalenia w polisie. Szkodą jest tu koszt naprawy obiektu, a nie strata narastająca w czasie, dlatego w praktyce stosuje się zwykle franszyzę kwotową lub procentową, a nie liczoną w dniach.",
+          "o3": "Sekcja I ubezpieczenia CAR/EAR, czyli ubezpieczenia wszystkich ryzyk budowy i montażu, obejmuje szkody materialne w robotach budowlano-montażowych, a szkodą jest koszt naprawy lub odtworzenia mienia. Według § 2 ust. 2 pkt 10 lit. a OWU Warty C8392 w tej sekcji można stosować franszyzę kwotową, procentową lub czasową w dniach, ale tę ostatnią liczy się od średniej dziennej wartości kosztów poniesionych w okresie odszkodowawczym (okresie po szkodzie, za który liczy się odszkodowanie), więc dotyczy ona kosztów rozłożonych w czasie, a nie samej szkody w mieniu. W praktyce w Sekcji I stosuje się głównie franszyzę kwotową lub procentową.",
+          "o4": "Szkody powstałe podczas testów, czyli rozruchu i ruchu próbnego montowanych maszyn i instalacji, to szkody materialne w ubezpieczanym mieniu, wyceniane kosztem naprawy lub odtworzenia. W praktyce stosuje się do nich franszyzę kwotową lub procentową, a franszyza liczona w dniach jest typowa dla strat narastających w czasie, takich jak utrata zysku."
+        },
+        "sources": [
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu (C8392), obowiązują od 17.05.2026",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 10 lit. a i lit. c; § 2 ust. 2 pkt 26; Klauzula 004; Klauzula 201",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń (C8042), obowiązują od 17.05.2026",
+            "slug": null,
+            "provision": "§ 9 ust. 2 pkt 2",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku wskutek Awarii Maszyn (I/2026)",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 16",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-utraty-zysku-wskutek-awarii-maszyn.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Odpowiedź bez zmian (o1). Zastąpiono nieobowiązujące OWU Warty C 8390 (obowiązywały 1.01.2025–18.10.2025) aktualnymi OWU C8392 (od 17.05.2026, URL zweryfikowany); § 2 ust. 2 pkt 10 lit. a i lit. c sprawdzone w tekście C8392 – brzmienie zgodne. Usunięto niepoparte tekstem OWU sformułowanie, że franszyza w dniach w Sekcji I to 'rozwiązanie wyjątkowe'; zamiast tego opisano, że OWU dopuszczają ją na równi z kwotową i procentową, ale liczą ją od kosztów w okresie odszkodowawczym. Przy okresie gwarancyjnym CAR wskazano przeczytane Klauzule 004 i 201 C8392 (franszyzę ustala polisa), a twierdzenia o typowej formie franszyzy przy okresie gwarancyjnym i testach oznaczono jako praktykę rynkową. Źródła C8042 § 9 ust. 2 pkt 2 i Chubb § 2 ust. 1 pkt 16 ponownie sprawdzone (pliki pod podanymi URL-ami). Objaśniono pojęcia CAR/EAR i okres odszkodowawczy (§ 2 ust. 2 pkt 26 C8392)."
+    },
+    {
+      "id": "q_000767",
+      "finalOptionId": "o2",
+      "confidence": "low",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "EML (Estimated Maximum Loss, szacowana maksymalna szkoda) to największa szkoda, jakiej należy się spodziewać przy normalnym przebiegu zdarzeń, czyli przy założeniu, że działają zarówno zabezpieczenia aktywne (na przykład tryskacze), jak i pasywne (na przykład drzwi ogniotrwałe).",
+        "whyCorrect": "EML to jedna z miar używanych przy ocenie ryzyka pożarowego, czyli przy szacowaniu, jak dużą stratę może spowodować jeden pożar w danym obiekcie. Austriacka encyklopedia ubezpieczeniowa VersicherungsWiki określa EML jako prawdopodobną maksymalną szkodę, z którą trzeba się liczyć przy normalnych okolicznościach i przy uwzględnieniu działających środków ograniczających szkodę, na przykład gdy tryskacze w czasie pożaru spełniają swoje zadanie. Nie uwzględnia się przy tym nadzwyczajnych okoliczności, więc EML opisuje typową dużą szkodę, a nie najgorszy możliwy przypadek. Miary bardziej pesymistyczne, zakładające awarię tryskaczy albo wszystkich zabezpieczeń, dają wyższą szacowaną szkodę niż EML. Terminologia nie jest jednak jednolita: według definicji londyńskiego stowarzyszenia reasekuratorów (ROA), opisanej w artykule WTW, przy liczeniu EML zakłada się awarię tryskaczy i wytrzymałość tylko szczelnych ścian oddzielenia pożarowego.",
+        "whyOthersWrong": {
+          "o1": "Scenariusz, w którym tryskacze i inne zabezpieczenia aktywne zawodzą, a szkodę ograniczają tylko zabezpieczenia pasywne, jest bardziej pesymistyczny niż EML i daje wyższą szacowaną szkodę. Nie pasuje też dokładnie do londyńskiej definicji EML, bo ta zakłada, że drzwi przeciwpożarowe zamykane elektromagnetycznie zawiodą, a wytrzymują jedynie szczelne ściany oddzielenia pożarowego.",
+          "o3": "Taki układ nie odpowiada żadnej typowej mierze szkody. Zabezpieczenia pasywne, takie jak ściany i drzwi oddzielenia pożarowego, uznaje się za bardziej niezawodne niż aktywne, więc ostrzejsze scenariusze zakładają raczej awarię aktywnych przy zachowanych pasywnych, a nie odwrotnie; EML zakłada natomiast działanie obu rodzajów zabezpieczeń.",
+          "o4": "Scenariusz, w którym nie działa żadne zabezpieczenie, ani aktywne, ani pasywne, opisuje najgorszy możliwy przypadek i daje najwyższą szacowaną szkodę. EML jest miarą znacznie łagodniejszą, bo zakłada, że zabezpieczenia działają."
+        },
+        "sources": [
+          {
+            "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+            "slug": null,
+            "provision": "hasło „EML – Estimated Maximum Loss” (definicja i przykład z tryskaczami)",
+            "url": "https://www.versicherungswiki.at/eml/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+            "slug": null,
+            "provision": "część „Estimated Maximum Loss (EML)”",
+            "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zmieniono odpowiedź z o1 na o2 (pewność niska, pytanie wymaga weryfikacji – status needs_review). Brak klucza KNF; terminologia EML/PML/MPL nie wynika z przepisów. Podstawa zmiany: (1) VersicherungsWiki – EML to prawdopodobna maksymalna szkoda przy normalnych okolicznościach i działających środkach ograniczania szkód, z przykładem działających tryskaczy (treść sprawdzona pod podanym URL); (2) wnioskowanie z brzmienia innych pytań KNF (bez klucza, więc to tylko przesłanka): q_000243 (egzamin 14.07.2026) w wariancie merytorycznie poprawnym zakłada MPL ≥ PML ≥ EML (im bardziej pesymistyczne założenia co do zabezpieczeń, tym wyższa strata), a q_000242 opisuje EML jako scenariusz, w którym zabezpieczenia aktywne i pasywne działają zgodnie z projektem; (3) w bliźniaczym pytaniu q_000826 z tego samego testu identyczna treść 'żadne aktywne nie działają, działają jedynie pasywne' jest jedną z odpowiedzi w pytaniu o Possible Maximum Loss; anonimowy zdający podał jedynie, że odpowiedź 'nic nie działa' dała tam 0 pkt, i przypuszczał, że oczekiwana była właśnie treść 'działają jedynie pasywne' – jeśli tak, jeden test raczej nie przypisałby tej samej treści dwóm miarom; (4) treść o1 nie zgadza się nawet z definicją londyńską (ROA, wg WTW), bo ta zakłada awarię drzwi przeciwpożarowych zamykanych elektromagnetycznie. Nieoficjalne materiały, których nie umieszczono w źródłach: blog dr. P. Sikory (06.05.2025 i 23.09.2025 – EML: działają wszystkie zabezpieczenia), anonimowy komentarz zdającego pod wpisem z 06.05.2025 (odpowiedź 'nic nie działa' w pytaniu o Possible Maximum Loss dała 0 pkt), newsletter TestyNaBrokera (01.05.2026, tabela robocza: EML – zabezpieczenia aktywne i pasywne działają). Przepisano całe wyjaśnienie: usunięto etykiety PML/NLE/MPL przy innych odpowiedziach (źródła są sprzeczne), definicję londyńską WTW/ROA pozostawiono tylko jako zastrzeżenie, usunięto źródła PIU i Learisk (opisują inne schematy). Adres WTW zastąpiono kopią w Internet Archive, bo strona WTW blokuje pobieranie automatyczne (HTTP 429); treść kopii zweryfikowana.",
+      "notes": "NEEDS_REVIEW: brak klucza KNF, a źródła rynkowe są sprzeczne (VersicherungsWiki: EML przy działających zabezpieczeniach; definicja londyńska ROA wg WTW: EML przy awarii tryskaczy). Writer i solver2 wskazali o1; zmiana na o2 opiera się na VersicherungsWiki i spójności z brzmieniem pytań q_000242/q_000243/q_000826 – status powinien pozostać needs_review, nie confirmed."
+    },
+    {
+      "id": "q_002116",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W podstawowym ubezpieczeniu maszyn budowlanych (CPM) stosuje się sumę ubezpieczenia w wartości odtworzeniowej, franszyzę redukcyjną (odpowiednik udziału własnego) i zasadę proporcji, natomiast okres wyczekiwania – typowy dla ubezpieczeń utraty zysku – nie ma tu zastosowania.",
+        "whyCorrect": "CPM (Contractors' Plant and Machinery) to ubezpieczenie szkód materialnych w maszynach i urządzeniach budowlanych, takich jak koparki, dźwigi czy ładowarki. Szkodą jest tu zniszczenie lub uszkodzenie maszyny, a odszkodowanie pokrywa koszt jej naprawy albo odtworzenia, więc w podstawowym zakresie nie ma straty narastającej z każdym dniem, od której można by odliczyć początkowe dni. Okres wyczekiwania, czyli liczony w dniach okres od szkody, po którym dopiero zaczyna się odpowiedzialność ubezpieczyciela, należy do ubezpieczeń utraty zysku (przerwy w działalności), jak w OWU Chubb ubezpieczenia utraty zysku wskutek awarii maszyn (§ 2 ust. 1 pkt 16). W obowiązujących od 17 maja 2026 roku OWU Warty dla maszyn i urządzeń budowlanych (C8032) pojęcie okresu wyczekiwania w ogóle nie występuje. Definicja franszyzy redukcyjnej (§ 2 ust. 2 pkt 5) dopuszcza wprawdzie franszyzę czasową, czyli wyrażoną liczbą dni, ale liczy ją od średnich dziennych kosztów w okresie odszkodowawczym, a ten oznacza okres przerwy lub zakłóceń w działalności (§ 2 ust. 2 pkt 12) – dlatego w praktyce odnosi się ona do dodatkowych klauzul o kosztach wynajmu maszyn zastępczych i o zwiększonych kosztach działalności, które wprost ją przewidują, a nie przy szkodzie w samej maszynie. Te same OWU przewidują natomiast pozostałe wymienione mechanizmy: sumę ubezpieczenia według wartości odtworzeniowej (§ 7 ust. 3), zasadę proporcji (§ 7 ust. 10) i kwotową lub procentową franszyzę redukcyjną (§ 2 ust. 2 pkt 5).",
+        "whyOthersWrong": {
+          "o1": "Zasada proporcji polega na tym, że przy niedoubezpieczeniu, czyli gdy suma ubezpieczenia jest niższa od wartości maszyny w dniu szkody, wartość szkody, a więc i odszkodowanie, zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do tej wartości. W CPM jest stosowana – przewiduje ją § 7 ust. 10 OWU Warty C8032.",
+          "o2": "Franszyza redukcyjna to kwota odliczana od każdego odszkodowania i pełni rolę udziału własnego ubezpieczonego w szkodzie; w ubezpieczeniu maszyn budowlanych jest standardem. OWU Warty C8032 definiują ją w § 2 ust. 2 pkt 5 jako wartość kwotową, procentową lub czasową w dniach.",
+          "o3": "Maszyny budowlane można ubezpieczyć w wartości odtworzeniowej, czyli według kosztu zakupu fabrycznie nowej maszyny tego samego rodzaju i o zbliżonych parametrach (§ 2 ust. 2 pkt 29 OWU Warty C8032). Te OWU wskazują ją jako jedną z dwóch podstaw ustalania sumy ubezpieczenia, obok wartości księgowej brutto, czyli początkowej wartości maszyny z ksiąg rachunkowych (§ 2 ust. 2 pkt 28, § 7 ust. 3)."
+        },
+        "sources": [
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń budowlanych (C8032), obowiązują od 17.05.2026",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 5; § 2 ust. 2 pkt 12; § 2 ust. 2 pkt 28; § 2 ust. 2 pkt 29; § 7 ust. 3; § 7 ust. 10; Klauzula ubezpieczenia kosztów wynajmu zastępczych Maszyn budowlanych ust. 3; Klauzula ubezpieczenia zwiększonych kosztów działalności ust. 4",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_budowlanych_C8032.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku wskutek Awarii Maszyn (I/2026)",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 16",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-utraty-zysku-wskutek-awarii-maszyn.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Odpowiedź bez zmian (o4, zgodna z kluczem KNF). Zastąpiono nieobowiązujące OWU Warty C8030 (13.09.2021–18.10.2025) aktualnymi OWU C8032 (od 17.05.2026, URL zweryfikowany); § 2 ust. 2 pkt 5, § 2 ust. 2 pkt 29, § 7 ust. 3 i § 7 ust. 10 sprawdzone w tekście C8032. Ograniczono twierdzenie do podstawowego zakresu (szkody materialne w maszynach) i wprost opisano, że franszyzę czasową przewidują tylko dodatkowe klauzule kosztowe (wynajem maszyn zastępczych, zwiększone koszty działalności), a § 2 ust. 2 pkt 5 dopuszcza franszyzę czasową w dniach – usuwa to sprzeczność ze źródłem i z pytaniami q_000459 i q_001645. Sprawdzono, że w tekście C8032 nie występuje pojęcie 'okres wyczekiwania'. Zmieniono 'franszyza redukcyjna, czyli udział własny' na 'franszyza redukcyjna (odpowiednik udziału własnego)'. Dodano źródło Chubb (§ 2 ust. 1 pkt 16) dla definicji okresu wyczekiwania. Dodano powiązanie § 2 ust. 2 pkt 5 z definicją okresu odszkodowawczego (§ 2 ust. 2 pkt 12), objaśniono franszyzę czasową i wartość księgową brutto (§ 2 ust. 2 pkt 28)."
+    }
+  ]
+}

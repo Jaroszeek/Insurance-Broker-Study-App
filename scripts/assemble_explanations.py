@@ -142,6 +142,8 @@ def assemble(b):
                 status = "needs_review"; notes.append("Brak drugiego niezależnego rozwiązania (KNF nie opublikowała klucza).")
             elif disputed or answer_changed_by_fix:
                 status = "needs_review"; notes.append("Dwa niezależne rozwiązania różnią się (KNF nie opublikowała klucza).")
+            elif "low" in (w.get("confidence"), S2.get(qid, {}).get("confidence")):
+                status = "needs_review"; notes.append("Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie.")
             else:
                 status = "confirmed"
         if status == "obsolete":

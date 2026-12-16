@@ -126,3 +126,10 @@ class ExamLogicTest {
         assertEquals(4_000, Exam.remainingMs(9_000, 5_000))
     }
 }
+
+class TopicOrderTest {
+    @Test fun naturalTopicOrder() {
+        val codes = listOf("II.1", "I.10", "I.9", "I.1", "II.7")
+        assertEquals(listOf("I.1", "I.9", "I.10", "II.1", "II.7"), codes.sortedBy { Exam.topicOrder(it) })
+    }
+}

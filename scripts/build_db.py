@@ -15,7 +15,7 @@ manifest = json.load(open("data/manifest.json", encoding="utf-8"))
 
 expl = {}
 for p in sorted(glob.glob("data/explanations/batch_*.json")):
-    if int(re.search(r"batch_(\d+)", p).group(1)) >= 9000:   # stage-6 samples; the full run redoes them
+    if int(re.search(r"batch_(\d+)", p).group(1)) >= 9000 and not ALLOW_MISSING:   # stage-6 samples; the full run redoes them
         continue
     for x in json.load(open(p, encoding="utf-8"))["questions"]:
         expl[x["id"]] = x

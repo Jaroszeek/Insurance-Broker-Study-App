@@ -77,8 +77,14 @@ object Exam {
         val score = answers.count { it.correct }
         val byTopic = answers.groupBy { it.topic }
             .map { (t, a) -> TopicResult(t, a.count { it.correct }, a.size) }
-            .sortedWith(compareBy({ it.correct.toDouble() / it.total }, { it.topic }))
+            .sortedWith(compareBy<TopicResult>({ it.correct.toDouble() / it.total }).thenBy { topicOrder(it.topic) })
         return Result(score, answers.size, score >= PASS_MARK, byTopic, answers.filter { !it.correct })
+    }
+
+    /** "I.10" sorts after "I.9"; part I before part II. */
+    fun topicOrder(code: String): Int {
+        val (part, n) = code.split(".").let { it[0] to (it.getOrNull(1)?.toIntOrNull() ?: 0) }
+        return (if (part == "II") 100 else 0) + n
     }
 
     fun remainingMs(deadlineAt: Long, now: Long) = (deadlineAt - now).coerceAtLeast(0)

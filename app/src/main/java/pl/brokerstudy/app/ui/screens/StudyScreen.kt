@@ -41,6 +41,7 @@ import pl.brokerstudy.app.ui.components.ReviewBadge
 import pl.brokerstudy.app.ui.components.StatusNotices
 import pl.brokerstudy.app.domain.Status
 import pl.brokerstudy.app.ui.theme.LocalStatusColors
+import pl.brokerstudy.app.ui.theme.QuestionTextStyle
 import pl.brokerstudy.app.ui.theme.Spacing
 
 /** mode: "study" (all or one topic) or "reviews" (SM-2 due questions). */
@@ -119,7 +120,7 @@ fun StudyScreen(vm: StudyViewModel, onFinished: () -> Unit) {
                 Text("Pytanie ${vm.index + 1} z ${vm.queue.size} · dział ${q.topic}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 LinearProgressIndicator(progress = { (vm.index + 1f) / vm.queue.size.coerceAtLeast(1) }, modifier = Modifier.fillMaxWidth())
                 if (Status.needsBadge(q.status)) ReviewBadge()
-                Text(q.text, style = MaterialTheme.typography.titleLarge, modifier = Modifier.testTag("questionText"))
+                Text(q.text, style = QuestionTextStyle, modifier = Modifier.testTag("questionText"))
                 vm.order.forEach { id ->
                     val o = q.option(id) ?: return@forEach
                     val state = when {

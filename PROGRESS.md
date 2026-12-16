@@ -13,7 +13,7 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 | 4 | Scalanie i działy | GOTOWY 2026-12-16 | raport: przed/po, na dział, rozbieżności kluczy |
 | 5 | Biblioteka prawa | GOTOWY | każdy akt: źródło, data, status |
 | 6 | Próbka wyjaśnień | — | 30 pytań bez błędów merytorycznych |
-| 7 | Aplikacja | — | testy+lint, emulator API 35, zrzuty obu motywów |
+| 7 | Aplikacja | GOTOWY | testy+lint, emulator API 35, zrzuty obu motywów |
 | 8 | Wyjaśnienia (30 agentów) | — | 100% pytań, audyt 150 < 2% błędów |
 | 9 | Wydanie | — | podpisany APK, release v1.0.0, docs/REVIEW.md |
 
@@ -134,6 +134,14 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 - Status na dziś: ELI inForce + data wejścia w życie + uchylenia (np. rozp. OC radców DU/2026/1652 wchodzi 2026-12-19, uchyla DU/2003/2135). 2 ustawy historyczne z 2003 r. (uchylone) dla starych pytań. Brakujące akty wykryte regexem nazw ustaw w pytaniach i dopisane.
 - Skrypty: `scripts/fetch_law.py`, `scripts/law_fix_urls.py`, `scripts/law_index.py` (walidacja: 0 braków).
 - Najmocniejszy model do sprawdzania (docs, 2026-12-16): Claude Fable 5.2 (`fable`).
+
+## Aplikacja (Etap 7)
+- Kotlin + Compose + Material 3 + Navigation 2.10.2 + Room 2.8.5 (KSP 2.3.15), MVVM, minSdk 35, target 37. Bez uprawnienia INTERNET (w pełni offline; linki do przepisów otwierają przeglądarkę).
+- Dwie bazy: `questions.db` (gotowa, z assets, budowana przez `scripts/build_db.py` ze schematu Room) i `progress.db` (postęp, egzaminy, ustawienia; klucz = stabilne id pytania). Nowa treść = podbicie `QuestionDatabase.VERSION` (Room kopiuje asset od nowa, postęp zostaje).
+- System wizualny: `design-system/broker-knf/` (MASTER.md ze skilla ui-ux-pro-max: Minimalism & Swiss, granat/niebieski, IBM Plex Sans; `tokens.json` + `scripts/check_contrast.py` – wszystkie pary WCAG AA OK w obu motywach).
+- Testy: JVM (SM-2, punktacja/statusy, mieszanie, egzamin, kolejność działów) + instrumentalne na emulatorze API 35 (postęp po wymianie bazy pytań, sesja archiwalna z oryginalnym kluczem, UI nauki i egzaminu). Lint: 0 błędów.
+- Zrzuty: `docs/screenshots/{light,dark,large_font}` (obejrzane; poprawki: nakładka listy pytań zamiast dialogu, przyciski egzaminu zawijane przy dużej czcionce, styl pytania 19sp, karty sesji, kolejność działów, krzaczki w ekranie egzaminu po edycji PowerShellem).
+- Zrzuty końcowe z pełnymi wyjaśnieniami – w etapie 9.
 
 ## Liczby
 - Pytania: 6000 surowych → 2123 unikalnych; bez klucza KNF: 908.

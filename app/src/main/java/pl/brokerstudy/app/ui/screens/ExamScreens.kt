@@ -34,6 +34,7 @@ import androidx.compose.material3.IconToggleButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -68,6 +69,7 @@ import pl.brokerstudy.app.ui.components.ReadingColumn
 import pl.brokerstudy.app.ui.components.SectionTitle
 import pl.brokerstudy.app.ui.components.StatusNotices
 import pl.brokerstudy.app.ui.theme.LocalStatusColors
+import pl.brokerstudy.app.ui.theme.QuestionTextStyle
 import pl.brokerstudy.app.ui.theme.Spacing
 
 fun sessionLabel(date: String?, set: String?): String {
@@ -105,17 +107,26 @@ fun ExamSetupScreen(vm: ExamSetupViewModel, onOpenExam: (Long) -> Unit) {
             Button(onClick = { onOpenExam(id) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text("Wróć do trwającego egzaminu: ${vm.openExamLabel}") }
         }
         val start: (() -> Unit) -> Unit = { action -> if (vm.openExamId != null) confirmStart = action else action() }
-        FilledTonalButton(onClick = { start { vm.startRandom(onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("startRandom")) {
-            Text("Rozpocznij egzamin losowy")
+        if (vm.openExamId == null) {
+            Button(onClick = { start { vm.startRandom(onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("startRandom")) {
+                Text("Rozpocznij egzamin losowy", style = MaterialTheme.typography.titleMedium)
+            }
+        } else {
+            FilledTonalButton(onClick = { start { vm.startRandom(onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("startRandom")) {
+                Text("Rozpocznij nowy egzamin losowy")
+            }
         }
         HorizontalDivider()
         SectionTitle("Archiwalne sesje KNF")
         Text("Pytania i odpowiedzi w oryginalnej kolejności. Wynik liczony według klucza KNF z dnia egzaminu.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         vm.sessions.forEach { s ->
-            OutlinedButton(onClick = { start { vm.startSession(s, onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
-                Column(Modifier.fillMaxWidth()) {
-                    Text(sessionLabel(s.examDate, s.examSet), style = MaterialTheme.typography.labelLarge)
-                    if (s.keyed == 0) Text("bez klucza KNF – liczone według odpowiedzi ustalonych z przepisów", style = MaterialTheme.typography.bodySmall)
+            OutlinedCard(onClick = { start { vm.startSession(s, onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
+                Column(Modifier.fillMaxWidth().padding(horizontal = Spacing.l, vertical = Spacing.m)) {
+                    Text(sessionLabel(s.examDate, s.examSet), style = MaterialTheme.typography.titleSmall)
+                    Text(
+                        if (s.keyed == 0) "${s.count} pytań · bez klucza KNF – liczone według odpowiedzi ustalonych z przepisów" else "${s.count} pytań · klucz KNF",
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
                 }
             }
         }
@@ -242,7 +253,7 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
             ReadingColumn {
                 Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
                     if (item.flagged) Text("Oznaczone do powrotu", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.tertiary)
-                    Text(item.question.text, style = MaterialTheme.typography.titleLarge, modifier = Modifier.testTag("questionText"))
+                    Text(item.question.text, style = QuestionTextStyle, modifier = Modifier.testTag("questionText"))
                     item.order.forEach { id ->
                         val o = item.question.option(id) ?: return@forEach
                         AnswerOption(o.text, if (item.selected == id) OptionState.Selected else OptionState.Neutral, enabled = true, onClick = { vm.select(id) }, modifier = Modifier.testTag("option_$id"))
@@ -251,14 +262,14 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
             }
         }
         Surface(tonalElevation = 2.dp) {
-            Row(Modifier.fillMaxWidth().padding(Spacing.s), horizontalArrangement = Arrangement.spacedBy(Spacing.s), verticalAlignment = Alignment.CenterVertically) {
+            // FlowRow: with a very large system font the buttons wrap to a second line instead of squeezing their labels.
+            FlowRow(Modifier.fillMaxWidth().padding(Spacing.s), horizontalArrangement = Arrangement.spacedBy(Spacing.s, Alignment.End), verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
                 OutlinedButton(onClick = { vm.goTo(vm.index - 1) }, enabled = vm.index > 0, modifier = Modifier.heightIn(min = 48.dp)) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = null); Spacer(Modifier.width(Spacing.xs)); Text("Wstecz")
                 }
                 OutlinedButton(onClick = { showGrid = !showGrid }, modifier = Modifier.heightIn(min = 48.dp).testTag("overview")) {
                     Icon(Icons.Filled.GridView, contentDescription = null); Spacer(Modifier.width(Spacing.xs)); Text("Lista")
                 }
-                Spacer(Modifier.weight(1f))
                 if (vm.index < v.items.lastIndex) {
                     Button(onClick = { vm.goTo(vm.index + 1) }, modifier = Modifier.heightIn(min = 48.dp).testTag("next")) {
                         Text("Dalej"); Spacer(Modifier.width(Spacing.xs)); Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null)
@@ -353,7 +364,7 @@ fun ExamReviewScreen(vm: ExamResultViewModel, position: Int) {
         ReadingColumn {
             Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
                 Text("Pytanie ${position + 1} · dział ${item.question.topic}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                Text(item.question.text, style = MaterialTheme.typography.titleLarge)
+                Text(item.question.text, style = QuestionTextStyle)
                 item.order.forEach { id ->
                     val o = item.question.option(id) ?: return@forEach
                     val state = when {

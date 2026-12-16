@@ -1,0 +1,75 @@
+{
+ "batch": 9003,
+ "results": [
+  {
+   "id": "q_000531",
+   "ok": true,
+   "severity": "none",
+   "problems": "none. Verified: Chubb OWU Mienia od Wszystkich Ryzyk (I/2026) § 6 ust. 3 pkt 2 and § 15 ust. 6 say exactly what is claimed; art. 28 ust. 1 pkt 6 ustawy o rachunkowości (t.j. DU/2026/522) reads as quoted and is untouched by DU/2026/640, DU/2026/644 and DU/2026/1206. Form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000459",
+   "ok": false,
+   "severity": "major",
+   "problems": "Answer o1 is correct and the quoted wording is accurate, but the main source is not in force: Warta OWU ryzyk budowy-montażu C 8390 (od 01.01.2025) is listed in Warta's archive (warta.pl/dokumenty-archiwalne) as valid only 1.01.2025–18.10.2025; it was replaced by C8391 (19.10.2025–16.05.2026) and by the current C8392 (od 17.05.2026). The explanation presents C 8390 as a current example. Minor: (a) calling the day-based deductible in Sekcja I 'rozwiązanie wyjątkowe' is not supported by the OWU text, which lists 'kwotowa, procentowa lub czasowa w dniach' on equal footing (same in Warta C8042 § 2 ust. 2 pkt 5 and CPM C8032 § 2 ust. 2 pkt 5); (b) rationale for the maintenance-period and testing options rests on market practice only (acceptable, but unsourced). Other sources verified: Warta C8042 (od 17.05.2026) § 9 ust. 2 pkt 2; Chubb utrata zysku wskutek awarii maszyn (I/2026) § 2 ust. 1 pkt 16.",
+   "suggestedFix": "Replace the source with the current OWU: 'TUiR WARTA S.A. – OWU ryzyk budowy-montażu (C8392), obowiązują od 17.05.2026', URL https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf – § 2 ust. 2 pkt 10 lit. a and lit. c are word-for-word the same (verified). Change 'C 8390' to 'C8392' in whyCorrect and in the Sekcja I rationale. Reword 'jest to rozwiązanie wyjątkowe, a nie najczęstsze' to e.g. 'w praktyce w tej sekcji stosuje się głównie franszyzę kwotową lub procentową; franszyza w dniach dotyczy kosztów liczonych w czasie'."
+  },
+  {
+   "id": "q_000103",
+   "ok": true,
+   "severity": "none",
+   "problems": "none. Verified: NFPA/FPRF report (Aug 2022), section 3.2 'Literature Review – Micro Level', p. 21: passive = means of egress, fire separation elements (walls, doors, slabs), structural fire protection; active = measures activated upon outbreak of fire (sprinklers, automatic detectors, extinguishers etc.). URL works. All three other options correctly classified as active. Form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000767",
+   "ok": false,
+   "severity": "critical",
+   "problems": "Final answer o1 is very probably wrong for this exam and cannot be 'confirmed' (writer's own confidence is 'low', notes say 'PYTANIE SPORNE – do weryfikacji'; CLAUDE.md requires needs_review). Every exam-oriented source found treats EML as the mildest scenario, with protections working, which is o2: (1) blog.drpawelsikora.pl, post of 06.05.2025 on this very exam (22.04.2025, question no. 31 = this one): EML counts all protections, active and passive; in his post on the 09.09.2025 exam the same author states the rule derived from earlier tests: 'EML – działają wszystkie zabezpieczenia'. (2) An anonymous candidate comment under the first post (unofficial, not a key) reports that in the twin question no. 85 of the same test (Possible Maximum Loss, same option texts = q_000826) the option 'nothing works' scored 0 points and suggests that the option 'żadne zabezpieczenia aktywne nie działają, działają jedynie pasywne' – the exact text chosen here for EML – was the expected one there; one test would hardly key the same text for two different measures. (3) TestyNaBrokera (bartoszszuber.substack.com, 01.05.2026): their own working table, updated after KNF Commission replies to appeals on the sprinkler-failure questions (the replies did not concern EML directly), puts EML at 'all active work, passive work'. (4) versicherungswiki.at/eml: EML = loss 'unter Berücksichtigung von funktionierenden Schadenminderungsmaßnahmen' (sprinklers do their job). (5) Inference only (no KNF key): sibling questions q_000242 and q_000243 are worded so that EML is the scenario with protections working and the lowest value. Additionally, o1 does not match the writer's own source: the WTW article (ROA definition) says magnetically operated fire doors are assumed to FAIL and counts fire-resisting doors among 'Fire Protection Systems', while the option names 'drzwi ogniotrwałe' as the protection that works; the explanation silently swaps the example to fire walls. WTW, PIU (Probable Maximum Loss) and Learisk are otherwise quoted accurately, but they describe market schemes other than the one the exam appears to use; the PIU glossary has no EML entry. whyOthersWrong for o2 therefore rejects the probably correct answer.",
+   "suggestedFix": "Change the answer to o2 ('najbardziej prawdopodobny scenariusz szkodowy, w którym aktywne i wszystkie pasywne zabezpieczenia zadziałają') and set status needs_review (no KNF key, terminology not uniform). Rewrite whyCorrect around the one point all exam-oriented sources share: EML is the largest loss to be expected under normal conditions, with the installed protections functioning (source: https://www.versicherungswiki.at/eml/). For the two 'maksymalnie najmniej korzystny scenariusz' options say only that they describe harsher scenarios than EML (failure of active protection, or of all protection) – do NOT attach PML/MPL/MFL labels to them, because the sources disagree on those labels (PIU: Probable Maximum Loss assumes normal functioning of protections; TestyNaBrokera places 'active fail, fire walls hold' under MFL; the candidate report says 'nothing works' was not accepted for Possible Maximum Loss) and fixed labels would clash with q_000826, q_000473 and q_000731. For the option 'active work, passive fail' keep the present rationale (no standard measure assumes this). Keep WTW/ROA only as a caveat that some markets define EML more severely (sprinklers assumed to fail). If the answer is not changed, the status must still be needs_review, not confirmed."
+  },
+  {
+   "id": "q_001490",
+   "ok": true,
+   "severity": "none",
+   "problems": "none. Verified in research/law/ustawa_dystrybucja_ubezpieczen/text.txt: Rozdział 7 'Przepisy karne', art. 89 ust. 1 pkt 2, 3 and 4 read as described; penalty 'grzywna, kara ograniczenia wolności albo kara pozbawienia wolności do lat 2'. DU/2026/644 (in force 2030-01-10) changes only art. 3 and art. 87 of this act; its 'w art. 89 dodaje się ust. 4' belongs to the act on statutory auditors. Matches KNF key (o2). Form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002075",
+   "ok": true,
+   "severity": "minor",
+   "problems": "Matches KNF key (o3). Marsh 'Inherent Defects Insurance' (Sept 2018) and the Munich Re page ('Special cover: Latent/Inherent Defect Insurance (IDI/Decennial)') verified – content as claimed (10 years after practical completion, arranged at project start, TIS, CAR maintenance 12–24 months, extended maintenance only for on-site activities). Minor: the statement that the concept comes from French law is correct but is not in the cited sources (Marsh speaks of GCC civil codes).",
+   "suggestedFix": "Optional: drop 'znanej z prawa francuskiego' or add a source for it."
+  },
+  {
+   "id": "q_001645",
+   "ok": true,
+   "severity": "minor",
+   "problems": "Matches KNF key (o1). Verified: Chubb OWU utraty zysku wskutek awarii maszyn (I/2026) § 2 ust. 1 pkt 15 and 16, § 6 ust. 2 pkt 7, § 20 ust. 6; Warta C8042 (od 17.05.2026) § 9 ust. 2 pkt 2 – all say what is claimed. Minor: both examples are loss-of-profit-after-machinery-breakdown wordings, not a general BI wording; acceptable since they are BI covers. Note that q_002116 in this batch treats the same mechanism inconsistently.",
+   "suggestedFix": "Optional: add that the Chubb/Warta examples are BI covers triggered by machinery breakdown."
+  },
+  {
+   "id": "q_002116",
+   "ok": false,
+   "severity": "major",
+   "problems": "Answer o4 matches the KNF key, but: (1) the only source, Warta OWU Maszyn i Urządzeń budowlanych C8030 (od 13.09.2021), is not in force – Warta's archive lists it as valid 13.09.2021–18.10.2025; replaced by C8031 (to 16.05.2026) and the current C8032 (od 17.05.2026); the writer's notes admit the newer version was not checked. (2) The cited § 2 ust. 2 pkt 5 defines the deductible as 'kwotowa, procentowa lub czasowa w dniach', and the clauses on rental of replacement machines and increased costs use a 'Franszyza redukcyjna (czasowa)'. The explanation cites this provision only for 'udział własny' and states there is no loss accruing in time from which days could be deducted, while q_000459 and q_001645 in the same batch equate franszyza czasowa with okres wyczekiwania – a learner checking the source will see a contradiction. (3) 'franszyza redukcyjna, czyli udział własny' equates two terms that are usually distinguished (minor).",
+   "suggestedFix": "Cite the current OWU: 'TUiR WARTA S.A. – OWU Maszyn i Urządzeń budowlanych (C8032), obowiązują od 17.05.2026', URL https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_budowlanych_C8032.pdf – § 2 ust. 2 pkt 5, § 7 ust. 3 and § 7 ust. 10 are unchanged (verified). Limit the claim to the basic scope: in the material damage cover no waiting period applies; a deductible counted in days appears only in optional cost clauses (wynajem maszyn zastępczych, zwiększone koszty działalności). Write 'franszyza redukcyjna (odpowiednik udziału własnego)' rather than 'czyli udział własny'."
+  },
+  {
+   "id": "q_001368",
+   "ok": true,
+   "severity": "none",
+   "problems": "none. Matches KNF key (o4). Verified in Warta OWU Cyber C8401 (od 17.05.2026, current): § 2 ust. 51 pkt 7 (koszty public relations i zarządzania kryzysowego), § 3 ust. 2 pkt 1, 2 and 4, § 2 ust. 41 (okres wyczekiwania; exclusion of 'niekorzystne warunki biznesowe', 'utrata rynku' and other consequential losses), § 4 pkt 2 and pkt 24. The nuance on loss of income vs general drop in sales is fairly presented. Form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000068",
+   "ok": true,
+   "severity": "none",
+   "problems": "none. Verified: Warta C8042 (od 17.05.2026) § 6 ust. 2 pkt 1 incl. the three exceptions (written denial of liability, upadłość likwidacyjna, no longer in business); Chubb OWU Maszyn i Urządzeń od Awarii (I/2026) § 7 ust. 1 pkt 2 (supplier/manufacturer/seller liable 'na podstawie obowiązujących przepisów' – fairly called 'podobne'); KC art. 556 and art. 577 § 1 (t.j. DU/2026/795; DU/2026/507 in force only from 2028-11-01 and not relevant). Form OK.",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -39,6 +39,9 @@ val AppTypography = Typography(
     labelSmall = s(12, 16, FontWeight.Medium),
 )
 
+/** Question stem: a bit larger than body text, semibold; scales with the system font size. */
+val QuestionTextStyle = s(19, 27, FontWeight.SemiBold)
+
 val AppShapes = Shapes(
     small = RoundedCornerShape(8.dp),
     medium = RoundedCornerShape(12.dp),
