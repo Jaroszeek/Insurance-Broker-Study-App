@@ -1,0 +1,65 @@
+{
+  "batch": 4,
+  "answers": [
+    {
+      "id": "q_000003",
+      "optionId": "o3",
+      "confidence": "high",
+      "basis": "Risk-engineering practice (no statutory definition; MPL/PML/EML not defined in Polish law): MPL is the largest loss in one fire complex/zone assuming active protection fails, so effective passive separation (fire walls, distance) caps it; it is not automatically the whole location's value."
+    },
+    {
+      "id": "q_000017",
+      "optionId": "o3",
+      "confidence": "high",
+      "basis": "Insurance theory: reduced loss prevention because the insurer will pay is moral hazard (pokusa nadużycia) - a behavioural change caused by holding cover, not a physical, catastrophic or financial risk."
+    },
+    {
+      "id": "q_000076",
+      "optionId": "o2",
+      "confidence": "high",
+      "basis": "Fire load density q = total heat of combustion / area (definition used in the technical-conditions regulation for buildings), so total energy = 1200 MJ/m2 x 500 m2 = 600 000 MJ."
+    },
+    {
+      "id": "q_000103",
+      "optionId": "o4",
+      "confidence": "high",
+      "basis": "Fire-protection classification: passive protection is built into the structure (fire separation walls with fire resistance); sprinklers, detection systems and hydrants are active systems that must operate/be used."
+    },
+    {
+      "id": "q_000113",
+      "optionId": "o3",
+      "confidence": "high",
+      "basis": "Property insurance practice: for strongly fluctuating stock a declaration (floating/obrotowa) policy with a limit and premium adjusted to periodic stock declarations avoids both underinsurance (fixed sum below peak / first-loss at average) and paying for unused cover (fixed sum at maximum)."
+    },
+    {
+      "id": "q_000201",
+      "optionId": "o2",
+      "confidence": "medium",
+      "basis": "Simplified MPL (risk-engineering practice, cf. KNF-exam commentary at blog.drpawelsikora.pl 22.04.2025: separation must exceed the height of the taller building, sprinklers ignored in MPL): A-B 12 m < 20 m height of A, so A+B form one fire complex (60+40=100 mln); C at 60-65 m is separate (25 mln); MPL = max = 100 mln zł."
+    },
+    {
+      "id": "q_000220",
+      "optionId": "o3",
+      "confidence": "medium",
+      "basis": "Risk-engineering practice (not defined in law): total failure of all active protection (here the only one - sprinklers), with the loss limited only by passive separation, is the MPL scenario; TnB (bartoszszuber.substack.com, 'Aktualizujemy interpretację pytań PML/MPL') reports that after appeals on the analogous KNF question (24.02.2026, sprinklers on half the area not working at all) MPL is treated as correct. Caveat: some sources put sprinkler failure into PML."
+    },
+    {
+      "id": "q_000223",
+      "optionId": "o4",
+      "confidence": "high",
+      "basis": "Fire-protection classification: sprinklers, fire alarm systems, pumps and internal hydrants are active protection (they must be triggered/operated), as opposed to passive structural elements such as fire separation walls."
+    },
+    {
+      "id": "q_000242",
+      "optionId": "o4",
+      "confidence": "medium",
+      "basis": "Risk-engineering practice (KNF-exam usage per blog.drpawelsikora.pl: 'w EML zakładamy, że działają wszystkie zabezpieczenia'): EML assumes active and passive protection work as designed and estimates the largest reasonably expected loss, excluding extreme coincidences - the least pessimistic of EML/PML/MPL."
+    },
+    {
+      "id": "q_000243",
+      "optionId": "o2",
+      "confidence": "high",
+      "basis": "Risk-engineering practice: the scenarios differ by how pessimistic the protection assumptions are (EML all work, PML some fail, MPL active protection fails), so MPL >= PML >= EML; the other options invert the order or equate them with the sum insured."
+    }
+  ]
+}

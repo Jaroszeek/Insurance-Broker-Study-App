@@ -30,8 +30,24 @@ Inne poprawki procesu po iteracji 1:
 
 ## Iteracja 2 (paczki 9013 = ponownie 9003 oraz 9004 = 10 nowych pytań z działu II.6)
 
-ITERACJA2
+Instrukcje po iteracji 1 (aktualne OWU, sprzeczne definicje rynkowe, niska pewność → `needs_review`, ostrzejszy sprawdzający: każde nieścisłe prawnie zdanie = błąd „major”). Drugi rozwiązujący tylko dla pytań bez klucza.
+
+| Miara | Wynik |
+|---|---|
+| Ślepy piszący = klucz KNF | 10/10 |
+| Piszący = drugi rozwiązujący (bez klucza) | 10/10 |
+| Kontrola 1 – odrzucone | 10/20 (odpowiedzi trafne; zarzuty dotyczyły nieścisłych zdań) |
+| Po poprawce 1 nadal odrzucone | 3/20 |
+| Po poprawce 2 nadal odrzucone | 0/20 |
+| Wynik końcowy | 18 confirmed, 2 needs_review, 0 ostrzeżeń lint (cytowane artykuły istnieją w tekstach biblioteki) |
+
+Przykłady wychwyconych nieścisłości (poprawione przed zatwierdzeniem): art. 53 ust. 5 ustawy o biegłych rewidentach oddany zbyt szeroko (pominięta druga przesłanka); utożsamienie „morskiego listu przewozowego” z konosamentem; niepełny katalog kar z art. 183 ust. 1 bez „m.in.”; „okres wyczekiwania” utożsamiony z franszyzą czasową bez zastrzeżenia.
+
+`needs_review` (uczciwie oznaczone, z ostrożnym wyjaśnieniem): q_000767 (EML – sprzeczne definicje rynkowe, brak klucza KNF), q_000428 (wyłączenia w ubezpieczeniu CAR – polskie OWU różnią się od wzorca rynkowego, brak klucza KNF).
 
 ## Ocena
 
-OCENA
+- Odpowiedzi: we wszystkich 50 ocenach (30 + 20) ostateczna odpowiedź jest zgodna z kluczem KNF albo z udokumentowaną zmianą prawa (1 przypadek, potwierdzony przez 2 niezależnych sprawdzających); przy braku klucza KNF pytania niepewne mają status `needs_review`.
+- Wyjaśnienia: po pętli poprawek każde wyjaśnienie przeszło kontrolę najmocniejszego modelu; brak nieistniejących przepisów (kontrola sprawdzającego + skrypt `cite_lint` na tekstach biblioteki).
+- Wniosek: proces spełnia warunek etapu 6 i zostaje użyty w etapie 8 bez dalszych zmian instrukcji. 30 pytań próbki jest w etapie 8 opracowanych ponownie w pełnym przebiegu (wersje próbne `batch_90xx` nie trafiają do aplikacji).
+- Koszt: ok. 5–7 agentów na paczkę 10 pytań (z poprawkami), ok. 1–1,5 h na paczkę; w etapie 8 do 30 agentów równolegle.

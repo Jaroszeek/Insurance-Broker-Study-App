@@ -1,0 +1,510 @@
+{
+ "batch": 9004,
+ "questions": [
+  {
+   "id": "q_000100",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "ALOP/DSU (ubezpieczenie utraty przyszłego zysku inwestora) pokrywa zysk brutto, którego inwestor nie osiągnie, bo objęta ochroną szkoda w robotach budowlanych opóźniła rozpoczęcie jego działalności.",
+    "whyCorrect": "ALOP (ang. Advance Loss of Profits) i DSU (ang. Delay in Start-Up) to dwie nazwy tego samego ubezpieczenia, dokupowanego do polisy CAR/EAR, czyli ubezpieczenia budowy i montażu od wszystkich ryzyk. Chroni ono inwestora, który przez szkodę materialną w trakcie budowy później oddaje obiekt do użytku i później zaczyna zarabiać. Na przykład w OWU ryzyk budowy – montażu Warty (symbol C8392) przedmiotem tej ochrony jest planowany zysk brutto, który inwestor osiągnąłby, gdyby jego działalność nie została zakłócona przez szkodę w mieniu powodującą opóźnienie robót i rozpoczęcia działalności (§ 16 ust. 1). Warta pokrywa utratę zysku brutto powstałą wskutek takiej szkody w okresie odszkodowawczym, czyli w czasie liczonym od planowanego dnia rozpoczęcia działalności, przez który szkoda obniża obroty inwestora, nie dłużej jednak niż maksymalny okres odszkodowawczy (§ 17 ust. 1; definicje: utrata zysku brutto – § 2 ust. 2 pkt 64, okres odszkodowawczy – § 2 ust. 2 pkt 26); ochrona obejmuje też zwiększone koszty działalności (§ 16 ust. 2). Warunkiem jest, by sama szkoda w mieniu była objęta ubezpieczeniem robót (§ 18 ust. 2 pkt 1).",
+    "whyOthersWrong": {
+     "o1": "Koszt usunięcia wady projektu, gdy nie doszło do żadnej szkody, nie jest utratą zysku i nie jest objęty ani tą ochroną, ani podstawowym ubezpieczeniem robót. W OWU Warty samo ujawnienie się błędu projektowego nie jest szkodą, a koszty poprawienia błędów projektowych są wyłączone (§ 6 ust. 2 pkt 6); utrata zysku z innej przyczyny niż szkoda w mieniu też nie jest objęta ochroną (§ 18 ust. 2 pkt 15).",
+     "o2": "ALOP/DSU działa tylko wtedy, gdy opóźnienie wynika ze szkody objętej ubezpieczeniem robót, a nie z dowolnej przyczyny (§ 18 ust. 2 pkt 1 i 15 OWU Warty). Same kary pieniężne, grzywny i straty wskutek opóźnienia lub niewykonania zobowiązań są ponadto wprost wyłączone (§ 6 ust. 4 pkt 2 OWU Warty). W ochronie zysku wyłączone są też wszelkie kary i grzywny zaliczane do pozostałych kosztów operacyjnych (§ 18 ust. 3 pkt 3 lit. b OWU Warty) oraz utrata zysku wskutek opóźnienia lub niewykonania zobowiązań (§ 18 ust. 2 pkt 11).",
+     "o4": "Spadek wartości działki po zmianie miejscowego planu zagospodarowania przestrzennego nie jest skutkiem szkody materialnej na budowie, więc nie ma związku z ALOP/DSU. OWU Warty wyłączają utratę wartości rynkowej (§ 6 ust. 4 pkt 2) oraz utratę zysku brutto z innej przyczyny niż szkoda w mieniu, w tym wskutek utraty wartości rynkowej (§ 18 ust. 2 pkt 11 i 15)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR „WARTA” S.A., symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 26 i 64; § 6 ust. 2 pkt 6; § 6 ust. 4 pkt 2; § 16 ust. 1–2; § 17 ust. 1; § 18 ust. 1, ust. 2 pkt 1, 11 i 15; § 18 ust. 3 pkt 3 lit. b",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P.R. van der Vorst, Construction All Risks (CAR) Insurance and Advance Loss of Profits (Delay in Start-Up / DSU), Chambers and Partners (pierwotnie opublikowany 30 stycznia 2024 r. w czasopiśmie VAST; strona z 25 marca 2025 r.)",
+      "slug": null,
+      "provision": "omówienie klauzuli Advance Loss of Profits (ALOP), międzynarodowo zwanej DSU; ochrona tylko przy opóźnieniu wywołanym szkodą objętą sekcją rzeczową CAR",
+      "url": "https://chambers.com/articles/p-r-van-der-vorst-construction-all-risks-car-insurance-and-advance-loss-of-profits-dsu",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź (utrata ubezpieczonego zysku wskutek późniejszego rozpoczęcia działalności) potwierdzona, obie poprawki z check1 wprowadzone prawidłowo. OWU Warty C8392 pobrane ponownie (HTTP 200; § 34 ust. 5: do umów zawieranych od 17.05.2026) i przeczytane: § 2 ust. 2 pkt 26 (okres odszkodowawczy – od planowanego dnia rozpoczęcia działalności, tak długo, jak szkoda w mieniu obniża obrót, nie dłużej niż maksymalny okres odszkodowawczy) i pkt 64 (utrata zysku brutto); § 6 ust. 2 pkt 6 (koszty poprawienia błędów projektowych; samo ujawnienie błędu nie jest szkodą); § 6 ust. 4 pkt 2 (jeden punkt obejmuje m.in. grzywny, kary pieniężne, straty wskutek opóźnienia lub niewykonania zobowiązań i utratę wartości rynkowej); § 16 ust. 1–2; § 17 ust. 1; § 18 ust. 1 (wyłączenia z § 6 mają zastosowanie bezpośrednio do Sekcji III), ust. 2 pkt 1, 11 i 15, ust. 3 pkt 3 lit. b – wszystkie istnieją i mówią to, co podano. Chambers (HTTP 200): ALOP to międzynarodowo DSU, ochrona tylko przy opóźnieniu wywołanym szkodą materialną objętą sekcją robót; daty 30.01.2024 (pierwodruk w VAST) i 25.03.2025 (strona) zgodne. Trzy błędne opcje omówione poprawnie, brak odwołań do liter, summary 1 zdanie, whyCorrect 5 zdań."
+    }
+   }
+  },
+  {
+   "id": "q_000770",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie o obowiązkowym OC osoby sporządzającej świadectwa charakterystyki energetycznej określa m.in., że minimalną sumę gwarancyjną 25 000 euro przelicza się na złote według średniego kursu euro NBP ogłoszonego po raz pierwszy w roku zawarcia umowy.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z 21 kwietnia 2015 r. wydano na podstawie art. 20 ust. 2 ustawy o charakterystyce energetycznej budynków, który każe określić w nim szczegółowy zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela). Zgodnie z § 4 ust. 1 rozporządzenia minimalna suma gwarancyjna wynosi równowartość w złotych 25 000 euro na jedno zdarzenie. § 4 ust. 2 reguluje właśnie sposób przeliczenia tej kwoty: stosuje się kurs średni euro ogłoszony przez Narodowy Bank Polski po raz pierwszy w roku, w którym umowę ubezpieczenia OC zawarto. Pozostałe wymienione kwestie nie mieszczą się w zakresie rozporządzenia, który opisuje jego § 1.",
+    "whyOthersWrong": {
+     "o1": "Sposób sporządzania świadectw charakterystyki energetycznej określa w rozporządzeniu minister właściwy do spraw budownictwa na podstawie art. 15 ust. 1 ustawy o charakterystyce energetycznej budynków, a nie Minister Finansów. Rozporządzenie o OC dotyczy wyłącznie ubezpieczenia (§ 1).",
+     "o3": "Konsekwencje niezawarcia umowy OC określa sama ustawa o charakterystyce energetycznej budynków: kto nie wykonuje obowiązku z art. 20 ust. 1 pkt 2, podlega karze grzywny (art. 41 ust. 1 pkt 4). Rozporządzenie tej kwestii nie reguluje.",
+     "o4": "Rozporządzenie nie zawiera żadnych zasad ustalania taryfy, czyli stawek składki – według § 1 obejmuje tylko zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną. Sposób ustalania składki określają ogólne warunki ubezpieczenia danego zakładu (art. 16 pkt 7 ustawy o działalności ubezpieczeniowej i reasekuracyjnej)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 21 kwietnia 2015 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej osoby uprawnionej do sporządzania świadectw charakterystyki energetycznej (Dz.U. 2015 poz. 607)",
+      "slug": "rozp_2015_607",
+      "provision": "§ 1, § 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/607",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 sierpnia 2014 r. o charakterystyce energetycznej budynków (t.j. Dz.U. 2024 poz. 101)",
+      "slug": "ustawa_charakterystyka_energetyczna",
+      "provision": "art. 15 ust. 1, art. 20 ust. 1 pkt 2 i ust. 2, art. 41 ust. 1 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2014/1200",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 16 pkt 7",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (sposób przeliczania na złote minimalnej sumy gwarancyjnej w euro) potwierdzona tekstem rozp. MF z 21.04.2015 (Dz.U. 2015 poz. 607, obowiązuje, bez zmian): § 1 (zakres: zakres ubezpieczenia, termin, minimalna suma), § 4 ust. 1 (25 000 euro na jedno zdarzenie), § 4 ust. 2 (kurs średni NBP ogłoszony po raz pierwszy w roku zawarcia umowy). Ustawa o charakterystyce energetycznej budynków (t.j. 2024 poz. 101, brak późniejszych zmian): art. 15 ust. 1, art. 20 ust. 1 pkt 2 i ust. 2, art. 41 ust. 1 pkt 4 (grzywna) – zgodne. Art. 16 pkt 7 ustawy o działalności ubezpieczeniowej i reasekuracyjnej istnieje i mówi to, co podano („sposób ustalania i opłacania składki”); zmiany DU/2026/846 (art. 35) i DU/2026/176 (art. 81) go nie dotyczą. Uwaga drobna (opcjonalna): dla wariantu o taryfie bardziej bezpośrednim przepisem dla ubezpieczeń obowiązkowych jest art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK („Taryfy oraz wysokość składek ubezpieczeniowych za ubezpieczenia obowiązkowe ustala zakład ubezpieczeń”)."
+    }
+   }
+  },
+  {
+   "id": "q_000428",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "needs_review",
+   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
+   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – Tekst po poprawce jest rzetelny i nie zawyża pewności – nie wymaga kolejnej poprawki. ODPOWIEDŹ NIEPEWNA (answerUncertain=true): status „confirmed” nie jest uzasadniony, pytanie powinno mieć status needs_review. Powody: brak klucza KNF; wadliwy projekt jest najlepiej udokumentowanym klasycznym wyłączeniem (MSIG: Special Exclusion Section 1 lit. c „loss or damage due to faulty design”; PZU § 7 ust. 1 pkt 4; CMS – klauzule DE1–DE5), ale cytowane źródła nie rozstrzygają jednoznacznie: (1) zwykła kradzież – a wariant mówi ogólnie o „kradzieży materiałów budowlanych” – jest wyłączona w obu cytowanych OWU (PZU § 7 ust. 1 pkt 14, Warta § 6 ust. 2 pkt 8); (2) aktualne OWU Warty C8392 obejmują błędy projektowe klauzulą podstawową 115 (§ 5 ust. 4 pkt 10 i ust. 9) i wyłączają je dopiero po wyłączeniu tej klauzuli (§ 6 ust. 2 pkt 3); (3) według CMS klauzule DE rynku londyńskiego wyłączają w tym samym postanowieniu także wadliwe wykonawstwo (workmanship), nie tylko projekt; (4) pełnego wzorca standardowego CAR (Munich Re), z którego wynikałoby jednocześnie wyłączenie projektu i objęcie kradzieży, nie ma w źródłach. Uwaga techniczna: skrypt assemble_explanations.py liczy status z pewności piszącego („medium”) i drugiego rozwiązującego („high”), a nie z „low” w pliku poprawki – bez flagi answerUncertain pytanie dostałoby status „confirmed”. Zweryfikowano w pobranych PDF (HTTP 200): PZU § 2 pkt 34, § 5 ust. 1, § 7 ust. 1 pkt 2–6 i 14, § 17 (brak żywiołów), klauzule 008 (tereny sejsmiczne), 009, 010 i 012 (wyłączenia trzęsienia ziemi, powodzi i zalania, huraganu – klauzule indywidualne, stosowane tylko po uzgodnieniu), 115 („za opłatą dodatkowej składki”; odszkodowanie pomniejszane o koszty usunięcia błędu projektowego); Warta § 2 ust. 2 pkt 75, § 5 ust. 1, ust. 4 pkt 10, ust. 9, § 6 ust. 2 pkt 1, 3, 4, 5, 6, 8, 9 i 18, klauzula 115 ust. 1–2 – zgodne. MSIG (8.11.2021) i CMS (1.03.1999) otwierają się i zawierają przywołane treści. Drobne, bez wpływu na poprawność: „obie OWU” → „oba OWU”; „Polskie OWU wyłączają” to uogólnienie z dwóch cytowanych OWU; przy rażącym niedbalstwie pominięto zastrzeżenie względów słuszności (PZU § 7 ust. 1 pkt 2–3, Warta § 6 ust. 2 pkt 1).",
+   "explanation": {
+    "summary": "W klasycznym wzorcu ubezpieczenia budowy i montażu od wszystkich ryzyk (CAR/EAR) z podstawowej ochrony wyłączone są szkody spowodowane wadliwym projektem, czyli błędami projektowymi, a ryzyko to włącza się do umowy osobną klauzulą.",
+    "whyCorrect": "CAR (ang. Contractors' All Risks) i EAR (ang. Erection All Risks) to ubezpieczenia robót budowlanych i montażowych w formule „od wszystkich ryzyk” – obejmują każdą nagłą szkodę w mieniu na budowie, chyba że jej przyczynę wprost wyłączono. Klasycznym wyłączeniem w takim wzorcu jest ryzyko projektowe: zagraniczne polisy CAR wymieniają wśród wyłączeń szczególnych sekcji obejmującej szkody w mieniu „loss or damage due to faulty design”, czyli szkody wskutek wadliwego projektu, a polisy rynku londyńskiego często wyłączają szkody wynikające z wad projektu. Tak samo stanowią OWU wszystkich ryzyk budowlano-montażowych PZU SA: zakład nie odpowiada za szkody „spowodowane błędami projektowymi” (§ 7 ust. 1 pkt 4), a ochronę o to ryzyko można rozszerzyć za dodatkową składką klauzulą nr 115. Od tego standardu odchodzą OWU ryzyk budowy – montażu Warty (C8392): szkody wskutek błędów projektowych w obiekcie budowlanym obejmuje klauzula podstawowa 115 – Ryzyko projektanta, jeżeli wymieniono ją w dokumencie ubezpieczenia (§ 5 ust. 4 pkt 10 i ust. 9), a szkody te są wyłączone dopiero wtedy, gdy klauzulę 115 lub klauzulę 200 – Ryzyko producenta wyłączono z ochrony (§ 6 ust. 2 pkt 3). Także po włączeniu klauzuli 115 obie OWU nie pokrywają kosztów naprawy błędnie zaprojektowanego mienia i poprawienia samego błędu projektowego (OWU Warty: § 6 ust. 2 pkt 6 i klauzula 115 ust. 2; OWU PZU: klauzula nr 115).",
+    "whyOthersWrong": {
+     "o1": "Kradzież z włamaniem (zabór mienia po pokonaniu zabezpieczeń) i rabunek (zabór z użyciem przemocy lub groźby jej użycia) mieszczą się w ochronie CAR/EAR. Polskie OWU wyłączają natomiast zwykłą kradzież, bez włamania i przemocy, oraz braki ujawnione przy inwentaryzacji (§ 7 ust. 1 pkt 14 OWU PZU, § 6 ust. 2 pkt 8 i 9 OWU Warty). Ten wariant nie jest więc całkiem obojętny, ale to wadliwy projekt jest klasycznym, wprost nazwanym wyłączeniem wzorca CAR/EAR, a kradzież – w postaci włamania czy rabunku – należy do ryzyk typowo chronionych na budowie.",
+     "o2": "Nieumyślny błąd pracownika to typowa przyczyna nagłych szkód na budowie, przed którą chroni formuła „od wszystkich ryzyk”; żadne z cytowanych OWU nie wyłącza szkód tylko dlatego, że spowodował je taki błąd. Wyłączone są szkody wyrządzone umyślnie lub wskutek rażącego niedbalstwa ubezpieczającego, ubezpieczonego lub kierownika budowy (§ 7 ust. 1 pkt 2 i 3 OWU PZU) albo reprezentantów ubezpieczonego, np. członków zarządu (§ 6 ust. 2 pkt 1 OWU Warty), a także szkody wyrządzone przez osoby bez wymaganych uprawnień (§ 6 ust. 2 pkt 18 OWU Warty). Bez ochrony zostaje też sam koszt poprawienia źle wykonanego elementu, ale szkody, które taki błąd wyrządzi w poprawnie wykonanych częściach robót, są objęte ochroną (§ 7 ust. 1 pkt 5 OWU PZU, § 6 ust. 2 pkt 4 OWU Warty), podobnie jak szkody wskutek błędów przy pracach montażowych (§ 7 ust. 1 pkt 6 OWU PZU, § 6 ust. 2 pkt 5 OWU Warty).",
+     "o3": "Powódź, huragan czy trzęsienie ziemi to nagłe zdarzenia losowe, a ubezpieczenie robót obejmuje szkody wskutek takich zdarzeń, jeśli nie zostały wyłączone (§ 2 ust. 2 pkt 75 i § 5 ust. 1 OWU Warty; § 2 pkt 34 i § 5 ust. 1 OWU PZU) – w katalogach wyłączeń (§ 6 OWU Warty, § 7 i § 17 OWU PZU) żywiołów nie ma. W OWU PZU wyłączenie trzęsienia ziemi, powodzi i zalania albo huraganu wymaga wprowadzenia do umowy osobnej klauzuli (klauzule nr 009, 010 i 012), a dla budów na terenach sejsmicznych klauzula nr 008 uzależnia ochronę od uwzględnienia trzęsień ziemi w projekcie. Żywioły mogą więc podlegać limitom lub szczególnym warunkom, ale nie są standardowym wyłączeniem."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA, ustalone uchwałą nr UZ/415/2008 z 21 sierpnia 2008 r. ze zmianami, w tym uchwałą nr UZ/430/2015 z 23 grudnia 2015 r. i uchwałą nr UZ/215/2018 z 6 lipca 2018 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 34; § 5 ust. 1; § 7 ust. 1 pkt 2, 3, 4, 5, 6 i 14; § 17; Klauzule nr 008, 009, 010, 012 i 115",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR „WARTA” S.A., symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 75; § 5 ust. 1, ust. 4 pkt 10 i ust. 9; § 6 ust. 2 pkt 1, 3, 4, 5, 6, 8, 9 i 18; Klauzula 115 – Ryzyko projektanta (ust. 1–2)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "MSIG Insurance Indonesia, Did You Know? Faulty Design, Policy Exclusion in Construction All Risk Insurance Policy (artykuł z 8 listopada 2021 r.)",
+      "slug": null,
+      "provision": "Special Exclusions to Section 1 – wyłączenie „loss or damage due to faulty design”",
+      "url": "https://www.msig.co.id/article/did-you-know-faulty-design-policy-exclusion-construction-all-risk-insurance-policy",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "CMS, Defect and damage in contractors all-risk insurance: recent developments (artykuł, 1 marca 1999 r.)",
+      "slug": null,
+      "provision": "omówienie wyłączeń wad projektu (klauzule DE1–DE5) w polisach CAR rynku londyńskiego",
+      "url": "https://cms.law/en/gbr/legal-updates/defect-and-damage-in-contractors-all-risk-insurance-recent-developments",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Tekst po poprawce jest rzetelny i nie zawyża pewności – nie wymaga kolejnej poprawki. ODPOWIEDŹ NIEPEWNA (answerUncertain=true): status „confirmed” nie jest uzasadniony, pytanie powinno mieć status needs_review. Powody: brak klucza KNF; wadliwy projekt jest najlepiej udokumentowanym klasycznym wyłączeniem (MSIG: Special Exclusion Section 1 lit. c „loss or damage due to faulty design”; PZU § 7 ust. 1 pkt 4; CMS – klauzule DE1–DE5), ale cytowane źródła nie rozstrzygają jednoznacznie: (1) zwykła kradzież – a wariant mówi ogólnie o „kradzieży materiałów budowlanych” – jest wyłączona w obu cytowanych OWU (PZU § 7 ust. 1 pkt 14, Warta § 6 ust. 2 pkt 8); (2) aktualne OWU Warty C8392 obejmują błędy projektowe klauzulą podstawową 115 (§ 5 ust. 4 pkt 10 i ust. 9) i wyłączają je dopiero po wyłączeniu tej klauzuli (§ 6 ust. 2 pkt 3); (3) według CMS klauzule DE rynku londyńskiego wyłączają w tym samym postanowieniu także wadliwe wykonawstwo (workmanship), nie tylko projekt; (4) pełnego wzorca standardowego CAR (Munich Re), z którego wynikałoby jednocześnie wyłączenie projektu i objęcie kradzieży, nie ma w źródłach. Uwaga techniczna: skrypt assemble_explanations.py liczy status z pewności piszącego („medium”) i drugiego rozwiązującego („high”), a nie z „low” w pliku poprawki – bez flagi answerUncertain pytanie dostałoby status „confirmed”. Zweryfikowano w pobranych PDF (HTTP 200): PZU § 2 pkt 34, § 5 ust. 1, § 7 ust. 1 pkt 2–6 i 14, § 17 (brak żywiołów), klauzule 008 (tereny sejsmiczne), 009, 010 i 012 (wyłączenia trzęsienia ziemi, powodzi i zalania, huraganu – klauzule indywidualne, stosowane tylko po uzgodnieniu), 115 („za opłatą dodatkowej składki”; odszkodowanie pomniejszane o koszty usunięcia błędu projektowego); Warta § 2 ust. 2 pkt 75, § 5 ust. 1, ust. 4 pkt 10, ust. 9, § 6 ust. 2 pkt 1, 3, 4, 5, 6, 8, 9 i 18, klauzula 115 ust. 1–2 – zgodne. MSIG (8.11.2021) i CMS (1.03.1999) otwierają się i zawierają przywołane treści. Drobne, bez wpływu na poprawność: „obie OWU” → „oba OWU”; „Polskie OWU wyłączają” to uogólnienie z dwóch cytowanych OWU; przy rażącym niedbalstwie pominięto zastrzeżenie względów słuszności (PZU § 7 ust. 1 pkt 2–3, Warta § 6 ust. 2 pkt 1)."
+    }
+   }
+  },
+  {
+   "id": "q_000515",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązek ubezpieczenia OC pośrednika kredytu hipotecznego powstaje najpóźniej w dniu poprzedzającym dzień rozpoczęcia działalności w zakresie pośrednictwa kredytu hipotecznego.",
+    "whyCorrect": "Art. 55 ust. 1 ustawy o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami nakłada na pośrednika kredytu hipotecznego obowiązek zawarcia umowy ubezpieczenia OC (albo umowy gwarancji bankowej lub ubezpieczeniowej). Szczegóły, w tym termin powstania obowiązku, określa rozporządzenie wydane na podstawie art. 55 ust. 3. Zgodnie z § 3 rozporządzenia Ministra Rozwoju i Finansów z 19 lipca 2017 r. obowiązek ubezpieczenia OC powstaje nie później niż w dniu poprzedzającym dzień rozpoczęcia wykonywania działalności w zakresie pośrednictwa kredytu hipotecznego. Dzięki temu pośrednik ma ochronę już od pierwszego dnia pracy z klientami.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczenie musi istnieć przed rozpoczęciem działalności, a nie dopiero przed zgłoszeniem szkody – ochrona obejmuje szkody wyrządzone w okresie ubezpieczenia (§ 2 ust. 1 rozporządzenia), więc umowa zawarta po fakcie nie chroniłaby klientów. § 3 rozporządzenia wiąże termin z dniem rozpoczęcia działalności.",
+     "o3": "Ani ustawa, ani rozporządzenie nie wiążą obowiązku z dniem publikacji ustawy o kredycie hipotecznym. Obowiązek dotyczy konkretnego pośrednika i powstaje przed rozpoczęciem przez niego działalności (§ 3 rozporządzenia).",
+     "o4": "Termin nie zależy od wejścia w życie rozporządzenia, a właściwe rozporządzenie dotyczy obowiązkowego ubezpieczenia OC pośrednika kredytu hipotecznego, nie kredytodawcy. Termin wynika z § 3: dzień poprzedzający rozpoczęcie działalności pośrednika."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 19 lipca 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej pośrednika kredytu hipotecznego (Dz.U. 2017 poz. 1403)",
+      "slug": "rozp_2017_1403",
+      "provision": "§ 2 ust. 1, § 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/1403",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (t.j. Dz.U. 2025 poz. 720)",
+      "slug": "ustawa_kredyt_hipoteczny",
+      "provision": "art. 55 ust. 1 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/819",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 3 rozp. MRiF z 19.07.2017 (Dz.U. 2017 poz. 1403, obowiązuje, bez zmian) brzmi dosłownie jak wybrana odpowiedź; § 2 ust. 1 i tytuł rozporządzenia (tylko pośrednik, nie kredytodawca) zgodne. Art. 55 ust. 1 i 3 ustawy o kredycie hipotecznym (t.j. 2025 poz. 720) zgodne; zmiana DU/2026/1206 (od 11.01.2027) dotyczy tylko art. 4 pkt 8 lit. b. Trzy błędne opcje omówione poprawnie, brak odwołań do liter, linki ELI działają."
+    }
+   }
+  },
+  {
+   "id": "q_000060",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna OC firmy audytorskiej zależy od przedmiotu jej działalności – inna jest dla czynności rewizji finansowej, a inna dla pozostałych usług.",
+    "whyCorrect": "Rozporządzenie Ministra Rozwoju i Finansów z 7 listopada 2017 r. w § 3 ust. 1 ustala minimalną sumę gwarancyjną, czyli najniższą kwotę, na jaką musi opiewać suma gwarancyjna w umowie (suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela): jest to równowartość 400 000 euro na jedno i wszystkie zdarzenia w okresie ubezpieczenia nie dłuższym niż 12 miesięcy, jeżeli przedmiotem działalności są czynności rewizji finansowej, np. badanie sprawozdań finansowych. § 3 ust. 2 stanowi wprost, że minimalna suma gwarancyjna na jedno zdarzenie „zależna jest od przedmiotu działalności firmy audytorskiej” i wynosi m.in. 10 000 euro przy usługowym prowadzeniu ksiąg rachunkowych lub doradztwie podatkowym oraz 2000 euro przy działalności wydawniczej lub szkoleniowej. Jeżeli firma prowadzi kilka rodzajów działalności, minimalną sumę ustala się odrębnie dla każdego z nich (§ 3 ust. 3). Kwoty przelicza się na złote według średniego kursu euro NBP ogłoszonego po raz pierwszy w roku zawarcia umowy (§ 3 ust. 4).",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie różnicuje sum gwarancyjnych według formy prawnej czy struktury organizacyjnej firmy audytorskiej (np. spółka albo jednoosobowa działalność) – jedynym kryterium w § 3 jest przedmiot działalności.",
+     "o2": "Miejsce, w którym pracownicy wykonują czynności rewizji finansowej, nie wpływa na minimalną sumę gwarancyjną; § 3 rozporządzenia uzależnia ją wyłącznie od rodzaju wykonywanej działalności.",
+     "o4": "Miejsce rejestracji nie jest kryterium wysokości minimalnej sumy gwarancyjnej w § 3 rozporządzenia. Ustawa o biegłych rewidentach przewiduje jedynie, że firma audytorska zatwierdzona w innym państwie UE i wpisana na polską listę firm audytorskich (art. 58 ust. 1) musi zawrzeć umowę ubezpieczenia OC z tytułu badań ustawowych, czyli obowiązkowych badań rocznych sprawozdań finansowych (art. 2 pkt 1), wykonywanych w Polsce, jeżeli jej umowa zawarta w innym państwie UE ma niższą sumę gwarancyjną niż wymagana rozporządzeniem albo nie obejmuje badań ustawowych w Polsce (art. 53 ust. 5). Wymagana suma minimalna jest przy tym taka sama jak dla polskich firm audytorskich."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej (Dz.U. 2017 poz. 2074)",
+      "slug": "rozp_2017_2074",
+      "provision": "§ 3 ust. 1–4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2074",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (t.j. Dz.U. 2025 poz. 1891)",
+      "slug": "ustawa_biegli_rewidenci",
+      "provision": "art. 53 ust. 5 i 6, art. 58 ust. 1, art. 2 pkt 1 i 7",
+      "url": "https://eli.gov.pl/eli/DU/2017/1089",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź (przedmiot działalności firmy audytorskiej) potwierdzona dosłownym brzmieniem § 3 ust. 2 rozp. MRiF z 7.11.2017 (Dz.U. 2017 poz. 2074; status w API Sejmu: obowiązujący, IN_FORCE, bez zmian) – brak klucza KNF nie podważa statusu „confirmed”, bo wariant powtarza słowa przepisu. Sprawdzono w bibliotece: § 3 ust. 1 (400 000 euro, jedno i wszystkie zdarzenia, okres nie dłuższy niż 12 miesięcy, czynności rewizji finansowej), ust. 2 (cytat dosłowny; 10 000 euro – pkt 1 i 2, 2000 euro – pkt 4), ust. 3 (odrębnie dla każdej działalności), ust. 4 (średni kurs NBP ogłoszony po raz pierwszy w roku zawarcia umowy). Ustawa o biegłych rewidentach (t.j. 2025 poz. 1891): art. 2 pkt 1 i 7, art. 53 ust. 5 (obie przesłanki) i ust. 6, art. 58 ust. 1 – oddane wiernie; zmiany DU/2026/640 (art. 182 ust. 1 pkt 4), DU/2026/644 (od 2030 r.; m.in. art. 2 pkt 33–36) i DU/2026/1206 (od 11.01.2027; art. 2 pkt 9, art. 128) ich nie dotyczą. Poprawka z check2 wprowadzona prawidłowo: minimalna suma gwarancyjna = najniższa dopuszczalna suma w umowie, a nawias objaśnia sumę gwarancyjną. Próba obalenia: forma prawna wpływa tylko pośrednio (art. 47 ust. 2 ustawy dopuszcza działalność dodatkową dla form z art. 46 pkt 1–4), ale samo rozporządzenie różnicuje sumy wyłącznie według przedmiotu działalności; miejsce wykonywania czynności i miejsce rejestracji nie występują w § 3. Trzy błędne warianty omówione poprawnie. Forma: summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter, linki ELI zwracają HTTP 200."
+    }
+   }
+  },
+  {
+   "id": "q_001272",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Utrata zysku wskutek szkody w mieniu odbiorcy (CBI) nie wchodzi w standardowy zakres ubezpieczenia od przerw w działalności, ale można ją objąć ochroną specjalnym rozszerzeniem – klauzulą szkód u dostawców lub odbiorców.",
+    "whyCorrect": "Ubezpieczenie od przerw w działalności (BI, ang. Business Interruption, po polsku ubezpieczenie utraty zysku) pokrywa zysk brutto utracony dlatego, że szkoda w mieniu przerwała lub zakłóciła działalność ubezpieczonego. Standardowo chodzi o szkodę w mieniu samego ubezpieczonego, w miejscu ubezpieczenia wskazanym w umowie: w OWU utraty zysku Generali ochroną objęte są wyłącznie straty wskutek szkody w mieniu w lokalizacjach objętych ubezpieczeniem mienia (§ 3 ust. 2 i 3), a w OWU Allianz ochrona istnieje tylko wtedy, gdy szkoda rzeczowa powstała w miejscu ubezpieczenia (§ 5 ust. 1). CBI (ang. Contingent Business Interruption) dotyczy sytuacji, gdy szkoda dotyka cudzego mienia – kluczowego dostawcy lub odbiorcy – i dlatego wymaga dodatkowego uzgodnienia. OWU Allianz przewidują, że jeżeli uzgodniono to w umowie, ochrona obejmuje także szkody u dostawców lub odbiorców, czyli szkody rzeczowe w mieniu przedsiębiorstwa, z którym ubezpieczony ma umowne stosunki handlowe (§ 5 ust. 3 pkt 2), i to tylko wskutek ryzyk wymienionych w umowie (§ 5 ust. 4).",
+    "whyOthersWrong": {
+     "o1": "Twierdzenie, że takiej straty w ogóle nie da się objąć ubezpieczeniem od przerw w działalności, jest fałszywe: rynek oferuje klauzule szkód u dostawców i odbiorców, np. § 5 ust. 3 pkt 2 OWU Allianz. Strata leży tylko poza zakresem podstawowym, a nie jest nieubezpieczalna.",
+     "o3": "Polisa majątkowa All Risks („od wszystkich ryzyk”) chroni przed szkodami rzeczowymi w mieniu samego ubezpieczonego, a nie przed utratą zysku, tym bardziej wywołaną szkodą u innego przedsiębiorcy. Utratę zysku ubezpiecza się odrębnie, obok ubezpieczenia mienia – np. w OWU Generali szkodą w mieniu, od której zależy odszkodowanie za utratę zysku, jest szkoda objęta osobną umową ubezpieczenia mienia (§ 2 pkt 15, § 3 ust. 3).",
+     "o4": "Standardowy zakres BI obejmuje tylko straty wynikające ze szkody w mieniu ubezpieczonego w miejscu ubezpieczenia (§ 3 ust. 2 OWU Generali, § 5 ust. 1 OWU Allianz); szkoda u odbiorcy jest objęta ochroną dopiero po włączeniu klauzuli rozszerzającej (§ 5 ust. 3 pkt 2 OWU Allianz)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia przedsiębiorstw od utraty zysku (OWUBI) TU Allianz Polska S.A., zatwierdzone uchwałą nr 99/2007 z 13 lipca 2007 r., z aneksami nr 1 (PRUZ-A01 12/15) i nr 2 (PRUZ-A02 01/19), druk PRUZ-O04 01/19",
+      "slug": null,
+      "provision": "§ 5 ust. 1, ust. 3 pkt 2 i ust. 4",
+      "url": "https://www.allianz.pl/v_1548674439824/media/documents/dla-firm/dla-korporacji/aktualne/ubezpieczenie-przedsiebiorstw-od-utraty-zysku/PRUZ-O04__01-19.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia utraty zysku Generali T.U. S.A. (uchwała nr GNL/ob./7/12/2021 z 17 grudnia 2021 r., obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 15, § 3 ust. 2 i 3, § 4 ust. 1 pkt 2",
+      "url": "https://www.generali.pl/media/OWU_utraty_zysku_od_20_01_2022_80037c7906.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Zgodne z kluczem KNF. OWU Allianz (PDF pobrany, HTTP 200): § 5 ust. 1 (ochrona tylko przy szkodzie rzeczowej w miejscu ubezpieczenia), ust. 3 pkt 2 (szkody u dostawców i/lub odbiorców – „jeżeli zostało to uzgodnione w umowie”), ust. 4 – zgodne. OWU Generali (PDF pobrany, HTTP 200, od 20.01.2022): § 2 pkt 15, § 3 ust. 2 i 3, § 4 ust. 1 pkt 2 – zgodne. Trzy błędne opcje omówione poprawnie, brak odwołań do liter. Drobiazg bez wpływu na treść: na ostatniej stronie PDF Allianz widnieje sygnatura „PRRM-O04 01/19”, a w adresie i opisie źródła „PRUZ-O04 01/19”; aktualności wersji OWU nie potwierdzono (odnotowane w notes)."
+    }
+   }
+  },
+  {
+   "id": "q_001385",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Konosament to morski dokument przewozowy wystawiany przez przewoźnika, będący papierem wartościowym i dokumentem uprawniającym do odbioru ładunku – nie jest natomiast dokumentem ubezpieczeniowym.",
+    "whyCorrect": "Konosament (ang. bill of lading) wydaje przewoźnik morski załadowcy, na jego żądanie, po przyjęciu ładunku na statek (art. 129 § 1 Kodeksu morskiego). Stanowi on dowód przyjęcia ładunku na statek w celu przewozu i jest dokumentem legitymującym do dysponowania ładunkiem i do jego odbioru (art. 131 § 1). Wśród obowiązkowych danych konosamentu (art. 136 § 1) są m.in. przewoźnik, załadowca, odbiorca, statek, ładunek i fracht, ale nie ma żadnych danych o ubezpieczeniu – konosament nie potwierdza zawarcia umowy ubezpieczenia ładunku. Ładunek ubezpiecza się osobną umową (ubezpieczenie cargo), a jej zawarcie potwierdza polisa, którą na żądanie ubezpieczającego wydaje ubezpieczyciel, a nie przewoźnik (art. 294 § 1). Certyfikat ubezpieczenia ładunku jest więc dokumentem ubezpieczeniowym, zupełnie innym niż konosament.",
+    "whyOthersWrong": {
+     "o1": "Konosament jest morskim dokumentem przewozowym – potwierdza przyjęcie ładunku do przewozu morskiego (art. 129–131 Kodeksu morskiego) – i w praktyce bywa potocznie nazywany morskim listem przewozowym; w tym potocznym znaczeniu traktuje to określenie klucz KNF. W ścisłej terminologii prawa morskiego morski list przewozowy (ang. sea waybill) to jednak odrębny dokument przewozowy, który nie jest papierem wartościowym i którego Kodeks morski nie reguluje. Ten wariant jest więc nieprecyzyjny, ale – w przeciwieństwie do certyfikatu ubezpieczenia – opisuje dokument tego samego rodzaju co konosament, czyli dokument przewozowy.",
+     "o2": "Konosament jest papierem wartościowym, czyli dokumentem, z którym związane jest prawo do ładunku: może być wystawiony na imiennie określonego odbiorcę, na zlecenie albo na okaziciela (art. 134 § 1 Kodeksu morskiego), a przenosi się go przez przelew, indos lub wydanie dokumentu, przy czym nabywca uzyskuje prawo do dysponowania ładunkiem i jego odbioru (art. 135). Słownik PWN określa konosament jako zbywalny papier wartościowy.",
+     "o3": "Konosament uprawnia do odbioru ładunku: przewoźnik musi wydać ładunek w porcie przeznaczenia legitymowanemu posiadaczowi choćby jednego egzemplarza konosamentu (art. 144 § 2 Kodeksu morskiego; zob. też art. 131 § 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+      "slug": "kodeks_morski",
+      "provision": "art. 129 § 1, art. 131 § 1, art. 134 § 1, art. 135, art. 136 § 1, art. 144 § 2, art. 294 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Słownik języka polskiego PWN – hasło „konosament”",
+      "slug": null,
+      "provision": "hasło „konosament” (znaczenie 1: dokument wystawiany przez przewoźnika morskiego, potwierdzający przyjęcie ładunku do przewozu; znaczenie 2: zbywalny papier wartościowy)",
+      "url": "https://sjp.pwn.pl/szukaj/konosament.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Galewska, Konosament: umowa czy jedynie dowód jej zawarcia?, Prawo Morskie t. XLIV (2023), DOI 10.24425/pm.2023.147841",
+      "slug": null,
+      "provision": "s. 84 (konosament bywa w praktyce określany rodzajem morskiego listu przewozowego, ale to odrębne dokumenty), s. 93 i 109 (morski list przewozowy nie jest papierem wartościowym, Kodeks morski go nie reguluje)",
+      "url": "https://czasopisma.pan.pl/Content/130161",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź (certyfikat ubezpieczenia ładunku) zgodna z kluczem KNF; poprawka z check1 wprowadzona prawidłowo. Kodeks morski (t.j. 2023 poz. 1309; zmiana DU/2026/1004 dodaje tylko art. 37a): art. 129 § 1, art. 131 § 1, art. 134 § 1, art. 135, art. 136 § 1 (13 pozycji, żadnej o ubezpieczeniu), art. 144 § 2, art. 294 § 1 (polisę wydaje ubezpieczyciel na żądanie ubezpieczającego) – istnieją i mówią to, co podano; termin „morski list przewozowy” w Kodeksie morskim nie występuje. Galewska (PDF pobrany, HTTP 200): s. 84 – konosament „bywa określany rodzajem morskiego listu przewozowego”, co autorka uznaje za nieuzasadnione; s. 93 – Kodeks morski nie reguluje morskiego listu przewozowego, jest nim dokument przewozowy niemający charakteru towarowego papieru wartościowego; s. 109 – morskie listy przewozowe nie mają charakteru papieru wartościowego. PWN (HTTP 200): oba znaczenia zgodne („zbywalny papier wartościowy”). Wyjaśnienie uczciwie zaznacza, że wariant z morskim listem przewozowym jest w ścisłej terminologii nieprecyzyjny, i pozostaje przy kluczu KNF. Brak odwołań do liter, summary 1 zdanie, whyCorrect 5 zdań."
+    }
+   }
+  },
+  {
+   "id": "q_001133",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "FLEXA to skrót czterech ryzyk podstawowych w ubezpieczeniu mienia: pożaru (Fire), uderzenia pioruna (Lightning), wybuchu (EXplosion) i upadku statku powietrznego (Aircraft).",
+    "whyCorrect": "Nazwa FLEXA powstała z angielskich słów Fire, Lightning, EXplosion i Aircraft (crash landing), dlatego obejmuje dokładnie cztery zdarzenia: pożar, uderzenie pioruna, wybuch i upadek statku powietrznego. Tak opisuje ten zakres m.in. UNIQA w poradniku o ubezpieczeniu nieruchomości oraz słownik ubezpieczeniowy CUK, który podkreśla, że FLEXA to elementarna wersja ochrony obejmująca tylko cztery wybrane zdarzenia losowe. Upadek statku powietrznego to w OWU zwykle katastrofa lub przymusowe lądowanie samolotu albo upadek jego części lub ładunku (np. § 2 ust. 2 pkt 62 OWU Warty C8392). Inne zdarzenia, takie jak powódź, huragan czy osuwanie się ziemi, to ryzyka dodatkowe, o które ubezpieczyciel może rozszerzyć ochronę ponad zakres FLEXA.",
+    "whyOthersWrong": {
+     "o1": "Ten zestaw zawiera osuwanie się ziemi, które nie należy do FLEXA – skrót obejmuje tylko pożar, piorun, wybuch i statek powietrzny. Osuwanie się ziemi to ryzyko dodatkowe, które można dokupić.",
+     "o2": "Huragan nie wchodzi w skład FLEXA; to ryzyko żywiołowe dodawane w szerszym zakresie ochrony. Poza tym ten zestaw liczy pięć ryzyk, a FLEXA – cztery.",
+     "o3": "Powódź i huragan to ryzyka żywiołowe spoza FLEXA, a w tym zestawie brakuje upadku statku powietrznego, który odpowiada słowu Aircraft w skrócie."
+    },
+    "sources": [
+     {
+      "act": "UNIQA – FLEXA – zakres ubezpieczenia nieruchomości. Co oznacza? (poradnik)",
+      "slug": null,
+      "provision": "definicja skrótu FLEXA",
+      "url": "https://www.uniqa.pl/porady-nieruchomosci/flexa-zakres-ubezpieczenia-nieruchomosci-co-oznacza/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "CUK Ubezpieczenia – słownik pojęć: FLEXA",
+      "slug": null,
+      "provision": "hasło „FLEXA”",
+      "url": "https://cuk.pl/slownik/flexa",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR „WARTA” S.A., symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 62 (definicja upadku statku powietrznego)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Zgodne z kluczem KNF. UNIQA (strona otwiera się): „Fire, Lightning, EXplosion, Aircraft crash landing”, cztery ryzyka; CUK (strona otwiera się): „elementarna wersja ubezpieczenia, w skład którego wchodzą tylko cztery wybrane zdarzenia losowe”. Definicja upadku statku powietrznego w § 2 ust. 2 pkt 62 OWU Warty C8392 istnieje i jest zgodna (dodatkowo obejmuje awaryjny zrzut paliwa – pominięcie bez znaczenia przy słowie „zwykle”). Trzy błędne zestawy omówione poprawnie, brak odwołań do liter."
+    }
+   }
+  },
+  {
+   "id": "q_001813",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Firma audytorska, która nie przestrzega przepisów o obowiązkowym ubezpieczeniu OC, podlega karze administracyjnej na podstawie ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym.",
+    "whyCorrect": "Art. 53 ust. 1 ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym nakłada na firmę audytorską obowiązek zawarcia umowy ubezpieczenia OC z tytułu wykonywania czynności rewizji finansowej. Art. 182 ust. 1 pkt 20 tej ustawy stanowi, że firma audytorska podlega karze administracyjnej, gdy nie przestrzega przepisów dotyczących ubezpieczenia OC, o których mowa w art. 53. Karami administracyjnymi są według art. 183 ust. 1: kara upomnienia, kara pieniężna, zakaz przeprowadzania badań lub atestacji sprawozdawczości zrównoważonego rozwoju (czyli usługi uwiarygodnienia informacji, które jednostka, np. duża spółka, ujawnia o swoim wpływie na kwestie środowiskowe, społeczne, z zakresu praw człowieka i zarządcze oraz o wpływie tych kwestii na jej rozwój, wyniki i sytuację), zakaz wykonywania czynności rewizji finansowej, zakaz świadczenia usług objętych standardami wykonywania zawodu, zakaz pełnienia funkcji w zarządzie lub radzie nadzorczej firm audytorskich przez osoby odpowiedzialne za naruszenie oraz skreślenie z listy firm audytorskich. Kary te nakłada Polska Agencja Nadzoru Audytowego (art. 185 w zw. z art. 1 pkt 1a).",
+    "whyOthersWrong": {
+     "o2": "Kara ograniczenia wolności to kara orzekana przez sąd, m.in. za przestępstwa (art. 32 pkt 2 Kodeksu karnego). Ustawa o biegłych rewidentach przewiduje ją tylko w przepisie karnym art. 215a – za posługiwanie się bez uprawnień tytułem biegłego rewidenta lub oznaczeniem „firma audytorska” albo wykonywanie czynności rewizji finansowej bez uprawnień – a nie za brak ubezpieczenia OC, za który grożą kary administracyjne z art. 183 ust. 1.",
+     "o3": "Przepadku mienia nie ma ani w katalogu kar administracyjnych z art. 183 ust. 1 ustawy, ani w jej przepisie karnym (art. 215a). Za naruszenie obowiązku ubezpieczenia OC ustawa przewiduje kary administracyjne nakładane przez Polską Agencję Nadzoru Audytowego (art. 182 ust. 1 pkt 20, art. 185).",
+     "o4": "Ustawa przewiduje konsekwencje: art. 182 ust. 1 pkt 20 wprost wymienia nieprzestrzeganie przepisów o ubezpieczeniu OC z art. 53 jako podstawę nałożenia kary administracyjnej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (t.j. Dz.U. 2025 poz. 1891)",
+      "slug": "ustawa_biegli_rewidenci",
+      "provision": "art. 53 ust. 1, art. 182 ust. 1 pkt 20, art. 183 ust. 1, art. 185, art. 215a, art. 1 pkt 1a, art. 2 pkt 4a, 4c i 5",
+      "url": "https://eli.gov.pl/eli/DU/2017/1089",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 63p pkt 1, art. 63r ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 6 czerwca 1997 r. – Kodeks karny (t.j. Dz.U. 2026 poz. 1342)",
+      "slug": "kodeks_karny",
+      "provision": "art. 32 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/1997/553",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (kara administracyjna) zgodna z kluczem KNF i z ustawą o biegłych rewidentach (t.j. 2025 poz. 1891): art. 53 ust. 1, art. 182 ust. 1 pkt 20 („nie przestrzega przepisów dotyczących ubezpieczenia odpowiedzialności cywilnej, o których mowa w art. 53”), art. 183 ust. 1 (7 pozycji – katalog pełny), art. 185 w zw. z art. 1 pkt 1a (Polska Agencja Nadzoru Audytowego), art. 215a, art. 32 pkt 2 Kodeksu karnego – istnieją i mówią to, co podano. Jedyna zmiana art. 182 obowiązująca dziś to DU/2026/640 (tylko pkt 4); DU/2026/644 dodaje pkt 15a dopiero od 2030 r.; DU/2026/1206 (od 11.01.2027) dotyczy art. 2 pkt 9 i art. 128. Przeszukano tekst jednolity po złączeniu łamanych wierszy: „ograniczenia wolności” występuje wyłącznie w art. 215a, „przepadek” nie występuje wcale. Poprawka z check2 wprowadzona prawidłowo: objaśnienie atestacji sprawozdawczości zrównoważonego rozwoju jest zgodne z art. 2 pkt 4a, 4c i 5 ustawy oraz art. 63p pkt 1 i art. 63r ust. 1 ustawy o rachunkowości (oba kierunki wpływu, czynniki środowiskowe, społeczne, z zakresu praw człowieka i zarządcze; jednostka duża jako przykład). Trzy błędne warianty omówione poprawnie. Forma: summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter, linki ELI zwracają HTTP 200. Drobne, bez wpływu na poprawność (skróty, nie błędy): (1) „zakaz pełnienia funkcji w zarządzie lub radzie nadzorczej firm audytorskich” skraca art. 183 ust. 1 pkt 6, który obejmuje też inne organy zarządzające i nadzorcze; (2) objaśnienie atestacji pomija sprawozdawczość zrównoważonego rozwoju grupy kapitałowej (art. 2 pkt 4c); (3) trzecie zdanie whyCorrect jest bardzo długie."
+    }
+   }
+  },
+  {
+   "id": "q_000821",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Krótkoterminową umowę OC posiadaczy pojazdów mechanicznych można zawrzeć m.in. dla pojazdu zarejestrowanego czasowo, pojazdu historycznego i pojazdu do jazd testowych, więc żaden z tych pojazdów nie jest z niej wykluczony.",
+    "whyCorrect": "Umowa ubezpieczenia krótkoterminowego to umowa OC posiadaczy pojazdów mechanicznych zawarta na czas krótszy niż 12 miesięcy; art. 27 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK wylicza pojazdy, dla których wolno ją zawrzeć. Na tej liście są m.in. pojazd zarejestrowany czasowo (pkt 2), pojazd historyczny (pkt 5) i pojazd do jazd testowych (pkt 6). Ustawa określa też minimalne okresy takich umów, np. dla pojazdu zarejestrowanego czasowo – nie krócej niż okres rejestracji czasowej i nie mniej niż 30 dni (art. 27 ust. 3), a dla pojazdu historycznego – nie mniej niż 30 dni (art. 27 ust. 5). Skoro każdy z trzech wymienionych pojazdów może być objęty umową krótkoterminową, prawdziwe jest stwierdzenie, że żadna z tych trzech propozycji nie jest prawidłowa.",
+    "whyOthersWrong": {
+     "o1": "Pojazd zarejestrowany czasowo jest wprost wymieniony w art. 27 ust. 1 pkt 2 ustawy jako pojazd, dla którego można zawrzeć umowę krótkoterminową; zawiera się ją na czas nie krótszy niż okres rejestracji czasowej, nie krótszy jednak niż 30 dni (art. 27 ust. 3).",
+     "o2": "Pojazd do jazd testowych jest wymieniony w art. 27 ust. 1 pkt 6 ustawy, więc umowę krótkoterminową można dla niego zawrzeć.",
+     "o3": "Pojazd historyczny jest wymieniony w art. 27 ust. 1 pkt 5 ustawy; umowę krótkoterminową można dla niego zawrzeć na czas nie krótszy niż 30 dni (art. 27 ust. 5)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 1 pkt 2, 5 i 6, ust. 3 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Zgodne z kluczem KNF. Art. 27 ust. 1 pkt 2, 5 i 6, ust. 3 i 5 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (t.j. 2026 poz. 783) istnieją i mówią to, co podano; zmiana DU/2025/1843 (w mocy od 24.06.2026) dodała pkt 7 i zmieniła ust. 7–8, nie ruszając pkt 2, 5 i 6. Uzasadnienie odwołuje się do treści odpowiedzi („żadna z tych trzech propozycji”), nie do liter. Trzy pozostałe opcje omówione poprawnie."
+    }
+   }
+  }
+ ]
+}

@@ -12,7 +12,7 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 | 3 | Odczyt pytań | GOTOWY 2026-12-16 | walidator OK + 100 losowych pytań bez błędów sensu |
 | 4 | Scalanie i działy | GOTOWY 2026-12-16 | raport: przed/po, na dział, rozbieżności kluczy |
 | 5 | Biblioteka prawa | GOTOWY | każdy akt: źródło, data, status |
-| 6 | Próbka wyjaśnień | W TOKU: iteracja 2 (9013, 9004) – raport docs/RAPORT_ETAP6.md | 30 pytań bez błędów merytorycznych |
+| 6 | Próbka wyjaśnień | GOTOWY 2026-12-16 (2 iteracje, docs/RAPORT_ETAP6.md) | 30 pytań bez błędów merytorycznych |
 | 7 | Aplikacja | GOTOWY | testy+lint, emulator API 35, zrzuty obu motywów |
 | 8 | Wyjaśnienia (30 agentów) | W TOKU: seria 1/3 (paczki 1–74, run wf_d08bd650-655) | 100% pytań, audyt 150 < 2% błędów |
 | 9 | Wydanie | przygotowane: keystore poza repo, APK release (R8) działa | podpisany APK, release v1.0.0, docs/REVIEW.md |
