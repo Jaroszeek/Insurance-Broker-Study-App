@@ -1,0 +1,231 @@
+{
+ "batch": 60,
+ "questions": [
+  {
+   "id": "q_000519",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Minister Finansów określił w rozporządzeniu z 19 grudnia 2003 r. szczegółowy zakres obowiązkowego ubezpieczenia OC przedsiębiorcy za szkody wyrządzone podczas wykonywania czynności detektywa; pozostałe wymienione ubezpieczenia nie są w Polsce obowiązkowe.",
+    "whyCorrect": "Art. 24 ust. 1 ustawy z 6 lipca 2001 r. o usługach detektywistycznych nakłada na przedsiębiorcę świadczącego usługi detektywistyczne obowiązek zawarcia umowy ubezpieczenia odpowiedzialności cywilnej (OC) za szkody wyrządzone podczas wykonywania czynności detektywa. Art. 24 ust. 2 tej ustawy upoważnia ministra właściwego do spraw instytucji finansowych do określenia w rozporządzeniu szczegółowego zakresu tego ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej (najniższej kwoty, do której ubezpieczyciel musi odpowiadać). Na tej podstawie Minister Finansów wydał rozporządzenie z 19 grudnia 2003 r. (Dz.U. 2003 nr 229 poz. 2283), które w § 1 wprost określa szczegółowy zakres obowiązkowego ubezpieczenia OC przedsiębiorcy za szkody wyrządzone podczas wykonywania czynności detektywa. Według § 2 ust. 1 ubezpieczenie obejmuje OC przedsiębiorcy za szkody wyrządzone działaniem lub zaniechaniem detektywa w czasie wykonywania czynności detektywa. Rozporządzenie nadal obowiązuje.",
+    "whyOthersWrong": {
+     "o1": "Żadna ustawa nie nakłada na sterników motorowodnych używających silników spalinowych mocniejszych niż 5 KM obowiązku ubezpieczenia OC i nie ma rozporządzenia Ministra Finansów w tej sprawie. To zmyślona odpowiedź-pułapka, która brzmi wiarygodnie dzięki szczegółom technicznym.",
+     "o3": "Nie istnieje obowiązkowe ubezpieczenie OC trenerów i behawiorystów kotów rasowych ani rozporządzenie Ministra Finansów w tej sprawie. Rejestr związku felinologicznego (organizacji hodowców kotów) nie rodzi żadnego obowiązku ubezpieczenia.",
+     "o4": "Nie ma obowiązkowego ubezpieczenia OC operatorów wyciągów wakeboardowych ani rozporządzenia Ministra Finansów określającego jego zakres. Próg prędkości 20 km/h to zmyślony szczegół, który ma uwiarygodnić fałszywą odpowiedź."
+    },
+    "sources": [
+     {"act": "Rozporządzenie Ministra Finansów z dnia 19 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy za szkody wyrządzone podczas wykonywania czynności detektywa (Dz.U. 2003 nr 229 poz. 2283)", "slug": "rozp_2003_2283", "provision": "§ 1", "url": "https://eli.gov.pl/eli/DU/2003/2283", "checkedOn": "2026-12-16"},
+     {"act": "Rozporządzenie Ministra Finansów z dnia 19 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy za szkody wyrządzone podczas wykonywania czynności detektywa (Dz.U. 2003 nr 229 poz. 2283)", "slug": "rozp_2003_2283", "provision": "§ 2 ust. 1", "url": "https://eli.gov.pl/eli/DU/2003/2283", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 6 lipca 2001 r. o usługach detektywistycznych (t.j. Dz.U. 2020 poz. 129)", "slug": null, "provision": "art. 24 ust. 1", "url": "https://api.sejm.gov.pl/eli/acts/DU/2020/129/text.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 6 lipca 2001 r. o usługach detektywistycznych (t.j. Dz.U. 2020 poz. 129)", "slug": null, "provision": "art. 24 ust. 2", "url": "https://api.sejm.gov.pl/eli/acts/DU/2020/129/text.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Ustawy o usługach detektywistycznych nie ma w bibliotece; art. 24 odczytano z tekstu jednolitego Dz.U. 2020 poz. 129 (api.sejm.gov.pl). Według API Sejmu po tym tekście jednolitym ustawę zmieniła tylko ustawa covidowa Dz.U. 2020 poz. 1747; nie sprawdzono, którego artykułu dotyczy ta zmiana, ale nic nie wskazuje, by objęła art. 24. Rozporządzenie wydał Minister Finansów, zgodnie z treścią pytania. Brak takich ubezpieczeń dla sterników, behawiorystów kotów i operatorów wyciągów ustalono na podstawie wykazu rozporządzeń w sprawie obowiązkowych ubezpieczeń OC w bibliotece (INDEX.md)."
+  },
+  {
+   "id": "q_000520",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Standardowa polisa EAR (ubezpieczenie wszystkich ryzyk montażu) chroni mienie dopiero po rozładunku na placu montażu, więc szkody w transporcie do tego miejsca trzeba ubezpieczyć osobno, zwykle polisą transportową cargo.",
+    "whyCorrect": "EAR (Erection All Risks) to ubezpieczenie wszystkich ryzyk montażu, które chroni maszyny i urządzenia w trakcie montażu w miejscu wskazanym w polisie. Dokument roboczy IMIA z 1996 r. (IMIA to międzynarodowe stowarzyszenie ubezpieczycieli technicznych) wyjaśnia, że ochrona w EAR, CAR i ALoP zaczyna się dopiero po rozładowaniu przedmiotów ubezpieczenia na placu budowy lub montażu. Każdy transport poza tym placem – śródlądowy, morski czy lotniczy – jest wyłączony, a jego ryzyko pokrywa ubezpieczenie transportowe (morskie i cargo). Prezentacja grupy roboczej IMIA z 2010 r. potwierdza, że przewóz od dostawcy na plac budowy lub do magazynu obejmuje osobna polisa cargo. Rozszerzenie o transport lądowy (inland transit) to dodatek do polisy, a nie ochrona standardowa.",
+    "whyOthersWrong": {
+     "o1": "Rodzaj transportu nie przywraca ochrony: według IMIA wyłączenie obejmuje każdy transport poza placem montażu, także lotniczy. Nawet rozszerzenia o transport lądowy zwykle nie obejmują przewozu morskiego i lotniczego.",
+     "o2": "Ochrona EAR dotyczy placu montażu i nie obejmuje automatycznie transportu. Transport można objąć ochroną tylko dodatkowym rozszerzeniem, zwykle z ograniczeniami (np. terytorialnymi), albo odrębną polisą cargo.",
+     "o4": "Standardowe warunki EAR nie wiążą ochrony z tym, czyj jest środek transportu. Przewóz poza placem montażu jest wyłączony bez względu na to, czy wiezie go ubezpieczony, czy zewnętrzny przewoźnik."
+    },
+    "sources": [
+     {"act": "IMIA WGP 6-53 (96) E, D. Göbel, R. Glückler, „New Developments in Advance Loss of Profits (ALoP)”, 1996", "slug": null, "provision": "część „Insured Risks”, pkt 2 „Marine Risks”", "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf", "checkedOn": "2026-12-16"},
+     {"act": "IMIA WGP 66 (10), M. Benz, „Inland Transit Coverage” – prezentacja grupy roboczej, konferencja IMIA, Berlin 2010", "slug": null, "provision": "slajdy 5, 6 i 8", "url": "https://www.imia.com/wp-content/uploads/2024/05/WGP-66-10-Inland-Transit-Presentation.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie dotyczy praktyki rynkowej, a nie przepisu. Nie udało się pobrać polskich OWU ubezpieczenia montażu (wyczerpany limit wyszukiwania), więc źródłem są dokumenty IMIA. Przy recenzji warto dodać aktualne OWU wszystkich ryzyk montażu wybranego polskiego ubezpieczyciela (paragraf z wyłączeniem szkód w transporcie). Klauzula 50/50 z dokumentów IMIA (podział sporów między ubezpieczycielem cargo a ubezpieczycielem EAR) nie zmienia odpowiedzi."
+  },
+  {
+   "id": "q_000521",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie utraty zysku (BI) wyrównuje tylko rzeczywiście poniesioną stratę, więc jeśli ubezpieczony ograniczy spadek zysku, np. produkując w innym miejscu, odszkodowanie odpowiednio się zmniejszy.",
+    "whyCorrect": "Polisa BI (business interruption – ubezpieczenie utraty zysku z powodu przerwy w działalności) to ubezpieczenie majątkowe, w którym obowiązuje zasada odszkodowania. Według art. 824¹ § 1 Kodeksu cywilnego, o ile nie umówiono się inaczej, kwota wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody. Jeśli dzięki produkcji w innej lokalizacji lub zapasowym mocom obrót spadł mniej, to mniejsza jest też utrata zysku i tylko ją się wyrównuje. Ograniczanie szkody jest zresztą obowiązkiem ubezpieczającego (art. 826 § 1 k.c.), a celowe koszty takich działań ubezpieczyciel zwraca w granicach sumy ubezpieczenia (art. 826 § 4 k.c.). Praktyka rynkowa jest taka sama: wzorcowa formuła opisana przez IMIA liczy odszkodowanie od faktycznego spadku obrotu, odejmuje kwoty zaoszczędzone wskutek szkody i opiera się na zasadzie wypłaty tylko rzeczywiście poniesionej straty.",
+    "whyOthersWrong": {
+     "o1": "Wypłata całej pierwotnie prognozowanej kwoty, „jak gdyby przerwa trwała dłużej”, oznaczałaby zarabianie na szkodzie, czego zakazuje art. 824¹ § 1 k.c. Odszkodowanie liczy się od rzeczywistego spadku obrotu i zysku, a nie od wcześniejszej prognozy.",
+     "o3": "Wznowienie działalności nie odbiera prawa do odszkodowania. Ubezpieczyciel pokrywa stratę rzeczywiście poniesioną w okresie odszkodowawczym (czyli w okresie, za który polisa wyrównuje utracony zysk), a ograniczanie szkody to obowiązek ubezpieczającego z art. 826 § 1 k.c., więc nie może go pozbawiać ochrony.",
+     "o4": "Odszkodowanie nie sprowadza się do samego zwrotu kosztów relokacji produkcji. Ubezpieczyciel wyrównuje rzeczywistą stratę zysku, a celowe koszty jej ograniczenia zwraca dodatkowo (art. 826 § 4 k.c., w polisach BI jako koszty zwiększonej działalności, zwykle do wysokości straty, której dzięki nim uniknięto)."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)", "slug": "kodeks_cywilny", "provision": "art. 824¹ § 1", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)", "slug": "kodeks_cywilny", "provision": "art. 826 § 1", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)", "slug": "kodeks_cywilny", "provision": "art. 826 § 4", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"},
+     {"act": "IMIA 6-48 (93) E, V. K. Tavakka, „Advance Loss of Profits (ALOP)”, 1993", "slug": null, "provision": "część „Claims Handling and Loss Settlement”", "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00093-4-Advance-Loss-of-Profits-6-48.pdf", "checkedOn": "2026-12-16"},
+     {"act": "IMIA WGP 6-53 (96) E, D. Göbel, R. Glückler, „New Developments in Advance Loss of Profits (ALoP)”, 1996", "slug": null, "provision": "część „Indemnity”", "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Odpowiedź wynika z zasady odszkodowania (art. 824¹ § 1 k.c.) i praktyki BI. Formuła IMIA odejmuje „sum saved”, czyli koszty, które wskutek szkody ustały; pytanie używa słowa „zaoszczędzoną” szerzej, na określenie straty, której uniknięto dzięki produkcji zastępczej. Sens jest ten sam: wyrównuje się tylko rzeczywistą stratę. W polisach anglosaskich służy do tego tzw. klauzula sprzedaży zastępczej (alternative trading clause); jej tekstu nie odczytano z żadnego źródła, więc nie jest cytowana."
+  },
+  {
+   "id": "q_000522",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Okres na początku przerwy w działalności, za który ubezpieczyciel nie płaci (np. pierwsze 5, 10 lub 14 dni), to franszyza czasowa, czyli udział własny wyrażony w czasie (okres wyczekiwania).",
+    "whyCorrect": "Franszyza, czyli udział własny ubezpieczonego w szkodzie, może być wyrażona kwotą albo czasem. W ubezpieczeniu utraty zysku często stosuje się franszyzę czasową (ang. time excess): stratę z określonej w umowie liczby pierwszych dni przerwy ponosi sam ubezpieczony, a ubezpieczyciel płaci za dalszą część okresu odszkodowawczego. Dokument roboczy IMIA z 1993 r. wskazuje, że udział własny może być wyrażony w czasie, w pieniądzu albo łącznie i działa od początku okresu odszkodowawczego. Dokument IMIA z 1996 r. zaleca, by w polisie określać jej wartość jako przeciętną dzienną stratę pomnożoną przez liczbę dni franszyzy. Dokładnie taki mechanizm opisuje pytanie.",
+    "whyOthersWrong": {
+     "o1": "Maksymalny okres odpowiedzialności ubezpieczyciela to okres odszkodowawczy (np. 12 miesięcy), czyli najdłuższy czas, za który wyrównuje się utracony zysk. Wyznacza on koniec ochrony, a nie pierwsze dni przerwy wyłączone z wypłaty.",
+     "o2": "Karencja to okres liczony od początku ochrony, np. od zawarcia umowy, w którym zdarzenia nie są objęte ochroną albo jest ona ograniczona; spotyka się ją głównie w ubezpieczeniach osobowych. Nie dotyczy pierwszych dni każdej przerwy po szkodzie, więc nie jest tym samym co franszyza czasowa.",
+     "o3": "Okres prób i testów to etap w ubezpieczeniu budowlano-montażowym, gdy zamontowane urządzenia są uruchamiane i sprawdzane. Dotyczy ochrony mienia na budowie lub placu montażu, a nie dni przerwy wyłączonych z odszkodowania za utratę zysku."
+    },
+    "sources": [
+     {"act": "IMIA 6-48 (93) E, V. K. Tavakka, „Advance Loss of Profits (ALOP)”, 1993", "slug": null, "provision": "część „Terms and Conditions – Deductible”", "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00093-4-Advance-Loss-of-Profits-6-48.pdf", "checkedOn": "2026-12-16"},
+     {"act": "IMIA WGP 6-53 (96) E, D. Göbel, R. Glückler, „New Developments in Advance Loss of Profits (ALoP)”, 1996", "slug": null, "provision": "część „Conditions”, pkt 1 „Time Excess”", "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pojęcie z praktyki ubezpieczeniowej; polskie OWU zwykle nazywają je „franszyzą czasową” lub „okresem wyczekiwania”. Nie udało się pobrać polskich OWU utraty zysku (wyczerpany limit wyszukiwania), więc źródłem są dokumenty IMIA. Opis karencji (ochrona liczona od zawarcia umowy) to wiedza ogólna bez osobnego źródła; recenzent może dodać polskie OWU lub słownik."
+  },
+  {
+   "id": "q_000523",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Szkoda powstała podczas i w związku z bezpośrednim załadowywaniem lub rozładowywaniem pojazdu mechanicznego jest z mocy ustawy szkodą w związku z ruchem pojazdu, więc obejmuje ją obowiązkowe OC posiadaczy pojazdów.",
+    "whyCorrect": "Według art. 34 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK odszkodowanie z OC posiadaczy pojazdów mechanicznych przysługuje, gdy posiadacz lub kierujący odpowiadają za szkodę wyrządzoną w związku z ruchem pojazdu. Art. 34 ust. 2 rozszerza to pojęcie: za szkodę w związku z ruchem pojazdu uważa się również szkodę powstałą podczas i w związku z bezpośrednim załadowywaniem lub rozładowywaniem pojazdu mechanicznego (pkt 2), a także z wsiadaniem i wysiadaniem (pkt 1) oraz zatrzymaniem lub postojem (pkt 3). Ochrona wynika więc wprost z ustawy i nie zależy od zapisów umowy. Przepis dotyczy każdego pojazdu mechanicznego objętego obowiązkowym OC, a nie tylko wybranej kategorii.",
+    "whyOthersWrong": {
+     "o2": "Art. 34 ust. 2 pkt 2 nie ogranicza ochrony do samochodów ciężarowych. Dotyczy załadunku i rozładunku każdego pojazdu mechanicznego, którego posiadacz ma obowiązkowe OC.",
+     "o3": "Ochrona nie zależy od porozumienia stron, bo wynika wprost z art. 34 ust. 2 pkt 2 ustawy. Zakres obowiązkowego OC posiadaczy pojazdów wyznacza ustawa, a nie umowa.",
+     "o4": "Jest odwrotnie: ustawa wprost uznaje szkody przy bezpośrednim załadowywaniu i rozładowywaniu pojazdu za szkody w związku z ruchem pojazdu (art. 34 ust. 2 pkt 2), więc obowiązkowe OC je obejmuje."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 34 ust. 1", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 34 ust. 2 pkt 2", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Późniejsza nowelizacja (Dz.U. 2025 poz. 1843, w mocy od 2026-06-24) nie zmienia art. 34."
+  },
+  {
+   "id": "q_000525",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W metodzie gross profit zysk brutto to obrót pomniejszony o koszty zmienne, czyli suma zysku netto i kosztów stałych.",
+    "whyCorrect": "Gross profit to wywodząca się z Wielkiej Brytanii metoda ustalania sumy ubezpieczenia i odszkodowania w ubezpieczeniu utraty zysku (BI). Zysk brutto liczy się, odejmując od obrotu koszty zmienne (np. surowce, energię do produkcji, opakowania), bo w czasie przestoju firma ich nie ponosi. Zostają koszty stałe (np. wynagrodzenia, czynsze, odsetki, amortyzacja) oraz zysk netto, czyli to, co firma traci, gdy nie może sprzedawać. Dokument roboczy IMIA z 1996 r. mówi wprost, że ubezpieczenie ALoP (odmiana ubezpieczenia utraty zysku) wyrównuje utracony zysk brutto, tj. koszty stałe i niewypracowany zysk operacyjny, a zysk brutto to obrót minus koszty zmienne, których nie trzeba ubezpieczać. Opracowanie IMIA z 1991 r. potwierdza, że brytyjski formularz Gross Profits obejmuje koszty stałe i zysk netto, a ubezpieczenie utraty zysku nie służy pokryciu kosztów zmiennych.",
+    "whyOthersWrong": {
+     "o1": "Amortyzacja to tylko jeden z kosztów stałych. Zysk brutto obejmuje zysk netto i wszystkie koszty stałe (np. płace, czynsze, odsetki), więc formuła „wyłącznie zysk netto plus amortyzacja” jest za wąska.",
+     "o2": "Przychody ze sprzedaży bez potrąceń to obrót, a nie zysk brutto. Gdyby nie odjąć kosztów zmiennych, ubezpieczony dostałby zwrot kosztów, których w czasie przestoju w ogóle nie ponosi.",
+     "o4": "Odjęcie od przychodów wszystkich kosztów, także stałych, daje zysk netto (operacyjny), a nie zysk brutto. W metodzie gross profit odejmuje się tylko koszty zmienne, bo koszty stałe firma ponosi mimo przerwy i właśnie je polisa ma pokryć."
+    },
+    "sources": [
+     {"act": "IMIA WGP 6-53 (96) E, D. Göbel, R. Glückler, „New Developments in Advance Loss of Profits (ALoP)”, 1996", "slug": null, "provision": "część „Indemnity”", "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf", "checkedOn": "2026-12-16"},
+     {"act": "IMIA Working Party 1991 (W. M. Thornhill, G. W. Kreh, V. K. Tavakka), „Loss of Profit Risks”", "slug": null, "provision": "pkt 5.1 oraz s. 8 („UK Gross Profits form”)", "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00091-2-Loss-of-profits-risks.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Definicja z praktyki ubezpieczeniowej. W polskich OWU utraty zysku zysk brutto definiuje się zwykle tak samo (obrót minus koszty zmienne = zysk netto plus koszty stałe), ale żadnych OWU nie pobrano (wyczerpany limit wyszukiwania); recenzent może dodać konkretne OWU."
+  },
+  {
+   "id": "q_000527",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W obowiązkowym ubezpieczeniu budynków rolniczych zakład ubezpieczeń musi wysłać ubezpieczającemu informację o ubezpieczeniu na kolejny okres nie później niż 14 dni przed upływem 12 miesięcy, na które zawarto umowę.",
+    "whyCorrect": "Umowę obowiązkowego ubezpieczenia budynków rolniczych zawiera się na 12 miesięcy (art. 61 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK). Jeśli rolnik nie wypowie jej na piśmie najpóźniej dzień przed upływem tego okresu, uważa się, że zawarto następną umowę na kolejne 12 miesięcy (art. 62 ust. 1). Art. 62 ust. 1b nakazuje zakładowi ubezpieczeń wysłać ubezpieczającemu informację o ubezpieczeniu na kolejny okres nie później niż 14 dni przed upływem 12 miesięcy, na które umowa została zawarta. Informacja ta zawiera m.in. wysokość składki za kolejny okres oraz pouczenie o prawie wypowiedzenia umowy i jego skutkach (art. 62 ust. 1c). Ten sam 14-dniowy termin obowiązuje w OC rolników (art. 46 ust. 1b).",
+    "whyOthersWrong": {
+     "o1": "Ustawa przewiduje 14 dni, a nie 3 dni. Przy 3 dniach rolnik nie miałby realnie czasu zapoznać się ze składką i wypowiedzieć umowy, co musi zrobić najpóźniej dzień przed upływem okresu ubezpieczenia (art. 62 ust. 1).",
+     "o3": "Termin 90 dni nie wynika z przepisów. Art. 62 ust. 1b wymaga wysłania informacji nie później niż 14 dni przed upływem 12 miesięcy.",
+     "o4": "Termin 180 dni nie wynika z przepisów. Art. 62 ust. 1b wymaga wysłania informacji nie później niż 14 dni przed upływem 12 miesięcy."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 62 ust. 1b", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 62 ust. 1", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 62 ust. 1c", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 61 ust. 1", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Według art. 62 ust. 1f przepisów ust. 1a–1e nie stosuje się do umów zawieranych w drodze negocjacji z przedsiębiorcą; pytanie tego wyjątku nie dotyczy. Nowelizacja Dz.U. 2025 poz. 1843 nie zmienia art. 61–62."
+  },
+  {
+   "id": "q_000530",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniach obowiązkowych, w tym w OC posiadaczy pojazdów mechanicznych, niezapłacenie raty składki w terminie z mocy prawa nie powoduje ustania odpowiedzialności zakładu ubezpieczeń.",
+    "whyCorrect": "Art. 12 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że gdy składka jest opłacana w ratach, niezapłacenie przez ubezpieczonego lub ubezpieczającego raty w terminie wyznaczonym przez zakład ubezpieczeń nie powoduje ustania odpowiedzialności zakładu ubezpieczeń. Przepis należy do przepisów ogólnych ustawy (rozdział 1), więc dotyczy wszystkich ubezpieczeń obowiązkowych, także OC posiadaczy pojazdów mechanicznych. Skutek ten wynika wprost z ustawy, więc nie trzeba go zapisywać w umowie. To przepis szczególny wobec art. 814 § 3 Kodeksu cywilnego, według którego w zwykłych umowach ubezpieczenia niezapłacenie kolejnej raty może zakończyć ochronę, jeśli przewiduje to umowa lub OWU, a ubezpieczyciel wezwał do zapłaty pod rygorem ustania odpowiedzialności po 7 dniach. Dzięki temu ochrona poszkodowanych w obowiązkowym OC nie zależy od tego, czy sprawca zapłacił ratę.",
+    "whyOthersWrong": {
+     "o1": "Jest odwrotnie: art. 12 ust. 2 ustawy mówi wprost, że niezapłacenie raty w terminie nie powoduje ustania odpowiedzialności zakładu ubezpieczeń.",
+     "o2": "Taki mechanizm (koniec ochrony, jeśli przewiduje to umowa, i to dopiero po wezwaniu do zapłaty) przewiduje art. 814 § 3 k.c. dla zwykłych ubezpieczeń. W ubezpieczeniach obowiązkowych rozstrzyga tę kwestię przepis szczególny – art. 12 ust. 2 ustawy – więc postanowienie umowy nie może doprowadzić do ustania odpowiedzialności.",
+     "o4": "Utrzymanie odpowiedzialności nie zależy od postanowień umowy. Wynika wprost z art. 12 ust. 2 ustawy, więc działa także wtedy, gdy strony niczego w tej sprawie nie uzgodniły."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 12 ust. 2", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)", "slug": "kodeks_cywilny", "provision": "art. 814 § 3", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Nowelizacja Dz.U. 2025 poz. 1843 nie zmienia art. 12."
+  },
+  {
+   "id": "q_000532",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "ALOP (Advance Loss of Profits) to ubezpieczenie zysku, który inwestor traci, gdy szkoda materialna w czasie budowy lub montażu opóźni zakończenie inwestycji i rozpoczęcie działalności.",
+    "whyCorrect": "ALOP, nazywane też DSU (Delay in Start-Up), dołącza się do polisy CAR (wszystkich ryzyk budowy) lub EAR (wszystkich ryzyk montażu). Według dokumentu roboczego IMIA z 1993 r. ALOP ubezpiecza skutki opóźnienia projektu spowodowanego szkodą materialną w czasie budowy lub montażu. Działa jak zwykłe ubezpieczenie utraty zysku, tyle że zaczyna obowiązywać przed faktycznym rozpoczęciem działalności. Ubezpieczonym jest inwestor, czyli przyszły użytkownik obiektu, a okres odszkodowawczy zaczyna się w planowanej dacie zakończenia inwestycji. IMIA podkreśla, że ALOP obejmuje opóźnienia wywołane szkodą materialną objętą polisą CAR/EAR, a nie opóźnienia z innych przyczyn.",
+    "whyOthersWrong": {
+     "o1": "Ryzyko błędów projektowych reguluje się w polisach CAR/EAR osobnymi klauzulami dotyczącymi projektu. ALOP nie określa zakresu ochrony mienia, tylko chroni zysk utracony z powodu opóźnienia.",
+     "o2": "ALOP to umowa ubezpieczenia, a nie fundusz rezerwowy. Inwestor płaci składkę i przenosi ryzyko utraty zysku na ubezpieczyciela, zamiast tworzyć własne rezerwy.",
+     "o4": "ALOP nie jest limitem odpowiedzialności w polisie CAR, tylko osobną sekcją lub umową, która chroni utracony zysk. Limity dla szkód katastroficznych (np. od powodzi czy trzęsienia ziemi) to osobne postanowienia części majątkowej polisy."
+    },
+    "sources": [
+     {"act": "IMIA 6-48 (93) E, V. K. Tavakka, „Advance Loss of Profits (ALOP)”, 1993", "slug": null, "provision": "części „Advance Loss of Profits Insurance (ALOP)”, „Terms and Conditions – The Insured”, „Perils Covered”, „Claims Handling and Loss Settlement”", "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00093-4-Advance-Loss-of-Profits-6-48.pdf", "checkedOn": "2026-12-16"},
+     {"act": "IMIA WGP 6-53 (96) E, D. Göbel, R. Glückler, „New Developments in Advance Loss of Profits (ALoP)”, 1996", "slug": null, "provision": "część „Indemnity”", "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Termin z praktyki ubezpieczeń technicznych. Dokument IMIA z 1993 r. wymienia też inne nazwy ALOP: Delay in Start-up (DISC), Advance(d) Business Interruption, EAR/CAR – Loss of Profits."
+  },
+  {
+   "id": "q_000534",
+   "answerOptionId": "o2",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Gwarancja warunkowa to gwarancja, w której gwarant płaci dopiero po spełnieniu przez beneficjenta określonych w niej warunków, i nie jest synonimem gwarancji pośredniej, odwołalnej ani nieodwołalnej.",
+    "whyCorrect": "Gwarancje dzieli się według kilku niezależnych kryteriów. Ze względu na warunki wypłaty jest gwarancja warunkowa, w której gwarant płaci dopiero, gdy beneficjent (osoba uprawniona do zapłaty) spełni wskazane warunki, np. przedstawi dokumenty potwierdzające niewykonanie umowy, oraz gwarancja bezwarunkowa, płatna na pierwsze żądanie. Ze względu na możliwość cofnięcia zobowiązania gwarancja jest odwołalna albo nieodwołalna, a ze względu na sposób udzielenia – bezpośrednia albo pośrednia (gdy działa za pośrednictwem innego banku lub gwaranta). Te kryteria widać w definicji gwarancji bankowej w art. 81 ust. 1 Prawa bankowego: bank płaci po spełnieniu przez beneficjenta określonych warunków zapłaty, które mogą być potwierdzone wskazanymi dokumentami, a świadczenie spełnia bezpośrednio albo za pośrednictwem innego banku. Gwarancja warunkowa może więc być jednocześnie np. nieodwołalna i bezpośrednia, dlatego nie jest synonimem żadnej z pozostałych nazw.",
+    "whyOthersWrong": {
+     "o1": "Gwarancja pośrednia opisuje sposób udzielenia gwarancji (za pośrednictwem innego banku lub gwaranta), a nie warunki wypłaty. Gwarancja pośrednia może być zarówno warunkowa, jak i bezwarunkowa.",
+     "o3": "Odwołalność oznacza, że gwarant może cofnąć zobowiązanie przed terminem jego ważności, a to inne kryterium niż warunki wypłaty. Gwarancja warunkowa może być odwołalna albo nieodwołalna.",
+     "o4": "Nieodwołalność oznacza tylko, że gwarant nie może jednostronnie cofnąć zobowiązania w okresie ważności; nie mówi nic o warunkach wypłaty. Gwarancja nieodwołalna może być warunkowa albo bezwarunkowa."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 29 sierpnia 1997 r. – Prawo bankowe (t.j. Dz.U. 2026 poz. 38)", "slug": null, "provision": "art. 81 ust. 1", "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/38/text.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Podział gwarancji (warunkowe/bezwarunkowe, odwołalne/nieodwołalne, bezpośrednie/pośrednie) pochodzi z doktryny i praktyki bankowo-ubezpieczeniowej, a nie z przepisu. Nie udało się pobrać podręcznika ani materiału instytucji opisującego tę klasyfikację (wyczerpany limit wyszukiwania), dlatego pewność jest średnia; recenzent powinien dodać źródło doktrynalne. Prawa bankowego nie ma w bibliotece; art. 81 ust. 1 odczytano z tekstu jednolitego Dz.U. 2026 poz. 38. Nie sprawdzono, czy nowelizacje po tym tekście (m.in. Dz.U. 2026 poz. 331, 340, 846, 1206, 1669) zmieniają art. 81, choć nic na to nie wskazuje. Treść pytania jest nietypowa (pyta, czego gwarancja warunkowa jest synonimem); odpowiedź wynika z tego, że żadna z podanych nazw nie oznacza tego samego."
+  }
+ ]
+}

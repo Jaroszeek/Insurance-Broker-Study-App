@@ -1,0 +1,85 @@
+{
+ "batch": 18,
+ "results": [
+  {
+   "id": "q_000110",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i przepis potwierdzone: art. 15 ust. 2 ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783) brzmi dokładnie tak, jak cytuje wyjaśnienie; zmiana Dz.U. 2025 poz. 1843 nie dotyczy art. 15. Tylko czytelność: w podsumowaniu „na jego polecenie lub za jego zgodą” lepiej nazwać podmiot wprost. Sens jest jednoznaczny z kontekstu (ubezpieczający nie działa na własne polecenie, a whyCorrect cytuje przepis dosłownie), więc nie ma ryzyka błędnej nauki.",
+   "suggestedFix": "W podsumowaniu zamiast „na jego polecenie lub za jego zgodą” napisać „na polecenie lub za zgodą zakładu ubezpieczeń”."
+  },
+  {
+   "id": "q_000115",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna i zgodna z rynkiem: WARTA C8392 (I/I-CAREAR/0526, od 17 maja 2026 r., URL działa – HTTP 200) § 25 ust. 6 pkt 1; tak samo Chubb CAR/EAR I/2026 (koniec odpowiedzialności nie później niż w dniu odbioru końcowego albo przekazania do użytkowania, zależnie co wcześniej) i InterRisk CAR/EAR § 5 ust. 4. § 25 ust. 1, § 25 ust. 6 pkt 1 i Klauzula 003 mówią to, co podano. Błąd w uzasadnieniu odpowiedzi o 30-dniowym okresie dodatkowym: „Po odbiorze może działać jedynie okres konserwacji (gwarancyjny)”. Te same OWU WARTA rozróżniają trzy różne ochrony po odbiorze: Klauzulę 003 – Okres konserwacji (szkody spowodowane przez ubezpieczonego przy wypełnianiu zobowiązań gwarancyjnych), Klauzulę 004 – Okres konserwacji rozszerzonej (dodatkowo szkody z przyczyny powstałej w okresie budowy, ujawnione później) i Klauzulę 201 – Okres gwarancji (szkody wskutek błędów projektowych, wad materiałowych, złego wykonawstwa). Dopisek „(gwarancyjny)” utożsamia okres konserwacji z odrębnym okresem gwarancji, a „jedynie” pomija Klauzule 004 i 201 – uczący się utrwali błędne utożsamienie tych pojęć. Drobiazg: definicja Odbioru to § 2 ust. 2 pkt 25, a nie „§ 2 pkt 25”.",
+   "suggestedFix": "Uzasadnienie dla 30-dniowego okresu dodatkowego zapisać np.: „Nie ma automatycznego 30-dniowego przedłużenia podstawowej ochrony po zakończeniu budowy. Po odbiorze może działać tylko węższa ochrona z odrębnych klauzul, o długości ustalonej w polisie – np. okres konserwacji, który obejmuje szkody spowodowane przez wykonawcę przy wypełnianiu zobowiązań gwarancyjnych (Klauzula 003 OWU WARTA).” Usunąć dopisek „(gwarancyjny)”. Poprawić powołanie na „§ 2 ust. 2 pkt 25” w tekście i w źródłach."
+  },
+  {
+   "id": "q_000116",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none – art. 74 ust. 1 i 2 oraz art. 84 ust. 4 pkt 1 ustawy (t.j. Dz.U. 2026 poz. 783) zgodne z opisem; zmiana Dz.U. 2025 poz. 1843 ich nie dotyczy; pozostałe odpowiedzi omówione poprawnie.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000117",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none – art. 9a ustawy cytowany dosłownie i obowiązuje; uzasadnienia pozostałych odpowiedzi poprawne.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000120",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none – art. 27 ust. 1 pkt 5 i ust. 5, art. 28 ust. 1 i art. 33 pkt 1 zgodne z opisem; zmiana Dz.U. 2025 poz. 1843 dodała tylko przepisy o pojazdach zautomatyzowanych (art. 27 ust. 1 pkt 7, ust. 7–8, art. 33 pkt 12) i nie wpływa na odpowiedź.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000121",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna, przepisy istnieją (art. 3 ust. 1 pkt 50, art. 276 ust. 7, załącznik dział I grupa 3; zmiana Dz.U. 2026 poz. 846 dotyczy tylko art. 35). Błąd: w whyCorrect nazwę grupy 3 działu I podano w cudzysłowie jako „Ubezpieczenia na życie, jeżeli są związane z ubezpieczeniowym funduszem kapitałowym” – to ucięty cytat. Pełne brzmienie: „Ubezpieczenia na życie, jeżeli są związane z ubezpieczeniowym funduszem kapitałowym, a także ubezpieczenia na życie, w których świadczenie zakładu ubezpieczeń jest ustalane w oparciu o określone indeksy lub inne wartości bazowe”. Uczący się zapamięta błędny zakres grupy 3. Drobiazg: art. 276 ust. 7 używa określenia umów, „w których ryzyko lokaty ponosi ubezpieczający”, ale sam nie mówi wprost, że chodzi o umowy z UFK – powiązanie wynika z ust. 9–10 tego artykułu (zdanie „Ustawa nazywa takie umowy…” jest lekko na wyrost).",
+   "suggestedFix": "Zdanie o załączniku zapisać np.: „Załącznik do ustawy (…) wyodrębnia w dziale I grupę 3, która obejmuje ubezpieczenia na życie, jeżeli są związane z ubezpieczeniowym funduszem kapitałowym (oraz ubezpieczenia na życie, w których świadczenie ustala się w oparciu o indeksy lub inne wartości bazowe).” Zdanie o art. 276 ust. 7 złagodzić: „O takich umowach ustawa mówi jako o umowach ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający (art. 276 ust. 7 i 10).”"
+  },
+  {
+   "id": "q_000122",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none – § 4 ust. 1 i 2 rozporządzenia MFiG z 24.10.2025 r. (Dz.U. 2025 poz. 1485, obowiązuje od 13.11.2025 r., bez zmian) potwierdza minimalną sumę 50 000 SDR na jedno zdarzenie; odniesienie do euro w rozporządzeniu o eksperymencie medycznym (§ 4 Dz.U. 2020 poz. 2412) też prawdziwe.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000124",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (pęknięcie wału wskutek awarii wewnętrznej) nie budzi wątpliwości: awaria mechaniczna jest wprost objęta polisą MB, a polisa ogniowa jej nie wymienia – bez żadnych warunków. Powołane postanowienia istnieją i mówią to, co podano (WARTA C8042: § 2 ust. 2 pkt 3, § 5 ust. 1, § 6 ust. 2 pkt 2, § 6 ust. 3 pkt 1 – obejmuje i Pożar, i Zalanie; Chubb I/2026: § 6 ust. 2 pkt 1, ust. 3 pkt 9, ust. 6 pkt 13, § 7 ust. 2 i ust. 3 pkt 3, § 9 ust. 1 pkt 6; oba URL-e działają). Błąd: uzasadnienie odpowiedzi o umyślnym uszkodzeniu obudowy wózkiem widłowym jest niepełne i mylące. Zaczyna od tego, że to „przyczyna zewnętrzna, a nie wewnętrzna awaria”, jakby to wyłączało polisę MB, i w ogóle nie mówi, czy MB zapłaci. Tymczasem powołane OWU MB WARTA w § 5 ust. 1 obejmują także „inne Zdarzenia losowe” (nagłe, nieprzewidziane, niezależne od woli Ubezpieczającego), więc uszkodzenie przez pracownika lub osobę z zewnątrz może być pokryte z MB – o ile nie zadziała wyłączenie: wina umyślna Reprezentantów (§ 6 ust. 2 pkt 2), szkody wyłącznie estetyczne (§ 6 ust. 2 pkt 13) albo Sabotaż (§ 6 ust. 3 pkt 3, wyłączony, o ile nie umówiono się inaczej). Inne OWU MB rozstrzygają to inaczej, np. Chubb MB I/2026 wyłącza uderzenie pojazdu lądowego (§ 7 ust. 1 pkt 6) i szkody wyłącznie estetyczne (pkt 10). Ta odpowiedź jest więc błędna nie dlatego, że MB nigdy nie zapłaci, lecz dlatego, że wynik zależy od sprawcy, rozmiaru szkody i zakresu polis – autor zapisał to w „notes”, ale nie w tekście dla uczącego się. Dodatkowo w OWU Chubb wandalizm jest rozszerzeniem ubezpieczenia od kradzieży z włamaniem i rabunku (§ 7), a nie zakresu ogniowego (§ 6) – sformułowanie „w polisie mienia jako rozszerzenie” jest poprawne tylko na poziomie całych OWU. Drobiazgi: definicja awarii to § 2 ust. 2 pkt 3 (nie „§ 2 pkt 3”); § 9 ust. 1 pkt 6 OWU Chubb mówi o Ubezpieczającym i osobie ze wspólnego gospodarstwa domowego, a nie o „reprezentantach” (to pojęcie z OWU WARTA).",
+   "suggestedFix": "Uzasadnienie dla umyślnego uszkodzenia wózkiem zapisać np.: „To nie awaria wewnętrzna, lecz umyślne uszkodzenie z zewnątrz, więc o tym, kto zapłaci, decyduje sprawca i zakres polis. Jeśli zrobił to ubezpieczający (w OWU WARTA także jego reprezentant, np. członek zarządu), szkoda jest wyłączona z obu polis (§ 9 ust. 1 pkt 6 OWU Chubb, § 6 ust. 2 pkt 2 OWU MB WARTA). Jeśli zrobił to ktoś inny, np. pracownik, jest to wandalizm – ryzyko, które ubezpiecza się zwykle jako rozszerzenie ochrony mienia (w OWU Chubb przy ubezpieczeniu od kradzieży i rabunku: § 7 ust. 2 i ust. 3 pkt 3). Polisa MB może taką szkodę pokryć jako inne zdarzenie losowe (§ 5 ust. 1 OWU WARTA), ale nie zawsze: nie obejmuje uszkodzeń wyłącznie estetycznych, bez wpływu na działanie maszyny (§ 6 ust. 2 pkt 13), ani – bez dodatkowej umowy – sabotażu (§ 6 ust. 3 pkt 3). Nie jest to więc jednoznaczny przykład szkody z polisy MB, w przeciwieństwie do wewnętrznej awarii podczas normalnej pracy.” W whyCorrect dopisać, że OWU MB obejmują też inne zdarzenia losowe niewyłączone w OWU; poprawić powołanie na „§ 2 ust. 2 pkt 3”; do źródeł dopisać § 6 ust. 2 pkt 13 i § 6 ust. 3 pkt 3 OWU WARTA."
+  },
+  {
+   "id": "q_000125",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none – § 3 i § 2 ust. 1 rozporządzenia z 23.12.2020 r. (Dz.U. 2020 poz. 2412, obowiązuje, bez zmian) zgodne z opisem; uzasadnienia pozostałych odpowiedzi poprawne.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000126",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna, postanowienia OWU potwierdzone w pobranych PDF (WARTA C8182: § 28 ust. 5, § 2 ust. 2 pkt 34, Klauzula ubezpieczenia wartości pieniężnych w czasie transportu ust. 4–5; Chubb I/2026: § 7 ust. 1 pkt 3 i ust. 4 pkt 4; URL-e działają). Rozporządzenie MSWiA (t.j. Dz.U. 2016 poz. 793; ELI: IN_FORCE): § 1 pkt 5 (120-krotność), § 5 (do 0,2 j.o.), § 6 ust. 1 (powyżej 1 j.o. bankowóz), § 9 ust. 1 – liczby poprawne; zmiany Dz.U. 2021 poz. 1739, 2022 poz. 495, 607 i 1970 nie zmieniły tych przepisów. Błąd: ostatnie zdanie whyCorrect („drobne kwoty nie wymagają ochrony, większe – udziału konwojentów, a najwyższe – bankowozu (§ 5, § 6 ust. 1, § 9 ust. 1)”) przekręca stopniowanie. Bankowóz jest wymagany już powyżej 1 jednostki (§ 6 ust. 1), czyli od tego samego progu, od którego § 9 ust. 1 określa liczbę konwojentów (1 – powyżej 1 do 8 j.o., 2 – powyżej 8 do 24, 3 – powyżej 24 do 50, 4 – powyżej 50). Dla kwot do 1 j.o. § 8 pozwala na transport przez osobę transportującą bez konwojenta, jeśli użyto pojemnika specjalistycznego. Zdanie sugeruje więc próg konwojentów niższy niż próg bankowozu, czego powołany § 9 ust. 1 nie potwierdza. Drobiazg: definicja rozporządzenia w OWU WARTA to § 2 ust. 2 pkt 34.",
+   "suggestedFix": "Ostatnie zdanie whyCorrect zastąpić np.: „Samo rozporządzenie MSWiA stopniuje wymogi według kwoty liczonej w jednostkach obliczeniowych (jedna jednostka to 120-krotność przeciętnego wynagrodzenia z poprzedniego kwartału): do 0,2 jednostki transport nie wymaga ochrony fizycznej ani zabezpieczenia technicznego (§ 5), do 1 jednostki pieniądze może przewozić osoba transportująca bez konwojenta, jeśli używa pojemnika specjalistycznego (§ 8), a powyżej 1 jednostki co do zasady potrzebny jest bankowóz (§ 6 ust. 1), przy czym konwojowany transport chroni co najmniej jeden konwojent, a przy wyższych kwotach dwóch, trzech lub czterech (§ 9 ust. 1).” Nie pisać, że konwojent jest zawsze wymagany powyżej 1 jednostki – § 7 ust. 2 dopuszcza transport do 8 jednostek bankowozem typu C bez konwojenta, a § 6 ust. 2–4 przewidują wyjątki od bankowozu. W źródłach dopisać § 8 rozporządzenia i poprawić „§ 2 pkt 34” na „§ 2 ust. 2 pkt 34”."
+  }
+ ]
+}

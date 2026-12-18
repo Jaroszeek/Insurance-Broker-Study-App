@@ -1,0 +1,85 @@
+{
+  "batch": 42,
+  "results": [
+    {
+      "id": "q_000314",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna: klauzula „Period of Cover” w pobranej polisie Progressive (s. 1) brzmi „The Insurers' liability expires for parts of the insured contract works taken over or put into service”; wyłączenie nr 2 sekcji 2 i fragment IMIA WGP 115 („The client is responsible for that part and should insure it”) zgodne z opisem. Błędy: (1) whyOthersWrong, odpowiedź o przejściu szkód na polisę OC: „Odpowiedzialność wykonawcy za wady po odbiorze wynika z kontraktu (rękojmia, gwarancja)” – nieścisłe prawnie. Rękojmia wynika z ustawy (art. 656 § 1 w zw. z art. 638 § 1 k.c.), z umowy wynika tylko gwarancja (art. 638 § 2 k.c.). (2) Druga połowa poprawnej odpowiedzi (klauzula dla części odebranych/oddanych do eksploatacji) nie ma żadnego źródła – polisa Progressive takiej klauzuli nie zawiera, a tekst nie podaje jej nazwy ani zakresu. Klauzula istnieje: OWU Chubb Budowy/Montażu od Wszystkich Ryzyk (I/2026), Klauzula 116 „Rozszerzenie zakresu ochrony w odniesieniu do części obiektu budowlanego/montażowego po dokonaniu odbioru częściowego lub oddaniu do eksploatacji”; obejmuje ona tylko szkody powstałe w okresie ubezpieczenia i w związku z robotami ubezpieczonymi w Sekcji I, czego wyjaśnienie nie mówi (sugeruje pełną kontynuację ochrony). Drobne: (3) fragment IMIA o partial possession/sectional completion jest na s. 19–21 (stopka „18” kończy poprzednią stronę), nie 18–20; (4) polisa jednego malezyjskiego ubezpieczyciela opisana jako „wzorcowe warunki”. Forma poprawna (summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter, oba adresy działają).",
+      "suggestedFix": "whyOthersWrong (polisa OC wykonawcy): „Odpowiedzialność wykonawcy za wady po odbiorze wynika z przepisów o rękojmi (art. 656 § 1 w zw. z art. 638 k.c.) oraz z gwarancji udzielonej w kontrakcie i nie oznacza, że szkody w odebranej części »przechodzą« na polisę OC.” W whyCorrect ostatnie zdanie: „Ochronę odebranej części w ramach polisy budowlanej daje dopiero dodatkowa klauzula (w numeracji monachijskiej klauzula 116), która obejmuje szkody w częściach odebranych lub oddanych do eksploatacji, jeżeli powstaną w okresie ubezpieczenia i w związku z dalszymi robotami ubezpieczonymi w Sekcji I; poza tym odebraną część trzeba objąć polisą mienia inwestora.” Dodać źródło: Chubb, OWU Budowy/Montażu od Wszystkich Ryzyk (I/2026, umowy od 13.02.2026), § 19 ust. 10 pkt 1 i Klauzula 116, https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf. Poprawić strony IMIA na 19–21."
+    },
+    {
+      "id": "q_000317",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono: załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, dział I grupa 3 oraz art. 3 ust. 1 pkt 50 (t.j. DU/2025/1526) – brzmienie zgodne; zmiany DU/2026/846, 176 i 644 ich nie dotyczą. Rozporządzenie 2015/35, załącznik I część D, linie 30 i 31 – zgodne. Żaden z aktów nie wyróżnia „ubezpieczenia strukturyzowanego”. Forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000323",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Teksty Endorsement 003 i 004 w polisie Progressive (s. 5–6) oraz MR003/MR004 w prezentacji Swiss Re zgodne z opisem (Swiss Re w MR004 ma „erection period” zamiast „construction period”). To samo potwierdzają klauzule 003 i 004 OWU Chubb Budowy/Montażu (I/2026). Adres Google Groups działa przez przekierowanie.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000325",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Raport CSIRT KNF: rozdz. 6.1.2 „DDoS jako narzędzie zakłócania dostępności usług” na s. 41, treść o botnetach, IoT, przejętych instancjach chmurowych, wysyceniu łącza i atakach warstwy aplikacyjnej zgodna; rozdz. 2 i 5 zgodne. Definicja z Wikipedii zgodna niemal dosłownie z treścią pytania.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000326",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych: wyłączenia c i d sekcji 1, wyłączenie 2 sekcji 2 (Progressive) oraz tekst MR115 i zestawienie z LEG 2/96 i DE3 (Swiss Re) zgodne z opisem. Uwaga drobna: uzasadnienie dla klauzuli nr 100 mówi tylko, czym ona nie jest (autor sam zaznaczył, że jej treści nie sprawdzał). W OWU Chubb Budowy/Montażu (I/2026) Klauzula 100 to „Ubezpieczenie prób gorących urządzeń mechanicznych i instalacji”, a Klauzula 115 to „Pokrycie ryzyka projektanta” – twierdzenie jest więc prawdziwe, ale warto je uzupełnić. Tekst MR115 pochodzi z nieoficjalnej kopii prezentacji (Google Groups).",
+      "suggestedFix": "W uzasadnieniu dla klauzuli nr 100 dopisać: „Klauzula nr 100 dotyczy prób i testów (prób gorących) maszyn i instalacji, a nie błędów projektowych.” Opcjonalnie dodać polskie źródło: Chubb, OWU Budowy/Montażu od Wszystkich Ryzyk (I/2026), Klauzula 100 i Klauzula 115, https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf."
+    },
+    {
+      "id": "q_000327",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna (pozostałe trzy są kategoryczne lub zmyślone; art. 808 § 1 i art. 821 k.c. zgodne, DU/2026/507 wchodzi w życie dopiero 2028-11-01). OWU PZU: § 2 pkt 27 i 29, § 3 ust. 1, § 7 ust. 2 i 5 istnieją i brzmią jak podano. Błąd: summary twierdzi, że cudze mienie jest objęte „tylko wtedy, gdy wyraźnie włączono je do umowy jako odrębną kategorię mienia”. To sprzeczne z cytowanymi OWU dla przykładu z pytania (maszyny w leasingu): według § 3 ust. 1 pkt 1 przedmiotem ubezpieczenia jest także mienie „będące w jego posiadaniu na podstawie innego tytułu prawnego”, a mienie najmowane (w tym leasingowane) nie jest odrębną kategorią – wchodzi do kategorii z lit. a–f, np. maszyn; według § 7 ust. 5 przy braku zestawienia ochroną objęte jest całe mienie danej kategorii. Odrębną kategorią z własną sumą jest tylko „mienie osób trzecich” (lit. h – rzeczy przyjęte do naprawy, przechowania itp.). Z tego samego powodu zdanie w whyCorrect, że cudze mienie „trzeba świadomie włączyć”, jest dla mienia leasingowanego zbyt mocne, a summary i whyCorrect są ze sobą niespójne. Tekst przedstawia też OWU jednego ubezpieczyciela jako regułę ogólną. Drobne: dopisek „dla ofert od 18.11.2023” nie wynika z pliku PDF (są w nim tylko daty uchwał) i nie potwierdzono, że to wersja aktualna na 2026-12-16.",
+      "suggestedFix": "Summary: „Mienie osób trzecich znajdujące się w firmie (np. maszyny w leasingu czy rzeczy przyjęte do naprawy) jest chronione polisą mienia przedsiębiorstwa tylko wtedy, gdy obejmuje je treść umowy – nie ma zasady, że cudze mienie jest ubezpieczone automatycznie.” W whyCorrect rozdzielić dwa przypadki: rzeczy przyjęte do naprawy, przechowania itp. to w OWU PZU odrębna kategoria „mienie osób trzecich” (§ 2 pkt 29, § 3 ust. 1 pkt 1 lit. h), którą trzeba wskazać w umowie z własną sumą ubezpieczenia; mienie najmowane lub leasingowane (§ 2 pkt 27) nie jest odrębną kategorią – jest chronione w ramach wskazanej w umowie kategorii, np. maszyn, jeżeli ubezpieczony je ewidencjonuje i posiada na podstawie tytułu prawnego (§ 3 ust. 1 pkt 1, § 7 ust. 5). Dodać zastrzeżenie, że to przykład OWU jednego ubezpieczyciela i że o zakresie zawsze decyduje konkretna umowa. Usunąć lub potwierdzić dopisek o dacie 18.11.2023."
+    },
+    {
+      "id": "q_000329",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna: art. 50 ust. 1, art. 58 i art. 98 ust. 1 pkt 3 lit. c (t.j. DU/2026/783) brzmią jak podano; art. 53 nie wyłącza szkód wyrządzonych po użyciu środków odurzających; zmiana DU/2025/1843 tych przepisów nie dotyczy. Błędy: (1) uzasadnienie dla odpowiedzi „UFG bez prawa do zwrotu” twierdzi, że gdy UFG płaci „w przypadkach z art. 98, art. 58 przyznaje również Funduszowi prawo dochodzenia zwrotu”. Art. 58 daje UFG regres tylko „w przypadkach określonych w art. 98 ust. 2 pkt 1” (upadłość lub likwidacja przymusowa zakładu). Gdy UFG płaci za nieubezpieczonego rolnika (art. 98 ust. 1 pkt 3 lit. c), podstawą zwrotu jest art. 110 ust. 1 – wobec sprawcy i osoby, która nie zawarła umowy, niezależnie od stanu odurzenia. (2) Uzasadnienie dla odpowiedzi „UFG z prawem do zwrotu” mówi o „upadłości lub likwidacji zakładu ubezpieczeń (art. 98 ust. 2)” – przepis dotyczy tylko likwidacji przymusowej, gdy roszczeń nie można pokryć z aktywów na pokrycie rezerw; dla OC rolników właściwy jest ust. 2 pkt 1. (3) W sources brak art. 98 ust. 2 pkt 1 (cytowany w tekście) i art. 110 ust. 1. Forma poprawna.",
+      "suggestedFix": "Uzasadnienie „UFG z prawem do zwrotu”: „UFG wypłaca odszkodowanie z OC rolników, gdy rolnik nie był objęty obowiązkowym ubezpieczeniem (art. 98 ust. 1 pkt 3 lit. c) albo gdy ogłoszono upadłość zakładu ubezpieczeń lub zarządzono jego likwidację przymusową, a roszczeń nie można pokryć z jego aktywów (art. 98 ust. 2 pkt 1). Tu rolnik był ubezpieczony, więc płaci zakład ubezpieczeń, a nie UFG.” Uzasadnienie „UFG bez prawa do zwrotu”: „UFG nie jest tu właściwy, bo rolnik miał ważne ubezpieczenie OC. Ponadto Fundusz też może żądać zwrotu: gdy płaci za upadły zakład ubezpieczeń (art. 98 ust. 2 pkt 1), art. 58 daje mu regres wobec sprawcy będącego po użyciu środków odurzających, a gdy płaci za nieubezpieczonego rolnika, zwrotu od sprawcy i od osoby, która nie zawarła umowy, dochodzi na podstawie art. 110 ust. 1.” Dopisać do sources art. 98 ust. 2 pkt 1 i art. 110 ust. 1."
+    },
+    {
+      "id": "q_000334",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Endorsement 003 („solely ... caused by the insured contractor(s) in the course of the operations ... under the maintenance provisions of the contract”) i 004 (dodatkowo szkody „occurring during the maintenance period provided such loss or damage was caused on the site during the construction period”) zgodne z opisem; obie klauzule odsyłają do okresu konserwacji wskazanego w polisie. Forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000335",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych: klauzula „Period of Cover” (początek z rozpoczęciem prac lub rozładunkiem, wygaśnięcie dla części przejętych lub oddanych do użytku, najpóźniej w dacie z polisy, przedłużenie za pisemną zgodą) oraz klauzule 003/004 zgodne z opisem. Uwaga drobna: zdanie IMIA „After the provisional acceptance date only the maintenance coverage could be granted” jest na s. 19 dokumentu, nie na s. 18 (stopka „18” kończy poprzednią stronę).",
+      "suggestedFix": "Poprawić numer strony IMIA WGP 115 na s. 19. Opcjonalnie dodać polskie źródło: Chubb, OWU Budowy/Montażu od Wszystkich Ryzyk (I/2026), § 19 ust. 10 pkt 1 (koniec odpowiedzialności w dniu odbioru końcowego obiektu lub jego części albo przekazania do użytkowania) oraz klauzule 003 i 004."
+    },
+    {
+      "id": "q_000336",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna (pozostałe opisy to sekcja I, sekcja II i koszty wyłączone). IMIA WGP 140 (07.09.2026), rozdz. 2.4.1, s. 20: „Typically, Section 1 will provide CAR cover, Section 2 ... third party public liability insurance and Section 3 ... advanced loss of profits/delay in start-up cover” – zgodne; strona Munich Re wymienia ALoP/DSU; wyłączenia c i d sekcji 1 zgodne. Problem: tekst przedstawia układ trzech sekcji jako zwykłą budowę polisy budowlanej i pomija to, co autor zapisał tylko w notatce: podstawowy wzór monachijski CAR (sprawdzona polisa Progressive, tak samo OWU Chubb Budowy/Montażu I/2026) ma wyłącznie sekcję I (szkody materialne) i sekcję II (OC), a sekcja I wprost wyłącza straty następcze, w tym skutki opóźnienia (lit. b). IMIA opisuje trzy sekcje w polisie projektowej aranżowanej przez inwestora (OCIP). Bez tej informacji uczący się może uznać utratę zysku za standardowy element CAR – tym bardziej że inne wyjaśnienia z tej partii opisują „standard monachijski” jako sekcje 1 i 2.",
+      "suggestedFix": "Dodać w whyCorrect jedno zdanie (łącznie 5): „Podstawowa polisa CAR według wzoru monachijskiego ma tylko sekcję I (szkody materialne) i sekcję II (OC), a sekcja I wyłącza straty następcze, w tym skutki opóźnienia – dlatego utratę zysku inwestora ubezpiecza się dodatkowo, zwykle jako sekcję III (ALOP/DSU) polisy projektowej zawieranej przez inwestora.” Zdanie o IMIA doprecyzować: „Według dokumentu roboczego IMIA w polisie projektowej inwestora sekcja 1 daje zwykle ochronę CAR…”. Do pozycji Progressive w sources dopisać „Section 1 – Special Exclusions lit. b”."
+    }
+  ]
+}

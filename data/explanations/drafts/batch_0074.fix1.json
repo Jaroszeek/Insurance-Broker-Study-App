@@ -1,0 +1,260 @@
+{
+  "batch": 74,
+  "questions": [
+    {
+      "id": "q_000671",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W ubezpieczeniu utraty czynszu, czyli przychodu z najmu utraconego wskutek szkody w budynku, ubezpieczyciel płaci faktycznie utracony czynsz, nie więcej niż miesięczny limit, i tylko za miesiące mieszczące się w maksymalnym okresie odszkodowawczym, tu: 6 × 400 000 zł = 2,4 mln zł.",
+        "whyCorrect": "O ile umowa nie stanowi inaczej, wypłata z ubezpieczenia nie może być wyższa od poniesionej szkody (art. 824¹ § 1 Kodeksu cywilnego), a suma ubezpieczenia, tu miesięczny limit, jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego). Utracony czynsz wynosi 400 000 zł miesięcznie, czyli mniej niż limit 500 000 zł, więc za każdy pokryty miesiąc należy się 400 000 zł. Maksymalny okres odszkodowawczy to najdłuższy okres liczony od dnia szkody w mieniu, za który ubezpieczyciel pokrywa utracone przychody; tak definiują go np. OWU mienia i utraty zysku brutto Warty C8182 (§ 15 ust. 2 pkt 5 lit. b i pkt 9), a ubezpieczenie utraty czynszu działa na tej samej zasadzie. Remont trwa 8 miesięcy, ale ostatnie 2 miesiące wykraczają poza 6-miesięczny okres odszkodowawczy i nie są pokryte. Odszkodowanie wynosi więc 6 × 400 000 zł = 2 400 000 zł, czyli 2,4 mln zł.",
+        "whyOthersWrong": {
+          "o2": "3 mln zł to 6 × 500 000 zł, czyli wypłata pełnego miesięcznego limitu zamiast faktycznie utraconego czynszu. Limit jest tylko górną granicą odpowiedzialności (art. 824 § 1 Kodeksu cywilnego), a jeśli umowa nie stanowi inaczej, odszkodowanie nie może przekroczyć rzeczywistej straty, która wynosi 400 000 zł miesięcznie (art. 824¹ § 1 Kodeksu cywilnego).",
+          "o3": "3,2 mln zł to 8 × 400 000 zł, czyli strata za cały okres remontu. Pomija się w ten sposób maksymalny okres odszkodowawczy, który wynosi 6 miesięcy liczonych od dnia szkody (por. § 15 ust. 2 pkt 5 lit. b OWU Warty C8182). Utraty czynszu w 7. i 8. miesiącu remontu ubezpieczyciel nie pokrywa.",
+          "o4": "2 mln zł nie wynika z danych zadania: odpowiadałoby 5 miesiącom po 400 000 zł albo 4 miesiącom po 500 000 zł. Żaden z tych wariantów nie zgadza się ani z 6-miesięcznym okresem odszkodowawczym, ani z rzeczywistą stratą 400 000 zł miesięcznie."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824[1] § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182, obowiązują od 17 maja 2026 r. (definicje z Sekcji II – ubezpieczenie utraty zysku brutto; analogia do ubezpieczenia utraty czynszu)",
+            "slug": null,
+            "provision": "§ 15 ust. 2 pkt 5 lit. b i pkt 9",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Usunięto archiwalne OWU Warty C0276 (na warta.pl/dokumenty-archiwalne: dla umów od 01.04.2022 do 30.06.2025), których § 2 ust. 19 dotyczył okresu odszkodowawczego liczonego od planowanego dnia rozpoczęcia działalności (Sekcja III polisy CAR/EAR), a więc nie pasował do definicji. Zastąpiono je aktualnymi OWU mienia i utraty zysku brutto Warty C8182 (od 17.05.2026; poprzednia C8181 jest w archiwum do 16.05.2026); sprawdzono w PDF § 15 ust. 2 pkt 5 lit. b (maksymalny okres zaczyna się w dniu szkody w mieniu) i pkt 9 (okres odszkodowawczy nie dłuższy niż maksymalny). C8182 nie ma osobnej klauzuli utraty czynszu, więc przedstawiono ją jako analogię. Do art. 824 § 1 i 824¹ § 1 KC dodano zastrzeżenie „jeżeli/o ile nie umówiono się inaczej” (sprawdzone w t.j. DU/2026/795), także w wyjaśnieniu do opcji 3 mln zł. Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000672",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Ubezpieczenie EAR (Erection All Risks) chroni od wszystkich ryzyk maszyny, urządzenia i instalacje w trakcie ich montażu, aż do odbioru końcowego albo rozpoczęcia użytkowania.",
+        "whyCorrect": "EAR (Erection All Risks) to ubezpieczenie montażu od wszystkich ryzyk, czyli od każdego nagłego i nieprzewidzianego zdarzenia, którego ogólne warunki ubezpieczenia (OWU) wyraźnie nie wyłączają. OWU ryzyk budowy – montażu Warty C8392 obejmują roboty budowlano-montażowe, czyli wykonanie obiektu budowlanego albo montażowego (§ 3 ust. 1 pkt 1, § 2 ust. 2 pkt 40), a obiekt montażowy definiują jako maszyny, urządzenia, instalacje i linie technologiczne przeznaczone do montażu (§ 2 ust. 2 pkt 23). Ochrona trwa w czasie robót i kończy się najpóźniej w dniu odbioru końcowego albo rozpoczęcia użytkowania, zależnie od tego, co nastąpi wcześniej (§ 25 ust. 6 pkt 1). Obejmuje też próby gorące montowanego obiektu, czyli jego rozruch i ruch próbny, przez liczbę tygodni wpisaną do polisy, w zakresie podstawowym najwyżej 4 tygodnie (§ 5 ust. 4 pkt 3, Klauzula 100). Podobnie OWU ryzyk budowlano-montażowych (CAR/EAR) InterRisk chronią roboty tylko do końcowego odbioru albo rozpoczęcia eksploatacji (§ 5 ust. 3 pkt 3), dlatego EAR obejmuje urządzenia i instalacje w trakcie ich montażu.",
+        "whyOthersWrong": {
+          "o1": "Budynki i budowle w normalnej eksploatacji nie są przedmiotem ubezpieczenia montażowego. Ochrona EAR kończy się najpóźniej w dniu odbioru końcowego albo rozpoczęcia użytkowania obiektu (OWU Warty C8392, § 25 ust. 6 pkt 1). Mienie używane w zwykły sposób ubezpiecza się w ubezpieczeniach mienia, np. od ognia i innych zdarzeń losowych lub od wszystkich ryzyk.",
+          "o3": "Użytkowany budynek biurowy to zwykłe mienie w eksploatacji, które ubezpiecza się polisą majątkową, a nie EAR. Ubezpieczenie montażowe chroni obiekt tylko w czasie robót, do odbioru końcowego albo rozpoczęcia użytkowania (OWU Warty C8392, § 25 ust. 6 pkt 1).",
+          "o4": "Utratę zysku po szkodzie w mieniu obejmuje osobne ubezpieczenie utraty zysku (np. Sekcja II OWU mienia i utraty zysku brutto Warty C8182, § 15 ust. 2 pkt 11). Polisa budowlano-montażowa może mieć Sekcję III o utracie przyszłego zysku inwestora, ale według OWU Warty C8392 (§ 1 ust. 3 i 4) jest ona tylko rozszerzeniem Sekcji I i nie może być zawarta samodzielnie, więc nie należy do podstawowego zakresu EAR. Samo sformułowanie „utrata zysku wskutek ubezpieczenia mienia” nie ma sensu, bo zysk traci się wskutek szkody, a nie wskutek ubezpieczenia."
+        },
+        "sources": [
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392, obowiązują od 17 maja 2026 r.",
+            "slug": null,
+            "provision": "§ 1 ust. 3 i 4; § 2 ust. 2 pkt 23, 40 i 75; § 3 ust. 1 pkt 1; § 5 ust. 4 pkt 3; § 25 ust. 6 pkt 1; Klauzula 100",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlano-montażowych (CAR/EAR), zatwierdzone uchwałą nr 01/20/01/2026 Zarządu z dnia 20 stycznia 2026 r. (wersja „od 02.2026”)",
+            "slug": null,
+            "provision": "§ 1 ust. 1; § 5 ust. 3 pkt 3",
+            "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-ryzyk-budowlanych-i-montazowych-od-02.2026.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182, obowiązują od 17 maja 2026 r.",
+            "slug": null,
+            "provision": "§ 15 ust. 2 pkt 11",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Archiwalne OWU Warty C0276 (dla umów do 30.06.2025) zastąpiono aktualnymi C8392 (od 17.05.2026; poprzednia C8391 jest w archiwum do 16.05.2026), a OWU InterRisk z 2021 r. – aktualnymi OWU CAR/EAR InterRisk z 02.2026 (link z bieżącej strony produktu na interrisk.pl). Wszystkie przywołane jednostki sprawdzono w PDF. Usunięto błędne zdanie, że ochrona EAR kończy się z rozpoczęciem prób gorących: w C8392 próby gorące obiektu montażowego są w zakresie podstawowym (§ 5 ust. 4 pkt 3, Klauzula 100, maks. 4 tygodnie), a koniec ochrony z ich rozpoczęciem dotyczy tylko mienia używanego (§ 25 ust. 6 pkt 4). Usunięto zdanie o podziale OWU InterRisk na część CAR i EAR (nowe OWU są wspólne dla CAR/EAR). Poprawiono numerację (§ 24 → § 25 ust. 6 pkt 1) i opis Sekcji III (§ 1 ust. 4: tylko rozszerzenie Sekcji I). Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000683",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Podstawowa ochrona w polisie CAR/EAR kończy się z odbiorem końcowym robót albo z rozpoczęciem użytkowania obiektu, zależnie od tego, co nastąpi wcześniej, a najpóźniej z upływem okresu ubezpieczenia wpisanego do polisy.",
+        "whyCorrect": "CAR (Contractors' All Risks) i EAR (Erection All Risks) to ubezpieczenia od wszystkich ryzyk robót budowlanych i montażowych, a ich ochrona trwa tylko w czasie realizacji inwestycji. Według OWU ryzyk budowy – montażu Warty C8392 odpowiedzialność kończy się z upływem okresu ubezpieczenia z polisy, ale nie później niż w dniu odbioru końcowego obiektu lub jego części albo w dniu rozpoczęcia jego użytkowania (eksploatacji), zależnie od tego, które zdarzenie nastąpi wcześniej (§ 25 ust. 6 pkt 1). W tym samym dniu kończy się ochrona OC z Sekcji II, chyba że umowę rozszerzono o Klauzulę OC w okresie konserwacji (§ 25 ust. 6 pkt 6). Przy montażu ochrona obejmuje jeszcze próby gorące, czyli rozruch i ruch próbny, przez liczbę tygodni wpisaną do polisy, ale też nie dłużej niż do odbioru (§ 25 ust. 6 pkt 3, Klauzula 100); tylko dla mienia używanego kończy się z rozpoczęciem tych prób (§ 25 ust. 6 pkt 4). Tak samo OWU CAR/EAR InterRisk kończą ochronę z końcowym odbiorem robót lub rozpoczęciem eksploatacji, także dla odebranej części robót (§ 5 ust. 3 pkt 3 i ust. 5).",
+        "whyOthersWrong": {
+          "o1": "Ochrona CAR/EAR nie trwa sztywno 12 miesięcy. Umowę jednostkową zawiera się na czas określony w polisie (OWU Warty C8392, § 25 ust. 1), a w InterRisk na okres trwania umowy o roboty (OWU InterRisk, § 5 ust. 1). Okres 12 miesięcy dotyczy w OWU Warty tylko umowy generalnej, czyli umowy obejmującej kilka lub więcej kontraktów, i to o ile nie umówiono się inaczej (§ 25 ust. 2, § 2 ust. 2 pkt 60).",
+          "o3": "OWU Warty i InterRisk nie przewidują, że po zakończeniu budowy zawsze trwa jeszcze miesiąc pełnej ochrony: podstawowa ochrona kończy się z odbiorem końcowym albo rozpoczęciem użytkowania (OWU Warty C8392, § 25 ust. 6 pkt 1). Po odbiorze może działać tylko okres konserwacji o węższym zakresie, np. za szkody wyrządzone przy pracach gwarancyjnych, jeśli wpisano go do polisy (OWU Warty C8392, § 5 ust. 4 pkt 7 i ust. 9, Klauzule 003 i 004; OWU InterRisk, Klauzule 003 i 004). Przedłużenie ochrony o najwyżej 30 dni z OWU Warty (§ 5 ust. 4 pkt 6, Klauzula przedłużenia okresu ubezpieczenia) dotyczy sytuacji, gdy roboty się przeciągają, i wymaga wniosku ubezpieczającego.",
+          "o4": "Upływ okresu z polisy to tylko najpóźniejsza granica ochrony. Jeśli wcześniej nastąpi odbiór końcowy albo rozpoczęcie użytkowania obiektu, ochrona kończy się wcześniej (OWU Warty C8392, § 25 ust. 6 pkt 1; OWU InterRisk, § 5 ust. 3 pkt 3), więc faktyczne zakończenie prac ma znaczenie."
+        },
+        "sources": [
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392, obowiązują od 17 maja 2026 r.",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 60; § 5 ust. 4 pkt 3, 6 i 7, ust. 9; § 25 ust. 1, 2 i 6 pkt 1, 3, 4 i 6; Klauzule 003, 004 i 100; Klauzula przedłużenia okresu ubezpieczenia",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlano-montażowych (CAR/EAR), zatwierdzone uchwałą nr 01/20/01/2026 Zarządu z dnia 20 stycznia 2026 r. (wersja „od 02.2026”)",
+            "slug": null,
+            "provision": "§ 5 ust. 1, ust. 3 pkt 3 i ust. 5; Klauzule 003 i 004",
+            "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-ryzyk-budowlanych-i-montazowych-od-02.2026.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Archiwalne OWU Warty C0276 zastąpiono aktualnymi C8392 (od 17.05.2026), a OWU InterRisk z 2021 r. – aktualnymi z 02.2026; numerację zmieniono na § 25 (C8392) i § 5 (InterRisk 2026), wszystko sprawdzone w PDF. Usunięto nieprawdziwe zdanie, że przy montażu ochrona kończy się z rozpoczęciem prób gorących: w C8392 próby gorące są objęte przez liczbę tygodni z polisy (§ 25 ust. 6 pkt 3, Klauzula 100), a koniec z ich rozpoczęciem dotyczy tylko mienia używanego (§ 25 ust. 6 pkt 4). Dodano, że ochrona OC (Sekcja II) kończy się w tym samym dniu (§ 25 ust. 6 pkt 6), bo pytanie mówi o Sekcji I/II. Poprawiono wyjaśnienie do opcji „30 dni”: Klauzula 003 jest w C8392 klauzulą podstawową, a nie osobno opłacaną, i odróżniono ją od Klauzuli przedłużenia okresu ubezpieczenia (maks. 30 dni, przy przeciągających się robotach, na wniosek). Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000685",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Okres ubezpieczenia w polisie CAR powinien trwać od rozpoczęcia robót do odbioru końcowego, a w razie potrzeby obejmować także dodatkowy okres konserwacji (gwarancyjny) po odbiorze.",
+        "whyCorrect": "Polisa CAR (Contractors' All Risks) to ubezpieczenie robót budowlanych od wszystkich ryzyk na czas ich realizacji. Według OWU ryzyk budowy – montażu Warty C8392 odpowiedzialność ubezpieczyciela zaczyna się nie wcześniej niż w dniu rozpoczęcia robót lub rozładunku mienia na budowie (§ 25 ust. 3), a kończy najpóźniej w dniu odbioru końcowego albo rozpoczęcia użytkowania obiektu (§ 25 ust. 6 pkt 1). Bezpośrednio po tym może się zacząć dodatkowy okres ubezpieczenia (§ 25 ust. 5): Klauzula 003 – Okres konserwacji, w zakresie podstawowym na 6 albo 12 miesięcy, chroni przed szkodami wyrządzonymi przy wykonywaniu zobowiązań gwarancyjnych (§ 5 ust. 4 pkt 7), a szerszą ochronę dają dodatkowe Klauzule 004 i 201. OWU CAR/EAR InterRisk przewidują to samo: umowę zawiera się na okres trwania umowy o roboty, ochrona kończy się z końcowym odbiorem lub rozpoczęciem eksploatacji (§ 5 ust. 1 i ust. 3 pkt 3), a okres gwarancji lub rękojmi można objąć Klauzulami 003 i 004. Dlatego prawidłowy okres to od rozpoczęcia robót do odbioru końcowego, ewentualnie z okresem konserwacji.",
+        "whyOthersWrong": {
+          "o1": "Słowo „tylko” czyni tę odpowiedź błędną. Okres ubezpieczenia ustala się wprawdzie według harmonogramu robót, ale polisa powinna chronić roboty aż do odbioru końcowego, a po odbiorze może dojść okres konserwacji (OWU Warty C8392, § 25 ust. 5 i ust. 6 pkt 1, Klauzula 003; OWU InterRisk, Klauzule 003 i 004). Gdy roboty się przeciągają, okres ubezpieczenia trzeba przedłużyć na wniosek ubezpieczającego (OWU Warty C8392, § 25 ust. 8, Klauzula przedłużenia okresu ubezpieczenia).",
+          "o3": "Ochrona CAR nie zaczyna się w dniu podpisania umowy o roboty budowlane, tylko nie wcześniej niż w dniu rozpoczęcia robót lub rozładunku mienia na budowie (OWU Warty C8392, § 25 ust. 3). Nie trwa też w pełnym zakresie do końca gwarancji: kończy się z odbiorem końcowym albo rozpoczęciem użytkowania (§ 25 ust. 6 pkt 1), a w okresie gwarancji działają tylko klauzule konserwacji lub gwarancji o węższym zakresie i na okres wpisany do polisy (Klauzule 003, 004 i 201).",
+          "o4": "Okres ubezpieczenia CAR zależy od harmonogramu konkretnej budowy, a nie od sztywnych 12 miesięcy. Umowę jednostkową zawiera się na czas określony w polisie (OWU Warty C8392, § 25 ust. 1), a w InterRisk na okres trwania umowy o roboty (OWU InterRisk, § 5 ust. 1). 12 miesięcy dotyczy w OWU Warty umowy generalnej, obejmującej kilka lub więcej kontraktów (§ 25 ust. 2, § 2 ust. 2 pkt 60)."
+        },
+        "sources": [
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392, obowiązują od 17 maja 2026 r.",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 60; § 5 ust. 4 pkt 7; § 25 ust. 1, 2, 3, 5, 6 pkt 1 i ust. 8; Klauzule 003, 004 i 201; Klauzula przedłużenia okresu ubezpieczenia",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlano-montażowych (CAR/EAR), zatwierdzone uchwałą nr 01/20/01/2026 Zarządu z dnia 20 stycznia 2026 r. (wersja „od 02.2026”)",
+            "slug": null,
+            "provision": "§ 5 ust. 1 i ust. 3 pkt 3; Klauzule 003 i 004",
+            "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-ryzyk-budowlanych-i-montazowych-od-02.2026.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Archiwalne OWU Warty C0276 zastąpiono aktualnymi C8392 (od 17.05.2026), a OWU InterRisk z 2021 r. – aktualnymi z 02.2026 (w nowych OWU InterRisk nie ma już § 4 ust. 9–10 ani § 5 ust. 2 o rozpoczęciu robót; użyto § 5 ust. 1 i ust. 3 pkt 3 oraz Klauzul 003 i 004). Numerację Warty zmieniono na § 25; wszystko sprawdzone w PDF. Opis klauzul konserwacji dostosowano do C8392: Klauzula 003 jest klauzulą podstawową (6 albo 12 miesięcy, § 5 ust. 4 pkt 7), a szersze są dodatkowe Klauzule 004 i 201. Przepisano wyjaśnienie do opcji „tylko planowany okres”: błędem jest słowo „tylko”, a przy przeciągających się robotach okres trzeba przedłużyć (§ 25 ust. 8, Klauzula przedłużenia okresu ubezpieczenia). Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000689",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "W obowiązkowym ubezpieczeniu budynków rolniczych sumę ubezpieczenia, odrębnie dla każdego budynku, ustala ubezpieczający razem z zakładem ubezpieczeń.",
+        "whyCorrect": "Art. 70 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi wprost: sumę ubezpieczenia, odrębnie dla każdego budynku rolniczego, ustala ubezpieczający z zakładem ubezpieczeń. Suma ubezpieczenia to kwota, do której ubezpieczyciel odpowiada za szkodę w budynku. Według art. 70 ust. 2 może ona odpowiadać wartości rzeczywistej budynku, czyli wartości w stanie nowym pomniejszonej o stopień zużycia, albo wartości nowej, gdy budynek jest nowy lub zużyty najwyżej w 10%. Art. 70 ust. 3 wskazuje podstawy jej ustalenia: cenniki zakładu ubezpieczeń albo powykonawczy kosztorys budowlany lub wycenę rzeczoznawcy; z tej drugiej podstawy korzysta się na wniosek ubezpieczającego przy ubezpieczeniu według wartości nowej. Obie strony uczestniczą więc w ustaleniu sumy.",
+        "whyOthersWrong": {
+          "o2": "Ubezpieczający nie ustala sumy sam. Przy ubezpieczeniu według wartości nowej może wnioskować o ustalenie jej na podstawie kosztorysu powykonawczego lub wyceny rzeczoznawcy (art. 70 ust. 3 pkt 2), ale według art. 70 ust. 1 sumę ustala razem z zakładem ubezpieczeń.",
+          "o3": "Zakład ubezpieczeń też nie decyduje sam. Dostarcza cenniki do szacowania wartości budynków (art. 70 ust. 3 pkt 1) i aktualizuje wartości budynków, nie częściej niż raz w roku, gdy zmiany cen materiałów budowlanych i kosztów robocizny podniosły lub obniżyły wartość budynków co najmniej o 20% (art. 71 ust. 1). Samą sumę ustala jednak wspólnie z ubezpieczającym (art. 70 ust. 1).",
+          "o4": "Sołtys nie ma w ustawie żadnej roli, ani przy ustalaniu sumy ubezpieczenia, ani w tym ubezpieczeniu w ogóle. Kontrolę, czy rolnik zawarł umowę ubezpieczenia budynków, ma obowiązek prowadzić wójt (burmistrz, prezydent miasta), a uprawniony do niej jest też starosta (art. 84 ust. 4); sumę ubezpieczenia ustalają strony umowy (art. 70 ust. 1)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 70 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 70 ust. 2 i 3",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 71 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 84 ust. 4",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Poprawiono opis art. 71 ust. 1: próg 20% dotyczy zmiany wartości budynków (wywołanej zmianą cen materiałów i robocizny), a aktualizacja następuje nie częściej niż w okresach rocznych. Do art. 70 ust. 3 pkt 2 dodano warunek z ustawy: kosztorys lub wycena rzeczoznawcy na wniosek ubezpieczającego przy ubezpieczeniu według wartości nowej (w whyCorrect i w opcji „wyłącznie ubezpieczający”). W opcji „sołtys” usunięto zbyt mocne „tylko” i dodano uprawnienie starosty (art. 84 ust. 4 pkt 2); sprawdzono, że słowo „sołtys” nie występuje w ustawie. Tekst sprawdzony w t.j. DU/2026/783; DU/2025/1843 nie zmienia art. 70, 71 ani 84. Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000698",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Ustalenia, czy obowiązek ubezpieczenia został spełniony albo czy w ogóle nie istnieje, można dochodzić przed sądem powszechnym; dotyczy to także OC organizatora płatnej imprezy masowej.",
+        "whyCorrect": "Organizator imprezy masowej, na którą wstęp jest płatny, musi zawrzeć umowę ubezpieczenia OC za szkody wyrządzone jej uczestnikom (art. 53 ust. 1 ustawy o bezpieczeństwie imprez masowych). Jest to ubezpieczenie obowiązkowe wprowadzone odrębną ustawą, o którym mowa w art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK. Ta ustawa ogólna w art. 10 ust. 2 stanowi, że ustalenia spełnienia lub nieistnienia obowiązku ubezpieczenia można dochodzić przed sądem powszechnym, czyli przez wniesienie powództwa do sądu, o którym mówi też art. 90 ust. 4. Przepis jest ogólny i obejmuje wszystkie ubezpieczenia obowiązkowe, także OC organizatora imprezy masowej.",
+        "whyOthersWrong": {
+          "o1": "Przepisy nie znają „Ogólnopolskiej Izby Organizatorów Imprez Masowych” ani żadnego samorządu, który rozstrzygałby o obowiązku ubezpieczenia. Art. 10 ust. 2 ustawy o ubezpieczeniach obowiązkowych wskazuje sąd powszechny.",
+          "o2": "Ubezpieczeniowy Fundusz Gwarancyjny nie jest sądem i nie rozstrzyga sporów o istnienie obowiązku ubezpieczenia. Jest uprawniony do kontroli zawarcia umowy OC posiadaczy pojazdów mechanicznych i OC rolników (art. 84 ust. 2 pkt 2 lit. a i ust. 3 pkt 2 lit. b ustawy) i pobiera opłaty za brak tych dwóch ubezpieczeń (art. 88 ust. 7); OC organizatora imprezy masowej do nich nie należy. Nawet w sprawach tych opłat spór o istnienie obowiązku rozstrzyga sąd powszechny (art. 10 ust. 2, art. 90 ust. 4).",
+          "o3": "Żaden przepis nie powierza urzędowi miasta stołecznego Warszawy ustalania, czy obowiązek ubezpieczenia został spełniony. Zezwolenie na imprezę masową wydaje wójt, burmistrz lub prezydent miasta właściwy dla miejsca imprezy (art. 24 ustawy o bezpieczeństwie imprez masowych). Ustalenia, czy obowiązek ubezpieczenia istnieje, dochodzi się jednak przed sądem powszechnym (art. 10 ust. 2 ustawy o ubezpieczeniach obowiązkowych)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 10 ust. 2",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 4 pkt 4",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 84 ust. 2 pkt 2 lit. a i ust. 3 pkt 2 lit. b",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 88 ust. 7",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 90 ust. 4",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych",
+            "slug": "ustawa_imprezy_masowe",
+            "provision": "art. 53 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2009/504",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych",
+            "slug": "ustawa_imprezy_masowe",
+            "provision": "art. 24",
+            "url": "https://eli.gov.pl/eli/DU/2009/504",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Przepisano wyjaśnienie do opcji z UFG: usunięto błędne twierdzenie, że UFG ma uprawnienia kontrolne i pobiera opłaty w ubezpieczeniu budynków rolniczych, i błędne powołanie art. 84 ust. 1 (nie wymienia UFG). Teraz: UFG jest uprawniony do kontroli tylko OC posiadaczy pojazdów i OC rolników (art. 84 ust. 2 pkt 2 lit. a, ust. 3 pkt 2 lit. b) i pobiera opłaty tylko za te dwa ubezpieczenia (art. 88 ust. 7); w budynkach rolniczych kontrolują wójt i starosta, a opłata trafia do gminy (art. 84 ust. 4, art. 88 ust. 8). W whyCorrect usunięto zawężenie „sądem rejonowym lub okręgowym” i zastąpiono je powództwem do sądu (art. 90 ust. 4). Źródła zaktualizowano (art. 84 ust. 1 → art. 84 ust. 2 i 3, art. 88 ust. 7, art. 90 ust. 4). Wszystko sprawdzone w t.j. DU/2026/783; zmiana ustawy o imprezach masowych DU/2026/875 wchodzi w życie 1.01.2027 i nie dotyczy art. 24 ani 53. Odpowiedź bez zmian."
+    }
+  ]
+}

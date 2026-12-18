@@ -1,0 +1,85 @@
+{
+  "batch": 28,
+  "results": [
+    {
+      "id": "q_000213",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (brak proporcjonalnej redukcji odszkodowania) jest poprawna i pewna; pozostałe opcje błędne. Sprawdzono w pobranych PDF (HTTP 200): OWU PZU mienia od ognia i innych żywiołów (UZ/333/2020 ze zm. UZ/296/2023; strona produktu pzu.pl nadal wskazuje plik 1549138 „do ofert od 18.11.2023 r.”) § 2 pkt 57 i 58, § 7 ust. 11, § 8 ust. 19, § 19 ust. 11 i ust. 13 pkt 1; OWU Chubb ogień I/2026 (umowy od 13.02.2026) § 20 ust. 2; art. 824 § 1 KC (t.j. DU/2026/795; zmiana DU/2026/507 go nie dotyczy) – wszystkie istnieją i mówią to, co podano. Błąd: w whyOthersWrong.o1 § 7 ust. 11 OWU PZU oddano niepełnie – „którą można za dopłatą składki uzupełnić”. OWU: „Ubezpieczający może za zgodą PZU uzupełnić wysokość sumy ubezpieczenia (…) opłacając składkę uzupełniającą”. Pominięcie zgody ubezpieczyciela sugeruje, że odtworzenie sumy jest jednostronnym uprawnieniem ubezpieczającego (w q_000342 ten sam przepis oddano poprawnie). Forma bez zastrzeżeń (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter).",
+      "suggestedFix": "W whyOthersWrong.o1: „…a każda wypłata jedynie zmniejsza sumę ubezpieczenia (tzw. konsumpcja sumy), którą ubezpieczający może za zgodą ubezpieczyciela uzupełnić, opłacając składkę uzupełniającą (§ 7 ust. 11 OWU PZU)”."
+    },
+    {
+      "id": "q_000251",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Obliczenie 800 000 zł × 0,75 = 600 000 zł poprawne; pozostałe kwoty trafnie wyjaśnione (800 000 = wartość odtworzeniowa, 200 000 = samo zużycie, 1 000 000 = nadubezpieczenie). Sprawdzono w PDF OWU PZU ogień (plik 1549138): § 2 pkt 69 i 70, § 7 ust. 3, § 19 ust. 10 oraz art. 824[1] § 1 KC – brzmienie zgodne z wyjaśnieniem. Forma OK (summary 1 zdanie, whyCorrect 4 zdania).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000256",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 824[1] § 2 KC (t.j. DU/2026/795, bez późniejszych zmian tego przepisu) oddany wiernie, łącznie z zastrzeżeniem „między ubezpieczycielami”; rachunek 3 mln zł × 10/15 = 2 mln zł poprawny, udział Y = 1 mln zł. § 23 ust. 1 OWU PZU ogień istnieje i powtarza przepis KC. Trzy pozostałe odpowiedzi omówione poprawnie. Forma OK (summary 1 zdanie, whyCorrect 5 zdań).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000270",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 824[1] § 1 KC („O ile nie umówiono się inaczej, suma pieniężna wypłacona przez ubezpieczyciela (…) nie może być wyższa od poniesionej szkody”) i art. 824 § 1 KC oddane wiernie, z zachowaniem zastrzeżenia o odmiennej umowie; § 19 ust. 10 i 11 OWU PZU ogień istnieją i mówią to, co podano. Pozostałe opcje (5 mln, 4 mln, 1,8 mln) wyjaśnione poprawnie. Forma OK (summary 1 zdanie, whyCorrect 5 zdań).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000275",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Sprawdzono w PDF OWU PZU ogień: § 2 pkt 69 lit. a i pkt 70, § 7 ust. 3, § 18 ust. 1 pkt 1, § 19 ust. 4–6 – zgodne; art. 28 ust. 1 pkt 1 ustawy o rachunkowości (t.j. DU/2026/522; zmiany DU/2026/640, 644 i 1206 go nie dotyczą) – zgodny. Uwaga drobna: whyCorrect powołuje § 19 ust. 4 („podstawą ustalenia odszkodowania jest wartość odtworzeniowa”) bez warunku z tego ustępu (przystąpienie do odbudowy, remontu lub naprawy albo zakup nowego mienia w ciągu 12 miesięcy); warunek pojawia się dopiero w whyOthersWrong.o1, więc całość nie wprowadza w błąd.",
+      "suggestedFix": "Opcjonalnie w whyCorrect dopisać: „…a podstawą ustalenia odszkodowania jest wartość odtworzeniowa, jeśli ubezpieczony w ciągu 12 miesięcy przystąpi do odbudowy lub naprawy (§ 19 ust. 4)”."
+    },
+    {
+      "id": "q_000276",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź 1,5 mln zł (2 mln × 6/8) poprawna i pewna. Sprawdzono w PDF: OWU PZU ogień § 2 pkt 58, § 19 ust. 11 i ust. 13 pkt 1–3; OWU Chubb ogień I/2026 § 20 ust. 2 – zgodne, rachunek progu 120% (7,2 mln zł) poprawny. Błędy: (1) whyOthersWrong.o1 twierdzi, że pełną kwotę szkody wypłaca się „tylko wtedy, gdy suma ubezpieczenia jest prawidłowa albo gdy mienie ubezpieczono na pierwsze ryzyko”. To nieprawda na gruncie powołanych OWU i sprzeczne z whyCorrect tego samego wyjaśnienia: § 19 ust. 13 pkt 2–3 OWU PZU wyłącza proporcję także przy szkodzie do 10 000 zł i gdy wartość mienia nie przekracza 120% sumy, a § 20 ust. 2 OWU Chubb – przy niedoubezpieczeniu do 10% (wartość odtworzeniowa). (2) whyOthersWrong.o3: drugie zdanie („Odszkodowania nie pomniejsza się też o całą brakującą część sumy ubezpieczenia (8 − 6 = 2 mln zł)”) nie tłumaczy kwoty 1 mln zł – odjęcie 2 mln zł od szkody 2 mln zł dałoby 0, nie 1 mln zł; zdanie jest mylące. Forma poza tym OK (summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter).",
+      "suggestedFix": "o1: „Pełną kwotę szkody wypłaca się co do zasady wtedy, gdy suma ubezpieczenia odpowiada wartości mienia, gdy mienie ubezpieczono na pierwsze ryzyko albo gdy OWU wyjątkowo wyłączają proporcję (np. w OWU PZU przy szkodzie do 10 000 zł lub gdy wartość mienia nie przekracza 120% sumy ubezpieczenia). Żaden z tych przypadków tu nie zachodzi: magazyn ubezpieczono na 75% wartości, więc odszkodowanie za szkodę częściową zostaje proporcjonalnie obniżone.” o3: usunąć drugie zdanie i zastąpić np.: „1 mln zł to połowa szkody; taki wynik wymagałby, by suma ubezpieczenia stanowiła 50% wartości mienia (4 z 8 mln zł), a stanowi 75%.”"
+    },
+    {
+      "id": "q_000279",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Rachunek 4 mln zł × 12/16 = 3 mln zł poprawny; pytanie samo zakłada zastosowanie zasady proporcji. Sprawdzono w PDF OWU Chubb Budowa/Montaż I/2026 (HTTP 200, umowy od 13.02.2026): § 9 ust. 1 pkt 1 (wartość kontraktu, tj. pełna wartość odtworzeniowa, składniki lit. a–d), ust. 3 i ust. 5 (zmniejszenie odszkodowania w proporcji sumy ustalonej do sumy, która powinna być zgłoszona) – zgodne. Pozostałe opcje wyjaśnione poprawnie (3,2 mln = obniżka o 20%, 2 mln = współczynnik 0,5). Forma OK (summary 1 zdanie, whyCorrect 4 zdania).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000299",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (masowy charakter szkód w bezpośrednim sąsiedztwie) poprawna i dobrze oparta; § 6 ust. 6 pkt 5 OWU Chubb ogień I/2026 istnieje i brzmi tak, jak podano (IMGW; w razie braku potwierdzenia „stan faktyczny i rozmiar szkód w miejscu ich powstania lub w sąsiedztwie”; pojedyncze szkody tylko gdy rodzaj i rozmiar świadczą o wietrze ≥ 17,5 m/s). Tę samą regułę dowodu zastępczego potwierdzono w innych OWU (pzu.pl plik 1513494 – OWU PZU mienia od wszystkich ryzyk UZ/9/2016; plik 1534798 – PZU Dom UZ/255/2021), więc odpowiedź nie jest sporna. Błąd: pierwsze zdanie whyCorrect podaje jako cechę „typowych OWU” próg „co najmniej 17,5 m/s”, opierając się na jednym OWU (Chubb). Progi na rynku są różne: oba wskazane wyżej dokumenty PZU definiują huragan jako wiatr o prędkości nie mniejszej niż 13,8 m/s, a obecne OWU PZU ogień (UZ/333/2020) w ogóle nie mają definicji huraganu, tylko „wiatr” bez progu (§ 2 pkt 72) – co autor sam przyznaje w notes, ale nie w tekście dla uczącego się. Uczący się zapamięta 17,5 m/s jako standard rynkowy. Forma poza tym OK (summary 1 zdanie, whyCorrect 4 zdania, trzy pozostałe odpowiedzi omówione, brak odwołań do liter).",
+      "suggestedFix": "Pierwsze zdanie whyCorrect: „OWU definiują huragan jako wiatr o określonej minimalnej prędkości, którego działanie jest zdolne wyrządzić masowe szkody (np. 17,5 m/s w OWU Chubb; inni ubezpieczyciele przyjmują inne progi, np. 13,8 m/s), a jego wystąpienie powinien potwierdzić Instytut Meteorologii i Gospodarki Wodnej (IMGW).” Reszta bez zmian (zdanie o dowodzie zastępczym i o pojedynczych szkodach jest zgodne z § 6 ust. 6 pkt 5 OWU Chubb)."
+    },
+    {
+      "id": "q_000316",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Sprawdzono w PDF: OWU PZU mienia od wszystkich ryzyk (plik 1549134, strona produktu pzu.pl nadal wskazuje wersję „do ofert od 18.11.2023 r.”) § 2 pkt 72 (wartość księgowa brutto = ewidencyjna wartość początkowa z uwzględnieniem przeszacowań), pkt 73, § 7 ust. 3; OWU Chubb Budowa/Montaż I/2026 § 9 ust. 1 pkt 3 lit. b; art. 28 ust. 1 pkt 1 ustawy o rachunkowości – zgodne. Uwagi drobne: (1) zdanie „Wartość początkowa to cena nabycia albo koszt wytworzenia środka trwałego” nie ma podanej podstawy – wynika z art. 31 ust. 1 ustawy o rachunkowości (który dodaje też koszty ulepszenia); (2) streszczenie art. 28 ust. 1 pkt 1 pomija odpisy z tytułu trwałej utraty wartości. Bez wpływu na poprawność.",
+      "suggestedFix": "Opcjonalnie dopisać „(art. 31 ust. 1 ustawy o rachunkowości)” po zdaniu o wartości początkowej i dodać ten przepis do sources."
+    },
+    {
+      "id": "q_000342",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (3 mln zł + 2 mln zł, łącznie nie więcej niż 5 mln zł) poprawna i pewna. Sprawdzono w PDF: OWU PZU mienia od wszystkich ryzyk § 7 ust. 9 pkt 3 („limitami odpowiedzialności na jeden i wszystkie wypadki ubezpieczeniowe, które zaszły w okresie ubezpieczenia”) i ust. 11; OWU Chubb Budowa/Montaż I/2026 § 16 ust. 1–2 (suma gwarancyjna „na jedno i na wszystkie zdarzenia powstałe w okresie ubezpieczenia”) – istnieją. Błędy: (1) ostatnie zdanie whyCorrect: „Suma ubezpieczenia lub limit stanowi bowiem górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego)”. Art. 824 § 1 KC mówi wyłącznie o sumie ubezpieczenia („suma ubezpieczenia ustalona w umowie stanowi górną granicę odpowiedzialności ubezpieczyciela”); o limitach odpowiedzialności KC nie stanowi – wynikają z umowy/OWU. (2) § 7 ust. 11 OWU PZU oddano jako ogólną regułę dla „takich limitów”, pomijając jego zakres: przepis zaczyna się od „W przypadku ubezpieczenia na pierwsze ryzyko suma ubezpieczenia oraz (…) odrębne limity odpowiedzialności PZU, w tym także dla klauzul dodatkowych, ulegają obniżeniu…” i kończy „Zasada ta nie ma zastosowania do ubezpieczenia na sumy stałe”. Parafraza powinna to zachować. Forma poza tym OK (summary 1 zdanie, whyCorrect 4 zdania, trzy pozostałe odpowiedzi omówione poprawnie, brak odwołań do liter).",
+      "suggestedFix": "Zdanie 2 whyCorrect: „Zgodnie z § 7 ust. 11 OWU PZU w ubezpieczeniu na pierwsze ryzyko suma ubezpieczenia oraz odrębne limity odpowiedzialności, także dla klauzul dodatkowych, ulegają obniżeniu o kwoty wypłaconych odszkodowań (tzw. konsumpcja), a ubezpieczający może je za zgodą ubezpieczyciela uzupełnić, opłacając składkę uzupełniającą; zasada ta nie dotyczy sum stałych.” Ostatnie zdanie: „Limit odpowiedzialności działa tu tak jak suma ubezpieczenia, która zgodnie z art. 824 § 1 Kodeksu cywilnego stanowi górną granicę odpowiedzialności ubezpieczyciela.”"
+    }
+  ]
+}

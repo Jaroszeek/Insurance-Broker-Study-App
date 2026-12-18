@@ -1,0 +1,291 @@
+{
+  "batch": 30,
+  "questions": [
+    {
+      "id": "q_000297",
+      "finalOptionId": "o3",
+      "confidence": "low",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "PML (Probable Maximum Loss, prawdopodobna maksymalna szkoda) to szacunek szkody w niekorzystnych, ale nie skrajnych warunkach – w ujęciu przyjętym tu za Risk & Insurance zabezpieczenia bierne działają, a z czynnych zawodzi tylko część, np. jedna instalacja tryskaczowa.",
+        "whyCorrect": "Zabezpieczenia czynne (aktywne) to urządzenia, które muszą zadziałać w chwili pożaru, np. tryskacze (automatyczna instalacja gaśnicza), sygnalizacja pożarowa czy interwencja straży, a bierne (pasywne) to rozwiązania budowlane, które ograniczają pożar samą konstrukcją, np. ściany oddzielenia przeciwpożarowego i odstępy między budynkami. M. Korn w „Risk & Insurance” definiuje PML jako szkodę przy niesprawności zwykle tylko jednej instalacji tryskaczowej (np. przy zamkniętym zaworze), ale nie przy wyłączeniu wszystkich systemów ochrony, a austriacka VersicherungsWiki – jako szkodę przy niekorzystnych, ale nie najbardziej skrajnych okolicznościach. Scenariusz, w którym ochrona czynna nie działa wcale, a pożar zatrzymuje dopiero ściana oddzielenia lub odstęp między budynkami, Risk & Insurance przypisuje MFL (Maximum Foreseeable Loss, maksymalnej przewidywalnej szkodzie), do której przyrównuje maksymalną możliwą szkodę (MPL), a polisoteka.pl opisuje MPL/MFL jako całkowitą niesprawność zabezpieczeń, przy której zostają tylko bariery bierne. Opis „większość zabezpieczeń aktywnych zadziała prawidłowo (część może zawieść), a zabezpieczenia pasywne pozostaną skuteczne” najlepiej oddaje więc ten pośredni scenariusz – łagodniejszy od MPL, a surowszy od szacunku przy w pełni sprawnej ochronie. Inaczej ujmuje PML słownik Polskiej Izby Ubezpieczeń: jako najwyższą prawdopodobną szkodę przy normalnym funkcjonowaniu zainstalowanych zabezpieczeń (ścian ogniowych, tryskaczy, czasu reakcji straży pożarnej), bez zakładania jakiejkolwiek awarii – to odrębna, łagodniejsza definicja, ale i ona nie zakłada zawiedzenia zabezpieczeń biernych.",
+        "whyOthersWrong": {
+          "o1": "Brak działania jakiejkolwiek ochrony czynnej przy skutecznych barierach biernych to według Risk & Insurance i polisoteka.pl opis MFL/MPL, czyli scenariusza najgorszego, a nie prawdopodobnego. Ta odpowiedź jest jednak sporna: VersicherungsWiki i Risk & Insurance Education Alliance podają jako przykład PML awarię instalacji tryskaczowej, a dr P. Sikora w komentarzu do egzaminu z 9.09.2025 r. odtworzył z wcześniejszych egzaminów konwencję, w której w PML działają tylko zabezpieczenia bierne, a czynne nie.",
+          "o2": "Awaria także zabezpieczeń biernych, czyli ścian oddzielenia i odstępów między budynkami, to skrajny scenariusz, który dr P. Sikora w komentarzach do egzaminów przypisuje maksymalnej możliwej szkodzie (MPL, Maximum Possible Loss). Żadne z cytowanych źródeł nie wiąże go z prawdopodobną maksymalną szkodą (Probable Maximum Loss), która pomija okoliczności najbardziej skrajne.",
+          "o4": "To scenariusz wyidealizowany: nawet słownik PIU mówi o normalnym, a nie natychmiastowym i w pełni skutecznym działaniu zabezpieczeń i reakcji straży, a pozostałe cytowane definicje PML uwzględniają dodatkowo niekorzystne okoliczności, np. awarię tryskaczy. Scenariusz z działaniem wszystkich zabezpieczeń Risk & Insurance nazywa NLE (Normal Loss Expectancy, szkoda w normalnych warunkach), a VersicherungsWiki i komentarze dr. P. Sikory do egzaminu – EML (Estimated Maximum Loss, szacowana maksymalna szkoda)."
+        },
+        "sources": [
+          {
+            "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+            "slug": null,
+            "provision": "definicje NLE, PML, MFL, EML i MPL",
+            "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "VersicherungsWIKI – Plattform für Versicherungswissen (Austria)",
+            "slug": null,
+            "provision": "hasło „PML – Probable Maximum Loss”",
+            "url": "https://www.versicherungswiki.at/pml/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "VersicherungsWIKI – Plattform für Versicherungswissen (Austria)",
+            "slug": null,
+            "provision": "hasło „EML – Estimated Maximum Loss”",
+            "url": "https://www.versicherungswiki.at/eml/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Risk & Insurance Education Alliance – Insurance Glossary",
+            "slug": null,
+            "provision": "hasło „Probable Maximum Loss (PML)”",
+            "url": "https://www.riskeducation.org/insurance-glossary/probable-maximum-loss-pml/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Polska Izba Ubezpieczeń – Słownik pojęć",
+            "slug": null,
+            "provision": "hasło „PML (Probable Maximum Loss)”",
+            "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Polisoteka – Słownik ubezpieczeniowy",
+            "slug": null,
+            "provision": "hasło „Possible Maximum Loss” – tabela „PML vs EML vs NLE” (wiersz MPL/MFL)",
+            "url": "https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+            "slug": null,
+            "provision": "część „PML – po raz drugi” (konwencja EML/PML/MPL odtworzona z wcześniejszych egzaminów)",
+            "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+            "slug": null,
+            "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (MPL, EML, PML; zabezpieczenia aktywne i pasywne)",
+            "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zgodnie z check1: (a) w whyCorrect usunięto twierdzenie, że źródła anglojęzyczne „doprecyzowują” definicję PIU – PIU przedstawiono jako odrębną, łagodniejszą definicję (normalne funkcjonowanie zabezpieczeń, bez awarii), a definicję Risk & Insurance (niesprawność zwykle jednej instalacji tryskaczowej) jako podstawę wyboru; dodano objaśnienie zabezpieczeń czynnych i biernych oraz MFL. (b) Wpis dla treści „wszystkie zabezpieczenia zadziałają, a interwencja straży będzie natychmiastowa i w pełni skuteczna” przepisano bez sprzeczności z PIU (scenariusz wyidealizowany; NLE wg Risk & Insurance, EML wg VersicherungsWiki i komentarzy dr. Sikory – spójnie z q_000388). (c) Do wpisu dla treści „żadne zabezpieczenia aktywne nie zadziałają…” dodano konwencję z komentarza dr. P. Sikory z 23.09.2025 (PML = działają tylko bierne) jako główne ryzyko sporu. Dodano źródła: polisoteka.pl, VersicherungsWiki EML, oba wpisy dr. Sikory (pobrane i przeczytane 16.12.2026). Odpowiedź bez zmian.",
+      "notes": "NEEDS_REVIEW: brak klucza KNF, definicje PML są sprzeczne. Za treścią pośrednią (część ochrony czynnej zawodzi, bierna działa): Risk & Insurance (Korn 2018). PIU: normalne funkcjonowanie zabezpieczeń, bez awarii (bliżej treści „wszystkie zabezpieczenia zadziałają”, ale ta dodaje natychmiastową i w pełni skuteczną interwencję). VersicherungsWiki i Risk & Insurance Education Alliance: przykład PML – awaria tryskaczy; dr P. Sikora (23.09.2025): konwencja z wcześniejszych egzaminów PML = działają tylko bierne – obie przemawiają za treścią „żadne zabezpieczenia aktywne nie zadziałają…”. Wybór treści pośredniej jest spójny z q_000583 (MPL = nieskuteczność wszystkich aktywnych zabezpieczeń), q_000243 (MPL ≥ PML ≥ EML) i roboczym rozstrzygnięciem q_000826 (PML = częściowo aktywne i wszystkie pasywne). Konflikt w puli: q_000851 (rozstrzygnięte na 150 mln zł) opiera się na konwencji „w PML tryskacze zawodzą, bierne działają” – tej z odrzuconej treści o działaniu wyłącznie zabezpieczeń pasywnych; q_000686 przyjmuje trzecie ujęcie (PML przy prawidłowym działaniu zabezpieczeń). Pytanie z egzaminu 14.07.2026."
+    },
+    {
+      "id": "q_000368",
+      "finalOptionId": "o3",
+      "confidence": "low",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W ujęciu przyjętym tu za Risk & Insurance i polisoteka.pl MPL (Maximum Possible Loss, maksymalna możliwa szkoda) pomija działanie tryskaczy, ale uwzględnia oddzielenie budynków odległością, więc przy odstępie 80 m każdy budynek jest odrębnym ryzykiem, a MPL to wartość droższego z nich – 100 mln zł.",
+        "whyCorrect": "Maximum Possible Loss to scenariusz najgorszego przypadku: Risk & Insurance przyrównuje ją do MFL (Maximum Foreseeable Loss, maksymalnej przewidywalnej szkody), w której tryskacze nie działają, straż nie dojeżdża, a pożar zatrzymuje dopiero znacząca ściana oddzielenia przeciwpożarowego lub odstęp między budynkami, a polisoteka.pl opisuje MPL/MFL jako całkowitą niesprawność zabezpieczeń, przy której zostają tylko bariery bierne (budowlane). Dlatego pełne wyposażenie hali w tryskacze nie obniża MPL i trzeba przyjąć, że hala może spłonąć w całości (100 mln zł). O tym, czy jeden pożar może objąć oba budynki, decyduje ich oddzielenie: według wytycznych niemieckich ubezpieczycieli VdS 2234 (pkt 3.3) budynki o wysokości od 5 do 20 m są oddzielone przestrzennie i tworzą odrębne kompleksy (grupy budynków oddzielone od innych), gdy odstęp między nimi jest co najmniej równy wysokości wyższego budynku. Także przepisy budowlane uznają pas wolnego terenu za granicę strefy pożarowej (części zabudowy wydzielonej tak, by pożar nie przeszedł dalej), jeśli nie jest węższy niż wymagana odległość między budynkami z § 283 ust. 1–7 (§ 238 ust. 1 warunków technicznych); podstawowe odległości z tabeli w § 283 ust. 1 wynoszą najwyżej 20 m, a po zwiększeniach z ust. 2 i 4 – najwyżej 80 m, więc odstęp 80 m spełnia ten warunek. Odległość 80 m jest czterokrotnie większa od wysokości wyższego budynku (20 m), więc jeden pożar obejmie najwyżej jeden budynek, a MPL równa się wartości droższego z nich: 100 mln zł.",
+        "whyOthersWrong": {
+          "o1": "75 mln zł nie odpowiada wartości żadnego budynku ani ich sumie (to połowa łącznej wartości), a MPL zakłada całkowite zniszczenie największego oddzielonego obiektu, a nie szkodę częściową.",
+          "o2": "Suma obu budynków byłaby właściwa, gdyby ogień mógł przejść z jednego budynku na drugi, a przy odstępie 80 m budynki są skutecznie oddzielone. Uwaga: dr P. Sikora w komentarzach do egzaminów przyjmuje, że w MPL zawodzą także zabezpieczenia bierne, w tym odległość między budynkami – przy takiej definicji wynik wynosiłby 150 mln zł, dlatego pytanie jest sporne.",
+          "o4": "50 mln zł to wartość samego biurowca – wynik, który wyszedłby przy założeniu, że tryskacze uratują halę, czyli przy szacowaniu szkody z działającymi zabezpieczeniami. W MPL tryskaczy nie bierze się pod uwagę, więc decyduje droższa hala."
+        },
+        "sources": [
+          {
+            "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+            "slug": null,
+            "provision": "definicje MFL i MPL (Maximum Possible Loss „more akin to the MFL”)",
+            "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Polisoteka – Słownik ubezpieczeniowy",
+            "slug": null,
+            "provision": "hasło „Possible Maximum Loss” – tabela „PML vs EML vs NLE” (wiersz MPL/MFL)",
+            "url": "https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "VdS Schadenverhütung, VdS 2234 „Brand- und Komplextrennwände. Merkblatt für die Anordnung und Ausführung”, wyd. 2012-07 (06), z uzupełnieniem VdS 2234-S1:2018-01",
+            "slug": null,
+            "provision": "pkt 3.3 „Komplex” (oddzielenie przestrzenne budynków o wysokości 5–20 m przy odstępie równym wysokości wyższego budynku)",
+            "url": "https://vds.de/fileadmin/Website_Content_Images/VdS_Publikationen/vds_2234_web.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 238 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 283 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 283 ust. 2",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 283 ust. 4",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+            "slug": null,
+            "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (MPL – całkowita zawodność zabezpieczeń aktywnych i pasywnych, w tym odległości między budynkami)",
+            "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+            "slug": null,
+            "provision": "część „PML – po raz drugi” (Possible Maximum Loss – nie działa ani bierne, ani czynne zabezpieczenie)",
+            "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zgodnie z check1: summary i whyCorrect przedstawiają definicję MPL jako przyjętą za Risk & Insurance i polisoteka.pl, a nie jako bezsporną; poprawiono przypisanie – Risk & Insurance opisuje ten scenariusz jako MFL, do którego przyrównuje Maximum Possible Loss. Do wpisu dla 150 mln zł dodano zastrzeżenie, że według komentarzy dr. P. Sikory (16.03.2026 i 23.09.2025) w MPL zawodzą też zabezpieczenia bierne, w tym odległość, co dawałoby 150 mln zł. Regułę „odstęp ≥ wysokość wyższego budynku” oparto na VdS 2234 pkt 3.3 (zamiast nieuźródłowionej praktyki); argument z § 238 ust. 1 i § 283 doprecyzowano (podstawowe odległości do 20 m, po zwiększeniach z ust. 2 i 4 najwyżej 80 m) i dodano § 283 ust. 2 i 4 do źródeł. Usunięto etykietę EML z wpisu dla 50 mln zł (spór definicyjny EML – zob. q_000388). Confidence obniżono do low (sprzeczne definicje). Odpowiedź bez zmian.",
+      "notes": "NEEDS_REVIEW: brak klucza KNF; wynik zależy od definicji MPL. Risk & Insurance (MFL/MPL: tryskacze nie działają, ogień zatrzymuje ściana ogniowa lub odstęp) i polisoteka.pl (MPL/MFL: tylko bierne bariery) → 100 mln zł; dr P. Sikora (23.09.2025: Possible Maximum Loss – nie działa nic; 16.03.2026: MPL – całkowita zawodność, także odległości między budynkami) → 150 mln zł. Przyjęto konwencję spójną z q_000583 (MPL = nieskuteczność wszystkich aktywnych zabezpieczeń), q_000201 i q_000554 (uproszczony MPL z uwzględnieniem odstępu względem wysokości). Podanie w treści wysokości i odległości sugeruje, że autor pytania oczekiwał uwzględnienia oddzielenia. Para z q_000388 (te same budynki, EML). Przepisy techniczno-budowlane przywołano pomocniczo; obowiązują od 1.12.2026 (w dniu egzaminu 5.05.2026 odpowiedniki w Dz.U. 2022 poz. 1225) – bez wpływu na odpowiedź."
+    },
+    {
+      "id": "q_000388",
+      "finalOptionId": "o4",
+      "confidence": "low",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W ujęciu VersicherungsWiki i komentarzy do egzaminu brokerskiego EML (Estimated Maximum Loss, szacowana maksymalna szkoda) zakłada normalne okoliczności i działające zabezpieczenia, więc hala w pełni chroniona tryskaczami nie spłonie w całości, a największą szkodą jest zniszczenie biurowca – 50 mln zł.",
+        "whyCorrect": "Według austriackiej VersicherungsWiki Estimated Maximum Loss to największa szkoda, jakiej trzeba się spodziewać przy normalnych okolicznościach i działających środkach ograniczania szkód – np. gdy tryskacze (automatyczna instalacja gaśnicza) w czasie pożaru wykonują swoje zadanie; podobnie, jako scenariusz z działaniem wszystkich zabezpieczeń, czynnych (urządzeń, które muszą zadziałać, jak tryskacze) i biernych (rozwiązań budowlanych, jak ściany oddzielenia i odstępy), ujmuje EML dr P. Sikora w komentarzach do egzaminu brokerskiego. W tym ujęciu hala w całości wyposażona w tryskacze nie ulegnie całkowitemu zniszczeniu, bo instalacja ograniczy pożar. Biurowiec nie ma tryskaczy, więc pożar może go zniszczyć w całości – 50 mln zł. Budynki dzieli 50 m, czyli więcej niż wysokość wyższego z nich (20 m), a według wytycznych niemieckich ubezpieczycieli VdS 2234 (pkt 3.3) budynki o wysokości od 5 do 20 m są oddzielone przestrzennie, gdy odstęp między nimi jest co najmniej równy wysokości wyższego budynku, więc ogień nie przejdzie z jednego na drugi. Największa szacowana szkoda z jednego pożaru wynosi zatem 50 mln zł.",
+        "whyOthersWrong": {
+          "o1": "150 mln zł zakładałoby, że pożar obejmie oba budynki i że tryskacze w hali nie zadziałają; przy odstępie 50 m i działających zabezpieczeniach żaden z tych warunków nie jest spełniony.",
+          "o2": "100 mln zł to całkowite zniszczenie hali, czyli wynik przy pominięciu tryskaczy – tak liczy się maksymalną możliwą szkodę (MPL), a w przyjętym tu ujęciu EML zakłada działanie zabezpieczeń. Uwaga: część źródeł definiuje EML inaczej – Risk & Insurance jako scenariusz zbliżony do MFL (Maximum Foreseeable Loss, w którym tryskacze nie działają), a polisoteka.pl jako częściową lub całkowitą awarię zabezpieczeń; przy takiej definicji wynik wynosiłby 100 mln zł, dlatego pytanie jest sporne.",
+          "o3": "75 mln zł nie wynika z danych zadania (to połowa łącznej wartości obu budynków); nic w treści nie uzasadnia szkody obejmującej część hali i część biurowca."
+        },
+        "sources": [
+          {
+            "act": "VersicherungsWIKI – Plattform für Versicherungswissen (Austria)",
+            "slug": null,
+            "provision": "hasło „EML – Estimated Maximum Loss”",
+            "url": "https://www.versicherungswiki.at/eml/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+            "slug": null,
+            "provision": "część „PML – po raz drugi” (EML – działają wszystkie zabezpieczenia)",
+            "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+            "slug": null,
+            "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (EML – prawidłowe działanie zabezpieczeń aktywnych i pasywnych)",
+            "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+            "slug": null,
+            "provision": "definicje EML, MFL i MPL (porównanie konwencji)",
+            "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Polisoteka – Słownik ubezpieczeniowy",
+            "slug": null,
+            "provision": "hasło „Possible Maximum Loss” – tabela „PML vs EML vs NLE” (wiersze EML i MPL/MFL)",
+            "url": "https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "VdS Schadenverhütung, VdS 2234 „Brand- und Komplextrennwände. Merkblatt für die Anordnung und Ausführung”, wyd. 2012-07 (06), z uzupełnieniem VdS 2234-S1:2018-01",
+            "slug": null,
+            "provision": "pkt 3.3 „Komplex” (oddzielenie przestrzenne budynków o wysokości 5–20 m przy odstępie równym wysokości wyższego budynku)",
+            "url": "https://vds.de/fileadmin/Website_Content_Images/VdS_Publikationen/vds_2234_web.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zgodnie z check1: summary i whyCorrect przypisują definicję EML konkretnym źródłom (VersicherungsWiki, komentarze dr. P. Sikory z 23.09.2025 i 16.03.2026: w EML działają wszystkie zabezpieczenia) zamiast podawać ją jako fakt; do wpisu dla 100 mln zł dodano zastrzeżenie o odmiennych definicjach EML (Risk & Insurance – zbliżony do MFL, polisoteka.pl – częściowa lub całkowita awaria zabezpieczeń), przy których wynik wynosiłby 100 mln zł. Usunięto nieprecyzyjny argument z § 283 ust. 1 (odległości z tabeli mogą być zwiększane z ust. 2–4 do 80 m, więc 50 m nie przekracza ich automatycznie) i zastąpiono go regułą VdS 2234 pkt 3.3 (odstęp ≥ wysokość wyższego budynku). Dodano źródła: oba wpisy dr. Sikory, polisoteka.pl, VdS 2234. Odpowiedź bez zmian.",
+      "notes": "NEEDS_REVIEW: brak klucza KNF; definicje EML są sprzeczne. VersicherungsWiki (EML przy normalnych okolicznościach i działających zabezpieczeniach, np. tryskaczach) i dr P. Sikora (23.09.2025 i 16.03.2026: w EML działają wszystkie zabezpieczenia) → 50 mln zł. Risk & Insurance (EML „similar to the MFL”, tryskacze nie działają) i polisoteka.pl (EML – częściowa lub całkowita awaria) → 100 mln zł. Wybrano 50 mln zł, bo pytanie tworzy parę z q_000368 (te same budynki, MPL), a informacja o tryskaczach ma sens tylko wtedy, gdy EML je uwzględnia, w odróżnieniu od MPL; spójne z q_000242 i roboczym rozstrzygnięciem q_000767 (EML – działają zabezpieczenia aktywne i pasywne)."
+    },
+    {
+      "id": "q_000546",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Zabezpieczenia pasywne (bierne) to rozwiązania budowlane, które ograniczają pożar samą swoją konstrukcją i odpornością ogniową, jak ściana oddzielenia przeciwpożarowego, a nie urządzenia, które muszą się uruchomić.",
+        "whyCorrect": "Zabezpieczenia pasywne nie wymagają uruchomienia, zasilania ani obsługi – działają dzięki temu, jak zbudowano obiekt. Ściana oddzielenia przeciwpożarowego jest elementem budynku, który zgodnie z § 243 ust. 1 rozporządzenia w sprawie warunków technicznych ogranicza rozprzestrzenianie się pożaru do sąsiedniej strefy pożarowej (wydzielonej części budynku) przez czas wynikający z wymaganej klasy odporności ogniowej. Klasa odporności ogniowej, np. REI 120, oznacza czas w minutach, przez jaki element zachowuje nośność (R), szczelność (E) i izolacyjność ogniową (I) – tak objaśnia te symbole tabela w § 227 ust. 1, a od ścian oddzielenia przeciwpożarowego wymaga się, zależnie od rodzaju budynku, od REI 60 do REI 240 (§ 243 ust. 3). Takie ściany wyznaczają strefy pożarowe (§ 238 ust. 1), a konstrukcyjnie samodzielne części budynku oddzielone taką ścianą od fundamentu do przekrycia dachu mogą być traktowane jako odrębne budynki (§ 221 ust. 1). Ponieważ ściana chroni bez udziału automatyki i ludzi, jest typowym przykładem ochrony biernej, którą ubezpieczyciele zwykle uwzględniają także w najgorszych scenariuszach szkody, w których pożar zatrzymuje dopiero ściana oddzielenia lub odstęp między budynkami.",
+        "whyOthersWrong": {
+          "o1": "Automatyczna instalacja tryskaczowa to stałe urządzenie gaśnicze, które musi samoczynnie zadziałać i podać wodę, więc jest zabezpieczeniem aktywnym; przepisy zaliczają stałe urządzenia gaśnicze do urządzeń przeciwpożarowych (§ 2 ust. 1 pkt 9 rozporządzenia MSWiA z 7 czerwca 2010 r.).",
+          "o2": "System sygnalizacji pożarowej z czujkami musi wykryć pożar i uruchomić alarm, czyli działa aktywnie; rozporządzenie MSWiA zalicza urządzenia systemu sygnalizacji pożarowej do urządzeń przeciwpożarowych (§ 2 ust. 1 pkt 9).",
+          "o3": "Hydranty wewnętrzne trzeba uruchomić i użyć do gaszenia, więc są zabezpieczeniem aktywnym; również należą do urządzeń przeciwpożarowych wymienionych w § 2 ust. 1 pkt 9 rozporządzenia MSWiA."
+        },
+        "sources": [
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 243 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 243 ust. 3",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 227 ust. 1 (oznaczenia R, E, I w tabeli)",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 238 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 221 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 czerwca 2010 r. w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów (t.j. Dz.U. 2023 poz. 822 ze zm.)",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 9",
+            "url": "https://eli.gov.pl/eli/DU/2010/719",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+            "slug": null,
+            "provision": "definicja MFL (ogień zatrzymuje tylko ściana ogniowa lub odstęp)",
+            "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zgodnie z check1: zastąpiono nieprecyzyjną definicję odporności ogniowej (pomijała nośność R) objaśnieniem klasy odporności ogniowej REI – nośność (R), szczelność (E), izolacyjność ogniowa (I) w minutach – na podstawie oznaczeń w tabeli § 227 ust. 1, oraz dodano wymagania REI 60–REI 240 dla ścian oddzielenia z tabeli § 243 ust. 3 (oba przepisy dodane do źródeł). Kategoryczne „nawet w najgorszych scenariuszach” zmieniono na „zwykle także w najgorszych scenariuszach”. Doprecyzowano wpis o systemie alarmu pożarowego (rozporządzenie MSWiA wymienia urządzenia systemu sygnalizacji pożarowej) i dodano objaśnienie strefy pożarowej. Odpowiedź bez zmian.",
+      "notes": "Podział na zabezpieczenia czynne i bierne pochodzi z praktyki inżynierii pożarowej i oceny ryzyka; przepisy nie używają tych nazw, ale rozróżniają urządzenia przeciwpożarowe (§ 2 ust. 1 pkt 9 rozporządzenia MSWiA – „uruchamiane ręcznie lub samoczynnie”; nie zmieniony nowelizacjami Dz.U. 2024 poz. 1716 i 2026 poz. 1276) oraz budowlane elementy oddzielenia przeciwpożarowego (warunki techniczne, Dz.U. 2026 poz. 1579, obowiązujące od 1.12.2026). W dniu egzaminu (18.11.2025) obowiązywały stare warunki techniczne (t.j. Dz.U. 2022 poz. 1225) – bez wpływu na odpowiedź. Część źródeł (np. komentarze dr. P. Sikory) zakłada w MPL także zawiedzenie zabezpieczeń biernych – stąd „zwykle”."
+    }
+  ]
+}

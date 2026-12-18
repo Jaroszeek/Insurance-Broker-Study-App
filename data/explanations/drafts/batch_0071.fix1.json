@@ -1,0 +1,140 @@
+{
+  "batch": 71,
+  "questions": [
+    {
+      "id": "q_000592",
+      "finalOptionId": "o4",
+      "confidence": "medium",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W ubezpieczeniu maszyn od awarii sumę ubezpieczenia ustala się zwykle według wartości odtworzeniowej (nowej), czyli kosztu kupna nowej maszyny tego samego rodzaju i o zbliżonych parametrach, tak by po zniszczeniu wystarczyła na jej odtworzenie.",
+        "whyCorrect": "Suma ubezpieczenia jest co do zasady górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego), więc aby po zniszczeniu maszyny dało się kupić nową, musi odpowiadać kosztowi nowej maszyny. OWU Ubezpieczenia Maszyn i Urządzeń od Awarii Chubb (I/2026) stanowią w § 8 ust. 2, że suma ubezpieczenia „jest określona wg wartości odtworzeniowej (nowej)”, a § 2 pkt 7 ppkt 1 definiuje tę wartość jako koszt zakupu lub wytworzenia nowego przedmiotu tego samego rodzaju, typu i o tych samych lub możliwie najbardziej zbliżonych parametrach, powiększony o koszty transportu i montażu. Te same OWU każą podwyższyć sumę przy istotnym wzroście cen, np. wskutek inflacji (§ 8 ust. 3), a gdy suma jest niższa od wartości odtworzeniowej o więcej niż 10% (niedoubezpieczenie), odszkodowanie zmniejsza się proporcjonalnie (§ 16 ust. 2). OWU Maszyn i Urządzeń Warty C8042 także wymieniają wartość odtworzeniową jako podstawę sumy (§ 7 ust. 3 pkt 1), ale na równi z wartością księgową brutto (§ 7 ust. 3 pkt 2), więc nie jest to jedyna dopuszczalna podstawa. Za wartością odtworzeniową przemawiają słowo „zwyczajowo” w pytaniu i cel podany w samej odpowiedzi – możliwość kupna nowej maszyny o podobnych parametrach; KNF nie opublikowała klucza do tego pytania.",
+        "whyOthersWrong": {
+          "o1": "Wartość księgowa brutto to księgowa wartość początkowa maszyny (z ewentualnymi przeszacowaniami), czyli z definicji bez potrącania amortyzacji (tak definiują ją np. OWU Warty C8042, § 2 ust. 2 pkt 32); wartość pomniejszona o amortyzację to wartość netto. Opcja łączy więc dwa wykluczające się pojęcia, a kwota pomniejszona o amortyzację tym bardziej nie wystarczyłaby na kupno nowej maszyny.",
+          "o2": "Żadne ze sprawdzonych OWU (Chubb I/2026, Warta C8042) nie przewiduje wartości rynkowej jako podstawy sumy ubezpieczenia maszyn. Zużycie maszyny OWU uwzględniają dopiero przy ustalaniu wysokości szkody: Chubb – wartość rzeczywistą (odtworzeniową pomniejszoną o faktyczne zużycie) przy każdej szkodzie całkowitej (§ 15 ust. 2) oraz stopień zużycia przy zaniechaniu odtworzenia lub naprawy (§ 15 ust. 3), a Warta – wartość rzeczywistą przy szkodzie całkowitej maszyny starszej niż 5 lat (§ 8 ust. 3 pkt 1 lit. b tych OWU). Suma ustalona według wartości pomniejszonej o zużycie byłaby niższa od wartości odtworzeniowej, więc np. według OWU Chubb odszkodowanie zostałoby proporcjonalnie zmniejszone (§ 16 ust. 2).",
+          "o3": "Część OWU dopuszcza tę podstawę – Warta C8042 na równi z wartością odtworzeniową (§ 7 ust. 3 pkt 2) – ale inne, np. Chubb (§ 8 ust. 2), przewidują wyłącznie wartość odtworzeniową. Wartość księgowa brutto to historyczny koszt nabycia, a suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela (Warta C8042, § 7 ust. 5), więc po wzroście cen odszkodowanie może nie wystarczyć na nową maszynę o podobnych parametrach. Dlatego lepszą odpowiedzią jest wartość odtworzeniowa, której cel – zakup nowej maszyny – wprost podaje treść poprawnej odpowiedzi."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 2 pkt 7, § 8 ust. 2 i 3, § 15 ust. 2 i 3, § 16 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR „WARTA” S.A., symbol C8042 (obowiązują od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 32–34, § 7 ust. 3 i 5, § 8 ust. 3 pkt 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "needs_review. Pytanie z praktyki (OWU), brak klucza KNF. Sprawdzone aktualne OWU: Chubb I/2026 (§ 8 ust. 2 – wyłącznie wartość odtworzeniowa) i Warta C8042 od 17.05.2026 (§ 7 ust. 3 – wartość odtworzeniowa albo wartość księgowa brutto na równi; dla KB zasada proporcji nie działa, gdy suma odpowiada ewidencji środków trwałych – § 7 ust. 10 pkt 1). Pomocniczo, bez potwierdzenia, że to wersje obecnie stosowane (wyszukiwarka niedostępna – wyczerpany limit sesji): Warunki ubezpieczenia maszyn od awarii UNIQA, indeks UK054/20/12/22, zatwierdzone uchwałą Zarządu z 22.12.2020 (https://www.uniqa.pl/dokumenty/WU_maszyn_od_awarii.pdf) – § 3 ust. 2: „jeżeli nie umówiono się inaczej” suma wg wartości nowej odtworzeniowej, § 4: proporcja liczona od tej wartości; OWU Maszyn Allianz (tekst ze zmianami stosowanymi od 01.01.2019, https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/duzy-biznes/maszynowe/PRMA-O03__01-19.pdf) – § 9 ust. 1: suma powinna odpowiadać wartości odtworzeniowej (nowej), § 10 ust. 1: niedoubezpieczenie liczone od niej, § 9 ust. 3: wartość rzeczywista jako wartość ubezpieczeniowa dla maszyn starszych niż 3 lata. Żadne z czterech OWU nie przewiduje wartości rynkowej. Wartość odtworzeniowa jest najlepiej uzasadniona, ale źródła nie wykluczają wartości księgowej brutto (opcja z wartością księgową brutto bez amortyzacji) – dlatego confidence medium i status needs_review."
+      ,
+      "changes": "Odpowiedź bez zmian (o4). Zgodnie z uwagami recenzenta: (1) whyCorrect mówi teraz wprost, że Warta C8042 § 7 ust. 3 stawia wartość odtworzeniową (pkt 1) i księgową brutto (pkt 2) na równi, a za odpowiedzią przemawiają słowo „zwyczajowo” i cel wskazany w treści odpowiedzi; dodano brak klucza KNF; dodano Chubb § 8 ust. 3 (aktualizacja sumy przy inflacji) i próg 10% z § 16 ust. 2; (2) w opcji o wartości księgowej brutto bez amortyzacji usunięto niepoparte źródłem „a nie zwyczajowa reguła” – zastąpiono neutralnym opisem (Warta dopuszcza na równi, Chubb tylko wartość odtworzeniową; suma jako górna granica – Warta § 7 ust. 5); nie twierdzę, że przy KB działa proporcja (Warta § 7 ust. 10 pkt 1 ją wyłącza); (3) w opcji o wartości rynkowej usunięto utożsamienie wartości rynkowej z wartością rzeczywistą i błędne „najwyżej … starszej maszyny”: Chubb § 15 ust. 2 stosuje wartość rzeczywistą przy każdej szkodzie całkowitej, § 15 ust. 3 uwzględnia zużycie przy zaniechaniu odtworzenia, Warta § 8 ust. 3 pkt 1 lit. b – tylko dla maszyn starszych niż 5 lat; (4) do źródeł dodano Chubb § 8 ust. 3, § 15 ust. 2–3 oraz Warta § 7 ust. 5 i § 8 ust. 3 pkt 1. Wszystkie przepisy OWU przeczytane w PDF-ach pobranych 2026-12-16; art. 824 § 1 k.c. sprawdzony w bibliotece. Oznaczono needs_review (notes)."
+    },
+    {
+      "id": "q_000597",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Spośród wymienionych aktów tylko rozporządzenie w sprawie obowiązkowego OC brokerów określa minimalną sumę gwarancyjną w euro (1 564 610 euro na jedno zdarzenie i 2 315 610 euro na wszystkie zdarzenia).",
+        "whyCorrect": "Zgodnie z § 4 ust. 1 rozporządzenia Ministra Finansów z 18 maja 2018 r. w sprawie obowiązkowego ubezpieczenia OC z tytułu wykonywania działalności brokerskiej minimalna suma gwarancyjna (najniższa dopuszczalna górna granica odpowiedzialności ubezpieczyciela), w okresie nie dłuższym niż 12 miesięcy, wynosi równowartość w złotych 1 564 610 euro na jedno zdarzenie i 2 315 610 euro na wszystkie zdarzenia. Według § 4 ust. 2 kwoty te przelicza się po średnim kursie euro ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy. Kwoty w euro wynikają z dyrektywy IDD (art. 10 ust. 4), którą rozporządzenie wdraża. Obecne wysokości obowiązują od 9 października 2024 r., po dostosowaniu kwot bazowych przez rozporządzenie delegowane Komisji (UE) 2024/896, ale walutą była i jest euro.",
+        "whyOthersWrong": {
+          "o1": "Rozporządzenie z 14 września 2011 r. dotyczące OC osoby eksploatującej urządzenie jądrowe określa minimalną sumę gwarancyjną w SDR (specjalnych prawach ciągnienia – jednostce rozrachunkowej Międzynarodowego Funduszu Walutowego): 400 000 SDR na jedno zdarzenie, ale tylko dla reaktora badawczego, urządzenia jądrowego przechowującego lub składującego materiał jądrowy z takiego reaktora oraz transportu tego materiału (§ 2). Dla pozostałych urządzeń jądrowych minimalną sumę – 300 000 000 SDR – określa wprost ustawa – Prawo atomowe (art. 103 ust. 6). W obu przypadkach nie jest to euro.",
+          "o2": "Takiego rozporządzenia nie ma – zdradza to już data „31 czerwca”, której nie ma w kalendarzu (czerwiec ma 30 dni). Nie istnieje też obowiązkowe ubezpieczenie OC podmiotów eksploatujących stacje transformatorowe.",
+          "o3": "Rozporządzenie z 27 grudnia 2012 r. dotyczące OC przewoźników lotniczych, obsługi naziemnej i instytucji zapewniających służby żeglugi powietrznej wyraża wszystkie minimalne sumy gwarancyjne w SDR (§ 4–7), przeliczane według średniego kursu SDR ogłaszanego przez NBP (§ 8)."
+        },
+        "sources": [
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 18 maja 2018 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej z tytułu wykonywania działalności brokerskiej (t.j. Dz.U. 2025 poz. 1466)",
+            "slug": "rozp_2018_1085",
+            "provision": "§ 4 ust. 1 i 2",
+            "url": "https://eli.gov.pl/eli/DU/2018/1085",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (IDD), wersja skonsolidowana 02016L0097-20241009",
+            "slug": "dyrektywa_idd",
+            "provision": "art. 10 ust. 4",
+            "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 14 września 2011 r. w sprawie minimalnej sumy gwarancyjnej obowiązkowego ubezpieczenia odpowiedzialności cywilnej osoby eksploatującej urządzenie jądrowe (Dz.U. 2011 nr 206 poz. 1217)",
+            "slug": "rozp_2011_1217",
+            "provision": "§ 1, § 2",
+            "url": "https://eli.gov.pl/eli/DU/2011/1217",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 29 listopada 2000 r. – Prawo atomowe (t.j. Dz.U. 2026 poz. 1)",
+            "slug": null,
+            "provision": "art. 103 ust. 6 i 7",
+            "url": "https://eli.gov.pl/eli/DU/2001/18",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej (Dz.U. 2013 poz. 67)",
+            "slug": "rozp_2013_67",
+            "provision": "§ 4–8",
+            "url": "https://eli.gov.pl/eli/DU/2013/67",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Opcja o stacjach transformatorowych jest fikcyjna (nieistniejąca data 31 czerwca). Prawa atomowego nie ma w bibliotece – tekst jednolity Dz.U. 2026 poz. 1 pobrany z api.sejm.gov.pl (ELI DU/2026/1); jedyna późniejsza zmiana według ELI (Dz.U. 2026 poz. 1097, w życiu od 2026-09-02) nie dotyczy art. 103.",
+      "changes": "Odpowiedź bez zmian (o4; § 4 ust. 1–2 sprawdzone w t.j. Dz.U. 2025 poz. 1466, brak późniejszych zmian). Zgodnie z uwagą recenzenta: w opcji o rozporządzeniu jądrowym dodano zakres § 2 (tylko reaktor badawczy, urządzenie przechowujące/składujące materiał z takiego reaktora i transport tego materiału) oraz kwotę 300 000 000 SDR dla pozostałych urządzeń jądrowych z art. 103 ust. 6 Prawa atomowego (t.j. Dz.U. 2026 poz. 1; sprawdzono, że ustawa Dz.U. 2026 poz. 1097 nie zmienia art. 103). Do źródeł dodano Prawo atomowe art. 103 ust. 6–7 oraz dyrektywę IDD art. 10 ust. 4 (slug dyrektywa_idd; kwoty 1 564 610 / 2 315 610 EUR potwierdzone w wersji skonsolidowanej). Rozporządzenia delegowanego 2024/896 nie dodano do źródeł (znane tylko z odesłania w obwieszczeniu). Doprecyzowano też definicję minimalnej sumy gwarancyjnej i „średniego” kursu SDR (§ 8 rozp. lotniczego)."
+    },
+    {
+      "id": "q_000605",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Okres odszkodowawczy w ubezpieczeniu utraty zysku to liczony od dnia szkody w mieniu czas, za który ubezpieczyciel pokrywa skutki przerwy lub zakłóceń w działalności, ograniczony maksymalnym okresem wskazanym w umowie.",
+        "whyCorrect": "W ubezpieczeniu utraty zysku (business interruption, BI) ubezpieczyciel pokrywa utratę zysku brutto – czyli zysku razem z kosztami stałymi, które firma ponosi mimo przestoju – oraz zwiększone koszty działalności, gdy szkoda w mieniu spowoduje przerwę lub zakłócenia działalności (OWU Warty C8042, § 9 ust. 2 pkt 11, 13 i 14, § 10). Czas, za który płaci się takie odszkodowanie, wyznaczają OWU i umowa. OWU Warty C8042 definiują maksymalny okres odszkodowawczy jako okres rozpoczynający się w dniu powstania szkody w mieniu, w którym Warta odpowiada za utratę zysku brutto; powinien on obejmować czas potrzebny na odtworzenie mienia, wznowienie działalności i powrót do dawnego poziomu obrotu (§ 9 ust. 2 pkt 5). Sam okres odszkodowawczy to rzeczywisty czas przerwy lub zakłóceń, który zaczyna się w dniu powstania szkody i trwa, dopóki szkoda obniża obrót, nie dłużej jednak niż maksymalny okres odszkodowawczy (§ 9 ust. 2 pkt 9), i tylko za ten czas Warta pokrywa utratę zysku brutto (§ 11 ust. 1). Opis z pytania – najdłuższy czas wypłaty liczony od dnia szkody – odpowiada więc okresowi odszkodowawczemu w ubezpieczeniu utraty zysku.",
+        "whyOthersWrong": {
+          "o1": "Okres prób i testów w ubezpieczeniu EAR (ubezpieczeniu ryzyk montażowych) to końcowa faza montażu, w której maszyny i instalacje uruchamia się i sprawdza – w OWU Warty C8392 tzw. próby gorące, czyli rozruch gorący i ruch próbny (§ 2 ust. 2 pkt 37, 42 i 44). Ochrona w tym czasie dotyczy szkód w montowanym mieniu i w tych OWU trwa najwyżej 4 tygodnie liczone od rozpoczęcia prób (§ 5 ust. 4 pkt 3, Klauzula 100 ust. 1), a nie od dnia szkody, i nie wyznacza czasu wypłaty odszkodowania za przerwę w działalności.",
+          "o3": "Okres ubezpieczenia – w ubezpieczeniu od ognia tak samo jak w innych ubezpieczeniach mienia – to wskazany w umowie czas, w którym ubezpieczyciel udziela ochrony, zwykle 12 miesięcy (np. OWU Warty C8042, § 16 ust. 1 i 2); w tym czasie musi zajść szkoda, ale nie liczy się go od dnia szkody. We wniosku o ubezpieczenie podaje się go jako odrębną pozycję obok maksymalnego okresu odszkodowawczego (§ 17 ust. 2 pkt 5 tych OWU), więc nie wyznacza on, jak długo pokrywa się skutki przerwy w działalności.",
+          "o4": "Przedawnienie to termin na dochodzenie roszczeń – roszczenia z umowy ubezpieczenia przedawniają się co do zasady z upływem trzech lat (art. 819 § 1 Kodeksu cywilnego). Nie jest to okres, za który wypłaca się odszkodowanie."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR „WARTA” S.A., symbol C8042 (obowiązują od 17 maja 2026 r.), Sekcja II – Ubezpieczenie Utraty zysku brutto wskutek Szkody w Maszynach i Urządzeniach, oraz postanowienia wspólne",
+            "slug": null,
+            "provision": "§ 9 ust. 2 pkt 5, 9, 11, 13 i 14, § 10, § 11 ust. 1, § 16 ust. 1 i 2, § 17 ust. 2 pkt 5",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR „WARTA” S.A., symbol C8392 (obowiązują od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 37, 42 i 44, § 5 ust. 4 pkt 3, Klauzula 100 ust. 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 819 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pojęcie z praktyki (OWU), brak definicji ustawowej. Pytanie opisuje ściśle „maksymalny okres odszkodowawczy”; odpowiedź używa nazwy ogólnej „okres odszkodowawczy”, co jest zgodne z praktyką rynkową (w OWU Warty okres odszkodowawczy jest z definicji ograniczony maksymalnym okresem odszkodowawczym).",
+      "changes": "Odpowiedź bez zmian (o2). Zgodnie z uwagą recenzenta poprawiono pierwsze zdanie whyCorrect: zamiast „utracony zysk brutto i stałe koszty działalności” (sugerowało, że koszty stałe są czymś poza zyskiem brutto) – „utratę zysku brutto, czyli zysku razem z kosztami stałymi, oraz zwiększone koszty działalności” (Warta C8042 § 9 ust. 2 pkt 11, 13, 14 i § 10); dodano § 11 ust. 1 (odpowiedzialność tylko w okresie odszkodowawczym nie dłuższym niż maksymalny). Opis okresu prób w EAR oparto na OWU Warty C8392 (§ 2 ust. 2 pkt 37, 42, 44; § 5 ust. 4 pkt 3; Klauzula 100 ust. 1) zamiast wiedzy ogólnej; opis okresu ubezpieczenia oparto na § 16 ust. 1–2 i § 17 ust. 2 pkt 5 OWU C8042. Źródła uzupełniono odpowiednio; wszystkie postanowienia przeczytane w PDF-ach pobranych 2026-12-16, art. 819 § 1 k.c. w bibliotece."
+    }
+  ]
+}

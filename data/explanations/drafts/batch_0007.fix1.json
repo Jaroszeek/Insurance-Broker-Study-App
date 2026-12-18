@@ -1,0 +1,86 @@
+{
+  "batch": 7,
+  "questions": [
+    {
+      "id": "q_000032",
+      "finalOptionId": "o2",
+      "explanation": {
+        "summary": "Klauzula automatycznego pokrycia chroni nowo nabyte mienie bez wcześniejszego zgłoszenia do ustalonego limitu, więc spalona linia o wartości 1,5 mln zł, mieszcząca się w limicie 2 mln zł (20% z 10 mln zł), daje odszkodowanie 1,5 mln zł.",
+        "whyCorrect": "Klauzula automatycznego pokrycia to postanowienie dodatkowe w ubezpieczeniu mienia firm, które zapewnia automatyczną ochronę nowo nabytego lub zmodernizowanego mienia trwałego bez konieczności zgłaszania go ubezpieczycielowi w trakcie okresu ubezpieczenia, a rozliczenie klauzuli następuje na koniec okresu (tak opisuje ją Warta). Limit klauzuli wynosi tu 20% sumy ubezpieczenia 10 mln zł, czyli 2 mln zł. Nowa linia o wartości 1,5 mln zł mieści się w tym limicie, więc w chwili pożaru była objęta ochroną, choć nie została jeszcze zgłoszona. Linia spłonęła, zatem szkoda i odszkodowanie wynoszą 1,5 mln zł (przy założeniu, że polisa nie przewiduje franszyzy, czyli kwoty odejmowanej od odszkodowania, ani innych ograniczeń). Limit klauzuli jest tylko górną granicą odpowiedzialności, a według art. 824¹ § 1 Kodeksu cywilnego – o ile strony nie umówiły się inaczej – suma wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody.",
+        "whyOthersWrong": {
+          "o1": "Klauzulę automatycznego pokrycia stosuje się właśnie po to, by nowe mienie było chronione bez wcześniejszego zgłoszenia. Indywidualne zgłoszenie nowego mienia i włączenie go aneksem do polisy jest potrzebne dopiero wtedy, gdy limit klauzuli zostanie wyczerpany.",
+          "o3": "Kwota 0,5 mln zł to różnica między limitem klauzuli (2 mln zł) a wartością linii (1,5 mln zł), czyli niewykorzystana część limitu, a nie wysokość szkody. Odszkodowanie ustala się według rzeczywistej szkody w zniszczonym mieniu, która wynosi 1,5 mln zł.",
+          "o4": "Limit klauzuli (2 mln zł) wyznacza maksymalną odpowiedzialność ubezpieczyciela, a nie kwotę do wypłaty. Zgodnie z art. 824¹ § 1 Kodeksu cywilnego, o ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody, czyli od wartości spalonej linii – 1,5 mln zł."
+        },
+        "sources": [
+          {
+            "act": "TUiR WARTA S.A., artykuł „Czym jest klauzula automatycznego pokrycia?” (warta.pl/korpo, 01.02.2023)",
+            "slug": null,
+            "provision": "opis klauzuli automatycznego pokrycia: ochrona nowo nabytego mienia bez zgłaszania, limit procentowy sumy ubezpieczenia (przykład 20%), rozliczenie na koniec okresu, indywidualne zgłoszenie po wyczerpaniu limitu",
+            "url": "https://www.warta.pl/korpo/artykul/czym-jest-klauzula-automatycznego-pokrycia/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824¹ § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Dodano zastrzeżenie „o ile nie umówiono się inaczej” przy art. 824¹ § 1 k.c. w whyCorrect i o4 (przepis jest dyspozytywny – sprawdzono brzmienie w t.j. Dz.U. 2026 poz. 795; późniejsza nowelizacja DU/2026/507 go nie dotyczy). Usunięto ze źródeł art. 824 § 1 k.c. (nie był użyty w tekście i dotyczy sumy ubezpieczenia, nie limitu klauzuli). W o1 doprecyzowano, że zgłoszenie indywidualne (aneks) jest potrzebne po wyczerpaniu limitu – zgodnie z artykułem Warty. Wyjaśniono termin „franszyza”. Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000033",
+      "finalOptionId": "o1",
+      "explanation": {
+        "summary": "Ubezpieczenie maszyn od awarii (MB) obejmuje nagłe uszkodzenia z przyczyn wewnętrznych, w tym z ukrytych wad materiałowych i odlewniczych, o których ubezpieczający nie wiedział i nie mógł się dowiedzieć.",
+        "whyCorrect": "Ubezpieczenie maszyn od awarii (MB, z ang. Machinery Breakdown) chroni przede wszystkim przed nagłymi uszkodzeniami maszyn z przyczyn wewnętrznych, czyli powstałymi wewnątrz samej maszyny. Ogólne warunki ubezpieczenia (OWU) Chubb „Ubezpieczenia Maszyn i Urządzeń od Awarii” (I/2026) w § 5 ust. 1 wprost wymieniają szkody powstałe w następstwie „wady odlewniczej, materiałowej oraz wadliwego wykonania”, a OWU Maszyn i Urządzeń Warty (symbol C8042) w § 2 ust. 2 pkt 3 definiują awarię mechaniczną jako uszkodzenie z przyczyn wewnętrznych, m.in. wskutek wad materiałowych i błędów popełnionych w trakcie produkcji. Wyłączone są natomiast wady istniejące w chwili zawarcia umowy, o których ubezpieczający wiedział lub przy należytej staranności mógł się dowiedzieć (Warta § 6 ust. 1 pkt 5, Chubb § 7 ust. 1 pkt 1), oraz szkody, za które odpowiada producent, sprzedawca lub dostawca (Warta § 6 ust. 2 pkt 1, Chubb § 7 ust. 1 pkt 2). Tu wada była ukryta i niemożliwa do wykrycia podczas standardowych przeglądów, a pytanie nie wspomina o odpowiedzialności producenta, więc pęknięcie wirnika jest typową szkodą objętą ochroną MB.",
+        "whyOthersWrong": {
+          "o2": "Wady materiałowe, odlewnicze i błędy produkcyjne OWU MB wymieniają jako przyczyny szkód objętych ochroną, a nie jako wyłączenie. Wyłączenia dotyczą wad znanych ubezpieczającemu (lub możliwych do wykrycia przy należytej staranności) w chwili zawarcia umowy oraz szkód, za które odpowiada producent lub dostawca – a nie każdej wady produkcyjnej; tu wada była ukryta.",
+          "o3": "Jest odwrotnie: OWU Warty wyłączają szkody, za które na podstawie umowy lub przepisów (w tym z tytułu gwarancji lub rękojmi, czyli odpowiedzialności sprzedawcy za wady) odpowiada producent, sprzedawca, dostawca lub wykonawca usługi, chyba że podmiot ten pisemnie zakwestionował odpowiedzialność, jest w upadłości likwidacyjnej lub nie występuje w obrocie (§ 6 ust. 2 pkt 1), a OWU Chubb – szkody, za które na podstawie przepisów odpowiadają osoby trzecie, m.in. dostawca, producent lub sprzedawca (§ 7 ust. 1 pkt 2). Gdy za szkodę odpowiada producent (np. w okresie gwarancji), ubezpieczyciel MB co do zasady odsyła do niego, a sama ochrona MB nie zależy od trwania gwarancji i obejmuje szkody z ukrytych wad także po jej upływie.",
+          "o4": "Przytoczone OWU MB nie przewidują potrącenia połowy odszkodowania z tego powodu, że przyczyną szkody była wada materiałowa. Odszkodowanie pomniejsza się m.in. o franszyzę redukcyjną (kwotę lub procent odejmowany od każdego odszkodowania) ustaloną w polisie (Warta § 8 ust. 6 pkt 2), a nie o stałe 50%."
+        },
+        "sources": [
+          {
+            "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), dla umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 5 ust. 1",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), dla umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 7 ust. 1 pkt 1 i 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042, dla umów zawieranych od 17.05.2026",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 3",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042, dla umów zawieranych od 17.05.2026",
+            "slug": null,
+            "provision": "§ 6 ust. 1 pkt 5 i § 6 ust. 2 pkt 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042, dla umów zawieranych od 17.05.2026",
+            "slug": null,
+            "provision": "§ 8 ust. 6 pkt 2",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Poprawiono o3: brzmienie „na podstawie umowy lub przepisów, w tym z tytułu gwarancji lub rękojmi” przypisano wyłącznie Warcie (§ 6 ust. 2 pkt 1), dodając jej zastrzeżenie (pisemne zakwestionowanie odpowiedzialności, upadłość likwidacyjna, brak w obrocie); Chubb § 7 ust. 1 pkt 2 opisano zgodnie z tekstem (odpowiedzialność osób trzecich na podstawie obowiązujących przepisów, bez wzmianki o umowie i gwarancji). Usunięto zbyt mocne „wyłączone są tylko wady…” z whyCorrect i o2 – dodano drugie wyłączenie (szkody, za które odpowiada producent/sprzedawca/dostawca) i zaznaczono, że pytanie o nim nie wspomina. W o4 dodano podstawę potrącenia franszyzy (Warta § 8 ust. 6 pkt 2) i źródło. Wszystkie paragrafy sprawdzone w PDF pobranych 2026-12-16 z podanych URL. Odpowiedź bez zmian."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+ "batch": 53,
+ "results": [
+  {
+   "id": "q_000471",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (nagła, niespodziewana awaria wewnętrzna podczas prawidłowej eksploatacji) poprawna. OWU maszyn od uszkodzeń PZU SA pobrane (HTTP 200) i sprawdzone w tekście; na stronie produktu pzu.pl wskazane jako aktualne („od 15.09.2018 r.”): § 4 ust. 1 i 2 (w tym pkt 4 – celowe zniszczenie przez osoby trzecie), § 5 ust. 1 pkt 4, § 5 ust. 2 pkt 1 (piorun, powódź), pkt 2 (ogień, wydostanie się wody z instalacji), pkt 3 (kradzież) – zgodne z opisem; Klauzula (313) ognia wewnętrznego i bezpośredniego uderzenia pioruna istnieje, a § 4 ust. 5 przewiduje klauzule za dodatkową składką. Art. 827 § 1 KC istnieje i obowiązuje. Drobiazg: w omówieniu odpowiedzi o celowym uszkodzeniu zdanie o szkodach wyrządzonych umyślnie „przez ubezpieczającego lub ubezpieczonego” powołuje tylko art. 827 § 1 KC, który mówi o ubezpieczającym; do ubezpieczonego odsyła art. 827 § 4. Treść jest poprawna (obejmuje to też § 5 ust. 1 pkt 4 OWU), brakuje tylko § 4 w przywołaniu. Forma poprawna, bez odwołań do liter.",
+   "suggestedFix": "W whyOthersWrong.o4 i w sources zmienić „art. 827 § 1 Kodeksu cywilnego” na „art. 827 § 1 i 4 Kodeksu cywilnego”."
+  },
+  {
+   "id": "q_000474",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Rozp. MFiG z 24.10.2025 (Dz.U. 2025 poz. 1485; obowiązuje od 13.11.2025, bez zmian): § 1 (zakres, termin powstania obowiązku, minimalna suma gwarancyjna), § 2 ust. 1 (0,25–20 kg), § 4 ust. 1 (50 000 SDR na jedno zdarzenie, okres do 12 miesięcy) – zgodne. Prawo lotnicze (t.j. Dz.U. 2026 poz. 1407): art. 209 ust. 1a i ust. 8 – zgodne; późniejsze zmiany (Dz.U. 2026 poz. 864 i 176) nie dotykają art. 209. Rozporządzenie nie zawiera nic o rejestrze operatorów, składce ani kategoriach lotów. Trzy błędne odpowiedzi omówione poprawnie; adresy ELI działają (HTTP 200).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000475",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (I – szkody materialne, II – OC wobec osób trzecich, III – utrata zysku inwestora) jest poprawna i da się ją udokumentować wprost, ale wyjaśnienie tego nie robi: żadne z czterech podanych źródeł nie pokazuje, że w standardzie monachijskim trzecią sekcją jest ALOP (autor sam to przyznaje w notes; OWU PZU mają tylko dwa rozdziały merytoryczne i utratę zysku wyłączają). Brakuje więc źródła dla głównego twierdzenia. Źródło istnieje i jest już używane w innych partiach: wzorcowa polisa Munich Re „Contractors’ all risks policy” (formularz E 111.3-E) opublikowana przez IMIA, https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf (HTTP 200, sprawdzone w tekście): „Section 1 – Material damage”, „Section 2 – Third party liability”, „Section 3 – Principal’s advance loss of profits” (ubezpieczonym jest „the Insured – named as Principal”, a warunkiem jest szkoda objęta Section 1 opóźniająca rozpoczęcie działalności). Poza tym treść zgodna ze źródłami: IMIA WGP 40 (05) – slajdy o Section II TPL, „existing property = Section I”, „surrounding property = Section II”; IMIA WGP 11 (00) – „Advance Loss of Profits Section of the Policy”; IMIA 6-48 (93) – „the Insured is the principal”; OWU CAR/EAR PZU – Rozdział I, Rozdział II § 12, Klauzula nr 119 (wszystkie PDF-y pobrane, HTTP 200). Omówienie trzech błędnych odpowiedzi poprawne; forma poprawna.",
+   "suggestedFix": "Dodać do sources: „Munich Re, Contractors’ all risks policy (wzorcowe warunki CAR, formularz E 111.3-E), publikacja IMIA”, provision: „Section 1 – Material damage; Section 2 – Third party liability; Section 3 – Principal’s advance loss of profits”, url: https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf. W whyCorrect dopisać w zdaniu o trzeciej sekcji, że wzorcowa polisa Munich Re nazywa ją wprost „Section 3 – Principal’s advance loss of profits” (utrata zysku inwestora) i że chroni inwestora wskazanego w polisie, gdy szkoda objęta sekcją szkód materialnych opóźni rozpoczęcie działalności. Można dodać, że w praktyce sekcję tę dokupuje się opcjonalnie. Po poprawce confidence może być „high”."
+  },
+  {
+   "id": "q_000476",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (umowa OC przed wprowadzeniem pojazdu do ruchu) poprawna. Ustawa o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783): art. 23 ust. 1a (ciągła ochrona „z wyjątkiem zarejestrowanych pojazdów historycznych”), art. 23 ust. 2, art. 29 ust. 1 pkt 2, art. 26 ust. 1, art. 27 ust. 1 pkt 5 i ust. 5 (min. 30 dni), art. 2 ust. 1 pkt 11 – istnieją i mówią to, co podano; zmiana Dz.U. 2025 poz. 1843 (pojazdy zautomatyzowane) jest już ujęta w tekście jednolitym i nie dotyczy pojazdów historycznych. Ustawa nie zna zwolnienia dla kombatantów ani inwalidów wojennych. Drobiazg redakcyjny: w whyCorrect „Pojazd historyczny to m.in. …”, po czym wymieniono wszystkie trzy kategorie z art. 2 ust. 1 pkt 11 – katalog jest zamknięty, więc „m.in.” sugeruje, że są jeszcze inne.",
+   "suggestedFix": "W whyCorrect usunąć „m.in.”: „Pojazd historyczny to pojazd zabytkowy, pojazd mający co najmniej 40 lat albo pojazd mający co najmniej 25 lat uznany przez rzeczoznawcę samochodowego za unikatowy lub mający szczególne znaczenie dla udokumentowania historii motoryzacji (art. 2 ust. 1 pkt 11).”"
+  },
+  {
+   "id": "q_000477",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Ustawa o gospodarce nieruchomościami (t.j. Dz.U. 2026 poz. 399): art. 175 ust. 4 (obowiązek ubezpieczenia), ust. 5 (delegacja dla ministra właściwego do spraw instytucji finansowych), art. 198c ust. 1 (kara od dwukrotnego do pięciokrotnego przeciętnego miesięcznego wynagrodzenia z roku poprzedzającego rok stwierdzenia naruszenia), ust. 2 (wojewódzki inspektor Inspekcji Handlowej) – zgodne; późniejsze zmiany (Dz.U. 2026 poz. 912, 875, 1542) nie dotykają art. 175 ani art. 198c. Rozp. MF z 26.04.2019 (Dz.U. 2019 poz. 805, obowiązuje): § 1 i § 4 ust. 1 (25 000 euro), bez sankcji – zgodne. Trzy błędne odpowiedzi omówione poprawnie; adresy ELI działają.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000478",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Ustawa o ochronie osób i mienia (t.j. Dz.U. 2025 poz. 532): art. 22a ust. 1 pkt 13 (obowiązek zawarcia umowy OC) i ust. 2 (delegacja) – zgodne; zmiana Dz.U. 2026 poz. 815 nie dotyka art. 22a. Rozp. MF z 4.10.2012 (Dz.U. 2012 poz. 1123, obowiązuje, bez zmian): § 1, § 2, § 3, § 4 ust. 1 (5000 SDR na każdy 1000 pasażerów lub 100 000 kg towarów i poczty) – zgodne. W bibliotece aktów nie ma rozporządzeń o OC hydraulików, stadnin ani fryzjerów; omówienie trzech błędnych odpowiedzi poprawne. Adresy ELI działają.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000479",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. § 4 ust. 1 rozp. MFiG z 24.10.2025 (Dz.U. 2025 poz. 1485, obowiązuje, bez zmian): minimalna suma gwarancyjna, równowartość w złotych 50 000 SDR na jedno zdarzenie, okres do 12 miesięcy; § 4 ust. 2: średni kurs SDR NBP ogłoszony po raz pierwszy w roku zawarcia umowy – cytowane wiernie. USD, euro i CHF w rozporządzeniu nie występują; suma jest minimalna, nie maksymalna. Forma poprawna, adres ELI działa.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000485",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. OWU CAR/EAR PZU SA (PDF pobrany, HTTP 200; na pzu.pl wskazane jako aktualne „od 15.09.2018”): Rozdział II § 12 ust. 1 (OC wobec osób trzecich), Klauzula nr 002 „Odpowiedzialność cywilna wzajemna” – „za opłatą dodatkowej składki”, szkody wyrządzone przez jednego Ubezpieczonego innemu, wyłączenia: mienie ubezpieczone lub mogące być ubezpieczone według Rozdziału I oraz szkody wyrządzone pracownikom – zgodne. IMIA WGP 40 (05): slajdy „Cover Extensions – Cross Liability” („as if a separate policy had been issued to each party”) i „Cross Liability” („does not operate to increase the insurance company's overall limit of liability”) – zgodne. IMIA DOIC19: „Cross liability under Section II was granted under endorsement” – cytat dosłowny. Dodatkowo potwierdza to wzorcowa polisa Munich Re (https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf): Section 2 obejmuje wyłącznie „third parties” i wyłącza szkody w mieniu oraz na osobie wykonawców, inwestora i innych firm związanych z projektem; tak samo OWU InterRisk (Klauzula nr 002 do Sekcji II). Trzy błędne odpowiedzi omówione poprawnie.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000488",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Przepisy cytowane poprawnie: art. 67 ust. 1 (13 zdarzeń, w tym upadek statku powietrznego), art. 67 ust. 2 pkt 13 (definicja), art. 73 (umyślność, rażące niedbalstwo, szkody górnicze, trzęsienie ziemi) – t.j. Dz.U. 2026 poz. 783, bez zmian w tym zakresie. Problem: klucza KNF brak (w bazie nie ma też wcześniejszego wystąpienia tego pytania z kluczem), a odpowiedź „tak, z określonymi w ustawie wyłączeniami” jest prawnie do obrony – art. 73 pkt 1–2 (szkody wyrządzone umyślnie lub wskutek rażącego niedbalstwa przez ubezpieczającego, osobę, za którą odpowiada, lub domownika) i art. 72 (budynki nieobjęte ubezpieczeniem) stosują się także do szkód z upadku statku powietrznego. Tymczasem tekst przedstawia wybór jako pewny: „to zdarzenie jest objęte bez dodatkowych zastrzeżeń” (nieścisłe wobec art. 72–73) oraz „właściwą odpowiedzią jest po prostu «tak»”. Wątpliwość jest tylko w notes, których uczący się nie widzi. „Tak” pozostaje najlepiej uzasadnione (pytanie powtarza brzmienie art. 67 ust. 1, a żadne wyłączenie nie dotyczy szczególnie tego zdarzenia; oba niezależne rozwiązania wskazały tę odpowiedź z pewnością średnią), ale pytanie powinno mieć status „do sprawdzenia”, a tekst nie może zawyżać pewności.",
+   "suggestedFix": "Zmienić whyOthersWrong.o3 na: „Ten wariant da się obronić: art. 73 ustawy wyłącza odpowiedzialność zakładu ubezpieczeń m.in. za szkody wyrządzone umyślnie lub wskutek rażącego niedbalstwa przez ubezpieczającego, osobę, za którą on odpowiada, albo osobę pozostającą z nim we wspólnym gospodarstwie domowym, a art. 72 wyłącza z ubezpieczenia niektóre budynki – i przepisy te stosuje się także do szkód z upadku statku powietrznego. Żadne z tych wyłączeń nie dotyczy jednak szczególnie tego zdarzenia, a pytanie powtarza brzmienie art. 67 ust. 1, który wymienia upadek statku powietrznego bez zastrzeżeń, dlatego za trafniejszą przyjęto odpowiedź «tak». KNF nie opublikowała klucza do tego pytania, więc wybór między tymi dwiema odpowiedziami nie jest pewny.” W whyCorrect dopisać zdanie: „Ogólne wyłączenia z art. 73 (np. umyślność lub rażące niedbalstwo ubezpieczającego) obowiązują przy każdym zdarzeniu losowym, także przy tym.” Usunąć sformułowania „bez dodatkowych zastrzeżeń” i „po prostu «tak»”. Status: needs_review."
+  },
+  {
+   "id": "q_000489",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. OWU mienia od kradzieży z włamaniem i rabunku PZU SA (PDF pobrany, HTTP 200; na pzu.pl wskazane jako aktualne „do ofert od 15.09.2018”): § 14 ust. 1 pkt 1 (wymogi z Załącznika nr 2 i z umowy), § 14 ust. 3 (wolność od odpowiedzialności przy winie umyślnej lub rażącym niedbalstwie, z klauzulą słuszności), § 6 ust. 3 pkt 9 i 12 (z zastrzeżeniem wpływu na powstanie szkody), § 15 ust. 1 (3 dni robocze) i ust. 3, § 2 pkt 38 (wartość rzeczywista), § 19 ust. 1 pkt 1 – zgodne. Art. 818 § 3 i § 4 KC (t.j. Dz.U. 2026 poz. 795) cytowane wiernie. Wyjaśnienie uczciwie zaznacza wymóg związku z powstaniem szkody. Trzy błędne odpowiedzi omówione poprawnie; forma poprawna.",
+   "suggestedFix": ""
+  }
+ ]
+}

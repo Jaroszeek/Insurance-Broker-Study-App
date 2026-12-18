@@ -1,0 +1,85 @@
+{
+  "batch": 9,
+  "results": [
+    {
+      "id": "q_000064",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (o1) poprawna i pewna: art. 63 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (t.j. Dz.U. 2026 poz. 783) brzmi dokładnie jak w wyjaśnieniu; art. 4 pkt 3 i art. 64 ust. 1 potwierdzone; DU/2025/1843 zmienia tylko art. 2, 23, 27, 29, 32, 33, 33a, 35 i 41. Błąd w tekście: ostatnie zdanie whyCorrect („wtedy umowa przechodzi na nabywcę z mocy art. 63 ust. 1”) jest nieścisłe prawnie. Art. 63 ust. 1 nie mówi o nabywcy, tylko o osobie, na którą przeszło posiadanie gospodarstwa (także np. dzierżawca, spadkobierca), i stanowi, że przechodzą na nią prawa i obowiązki z umowy, a umowa rozwiązuje się z upływem 12 miesięcy, chyba że nowy posiadacz wypowie ją wcześniej (art. 62 się nie stosuje). Słowo „nabywca” to terminologia z OC posiadaczy pojazdów (zbycie pojazdu), a nie z ubezpieczenia budynków rolniczych. Dodatkowo art. 63 ust. 1 jest powołany w tekście, ale brak go w sources. Pozostałe elementy (3 błędne odpowiedzi, forma, brak liter) poprawne.",
+      "suggestedFix": "Zamienić ostatnie zdanie whyCorrect na: „Inaczej jest, gdy budynki były już ubezpieczone: wtedy prawa i obowiązki z umowy przechodzą na osobę, która objęła gospodarstwo w posiadanie, a umowa rozwiązuje się z upływem 12 miesięcy, na które ją zawarto, chyba że ta osoba wcześniej ją wypowie (art. 63 ust. 1).” Dopisać art. 63 ust. 1 do sources."
+    },
+    {
+      "id": "q_000065",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Merytorycznie bez zastrzeżeń. W pobranym PDF OWU WARTA EKSTRABIZNES PLUS C7906 (HTTP 200, „dla umów zawieranych od dnia 17 maja 2026 r.”) potwierdzono dosłownie: § 15 ust. 7 pkt 4 (Klauzula 5M – Kradzież zwykła, na wniosek i za dodatkową składką), § 15 ust. 11, § 20 ust. 1 pkt 15 (wszystkie ryzyka) i pkt 19 (kradzież z włamaniem, rabunek), § 20 ust. 2, § 22 ust. 1 pkt 4 lit. c („ponad limit wskazany w Klauzuli 5M”), Załącznik nr 5 – Klauzula 5M. Strona UNIQA potwierdza FLEXA = Fire, Lightning, EXplosion, Aircraft; kradzieży tam nie ma. Drugie OWU (Wiener, „Klauzula kradzieży zwykłej” jako rozszerzenie) potwierdza ten sam model, więc odpowiedź nie jest sporna. Drobiazgi: (1) brak spacji po kropce: „…w Klauzuli 5M”.Kradzież”; (2) cytat z § 20 ust. 2 podano w cudzysłowie w zmienionej odmianie (w OWU: „włączenia/podniesienie limitów klauzul dodatkowych”); (3) pierwsze zdanie whyCorrect brzmi kategorycznie („jest w OWU wyłączona”), podczas gdy summary słusznie mówi „zwykle”.",
+      "suggestedFix": "Dodać spację po „Klauzuli 5M”.”; cytat z § 20 ust. 2 podać dosłownie albo bez cudzysłowu; w pierwszym zdaniu whyCorrect dopisać „zwykle” („jest w OWU zwykle wyłączona”)."
+    },
+    {
+      "id": "q_000067",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (o2) poprawna i pewna: art. 46 ust. 1b (14 dni), art. 45 ust. 1, art. 46 ust. 1 i 1c, art. 28 ust. 1b, art. 62 ust. 1b potwierdzone w t.j. Dz.U. 2026 poz. 783; DU/2025/1843 ich nie zmienia. Nieścisłość w whyCorrect: zdanie „Jeśli rolnik jej nie wypowie, zostaje automatycznie zawarta umowa na kolejne 12 miesięcy (art. 46 ust. 1)” pomija ustawowe zastrzeżenie „z zastrzeżeniem ust. 2” (brak odnowienia m.in. przy nieopłaconej składce za mijający okres, cofnięciu zezwolenia, upadłości lub likwidacji zakładu) oraz warunek, że wypowiedzenie ma być złożone na piśmie najpóźniej na jeden dzień przed upływem 12 miesięcy. Wyjątki od odnowienia są typowym materiałem egzaminacyjnym, więc bezwarunkowe „automatycznie” może wprowadzić w błąd (przypadek graniczny: poprawka jednym zwrotem). Drobne: art. 28 ust. 1b i art. 62 ust. 1b są powołane w tekście, ale nie ma ich w sources; nie wspomniano, że obowiązku z ust. 1b nie stosuje się do umów negocjowanych z przedsiębiorcą (art. 46 ust. 1f) – to tylko pominięcie.",
+      "suggestedFix": "Zmienić zdanie na: „Jeśli rolnik nie wypowie jej na piśmie najpóźniej na dzień przed końcem tego okresu, co do zasady zostaje zawarta następna umowa na kolejne 12 miesięcy (art. 46 ust. 1; wyjątki, np. nieopłacona składka, określa ust. 2).” Dopisać do sources art. 46 ust. 2, art. 28 ust. 1b i art. 62 ust. 1b."
+    },
+    {
+      "id": "q_000068",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (o2) poprawna. Potwierdzono w PDF: OWU WARTA C8042 („od 17 maja 2026 roku”) § 6 ust. 2 pkt 1 – wyłączenie szkód, za które na podstawie umowy lub przepisów („w tym z tytułu gwarancji lub rękojmi”) odpowiada producent, sprzedawca, dostawca lub wykonawca usługi, z wyjątkiem pisemnego zakwestionowania odpowiedzialności, upadłości likwidacyjnej lub niewystępowania w obrocie; OWU Chubb MB (I/2026, od 13 lutego 2026 r.) § 7 ust. 1 pkt 2 – zgodne. Błąd w tekście: pierwsze zdanie whyCorrect („ma chronić przed nagłymi, nieprzewidzianymi szkodami, za które nikt inny nie odpowiada”) jest nieprawdziwym uogólnieniem. MB obejmuje także szkody, za które odpowiada osoba trzecia (np. błąd obsługi, sprawca z zewnątrz) – ubezpieczyciel wypłaca i dochodzi regresu (art. 828 k.c.; w tych samych OWU § 25 „Roszczenia regresowe Warty”). Wyłączenie dotyczy tylko odpowiedzialności producenta, sprzedawcy, dostawcy lub wykonawcy usługi. Zdanie to uczy błędnej zasady („ubezpieczenie nie działa, gdy ktoś odpowiada za szkodę”). Drobne: w o3 „W OWU nie ma mechanizmu…” uogólnia dwa sprawdzone OWU na cały rynek.",
+      "suggestedFix": "Pierwsze zdanie whyCorrect zastąpić np.: „Ubezpieczenie maszyn od awarii (MB, Machinery Breakdown) chroni przed nagłymi, nieprzewidzianymi uszkodzeniami maszyn, ale nie ma zastępować odpowiedzialności producenta lub dostawcy za wady.” W o3 napisać „W sprawdzonych OWU nie ma mechanizmu…”."
+    },
+    {
+      "id": "q_000070",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (o4) poprawna, ale opis przywołanych postanowień OWU Chubb Utraty Zysku (I/2026, od 13 lutego 2026 r.; PDF pobrany) jest błędny. (1) § 2 ust. 1 pkt 3 zacytowano w okrojonej postaci, która zmienia sens: zdefiniowane tam „Zwiększone koszty działalności” to koszty dodatkowe, które „jednocześnie stanowią nadwyżkę ponad kwotę obliczoną poprzez pomnożenie wskaźnika zysku brutto przez wartość spadku obrotu, jakiego uniknięto”, czyli część PONAD limit ekonomiczny, ubezpieczana fakultatywnie osobnym limitem (§ 3 ust. 3, § 6 ust. 3 pkt 2, § 16 ust. 5). Zasadę podstawową (wydatki w ramach ubezpieczenia zysku brutto, do wysokości unikniętej straty) zawiera § 16 ust. 2 pkt 2 pod nazwą „wzrost kosztów działalności”. Wyjaśnienie łączy oba pojęcia („takie wydatki”), przypisując § 16 ust. 2 pkt 2 koszty zdefiniowane w § 2 ust. 1 pkt 3. (2) Summary: „tylko do granicy ekonomicznej opłacalności” jest sprzeczne z cytowanym OWU (nadwyżkę można ubezpieczyć dodatkowym limitem, § 16 ust. 5). (3) Art. 826 k.c.: „Ten sam sens ma…” jest nieścisłe – § 4 zwraca koszty celowe „chociażby okazały się bezskuteczne” i w granicach sumy ubezpieczenia, a w BI zwrot zależy od unikniętej straty i jest nią ograniczony; w o1 „obowiązkiem ubezpieczonego (art. 826 § 1 k.c.)” – § 1 nakłada obowiązek na ubezpieczającego, na ubezpieczonego dopiero przez § 5 (niepowołany). Omówienie o2 i o3 merytorycznie poprawne.",
+      "suggestedFix": "whyCorrect: oprzeć zasadę na § 16 ust. 2 pkt 2 („wzrost kosztów działalności”: dodatkowe, niezbędne i uzasadnione wydatki poniesione, by uniknąć lub zmniejszyć spadek obrotu, nie więcej niż wskaźnik zysku brutto × uniknięty spadek obrotu) i dodać, że nadwyżkę ponad ten limit OWU nazywa „zwiększonymi kosztami działalności” (§ 2 ust. 1 pkt 3) i obejmuje tylko przy wykupieniu dodatkowego limitu (§ 3 ust. 3, § 16 ust. 5). Summary: „…co do zasady do wysokości unikniętej straty zysku”. Art. 826: „Podobny cel ma…”, z dopiskiem „w granicach sumy ubezpieczenia”; w o1: „obowiązkiem ubezpieczającego, a przy ubezpieczeniu na cudzy rachunek także ubezpieczonego (art. 826 § 1 i § 5 k.c.)”; dopisać § 5 i § 3 ust. 3 OWU do sources."
+    },
+    {
+      "id": "q_000072",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Merytorycznie bez zastrzeżeń. Rozporządzenie Dz.U. 2020 poz. 2412 (obowiązujące, bez zmian): § 1, § 2 ust. 1, podstawa prawna (art. 23c ust. 3) i przypis o rozporządzeniu PRM z 6 października 2020 r. zgodne z tekstem. Art. 23c ust. 3 ustawy o zawodach lekarza i lekarza dentysty sprawdzony w t.j. Dz.U. 2026 poz. 37 – nadal zawiera tę delegację. Twierdzenia „Nie ma rozporządzenia…” dla trzech pozostałych odpowiedzi zweryfikowane wyszukiwaniem po tytułach w API ELI Sejmu (177 aktów z „obowiązkowego ubezpieczenia” w tytule; brak aktów dla fitopatologa, studia tatuażu/piercingu i rzeczoznawcy maszyn specjalistycznych i urządzeń górniczych; jedyne rozporządzenie tego ministra w tej materii to poz. 2412). Drobne: art. 23c ust. 3 powołano w tekście, a ustawy nie ma w sources.",
+      "suggestedFix": "Dopisać do sources: Ustawa z dnia 5 grudnia 1996 r. o zawodach lekarza i lekarza dentysty (t.j. Dz.U. 2026 poz. 37), art. 23c ust. 3, https://eli.gov.pl/eli/DU/1997/152."
+    },
+    {
+      "id": "q_000074",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (o2) poprawna i pewna: rozporządzenie Dz.U. 2011 nr 293 poz. 1728 (obowiązujące, bez zmian) – § 1 i § 3 zgodne; art. 136b ust. 2 ustawy o świadczeniach (t.j. Dz.U. 2025 poz. 1461; żadna z 13 późniejszych nowelizacji go nie zmienia), art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych i art. 813 § 1 k.c. potwierdzone. Błąd w summary: „świadczeniodawcy niebędącego podmiotem leczniczym” to inne pojęcie prawne niż „niebędącego podmiotem wykonującym działalność leczniczą”. Według art. 2 ust. 1 pkt 5 ustawy o działalności leczniczej podmiot wykonujący działalność leczniczą to podmiot leczniczy ORAZ lekarz, pielęgniarka itd. wykonujący zawód w ramach praktyki zawodowej. Praktyka lekarska nie jest podmiotem leczniczym, a mimo to nie podlega temu rozporządzeniu (tylko rozporządzeniu Dz.U. 2019 poz. 866); to rozporządzenie dotyczy świadczeniodawców z art. 5 pkt 41 lit. b i d ustawy o świadczeniach. Skrót błędnie określa adresatów aktu. Drobne: w o3 „np. Kodeks cywilny” bez wskazania przepisu.",
+      "suggestedFix": "W summary napisać pełną nazwę: „…świadczeniodawcy niebędącego podmiotem wykonującym działalność leczniczą…”. W o3 wskazać przepisy, np. art. 22 ust. 1 ustawy o ubezpieczeniach obowiązkowych w zw. z art. 812 § 4–5 i art. 814 § 2 k.c."
+    },
+    {
+      "id": "q_000075",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Merytorycznie bez zastrzeżeń; odpowiedź wynika z samej treści klauzuli w pytaniu. W PDF OWU WARTA C8392 („od dnia 17 maja 2026 roku”) potwierdzono § 6 ust. 2 pkt 4 (wyłączenie kosztów naprawy lub wymiany mienia z wadami materiałowymi lub źle wykonanego, „z zastrzeżeniem, że Warta ponosi odpowiedzialność za Szkody w częściach Robót wykonanych poprawnie”) i pkt 6 (koszty poprawienia, ulepszenia bądź zmiany wad). Trzy błędne odpowiedzi omówione poprawnie, forma poprawna. Drobiazgi: „ubezpieczenie ryzyk budowy i montażu (CAR)” – skrót CAR oznacza ryzyka budowlane, dla montażu jest EAR; sformułowanie „zmiany wad” w o3 jest niezgrabne (kalka z OWU).",
+      "suggestedFix": "Napisać „(CAR/EAR)”; w o3: „koszty poprawienia lub usunięcia wad oraz ulepszeń”."
+    },
+    {
+      "id": "q_000081",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (o2) poprawna i pewna: art. 254 Kodeksu morskiego (t.j. Dz.U. 2023 poz. 1309) zacytowany dosłownie; DU/2026/1004 dodaje tylko art. 37a. Błąd w whyCorrect: poboczna definicja awarii wspólnej („szkody i koszty poniesione celowo dla ratowania wspólnego bezpieczeństwa statku i ładunku”) jest nieścisła wobec art. 250 § 1: awarię wspólną stanowią NADZWYCZAJNE poświęcenia lub wydatki poniesione rozmyślnie I ROZSĄDNIE w celu ratowania statku, ładunku ORAZ FRACHTU ze wspólnego dla nich niebezpieczeństwa. Pominięcie frachtu, „nadzwyczajności” i „rozsądnie” odpowiada typowym dystraktorom w pytaniach o definicję awarii wspólnej, a to samo wyjaśnienie zdanie dalej wymienia fracht jako trzeci element. Art. 250 § 1 i art. 252 § 1 (rozdział strat między statek, ładunek i fracht w stosunku do ich rzeczywistej wartości) nie są powołane ani w tekście, ani w sources. Omówienie trzech błędnych odpowiedzi poprawne.",
+      "suggestedFix": "Zdanie zastąpić: „Awaria wspólna to nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa (art. 250 § 1); jej straty rozdziela się między statek, ładunek i fracht w stosunku do ich wartości (art. 252 § 1).” Dopisać oba przepisy do sources."
+    },
+    {
+      "id": "q_000082",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (o1) zgodna z kluczem KNF. W PDF OWU Chubb fraudProtector (obowiązuje od 15 września 2023 r.; HTTP 200) potwierdzono: „Co poszło nie tak?” lit. a „nieuczciwością pracownika”; definicję „Pracownik” (osoba pełniąca regularnie obowiązki za zapłatą i podlegająca poleceniom; studenci, pracownicy wypożyczeni, ochotnicy, personel czasowy; dyrektorzy tylko „w zakresie, w jakim są pracownikami”); definicję „Nieuczciwość pracownika”. Strona Allianz Trade potwierdza „umyślnych, bezprawnych działań lub zaniechań ze strony Twoich pracowników”, praktykantów, stażystów, personel tymczasowy oraz możliwość rozszerzenia na członków zarządu. Drobiazgi: (1) w o4 „zakres dopasowuje się do wielkości i rodzaju działalności” – Allianz Trade pisze tak o sumie ubezpieczenia, a produkt opisuje jako przeznaczony dla dużych przedsiębiorstw; (2) wzmianka o Bankers Blanket Bond bez źródła (merytorycznie trafna); (3) wyjaśnienie nie zaznacza, że mimo słowa „odpowiedzialność” w pytaniu nie jest to ubezpieczenie OC pracowników.",
+      "suggestedFix": "W o4: „…a sumę ubezpieczenia dopasowuje się do wielkości i rodzaju działalności przedsiębiorstwa”. Opcjonalnie dodać w whyCorrect zdanie, że Fidelity nie jest ubezpieczeniem OC pracowników, tylko chroni majątek pracodawcy przed ich nieuczciwością."
+    }
+  ]
+}

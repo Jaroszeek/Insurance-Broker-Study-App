@@ -1,0 +1,85 @@
+{
+  "batch": 30,
+  "results": [
+    {
+      "id": "q_000291",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "No substantive errors. Verified in the text of Dz.U. 2026 poz. 1579 (in force since 2026-12-01, § 395): § 217 ust. 2 pkt 2 lit. a, § 223 ust. 4 (table with Q in MJ/m2) and załącznik nr 1 (PN-B-02852:2001, title as quoted) say what is claimed; ROCKWOOL brochure p. 4 contains the definition and the formula; 8 000 000 : 2000 = 4000. Wording only: (1) the reason given for 250 MJ/m² is vague ('pomyłka w dzieleniu lub w zerach') – the number is simply 2000 : 8; (2) the table in § 223 ust. 4 covers PM buildings, defined in § 220 ust. 1 pkt 2 as 'produkcyjne, magazynowe i inne przemysłowe', and IN buildings – 'budynków produkcyjnych i magazynowych' is an incomplete paraphrase.",
+      "suggestedFix": "(1) 'Wartość 250 wychodzi z odwrócenia dzielenia i zgubienia zer (2000 : 8); poprawnie dzieli się energię przez powierzchnię: 8 000 000 MJ : 2000 m² = 4000 MJ/m².' (2) '…klasyfikują strefy pożarowe budynków PM (produkcyjnych, magazynowych i innych przemysłowych)…'."
+    },
+    {
+      "id": "q_000297",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": true,
+      "problems": "Answer (most active protection works, passive stays effective) is the best-supported one but not settled: no key; PIU = normal functioning of all protections; Risk & Insurance = impairment of usually one sprinkler system; VersicherungsWiki / Risk & Insurance Education Alliance = sprinkler failure; exam commentary (P. Sikora, 23.09.2025) reconstructs the earlier commission convention as 'PML = działają zabezpieczenia bierne, nie działają czynne', i.e. exactly the wording of the rejected 'only passive' option. Text problems: (a) whyCorrect uses the PIU definition as support and says English sources 'doprecyzowują' it – PIU assumes normal functioning of walls, sprinklers and fire-brigade response, with no failure at all; Risk & Insurance is a different definition, not a refinement. (b) The entry for the 'all protections work, immediate fire brigade' option says 'PML z definicji uwzględnia niekorzystne okoliczności' and assigns 'szkoda przy działających zabezpieczeniach' to EML/NLE – this contradicts the PIU definition quoted two sentences earlier (internal contradiction; under PIU that option fails only because of the idealised 'natychmiastowa i w pełni skuteczna' intervention). (c) The dispute note names only VersicherungsWiki and omits the exam-commentary convention, which is the main risk for the learner. Quotes of PIU, Risk & Insurance and VersicherungsWiki are accurate; all URLs work.",
+      "suggestedFix": "whyCorrect: replace 'Źródła anglojęzyczne doprecyzowują, że…' with 'PIU nie zakłada więc żadnej awarii; Risk & Insurance ujmuje PML nieco inaczej – jako szkodę przy częściowej niesprawności ochrony czynnej, np. zamkniętym zaworze jednej instalacji tryskaczowej, ale nie przy całkowitym wyłączeniu wszystkich systemów.' Entry for the 'all protections work' option: 'To scenariusz wyidealizowany: nawet definicja PIU mówi o normalnym, a nie natychmiastowym i w pełni skutecznym działaniu zabezpieczeń i straży, a większość pozostałych definicji PML uwzględnia dodatkowo niekorzystne okoliczności; taki opis odpowiada raczej szkodzie w warunkach optymalnych (NLE).' Dispute note: add 'W komentarzach do wcześniejszych egzaminów odtwarzano też konwencję, w której PML oznacza, że działają tylko zabezpieczenia bierne.' Keep status needs_review."
+    },
+    {
+      "id": "q_000368",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": true,
+      "problems": "100 mln zł is the best-supported answer (Risk & Insurance: MFL fire is stopped only by a firewall or space separation, Maximum Possible Loss 'more akin to the MFL'; polisoteka.pl: 'tylko bierne bariery'; sibling pool questions give distances and heights for MPL), and the legal part is correct: § 283 ust. 1 table max is 20 m, and 80 m is not less than any distance obtainable under § 283 ust. 1–7 (20 m +100% under ust. 2 and +100% under ust. 4 = 80 m), so the § 238 ust. 1 claim holds. But the result is convention-dependent and there is no key: where MPL assumes that passive protection fails too, including distance between buildings (P. Sikora, posts of 23.09.2025 and 16.03.2026 – a source this batch cites in q_000473 and q_000554; the batch's own q_000583 explanation admits such sources), the result is 150 mln zł. The explanation states the MPL definition as settled, has no caveat, and rejects 150 mln zł only with the distance argument; proposed status 'confirmed' overstates certainty (the writer's own note says 'Wynik zależy od konwencji'). Minor: Risk & Insurance describes this scenario under MFL, so '(tak opisuje ten scenariusz Risk & Insurance)' is slightly loose.",
+      "suggestedFix": "Status needs_review. Add to the 150 mln zł entry (or as the last sentence of whyCorrect): 'Uwaga: część komentarzy do egzaminu przyjmuje, że w MPL zawodzą także zabezpieczenia bierne, w tym odległość między budynkami – wtedy wynik wynosiłby 150 mln zł; tu przyjęto częstszą definicję, w której pożar zatrzymuje ściana oddzielenia przeciwpożarowego albo wystarczający odstęp.' Change the attribution to '(tak Risk & Insurance opisuje scenariusz MFL, do którego przyrównuje Maximum Possible Loss)'."
+    },
+    {
+      "id": "q_000388",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": true,
+      "problems": "50 mln zł is the best-supported answer (VersicherungsWiki EML quote is accurate; it matches the exam convention 'EML = all protections work'), but it is not settled and the text hides this: Risk & Insurance – listed in this entry's own sources – defines EML as 'similar to the MFL' (sprinklers do not work → 100 mln zł), and polisoteka.pl (used elsewhere in the batch) assigns partial/total failure of protections to EML. Summary, whyCorrect and the 100 mln zł entry ('tak liczy się MPL, a nie EML') present one definition as fact; there is no caveat anywhere although the status is needs_review. Minor: 'więcej niż najwyższa wartość w tabeli … § 283 ust. 1 (20 m), więc ogień nie przejdzie' – table distances are increased under § 283 ust. 2–4 (up to 80 m), so 50 m is not automatically above the legally required distance; the legal argument can only be supporting.",
+      "suggestedFix": "whyCorrect, first sentence: 'Według VersicherungsWiki i konwencji przyjmowanej w pytaniach egzaminacyjnych Estimated Maximum Loss to…'. 100 mln zł entry: add 'Uwaga: część źródeł definiuje EML inaczej – Risk & Insurance jako scenariusz zbliżony do MFL (bez działania tryskaczy), a polisoteka.pl jako częściową lub całkowitą awarię zabezpieczeń; przy takiej definicji wynik wynosiłby 100 mln zł, dlatego pytanie jest sporne.' Distance sentence: '…i więcej niż podstawowe odległości z tabeli w § 283 ust. 1 (najwyżej 20 m, przed zwiększeniami z ust. 2–4), więc przyjmuje się, że ogień nie przejdzie…'."
+    },
+    {
+      "id": "q_000473",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": true,
+      "problems": "MPL is the best-supported answer and the text does not overstate it (convention is disclosed, the PML entry says the choice is 'dyskusyjny'). Supporting detail: the cited blog argues that the PML answer should also be credited, which implies the commission's key was MPL. Quotes of Risk & Insurance and polisoteka.pl are accurate; the blog section title exists. Minor: (1) the PML entry refers to VersicherungsWiki (PML entry) and Risk & Insurance Education Alliance, but neither URL is in this entry's sources (only versicherungswiki.at/eml/ is listed); (2) the EML entry states 'EML zakłada normalne okoliczności i działające środki…' without attribution, while two sources cited here say the opposite (Risk & Insurance: EML 'similar to the MFL'; polisoteka.pl: EML = 'częściowa/całkowita awaria'), and 'zwykle' for EML in whyCorrect overstates.",
+      "suggestedFix": "Add sources https://www.versicherungswiki.at/pml/ and https://www.riskeducation.org/insurance-glossary/probable-maximum-loss-pml/. EML entry: 'W przyjętej tu konwencji (zgodnej z VersicherungsWiki) EML zakłada normalne okoliczności i działające środki ograniczania szkód…; niektóre źródła (Risk & Insurance, polisoteka.pl) definiują EML odwrotnie.' In whyCorrect replace 'przypisuje się zwykle scenariuszowi PML, a normalne działanie zabezpieczeń – scenariuszowi EML' with '…przypisuje się zwykle scenariuszowi PML, a normalne działanie zabezpieczeń – w tej konwencji – scenariuszowi EML'."
+    },
+    {
+      "id": "q_000533",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none (verified § 217 ust. 2 pkt 2 lit. a, § 223 ust. 4 and załącznik nr 1 of Dz.U. 2026 poz. 1579; ROCKWOOL p. 4 definition; all three 'why wrong' entries correct). Optional: PM buildings are 'produkcyjne, magazynowe i inne przemysłowe' (§ 220 ust. 1 pkt 2).",
+      "suggestedFix": "Optional: '…klasy odporności pożarowej budynków PM (produkcyjnych, magazynowych i innych przemysłowych) (§ 223 ust. 4)'."
+    },
+    {
+      "id": "q_000546",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Answer correct. One imprecise parenthetical definition: '(odporność ogniowa to czas, przez jaki przegroda zachowuje szczelność i izolacyjność w pożarze)' omits nośność ogniowa (R). The table in the very provision cited (§ 243 ust. 3) requires REI 60/120/240 for walls and ceilings of fire separation, and the regulation defines R, E and I separately (notes to the § 227 ust. 1 table). Rest verified: § 243 ust. 1, § 238 ust. 1, § 221 ust. 1 of Dz.U. 2026 poz. 1579 read as claimed; § 2 ust. 1 pkt 9 of the MSWiA regulation of 7.06.2010 (t.j. Dz.U. 2023 poz. 822; not touched by Dz.U. 2024 poz. 1716 or 2026 poz. 1276) lists stałe urządzenia gaśnicze, system sygnalizacji pożarowej and hydranty wewnętrzne. Minor: 'uwzględnianej przez ubezpieczycieli nawet w najgorszych scenariuszach szkody' is categorical, while q_000583 in the same batch notes sources where MPL assumes passive protection fails too.",
+      "suggestedFix": "Replace the parenthetical with: '(klasa odporności ogniowej, np. REI 120, oznacza czas w minutach, przez jaki element zachowuje nośność – R, szczelność – E i izolacyjność ogniową – I)'. Optionally: 'uwzględnianej przez ubezpieczycieli zwykle także w najgorszych scenariuszach szkody'."
+    },
+    {
+      "id": "q_000554",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "No substantive errors; 30 mln zł holds under every MPL convention (sprinklers ignored; distance up to 10 m is below the 15 m height), all three 'why wrong' entries are correct, sources exist and contain the quoted phrases. Minor: the cited blog fragment actually says MPL assumes failure of both active and passive protection, whereas the text says a passive barrier can stop the fire – worth one clause that the result is the same either way; Risk & Insurance describes the scenario under MFL (Maximum Possible Loss 'more akin to the MFL').",
+      "suggestedFix": "Add at the end of whyCorrect: '…= 30 mln zł; wynik jest taki sam także przy definicji, w której w MPL zawodzą również zabezpieczenia bierne.' Attribution: '(tak Risk & Insurance opisuje MFL, do którego przyrównuje Maximum Possible Loss)'."
+    },
+    {
+      "id": "q_000562",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": true,
+      "problems": "PML is the best-supported answer (Risk & Insurance and Risk & Insurance Education Alliance quotes are accurate; a distractor in q_000583 from the same exam ties 'częściowe działanie zabezpieczeń' to the probable loss) but definitions conflict; the dispute is flagged in the EML entry, so the text does not overstate certainty. Minor: (1) PIU is listed as a source although its definition (PML with 'normalne funkcjonowanie' zabezpieczeń) contradicts the thesis and is not discussed; (2) 'EML – że zabezpieczenia działają normalnie' in whyCorrect is unattributed although Risk & Insurance (cited) calls EML 'similar to the MFL' and polisoteka.pl assigns partial/total failure to EML.",
+      "suggestedFix": "Extend the dispute note: 'Niektóre źródła definiują jednak te pojęcia inaczej (słownik PIU: PML przy normalnym funkcjonowaniu zabezpieczeń; Risk & Insurance: EML zbliżone do MFL; polisoteka.pl: częściowa lub całkowita awaria zabezpieczeń to EML), co czyni to pytanie spornym.' In whyCorrect: '…a szacowana maksymalna szkoda (EML) – według VersicherungsWiki – że zabezpieczenia działają normalnie.'"
+    },
+    {
+      "id": "q_000583",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none (Risk & Insurance: 'Possible assumes no protection', MFL stopped only by firewall/space separation; polisoteka.pl table 'Całkowita niesprawność, tylko bierne bariery' – both quoted accurately; the text itself notes sources that also assume passive failure; other three options correctly assigned to PML, expected value and loss history).",
+      "suggestedFix": ""
+    }
+  ]
+}

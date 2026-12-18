@@ -1,0 +1,45 @@
+{
+  "batch": 60,
+  "questions": [
+    {
+      "id": "q_000532",
+      "finalOptionId": "o3",
+      "verdict": "writer_correct",
+      "nonLegal": true,
+      "lawChange": null,
+      "explanation": {
+        "summary": "ALOP (Advance Loss of Profits) w ubezpieczeniach budowlano-montażowych to ubezpieczenie zysku, który inwestor traci, gdy szkoda materialna w czasie budowy lub montażu opóźni zakończenie inwestycji i rozpoczęcie działalności.",
+        "whyCorrect": "ALOP, nazywane też Delay in Start-up (opóźnienie rozruchu), dokupuje się do polisy CAR/EAR, czyli ubezpieczenia budowy lub montażu od wszystkich ryzyk, i chroni ono zysk, którego inwestor nie osiągnie, bo szkoda w mieniu na budowie opóźniła oddanie obiektu do użytku. Według dokumentu roboczego IMIA 6-48 (93) (IMIA to międzynarodowe stowarzyszenie ubezpieczycieli ryzyk technicznych) ALOP działa jak zwykłe ubezpieczenie utraty zysku, ale zaczyna obowiązywać przed faktycznym rozpoczęciem działalności, a okres odszkodowawczy (czas, za który liczy się utracony zysk) biegnie od planowanej daty zakończenia inwestycji. IMIA podkreśla, że ubezpieczonym jest inwestor, czyli przyszły użytkownik obiektu, i że ALOP obejmuje tylko opóźnienia spowodowane szkodą materialną objętą polisą CAR/EAR, a nie opóźnienia z innych przyczyn. Tak samo ujmują to polskie OWU: w OWU ryzyk budowy – montażu Warty (symbol C8392, stosowane do umów zawieranych od 17 maja 2026 r.) Sekcja III chroni planowany zysk brutto inwestora (w uproszczeniu stałe koszty działalności i zysk operacyjny), jeśli jego działalność zostanie zakłócona przez szkodę w mieniu powodującą opóźnienie robót i rozpoczęcia działalności (§ 16 ust. 1). Warta nie odpowiada przy tym za utratę zysku wskutek szkody, która nie jest objęta ubezpieczeniem robót w Sekcji I (§ 18 ust. 2 pkt 1).",
+        "whyOthersWrong": {
+          "o1": "Ryzyko błędów projektowych obejmuje się w polisie CAR/EAR osobną klauzulą rozszerzającą ochronę mienia: w OWU Warty jest to Klauzula 115 „Ryzyko projektanta”, która dotyczy szkód w obiekcie budowlanym powstałych wskutek błędów projektowych. ALOP nie określa, jakie przyczyny szkód w mieniu są objęte ochroną, tylko chroni zysk utracony z powodu opóźnienia inwestycji.",
+          "o2": "ALOP jest umową ubezpieczenia, a nie funduszem rezerwowym: inwestor płaci składkę i przenosi na ubezpieczyciela ryzyko utraty zysku, zamiast gromadzić własne rezerwy. W OWU Warty to osobna sekcja ubezpieczenia (Sekcja III) z własnym przedmiotem i zakresem ochrony (§ 16 i § 17), a nie pula pieniędzy na pokrycie szkód w kontraktach budowlanych.",
+          "o4": "ALOP nie jest limitem odpowiedzialności w polisie CAR, tylko osobną ochroną z własną sumą ubezpieczenia, która w OWU Warty powinna odpowiadać planowanemu zyskowi brutto inwestora w maksymalnym okresie odszkodowawczym (§ 19 ust. 3). Ryzyka katastroficzne, np. powódź czy trzęsienie ziemi, reguluje się w części majątkowej polisy (OWU Warty pozwalają je wyłączyć Klauzulą 009 i Klauzulą 010), a ALOP działa tylko po szkodzie objętej tą częścią."
+        },
+        "sources": [
+          {
+            "act": "IMIA 6-48 (93) E, V. K. Tavakka, „Advance Loss of Profits (ALOP)”, 1993",
+            "slug": null,
+            "provision": "części „Introduction”, „Advance Loss of Profits Insurance (ALOP)” (w tym lista innych nazw, m.in. „Delay in Start-up Coverage (DISC)”), „Terms and Conditions – The Insured”, „Perils Covered”, „Claims Handling and Loss Settlement”",
+            "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00093-4-Advance-Loss-of-Profits-6-48.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "IMIA WGP 6-53 (96) E, D. Göbel, R. Glöckler, „New Developments in Advance Loss of Profits (ALoP)”, 1996",
+            "slug": null,
+            "provision": "części „Insured Parties” i „Indemnity”",
+            "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR „WARTA” S.A., symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 16 ust. 1; § 17 ust. 1; § 18 ust. 2 pkt 1; § 19 ust. 3; Załącznik nr 1: Klauzula 009, Klauzula 010, Klauzula 115 – Ryzyko projektanta",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Brak klucza KNF (egzamin 2025-11-18). Writer w polu answerOptionId wskazał o3 (harness odczytał to jako „undefined”, prawdopodobnie przez inną nazwę pola); solver2 również wskazał o3, więc w praktyce nie ma sporu. Pojęcie z praktyki ubezpieczeń technicznych, nie z ustawy. Sprawdzono teksty: IMIA 6-48 (definicja, ubezpieczony = inwestor, ochrona tylko opóźnień po szkodzie materialnej z CAR/EAR, okres odszkodowawczy od planowanej daty zakończenia), IMIA 6-53 (Insured Parties, Indemnity) oraz aktualne OWU Warty C8392 (Sekcja III § 16–19, Klauzule 009, 010, 115). W stosunku do szkicu writera dodano OWU Warty jako polskie źródło i doprecyzowano nazwę „Delay in Start-up” zgodnie z IMIA (writer pisał „DSU”; IMIA 6-48 podaje „DISC”)."
+    }
+  ]
+}

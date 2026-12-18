@@ -1,0 +1,85 @@
+{
+ "batch": 23,
+ "results": [
+  {
+   "id": "q_000165",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer verified against the UKNF PDF (downloaded 2026-12-16, p. 4, Tabela 1): 2024 = 26 osoby fizyczne + 28 osoby prawne = 54; 56 with reinsurance (2); +~15% vs 2023 (47), -5.3% vs 2022 (57) all match. Both URLs respond and point to the report. Style only: summary repeats 'w 2024 roku w 2024 r.'.",
+   "suggestedFix": "Optional: reword summary to 'Według raportu UKNF o stanie rynku brokerskiego za 2024 r. wydano w tym roku 54 zezwolenia ...'. Optional: note that 74 in the report is the number of exam exemptions concerning insurance (s. 26), not permits."
+  },
+  {
+   "id": "q_000181",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Content correct: art. 62 ust. 2 pkt 3, art. 3 ust. 1 pkt 12, art. 26, art. 34 ust. 1, art. 70 ust. 1, art. 81 ust. 1, art. 28 ust. 4, art. 81 ust. 3, art. 30 ust. 1 pkt 2 all checked in t.j. Dz.U. 2026 poz. 12 and say what is claimed. Only nit: sources array lists art. 62, 3 and 26 but not the other provisions cited in the text (art. 34, 70, 81, 28, 30).",
+   "suggestedFix": "Optional: add art. 34 ust. 1, art. 70 ust. 1, art. 81 ust. 1 and 3, art. 28 ust. 4, art. 30 ust. 1 pkt 2 to sources (same act/URL)."
+  },
+  {
+   "id": "q_000199",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. § 4 ust. 1 and 2 of rozp. MF z 18.05.2018 (t.j. Dz.U. 2025 poz. 1466) match verbatim: 1 564 610 / 2 315 610 euro, 12 months, NBP rate first published in the year of the contract; amendment Dz.U. 2024 poz. 1431 in force 9.10.2024, serving Commission Delegated Regulation (EU) 2024/896; same amounts in IDD art. 10(4) consolidated text; no later amendments; art. 28 ust. 1 and 4 of the act confirmed.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000202",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Content correct. Art. 81 ust. 1-3 confirmed; regulation (not in library) fetched from api.sejm.gov.pl: t.j. Dz.U. 2022 poz. 2451, status IN_FORCE, only amendment Dz.U. 2021 poz. 1963, no newer implementing act listed for the statute. § 2 ust. 4 pkt 1, § 5 ust. 1-2, § 6 ust. 1, 6, 7 say what is claimed; the paper-printout exception (§ 6 ust. 7) is described accurately and does not make the 'paper form' option correct. Nits: (1) sources mix URLs for the same act (DU/2019/329 for § 5, DU/2022/2451 for the rest); (2) internal notes say the 2021 amendment 'wprowadziła § 6 ust. 6 i 7' whereas the t.j. footnote says 'w brzmieniu ustalonym' (reworded, not added), and notes use a positional phrase 'pierwsze twierdzenie' (notes only, not in the explanation).",
+   "suggestedFix": "Optional: use one URL (https://eli.gov.pl/eli/DU/2022/2451 or /DU/2019/329) for all three regulation sources; in notes replace 'wprowadziła' with 'nadała nowe brzmienie' and drop 'pierwsze twierdzenie'."
+  },
+  {
+   "id": "q_000214",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer (KNF) and all provisions verified: art. 46 ust. 1 and 3, art. 50 ust. 1, 3-5, art. 3 ust. 1 pkt 12, art. 66 ust. 1, art. 67. One imprecise parenthetical definition in whyCorrect: 'zasady dobra ogólnego, czyli przepisy, które państwo przyjmujące stosuje w interesie publicznym, np. dla ochrony klientów'. The act has its own legal definition (art. 3 ust. 1 pkt 23): 'podstawowe normy prawne dotyczące wykonywania dystrybucji ubezpieczeń lub dystrybucji reasekuracji na terytorium danego państwa członkowskiego UE, przeznaczone dla podmiotów mających siedzibę lub miejsce zamieszkania w innym państwie członkowskim...'. The gloss adds elements absent from the statute ('interes publiczny', 'ochrona klientów') and drops the statutory ones; the definitions in art. 3 are examinable, so a learner may memorise the wrong definition. Flagged major under the 'imprecise definition / when unsure' rule; everything else is accurate. Nit: art. 67 is cited in the text but missing from sources.",
+   "suggestedFix": "Replace the gloss with the statutory definition, e.g.: '...i wskazuje mu zasady dobra ogólnego, czyli podstawowe normy prawne dotyczące wykonywania dystrybucji ubezpieczeń w państwie przyjmującym, przeznaczone dla podmiotów z innych państw członkowskich (art. 3 ust. 1 pkt 23, art. 50 ust. 4–5).' Add art. 3 ust. 1 pkt 23 and art. 67 to sources."
+  },
+  {
+   "id": "q_000257",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Content correct: art. 32 ust. 1 pkt 4 quoted accurately (sufficient number, explanation of basis, waiver in documentary form); IDD art. 20 ust. 3 exists and supports the claim. Style nit: the phrase in quotation marks „wystarczającej liczbie umów ubezpieczeń dostępnych na rynku” is grammatically adapted; the directive reads 'na podstawie wystarczającej liczby umów ubezpieczeń dostępnych na rynku'.",
+   "suggestedFix": "Optional: quote exactly ('...na podstawie „wystarczającej liczby umów ubezpieczeń dostępnych na rynku”') or drop the quotation marks."
+  },
+  {
+   "id": "q_000263",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 32 ust. 3 pkt 1, ust. 3a and ust. 3b pkt 1-4 match the text of t.j. Dz.U. 2026 poz. 12; all three wrong options are correctly refuted.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000267",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 32 ust. 2, art. 32 ust. 1 pkt 6 and 7, art. 3 ust. 1 pkt 21 and załącznik dział I grupa 3 of the insurance activity act (t.j. Dz.U. 2025 poz. 1526) all say what is claimed; no other cost/commission disclosure duty for brokers found in the distribution act.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000289",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 32 ust. 3 pkt 4 (10 years from the end of cooperation with the client) and art. 27 ust. 1 confirmed.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000320",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer is the only possible one: art. 30 ust. 1 pkt 1, 3 and 4 in conjunction with ust. 6 expressly prohibit the other three options; all provisions quoted accurately. Wording nit: art. 30 ust. 6 refers literally only to ust. 1, while the exception for insurance contracts is in ust. 2 pkt 1; the text says the exception applies 'przy odpowiednim stosowaniu przepisu' without telling the learner that this is a conclusion from interpretation (ust. 2 delimits the scope of the ban in ust. 1 pkt 2), not an explicit cross-reference. The conclusion itself is sound and not seriously contestable.",
+   "suggestedFix": "Optional: 'Art. 30 ust. 6 odsyła wprost tylko do ust. 1, ale ust. 2 określa zakres zakazu z ust. 1 pkt 2, więc przy odpowiednim stosowaniu wyjątek ten obejmuje także członków organów brokera.'"
+  }
+ ]
+}

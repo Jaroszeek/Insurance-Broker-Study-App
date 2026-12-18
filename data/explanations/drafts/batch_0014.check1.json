@@ -1,0 +1,85 @@
+{
+  "batch": 14,
+  "results": [
+    {
+      "id": "q_000021",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (zasada winy) poprawna i pewna: art. 415 k.c. otwiera tytuł VI „Czyny niedozwolone”; art. 435 § 1, art. 436 § 1, art. 472 i art. 355 § 1 k.c. istnieją i mówią to, co podano (t.j. Dz.U. 2026 poz. 795; jedyna późniejsza zmiana, Dz.U. 2026 poz. 507, dotyczy tylko art. 860 i wchodzi w życie 2028-11-01). URL działa (HTTP 200). Forma poprawna. Błąd (major): w uzasadnieniu wariantu o zasadzie ryzyka przesłanki zwalniające oddano nieściśle – „wyłącznej winy poszkodowanego lub osoby trzeciej”. Art. 435 § 1 k.c. zwalnia tylko wtedy, gdy szkoda nastąpiła wyłącznie z winy osoby trzeciej, „za którą nie ponosi odpowiedzialności” (wina np. pracownika czy podwykonawcy nie zwalnia). Pominięcie tego zastrzeżenia zawyża zakres zwolnienia i może zmylić uczącego się. Drobne: art. 355 k.c. jest powołany w tekście, a nie ma go w sources.",
+      "suggestedFix": "whyOthersWrong.o2: „Odpowiedzialność na zasadzie ryzyka jest niezależna od winy i wyłączona tylko w ściśle określonych przypadkach – np. według art. 435 § 1 k.c. wtedy, gdy szkoda nastąpiła wskutek siły wyższej albo wyłącznie z winy poszkodowanego lub osoby trzeciej, za którą odpowiedzialny nie ponosi odpowiedzialności. Przewidują ją przepisy szczególne, np. art. 435 i art. 436 k.c. To wyjątek, a nie podstawowa zasada odpowiedzialności deliktowej.” Dopisać art. 355 § 1 k.c. do sources."
+    },
+    {
+      "id": "q_000024",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (forma dokumentowa) poprawna i pewna: art. 77², art. 77³, art. 78 § 1, art. 78¹ § 1 i art. 81 k.c. istnieją, brzmią jak podano i obowiązują (t.j. Dz.U. 2026 poz. 795). URL działa. Forma poprawna. Błąd (major): w uzasadnieniu wariantu o dacie pewnej zdefiniowano ją jako „urzędowe potwierdzenie daty czynności”, a jako przykłady tego potwierdzenia podano wzmiankę notariusza i kwalifikowany elektroniczny znacznik czasu. Według art. 81 k.c. urzędowe poświadczenie daty to § 1, natomiast przypadki z § 2 to odrębne („także”) sposoby uzyskania daty pewnej; kwalifikowany elektroniczny znacznik czasu nie jest poświadczeniem urzędowym (wydaje go kwalifikowany dostawca usług zaufania). Definicja w nawiasie jest więc nieścisła prawnie. Drobne: ustawa mówi „poświadczenie”, nie „potwierdzenie”; w sources jest tylko art. 81 § 2 pkt 3, a tekst powołuje też wzmiankę notariusza (§ 2 pkt 2).",
+      "suggestedFix": "whyOthersWrong.o3: „Data pewna to data czynności potwierdzona w sposób skuteczny także wobec osób, które w czynności nie uczestniczyły. Daje ją urzędowe poświadczenie daty (art. 81 § 1 k.c.), a także m.in. wzmianka notariusza lub organu państwowego na dokumencie albo opatrzenie dokumentu elektronicznego kwalifikowanym elektronicznym znacznikiem czasu (art. 81 § 2 pkt 2 i 3 k.c.). Samo wysłanie e-maila nie nadaje oświadczeniu daty pewnej.” W sources: „art. 81 § 1 i § 2 pkt 2 i 3”."
+    },
+    {
+      "id": "q_000027",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Art. 483 § 1 i art. 484 § 1 zd. 2 k.c. zacytowane wiernie, obowiązują (t.j. Dz.U. 2026 poz. 795); trzy pozostałe warianty omówione poprawnie, forma poprawna, URL działa. Drobiazg stylistyczny: „Przepis jest względny (dyspozytywny), czyli strony mogą go zmienić” – strony nie zmieniają przepisu, tylko mogą umówić się inaczej (sens wyjaśnia dalsza część zdania).",
+      "suggestedFix": "Opcjonalnie: „Przepis jest jednak względny (dyspozytywny), czyli strony mogą umówić się inaczej – mogą w umowie zastrzec prawo do dochodzenia odszkodowania przewyższającego karę.”"
+    },
+    {
+      "id": "q_000061",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Ustawy o księgach wieczystych i hipotece nie ma w bibliotece; art. 89 ust. 1 i 2 sprawdzono w PDF tekstu jednolitego Dz.U. 2026 poz. 1066 (api.sejm.gov.pl, stan prawny 2026-07-21, IN_FORCE) – brzmienie dokładnie takie, jak w wyjaśnieniu (w tym raty „w miarę przywracania nieruchomości do stanu poprzedniego” i zgoda wierzyciela przy wypłacie na inne cele). Po dacie tekstu jednolitego brak zmian w mocy (Dz.U. 2025 poz. 1669 i poz. 1792 wchodzą w życie dopiero w 2027 r.). Oba adresy ELI działają (HTTP 200). Drobne: dwa wpisy sources dla tego samego aktu mają różne adresy (raz ELI aktu pierwotnego DU/1982/147, raz tekstu jednolitego DU/2026/1066) – warto ujednolicić; akt warto dodać do research/law.",
+      "suggestedFix": "Ujednolicić url w obu wpisach sources (np. https://eli.gov.pl/eli/DU/1982/147, jak przy pozostałych aktach). Dodać ustawę o księgach wieczystych i hipotece do biblioteki."
+    },
+    {
+      "id": "q_000080",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Art. 95 § 1, art. 96, art. 98 zd. 1 i 2 oraz art. 99 § 2 k.c. istnieją, zacytowane wiernie, obowiązują; trzy pozostałe warianty omówione poprawnie; forma poprawna. Drobiazg językowy w whyCorrect: „Pełnomocnictwo ogólne trzeba udzielić” – błąd składni (powinien być dopełniacz).",
+      "suggestedFix": "„Pełnomocnictwa ogólnego trzeba udzielić na piśmie pod rygorem nieważności (art. 99 § 2 k.c.).”"
+    },
+    {
+      "id": "q_000119",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 384 § 1 k.c. w obowiązującym brzmieniu (t.j. Dz.U. 2026 poz. 795): „jeżeli został jej doręczony przed zawarciem umowy” – treść pytania powtarza przepis dosłownie. § 2 (zwyczaj, wyłączenie umów konsumenckich z wyjątkiem drobnych, bieżących spraw – oddane przez „co do zasady”) i § 4 (wzorzec elektroniczny – udostępnienie przed zawarciem umowy) opisane poprawnie. Trzy pozostałe warianty omówione poprawnie, forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000139",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 442¹ § 2, § 3 i § 4 k.c., art. 117 § 2 k.c. oraz art. 7 § 1 k.k. (t.j. Dz.U. 2026 poz. 1342; zmiana Dz.U. 2026 poz. 1466 nie dotyczy art. 7) istnieją i mówią to, co podano. § 2 mówi ogólnie o „szkodzie”, bez rozróżnienia rodzaju szkody i osoby poszkodowanego. Trzy pozostałe warianty omówione poprawnie, forma poprawna, adresy działają.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000171",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 434, art. 336 i art. 337 k.c. istnieją i mówią to, co podano (odpowiada samoistny posiadacz; zwolnienie, gdy zdarzenie nie wynikło ani z braku utrzymania budowli w należytym stanie, ani z wady w budowie; oddanie w posiadanie zależne nie pozbawia posiadania samoistnego). Trzy pozostałe warianty omówione poprawnie, forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000182",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Wybrana odpowiedź powtarza art. 366 § 1 k.c.; art. 366 § 2, art. 376 § 1 i art. 379 § 1 k.c. istnieją i mówią to, co podano. Trzy pozostałe warianty omówione poprawnie (ograniczenie do udziału = dług podzielony z art. 379, nie solidarność), forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000193",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 444 § 3 k.c. zacytowany dosłownie, art. 444 § 2 k.c. zgodny. Art. 322 k.p.c. (t.j. Dz.U. 2026 poz. 468) oddany wiernie; żadna z późniejszych zmian k.p.c. w bibliotece go nie dotyczy. Trzy pozostałe warianty omówione poprawnie, forma poprawna, adresy działają.",
+      "suggestedFix": ""
+    }
+  ]
+}

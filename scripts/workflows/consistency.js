@@ -1,7 +1,7 @@
 export const meta = {
   name: 'knf-consistency',
   description: 'Check that related KNF questions (similar text, same options, EML/PML/MPL family) have consistent answers and explanations',
-  phases: [{ title: 'Check', detail: 'one strongest-model agent per group file', model: 'fable' }],
+  phases: [{ title: 'Check', detail: 'one agent (strongest available model) per group file' }],
 }
 
 // args: {today, files: ["data/consistency/group_01.json", ...]}
@@ -24,5 +24,5 @@ For every group:
 3. Where they disagree, decide from the sources which is right: law library ${ROOT}/research/law/INDEX.md and research/law/<slug>/text.txt; official websites (isap.sejm.gov.pl, eur-lex.europa.eu, knf.gov.pl, ufg.pl, rf.gov.pl, insurers' current OWU) — law in force on ${args.today}. KNF keys from the exam day are strong evidence of the exam convention for market terms.
 Return one result per question in the file: verdict "ok" (answer and explanation consistent and correct), "wrong_answer" (app answer wrong; give correctOptionId), "wrong_explanation" (answer right but the explanation contradicts a sibling or the sources; say exactly what), or "uncertain" (sources genuinely conflict; say why). Be concrete in "problem". Do not edit any files.`
 
-return await pipeline(args.files, f => agent(prompt(f), { label: `consistency ${f.split('/').pop()}`, phase: 'Check', schema: SCHEMA, model: 'fable' })
+return await pipeline(args.files, f => agent(prompt(f), { label: `consistency ${f.split('/').pop()}`, phase: 'Check', schema: SCHEMA, model: args.model || undefined })
   .then(r => ({ file: f, results: r && r.results })))

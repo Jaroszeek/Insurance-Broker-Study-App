@@ -5,9 +5,9 @@ export const meta = {
     { title: 'Write', detail: 'blind writer per batch of 10 (no key in prompt)' },
     { title: 'Solve2', detail: 'independent blind solver for questions without a KNF key' },
     { title: 'Reconcile', detail: 'disagreements with the KNF key / second solver' },
-    { title: 'Check', detail: 'adversarial checker on the strongest model', model: 'fable' },
+    { title: 'Check', detail: 'adversarial checker on the strongest available model' },
     { title: 'Fix', detail: 'writer fixes problems (max 2 rounds)' },
-    { title: 'LawCheck', detail: 'second independent checker for changed_by_law', model: 'fable' },
+    { title: 'LawCheck', detail: 'second independent checker for changed_by_law' },
   ],
 }
 
@@ -19,7 +19,36 @@ const V = args.variant ? '.' + args.variant : ''
 const p4 = n => String(n).padStart(4, '0')
 const IN = b => `${ROOT}/data/explanations/input/batch_${p4(b)}.json`
 const D = (b, kind) => `${ROOT}/data/explanations/drafts/batch_${p4(b)}${V}.${kind}.json`
-const CHECKER_MODEL = 'fable'
+// Strongest AVAILABLE model: Fable 5.2 until its usage limit ran out (2026-12-16 04:04, resets 2026-12-18 15:00);
+// since then the session model (Opus 5.5). args.checkerModel can set it explicitly.
+const CHECKER_MODEL = args.checkerModel === undefined ? 'fable' : (args.checkerModel || undefined)
+// Checker/law checker: strongest model first; if that agent fails (e.g. its usage limit ran out), the session model.
+async function strongAgent(prompt, opts) {
+  if (CHECKER_MODEL) {
+    const r = await agent(prompt, { ...opts, model: CHECKER_MODEL })
+    if (r) return r
+    log(`${opts.label}: ${CHECKER_MODEL} unavailable, fallback to the session model`)
+  }
+  return agent(prompt, { ...opts, label: opts.label + ' (fallback)' })
+}
+
+// Resume (after a usage limit): bt.r holds recorded results of finished steps (scripts/resume_state.py), replayed
+// instead of calling an agent; only missing steps run live. Compact encoding, ids in Object.keys(keys) order:
+// answers "3h2m--" (option digit + confidence, "--" = none), checks "1n-0Mu..." (ok, severity, uncertain; "..." = not checked).
+const CONF = { h: 'high', m: 'medium', l: 'low' }, SEV = { n: 'none', m: 'minor', M: 'major', c: 'critical' }
+function decodeResume(r, ids) {
+  if (!r) return {}
+  const ans = s => ({ answers: ids.map((id, i) => [id, s.substr(2 * i, 2)]).filter(([, t]) => t[0] !== '-').map(([id, t]) => ({ id, optionId: 'o' + t[0], confidence: CONF[t[1]] })) })
+  const chk = s => ({ results: ids.map((id, i) => [id, s.substr(3 * i, 3)]).filter(([, t]) => t[0] !== '.').map(([id, t]) => ({ id, ok: t[0] === '1', severity: SEV[t[1]], answerUncertain: t[2] === 'u', problems: '' })) })
+  const out = {}
+  for (const [k, v] of Object.entries(r)) {
+    if (k === 'write' || k === 'solve2' || k.startsWith('fix')) out[k] = v === null ? null : ans(v)
+    else if (k.startsWith('check')) out[k] = chk(v)
+    else if (k === 'reconcile') out[k] = { decisions: v.map(([i, o, verdict]) => ({ id: ids[i], finalOptionId: 'o' + o, verdict })) }
+    else if (k === 'lawcheck') out[k] = { results: v.map(([i, agree, status]) => ({ id: ids[i], agree: !!agree, status, notes: '' })) }
+  }
+  return out
+}
 
 const ANSWERS = {
   type: 'object',
@@ -160,10 +189,12 @@ Return the results.`
 
 async function runBatch(bt) {
   const b = bt.b, keys = bt.keys, ids = Object.keys(keys)
+  const R0 = decodeResume(bt.r, ids)
+  const run = (kind, fn) => (kind in R0 ? Promise.resolve(R0[kind]) : fn())
   const solveIds = args.solveAll ? ids : ids.filter(id => !keys[id])
   const [W, S] = await Promise.all([
-    agent(writerPrompt(b), { label: `write ${b}`, phase: 'Write', schema: ANSWERS }),
-    solveIds.length ? agent(solver2Prompt(b, solveIds), { label: `solve2 ${b}`, phase: 'Solve2', schema: ANSWERS }) : Promise.resolve(null),
+    run('write', () => agent(writerPrompt(b), { label: `write ${b}`, phase: 'Write', schema: ANSWERS })),
+    solveIds.length ? run('solve2', () => agent(solver2Prompt(b, solveIds), { label: `solve2 ${b}`, phase: 'Solve2', schema: ANSWERS })) : Promise.resolve(null),
   ])
   if (!W) return { b, failed: 'writer' }
   const wa = Object.fromEntries(W.answers.map(a => [a.id, a.optionId]))
@@ -176,7 +207,7 @@ async function runBatch(bt) {
   }
   const final = { ...wa }, file = Object.fromEntries(ids.map(id => [id, D(b, 'writer')])), verdict = {}
   if (disputes.length) {
-    const R = await agent(reconcilePrompt(b, disputes), { label: `reconcile ${b}`, phase: 'Reconcile', schema: DECISIONS })
+    const R = await run('reconcile', () => agent(reconcilePrompt(b, disputes), { label: `reconcile ${b}`, phase: 'Reconcile', schema: DECISIONS }))
     if (R) for (const d of R.decisions) { final[d.id] = d.finalOptionId; file[d.id] = D(b, 'reconcile'); verdict[d.id] = d.verdict }
   }
   const lowConf = Object.fromEntries(W.answers.filter(a => a.confidence === 'low').map(a => [a.id, true]))
@@ -198,19 +229,19 @@ async function runBatch(bt) {
   const checkLog = {}
   while (pending.length && round <= 3) {
     const items = pending.map(id => ({ id, final: final[id], key: keys[id], status: statusOf(id), file: file[id] }))
-    const C = await agent(checkPrompt(b, items, round), { label: `check${round} ${b}`, phase: 'Check', schema: CHECKS, model: CHECKER_MODEL })
+    const C = await run('check' + round, () => strongAgent(checkPrompt(b, items, round), { label: `check${round} ${b}`, phase: 'Check', schema: CHECKS }))
     if (!C) break
     const failed = C.results.filter(r => !r.ok).map(r => r.id).filter(id => pending.includes(id))
     for (const r of C.results) checkLog[r.id] = { round, ok: r.ok, severity: r.severity, answerUncertain: !!r.answerUncertain }
     if (!failed.length || round === 3) { pending = failed; break }
-    const F = await agent(fixPrompt(b, failed.map(id => ({ id, file: file[id] })), round), { label: `fix${round} ${b}`, phase: 'Fix', schema: ANSWERS })
+    const F = await run('fix' + round, () => agent(fixPrompt(b, failed.map(id => ({ id, file: file[id] })), round), { label: `fix${round} ${b}`, phase: 'Fix', schema: ANSWERS }))
     if (F) for (const a of F.answers) { if (failed.includes(a.id)) { final[a.id] = a.optionId; file[a.id] = D(b, 'fix' + round) } }
     pending = failed; round++
   }
   const lawItems = ids.filter(id => ['law_changed', 'obsolete'].includes(verdict[id]) && !pending.includes(id))
     .map(id => ({ id, key: keys[id], final: final[id], verdict: verdict[id], dates: '' }))
   let law = null
-  if (lawItems.length) law = await agent(lawPrompt(b, lawItems), { label: `lawcheck ${b}`, phase: 'LawCheck', schema: LAW, model: CHECKER_MODEL })
+  if (lawItems.length) law = await run('lawcheck', () => strongAgent(lawPrompt(b, lawItems), { label: `lawcheck ${b}`, phase: 'LawCheck', schema: LAW }))
   return { b, final, verdict, unresolved: pending, checks: checkLog, law: law && law.results, solver2: s2all, writer: wa }
 }
 

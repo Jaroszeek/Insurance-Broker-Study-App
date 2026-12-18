@@ -1,0 +1,154 @@
+{
+  "batch": 45,
+  "questions": [
+    {
+      "id": "q_000395",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Ubezpieczenie maszyn od awarii (MB) pokrywa nagłe uszkodzenia maszyn z przyczyn wewnętrznych powstałe w czasie ich pracy, czyli szkody, których polisa ogniowa nie obejmuje.",
+        "whyCorrect": "Ubezpieczenie maszyn od awarii (Machinery Breakdown, MB) obejmuje nagłe i nieprzewidziane szkody związane z eksploatacją maszyn, wynikające przede wszystkim z przyczyn wewnętrznych. Przykładowo OWU maszyn od uszkodzeń PZU (§ 4 ust. 1–2) wymieniają błędy konstrukcyjne, wadliwy materiał, działanie sił odśrodkowych, nadmierne ciśnienie lub temperaturę wewnątrz maszyny i błędy w obsłudze. Polisa ogniowa takich szkód nie obejmuje: w OWU PZU mienia od ognia i innych żywiołów wariant od ryzyk nazwanych chroni tylko przed zdarzeniami wymienionymi w § 4 ust. 2, takimi jak ogień, eksplozja, zalanie czy uderzenie pojazdu, i nie ma wśród nich awarii mechanicznej maszyny. Nawet wariant od wszystkich ryzyk (ochrona od każdego zdarzenia, którego OWU wprost nie wyłączają) wyłącza szkody w maszynach powstałe w wyniku awarii elektrycznych lub mechanicznych, z zastrzeżeniem dokupionej klauzuli przepięć, czyli rozszerzenia o szkody od nagłej zmiany napięcia (§ 6 ust. 2 pkt 5, § 4 ust. 4 pkt 1). Pęknięcie wału turbiny sprężarki wskutek nagłej awarii wewnętrznej podczas normalnej pracy jest więc typową szkodą likwidowaną z polisy MB.",
+        "whyOthersWrong": {
+          "o2": "Zniszczenie silnika prasy w pożarze hali to klasyczna szkoda z polisy ogniowej, bo ogień jest jej podstawowym ryzykiem (OWU PZU mienia od ognia, § 4 ust. 2 pkt 1). OWU MB wprost wyłączają szkody spowodowane ogniem (OWU PZU maszyn od uszkodzeń, § 5 ust. 2 pkt 2).",
+          "o3": "Zalanie panelu sterowania wodą z wadliwej instalacji tryskaczowej to w polisie mienia ryzyko zalania, które obejmuje m.in. awarię instalacji i samoczynne uruchomienie tryskaczy (OWU PZU mienia od ognia, § 2 pkt 77, § 4 ust. 2 pkt 20). OWU MB wyłączają szkody od wody z instalacji i od samoczynnego otworzenia się główek tryskaczowych (OWU PZU maszyn od uszkodzeń, § 5 ust. 2 pkt 2).",
+          "o4": "Uderzenie maszyny wózkiem widłowym to zdarzenie zewnętrzne, a nie awaria wewnętrzna, i w OWU PZU mienia od ognia mieści się już w podstawowym zakresie jako uderzenie pojazdu (§ 4 ust. 2 pkt 15), czyli bezpośrednie uderzenie pojazdu mechanicznego w ubezpieczone mienie (§ 2 pkt 61), przy czym wózki widłowe są tam wprost zaliczone do pojazdów mechanicznych (§ 2 pkt 42). Umyślne zniszczenie mienia przez pracownika, który w tych OWU jest osobą trzecią (każdą osobą niebędącą ubezpieczającym ani ubezpieczonym, § 2 pkt 38), to ponadto dewastacja, o którą polisę mienia można rozszerzyć klauzulą dodatkową (§ 2 pkt 10, § 4 ust. 4 pkt 3). Niektóre OWU MB też obejmują celowe zniszczenie przez osoby trzecie (OWU PZU maszyn od uszkodzeń, § 4 ust. 2 pkt 4), ale nie jest to szkoda, która trafia do MB zamiast do polisy mienia."
+        },
+        "sources": [
+          {
+            "act": "Ogólne warunki ubezpieczenia maszyn od uszkodzeń PZU SA (uchwała nr UZ/432/2007 z 26.07.2007 r. ze zmianami, ostatnio uchwałą nr UZ/215/2018 z 6.07.2018 r.; wersja „od 15.09.2018 r.” udostępniona jako aktualna na stronie produktu)",
+            "slug": null,
+            "provision": "§ 4 ust. 1 i ust. 2 pkt 1, 3, 4, 5 i 7; § 5 ust. 2 pkt 2",
+            "url": "https://www.pzu.pl/_fileserver/item/1515499",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 4 ust. 2 (w tym pkt 1, 4, 15 i 20); § 4 ust. 4 pkt 1 i 3; § 6 ust. 2 pkt 5; § 2 pkt 10, 38, 42, 61 i 77",
+            "url": "https://www.pzu.pl/_fileserver/item/1549138",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Za recenzentem (sprawdzone w tekście OWU PZU mienia od ognia): 1) w whyCorrect usunięto nieprawdziwe twierdzenie, że wariant od ryzyk nazwanych obejmuje „wyłącznie zdarzenia zewnętrzne” (lista w § 4 ust. 2 zawiera eksplozję, która wg § 2 pkt 15 obejmuje też rozerwanie zbiorników ciśnieniowych i implozję); teraz: ochrona tylko od zdarzeń z listy, wśród których nie ma awarii mechanicznej; dodano zastrzeżenie klauzuli przepięć do wyłączenia z § 6 ust. 2 pkt 5. 2) Przepisano wyjaśnienie dla uderzenia wózkiem widłowym: w OWU PZU to ryzyko „uderzenia pojazdu” z podstawowego zakresu (§ 4 ust. 2 pkt 15, § 2 pkt 61, wózki widłowe w § 2 pkt 42), pracownik jest osobą trzecią (§ 2 pkt 38), a dewastacja to dodatkowo klauzula (§ 2 pkt 10, § 4 ust. 4 pkt 3); usunięto zdanie, że „kwalifikacja zależy od konkretnych polis”. Uzupełniono źródła. Odpowiedź bez zmian; pewność podniesiona do high, bo rozgraniczenie awaria wewnętrzna → MB jest jednoznaczne, a pozostałe zdarzenia mieszczą się w polisie mienia."
+    },
+    {
+      "id": "q_000403",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Standardowa polisa mienia od ognia i innych zdarzeń losowych pokrywa, poza samą szkodą, także koszty uprzątnięcia pozostałości po szkodzie do określonego limitu.",
+        "whyCorrect": "Ogólne warunki ubezpieczenia (OWU) mienia oprócz odszkodowania za zniszczone lub uszkodzone mienie przewidują zwrot niektórych kosztów wynikłych ze szkody. Przykładowo w OWU PZU mienia od ognia i innych żywiołów (§ 5 ust. 4 pkt 1) ubezpieczyciel pokrywa w ramach sumy ubezpieczenia uzasadnione i udokumentowane koszty uprzątnięcia pozostałości po szkodzie: rozbiórki, demontażu i wywozu odpadów oraz ich składowania lub utylizacji. Limit wynosi 10% wartości szkody, nie więcej niż 1 000 000 zł na wszystkie szkody w okresie ubezpieczenia i nie więcej niż suma ubezpieczenia. Za dodatkową składką można wykupić klauzulę kosztów uprzątnięcia pozostałości po szkodzie, która daje osobny, ustalony w umowie limit ponad sumę ubezpieczenia (§ 5 ust. 6 pkt 1 i Załącznik nr 1 do OWU). Koszty uprzątnięcia są więc zwykle objęte ochroną, ale tylko do ustalonego limitu.",
+        "whyOthersWrong": {
+          "o2": "Utracony zysk z powodu przerwy w działalności to przedmiot odrębnego ubezpieczenia utraty zysku (business interruption). Standardowa polisa mienia go nie obejmuje: w OWU PZU szkoda to utrata, uszkodzenie lub zniszczenie mienia „z wyłączeniem utraconych korzyści” (§ 2 pkt 52), a dokupić można jedynie klauzule stałych lub dodatkowych kosztów działalności gospodarczej (§ 4 ust. 4 pkt 6–7).",
+          "o3": "Normalne zużycie i starzenie się mienia to przewidywalny, stopniowy proces, a nie nagłe i niepewne zdarzenie, jakim według OWU PZU jest wypadek ubezpieczeniowy (§ 2 pkt 74). Zużycie jest wyłączone nawet w wariancie od wszystkich ryzyk (§ 6 ust. 3 pkt 3 lit. a OWU PZU), a w wariancie od ryzyk nazwanych nie ma go na liście zdarzeń (§ 4 ust. 2).",
+          "o4": "Ubezpieczyciel nie pokrywa skutków ustalenia zbyt niskiej sumy ubezpieczenia, czyli niedoubezpieczenia. Przeciwnie: jeżeli suma ubezpieczenia jest niższa niż wartość mienia w dniu zawarcia umowy, odszkodowanie co do zasady zmniejsza się proporcjonalnie, w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości ubezpieczonego mienia (OWU PZU, § 19 ust. 11), a brakującą część ponosi sam ubezpieczony. OWU przewidują od tej zasady tylko wyjątki, np. ubezpieczenie na pierwsze ryzyko (suma ustalona niezależnie od pełnej wartości mienia) albo szkodę nieprzekraczającą 10 000 zł (§ 19 ust. 13)."
+        },
+        "sources": [
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 5 ust. 4 pkt 1 i ust. 6 pkt 1; Załącznik nr 1 – klauzula kosztów uprzątnięcia pozostałości po szkodzie",
+            "url": "https://www.pzu.pl/_fileserver/item/1549138",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 2 pkt 52 i 74; § 4 ust. 2; § 4 ust. 4 pkt 6–7; § 6 ust. 3 pkt 3 lit. a; § 19 ust. 11 i 13",
+            "url": "https://www.pzu.pl/_fileserver/item/1549138",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Za recenzentem (sprawdzone w tekście OWU): 1) w wyjaśnieniu o niedoubezpieczeniu zastąpiono „rzeczywistą wartość mienia” (w OWU to odrębna podstawa wyceny z § 2 pkt 70, po potrąceniu zużycia) brzmieniem § 19 ust. 11: proporcja sumy ubezpieczenia do faktycznej wartości mienia, przy niedoubezpieczeniu względem wartości z dnia zawarcia umowy; dodano wyjątki z § 19 ust. 13. 2) W whyCorrect poprawiono opis klauzuli: nie „podwyższa limitu”, lecz daje osobny limit ponad sumę ubezpieczenia; dopisano, że limit z § 5 ust. 4 pkt 1 nie przekracza też sumy ubezpieczenia. 3) Wzmocniono wyjaśnienia dla utraconego zysku (§ 2 pkt 52: szkoda bez utraconych korzyści) i zużycia (§ 2 pkt 74: wypadek ubezpieczeniowy jest nagły). Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000406",
+      "finalOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Taryfy i wysokość składek za ubezpieczenia obowiązkowe, w tym za OC doradcy restrukturyzacyjnego, ustala zakład ubezpieczeń.",
+        "whyCorrect": "Według art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK taryfy oraz wysokość składek ubezpieczeniowych za ubezpieczenia obowiązkowe ustala zakład ubezpieczeń. Taryfa to cennik składek. OC osoby z licencją doradcy restrukturyzacyjnego i spółki handlowej pełniących funkcję w postępowaniu restrukturyzacyjnym, upadłościowym lub egzekucyjnym jest ubezpieczeniem obowiązkowym z art. 4 pkt 4 tej ustawy, czyli wynikającym z odrębnej ustawy: rozporządzenie o tym ubezpieczeniu wydano na podstawie art. 17a ust. 2 ustawy z dnia 15 czerwca 2007 r. o licencji doradcy restrukturyzacyjnego. Samo rozporządzenie Ministra Finansów z dnia 23 grudnia 2019 r. (Dz.U. 2019 poz. 2527) określa tylko zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (§ 1), a o składkach nie mówi. Zasadę potwierdza art. 33 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: zakład ubezpieczeń ustala wysokość składek po ocenie ryzyka.",
+        "whyOthersWrong": {
+          "o1": "Komisja Nadzoru Finansowego nadzoruje rynek ubezpieczeń, ale nie ustala taryf ani składek. Ustawa o ubezpieczeniach obowiązkowych powierza to zakładowi ubezpieczeń (art. 8 ust. 1).",
+          "o2": "Minister Finansów, kierujący działem administracji rządowej „instytucje finansowe” (czyli jako minister właściwy do spraw instytucji finansowych), wydał rozporządzenie z 23 grudnia 2019 r., które określa zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (§ 1). Taryf ani wysokości składek rozporządzenie nie ustala, bo art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych powierza to zakładowi ubezpieczeń.",
+          "o4": "Ani ustawa o ubezpieczeniach obowiązkowych, ani rozporządzenie z 23 grudnia 2019 r. nie dają ministrowi zajmującemu się sprawami upadłości i restrukturyzacji prawa do ustalania składek. Zgodnie z art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych robi to zakład ubezpieczeń."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 8 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 4 pkt 4",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 23 grudnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej osoby posiadającej licencję doradcy restrukturyzacyjnego oraz spółki handlowej, pełniących funkcję w postępowaniu restrukturyzacyjnym, upadłościowym lub egzekucyjnym (Dz.U. 2019 poz. 2527)",
+            "slug": "rozp_2019_2527",
+            "provision": "§ 1; odnośnik 1; podstawa prawna we wstępie (art. 17a ust. 2 ustawy o licencji doradcy restrukturyzacyjnego)",
+            "url": "https://eli.gov.pl/eli/DU/2019/2527",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "art. 33 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Za recenzentem: w wyjaśnieniu dla odpowiedzi o ministrze właściwym do spraw finansów państwa usunięto nieistniejące określenie „minister właściwy do spraw finansów”; zgodnie z odnośnikiem 1 rozporządzenia Minister Finansów wydał je jako kierujący działem „instytucje finansowe”. W whyCorrect wskazano odrębną ustawę (o licencji doradcy restrukturyzacyjnego) – wyłącznie jako podstawę wydania rozporządzenia (art. 17a ust. 2, odczytany we wstępie rozporządzenia w bibliotece; samej ustawy nie ma w bibliotece, więc nie jest cytowana jako źródło). Złagodzono zbyt kategoryczne „żaden przepis” w wyjaśnieniu dla ministra od upadłości. Sprawdzono, że art. 8 ust. 1 i art. 33 ust. 1 nie zostały zmienione późniejszymi nowelizacjami (DU/2025/1843; DU/2026/846, 176, 644). Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000415",
+      "finalOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Standardowe ubezpieczenie mienia od ognia i innych zdarzeń losowych wyłącza szkody spowodowane aktami terroru; można je objąć ochroną tylko dodatkową klauzulą.",
+        "whyCorrect": "Podstawowy zakres ubezpieczenia ogniowego obejmuje ogień, uderzenie pioruna, eksplozję i upadek statku powietrznego, często z innymi żywiołami. Akty terroryzmu należą do typowych wyłączeń. Przykładowo w OWU PZU mienia od ognia i innych żywiołów § 6 ust. 1 pkt 3 lit. e wyłącza szkody będące następstwem aktów terroryzmu, strajków, rozruchów i zamieszek wewnętrznych. Akt terroryzmu § 2 pkt 1 definiuje jako działanie mające wprowadzić chaos, zastraszyć ludność lub zdezorganizować życie publiczne dla osiągnięcia określonych skutków, np. politycznych lub religijnych. Ochronę można rozszerzyć za dodatkową składką o klauzulę aktów terroryzmu (§ 4 ust. 4 pkt 5), z odrębnym limitem odpowiedzialności. Bez takiego rozszerzenia szkody od aktów terroru nie są objęte ochroną.",
+        "whyOthersWrong": {
+          "o1": "Pożar wywołany wadliwą instalacją elektryczną jest objęty ochroną, bo OWU nie uzależniają jej od technicznej przyczyny pożaru: wystarczy, że ogień przedostał się poza palenisko lub powstał bez niego i rozszerzył się o własnej sile (OWU PZU, § 2 pkt 36, § 4 ust. 2 pkt 1). Wyłączenie szkód elektrycznych od działania prądu nie obejmuje sytuacji, gdy w ich następstwie powstał pożar (§ 6 ust. 1 pkt 5). Ochrony nie ma tylko w przypadkach wprost wyłączonych, np. przy winie umyślnej ubezpieczonego albo aktach terroryzmu (§ 6 ust. 1 pkt 1 i pkt 3 lit. e).",
+          "o2": "Uderzenie pioruna to jedno z podstawowych ryzyk polisy ogniowej (OWU PZU, § 4 ust. 2 pkt 3). Chodzi o bezpośrednie wyładowanie atmosferyczne, które zostawia ślady na mieniu (§ 2 pkt 60). Szkody od samego przepięcia w sieci wymagają zwykle osobnej klauzuli przepięć (§ 4 ust. 4 pkt 1).",
+          "o4": "Śmigłowiec jest statkiem powietrznym, a upadek statku powietrznego to standardowe ryzyko polisy ogniowej (OWU PZU, § 4 ust. 2 pkt 5). Definicja obejmuje katastrofę lub przymusowe lądowanie samolotu silnikowego, bezsilnikowego lub innego obiektu latającego, a także upadek ich części lub ładunku (§ 2 pkt 66). Niemal taka sama definicja jest w art. 67 ust. 2 pkt 13 ustawy o ubezpieczeniach obowiązkowych."
+        },
+        "sources": [
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 6 ust. 1 pkt 3 lit. e; § 4 ust. 4 pkt 5; § 2 pkt 1; Załącznik nr 1 – klauzula aktów terroryzmu",
+            "url": "https://www.pzu.pl/_fileserver/item/1549138",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 4 ust. 2 pkt 1, 3 i 5; § 4 ust. 4 pkt 1; § 2 pkt 36, 60 i 66; § 6 ust. 1 pkt 1 i 5",
+            "url": "https://www.pzu.pl/_fileserver/item/1549138",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 67 ust. 2 pkt 13",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Za recenzentem: usunięto fałszywe zdanie „Pożar jest objęty ochroną bez względu na przyczynę”, które przeczyło poprawnej odpowiedzi (pożar od aktu terroryzmu jest wyłączony, podobnie przy winie umyślnej ubezpieczonego – § 6 ust. 1 pkt 1 i 3, sprawdzone w tekście OWU). Teraz: ochrona nie zależy od technicznej przyczyny pożaru, z wyjątkiem przypadków wprost wyłączonych. „Taka sama definicja” zmieniono na „Niemal taka sama” (art. 67 ust. 2 pkt 13 ma nieco inne brzmienie). W wyjaśnieniu o piorunie dodano odesłanie do klauzuli przepięć (§ 4 ust. 4 pkt 1). W whyCorrect poprawiono parafrazę definicji z § 2 pkt 1 („skutków”, nie „celów”). Uzupełniono źródła. Odpowiedź bez zmian."
+    }
+  ]
+}

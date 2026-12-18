@@ -1,0 +1,85 @@
+{
+ "batch": 62,
+ "results": [
+  {
+   "id": "q_000559",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Answer o2 confirmed: PZU CAR/EAR OWU § 7 ust. 1 pkt 7 and Klauzula nr 100 (default 'nie przekracza 4 tygodni' when no period is stated), Warta C8392 § 5 ust. 4 pkt 3 (max 4 weeks for Obiekt montażowy), § 5 ust. 4 pkt 7 (12 months = maintenance period), § 2 ust. 2 pkt 75 (72 h = one-event rule), § 25 ust. 6 pkt 3 - all read in the PDFs, quotes accurate, both URLs return the documents. No option letters; form OK.",
+   "suggestedFix": "none"
+  },
+  {
+   "id": "q_000563",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o4 holds (PZU CAR/EAR § 7 ust. 1 pkt 15, PZU 'ryzyk budowlano-montażowych' § 2 ust. 5 pkt 3, Warta C8392 § 3 ust. 1 and the documentation-cost clause - all verified, quotes accurate). Problem in whyOthersWrong.o3: 'Ochrona nie jest automatyczna' and 'jeśli zostanie zgłoszona razem z robotami' are stated for both OWU, but Warta C8392 § 5 ust. 4 pkt 1 with ust. 6 puts Urządzenia budowlane (tools, scaffolding, site facilities) in the basic scope with a default limit of 5% of the sum insured, max 100 000 PLN, above the sum insured; § 3 ust. 2 only requires that the works themselves are declared. The statement is true for PZU (§ 3 ust. 2, § 8 ust. 1-2: separate sum insured) but contradicts one of the two cited sources.",
+   "suggestedFix": "o3: 'Sprzęt, narzędzia, wyposażenie i zaplecze budowy to odrębna kategoria mienia mieszcząca się w Sekcji I, ubezpieczana łącznie z robotami (OWU PZU § 3 ust. 1 pkt 2 i ust. 2; OWU Warty § 3 ust. 1 pkt 2 i ust. 2 – „Urządzenia budowlane”). W PZU wymaga to ustalenia dla tej kategorii osobnej sumy ubezpieczenia (§ 8 ust. 1–2), a w Warcie urządzenia budowlane są objęte już w zakresie podstawowym do limitu 5% sumy ubezpieczenia, nie więcej niż 100 000 zł (§ 5 ust. 4 pkt 1). W obu wzorcach ten element mieści się więc w Sekcji I, w przeciwieństwie do dokumentacji.' Add to sources: PZU § 8 ust. 1–2; Warta § 5 ust. 4 pkt 1."
+  },
+  {
+   "id": "q_000567",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o3 holds (rozp. Dz.U. 2014 poz. 1616 § 4 ust. 1-2: 10 000 euro; in force; rozp. Dz.U. 2013 poz. 67 § 6-8 and rozp. Dz.U. 2011 nr 206 poz. 1217 § 2: SDR). (1) whyOthersWrong.o2 is incomplete and can mislead: it presents 400 000 SDR as the minimum sum of the nuclear operator's OC, relying only on the 2011 regulation. The general minimum is 300 000 000 SDR under art. 103 ust. 6 Prawa atomowego (t.j. Dz.U. 2026 poz. 1, checked on ISAP; the later amendment Dz.U. 2026 poz. 1097 does not touch art. 102-103); 400 000 SDR (§ 2 of the regulation, issued under art. 103 ust. 10, range in art. 103 ust. 7) is only the carve-out for a research reactor, a facility storing nuclear material from such a reactor (omitted in the draft) and the related transport. The statute is missing from sources. (2) o4: 'od 10 000 do 100 000 SDR dla pozostałych podmiotów' skips the 5000 SDR tier for meteorological units (§ 7 ust. 1 pkt 2).",
+   "suggestedFix": "o2: 'Suma gwarancyjna tego ubezpieczenia jest wyrażona w SDR, a nie w euro: co do zasady wynosi równowartość w złotych 300 000 000 SDR (art. 103 ust. 6 Prawa atomowego), a dla reaktora badawczego, urządzenia jądrowego, w którym przechowuje się lub składuje materiał jądrowy pochodzący z takiego reaktora, oraz dla transportu tego materiału – 400 000 SDR (§ 2 rozporządzenia Ministra Finansów z 14 września 2011 r.).' Add source: Ustawa z dnia 29 listopada 2000 r. – Prawo atomowe (t.j. Dz.U. 2026 poz. 1), art. 103 ust. 6, 7 i 10, https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010030018 (slug null – act not in the library). o4: '… 30 000 000 SDR dla Polskiej Agencji Żeglugi Powietrznej, 5000 SDR dla jednostek realizujących osłonę meteorologiczną i od 10 000 do 100 000 SDR dla pozostałych podmiotów, zależnie od kodu referencyjnego lotniska.'"
+  },
+  {
+   "id": "q_000568",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o1 holds (PZU CAR/EAR § 18 ust. 2 pkt 1 and Klauzula nr 116; Warta C8392 § 25 ust. 6 pkt 1, § 5 ust. 4 pkt 5 and ust. 9, Klauzula 116 and 116/1 - verified, paraphrases accurate, Warta's 'basic clause' nuance disclosed). Problem: whyOthersWrong.o3 ('klauzula rozszerzająca ma ... własną franszyzę') and o4 ('Franszyzę redukcyjną ... ustala się w polisie przy włączeniu klauzuli 116') generalise a Warta-only provision (Klauzula 116 ust. 2). PZU's Klauzula nr 116 contains no franchise wording at all; in PZU only the general franchise set in the contract applies (§ 2 pkt 4, § 7 ust. 1 pkt 1). Unattributed statement about OWU content that is not true for one of the two cited sources.",
+   "suggestedFix": "o3: '… a nawet klauzula rozszerzająca ma ograniczony zakres – obejmuje tylko szkody powstałe wskutek prowadzenia dalszych ubezpieczonych robót.' o4: 'Sprawdzone OWU nie przewidują reguły „podwójnej franszyzy” dla odebranych części. Franszyzę redukcyjną (kwotę potrącaną z odszkodowania) ustala się w umowie; w OWU Warty klauzula 116 przewiduje dla takich szkód franszyzę określaną w polisie (ust. 2), a klauzula nr 116 PZU nie zawiera odrębnych postanowień o franszyzie. Bez rozszerzenia szkoda w odebranej części w ogóle nie jest pokryta.'"
+  },
+  {
+   "id": "q_000570",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o1 holds (PZU CAR/EAR § 2 pkt 28; Warta C8392 § 2 ust. 2 pkt 55 and § 1 ust. 5 - verified). (1) whyOthersWrong.o2 opens with 'Ubezpieczeni muszą być określeni w umowie' - this generalises Warta's definition ('podmiot określony w Umowie'), is not in PZU § 2 pkt 28, and next to an option about an entity 'wskazany z nazwy' it blurs art. 808 § 1 k.c. ('Ubezpieczony może nie być imiennie wskazany w umowie, chyba że jest to konieczne do określenia przedmiotu ubezpieczenia'). The refutation then argues only 'many vs. one' and leaves the 'named' element, which is the point of the option, unanswered. (2) Minor: the PZU § 2 pkt 28 passage is put in quotation marks in an inflected form ('zleceniodawcę/inwestora, generalnego wykonawcę i podwykonawców'); the source has the nominative.",
+   "suggestedFix": "o2: 'Ubezpieczony nie musi być wskazany w polisie z nazwy – zgodnie z art. 808 § 1 k.c. „Ubezpieczony może nie być imiennie wskazany w umowie, chyba że jest to konieczne do określenia przedmiotu ubezpieczenia”. W polisach CAR ubezpieczonych określa się zwykle rodzajowo: OWU wymieniają inwestora, wykonawcę i podwykonawców, więc ochrona nie ogranicza się do podmiotu wymienionego z nazwy.' Add source: Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), art. 808 § 1, slug kodeks_cywilny, https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093. whyCorrect: quote PZU literally – „a w szczególności zleceniodawca/inwestor, generalny wykonawca i podwykonawcy” – or drop the quotation marks."
+  },
+  {
+   "id": "q_000573",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o4 holds (art. 8 ust. 1 quoted verbatim, art. 4 pkt 4 of the compulsory insurance act, t.j. Dz.U. 2026 poz. 783, untouched by Dz.U. 2025 poz. 1843; art. 33 ust. 1 of the insurance activity act; art. 25 ust. 5 of the medical activity act; rozp. t.j. Dz.U. 2025 poz. 272 § 1 - all verified, ISAP URLs match the library). Problem: whyCorrect says the insurance is 'nałożone ustawą o działalności leczniczej (art. 25)'. Art. 25 only defines the scope (ust. 1 pkt 1), the moment the duty arises (ust. 2) and the delegation (ust. 5); the duty to conclude the contract is imposed by art. 17 ust. 1 pkt 4 lit. a (podmiot leczniczy) and the corresponding points of art. 18-19b (practices), each 'w zakresie określonym w art. 25 ust. 1'. Wrong provision cited for the source of the obligation; art. 17 is missing from sources.",
+   "suggestedFix": "whyCorrect: '… a takim jest OC podmiotu wykonującego działalność leczniczą, nałożone ustawą o działalności leczniczej (art. 17 ust. 1 pkt 4 lit. a dla podmiotów leczniczych i odpowiednie przepisy art. 18–19b dla praktyk zawodowych; zakres ubezpieczenia określa art. 25 ust. 1 pkt 1).' Sources: change the provision of the ustawa o działalności leczniczej to 'art. 17 ust. 1 pkt 4 lit. a; art. 25 ust. 1 pkt 1, ust. 2 i ust. 5'."
+  },
+  {
+   "id": "q_000576",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Answer o1 confirmed: art. 49 pkt 3 quoted verbatim, art. 56 ust. 1 pkt 1 and art. 2 ust. 1 pkt 4 as described (t.j. Dz.U. 2026 poz. 783); the later amendment Dz.U. 2025 poz. 1843 changes art. 2 (adds pkt 10b-10c), 23, 27, 29, 32, 33, 33a, 35 and 41 only. All three other options addressed; form OK.",
+   "suggestedFix": "none"
+  },
+  {
+   "id": "q_000577",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Answer o4 confirmed: Warta C8392 § 6 ust. 3 pkt 1, § 6 ust. 2 pkt 1, 3-6, 17, 18, § 5 ust. 4 pkt 10-11, Klauzula 200 ust. 2 pkt 1, § 2 ust. 2 pkt 75; PZU CAR/EAR § 7 ust. 1 pkt 4-6 - all read in the PDFs and correctly described; the Warta-specific statements are attributed to Warta. Fire/explosion, operator error and natural perils are not excluded in either wording. Form OK.",
+   "suggestedFix": "none"
+  },
+  {
+   "id": "q_000578",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Answer o4 confirmed: § 2 ust. 2 pkt 1-4 of rozp. Dz.U. 2014 poz. 1616 (in force, no amendments) summarised accurately; art. 76h ust. 1-2 and art. 76a of the accounting act (t.j. Dz.U. 2026 poz. 522) as described, later amendments do not touch them. All three other options addressed; form OK.",
+   "suggestedFix": "none"
+  },
+  {
+   "id": "q_000582",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Answer o4 confirmed: art. 3 ust. 1 pkt 50 of the insurance activity act (t.j. Dz.U. 2025 poz. 1526) quoted verbatim, annex dział I grupa 3 described correctly; Dz.U. 2026 poz. 846 changes only art. 35, poz. 176 and 644 are not yet in force and do not touch pkt 50. All three other options addressed; form OK.",
+   "suggestedFix": "none"
+  }
+ ]
+}

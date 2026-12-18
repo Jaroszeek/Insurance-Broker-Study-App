@@ -1,0 +1,85 @@
+{
+  "batch": 52,
+  "results": [
+    {
+      "id": "q_000439",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych; odpowiedź (w umowie) jest rozstrzygnięta przepisem, nie jest sporna. Sprawdzono w t.j. DU/2026/783: art. 36 ust. 1 („do ustalonej w umowie ubezpieczenia wysokości sumy gwarancyjnej”; minimum 29 876 400 zł i 6 021 600 zł – kwoty zgodne), art. 13 ust. 2 i 3 – brzmienie zgodne; § 4 ust. 1 rozp. DU/2025/1485 (minimalna suma 50 000 SDR) – zgodne; zmiana DU/2025/1843 nie dotyczy art. 7, 13 ani 36. Uwagi drobne: (1) wyjaśnienie nie przytacza art. 7 ustawy („Umowa ubezpieczenia obowiązkowego określa sumę gwarancyjną lub sumę ubezpieczenia stanowiącą górną granicę odpowiedzialności zakładu ubezpieczeń”) – to przepis, który pytanie niemal dosłownie parafrazuje i który przesądza odpowiedź; notatka pisarza o możliwej poprawności odpowiedzi „w ustawie” i confidence „medium” są przez to zbędne. (2) W whyOthersWrong.o4 zdanie „suma ubezpieczenia to pojęcie z ubezpieczeń mienia” jest prawdziwe tylko na gruncie tej ustawy (art. 7, art. 13 ust. 3); ogólnie pojęcie to występuje też w k.c. (art. 824 § 1) i w ubezpieczeniach osobowych. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter, adresy ELI działają).",
+      "suggestedFix": "Dodać na początku whyCorrect: „Według art. 7 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK to umowa ubezpieczenia obowiązkowego określa sumę gwarancyjną stanowiącą górną granicę odpowiedzialności zakładu ubezpieczeń” (i art. 7 do sources; można w zamian skrócić zdanie o art. 13 ust. 2, żeby zmieścić się w 6 zdaniach). W o4: „w tej ustawie suma ubezpieczenia dotyczy obowiązkowych ubezpieczeń mienia (art. 13 ust. 3)”. Podnieść confidence do high."
+    },
+    {
+      "id": "q_000444",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (rocznych) poprawna: art. 68 ust. 2 – „Zakład ubezpieczeń jest obowiązany do corocznego aktualizowania cenników, o których mowa w ust. 1 pkt 1”; zgodna z kluczem KNF bliźniaczego q_001372. Art. 68 ust. 1 pkt 1 oddany wiernie. Błąd w whyOthersWrong.o4: „dotyczy aktualizacji wartości budynków (a nie cenników) przy zmianie cen o co najmniej 20%”. Art. 71 ust. 1 wiąże próg 20% ze zmianą WARTOŚCI BUDYNKÓW, a nie ze zmianą cen: obowiązek powstaje, „gdy zmiany cen materiałów budowlanych i kosztów robocizny oraz innych materiałów spowodowały podwyższenie lub obniżenie wartości budynków co najmniej o 20 %”, i to „nie częściej jednak niż w okresach rocznych”. Uczący się zapamięta błędny punkt odniesienia progu. Forma poza tym poprawna.",
+      "suggestedFix": "whyOthersWrong.o4: „Ustawa nie zna dwudziestoletniego terminu aktualizacji cenników, bo art. 68 ust. 2 wymaga aktualizacji corocznej. Liczba 20 pojawia się w art. 71 ust. 1, ale dotyczy czegoś innego: zakład aktualizuje wartość budynków przyjętych do ubezpieczenia (nie częściej niż raz w roku), gdy zmiany cen materiałów i robocizny podwyższyły lub obniżyły wartość budynków o co najmniej 20%.”"
+    },
+    {
+      "id": "q_000445",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono w pobranym PDF OWU CAR/EAR PZU (HTTP 200; uchwała UZ/415/2008 ze zmianami do UZ/215/2018): § 2 pkt 28 – „Ubezpieczony – podmiot, na rachunek którego została zawarta umowa ubezpieczenia, a w szczególności zleceniodawca/inwestor, generalny wykonawca i podwykonawcy” – cytat wierny. Art. 808 § 1 k.c. (t.j. DU/2026/795) – umowa na cudzy rachunek, ubezpieczony może nie być imiennie wskazany – zgodne. Pozostałe odpowiedzi (tylko inwestor / wyłącznie generalny wykonawca / pracownicy osobno) słusznie odrzucone. Forma poprawna (whyCorrect 6 zdań, brak odwołań do liter).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000446",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono rozp. DU/2025/1485 (obowiązuje od 13.11.2025, bez zmian): § 2 ust. 1 – cytat dosłowny; § 2 ust. 2 – zgodne; § 2 ust. 3 pkt 3 (wojna, rozruchy, terror), pkt 5 (jądrowe), pkt 6 (skażenie środowiska) – numeracja i treść zgodne z trzema odrzuconymi odpowiedziami. Art. 209 ust. 1a Prawa lotniczego (t.j. DU/2026/1407) – zgodne; zmiany DU/2026/864 i DU/2026/176 nie dotyczą art. 209. Forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000450",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna: art. 49 pkt 2 – cytat dosłowny; art. 2 ust. 1 pkt 4 i art. 56 ust. 1 pkt 2 oddane wiernie. Błąd w ostatnim zdaniu whyCorrect („Inne przypadki z art. 49 to m.in. … przejście posiadania gospodarstwa na inną osobę (art. 47 ust. 2) i upadłość zakładu ubezpieczeń”): (1) samo przejście posiadania NIE rozwiązuje umowy – według art. 47 ust. 2 prawa i obowiązki przechodzą na osobę obejmującą gospodarstwo, a umowa rozwiązuje się z upływem 12 miesięcy, chyba że ta osoba wypowie ją na piśmie (wtedy z dniem wskazanym w wypowiedzeniu); (2) umowa nie rozwiązuje się z chwilą upadłości, lecz „z upływem 3 miesięcy od dnia ogłoszenia upadłości zakładu ubezpieczeń” (art. 49 pkt 5). Oba skróty wprowadzają w błąd w typowych pytaniach egzaminacyjnych. Dodatkowo art. 47 ust. 2 jest dwukrotnie powołany w tekście, a nie ma go w sources. Reszta (whyOthersWrong, forma: 6 zdań, brak liter) poprawna.",
+      "suggestedFix": "Ostatnie zdanie whyCorrect: „Inne przypadki z art. 49 to m.in. upływ 12 miesięcy, na które umowę zawarto, zmiana powodująca niepodleganie podatkowi rolnemu, wypowiedzenie umowy przez osobę, która objęła gospodarstwo w posiadanie (art. 47 ust. 2), oraz upływ 3 miesięcy od ogłoszenia upadłości zakładu ubezpieczeń.” W o4 można doprecyzować: „Jeśli przekaże gospodarstwo innej osobie, umowa przechodzi na tę osobę (art. 47 ust. 2)”. Dodać art. 47 ust. 2 i art. 49 pkt 1, 3–5 do sources."
+    },
+    {
+      "id": "q_000457",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna i zgodna z kluczem KNF bliźniaczego q_001981 (klauzula 004). Sprawdzono w PDF OWU CAR/EAR PZU (HTTP 200): klauzula nr 003 „Konserwacja prosta” i nr 004 „Konserwacja rozszerzona” (ust. 1 pkt 1 i 2), wyłączenie szkód z tytułu OC w obu klauzulach, § 14 ust. 1 pkt 4 (część OC: szkody „powstałe w okresie konserwacji i gwarancji”) – wszystko zgodne. Nieścisłość: pierwsze zdanie whyCorrect („Podstawowa ochrona CAR/EAR kończy się z chwilą ostatecznego odbioru robót albo rozpoczęcia eksploatacji…”) i ostatnie zdanie o2 („bez takiej klauzuli ochrona kończy się z chwilą odbioru”) zniekształcają § 18 ust. 2: odpowiedzialność PZU „kończy się z upływem wskazanego w umowie okresu ubezpieczenia (koniec okresu ubezpieczenia), nie później jednak niż” z chwilą ostatecznego odbioru lub rozpoczęcia eksploatacji. Odbiór jest więc granicą najpóźniejszą, a nie momentem końca ochrony – przy opóźnieniu budowy ochrona wygasa wcześniej, z końcem okresu z polisy (istotne praktycznie dla brokera). Forma poprawna (6 zdań, brak liter).",
+      "suggestedFix": "whyCorrect, zdanie 1: „Podstawowa ochrona CAR/EAR kończy się z upływem okresu ubezpieczenia wskazanego w umowie, najpóźniej jednak z chwilą ostatecznego odbioru robót albo rozpoczęcia eksploatacji, zależnie od tego, co nastąpi wcześniej (np. § 18 ust. 2 pkt 1 OWU CAR/EAR PZU SA).” o2, zdanie 2: „Prawdą jest tylko to, że bez takiej klauzuli ochrona kończy się najpóźniej z chwilą odbioru robót lub rozpoczęcia eksploatacji.”"
+    },
+    {
+      "id": "q_000461",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna (zgodna co do zasady z kluczem KNF q_001650). Sprawdzono PDF OWU mienia od wszystkich ryzyk PZU (HTTP 200; UZ/333/2020 ze zm. UZ/296/2023): § 1 ust. 1, § 2 pkt 78, § 4 ust. 1 („które nie zostały wyłączone w OWU”), § 7 ust. 2 – zgodne; art. 824 § 1 k.c. – zgodny. Błąd: whyCorrect przedstawia OWU mienia od ognia i innych żywiołów PZU jako produkt działający wyłącznie w systemie ryzyk nazwanych („OWU … (§ 4 ust. 2) zawierają zamkniętą listę 20 zdarzeń”). Tymczasem § 4 ust. 1 tych OWU daje do wyboru dwa warianty: „od ryzyk nazwanych” i „od wszystkich ryzyk”; lista 20 zdarzeń (§ 4 ust. 2) dotyczy tylko wariantu od ryzyk nazwanych, a § 4 ust. 3 opisuje wariant all risks. Pisarz odnotował to w notes, ale w tekście dla uczącego się tego nie ma, więc przykład błędnie charakteryzuje cytowany dokument. Forma poprawna (6 zdań, brak liter).",
+      "suggestedFix": "whyCorrect, zdanie 2: „Na przykład OWU mienia od ognia i innych żywiołów PZU w wariancie od ryzyk nazwanych (§ 4 ust. 1 pkt 1 i ust. 2) zawierają zamkniętą listę 20 zdarzeń, takich jak ogień, uderzenie pioruna, eksplozja, powódź czy zalanie; te same OWU pozwalają też wybrać wariant od wszystkich ryzyk (§ 4 ust. 3).” (jedno zdanie, żeby nie przekroczyć 6)."
+    },
+    {
+      "id": "q_000463",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Art. 61 ust. 1 – cytat dosłowny; art. 65 pkt 1 – zgodny; art. 27 ust. 4 (pojazdy wolnobieżne, min. 3 miesiące) – zgodny. Pojęcie „umowa ubezpieczenia krótkoterminowego” występuje w całej ustawie tylko w art. 27 i art. 29 ust. 1 pkt 11 (OC posiadaczy pojazdów) – twierdzenie „tylko w OC posiadaczy pojazdów mechanicznych” potwierdzone; zmiana DU/2025/1843 dodała jedynie kolejne przypadki w art. 27 (pojazdy zautomatyzowane). Uwaga drobna: zdanie „Według art. 62 ust. 1, jeśli rolnik nie wypowie umowy, zawiera się następną na kolejne 12 miesięcy” pomija zastrzeżenie art. 62 ust. 2 (następna umowa nie powstaje m.in. przy nieopłaconej w całości składce, cofnięciu zezwolenia lub upadłości zakładu). Treść opcji z odwołaniem „a-c” pochodzi z pytania KNF; wyjaśnienie liter nie używa, a pytanie ma shuffleOptions=false. Forma poprawna (6 zdań).",
+      "suggestedFix": "Doprecyzować: „Według art. 62 ust. 1, jeśli rolnik nie wypowie umowy, co do zasady uważa się, że zawarto następną na kolejne 12 miesięcy (wyjątki, m.in. nieopłacona składka, określa ust. 2).”"
+    },
+    {
+      "id": "q_000465",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna: art. 27 ust. 6 – „na okres co najmniej 30 dni”; strona PBUK (HTTP 200, sprawdzona bezpośrednio): „Minimalny okres ważności ubezpieczenia granicznego przyjęty w państwach należących do Systemu Zielonej Karty to 15 dni, natomiast polskie ubezpieczenie graniczne zawierane jest na min. 30 dni” – zgodne. Błąd w definicji otwierającej whyCorrect: „Ubezpieczenie graniczne to OC posiadacza pojazdu zarejestrowanego za granicą, zawierane przy wjeździe, gdy kierowca nie ma ważnej Zielonej Karty (art. 2 ust. 1 pkt 14)”. Powołany przepis zawiera istotne wyłączenie pominięte w wyjaśnieniu: „z wyłączeniem posiadaczy pojazdów mechanicznych zarejestrowanych w państwach, których biura narodowe są sygnatariuszami Porozumienia Wielostronnego” (tak samo art. 29 ust. 1 pkt 3 i PBUK: „zarejestrowanego poza krajami Porozumienia Wielostronnego”). Z tekstu wynika błędnie, że np. pojazd z Niemiec bez Zielonej Karty wymaga ubezpieczenia granicznego. Dodatkowo „przy wjeździe” – ustawa: „przed przekroczeniem przez pojazd mechaniczny granicy” oraz w razie wygaśnięcia tej umowy lub Zielonej Karty podczas pobytu w Polsce (art. 27 ust. 6). Forma poprawna (5 zdań, brak liter).",
+      "suggestedFix": "whyCorrect, zdanie 1: „Ubezpieczenie graniczne to OC posiadaczy pojazdów mechanicznych zawierane, gdy posiadacz pojazdu zarejestrowanego za granicą nie ma ważnej Zielonej Karty; nie dotyczy ono pojazdów zarejestrowanych w państwach, których biura narodowe są sygnatariuszami Porozumienia Wielostronnego, czyli m.in. państw UE i EFTA (art. 2 ust. 1 pkt 14 i 15 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).” Zdanie 2: „Według art. 27 ust. 6 ustawy umowę ubezpieczenia granicznego zawiera się przed przekroczeniem granicy (albo gdy poprzednia ochrona wygaśnie w czasie pobytu w Polsce) „na okres co najmniej 30 dni”.” Dopisać art. 2 ust. 1 pkt 15 do sources."
+    },
+    {
+      "id": "q_000470",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna (jedyna zgodna z konstrukcją OWU). Sprawdzono PDF OWU kradzieży z włamaniem i rabunku PZU (HTTP 200; UZ/9/2016 ze zm. UZ/215/2018): § 4 ust. 1 pkt 3 i ust. 3, § 14 ust. 1 pkt 1 i 4, Załącznik nr 2 § 7 Tabela nr 2 (20 000 / 50 000 PLN) i ust. 3 – istnieją i mówią to, co podano. Nieścisłości w whyCorrect: (1) „wyższe kwoty wymagają pracownika ochrony, specjalistycznych pojemników albo bankowozu” – według § 7 ust. 4 Załącznika nr 2 pojemniki specjalistyczne są wymagane już „powyżej kwoty 20 000 PLN”, czyli także w przedziale 20 000–50 000 zł, a nie dopiero przy kwotach wyższych niż 50 000 zł; (2) wniosek „Powyżej określonej kwoty transport muszą więc wykonywać co najmniej dwie osoby” nie wynika z Tabeli nr 2 – jej wiersze to alternatywne sposoby ochrony (dodatkowa nieuzbrojona osoba do 50 000; pracownik ochrony do 100 000, uzbrojony do 150 000; zabezpieczenia techniczne – pojemniki, sygnalizatory – do 500 000; samochody specjalne/bankowozy 5–10 mln), więc OWU PZU nie formułują reguły „co najmniej dwie osoby”, tylko wymóg dodatkowej ochrony ponad 20 000 zł. whyOthersWrong i forma poprawne (5 zdań, brak liter).",
+      "suggestedFix": "Dwa ostatnie zdania whyCorrect: „Gdy transport chroni tylko osoba, która go wykonuje, limit wynosi do 20 000 zł; z dodatkową nieuzbrojoną osobą – do 50 000 zł, z pracownikiem ochrony – do 100 000 zł (uzbrojonym – do 150 000 zł), a jeszcze wyższe limity wymagają zabezpieczeń technicznych albo samochodu specjalnego lub bankowozu. Powyżej 20 000 zł gotówkę trzeba też przewozić w specjalistycznym pojemniku (Załącznik nr 2 § 7 ust. 4), więc sama osoba transportująca wystarcza tylko do określonej kwoty, a powyżej niej OWU wymagają dodatkowej ochrony, np. drugiej osoby.” Dopisać § 7 ust. 4 do sources."
+    }
+  ]
+}

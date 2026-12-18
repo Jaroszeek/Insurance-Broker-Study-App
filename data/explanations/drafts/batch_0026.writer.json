@@ -1,0 +1,236 @@
+{
+ "batch": 26,
+ "questions": [
+  {
+   "id": "q_000162",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ryzyko aktuarialne to ustawowo zdefiniowana możliwość straty lub niekorzystnej zmiany wartości zobowiązań z umów ubezpieczenia, wynikająca z błędnych założeń przy wycenie składek i tworzeniu rezerw techniczno-ubezpieczeniowych.",
+    "whyCorrect": "Opis z pytania to niemal dosłownie art. 3 ust. 1 pkt 43 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Według tego przepisu ryzyko aktuarialne to możliwość poniesienia straty lub niekorzystnej zmiany wartości zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia i umów gwarancji ubezpieczeniowych, w związku z niewłaściwymi założeniami dotyczącymi wyceny składek i tworzenia rezerw techniczno-ubezpieczeniowych. Rezerwy techniczno-ubezpieczeniowe to środki, które zakład odkłada na przyszłe wypłaty odszkodowań i świadczeń. Źródłem tego ryzyka jest więc sama kalkulacja ubezpieczeniowa: zbyt niska składka albo niedoszacowane rezerwy. Pytanie pomija tylko wzmiankę o umowach gwarancji ubezpieczeniowych, co nie zmienia istoty definicji.",
+    "whyOthersWrong": {
+     "o1": "Ryzyko rynkowe (art. 3 ust. 1 pkt 42 ustawy) to możliwość straty wynikającej z wahań rynkowych cen aktywów, zobowiązań i instrumentów finansowych, np. kursów akcji czy stóp procentowych. Nie dotyczy ono błędnych założeń przy ustalaniu składek i rezerw.",
+     "o2": "Ryzyko koncentracji (art. 3 ust. 1 pkt 38 ustawy) to ekspozycje na ryzyko, przy których potencjalna strata może zagrozić wypłacalności lub sytuacji finansowej zakładu, np. duże zaangażowanie w jednego kontrahenta. Definicja nie odnosi się do wyceny składek ani rezerw.",
+     "o4": "Ryzyko strategiczne, czyli ryzyko wynikające z decyzji strategicznych zarządu, nie ma definicji w ustawie; dyrektywa Wypłacalność II wspomina o nim tylko po to, by wyłączyć je z ryzyka operacyjnego (art. 101 ust. 4). Nie chodzi w nim o założenia aktuarialne przy kalkulacji składek i rezerw."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 3 ust. 1 pkt 43", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 3 ust. 1 pkt 38 i 42", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II)", "slug": "dyrektywa_solvency_ii", "provision": "art. 101 ust. 4", "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Treść pytania odpowiada art. 3 ust. 1 pkt 43 UDUR (pominięto jedynie „i umów gwarancji ubezpieczeniowych”). Późniejsze zmiany UDUR (DU/2026/846, DU/2026/176, DU/2026/644) nie dotyczą tej definicji."
+  },
+  {
+   "id": "q_000177",
+   "answerOptionId": "o3",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Według KNF wskaźnik rentowności działalności technicznej to wynik techniczny podzielony przez składkę zarobioną na udziale własnym, pomnożony przez 100%.",
+    "whyCorrect": "KNF w zestawieniu „Zagregowane wskaźniki efektywności”, publikowanym w „Biuletynie Kwartalnym. Rynek ubezpieczeń”, liczy wskaźnik rentowności działalności technicznej jako (wynik techniczny / składka zarobiona na udziale własnym) × 100%. Taki wzór przytacza M. Chmielowiec-Lewczuk (Prace Naukowe UE we Wrocławiu nr 188, 2011), powołując się na Biuletyn Kwartalny KNF nr 3/2010. Wynik techniczny to wynik z rachunku technicznego, czyli z działalności ubezpieczeniowej (w uproszczeniu: składki pomniejszone o odszkodowania i świadczenia, zmianę rezerw i koszty działalności ubezpieczeniowej). Składka zarobiona to składka przypadająca na dany okres ochrony, a „na udziale własnym” oznacza po odliczeniu części oddanej reasekuratorom. Wskaźnik pokazuje więc, ile zysku technicznego zakład osiąga z każdych 100 zł składki zarobionej, którą zatrzymuje na własne ryzyko.",
+    "whyOthersWrong": {
+     "o1": "Składka przypisana to cała składka należna z umów zawartych w okresie, bez rozłożenia jej na okresy ochrony. Definicja KNF tego wskaźnika używa składki zarobionej, a składkę przypisaną brutto KNF stosuje np. we wskaźniku rentowności sprzedaży (wynik finansowy netto / składka przypisana brutto).",
+     "o2": "Składka zarobiona brutto obejmuje także część składki przekazaną reasekuratorom. Definicja KNF odnosi wynik techniczny do składki zarobionej na udziale własnym, czyli po odliczeniu udziału reasekuratorów.",
+     "o4": "Wynik finansowy to wynik całej działalności zakładu, a nie tylko działalności ubezpieczeniowej ujętej w rachunku technicznym. Rentowność działalności technicznej mierzy się wynikiem technicznym; wynik finansowy netto KNF stosuje w innych wskaźnikach rentowności (sprzedaży, kapitałów własnych, aktywów)."
+    },
+    "sources": [
+     {"act": "M. Chmielowiec-Lewczuk, Strategie kosztowe a wskaźniki rentowności w zakładach ubezpieczeń, Prace Naukowe Uniwersytetu Ekonomicznego we Wrocławiu nr 188, 2011 (powołanie: KNF, Zagregowane wskaźniki efektywności, Biuletyn Kwartalny. Rynek Ubezpieczeń 3/2010)", "slug": null, "provision": "s. 22, wzór wskaźnika rentowności działalności technicznej", "url": "https://www.dbc.wroc.pl/Content/37204/PDF/Chmielowiec-Lewczuk_Strategie_Kosztowe_a_Wskazniki_Rentownosci_w_Zakladach_2011.pdf", "checkedOn": "2026-12-16"},
+     {"act": "UKNF, Raport o stanie sektora ubezpieczeń po I kwartale 2012 roku", "slug": null, "provision": "s. 21, przypisy 7–10 (definicje wskaźników rentowności sprzedaży, ROE, ROA)", "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_o_stanie_sektora_ubezpiecze%C5%84_I_kwarta%C5%82_2012_31447_57870.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Nie udało się otworzyć samego wydania KNF „Biuletyn Kwartalny. Rynek ubezpieczeń” z tabelą „Zagregowane wskaźniki efektywności” (strona KNF nie zwróciła tej publikacji). Wzór potwierdzony w publikacji naukowej, która wprost cytuje Biuletyn Kwartalny KNF 3/2010; istnienie zestawienia KNF „Zagregowane wskaźniki efektywności” potwierdza też artykuł w Wiadomościach Ubezpieczeniowych 2/2016 (Standar, Mrówczyńska-Kamińska). Recenzent: warto potwierdzić w aktualnym biuletynie KNF."
+  },
+  {
+   "id": "q_000315",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ryzyko płynności to możliwość, że zakład nie zdoła spieniężyć lokat i innych aktywów, aby zapłacić swoje zobowiązania w terminie ich wymagalności.",
+    "whyCorrect": "Opis z pytania to dosłownie art. 3 ust. 1 pkt 41 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Zgodnie z nim ryzyko płynności to możliwość niezrealizowania przez zakład ubezpieczeń lub zakład reasekuracji lokat i innych aktywów w celu uregulowania swoich zobowiązań finansowych w momencie, gdy stają się one wymagalne. Lokaty to inwestycje zakładu, np. obligacje, akcje czy nieruchomości. Istotą ryzyka płynności jest więc brak gotówki we właściwym momencie, nawet jeśli zakład ma aktywa o odpowiedniej wartości.",
+    "whyOthersWrong": {
+     "o1": "Ryzyko rynkowe (art. 3 ust. 1 pkt 42 ustawy) dotyczy straty wynikającej z wahań rynkowych cen aktywów, zobowiązań i instrumentów finansowych. Chodzi w nim o spadek wartości, a nie o brak możliwości zamiany aktywów na gotówkę w terminie płatności.",
+     "o2": "Ryzyko aktuarialne (art. 3 ust. 1 pkt 43 ustawy) wynika z niewłaściwych założeń przy wycenie składek i tworzeniu rezerw techniczno-ubezpieczeniowych. Nie dotyczy terminowego spieniężania aktywów.",
+     "o3": "Ryzyko operacyjne (art. 3 ust. 1 pkt 40 ustawy) to możliwość straty wynikającej z niewłaściwych lub błędnych procesów wewnętrznych, działań personelu, systemów lub zdarzeń zewnętrznych. Nie opisuje problemu z regulowaniem wymagalnych zobowiązań z posiadanych aktywów."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 3 ust. 1 pkt 41", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 3 ust. 1 pkt 40, 42 i 43", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000354",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ramach trzeciego filaru Wypłacalności II (ujawnianie informacji) zakład ubezpieczeń i zakład reasekuracji co najmniej raz w roku publikuje sprawozdanie o wypłacalności i kondycji finansowej (SFCR).",
+    "whyCorrect": "System Wypłacalność II opiera się na trzech filarach: wymogach ilościowych (rezerwy i kapitał), wymogach jakościowych i nadzorze (system zarządzania, w tym ORSA) oraz trzecim filarze – sprawozdawczości i ujawnianiu informacji rynkowi. Zgodnie z art. 284 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej zakład ubezpieczeń i zakład reasekuracji co najmniej raz w roku ujawniają sprawozdanie o wypłacalności i kondycji finansowej. Wynika to z art. 51 ust. 1 dyrektywy 2009/138/WE, który nakazuje coroczne publiczne ujawnianie tego sprawozdania. Zawartość SFCR określa art. 285 ustawy (m.in. opis działalności, systemu zarządzania, profilu ryzyka, metod wyceny i zarządzania kapitałem). Sprawozdanie zatwierdza rada nadzorcza (art. 289 ust. 2) i bada je firma audytorska (art. 290 ust. 1).",
+    "whyOthersWrong": {
+     "o1": "Własna ocena ryzyka i wypłacalności (ORSA) należy do systemu zarządzania ryzykiem, czyli do drugiego filaru. Zakład przeprowadza ją co najmniej raz w roku (art. 63 ust. 7 ustawy), ale o jej wynikach informuje organ nadzoru (art. 63 ust. 8), a nie publikuje jej.",
+     "o3": "Dodatkowe sprawozdanie finansowe i statystyczne zakład przedstawia organowi nadzoru (art. 336 ust. 1 ustawy); zawiera ono informacje specyficzne dla Polski, nieharmonizowane w UE. Nie jest to dokument upubliczniany w ramach trzeciego filaru.",
+     "o4": "Dane statystyczne o zakresie operacji koasekuracyjnych (koasekuracja to wspólne ubezpieczenie ryzyka przez kilka zakładów) zakład sporządza i przekazuje organowi nadzoru (art. 337 ust. 1 ustawy). Nie podlegają one publicznemu ujawnieniu."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 284 ust. 1", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 285 ust. 1, art. 289 ust. 2, art. 290 ust. 1", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 63 ust. 7 i 8, art. 336 ust. 1, art. 337 ust. 1", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II)", "slug": "dyrektywa_solvency_ii", "provision": "art. 51 ust. 1", "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Podział na trzy filary to przyjęty opis struktury Wypłacalności II, nie pojęcie ustawowe. Dyrektywa (UE) 2025/2 zmienia od 2027-01-30 m.in. zasady SFCR (podział na części), ale nie znosi obowiązku corocznego ujawniania; na dziś obowiązuje stan opisany wyżej. Zmiana UDUR DU/2026/644 (art. 287 ust. 6–9) wchodzi w życie dopiero 2030-01-10 i dotyczy formatu przekazywania informacji."
+  },
+  {
+   "id": "q_000372",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Współczynnik szkodowości brutto według KNF to suma odszkodowań i świadczeń wypłaconych brutto oraz zmiany stanu rezerw na niewypłacone odszkodowania i świadczenia brutto, podzielona przez składkę zarobioną brutto i pomnożona przez 100%.",
+    "whyCorrect": "Polska Izba Ubezpieczeń w raporcie z 2012 r. podaje, że wskaźnik szkodowości brutto „zgodnie z definicją KNF” to ((odszkodowania i świadczenia wypłacone brutto +/– zmiana stanu rezerw na niewypłacone odszkodowania i świadczenia brutto) / składka zarobiona brutto) × 100%. Tak samo opisuje go Bankowy Fundusz Gwarancyjny w raporcie o rynku ubezpieczeń komunikacyjnych z 2025 r.: stosunek odszkodowań wypłaconych wraz ze zmianą stanu rezerw do składki zarobionej brutto. „Brutto” oznacza kwoty przed odliczeniem udziału reasekuratorów i dotyczy zarówno licznika, jak i mianownika. W liczniku jest zmiana stanu rezerw, bo szkody, które zaszły w danym okresie, a nie zostały jeszcze wypłacone, zwiększają rezerwę i obciążają ten okres. Składka zarobiona to składka przypadająca na dany okres ochrony, a nie cała składka należna z zawartych umów.",
+    "whyOthersWrong": {
+     "o2": "Mianownik to sama „składka zarobiona”, bez wskazania, że chodzi o kwotę brutto. W definicji KNF współczynnika szkodowości brutto także mianownik jest liczony brutto, czyli przed odliczeniem udziału reasekuratorów, tak jak licznik.",
+     "o3": "W liczniku dodano cały stan rezerw na niewypłacone odszkodowania i świadczenia, a nie jego zmianę w okresie. Stan rezerwy obejmuje także szkody z wcześniejszych lat, więc zawyżałby szkodowość danego okresu; definicja KNF używa zmiany stanu rezerw.",
+     "o4": "Ten wzór nie określa, że chodzi o kwoty brutto: ani odszkodowania, ani rezerwy, ani składka nie są w nim oznaczone jako brutto. Współczynnik szkodowości brutto z definicji opiera się w całości na wielkościach brutto."
+    },
+    "sources": [
+     {"act": "Polska Izba Ubezpieczeń, Raport „Ubezpieczenia komunikacyjne” 2012 – Definicje stosowanych skrótów i wskaźników", "slug": null, "provision": "s. 5, definicja wskaźnika szkodowości brutto „zgodnie z definicją KNF”", "url": "https://piu.org.pl/public/upload/ibrowser/WU/Raport_komunikacyjny_PIU_2012.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Bankowy Fundusz Gwarancyjny, Polski rynek ubezpieczeń komunikacyjnych (styczeń 2025) – Słownik terminów", "slug": null, "provision": "s. 2, definicja współczynnika szkodowości brutto", "url": "https://bfg.pl/wp-content/uploads/polski-rynek-ubezpieczen-komunikacyjnych-2024q3.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Definicja pochodzi z publikacji statystycznych KNF; samego biuletynu KNF nie udało się otworzyć, ale PIU wprost przypisuje wzór KNF, a BFG (2025) podaje zgodny opis. Odpowiedzi różnią się subtelnie (brak słowa „brutto” w mianowniku, „stan” zamiast „zmiana stanu” rezerw) – warto, by recenzent porównał je dokładnie z treścią pytania KNF."
+  },
+  {
+   "id": "q_000529",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ryzyko aktuarialne to możliwość straty lub niekorzystnej zmiany wartości zobowiązań z umów ubezpieczenia spowodowana niewłaściwymi założeniami przy wycenie składek i tworzeniu rezerw techniczno-ubezpieczeniowych.",
+    "whyCorrect": "Definicję ryzyka aktuarialnego zawiera art. 3 ust. 1 pkt 43 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Jest to możliwość poniesienia straty lub niekorzystnej zmiany wartości zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia i umów gwarancji ubezpieczeniowych, w związku z niewłaściwymi założeniami dotyczącymi wyceny składek i tworzenia rezerw techniczno-ubezpieczeniowych. Rezerwy techniczno-ubezpieczeniowe to środki odkładane na przyszłe wypłaty odszkodowań i świadczeń. Ryzyko to wynika więc z błędów w kalkulacji ubezpieczeniowej, np. zbyt niskiej składki lub niedoszacowanych rezerw. Wybrana definicja pomija jedynie wzmiankę o umowach gwarancji ubezpieczeniowych.",
+    "whyOthersWrong": {
+     "o1": "Możliwość straty z wahań poziomu i zmienności rynkowych cen aktywów, zobowiązań i instrumentów finansowych to definicja ryzyka rynkowego (art. 3 ust. 1 pkt 42 ustawy), a nie aktuarialnego.",
+     "o3": "Możliwość niezrealizowania lokat i innych aktywów w celu uregulowania wymagalnych zobowiązań to definicja ryzyka płynności (art. 3 ust. 1 pkt 41 ustawy).",
+     "o4": "Możliwość straty wynikającej z niewłaściwych lub błędnych procesów wewnętrznych, działań personelu, systemów lub zdarzeń zewnętrznych to definicja ryzyka operacyjnego (art. 3 ust. 1 pkt 40 ustawy)."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 3 ust. 1 pkt 43", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 3 ust. 1 pkt 40, 41 i 42", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000658",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Kapitałowy wymóg wypłacalności to wielkość dopuszczonych środków własnych pozwalająca pokryć znaczne, nieprzewidziane straty (z prawdopodobieństwem 99,5% w ciągu roku), co chroni interesy ubezpieczonych.",
+    "whyCorrect": "Kapitałowy wymóg wypłacalności (KWW, ang. SCR) to wymóg, który zakład musi pokryć dopuszczonymi środkami własnymi, czyli kapitałem zaliczonym do odpowiednich kategorii jakości (art. 248 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, art. 100 dyrektywy 2009/138/WE). Oblicza się go tak, by uwzględniał wszystkie mierzalne rodzaje ryzyka (art. 249 ust. 3 ustawy), a w odniesieniu do prowadzonej działalności pokrywa on nieoczekiwane straty (art. 101 ust. 3 dyrektywy). Jego wysokość odpowiada wartości narażonej na ryzyko podstawowych środków własnych na poziomie ufności 99,5% w okresie jednego roku (art. 249 ust. 5 ustawy). Oznacza to, że nawet po bardzo dużej, nieprzewidzianej stracie zakład powinien nadal móc wypłacać świadczenia, co zabezpiecza interesy ubezpieczonych.",
+    "whyOthersWrong": {
+     "o1": "Rezerwy techniczno-ubezpieczeniowe dla celów wypłacalności nie są środkami własnymi, lecz zobowiązaniami zakładu: służą pokryciu bieżących i przyszłych zobowiązań z zawartych umów (art. 224 ust. 1 ustawy), czyli spodziewanych wypłat. Kapitał na nieprzewidziane straty zakład utrzymuje ponad rezerwami.",
+     "o2": "Kapitał gwarancyjny i jego minimalna wysokość to pojęcia dawnego systemu wypłacalności z uchylonej ustawy o działalności ubezpieczeniowej z 2003 r. (art. 146). Obecna ustawa z 2015 r. posługuje się kapitałowym wymogiem wypłacalności i minimalnym wymogiem kapitałowym.",
+     "o3": "Minimalny wymóg kapitałowy to niższy próg: kwota podstawowych środków własnych, poniżej której ubezpieczeni byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy), kalibrowana na poziomie ufności 85% (art. 271 ust. 5). Wynosi od 25% do 45% kapitałowego wymogu wypłacalności (art. 273 ust. 1), więc nie zapewnia pokrycia znacznych, nieprzewidzianych strat."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 248 ust. 1, art. 249 ust. 3 i 5", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II)", "slug": "dyrektywa_solvency_ii", "provision": "art. 100, art. 101 ust. 3", "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 224 ust. 1, art. 271 ust. 2 i 5, art. 273 ust. 1", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (uchylona)", "slug": "ustawa_dzialalnosc_ubezpieczeniowa_2003", "provision": "art. 146 ust. 1 i 2", "url": "https://eli.gov.pl/eli/DU/2003/1151", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Dokładnego sformułowania z pytania („pokrycie znacznych, nieprzewidzianych strat … zabezpieczenie interesu ubezpieczonych”) nie ma w ustawie; prawdopodobnie pochodzi z motywu preambuły dyrektywy Wypłacalność II (motyw 64), którego nie udało się zweryfikować, bo EUR-Lex blokował pobranie tekstu pierwotnego. Odpowiedź wynika jednoznacznie z art. 249 UDUR i art. 101 dyrektywy."
+  },
+  {
+   "id": "q_000687",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Kapitałowy wymóg wypłacalności kalibruje się na poziomie ufności 99,5% w horyzoncie jednego roku.",
+    "whyCorrect": "Art. 249 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że kapitałowy wymóg wypłacalności odpowiada wartości narażonej na ryzyko zmiany podstawowych środków własnych zakładu na poziomie ufności 99,5% w okresie jednego roku. Wartość narażona na ryzyko (VaR) to strata, której z danym prawdopodobieństwem nie przekroczy się w danym okresie. Tak samo stanowi art. 101 ust. 3 dyrektywy 2009/138/WE. W praktyce oznacza to, że zakład posiadający środki własne na poziomie tego wymogu powinien przetrwać najbliższe 12 miesięcy z prawdopodobieństwem 99,5%, czyli zdarzenie, które go pogrąży, zdarza się statystycznie raz na 200 lat.",
+    "whyOthersWrong": {
+     "o1": "Żaden wymóg kapitałowy nie daje 100% pewności; przepisy wprost przyjmują poziom ufności 99,5%, czyli godzą się z prawdopodobieństwem ok. 0,5%, że strata w ciągu roku przekroczy wymóg.",
+     "o3": "Ani ustawa, ani dyrektywa nie przewidują dla kapitałowego wymogu wypłacalności poziomu ufności 99%; obowiązuje 99,5% w okresie jednego roku.",
+     "o4": "Poziom ufności 85% w okresie jednego roku dotyczy kalibracji minimalnego wymogu kapitałowego (art. 271 ust. 5 ustawy), czyli niższego progu kapitałowego, a nie kapitałowego wymogu wypłacalności."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 249 ust. 5", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II)", "slug": "dyrektywa_solvency_ii", "provision": "art. 101 ust. 3", "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 271 ust. 5", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie mówi, że KWW „gwarantuje” wypełnianie zobowiązań – to uproszczenie; przepis mówi o kalibracji na poziomie ufności 99,5% w okresie jednego roku."
+  },
+  {
+   "id": "q_000705",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń co najmniej raz w roku publicznie ujawnia sprawozdanie o wypłacalności i kondycji finansowej (SFCR).",
+    "whyCorrect": "Art. 284 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że zakład ubezpieczeń i zakład reasekuracji co najmniej raz w roku ujawniają sprawozdanie o wypłacalności i kondycji finansowej. Przepis wdraża art. 51 ust. 1 dyrektywy 2009/138/WE, który wymaga corocznego publicznego ujawniania tego sprawozdania. Sprawozdanie zawiera m.in. opis działalności i wyników, systemu zarządzania, profilu ryzyka, metod wyceny oraz zarządzania kapitałem, w tym wysokość kapitałowego wymogu wypłacalności i minimalnego wymogu kapitałowego (art. 285 ust. 1). Ujawnia się je po zatwierdzeniu przez radę nadzorczą (art. 289 ust. 2), co do zasady w ciągu 14 tygodni po zakończeniu roku obrotowego (art. 291).",
+    "whyOthersWrong": {
+     "o2": "Ustawa nie nakłada na zakład obowiązku corocznego publicznego ujawniania zasad współpracy z pośrednikami. Informację o charakterze wynagrodzenia osób wykonujących czynności dystrybucyjne zakład przekazuje konkretnemu klientowi przed zawarciem umowy (art. 23 ust. 1 pkt 2 ustawy o dystrybucji ubezpieczeń).",
+     "o3": "Roczne sprawozdanie finansowe zakład składa w rejestrze sądowym na podstawie ustawy o rachunkowości (art. 69 ust. 1), ale to odrębny obowiązek. Przepis ustawy o działalności ubezpieczeniowej o publicznym ujawnianiu „co najmniej raz w roku” dotyczy sprawozdania o wypłacalności i kondycji finansowej.",
+     "o4": "Własną ocenę ryzyka i wypłacalności (ORSA) zakład przeprowadza co najmniej raz w roku (art. 63 ust. 7 ustawy), ale o jej wynikach informuje organ nadzoru (art. 63 ust. 8), a nie opinię publiczną."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 284 ust. 1", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 285 ust. 1, art. 289 ust. 2, art. 291", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 63 ust. 7 i 8", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II)", "slug": "dyrektywa_solvency_ii", "provision": "art. 51 ust. 1", "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń", "slug": "ustawa_dystrybucja_ubezpieczen", "provision": "art. 23 ust. 1 pkt 2", "url": "https://eli.gov.pl/eli/DU/2017/2486", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 29 września 1994 r. o rachunkowości", "slug": "ustawa_rachunkowosc", "provision": "art. 69 ust. 1 pkt 1", "url": "https://eli.gov.pl/eli/DU/1994/591", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Dystraktor „sprawozdanie finansowe” jest słabszy, niż się wydaje: roczne sprawozdanie finansowe trafia do rejestru sądowego (art. 69 UoR) i jest tam jawne. Pytanie jednak dosłownie odtwarza art. 284 ust. 1 UDUR („co najmniej raz w roku ujawniają”), więc właściwa odpowiedź to SFCR."
+  },
+  {
+   "id": "q_000747",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Na pokrycie bieżących i przyszłych zobowiązań z zawartych umów ubezpieczenia, umów gwarancji ubezpieczeniowych i umów reasekuracji zakład ubezpieczeń tworzy rezerwy techniczno-ubezpieczeniowe.",
+    "whyCorrect": "Art. 224 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że zakład ubezpieczeń tworzy rezerwy techniczno-ubezpieczeniowe dla celów wypłacalności, przeznaczone na pokrycie bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia, umów gwarancji ubezpieczeniowych lub umów reasekuracji. Takie samo przeznaczenie mają rezerwy techniczno-ubezpieczeniowe dla celów rachunkowości (art. 277 ust. 1 ustawy). Rezerwy to kwoty, które zakład odkłada na wypłatę odszkodowań i świadczeń z już zawartych umów, np. na szkody zgłoszone, ale jeszcze niewypłacone. Pytanie powtarza niemal dosłownie brzmienie tych przepisów.",
+    "whyOthersWrong": {
+     "o2": "Kapitałowy wymóg wypłacalności nie jest pulą środków na wypłaty, tylko wymogiem określającym, ile dopuszczonych środków własnych zakład musi mieć ponad swoje zobowiązania (art. 248 ust. 1 i art. 249 ustawy). Ma pokrywać nieoczekiwane straty, a nie zwykłe zobowiązania z umów.",
+     "o3": "Minimalny wymóg kapitałowy to dolny próg podstawowych środków własnych, poniżej którego ubezpieczeni byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy). Jest to miara wymaganego kapitału, a nie źródło środków na wypłaty z umów.",
+     "o4": "Fundusz prewencyjny zakład może (ale nie musi) tworzyć w ciężar kosztów, najwyżej do 1% składki przypisanej na udziale własnym z ostatniego roku (art. 278 ustawy). Finansuje się z niego działania zapobiegające zdarzeniom losowym lub zmniejszające ich skutki (art. 4 ust. 9 pkt 4 ustawy), a nie wypłaty z umów."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 224 ust. 1", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 277 ust. 1", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 248 ust. 1, art. 271 ust. 2, art. 278 ust. 1 i 2, art. 4 ust. 9 pkt 4", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

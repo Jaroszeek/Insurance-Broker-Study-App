@@ -1,0 +1,422 @@
+{
+ "batch": 1,
+ "questions": [
+  {
+   "id": "q_000001",
+   "answerOptionId": "o4",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Klauzula 72 godzin łączy szkody wyrządzone przez ten sam żywioł w ciągu kolejnych 72 godzin w jedno zdarzenie, więc franszyzę redukcyjną ustaloną „na zdarzenie” potrąca się tylko raz.",
+    "whyCorrect": "Huragan działał przez dwie doby, czyli około 48 godzin, a więc mieści się w oknie 72 godzin i wszystkie jego szkody traktuje się jak skutek jednego zdarzenia. Łączna szkoda wynosi 1,2 mln zł + 0,8 mln zł = 2,0 mln zł. Franszyza redukcyjna (kwota, o którą ubezpieczyciel pomniejsza odszkodowanie) wynosi 100 000 zł na zdarzenie, więc potrąca się ją jeden raz: 2,0 mln zł − 0,1 mln zł = 1,9 mln zł. Tak działa ten mechanizm np. w OWU Warty C8392: wszystkie szkody spowodowane działaniem sił natury w czasie następujących po sobie 72 godzin są szkodami z jednego zdarzenia (§ 2 ust. 2 pkt 75), a franszyza pomniejsza odszkodowanie za wszystkie szkody powstałe wskutek jednego zdarzenia (§ 2 ust. 2 pkt 10 lit. a tych OWU).",
+    "whyOthersWrong": {
+     "o1": "Taki wynik (2,0 mln zł minus dwie franszyzy po 100 000 zł) zakłada, że każda doba to osobne zdarzenie. Klauzula 72 godzin wyklucza takie rozbicie: szkody z jednego żywiołu w ciągu 72 godzin są jednym zdarzeniem z jedną franszyzą.",
+     "o2": "Nie ma ogólnej zasady zwalniającej szkody żywiołowe z franszyzy; franszyza ustalona w polisie „na zdarzenie” dotyczy także huraganu. Wypłata pełnych 2,0 mln zł pomijałaby uzgodnione potrącenie 100 000 zł.",
+     "o3": "Ta kwota nie wynika z warunków polisy: szkody wynoszą łącznie 2,0 mln zł, a jedynym potrąceniem jest franszyza 100 000 zł. Odszkodowanie nie może więc spaść do mniej więcej połowy szkody."
+    },
+    "sources": [
+     {
+      "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy-montażu, symbol C8392 (I/I-CAREAR/0526), dla umów zawieranych od 17.05.2026",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 75 (definicja zdarzenia losowego – szkody od sił natury w ciągu 72 godzin jako jedno zdarzenie)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy-montażu, symbol C8392 (I/I-CAREAR/0526), dla umów zawieranych od 17.05.2026",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 10 lit. a (franszyza redukcyjna za wszystkie szkody z jednego zdarzenia)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 2 ust. 20 (franszyza redukcyjna) oraz § 20 ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Treść klauzuli 72 godzin różni się między ubezpieczycielami. Warta C8392 to OWU ubezpieczenia budowy-montażu (CAR/EAR), ale mechanizm łączenia szkód od sił natury z 72 godzin jest ten sam co w ubezpieczeniach mienia. Generali (OWU od ognia i innych zdarzeń losowych, obowiązujące od 20.01.2022, Klauzula nr 26) łączy takie zdarzenia w jedną szkodę „w odniesieniu do sum ubezpieczenia” i nie wspomina o franszyzie; nie potwierdzono, czy ta wersja jest nadal aktualna, dlatego jej nie cytowano. Jedno potrącenie wynika też wprost z treści pytania (franszyza „na zdarzenie”). Odpowiedź 1,0 mln zł nie daje się wyprowadzić z danych w pytaniu."
+  },
+  {
+   "id": "q_000012",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W OWU mienia pożar to ogień, który wydostał się poza palenisko albo powstał bez paleniska i rozprzestrzenia się o własnej sile.",
+    "whyCorrect": "Taka definicja jest standardem rynkowym i występuje w aktualnych OWU różnych ubezpieczycieli. Chubb w OWU mienia od ognia i innych zdarzeń losowych (I/2026) w § 6 ust. 6 pkt 1 rozumie pożar jako ogień, „który przedostał się poza palenisko lub powstał bez paleniska i jest w stanie rozprzestrzeniać się samoistnie”. Prawie identycznie definiuje pożar Warta w OWU C8392 (§ 2 ust. 2 pkt 32), a PZU w ten sam sposób definiuje „ogień” (§ 2 pkt 36). Palenisko to miejsce przeznaczone do kontrolowanego palenia (piec, kominek, kocioł), więc ogień w palenisku pożarem nie jest. Kluczowe są dwa elementy: ogień poza paleniskiem (albo bez niego) i zdolność do samodzielnego rozprzestrzeniania się.",
+    "whyOthersWrong": {
+     "o2": "Definicja pożaru wymaga ognia, który wydostał się poza palenisko i sam się rozprzestrzenia. Samo działanie wysokiej temperatury bez takiego ognia (np. nagrzanie lub stopienie od gorącego urządzenia) nie jest pożarem w rozumieniu OWU.",
+     "o3": "Wezwanie straży pożarnej nie jest elementem definicji pożaru; liczy się charakter ognia, a nie to, kto go gasił. Wezwanie straży bywa co najwyżej obowiązkiem ubezpieczonego po szkodzie, a nie warunkiem uznania zdarzenia za pożar.",
+     "o4": "Przypalenie lub osmalenie (powierzchowne opalenie mienia) bez rozprzestrzenienia się ognia to inne zdarzenie niż pożar. PZU w OWU mienia od ognia i innych żywiołów definiuje osmalenie osobno (§ 2 pkt 37) i traktuje je jako odrębne ryzyko obok ognia."
+    },
+    "sources": [
+     {
+      "act": "Chubb – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 6 ust. 6 pkt 1",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy-montażu, symbol C8392 (I/I-CAREAR/0526), dla umów zawieranych od 17.05.2026",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 32",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 36 (ogień) i pkt 37 (osmalenie); § 4 ust. 2 pkt 1 i 2",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "PZU używa terminu „ogień” zamiast „pożar”, z tą samą treścią definicji. Cytowane OWU PZU to wersja UZ/333/2020 ze zmianami z UZ/296/2023 – najnowsza odnaleziona na pzu.pl."
+  },
+  {
+   "id": "q_000022",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Klauzula indeksacyjna (inflacyjna) automatycznie podnosi sumę ubezpieczenia wraz ze wzrostem cen, aby suma nie stała się zbyt niska wobec rosnących kosztów odtworzenia mienia.",
+    "whyCorrect": "Suma ubezpieczenia co do zasady nie rośnie w trakcie umowy, a w czasie inflacji rośnie koszt odbudowy lub zakupu nowego mienia; Rzecznik Finansowy wskazuje, że niedoubezpieczenie może być skutkiem inflacji, gdy wartość mienia rośnie, a suma ubezpieczenia pozostaje bez zmian. Niedoubezpieczenie to sytuacja, w której suma ubezpieczenia jest niższa od wartości mienia, co grozi obniżeniem odszkodowania według zasady proporcji. Klauzula indeksacyjna podwyższa sumę według uzgodnionego wskaźnika (np. wskaźnika inflacji GUS), dzięki czemu suma nadąża za kosztami odtworzenia. Warta opisuje swoją klauzulę inflacyjną jako opcję, która pozwala na automatyczne dostosowywanie sumy ubezpieczenia do wzrostu cen w gospodarce. Bez takiej klauzuli ubezpieczający musi sam aktualizować sumę – np. OWU Chubb (I/2026) w § 12 ust. 4 nakładają na niego obowiązek zmiany sumy przy istotnych zmianach cen, np. wskutek inflacji.",
+    "whyOthersWrong": {
+     "o1": "Indeksacja zmienia tylko wysokość sumy ubezpieczenia, a nie zakres ochrony. Objęcie ochroną ryzyk wcześniej wyłączonych wymaga odrębnego rozszerzenia umowy, np. klauzuli dodatkowej.",
+     "o3": "Klauzula nie zmienia podstawy wyceny mienia; przeciwnie, ma utrzymać sumę na poziomie aktualnych kosztów odtworzenia. Wartość księgowa netto (po odpisach amortyzacyjnych) jest zwykle niższa i pogłębiałaby niedoubezpieczenie.",
+     "o4": "Udział własny to odrębne postanowienie o potrąceniu części szkody z odszkodowania. Podwyższenie sumy ubezpieczenia według wskaźnika cen nie ma na niego wpływu."
+    },
+    "sources": [
+     {
+      "act": "Rzecznik Finansowy – Ubezpieczenia w czasie inflacji (wrzesień 2023)",
+      "slug": null,
+      "provision": "pkt 2 „Jak inflacja wpływa na ubezpieczenia?” oraz pkt 10 (niedoubezpieczenie jako skutek inflacji)",
+      "url": "https://rf.gov.pl/wp-content/uploads/2024/04/Ubezpieczenia-w-czasie-inflacji.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Warta – artykuł „Aktualizacja sum ubezpieczenia w dobie inflacji” (warta.pl/korpo, 25.04.2024)",
+      "slug": null,
+      "provision": "opis klauzuli inflacyjnej i niedoubezpieczenia",
+      "url": "https://www.warta.pl/korpo/artykul/aktualizacja-sum-ubezpieczenia-w-dobie-inflacji/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 12 ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Nazwy tej klauzuli różnią się między ubezpieczycielami (indeksacyjna, inflacyjna, aktualizacji sum ubezpieczenia), ale mechanizm i cel są te same."
+  },
+  {
+   "id": "q_000108",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia to ustalona w umowie górna granica odpowiedzialności ubezpieczyciela.",
+    "whyCorrect": "Zgodnie z art. 824 § 1 Kodeksu cywilnego, jeżeli nie umówiono się inaczej, suma ubezpieczenia ustalona w umowie stanowi górną granicę odpowiedzialności ubezpieczyciela. Oznacza to, że za szkody objęte umową ubezpieczyciel nie zapłaci więcej niż ta kwota, nawet gdy szkoda jest większa. Jednocześnie odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 k.c.), więc suma ubezpieczenia jest limitem, a nie kwotą wypłacaną automatycznie. Tak samo określają ją OWU, np. PZU (§ 2 pkt 51 OWU mienia od ognia i innych żywiołów) i Chubb (§ 12 ust. 2 OWU mienia od ognia i innych zdarzeń losowych).",
+    "whyOthersWrong": {
+     "o2": "Wartość księgowa netto (cena nabycia pomniejszona o odpisy amortyzacyjne) może być co najwyżej jedną z podstaw ustalenia wysokości sumy ubezpieczenia, a nie jej definicją. W praktyce sumę ustala się częściej według wartości odtworzeniowej, rzeczywistej lub księgowej brutto.",
+     "o3": "Szacowana maksymalna szkoda bywa podstawą sumy tylko w ubezpieczeniu na pierwsze ryzyko, a i wtedy suma pozostaje limitem odpowiedzialności. Ogólnie suma ubezpieczenia nie jest prognozą wielkości pojedynczej szkody.",
+     "o4": "To odwrócenie pojęcia: suma ubezpieczenia jest kwotą maksymalną, a nie minimalną. Ubezpieczyciel wypłaca odszkodowanie w wysokości faktycznej szkody (art. 824¹ § 1 k.c.), które może być znacznie niższe od sumy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 51",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 12 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Późniejsza zmiana Kodeksu cywilnego (Dz.U. 2026 poz. 507, wejście w życie 2028-11-01) dotyczy art. 860, nie przepisów o ubezpieczeniu. Cytowane OWU PZU to wersja UZ/333/2020 ze zmianami z UZ/296/2023 – najnowsza odnaleziona na pzu.pl."
+  },
+  {
+   "id": "q_000134",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "System sum zmiennych stosuje się do środków obrotowych (towarów, surowców, zapasów), których wartość w okresie ubezpieczenia się zmienia.",
+    "whyCorrect": "W systemie sum zmiennych sumę ubezpieczenia ustala się według przewidywanej najwyższej dziennej wartości mienia w okresie ubezpieczenia, a ostateczną składkę rozlicza się po zakończeniu okresu według rzeczywistych stanów, np. comiesięcznych remanentów (spisów zapasów). Ma to sens dla mienia, którego stan stale się waha, czyli towarów, surowców i wyrobów gotowych. OWU Chubb (I/2026) mówią wprost, że system ten może być stosowany jedynie do ubezpieczania środków obrotowych i mienia osób trzecich (§ 2 ust. 18, § 13 ust. 3). Podobnie PZU dopuszcza ubezpieczenie na sumy zmienne środków obrotowych lub mienia osób trzecich, o ile ich wartość w okresie ubezpieczenia podlega zmianom.",
+    "whyOthersWrong": {
+     "o2": "Budynki i budowle to środki trwałe ubezpieczane na sumy stałe; ich modernizację uwzględnia się, aktualizując sumę ubezpieczenia lub stosując klauzulę automatycznego pokrycia nowych nakładów. System sum zmiennych dotyczy środków obrotowych.",
+     "o3": "Amortyzacja to księgowe rozłożenie wartości początkowej środka trwałego w czasie i nie oznacza wahań wartości, do których służy system sum zmiennych. Maszyny ubezpiecza się na sumy stałe, np. według wartości księgowej brutto lub odtworzeniowej.",
+     "o4": "Utrata wartości pojazdu to stopniowe zużycie, a nie zmienny stan zapasów, a pojazdy nie są środkami obrotowymi. OWU ograniczają system sum zmiennych do środków obrotowych i mienia osób trzecich."
+    },
+    "sources": [
+     {
+      "act": "Chubb – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 2 ust. 18 i § 13 ust. 3",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 59 oraz Załącznik nr 1 – Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pkt 2",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Poza środkami obrotowymi OWU dopuszczają na sumy zmienne także mienie osób trzecich; pytanie słusznie mówi „przede wszystkim”. Cytowane OWU PZU to wersja UZ/333/2020 ze zmianami z UZ/296/2023 – najnowsza odnaleziona na pzu.pl."
+  },
+  {
+   "id": "q_000144",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia równa pierwotnej cenie nabycia (wartości początkowej) bez odpisów amortyzacyjnych to ubezpieczenie według wartości księgowej brutto.",
+    "whyCorrect": "Wartość księgowa (ewidencyjna) brutto to wartość początkowa środka trwałego z ksiąg rachunkowych, czyli cena nabycia lub koszt wytworzenia, ewentualnie skorygowana o przeszacowania, bez pomniejszania o odpisy amortyzacyjne. Tak definiują ją OWU, np. Chubb (I/2026, § 2 ust. 21 pkt 1: wartość odpowiadająca wartości początkowej mienia zgodnie z ustawą o rachunkowości, z uwzględnieniem przeszacowań) oraz PZU (§ 2 pkt 68: ewidencyjna wartość początkowa z uwzględnieniem przeszacowań). Ustawa o rachunkowości wycenia środki trwałe według ceny nabycia lub kosztu wytworzenia pomniejszonych o odpisy amortyzacyjne (art. 28 ust. 1 pkt 1) – kwota po odpisach to wartość netto. Skoro przedsiębiorca nie odjął odpisów, zadeklarował wartość brutto.",
+    "whyOthersWrong": {
+     "o1": "Wartość rynkowa to cena, jaką można by uzyskać za mienie w obrocie w dniu wyceny, i nie ma związku z historyczną ceną nabycia z ksiąg. Używana maszyna ma zwykle inną (często niższą) wartość rynkową niż wartość początkowa.",
+     "o2": "Wartość odtworzeniowa to aktualny koszt zakupu lub wytworzenia nowego przedmiotu tego samego rodzaju i o tych samych parametrach (Chubb, § 2 ust. 21 pkt 2). Opiera się na dzisiejszych cenach, a nie na cenie zapłaconej przy zakupie.",
+     "o3": "Wartość księgowa netto to wartość początkowa pomniejszona o odpisy amortyzacyjne (art. 28 ust. 1 pkt 1 ustawy o rachunkowości). W pytaniu odpisów właśnie nie odjęto, więc nie jest to wartość netto."
+    },
+    "sources": [
+     {
+      "act": "Chubb – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 2 ust. 21 pkt 1 i 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 68",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 28 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 32 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Ustawa o rachunkowości nie używa wprost pojęć „wartość księgowa brutto/netto”; wynikają one z art. 28 ust. 1 pkt 1 i art. 32 ust. 1 oraz z definicji w OWU. Niektóre OWU (np. Generali) nazywają tę wartość „ewidencyjną brutto”. Cytowane OWU PZU to wersja UZ/333/2020 ze zmianami z UZ/296/2023 – najnowsza odnaleziona na pzu.pl."
+  },
+  {
+   "id": "q_000155",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Uzgodnienie, że straty z pierwszych dni przerwy w działalności pokrywa sam ubezpieczony, to franszyza czasowa, zwana też okresem wyczekiwania.",
+    "whyCorrect": "W ubezpieczeniu utraty zysku (BI, business interruption) franszyzę często wyraża się nie w złotych, lecz w dniach przerwy. Chubb w OWU utraty zysku (I/2026) definiuje okres wyczekiwania jako okres od dnia szkody w mieniu, po którego upływie zaczyna się odpowiedzialność ubezpieczyciela (§ 2 ust. 1 pkt 13), i pomniejsza odszkodowanie o średnią dzienną stratę pomnożoną przez liczbę dni wyczekiwania (§ 19 ust. 4). Ten sam mechanizm stosuje się w ubezpieczeniu utraty przyszłego zysku inwestora przy budowie i montażu (ALOP – advance loss of profits, DSU – delay in start-up, czyli opóźnienie uruchomienia inwestycji): Warta w OWU C8392 przewiduje dla tej sekcji franszyzę czasową w dniach, liczoną jako średnia dzienna utrata zysku brutto razy liczba dni (§ 2 ust. 2 pkt 10 lit. c tych OWU). Uzgodnione 10 dni to właśnie taka franszyza czasowa.",
+    "whyOthersWrong": {
+     "o2": "Franszyza integralna to próg kwotowy: szkód do tej kwoty ubezpieczyciel w ogóle nie pokrywa, a szkody wyższe pokrywa w całości, bez potrącenia. W pytaniu z każdej szkody potrąca się straty z 10 dni, co jest cechą franszyzy czasowej.",
+     "o3": "Agregat roczny to łączny limit wypłat za wszystkie szkody w roku (okresie) ubezpieczenia, a nie część straty zatrzymana przez ubezpieczonego. Nie ma związku z pierwszymi dniami przerwy.",
+     "o4": "Okres odszkodowawczy to czas, przez który ubezpieczyciel pokrywa skutki szkody dla działalności, liczony od dnia szkody i ograniczony maksymalnym okresem odszkodowawczym z umowy (Chubb, § 2 ust. 1 pkt 11 i 12). Określa więc, jak długo trwa ochrona po szkodzie, a nie jaką część straty ponosi ubezpieczony."
+    },
+    "sources": [
+     {
+      "act": "Chubb – Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 11, 12 i 13; § 19 ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy-montażu, symbol C8392 (I/I-CAREAR/0526), dla umów zawieranych od 17.05.2026",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 10 lit. c (franszyza w Sekcji III – utrata przyszłego zysku brutto inwestora)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Warta – Słownik ubezpieczeniowy: „Franszyza integralna”",
+      "slug": null,
+      "provision": "definicja franszyzy integralnej",
+      "url": "https://www.warta.pl/slownik/franszyza-integralna/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Terminologia bywa różna: „franszyza czasowa”, „okres wyczekiwania”, „franszyza redukcyjna w dniach” (ang. time excess). Pojęcia „agregat roczny” nie zdefiniowano w cytowanych OWU – wyjaśniono je opisowo."
+  },
+  {
+   "id": "q_000172",
+   "answerOptionId": "o2",
+   "confidence": "low",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Zasada proporcji polega na tym, że przy niedoubezpieczeniu odszkodowanie za szkodę częściową zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia.",
+    "whyCorrect": "Niedoubezpieczenie oznacza, że suma ubezpieczenia jest niższa od faktycznej wartości mienia. Przy szkodzie częściowej ubezpieczyciel wypłaca wtedy tylko część szkody według wzoru: szkoda × (suma ubezpieczenia ÷ wartość mienia); w przykładzie Rzecznika Finansowego przy sumie 1 mln zł, wartości budynku 2 mln zł i szkodzie 500 000 zł wypłata wynosi 250 000 zł. Przy szkodzie całkowitej proporcja nie zmienia wyniku, bo wypłatę i tak ogranicza suma ubezpieczenia jako górna granica odpowiedzialności (art. 824 § 1 k.c.). Rzecznik Finansowy opisuje typowy model tak: przy szkodzie całkowitej odszkodowanie jest ograniczone do sumy ubezpieczenia, a przy szkodzie częściowej wypłacane proporcjonalnie; OWU Warty C8392 wprost wyłączają zasadę proporcji przy szkodzie całkowitej (§ 8 ust. 11 pkt 2). Dlatego istotą zasady proporcji jest obniżanie odszkodowania za szkody częściowe.",
+    "whyOthersWrong": {
+     "o1": "To ujęcie jest zbyt szerokie: w typowym modelu opisanym przez Rzecznika Finansowego i np. w OWU Warty C8392 szkody całkowitej nie obniża się proporcjonalnie, tylko wypłatę ogranicza suma ubezpieczenia (art. 824 § 1 k.c.). Niektóre OWU formułują proporcję bez podziału na rodzaje szkód, ale przy szkodzie całkowitej daje to ten sam wynik co sam limit sumy, więc realnie zasada działa przy szkodach częściowych.",
+     "o3": "To opis zwrotu składki za niewykorzystany okres ochrony przy wcześniejszym zakończeniu umowy (rozliczenie „pro rata temporis”), a nie skutków niedoubezpieczenia. Zasada proporcji dotyczy wysokości odszkodowania, nie składki.",
+     "o4": "Przy szkodzie całkowitej niedoubezpieczonego mienia ubezpieczyciel wypłaca sumę ubezpieczenia, bo ona jest górną granicą jego odpowiedzialności (art. 824 § 1 k.c.); dodatkowego obniżenia już się nie stosuje. Zasada proporcji ma znaczenie właśnie przy szkodach częściowych."
+    },
+    "sources": [
+     {
+      "act": "Rzecznik Finansowy – Oświadczenie Rzecznika Finansowego zawierające istotny pogląd dla sprawy (zasada proporcji przy niedoubezpieczeniu)",
+      "slug": null,
+      "provision": "część o systemie odpowiedzialności proporcjonalnej (szkoda całkowita a szkoda częściowa)",
+      "url": "https://rf.gov.pl/wp-content/uploads/2024/04/zasada_proporcji_RF.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rzecznik Finansowy – Ubezpieczenia w czasie inflacji (wrzesień 2023)",
+      "slug": null,
+      "provision": "pkt 12 „Zasada proporcji – czym jest i czy może być stosowana przez zakłady ubezpieczeń?” (przykład liczbowy)",
+      "url": "https://rf.gov.pl/wp-content/uploads/2024/04/Ubezpieczenia-w-czasie-inflacji.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy-montażu, symbol C8392 (I/I-CAREAR/0526), dla umów zawieranych od 17.05.2026",
+      "slug": null,
+      "provision": "§ 8 ust. 10 i ust. 11 pkt 2",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Źródła się różnią: OWU Chubb (I/2026, § 20 ust. 2), PZU (UZ/333/2020 ze zmianami z 2023 r., § 19 ust. 11) i Generali (2022, § 27) formułują proporcję ogólnie, bez rozróżnienia szkody częściowej i całkowitej (więc literalnie pasuje też odpowiedź o „każdej szkodzie”), natomiast Rzecznik Finansowy opisuje typowy model z proporcją tylko przy szkodzie częściowej, a Warta C8392 wyłącza proporcję przy szkodzie całkowitej. Wybrano odpowiedź o szkodzie częściowej, bo jako jedyna jest prawdziwa we wszystkich tych modelach (matematycznie przy szkodzie całkowitej proporcja daje kwotę równą sumie ubezpieczenia). Pytanie wymaga weryfikacji z kluczem. Rzecznik Finansowy powołuje też wyroki SN (m.in. III CSK 302/13), według których stosowanie zasady proporcji wobec konsumentów narusza dobre obyczaje – nie weryfikowano ich samodzielnie."
+  },
+  {
+   "id": "q_000183",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Przy szkodzie całkowitej niedoubezpieczonego mienia ubezpieczyciel wypłaci najwyżej sumę ubezpieczenia, bo stanowi ona górną granicę jego odpowiedzialności.",
+    "whyCorrect": "Linia o wartości odtworzeniowej (koszt nowej, identycznej linii) 3,5 mln zł była ubezpieczona na 2 mln zł, więc była niedoubezpieczona. Szkoda całkowita wynosi 3,5 mln zł, ale zgodnie z art. 824 § 1 k.c. suma ubezpieczenia ustalona w umowie (2 mln zł) stanowi górną granicę odpowiedzialności ubezpieczyciela. Nawet przy zastosowaniu zasady proporcji do całej szkody wynik jest ten sam: 3,5 mln zł × (2 ÷ 3,5) = 2 mln zł. Tak też stanowią OWU, np. PZU: przy niedoubezpieczeniu odszkodowanie wypłaca się proporcjonalnie, jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia (§ 19 ust. 11). Brakujące 1,5 mln zł ponosi ubezpieczony.",
+    "whyOthersWrong": {
+     "o2": "To pełny koszt nowej linii, ale wypłata ponad sumę ubezpieczenia byłaby sprzeczna z art. 824 § 1 k.c. Ubezpieczenie w wartości odtworzeniowej określa sposób liczenia szkody, a nie podnosi limitu odpowiedzialności ponad sumę ubezpieczenia.",
+     "o3": "Ta kwota przekracza sumę ubezpieczenia 2 mln zł, więc ubezpieczyciel nie może jej wypłacić (art. 824 § 1 k.c.). Nie wynika ona też ani z zasady proporcji, ani z limitu sumy, które dają 2 mln zł.",
+     "o4": "To wynik podwójnego obniżenia: proporcję 2 ÷ 3,5 zastosowano do sumy ubezpieczenia zamiast do szkody (2 mln zł × 2 ÷ 3,5 ≈ 1,14 mln zł). Proporcję stosuje się do wysokości szkody, a przy szkodzie całkowitej daje ona dokładnie sumę ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 1 i ust. 11",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 12 ust. 2 i § 20 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie dotyczy polisy od wszystkich ryzyk, a cytowane OWU to OWU mienia od ognia; zasada limitu sumy (art. 824 § 1 k.c.) jest jednak wspólna. W pytaniu nie podano franszyzy ani udziału własnego, więc przyjęto brak potrąceń. Rozwiązanie jest spójne z q_000172 (limit sumy przy szkodzie całkowitej). Cytowane OWU PZU to wersja UZ/333/2020 ze zmianami z UZ/296/2023 – najnowsza odnaleziona na pzu.pl."
+  },
+  {
+   "id": "q_000190",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Udział własny „5% wartości szkody, nie mniej niż 100 000 zł” oznacza potrącenie wyższej z tych dwóch kwot, więc przy szkodzie 2 mln zł odszkodowanie wynosi 1,9 mln zł.",
+    "whyCorrect": "5% z 2 mln zł to 100 000 zł, a minimalny udział własny także wynosi 100 000 zł, więc potrąca się 100 000 zł: 2 000 000 zł − 100 000 zł = 1 900 000 zł. Udział własny działa tu jak franszyza redukcyjna, czyli kwota lub procent, o które ubezpieczyciel pomniejsza odszkodowanie; w ubezpieczeniu CAR (contractors' all risks – ubezpieczenie robót budowlano-montażowych od wszystkich ryzyk) potrącenie może być procentowe, kwotowe albo procentowe z kwotą minimalną. Warta w OWU ryzyk budowy-montażu C8392 określa franszyzę redukcyjną jako wartość kwotową lub procentową, o którą pomniejsza się odszkodowanie (§ 2 ust. 2 pkt 10 lit. a tych OWU), i potrąca ją od ostatecznie ustalonego odszkodowania (§ 8 ust. 9 pkt 2). Kwota minimalna działa tylko wtedy, gdy procent daje mniej: przy szkodzie 1 mln zł 5% to 50 000 zł, więc potrącono by minimum 100 000 zł.",
+    "whyOthersWrong": {
+     "o1": "Ta kwota pomija udział własny, który umowa wyraźnie przewiduje. Ubezpieczony zawsze ponosi tu co najmniej 100 000 zł szkody.",
+     "o3": "Oznaczałoby to potrącenie tylko 50 000 zł, czyli 2,5% szkody, a to mniej zarówno od 5% szkody, jak i od minimum 100 000 zł. Tak niskie potrącenie jest sprzeczne z umową.",
+     "o4": "Oznaczałoby to potrącenie 200 000 zł, np. przez zsumowanie 5% szkody i kwoty minimalnej. Kwoty minimalnej nie dodaje się do części procentowej – stosuje się ją tylko wtedy, gdy 5% szkody jest niższe niż 100 000 zł."
+    },
+    "sources": [
+     {
+      "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy-montażu, symbol C8392 (I/I-CAREAR/0526), dla umów zawieranych od 17.05.2026",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 10 lit. a oraz § 8 ust. 9 pkt 2",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 16 (franszyza redukcyjna kwotowa, procentowo-kwotowa albo procentowa)",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie zakłada, że suma ubezpieczenia nie ogranicza wypłaty i nie ma niedoubezpieczenia; przy tych założeniach wynik jest jednoznaczny. Cytowane OWU PZU to wersja UZ/333/2020 ze zmianami z UZ/296/2023 – najnowsza odnaleziona na pzu.pl."
+  }
+ ]
+}

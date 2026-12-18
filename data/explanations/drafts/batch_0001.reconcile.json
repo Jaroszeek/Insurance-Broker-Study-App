@@ -1,0 +1,73 @@
+{
+  "batch": 1,
+  "questions": [
+    {
+      "id": "q_000172",
+      "finalOptionId": "o2",
+      "verdict": "writer_correct",
+      "nonLegal": true,
+      "lawChange": null,
+      "explanation": {
+        "summary": "Zasada proporcji polega na tym, że gdy mienie jest niedoubezpieczone, odszkodowanie za szkodę częściową obniża się w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia.",
+        "whyCorrect": "Niedoubezpieczenie oznacza, że suma ubezpieczenia (kwota z polisy, do której odpowiada ubezpieczyciel) jest niższa od faktycznej wartości mienia; zasady proporcji nie ma w Kodeksie cywilnym, wprowadzają ją ogólne warunki ubezpieczenia (OWU). Przy szkodzie częściowej ubezpieczyciel wypłaca wtedy szkodę pomnożoną przez iloraz sumy ubezpieczenia i wartości mienia: w przykładzie Rzecznika Finansowego budynek wart 2 mln zł ubezpieczono na 1 mln zł, szkoda wyniosła 500 000 zł, a wypłata 250 000 zł. Przy szkodzie całkowitej wypłatę ogranicza sama suma ubezpieczenia, bo zgodnie z art. 824 § 1 k.c. jest ona górną granicą odpowiedzialności ubezpieczyciela, jeżeli nie umówiono się inaczej; Rzecznik Finansowy opisuje ten typowy model tak: przy szkodzie całkowitej odszkodowanie do wysokości sumy ubezpieczenia, przy częściowej wypłata proporcjonalna. Tak stanowią np. OWU ryzyk budowy-montażu Warty C8392, które w § 8 ust. 11 pkt 2 wprost wyłączają zasadę proporcji przy szkodzie całkowitej. Również KNF w kluczach do egzaminów brokerskich z 13.10.2020 r. i 26.09.2023 r. wskazała, że zasada proporcji ma zastosowanie przy ustalaniu odszkodowania za szkodę częściową.",
+        "whyOthersWrong": {
+          "o1": "To ujęcie jest zbyt szerokie: w typowym modelu odszkodowania za szkodę całkowitą nie obniża się proporcjonalnie, tylko ogranicza je suma ubezpieczenia (art. 824 § 1 k.c.), a proporcja liczona przy szkodzie całkowitej i tak dałaby kwotę równą sumie ubezpieczenia. KNF w kluczu do egzaminu z 13.10.2020 r. odrzuciła odpowiedź, że zasada proporcji dotyczy zarówno szkody całkowitej, jak i częściowej, i wskazała tylko szkodę częściową.",
+          "o3": "To opis zwrotu składki za okres niewykorzystanej ochrony, gdy umowa wygasa przed czasem (art. 813 § 1 k.c.), a nie skutków niedoubezpieczenia. Zasada proporcji dotyczy wysokości odszkodowania, nie składki.",
+          "o4": "Przy szkodzie całkowitej niedoubezpieczonego mienia ubezpieczyciel wypłaca sumę ubezpieczenia, bo jest ona górną granicą jego odpowiedzialności (art. 824 § 1 k.c.); OWU, np. Warty C8392 (§ 8 ust. 11 pkt 2), wprost wyłączają wtedy zasadę proporcji. Proporcjonalne obniżenie ma znaczenie właśnie przy szkodach częściowych."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 813 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rzecznik Finansowy – Oświadczenie Rzecznika Finansowego zawierające istotny pogląd dla sprawy (wzór; zasada proporcji przy niedoubezpieczeniu)",
+            "slug": null,
+            "provision": "część o systemie odpowiedzialności proporcjonalnej (szkoda całkowita a szkoda częściowa)",
+            "url": "https://rf.gov.pl/wp-content/uploads/2024/04/zasada_proporcji_RF.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rzecznik Finansowy – Ubezpieczenia w czasie inflacji (wrzesień 2023)",
+            "slug": null,
+            "provision": "pkt 12 „Zasada proporcji – czym jest i czy może być stosowana przez zakłady ubezpieczeń?” (przykład liczbowy)",
+            "url": "https://rf.gov.pl/wp-content/uploads/2024/04/Ubezpieczenia-w-czasie-inflacji.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (I/I-CAREAR/0526), obowiązujące od 17 maja 2026 r.",
+            "slug": null,
+            "provision": "§ 8 ust. 10 i ust. 11 pkt 2",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z kluczami odpowiedzi z zakresu ubezpieczenia, egzamin brokerski 13.10.2020 r., zestaw I",
+            "slug": null,
+            "provision": "pyt. 33 „Zasada proporcji ma zastosowanie w przypadku:” (odpowiedź wzorcowa: szkoda częściowa)",
+            "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Pytania%20egzaminacyjne%20z%20kluczami%20odpowiedzi%20z%20zakresu%20ubezpieczenia%20zestaw%20I_71293.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z zakresu ubezpieczenia, egzamin brokerski 26.09.2023 r., zestaw I",
+            "slug": null,
+            "provision": "pyt. 45 „Zasada proporcji ma zastosowanie w przypadku:” (odpowiedź wzorcowa: szkoda częściowa w ubezpieczeniach majątkowych)",
+            "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/26_09_2023_ubezpieczenia_zestaw_I_84163.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Brak klucza KNF dla tego pytania; spór dwóch niezależnych rozwiązań (writer: szkoda częściowa, solver2: każda szkoda). Rozstrzyga własne stanowisko KNF w pokrewnych pytaniach z kluczem: q_001910 (egzamin 2020-10-13, zestaw I pyt. 33 i zestaw II pyt. 52) – spośród „szkoda całkowita”, „szkoda częściowa”, „podwójne ubezpieczenie” i „szkoda całkowita i częściowa” KNF uznała tylko szkodę częściową; q_001545 (egzaminy 2021-05-25, 2022-10-25, 2023-05-09, 2023-09-26) – klucz: szkoda częściowa w ubezpieczeniach majątkowych. Odpowiedź o „każdej szkodzie” to dokładnie wariant odrzucony przez KNF w 2020 r. Zgodne źródła: oświadczenie RF (typowy model – szkoda całkowita do sumy ubezpieczenia, częściowa proporcjonalnie; RF zaznacza, że na rynku spotyka się też OWU stosujące proporcję do obu rodzajów szkód) i OWU Warty C8392 § 8 ust. 11 pkt 2 (sprawdzone w pobranym PDF). Broszura RF „Ubezpieczenia w czasie inflacji” opisuje proporcję bez rozróżnienia rodzajów szkód, ale jej przykład dotyczy szkody częściowej. Według RF Sąd Najwyższy (m.in. III CSK 302/13) uznał stosowanie zasady proporcji wobec konsumentów za sprzeczne z dobrymi obyczajami – nie zmienia to definicji zasady; wyroków nie weryfikowano samodzielnie. Zasada proporcji nie wynika z ustawy, więc nie ma zmiany prawa; art. 824 § 1 i art. 813 § 1 k.c. odczytano w bibliotece (t.j. Dz.U. 2026 poz. 795). Pewność: średnia/wysoka (spójne klucze KNF)."
+    }
+  ]
+}

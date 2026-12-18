@@ -1,0 +1,85 @@
+{
+ "batch": 10,
+ "results": [
+  {
+   "id": "q_000083",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano w OWU Chubb MB (I/2026, umowy od 13.02.2026; URL działa): § 2 pkt 7 ppkt 1 (wartość odtworzeniowa = koszt zakupu/wytworzenia nowego przedmiotu + transport, montaż, opłaty w tym celne), § 8 ust. 2–3 (suma wg wartości odtworzeniowej na dzień zgłoszenia; obowiązek dostosowania przy zmianie cen), § 16 ust. 2 (proporcja, tolerancja 10%). Odpowiedź wynika wprost z treści pytania; pozostałe trzy opcje omówione poprawnie. Forma poprawna.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000086",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (sumy zmienne) poprawna; § 2 pkt 60–62, § 4 ust. 6 pkt 12 i klauzula sum zmiennych (Załącznik nr 1, pkt 1–4) OWU PZU zgadzają się z tekstem. BŁĄD w whyOthersWrong.o2: zdanie „Taki limit jest stały w okresie ubezpieczenia” jest sprzeczne z cytowanymi OWU PZU – § 7 ust. 11 stanowi, że w ubezpieczeniu na pierwsze ryzyko suma ubezpieczenia i limity ulegają obniżeniu o kwoty wypłaconych odszkodowań (konsumpcja sumy; cecha typowa dla pierwszego ryzyka, częsty temat egzaminacyjny). Uczący się może zapamiętać fałszywą regułę. Dodatkowo (drobne) whyCorrect: „ubezpieczony płaci za faktyczny, przeciętny poziom zapasów” pomija, że składka depozytowa (50% składki od sumy ubezpieczenia) jest minimalną, bezzwrotną składką (klauzula pkt 4 lit. a).",
+   "suggestedFix": "whyOthersWrong.o2: „Ubezpieczenie na pierwsze ryzyko polega na ustaleniu sumy ubezpieczenia niezależnie od całkowitej wartości mienia, w oparciu o szacowaną maksymalną szkodę (§ 2 pkt 60 OWU PZU). Taką sumę ustala się z góry w umowie – nie dostosowuje się ona sama do bieżącego stanu zapasów (zmniejsza się jedynie o wypłacone odszkodowania, § 7 ust. 11 OWU PZU) i nie służy do rozliczania składki według deklarowanych stanów.” whyCorrect, zdanie o składce ostatecznej: „Składka ostateczna to iloczyn średniej z tych stanów i stawki taryfowej (nie mniej jednak niż bezzwrotna składka depozytowa), więc ubezpieczony płaci zasadniczo za przeciętny poziom zapasów, a nie za wartość szczytową przez cały rok.” W sources dopisać § 7 ust. 11."
+  },
+  {
+   "id": "q_000094",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano: OWU utraty zysku PZU UZ/137/2026 (plik na pzu.pl nazwany „…od_28.07.2026”) – § 2 ust. 1 pkt 10 (szkoda w mieniu), § 3 ust. 3 (ochrona wyłącznie gdy przerwa wskutek szkody w mieniu, za którą PZU odpowiada z umowy ubezpieczenia mienia), § 5 ust. 1 pkt 10 (niemożność ściągnięcia należności); OWU Chubb BI (I/2026) § 3 ust. 1, § 5 ust. 2 pkt 1–2. Oba URL działają. Pozostałe opcje (konkurencja, zwłoka odbiorcy, spadek popytu) omówione poprawnie. Forma poprawna.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000095",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Merytorycznie poprawne. Zweryfikowano OWU PZU mienie od wszystkich ryzyk (UZ/333/2020 ze zm. UZ/296/2023): § 4 ust. 6 zdanie końcowe; Klauzula ubezpieczenia nowych inwestycji pkt 1–4 (automatyczna ochrona z chwilą wpisu do rejestru środków trwałych lub udokumentowanego zakupu; zgłoszenie do 20. dnia miesiąca; limit 20% łącznej sumy ubezpieczenia, maks. 10 mln PLN; składka za okres ochrony). Drobiazg redakcyjny w whyOthersWrong.o3: „mienie posiadane przy zawarciu umowy jest i tak wymienione w polisie” – nieścisłe sformułowanie (mienie jest objęte ochroną w ramach sum zgłoszonych przy zawarciu umowy, niekoniecznie wymienione w polisie); bez wpływu na poprawność odpowiedzi.",
+   "suggestedFix": "Opcjonalnie w whyOthersWrong.o3 zastąpić „jest i tak wymienione w polisie” przez „jest objęte ochroną w ramach sum ubezpieczenia zgłoszonych przy zawarciu umowy”."
+  },
+  {
+   "id": "q_000096",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano: OWU PZU UZ/137/2026 § 2 ust. 1 pkt 3 (maksymalny okres odszkodowawczy liczony od dnia powstania szkody w mieniu), pkt 8 (cytat „nie dłużej jednak niż maksymalny okres odszkodowawczy” dosłowny), § 12 ust. 1 (szkoda = wskaźnik zysku brutto × spadek obrotu w okresie odszkodowawczym); OWU Chubb BI § 2 ust. 1 pkt 11–12, § 16 ust. 1 (odpowiedzialność ograniczona do okresu odszkodowawczego). Rachunek 4 × 100 000 zł = 400 000 zł poprawny; błędne opcje (700 000, 300 000, 1 100 000) wyjaśnione poprawnie. Forma poprawna.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000100",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Merytorycznie poprawne. Zweryfikowano Swiss Re „Delay in start-up insurance” (© 2003; URL działa): s. 8 (warunek fizycznej szkody w mieniu z sekcji szkód materialnych; odszkodowanie za rzeczywistą utratę zysku brutto: koszty stałe, obsługa długu, zysk netto), s. 11 (ubezpieczony tylko inwestor), s. 23 (wyłączenia: poprawki/ulepszenia/usuwanie wad; kary umowne i grzywny). OWU CAR/EAR PZU § 7 ust. 2 pkt 1–2 wyłącza utracone korzyści, utratę zysku i straty wskutek opóźnienia – zgodne. Drobiazg w whyOthersWrong.o1: „ALOP/DSU w ogóle nie pokrywa kosztów naprawy, tylko utracony zysk” – uproszczenie (DSU pokrywa też zwiększone koszty działalności poniesione w celu ograniczenia opóźnienia, Swiss Re s. 8); nie wpływa na poprawność odpowiedzi.",
+   "suggestedFix": "Opcjonalnie w whyOthersWrong.o1: „…a ALOP/DSU w ogóle nie pokrywa kosztów naprawy, tylko utracony zysk brutto (i uzasadnione koszty poniesione, by skrócić opóźnienie).”"
+  },
+  {
+   "id": "q_000101",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano w research/law/ustawa_ubezpieczenia_eksportowe/text.txt (t.j. Dz.U. 2026 poz. 146): art. 1 ust. 1, ust. 3 pkt 1–4 (cztery formy, w tym udział w ubezpieczeniu agencji kredytów eksportowych), ust. 4 (grupy 3–7 i 9–16 działu II – wyłącznie reasekuracja lub udział), art. 5 ust. 1 (KUKE). Nowelizacja Dz.U. 2026 poz. 1668 (ogł. 11.12.2026, wejście w życie 26.12.2026 – jeszcze nie obowiązuje) zmienia w art. 1 tylko ust. 2, nie dotyka ust. 3–4 ani art. 5 ust. 1. Wyjaśnienie uczciwie zaznacza, że wybrana odpowiedź pomija czwartą formę, ale jako jedyna nie zawęża katalogu („tylko”/„wyłącznie”). URL ELI działa. Forma poprawna.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000102",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano: OWU PZU UZ/137/2026 § 2 ust. 1 pkt 2 (koszty stałe), pkt 4 (nieubezpieczone koszty działalności = koszty zmienne), pkt 18 (zysk brutto = obrót + zapasy końcowe − zapasy początkowe − nieubezpieczone koszty), § 3 ust. 4 (zysk brutto obejmuje wszystkie rodzaje kosztów stałych); OWU Chubb BI § 2 ust. 1 pkt 1, 4, 5. Tożsamość obrót − koszty zmienne = zysk netto + koszty stałe poprawna; trzy błędne opcje omówione poprawnie („zysk netto” użyty w znaczeniu przyjętym w ubezpieczeniach BI, spójnie z treścią odpowiedzi). Forma poprawna.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000104",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano w research/law/kodeks_morski/text.txt (t.j. Dz.U. 2023 poz. 1309): art. 250 § 1 – brzmienie identyczne z wybraną odpowiedzią; art. 250 § 2 – tylko straty bezpośrednie, straty pośrednie (przestój, różnica cen) nie są zaliczane; art. 252 § 1 – rozdział strat między statek, ładunek i fracht. Zmiana Dz.U. 2026 poz. 1004 (od 27.08.2026) dodaje jedynie przepis po art. 37 – bez wpływu. Wszystkie trzy błędne opcje obalone art. 250 § 2. URL ELI działa. Forma poprawna.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000107",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano Swiss Re „Delay in start-up insurance” (© 2003): s. 6 (kary umowne/liquidated damages jako ryzyko finansowe wykonawcy; DSU/ALOP pokrywa utratę zysku brutto inwestora), s. 8 (warunek szkody fizycznej; zysk brutto = koszty stałe, obsługa długu, zysk netto), s. 11 (ubezpieczony wyłącznie inwestor; bank nie musi być ubezpieczonym – wystarcza klauzula loss payee w umowie kredytu), s. 23 (kary umowne wśród wyłączeń). OWU CAR/EAR PZU (UZ/415/2008 ze zm., ostatnia UZ/215/2018; plik „…od_15.09.2018”) § 7 ust. 2 pkt 1–2 wyłącza utratę zysku, straty wskutek opóźnienia i kary umowne – zgodne. Oba URL działają. Pozostałe opcje omówione poprawnie. Forma poprawna.",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "batch": 32,
+ "questions": [
+  {
+   "id": "q_000207",
+   "answerOptionId": "o3",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia w Sekcji I polisy CAR (ubezpieczenie mienia) obejmuje pełną wartość robót kontraktowych razem z pracami tymczasowymi oraz – jeśli zostały objęte ochroną – koszty uprzątnięcia pozostałości po szkodzie, więc tutaj wynosi 18 + 1 + 0,5 = 19,5 mln zł.",
+    "whyCorrect": "Polisa CAR (Contractors' All Risks – ubezpieczenie budowy od wszystkich ryzyk) ma dwie części: Sekcję I, czyli ubezpieczenie mienia związanego z budową, i Sekcję II, czyli odpowiedzialność cywilną wobec osób trzecich. Podstawową pozycją Sekcji I są roboty kontraktowe, których suma ubezpieczenia powinna odpowiadać pełnej wartości kontraktu (np. OWU Chubb I/2026, § 9 ust. 1 pkt 1). W OWU PZU definicja prac budowlano-montażowych wprost obejmuje prace „zarówno stałe, jak i tymczasowe” (§ 2 pkt 18), a w innych OWU prace tymczasowe są osobną pozycją, np. zapleczem budowy – zawsze jednak w Sekcji I. Koszty uprzątnięcia pozostałości po szkodzie (rozbiórka, wywóz i utylizacja zniszczonych elementów) nie należą do wartości robót, ale gdy zostaną objęte ochroną, stanowią w Sekcji I osobną pozycję z własną sumą ubezpieczenia lub limitem (OWU InterRisk § 15 ust. 2 pkt 1 i § 20 ust. 1 pkt 2; OWU Chubb § 4 ust. 1 pkt 5 i klauzula kosztów uprzątnięcia). Łączna suma Sekcji I to zatem 18 mln zł (roboty i materiały) + 1 mln zł (prace tymczasowe) + 0,5 mln zł (koszty uprzątnięcia) = 19,5 mln zł.",
+    "whyOthersWrong": {
+     "o1": "Kwota 18 mln zł obejmuje tylko roboty stałe i materiały, a pomija prace tymczasowe (1 mln zł) i objęte ochroną koszty uprzątnięcia (0,5 mln zł). Tak zaniżona suma oznacza niedoubezpieczenie, przez które odszkodowanie może zostać obniżone proporcjonalnie (np. OWU Chubb § 9 ust. 5).",
+     "o2": "19 mln zł to wartość samych robót kontraktowych (stałych i tymczasowych). Pomija 0,5 mln zł kosztów uprzątnięcia pozostałości, które w tym zadaniu są objęte ochroną i stanowią osobną pozycję tej samej Sekcji I.",
+     "o4": "Kwota 18,5 mln zł dolicza koszty uprzątnięcia do wartości robót, ale pomija prace tymczasowe za 1 mln zł, które również trzeba ubezpieczyć w Sekcji I."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), dla umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 4 ust. 1, § 9 ust. 1 pkt 1 i ust. 5, Klauzula ubezpieczenia kosztów uprzątnięcia pozostałości po szkodzie",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlanych (CAR)/montażowych (EAR), uchwała Zarządu nr 05/06/07/2021 z 6 lipca 2021 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 3, § 15 ust. 2 pkt 1, § 18 ust. 2 pkt 1, § 20 ust. 1 pkt 2",
+      "url": "https://interrisk.pl/wp-content/uploads/2021/09/owu-ryzyka-budowlano-montazowe_od-01.08.2021.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), uchwała nr UZ/415/2008 ze zm. (ostatnia: UZ/430/2015, dla umów od 1 stycznia 2016 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 18, § 8 ust. 2 pkt 1, Klauzula pokrycia kosztów usunięcia pozostałości po szkodzie",
+      "url": "https://www.pzu.pl/_fileserver/item/1505235",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie nie mówi wprost, czy chodzi o łączną sumę Sekcji I (wszystkie pozycje), czy tylko o pozycję „roboty kontraktowe”; w tym drugim ujęciu byłoby to 19 mln zł. Dopisek „(objęte ochroną)” przy kosztach uprzątnięcia wskazuje, że należy je doliczyć. W standardowym harmonogramie polisy CAR Munich Re koszty uprzątnięcia (clearance of debris) są – według mojej wiedzy – osobną pozycją Sekcji I wliczaną do sumy łącznej, ale nie udało się dotrzeć do oryginalnego wzorca Munich Re (wyczerpany limit wyszukiwań). Nie potwierdzono, czy OWU PZU i InterRisk to najnowsze wersje; OWU Chubb I/2026 są aktualne."
+  },
+  {
+   "id": "q_000211",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie w sprawie obowiązkowego ubezpieczenia OC firmy audytorskiej określa szczegółowy zakres tego ubezpieczenia oraz jego minimalną sumę gwarancyjną.",
+    "whyCorrect": "Rozporządzenie Ministra Rozwoju i Finansów z 7 listopada 2017 r. wydano na podstawie art. 53 ust. 6 ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym. Przepis ten nakazuje ministrowi określić w rozporządzeniu wyłącznie szczegółowy zakres ubezpieczenia OC oraz minimalną sumę gwarancyjną. Zgodnie z § 1 rozporządzenie określa szczegółowy zakres obowiązkowego ubezpieczenia OC firmy audytorskiej „oraz minimalną sumę gwarancyjną tego ubezpieczenia”. Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela w ubezpieczeniu OC. § 3 ust. 1 ustala ją na równowartość 400 000 euro przy czynnościach rewizji finansowej, § 3 ust. 2 – na 10 000 euro lub 2000 euro dla innych rodzajów działalności, a § 3 ust. 4 wskazuje kurs euro NBP do przeliczenia.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie zawiera żadnych stawek ani taryf składki – składkę ustala zakład ubezpieczeń. Jego treść to zakres ochrony i wyłączenia (§ 2) oraz minimalna suma gwarancyjna (§ 3).",
+     "o2": "W rozporządzeniu nie ma przepisów o wypowiadaniu umowy ubezpieczenia. Składa się ono tylko z § 1–4: przedmiot regulacji, zakres i wyłączenia, minimalna suma gwarancyjna oraz wejście w życie.",
+     "o4": "Rozporządzenie nie przewiduje sankcji za brak ubezpieczenia. Upoważnienie z art. 53 ust. 6 ustawy o biegłych rewidentach obejmuje tylko zakres ubezpieczenia i minimalną sumę gwarancyjną, więc minister nie mógłby uregulować w nim kar."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej (Dz.U. 2017 poz. 2074)",
+      "slug": "rozp_2017_2074",
+      "provision": "§ 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2074",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej (Dz.U. 2017 poz. 2074)",
+      "slug": "rozp_2017_2074",
+      "provision": "§ 3 ust. 1, 2 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2074",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (t.j. Dz.U. 2025 poz. 1891)",
+      "slug": "ustawa_biegli_rewidenci",
+      "provision": "art. 53 ust. 6",
+      "url": "https://eli.gov.pl/eli/DU/2017/1089",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000216",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Współubezpieczeni w jednej polisie CAR/EAR nie są dla siebie osobami trzecimi, więc ich wzajemne roszczenia obejmuje Sekcja II dopiero po rozszerzeniu polisy o klauzulę odpowiedzialności wzajemnej (cross liability, w polskich OWU zwykle klauzula 002).",
+    "whyCorrect": "Sekcja II polisy CAR/EAR obejmuje odpowiedzialność cywilną ubezpieczonych wobec osób trzecich, czyli podmiotów spoza grona ubezpieczonych (np. OWU Chubb I/2026, § 3 ust. 3). W OWU InterRisk definicja poszkodowanego (§ 2 pkt 25) wprost wyklucza strony kontraktu i osoby, na rzecz których zawarto ubezpieczenie. Inwestor, generalny wykonawca i podwykonawcy objęci tą samą polisą są współubezpieczonymi, więc bez dodatkowego postanowienia szkoda wyrządzona jednemu z nich przez drugiego nie jest szkodą osoby trzeciej. Klauzula 002 „Odpowiedzialność wzajemna” rozszerza Sekcję II o takie roszczenia – w OWU InterRisk „tak jakby każdy z ubezpieczonych podmiotów podpisał indywidualną umowę ubezpieczenia”. Klauzula ta nadal nie obejmuje szkód w mieniu, które jest lub mogło być ubezpieczone w Sekcji I, ani szkód osobowych pracowników (klauzula 002 w OWU Chubb, ust. 2, i w OWU InterRisk).",
+    "whyOthersWrong": {
+     "o2": "Mechanizm ten nie działa automatycznie: standardowo Sekcja II obejmuje tylko szkody osób trzecich, a odpowiedzialność wzajemna jest rozszerzeniem włączanym osobną klauzulą, za dodatkową składką i z własnym limitem (np. klauzula 002 w OWU PZU i InterRisk).",
+     "o3": "Odrębne polisy OC każdego uczestnika budowy to inne rozwiązanie, a nie warunek, by współubezpieczeni mogli dochodzić roszczeń w ramach wspólnej polisy CAR/EAR. Ten cel osiąga się jedną klauzulą odpowiedzialności wzajemnej w tej samej polisie.",
+     "o4": "Pełnomocnictwo pozwala działać w cudzym imieniu, ale nie zmienia zakresu ochrony ubezpieczeniowej. Współubezpieczeni nie stają się przez nie osobami trzecimi w rozumieniu Sekcji II."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), dla umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 3 ust. 3; Klauzula 002 Odpowiedzialność wzajemna",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlanych (CAR)/montażowych (EAR), uchwała Zarządu nr 05/06/07/2021 z 6 lipca 2021 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 25 i 58; Klauzula nr 002 dotycząca Sekcji II – Odpowiedzialność za zobowiązania wzajemne",
+      "url": "https://interrisk.pl/wp-content/uploads/2021/09/owu-ryzyka-budowlano-montazowe_od-01.08.2021.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), uchwała nr UZ/415/2008 ze zm. (ostatnia: UZ/430/2015, dla umów od 1 stycznia 2016 r.)",
+      "slug": null,
+      "provision": "Klauzula nr 002 Odpowiedzialność cywilna wzajemna",
+      "url": "https://www.pzu.pl/_fileserver/item/1505235",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Nie potwierdzono, czy OWU PZU i InterRisk to najnowsze wersje; OWU Chubb I/2026 są aktualne. Wszystkie trzy OWU zgodnie traktują odpowiedzialność wzajemną jako rozszerzenie klauzulą 002."
+  },
+  {
+   "id": "q_000217",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ustalenia, czy obowiązek ubezpieczenia został spełniony albo czy w ogóle nie istnieje, można dochodzić przed sądem powszechnym (art. 10 ust. 2 ustawy o ubezpieczeniach obowiązkowych).",
+    "whyCorrect": "Art. 10 ust. 2 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych stanowi wprost: „Ustalenia spełnienia lub nieistnienia obowiązku ubezpieczenia można dochodzić przed sądem powszechnym”. Sąd powszechny to zwykły sąd (rejonowy, okręgowy) rozpatrujący m.in. sprawy cywilne. Przepis ma znaczenie np. w sporze, czy dana osoba w ogóle podlega obowiązkowi ubezpieczenia albo czy go dopełniła. Według art. 10 ust. 1 obowiązek jest spełniony, gdy zawarto umowę, na podstawie której zobowiązany korzysta z ochrony o czasie trwania i zakresie zgodnych z przepisami wprowadzającymi obowiązek.",
+    "whyOthersWrong": {
+     "o1": "Komisja Nadzoru Finansowego nadzoruje rynek ubezpieczeniowy, ale nie rozstrzyga indywidualnych sporów o to, czy dana osoba ma obowiązek ubezpieczenia lub czy go spełniła. Ustawa wskazuje tu sąd powszechny.",
+     "o2": "Minister właściwy do spraw instytucji finansowych wydaje m.in. rozporządzenia o zakresie ubezpieczeń obowiązkowych, ale nie prowadzi postępowań w sprawie ustalenia obowiązku ubezpieczenia konkretnej osoby. Art. 10 ust. 2 ustawy przekazuje te sprawy sądowi powszechnemu.",
+     "o3": "Skarga konstytucyjna to środek wnoszony do Trybunału Konstytucyjnego w celu zakwestionowania zgodności przepisu z Konstytucją, a nie sposób ustalenia obowiązku w konkretnej sprawie. Właściwy jest sąd powszechny."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 10 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 10 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Późniejsza zmiana (Dz.U. 2025 poz. 1843, w życiu od 2026-06-24) nie dotyczy art. 10."
+  },
+  {
+   "id": "q_000218",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Standardowa polisa CAR nie pokrywa kosztów naprawy ani wymiany elementu wykonanego z wadliwego materiału lub wadliwie, więc szkoda w samym zawalonym stropie jest wyłączona z ochrony.",
+    "whyCorrect": "Polisy CAR mają standardowe wyłączenie kosztów naprawy lub wymiany wadliwego materiału i złego wykonawstwa – np. OWU Chubb I/2026, § 8 ust. 2 pkt 1 („w odniesieniu do obiektów budowlanych: koszty naprawy, wymiany wadliwego materiału lub złego wykonawstwa”), oraz OWU InterRisk, § 17 ust. 1 pkt 4. Strop wykonano z betonu o zaniżonej, niezgodnej z projektem klasie wytrzymałości, więc to on jest elementem bezpośrednio dotkniętym wadą materiału lub wykonania. Wyłączenie obejmuje taki element, nawet jeśli szkoda ujawniła się nagle, przez zawalenie. W OWU PZU (§ 7 ust. 1 pkt 5) wyłączenie ma wyjątek: pokryte są szkody w częściach mienia wolnych od wad, zniszczonych w wypadku spowodowanym wadliwym materiałem, np. w prawidłowo wykonanych ścianach, na które spadł strop. Koszt samego wadliwego elementu można objąć ochroną tylko dodatkową klauzulą (tzw. klauzula FP – kosztów naprawy lub wymiany wadliwego materiału), a polisa z zadania nie ma żadnych klauzul dodatkowych.",
+    "whyOthersWrong": {
+     "o1": "Nagłość zdarzenia nie wystarcza. Formuła „od wszystkich ryzyk” obejmuje nagłe zdarzenia z wyjątkiem wyłączonych, a koszty naprawy elementu z wadliwego materiału lub wadliwie wykonanego są wyłączone wprost (np. OWU Chubb § 8 ust. 2 pkt 1).",
+     "o2": "Udział własny (franszyza redukcyjna) to kwota lub procent, o które pomniejsza się odszkodowanie za szkodę objętą ochroną. Nie służy do pokrycia połowy szkody, która jest wyłączona z ochrony.",
+     "o3": "Koszty uprzątnięcia pozostałości są pokrywane tylko po szkodzie, za którą ubezpieczyciel odpowiada (np. klauzula kosztów uprzątnięcia w OWU Chubb i PZU). Szkoda w wadliwym stropie jest wyłączona, więc nie ma podstawy do pokrycia kosztów jego uprzątnięcia."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), dla umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 1, § 8 ust. 2 pkt 1; Klauzula ubezpieczenia kosztów uprzątnięcia pozostałości po szkodzie",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlanych (CAR)/montażowych (EAR), uchwała Zarządu nr 05/06/07/2021 z 6 lipca 2021 r.",
+      "slug": null,
+      "provision": "§ 17 ust. 1 pkt 4",
+      "url": "https://interrisk.pl/wp-content/uploads/2021/09/owu-ryzyka-budowlano-montazowe_od-01.08.2021.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), uchwała nr UZ/415/2008 ze zm. (ostatnia: UZ/430/2015, dla umów od 1 stycznia 2016 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 5; Klauzula pokrycia kosztów usunięcia pozostałości po szkodzie",
+      "url": "https://www.pzu.pl/_fileserver/item/1505235",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR Warta S.A. – artykuł „Pokrycie kosztów wadliwego elementu – standard londyński” (Warta Korpo, 23.05.2024)",
+      "slug": null,
+      "provision": "opis wyłączenia kosztów wadliwego materiału i złego wykonawstwa oraz klauzuli FP",
+      "url": "https://www.warta.pl/korpo/artykul/pokrycie-kosztow-wadliwego-elementu-standard-londynski/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Nie potwierdzono, czy OWU PZU i InterRisk to najnowsze wersje; OWU Chubb I/2026 są aktualne. Wyjątek dla szkód w elementach wolnych od wad (szkody następcze) nie zmienia odpowiedzi, bo pytanie dotyczy samego stropu."
+  },
+  {
+   "id": "q_000221",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Klauzula 115 (ryzyko projektanta) obejmuje szkody w elementach wykonanych prawidłowo, spowodowane błędem projektu, ale nie pokrywa kosztu naprawy lub wymiany samych wadliwie zaprojektowanych elementów.",
+    "whyCorrect": "Bez dodatkowych klauzul polisa CAR wyłącza szkody spowodowane błędami projektowymi (np. OWU Chubb I/2026, § 8 ust. 2 pkt 3). Klauzula 115 „Pokrycie ryzyka projektanta” zmienia to wyłączenie. W OWU Chubb koszty naprawy i wymiany elementów z błędami projektowymi nadal są wyłączone, ale ubezpieczyciel „odpowiada za szkody powstałe w mieniu wykonanym prawidłowo”, które zostały spowodowane błędami projektowymi. Podobnie w OWU InterRisk: klauzula 115 obejmuje szkody powstałe na skutek błędów projektowych, ale „wadliwie zaprojektowane elementy będące przyczyną szkody nie są objęte ochroną”. Warta opisuje klauzule 115/200 tak samo: rozszerzają ochronę o szkody w mieniu wykonanym prawidłowo, a koszt samego wadliwego elementu pozostaje poza ochroną; to odpowiednik klauzuli LEG 2 z rynku londyńskiego.",
+    "whyOthersWrong": {
+     "o1": "Ta odpowiedź odwraca zasadę: klauzula 115 nie pokrywa kosztu samych wadliwie zaprojektowanych elementów, tylko szkody, które błąd projektu wyrządził w częściach wykonanych prawidłowo.",
+     "o2": "Klauzula 115 nie daje pełnej ochrony. Koszt naprawy lub wymiany wadliwie zaprojektowanego elementu pozostaje wyłączony; pokrycie także tego kosztu wymaga dodatkowej klauzuli (tzw. FP, poziom LEG 3).",
+     "o4": "Celem klauzuli 115 jest właśnie częściowe uchylenie standardowego wyłączenia szkód z błędów projektowych, więc ochrona nie pozostaje w całości wyłączona."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), dla umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 8 ust. 2 pkt 1 i 3; Klauzula 115 Pokrycie ryzyka projektanta",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlanych (CAR)/montażowych (EAR), uchwała Zarządu nr 05/06/07/2021 z 6 lipca 2021 r.",
+      "slug": null,
+      "provision": "§ 17 ust. 1 pkt 2; Klauzula nr 115 – Pokrycie ryzyka projektanta",
+      "url": "https://interrisk.pl/wp-content/uploads/2021/09/owu-ryzyka-budowlano-montazowe_od-01.08.2021.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR Warta S.A. – artykuł „Pokrycie kosztów wadliwego elementu – standard londyński” (Warta Korpo, 23.05.2024)",
+      "slug": null,
+      "provision": "opis klauzul 115/200, klauzuli FP i poziomów LEG 1–3",
+      "url": "https://www.warta.pl/korpo/artykul/pokrycie-kosztow-wadliwego-elementu-standard-londynski/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), uchwała nr UZ/415/2008 ze zm. (ostatnia: UZ/430/2015, dla umów od 1 stycznia 2016 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 4; Klauzula nr 115 Ubezpieczenie szkód powstałych wskutek błędów projektowych",
+      "url": "https://www.pzu.pl/_fileserver/item/1505235",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "W OWU PZU klauzula 115 ma inną redakcję: odszkodowanie pomniejsza się o koszty, które ubezpieczony poniósłby na usunięcie błędu projektowego, gdyby wykryto go przed szkodą – skutek ekonomiczny jest ten sam (bez kosztu poprawienia wadliwego elementu). Nie potwierdzono, czy OWU PZU i InterRisk to najnowsze wersje; OWU Chubb I/2026 są aktualne. Nie udało się dotrzeć do oryginalnego brzmienia Munich Re Endorsement 115."
+  },
+  {
+   "id": "q_000222",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Kwotę minimalnej sumy gwarancyjnej OC pośrednika w obrocie nieruchomościami (25 000 euro) przelicza się na złote po kursie średnim euro ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy ubezpieczenia OC.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC pośrednika w obrocie nieruchomościami w § 4 ust. 1 ustala minimalną sumę gwarancyjną na równowartość w złotych 25 000 euro na jedno zdarzenie i na wszystkie zdarzenia w okresie ubezpieczenia nie dłuższym niż 12 miesięcy. Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela w ubezpieczeniu OC. Według § 4 ust. 2 kwota ta „jest ustalana przy zastosowaniu kursu średniego euro ogłoszonego przez Narodowy Bank Polski po raz pierwszy w roku, w którym umowa ubezpieczenia OC została zawarta”. Dzięki temu przez cały rok wszystkie umowy liczy się według jednego, łatwego do sprawdzenia kursu.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie odwołuje się do kursów Komisji Europejskiej ani do żadnego dziennika urzędowego (zresztą Dziennik Urzędowy wydaje Unia Europejska, a nie Rada Europy). § 4 ust. 2 wskazuje kurs średni euro ogłaszany przez NBP.",
+     "o3": "Kursów walut nie ogłasza Minister Gospodarki, tylko NBP. Nie liczy się też kurs z dnia zawarcia umowy, lecz kurs ogłoszony po raz pierwszy w roku jej zawarcia.",
+     "o4": "Kursy kantorowe nie mają tu znaczenia. Rozporządzenie wskazuje urzędowy kurs średni NBP, a nie kurs sprzedaży wyliczany z danych kantorów."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej pośrednika w obrocie nieruchomościami (Dz.U. 2019 poz. 804)",
+      "slug": "rozp_2019_804",
+      "provision": "§ 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/804",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej pośrednika w obrocie nieruchomościami (Dz.U. 2019 poz. 804)",
+      "slug": "rozp_2019_804",
+      "provision": "§ 4 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2019/804",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000225",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Powództwo o odszkodowanie z OC posiadaczy pojazdów mechanicznych wytacza się wyłącznie przed sąd miejsca zamieszkania albo siedziby poszkodowanego albo przed sąd miejsca zdarzenia, a właściwość ogólną stosuje się tylko wtedy, gdy brak tych podstaw (art. 34a ust. 1 ustawy o ubezpieczeniach obowiązkowych).",
+    "whyCorrect": "Art. 34a ust. 1 zdanie pierwsze ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że powództwo o odszkodowanie z ubezpieczenia OC posiadaczy pojazdów mechanicznych „wytacza się wyłącznie przed sąd właściwy dla miejsca zamieszkania albo siedziby poszkodowanego zdarzeniem powodującym szkodę albo przed sąd właściwy dla miejsca zaistnienia tego zdarzenia”. Przepis reguluje właściwość miejscową, czyli to, który sąd w kraju rozpozna sprawę, i daje poszkodowanemu wybór tylko między tymi dwoma sądami. Zdanie drugie pozwala pozwać przed sąd właściwy według przepisów o właściwości ogólnej (zasadniczo sąd miejsca zamieszkania pozwanego – art. 27 § 1 k.p.c.) tylko wtedy, gdy brak wskazanych podstaw; dlatego pytanie mówi „co do zasady”. Szerszy wybór z art. 20 ust. 1, dotyczący innych ubezpieczeń obowiązkowych, obowiązuje „z zastrzeżeniem art. 34a”, więc dla OC komunikacyjnego pierwszeństwo ma art. 34a.",
+    "whyOthersWrong": {
+     "o1": "Przepisy o właściwości ogólnej są w OC komunikacyjnym tylko rozwiązaniem zastępczym, gdy brak podstaw z art. 34a ust. 1 zdanie pierwsze. Co do zasady pozywa się przed sąd miejsca zamieszkania lub siedziby poszkodowanego albo miejsca zdarzenia, a nie „wyłącznie” według właściwości ogólnej.",
+     "o3": "Sąd miejsca zdarzenia to tylko jedna z dwóch możliwości. Art. 34a ust. 1 pozwala też pozwać przed sąd miejsca zamieszkania albo siedziby poszkodowanego.",
+     "o4": "Jedna z odpowiedzi jest prawidłowa: ta, która wskazuje sąd miejsca zamieszkania albo siedziby poszkodowanego albo sąd miejsca zdarzenia, bo powtarza dosłownie art. 34a ust. 1."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 34a ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 20 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego (t.j. Dz.U. 2026 poz. 468)",
+      "slug": "kodeks_postepowania_cywilnego",
+      "provision": "art. 27 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/296",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Treść odpowiedzi prawidłowej jest dosłownym cytatem z art. 34a ust. 1 zdanie pierwsze. Późniejsza zmiana ustawy (Dz.U. 2025 poz. 1843, w życiu od 2026-06-24) nie dotyczy art. 20 ani art. 34a."
+  },
+  {
+   "id": "q_000227",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe ubezpieczenie OC podmiotów wykonujących doradztwo podatkowe obejmuje szkody wyrządzone podczas (przy) wykonywaniu czynności doradztwa podatkowego, a wyłącza m.in. szkody z aktów terroru, szkody w mieniu osób bliskich i kary umowne.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów i Gospodarki z 25 lutego 2026 r. (w życiu od 1 marca 2026 r.) w § 1 określa zakres obowiązkowego ubezpieczenia OC podmiotów wykonujących doradztwo podatkowe „za szkody wyrządzone podczas wykonywania czynności doradztwa podatkowego”. § 2 ust. 1 precyzuje, że ochroną objęta jest odpowiedzialność za szkody wyrządzone działaniem lub zaniechaniem ubezpieczonego, w okresie ochrony, przy wykonywaniu czynności doradztwa podatkowego z art. 2 ust. 1 ustawy o doradztwie podatkowym. § 2 ust. 3 dodaje, że ubezpieczenie obejmuje wszystkie takie szkody (poza wyłączeniami z ust. 2), a zakład ubezpieczeń nie może umownie ograniczyć wypłaty odszkodowań.",
+    "whyOthersWrong": {
+     "o1": "Szkody powstałe wskutek działań wojennych, stanu wojennego, rozruchów i zamieszek, a także aktów terroru są wprost wyłączone z ubezpieczenia (§ 2 ust. 2 pkt 4 rozporządzenia).",
+     "o3": "Szkody polegające na uszkodzeniu, zniszczeniu lub utracie mienia, wyrządzone przez ubezpieczonego m.in. małżonkowi, wstępnym, zstępnym i rodzeństwu, są wyłączone (§ 2 ust. 2 pkt 1 rozporządzenia).",
+     "o4": "Szkody polegające na zapłacie kar umownych są wyłączone z ubezpieczenia (§ 2 ust. 2 pkt 3 rozporządzenia). Kara umowna to kwota, którą strony z góry zastrzegły w umowie za jej niewykonanie lub nienależyte wykonanie."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 lutego 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotów wykonujących doradztwo podatkowe (Dz.U. 2026 poz. 239)",
+      "slug": "rozp_2026_239",
+      "provision": "§ 1",
+      "url": "https://eli.gov.pl/eli/DU/2026/239",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 lutego 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotów wykonujących doradztwo podatkowe (Dz.U. 2026 poz. 239)",
+      "slug": "rozp_2026_239",
+      "provision": "§ 2 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2026/239",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 lutego 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotów wykonujących doradztwo podatkowe (Dz.U. 2026 poz. 239)",
+      "slug": "rozp_2026_239",
+      "provision": "§ 2 ust. 2 pkt 1, 3 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2026/239",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie odwołuje się do rozporządzenia Ministra Finansów i Gospodarki, czyli aktu z 2026 r. (Dz.U. 2026 poz. 239), obowiązującego w dniu egzaminu (2026-07-14); zastąpiło ono rozporządzenie MF z 4 grudnia 2003 r. (Dz.U. 2003 poz. 2065)."
+  },
+  {
+   "id": "q_000228",
+   "answerOptionId": "o4",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W polisie EAR szkody podczas prób i rozruchu montowanych maszyn są objęte ochroną tylko przez ograniczony czas, typowo do 4 tygodni, a dłuższy okres prób trzeba uzgodnić w umowie (za dodatkową składką).",
+    "whyCorrect": "Polisa EAR (Erection All Risks – ubezpieczenie montażu od wszystkich ryzyk) chroni montowane maszyny i instalacje. Szczególnie ryzykownym etapem są próby gorące, czyli testowanie obiektu pod pełnym obciążeniem lub z użyciem mediów (definicja w OWU Chubb I/2026, § 2 pkt 17). Dlatego ochrona na czas prób jest ograniczona w czasie: w OWU Chubb klauzula 100 obejmuje szkody powstałe podczas prób gorących „w okresie nieprzekraczającym 4 tygodni od daty ich rozpoczęcia”. W OWU PZU klauzula 100, włączana za dodatkową składką, przewiduje, że okres prób wskazuje umowa, a gdy go nie wskazano, przyjmuje się, że nie przekracza on 4 tygodni od rozpoczęcia prób – można więc uzgodnić dłuższy okres. Ochrona danej części kończy się też z jej odbiorem lub oddaniem do eksploatacji, a dla mienia używanego – już z chwilą rozpoczęcia prób gorących (OWU Chubb § 19 ust. 10).",
+    "whyOthersWrong": {
+     "o1": "Ochrona w okresie prób jest ograniczona w czasie – typowo do 4 tygodni od ich rozpoczęcia (np. klauzula 100 w OWU Chubb i PZU) – i kończy się najpóźniej z odbiorem lub oddaniem obiektu do eksploatacji.",
+     "o2": "Szkody z prób i rozruchu można objąć ochroną (np. klauzula 100 w OWU Chubb i PZU), więc nie są „zawsze” wyłączone. Wyłączenie dotyczy tylko szczególnych sytuacji, np. prób mienia używanego (OWU Chubb § 19 ust. 10 pkt 3 i klauzula 100 ust. 3).",
+     "o3": "Ochrona nie ogranicza się do prób na zimno, czyli bez obciążenia i bez mediów. Klauzule dotyczą właśnie prób gorących – pod pełnym obciążeniem lub z użyciem mediów (OWU Chubb § 2 pkt 17 i klauzula 100)."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), dla umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 17; § 19 ust. 10; Klauzula 100 Ubezpieczenie prób gorących urządzeń mechanicznych i instalacji",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), uchwała nr UZ/415/2008 ze zm. (ostatnia: UZ/430/2015, dla umów od 1 stycznia 2016 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 19; Klauzula nr 100 Ubezpieczenie szkód w pracach budowlano-montażowych w wyniku rozruchu gorącego, prób lub testów",
+      "url": "https://www.pzu.pl/_fileserver/item/1505235",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Treść odpowiedzi prawidłowej jest nieprecyzyjna: w sprawdzonych OWU 4 tygodnie liczy się od rozpoczęcia prób (gorących), a nie „od zakończenia montażu” – wyjaśnienie celowo podaje poprawny początek okresu. W OWU Chubb i PZU (wspólne OWU CAR/EAR) ochronę prób włącza się klauzulą 100; nie udało się dotrzeć do oryginalnego wzorca polisy EAR Munich Re (wyczerpany limit wyszukiwań), w którym według mojej wiedzy 4-tygodniowy okres prób jest częścią podstawowego zakresu. Pozostałe odpowiedzi są jednoznacznie błędne. Nie potwierdzono, czy OWU PZU to najnowsza wersja."
+  }
+ ]
+}

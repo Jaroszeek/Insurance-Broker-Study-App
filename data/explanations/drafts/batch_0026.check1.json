@@ -1,0 +1,85 @@
+{
+ "batch": 26,
+ "results": [
+  {
+   "id": "q_000162",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o3 confirmed: question text = UDUR art. 3 ust. 1 pkt 43 (minus „i umów gwarancji ubezpieczeniowych”). Pkt 38 and 42 and dyrektywa art. 101 ust. 4 read as cited; no later amendment (DU/2026/846, 176, 644) touches them. Only gap: the note on „ryzyko strategiczne” cites just the directive, although the statute has the same exclusion in art. 249 ust. 7 UDUR („Ryzyko operacyjne obejmuje ryzyko prawne i nie obejmuje ryzyka wynikającego z decyzji strategicznych oraz ryzyka reputacji”); the sentence reads as if the statute were silent.",
+   "suggestedFix": "whyOthersWrong.o4: „…nie ma definicji w ustawie; ustawa (art. 249 ust. 7) i dyrektywa Wypłacalność II (art. 101 ust. 4) wspominają o ryzyku wynikającym z decyzji strategicznych tylko po to, by wyłączyć je z ryzyka operacyjnego.” Add UDUR art. 249 ust. 7 to sources."
+  },
+  {
+   "id": "q_000177",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o3 = KNF key and is confirmed in the KNF primary source (Biuletyn Kwartalny. Rynek ubezpieczeń IV/2025, część C „Zagregowane wskaźniki efektywności”, Tabl. C.1: „(Wynik techniczny / składka zarobiona na udziale własnym) * 100%”; rentowność sprzedaży = „(Wynik finansowy netto / składka przypisana brutto) * 100%”). Cited secondary sources verified (Chmielowiec-Lewczuk s. 22; UKNF I kw. 2012 s. 21 przypisy 7–10). Text problems: (1) whyOthersWrong.o1 defines składka przypisana as „cała składka należna z umów zawartych w okresie” – that is only the dział II rule for a fixed liability period; in dział I (and dział II without a fixed period) it is premiums due in the reporting period (§ 2 ust. 1 pkt 15 rozp. MF z 12.04.2016 w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji, Dz.U. 2016 poz. 562). (2) whyCorrect parenthetical on wynik techniczny („składki pomniejszone o odszkodowania i świadczenia, zmianę rezerw i koszty”) leaves out investment income, which is a line of the technical account (ustawa o rachunkowości, zał. nr 3: dział I poz. II „Przychody z lokat”; dział II poz. II „Przychody z lokat netto po uwzględnieniu kosztów, przeniesione z ogólnego rachunku zysków i strat”) – it can teach that the technical result excludes investment income. (3) Only secondary sources are listed although the KNF primary is available (the writer's note asked for this check).",
+   "suggestedFix": "(1) o1: „Składka przypisana to składka należna z umów bez rozłożenia jej na okresy ochrony (w dziale II – za cały okres odpowiedzialności z umów zawartych w okresie sprawozdawczym; w dziale I – składki należne w okresie sprawozdawczym).” (2) whyCorrect: „(w uproszczeniu: składki oraz ujęte w rachunku technicznym przychody z lokat, pomniejszone o odszkodowania i świadczenia, zmianę rezerw i koszty działalności ubezpieczeniowej)”. (3) Add as first source: KNF, Biuletyn Kwartalny. Rynek ubezpieczeń IV/2025, część C „Zagregowane wskaźniki efektywności krajowych zakładów ubezpieczeń”, Tabl. C.1 „Formuły wskaźników efektywności” – https://www.knf.gov.pl/knf/en/komponenty/img/C_wskazniki%20efektywnosci_IVQ2025_98558.xlsx (listed at https://www.knf.gov.pl/en/REPORTS_AND_ANALYSIS/Insurance/Quarterly_data/4_2025; file is bilingual PL/EN)."
+  },
+  {
+   "id": "q_000315",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none – question text is verbatim UDUR art. 3 ust. 1 pkt 41; pkt 40, 42, 43 read as cited; in force, untouched by later amendments; form correct.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000354",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o2 confirmed (UDUR art. 284 ust. 1; dyrektywa art. 51 ust. 1; art. 285, 289 ust. 2, 290 ust. 1, 63 ust. 7–8, 336 ust. 1, 337 ust. 1 all read as cited; the SFCR changes of dyrektywa 2025/2 apply only from 2027-01-30, DU/2026/644 art. 287 ust. 6–9 from 2030-01-10). Wording only: whyOthersWrong.o3 names one of the three categories of art. 336 ust. 1 (pkt 1) as if it were the whole content of the report; pkt 2 (statystyka publiczna) and pkt 3 (NBP/ESBC) are omitted.",
+   "suggestedFix": "o3: „…zawiera ono m.in. informacje specyficzne dla Polski, nieharmonizowane w UE.”"
+  },
+  {
+   "id": "q_000372",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o1 = KNF key and is confirmed in the KNF primary source (Biuletyn Kwartalny. Rynek ubezpieczeń IV/2025, część C, Tabl. C.1: „((Odszkodowania i świadczenia wypłacone brutto + zmiana stanu rezerw na nie wypłacone odszkodowania i świadczenia brutto) / składka zarobiona brutto) * 100%”). PIU quote is verbatim on s. 5 („zgodnie z definicją KNF”, with „+/–”); BFG glossary on s. 2 as quoted. Text accurate. Minor: (1) only secondary sources are listed although the KNF primary is available; (2) PIU report title is abbreviated – actual title „Ubezpieczenia komunikacyjne w Polsce w latach 2006–2010. Raport Polskiej Izby Ubezpieczeń”, styczeń 2012.",
+   "suggestedFix": "Add source: KNF, Biuletyn Kwartalny. Rynek ubezpieczeń IV/2025, część C „Zagregowane wskaźniki efektywności”, Tabl. C.1 – https://www.knf.gov.pl/knf/en/komponenty/img/C_wskazniki%20efektywnosci_IVQ2025_98558.xlsx. Optional legal backing for „brutto”: § 2 ust. 1 pkt 17 i 25 rozp. MF z 12.04.2016 (Dz.U. 2016 poz. 562) – współczynnik szkodowości brutto = pozycje przed uwzględnieniem udziału reasekuratorów. Correct the PIU report title."
+  },
+  {
+   "id": "q_000529",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none – o2 = UDUR art. 3 ust. 1 pkt 43; the other three options are the definitions from pkt 42, 41 and 40 exactly as stated; form correct.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000658",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o4 correct (UDUR art. 239 ust. 1, art. 249 ust. 3 i 5; dyrektywa art. 100, 101 ust. 3; old act art. 146 verified; „kapitał gwarancyjny” does not occur in the 2015 act). Text problems: (1) whyOthersWrong.o3 states categorically that MCR „wynosi od 25% do 45% kapitałowego wymogu wypłacalności” – this ignores art. 273 ust. 2: MCR cannot be lower than the nieprzekraczalny dolny próg (art. 272), so it may exceed 45% of SCR; the same sentence drops „dopuszczonych” from „dopuszczonych podstawowych środków własnych” (art. 271 ust. 2). (2) The duty to hold eligible own funds at least equal to SCR is in UDUR art. 239 ust. 1, which is not cited; art. 248 ust. 1 only says which tiers count as cover. Not verified: the recital the question wording comes from (EUR-Lex blocked the original text; the writer's note says motyw 64, more likely motyw 62) – it is not used in the explanation.",
+   "suggestedFix": "(1) o3: „…kwota dopuszczonych podstawowych środków własnych, poniżej której… (art. 271 ust. 2), kalibrowana na poziomie ufności 85% (art. 271 ust. 5). Co do zasady mieści się w przedziale 25–45% kapitałowego wymogu wypłacalności (art. 273 ust. 1), nie mniej jednak niż nieprzekraczalny dolny próg (art. 273 ust. 2), więc jest progiem niższym niż KWW…”. (2) whyCorrect: cite „art. 239 ust. 1 i art. 248 ust. 1 ustawy, art. 100 dyrektywy” and add art. 239 ust. 1 and art. 273 ust. 2 to sources."
+  },
+  {
+   "id": "q_000687",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none – 99,5% in one year is verbatim UDUR art. 249 ust. 5 and dyrektywa art. 101 ust. 3; 85% for MCR is art. 271 ust. 5; form correct.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000705",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Refutation attempt on „sprawozdanie finansowe”: it is filed yearly with the court register by kierownik jednostki (ustawa o rachunkowości art. 69 ust. 1 pkt 1, unchanged today), but neither UDUR art. 280–283 nor any other provision makes the insurer itself publicly disclose it; the question repeats art. 284 ust. 1 UDUR („co najmniej raz w roku, ujawniają”), and the explanation says exactly this without overstating. Art. 285 ust. 1, 289 ust. 2, 291 (14 weeks), 63 ust. 7–8, dystrybucja art. 23 ust. 1 pkt 2 read as cited; no provision on publishing „zasady współpracy z pośrednikami” exists in UDUR or ustawa o dystrybucji.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000747",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o1 correct (verbatim UDUR art. 224 ust. 1 and art. 277 ust. 1; art. 271 ust. 2, art. 278 ust. 1–2, art. 4 ust. 9 pkt 4 read as cited). Wrong/missing provisions in whyOthersWrong.o2: „(art. 248 ust. 1 i art. 249 ustawy)” is given for the duty to hold eligible own funds, but that duty is in art. 239 ust. 1 UDUR (art. 248 ust. 1 only lists the tiers that count as cover); „Ma pokrywać nieoczekiwane straty” is not in UDUR art. 249 at all – it comes from art. 101 ust. 3 dyrektywy 2009/138/WE, which is not cited; art. 249 is cited in the text but missing from sources.",
+   "suggestedFix": "o2: „Kapitałowy wymóg wypłacalności nie jest pulą środków na wypłaty, tylko wymogiem określającym, ile dopuszczonych środków własnych zakład musi posiadać (art. 239 ust. 1 i art. 249 ustawy). W odniesieniu do prowadzonej działalności ma pokrywać nieoczekiwane straty (art. 101 ust. 3 dyrektywy 2009/138/WE), a nie zwykłe zobowiązania z umów.” Sources: replace art. 248 ust. 1 with art. 239 ust. 1, add art. 249 and dyrektywa art. 101 ust. 3 (https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117)."
+  }
+ ]
+}

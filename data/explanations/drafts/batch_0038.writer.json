@@ -1,0 +1,234 @@
+{
+ "batch": 38,
+ "questions": [
+  {
+   "id": "q_000346",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu w ubezpieczeniu CAR odszkodowanie za szkodę częściową zmniejsza się w takiej proporcji, w jakiej suma ubezpieczenia pozostaje do rzeczywistej wartości inwestycji (tzw. zasada proporcji).",
+    "whyCorrect": "W ubezpieczeniu CAR (ubezpieczeniu budowy od wszystkich ryzyk) suma ubezpieczenia robót powinna odpowiadać pełnej wartości kontraktu, czyli całej wartości inwestycji. Tutaj ubezpieczono 8 mln zł przy wartości 10 mln zł, więc występuje niedoubezpieczenie – suma pokrywa tylko 80% wartości. Typowe OWU CAR stosują wtedy zasadę proporcji: odszkodowanie za szkodę częściową zmniejsza się w stosunku sumy ubezpieczenia do wartości mienia (np. § 11 ust. 3 pkt 1 OWU CAR/EAR PZU, § 9 ust. 5 OWU budowy/montażu Chubb). Rachunek: 2 mln zł × 8/10 = 1,6 mln zł. Sam Kodeks cywilny nie zawiera zasady proporcji – wynika ona z OWU, a art. 824 § 1 k.c. stanowi tylko, że suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela.",
+    "whyOthersWrong": {
+     "o1": "Pełne 2 mln zł ubezpieczyciel wypłaciłby tylko wtedy, gdyby suma ubezpieczenia odpowiadała pełnej wartości inwestycji albo gdyby umowa wyłączała zasadę proporcji (np. ubezpieczenie na pierwsze ryzyko). Przy sumie 8 mln zł i wartości 10 mln zł odszkodowanie trzeba obniżyć o 20%.",
+     "o3": "Kwota 0,8 mln zł to zaledwie 40% szkody i nie wynika z żadnej proporcji podanej w zadaniu. Stosunek sumy ubezpieczenia do wartości wynosi 8/10, więc wypłata to 80% szkody.",
+     "o4": "Kwota 1,2 mln zł to 60% szkody – takiego współczynnika nie daje stosunek sumy ubezpieczenia do wartości (8/10). Szkodę obniża się tylko o brakujące 20%, czyli do 1,6 mln zł."
+    },
+    "sources": [
+     {"act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 z późn. zm., ostatnio uchwała nr UZ/215/2018; do ofert od 15.09.2018 r.)", "slug": null, "provision": "§ 11 ust. 1 i ust. 3 pkt 1", "url": "https://www.pzu.pl/_fileserver/item/1513636", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce", "slug": null, "provision": "§ 9 ust. 1 pkt 1, ust. 3 i ust. 5", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 824 § 1", "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Zasada proporcji nie wynika z ustawy, tylko z OWU; w obu sprawdzonych OWU CAR (PZU, Chubb I/2026) przy szkodzie częściowej odszkodowanie obniża się proporcjonalnie. Pytanie zakłada brak franszyz i innych ograniczeń, więc nie uwzględniono klauzul łagodzących proporcję (np. typu leeway)."
+  },
+  {
+   "id": "q_000347",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela, więc przy całkowitym zniszczeniu mienia ubezpieczonego na 4 mln zł odszkodowanie nie przekroczy 4 mln zł, nawet jeśli odtworzenie kosztuje 8 mln zł.",
+    "whyCorrect": "Zgodnie z art. 824 § 1 k.c., jeżeli nie umówiono się inaczej, suma ubezpieczenia ustalona w umowie stanowi górną granicę odpowiedzialności ubezpieczyciela. Instalację ubezpieczono w wartości odtworzeniowej (czyli według kosztu odtworzenia w stanie nowym), ale na sumę 4 mln zł, podczas gdy jej odtworzenie kosztuje 8 mln zł – to niedoubezpieczenie o połowę. Jeśli zastosować zasadę proporcji, szkoda 8 mln zł × 4/8 daje 4 mln zł; jeśli jej nie stosować, wypłatę i tak ogranicza suma ubezpieczenia – w obu przypadkach wynik wynosi 4 mln zł. Tak to opisują np. OWU mienia od ognia i innych żywiołów PZU: odszkodowanie ustala się w granicach sumy ubezpieczenia (§ 19 ust. 1), a przy niedoubezpieczeniu proporcjonalnie, „jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia” (§ 19 ust. 11). Brakujące 4 mln zł pokrywa sam ubezpieczony, bo przyjął zbyt niską sumę ubezpieczenia.",
+    "whyOthersWrong": {
+     "o2": "8 mln zł to pełny koszt nowej instalacji, ale przekracza sumę ubezpieczenia 4 mln zł, która jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Ubezpieczenie w wartości odtworzeniowej określa sposób liczenia szkody, a nie znosi limitu sumy ubezpieczenia.",
+     "o3": "Taki wynik powstaje, gdy proporcję 4/8 błędnie zastosuje się do sumy ubezpieczenia (4 mln zł × 4/8) zamiast do wysokości szkody (8 mln zł × 4/8). Proporcję odnosi się do szkody, a dopiero wynik porównuje się z sumą ubezpieczenia.",
+     "o4": "Kwota 2,25 mln zł nie wynika ani z sumy ubezpieczenia, ani ze stosunku sumy do wartości mienia (4/8), ani z wysokości szkody. Przy całkowitym zniszczeniu odszkodowanie wynosi 4 mln zł."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 824 § 1", "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)", "slug": null, "provision": "§ 2 pkt 69, § 19 ust. 1, 4 i 11", "url": "https://www.pzu.pl/_fileserver/item/1549138", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Wynik 4 mln zł nie zależy od tego, czy w umowie działa zasada proporcji (8 × 4/8 = 4) czy tylko limit sumy ubezpieczenia. W OWU PZU wypłata według wartości odtworzeniowej wymaga podjęcia odbudowy lub zakupu nowego mienia w ciągu 12 miesięcy (§ 19 ust. 4–5); w przeciwnym razie liczy się wartość rzeczywista – pytanie tego nie porusza."
+  },
+  {
+   "id": "q_000380",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "System sum zmiennych stosuje się przede wszystkim do środków obrotowych (towarów, surowców, zapasów), których wartość waha się w okresie ubezpieczenia.",
+    "whyCorrect": "W systemie sum zmiennych suma ubezpieczenia odpowiada przewidywanej najwyższej wartości mienia w okresie ubezpieczenia, a ostateczną składkę rozlicza się po zakończeniu okresu według rzeczywistych stanów mienia (średniej z comiesięcznych stanów zapasów). Dzięki temu firma, której zapasy raz rosną, a raz maleją, nie ryzykuje niedoubezpieczenia w szczycie sezonu i nie przepłaca składki w pozostałych miesiącach. OWU mienia od ognia i innych żywiołów PZU definiują ten system w § 2 pkt 59 i przewidują osobną klauzulę ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pod warunkiem że wartość tego mienia w okresie ubezpieczenia podlega zmianom. Podobnie OWU mienia od wszystkich ryzyk Generali (§ 10 ust. 1): „Środki obrotowe mogą zostać ubezpieczone na sumy zmienne, jeśli ich wartość w okresie ubezpieczenia ulega zmianom”.",
+    "whyOthersWrong": {
+     "o1": "Budynki i budowle to środki trwałe ubezpieczane na sumy stałe (według wartości odtworzeniowej, rzeczywistej lub księgowej brutto). Gdy ich wartość wzrośnie po modernizacji, podwyższa się sumę ubezpieczenia za dodatkową składką (np. § 9 ust. 1 OWU PZU), a nie stosuje systemu sum zmiennych.",
+     "o2": "Spadek wartości pojazdu z upływem czasu to zwykłe zużycie, a nie wahania stanu mienia w trakcie roku. Pojazdy ubezpiecza się na określoną sumę (np. w autocasco), a nie w systemie sum zmiennych przeznaczonym dla zapasów.",
+     "o3": "Maszyny i urządzenia to środki trwałe ubezpieczane na sumy stałe; amortyzacja księgowa nie jest powodem stosowania sum zmiennych. W OWU PZU klauzula sum zmiennych dotyczy wyłącznie środków obrotowych i mienia osób trzecich."
+    },
+    "sources": [
+     {"act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)", "slug": null, "provision": "§ 2 pkt 53 i 59, § 7 ust. 1 i 6 pkt 1, § 9 ust. 1, Załącznik nr 1 – Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne", "url": "https://www.pzu.pl/_fileserver/item/1549138", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)", "slug": null, "provision": "§ 9 ust. 1 i 3, § 10 ust. 1–4", "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Nie udało się potwierdzić, czy OWU Generali z 20.01.2022 r. to najnowsza wersja (wyczerpany limit wyszukiwania); OWU PZU są aktualne według strony produktu (do ofert od 18.11.2023 r.)."
+  },
+  {
+   "id": "q_000381",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Franszyza czasowa (okres wyczekiwania) to typowy udział własny w ubezpieczeniu utraty zysku (BI) i opóźnionego rozpoczęcia działalności (ALOP/DSU): straty finansowe z pierwszych dni lub tygodni po szkodzie zostają po stronie ubezpieczonego.",
+    "whyCorrect": "W ubezpieczeniu utraty zysku szkodą jest strata finansowa rozłożona w czasie (utracony zysk brutto w okresie przerwy lub zakłócenia działalności), dlatego udział własny wyraża się często w dniach, a nie w złotych. OWU utraty zysku PZU (§ 2 ust. 1 pkt 1) pozwalają ustalić franszyzę jako iloczyn średniej dziennej szkody w okresie odszkodowawczym i określonej w umowie liczby dni – czyli w praktyce jako franszyzę czasową. Materiały PZU o ubezpieczeniu utraty zysku wymieniają „okres wyczekiwania” obok maksymalnego okresu odszkodowawczego jako jeden z przedziałów czasowych tego ubezpieczenia. Na tej samej zasadzie działa ubezpieczenie ALOP/DSU (utrata zysku z powodu opóźnionego oddania inwestycji do użytku), dołączane do polis CAR/EAR: pierwsze dni lub tygodnie opóźnienia nie są pokrywane.",
+    "whyOthersWrong": {
+     "o1": "Sekcja I polisy CAR/EAR obejmuje szkody materialne w robotach i mieniu na budowie, liczone w pieniądzu (koszt naprawy lub odtworzenia). Udział własny ma tu postać franszyzy redukcyjnej – kwoty odejmowanej od odszkodowania (np. § 11 ust. 7 OWU CAR/EAR PZU) – a nie okresu wyczekiwania.",
+     "o2": "Klauzule konserwacyjne przedłużają ochronę na okres gwarancyjny po odbiorze robót i dotyczą szkód materialnych. W polisie określa się dla nich okres konserwacji i franszyzę redukcyjną, a nie okres, w którym straty finansowe nie są pokrywane.",
+     "o3": "Szkody powstałe podczas prób i testów montowanych urządzeń w EAR to także szkody materialne, liczone w pieniądzu i rozliczane z franszyzą redukcyjną. Okres wyczekiwania dotyczy strat finansowych z przerwy lub opóźnienia działalności, a nie samego uszkodzenia urządzeń."
+    },
+    "sources": [
+     {"act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 z 7.07.2026 r.; obowiązują od 28.07.2026 r.)", "slug": null, "provision": "§ 2 ust. 1 pkt 1, 3 i 8", "url": "https://www.pzu.pl/_fileserver/item/1573076", "checkedOn": "2026-12-16"},
+     {"act": "PZU SA – prezentacja „Poznaj ubezpieczenie utraty zysku” (materiały do pobrania dla klientów biznesowych)", "slug": null, "provision": "slajd „Przedziały czasowe w ubezpieczeniu utraty zysku” (okres ubezpieczenia, MOO, okres wyceny, okres wyczekiwania)", "url": "https://www.pzu.pl/_fileserver/item/1535914", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 z późn. zm., ostatnio uchwała nr UZ/215/2018; do ofert od 15.09.2018 r.)", "slug": null, "provision": "§ 11 ust. 7", "url": "https://www.pzu.pl/_fileserver/item/1513636", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce", "slug": null, "provision": "§ 11 ust. 2 pkt 2; Załącznik nr 1 – Klauzula 003 Konserwacja ust. 1–2 i Klauzula 004 Konserwacja – rozszerzone pokrycie ust. 2", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Konstrukcję franszyzy czasowej potwierdzono w OWU utraty zysku PZU (franszyza jako średnia dzienna szkoda × liczba dni) i w materiałach PZU (okres wyczekiwania). Nie potwierdzono jej w konkretnych warunkach ALOP/DSU (brak dostępu do wyszukiwarki – wyczerpany limit); to, że ALOP/DSU stosuje franszyzę czasową, jest standardem rynkowym, ale w tym szkicu nie ma na to osobnego źródła."
+  },
+  {
+   "id": "q_000384",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniach mienia zabór mienia z użyciem przemocy fizycznej wobec osoby lub groźby natychmiastowego jej użycia nazywa się rabunkiem.",
+    "whyCorrect": "Ogólne warunki ubezpieczeń mienia definiują rabunek jako zabór mienia (lub jego usiłowanie) w celu przywłaszczenia z zastosowaniem przemocy fizycznej wobec osoby albo groźby jej natychmiastowego użycia, ewentualnie z doprowadzeniem osoby do nieprzytomności lub bezbronności. Tak brzmi np. § 2 pkt 24 OWU mienia od kradzieży z włamaniem i rabunku PZU oraz § 2 pkt 29 OWU mienia od wszystkich ryzyk Generali. Definicja odpowiada przestępstwu rozboju z art. 280 § 1 Kodeksu karnego („Kto kradnie, używając przemocy wobec osoby lub grożąc natychmiastowym jej użyciem…”). „Rabunek” to termin ubezpieczeniowy – w Kodeksie karnym taki czyn nazywa się rozbojem.",
+    "whyOthersWrong": {
+     "o2": "Kradzież szczególnie zuchwała to kradzież, w której sprawca okazuje postawę lekceważącą lub wyzywającą albo zabiera rzecz bezpośrednio z ciała lub ubrania osoby (np. wyrwanie torebki), ale bez przemocy wobec osoby – art. 115 § 9a k.k. mówi o przemocy „innego rodzaju niż przemoc wobec osoby”. Użycie przemocy lub groźby wobec osoby zmienia ocenę na rabunek (rozbój).",
+     "o3": "Przywłaszczenie (art. 284 k.k.) to bezprawne uznanie za swoją cudzej rzeczy, którą sprawca już ma w posiadaniu, np. rzeczy powierzonej lub znalezionej. Nie ma tu ani zaboru, ani przemocy.",
+     "o4": "Stan wyższej konieczności to okoliczność wyłączająca odpowiedzialność: poświęcenie jednego dobra, aby ratować inne przed bezpośrednim niebezpieczeństwem (art. 26 k.k., art. 424 k.c.). Nie jest to żaden sposób zaboru mienia."
+    },
+    "sources": [
+     {"act": "Ogólne warunki ubezpieczenia mienia od kradzieży z włamaniem i rabunku PZU SA (uchwała nr UZ/9/2016 z 15.01.2016 r. ze zmianami z uchwały nr UZ/215/2018 z 6.07.2018 r.; do ofert od 15.09.2018 r.)", "slug": null, "provision": "§ 2 pkt 24", "url": "https://www.pzu.pl/_fileserver/item/1513505", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)", "slug": null, "provision": "§ 2 pkt 29", "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 6 czerwca 1997 r. – Kodeks karny", "slug": "kodeks_karny", "provision": "art. 280 § 1, art. 115 § 9a, art. 284 § 1, art. 26 § 1", "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970880553", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 424", "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Opcja mówi o „kradzieży zuchwałej”, a Kodeks karny używa pojęcia „kradzież szczególnie zuchwała” (art. 115 § 9a k.k.); wyjaśnienie odnosi się do definicji kodeksowej. Nie udało się potwierdzić, czy OWU Generali z 20.01.2022 r. to najnowsza wersja."
+  },
+  {
+   "id": "q_000390",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W typowym ubezpieczeniu utraty zysku przy niedoubezpieczeniu odszkodowanie zmniejsza się w takiej proporcji, w jakiej suma ubezpieczenia pozostaje do zysku brutto, który powinien był zostać ubezpieczony.",
+    "whyCorrect": "Sumę ubezpieczenia utraty zysku ustala się według zysku brutto, jaki firma osiągnęłaby w maksymalnym okresie odszkodowawczym; przy okresie do 12 miesięcy jest to roczny zysk brutto (tak wyjaśnia PZU w pytaniach i odpowiedziach o tym ubezpieczeniu). Tutaj suma 5 mln zł pokrywa tylko połowę rocznego zysku brutto wynoszącego 10 mln zł, więc występuje niedoubezpieczenie. Zgodnie z typową zasadą proporcji (np. § 14 ust. 2 OWU utraty zysku PZU) odszkodowanie zmniejsza się w stosunku 5/10: 4 mln zł × 5/10 = 2 mln zł. Wyjątek z § 14 ust. 3 pkt 1 tych OWU (proporcji nie stosuje się, gdy przekracza ona 80%) tu nie działa, bo proporcja wynosi tylko 50%.",
+    "whyOthersWrong": {
+     "o1": "Pełne 4 mln zł należałyby się tylko przy prawidłowej sumie ubezpieczenia (równej zyskowi brutto 10 mln zł) albo gdyby umowa wyłączała zasadę proporcji. Przy sumie równej połowie zysku brutto odszkodowanie spada o połowę.",
+     "o2": "5 mln zł to suma ubezpieczenia, czyli górna granica odpowiedzialności, a nie kwota wypłaty. Odszkodowanie nie może przewyższać poniesionej szkody (art. 824¹ § 1 k.c.), a strata wyniosła 4 mln zł – i to jeszcze przed obniżeniem z powodu niedoubezpieczenia.",
+     "o4": "Niedoubezpieczenie nie jest podstawą do odmowy wypłaty – prowadzi tylko do proporcjonalnego obniżenia odszkodowania. Typowe OWU utraty zysku nie przewidują progu „rażącego niedoubezpieczenia”, po którego przekroczeniu ubezpieczyciel w ogóle nie płaci."
+    },
+    "sources": [
+     {"act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 z 7.07.2026 r.; obowiązują od 28.07.2026 r.)", "slug": null, "provision": "§ 14 ust. 1–3", "url": "https://www.pzu.pl/_fileserver/item/1573076", "checkedOn": "2026-12-16"},
+     {"act": "PZU SA – „Q&A Ubezpieczenie Utraty Zysku – część 1” (materiały do pobrania dla klientów biznesowych)", "slug": null, "provision": "pytanie 9 (suma ubezpieczenia a maksymalny okres odszkodowawczy)", "url": "https://www.pzu.pl/_fileserver/item/1535915", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 824 § 1, art. 824¹ § 1", "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Obliczenie zakłada typową umowę z 12-miesięcznym maksymalnym okresem odszkodowawczym (suma powinna równać się rocznemu zyskowi brutto) i brak klauzul łagodzących proporcję; pytanie mówi o „typowej umowie”, więc to założenie jest uzasadnione."
+  },
+  {
+   "id": "q_000399",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Rabunek w OWU mienia to zabór mienia z użyciem przemocy fizycznej wobec osoby albo groźby natychmiastowego jej użycia.",
+    "whyCorrect": "Ogólne warunki ubezpieczeń mienia definiują rabunek jako zabór mienia (lub jego usiłowanie) w celu przywłaszczenia z zastosowaniem przemocy fizycznej wobec osoby albo groźby jej natychmiastowego użycia, ewentualnie z doprowadzeniem tej osoby do nieprzytomności lub bezbronności. Tak brzmi np. § 2 pkt 24 OWU mienia od kradzieży z włamaniem i rabunku PZU oraz § 2 pkt 29 OWU mienia od wszystkich ryzyk Generali. Definicja odpowiada przestępstwu rozboju z art. 280 § 1 Kodeksu karnego. Cechą wyróżniającą rabunek jest więc przemoc lub groźba skierowana przeciwko człowiekowi, a nie przeciwko zabezpieczeniom.",
+    "whyOthersWrong": {
+     "o2": "Kradzież po usunięciu zabezpieczeń zamkniętego pomieszczenia to kradzież z włamaniem – odrębne ryzyko z osobną definicją (np. § 2 pkt 13 OWU PZU). Przy włamaniu siła jest użyta wobec zabezpieczeń, a nie wobec osoby.",
+     "o3": "Doprowadzenie kogoś podstępem do oddania mienia to oszustwo (art. 286 § 1 k.k.) – ofiara sama rozporządza mieniem, bo została wprowadzona w błąd. Nie ma tu przemocy ani groźby wobec osoby.",
+     "o4": "Niepostrzeżone zabranie mienia bez wiedzy właściciela to zwykła kradzież (art. 278 § 1 k.k.), w ubezpieczeniach nazywana kradzieżą zwykłą i obejmowana zwykle tylko dodatkową klauzulą (np. Klauzula 5 do OWU Generali). Rabunek wymaga przemocy lub groźby wobec osoby, więc z definicji nie odbywa się niepostrzeżenie."
+    },
+    "sources": [
+     {"act": "Ogólne warunki ubezpieczenia mienia od kradzieży z włamaniem i rabunku PZU SA (uchwała nr UZ/9/2016 z 15.01.2016 r. ze zmianami z uchwały nr UZ/215/2018 z 6.07.2018 r.; do ofert od 15.09.2018 r.)", "slug": null, "provision": "§ 2 pkt 13 i 24", "url": "https://www.pzu.pl/_fileserver/item/1513505", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)", "slug": null, "provision": "§ 2 pkt 29; Załącznik nr 3 – Klauzula 5 (ubezpieczenie kradzieży zwykłej)", "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 6 czerwca 1997 r. – Kodeks karny", "slug": "kodeks_karny", "provision": "art. 278 § 1, art. 280 § 1, art. 286 § 1", "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970880553", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Nie udało się potwierdzić, czy OWU Generali z 20.01.2022 r. to najnowsza wersja; definicja rabunku w OWU PZU (aktualne według strony produktu) jest zgodna."
+  },
+  {
+   "id": "q_000404",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Klauzula 72 godzin sprawia, że szkody wyrządzone przez ten sam żywioł w krótkim, 72-godzinnym przedziale czasu traktuje się jak jedną szkodę.",
+    "whyCorrect": "Klęski żywiołowe, np. powódź czy huragan, często trwają kilka dni i wyrządzają po kolei wiele szkód. Klauzula 72 godzin rozstrzyga, że szkody spowodowane jednym żywiołem w takim krótkim czasie liczy się jako jedną szkodę, co ma znaczenie dla sumy ubezpieczenia, limitu na jedno zdarzenie i liczby potrąceń franszyzy. Przykładowo Klauzula 29 „Klauzula 72 godzin” do OWU mienia od wszystkich ryzyk Generali stanowi, że zdarzenia wywołane jednym żywiołem, następujące po sobie w odstępach nie dłuższych niż 72 godziny, traktuje się jak jedną szkodę w odniesieniu do sum ubezpieczenia określonych w polisie. Istotą klauzuli jest więc łączenie szkód w jedno zdarzenie, a nie termin zgłoszenia czy początek ochrony.",
+    "whyOthersWrong": {
+     "o2": "Początek ochrony określa umowa i OWU (np. w OWU PZU – od dnia następnego po zawarciu umowy, nie wcześniej niż od dnia następnego po zapłacie składki), a nie klauzula 72 godzin. Klauzula ta nie wprowadza okresu karencji, tylko łączy szkody z jednego żywiołu.",
+     "o3": "Terminy zgłoszenia szkody wynikają z obowiązków ubezpieczonego opisanych w OWU i nie są treścią klauzuli 72 godzin. Klauzula dotyczy tego, jak liczyć szkody (ile było zdarzeń), a nie kiedy je zgłosić.",
+     "o4": "Okres wyczekiwania (franszyzę czasową) w ubezpieczeniu utraty zysku ustala się w umowie, np. jako liczbę dni, i nie wynika on z klauzuli 72 godzin. Klauzula ta dotyczy łączenia szkód z jednego żywiołu w ubezpieczeniu mienia."
+    },
+    "sources": [
+     {"act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)", "slug": null, "provision": "Załącznik nr 3 – Klauzula 29 „Klauzula 72 godzin”", "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)", "slug": null, "provision": "§ 11 ust. 1", "url": "https://www.pzu.pl/_fileserver/item/1549138", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 z 7.07.2026 r.; obowiązują od 28.07.2026 r.)", "slug": null, "provision": "§ 2 ust. 1 pkt 1", "url": "https://www.pzu.pl/_fileserver/item/1573076", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Brzmienie klauzuli różni się między ubezpieczycielami: w Generali chodzi o zdarzenia następujące po sobie w odstępach nie dłuższych niż 72 godziny, a opcja mówi o szkodach w ciągu 72 godzin od pierwszego zdarzenia – sens (łączenie szkód z jednego żywiołu w jedną) jest ten sam. Uwaga: w ubezpieczeniach OC (np. Chubb, OWU budowy/montażu I/2026) występuje inna „Klauzula 72 godzin” – dotycząca nagłego zanieczyszczenia środowiska, które musi zostać stwierdzone w ciągu 72 godzin; nie dotyczy ona tego pytania. Nie potwierdzono, czy OWU Generali z 20.01.2022 r. to najnowsza wersja."
+  },
+  {
+   "id": "q_000419",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Przy podwójnym ubezpieczeniu tego samego mienia od tego samego ryzyka ubezpieczony nie dostanie więcej, niż wynosi szkoda, a ubezpieczyciele dzielą się odpowiedzialnością proporcjonalnie do przyjętych przez siebie sum ubezpieczenia.",
+    "whyCorrect": "Reguluje to art. 824¹ § 2 k.c.: jeżeli ten sam przedmiot w tym samym czasie jest ubezpieczony od tego samego ryzyka u dwóch lub więcej ubezpieczycieli na sumy, które łącznie przewyższają jego wartość, ubezpieczający nie może żądać świadczenia przenoszącego wysokość szkody. Między ubezpieczycielami każdy odpowiada w takim stosunku, w jakim przyjęta przez niego suma ubezpieczenia pozostaje do łącznych sum z podwójnego ubezpieczenia. Budynek ubezpieczony na pełną wartość w dwóch towarzystwach ma łączną sumę równą podwójnej wartości, więc każde towarzystwo pokrywa połowę szkody. Tę samą zasadę powtarzają OWU, np. § 23 ust. 1 OWU mienia od ognia i innych żywiołów PZU.",
+    "whyOthersWrong": {
+     "o2": "Żaden przepis nie przewiduje, że późniejsza polisa automatycznie unieważnia wcześniejszą umowę. Obie umowy obowiązują, a kodeks rozwiązuje problem przez proporcjonalny podział odpowiedzialności (art. 824¹ § 2 k.c.).",
+     "o3": "To sprzeczne z zasadą odszkodowania: suma wypłacona z ubezpieczenia nie może być wyższa od szkody (art. 824¹ § 1 k.c.), a przy podwójnym ubezpieczeniu ubezpieczający nie może żądać świadczenia przenoszącego wysokość szkody (art. 824¹ § 2 k.c.). Wyjątek dotyczy tylko umowy, w której wyraźnie uzgodniono wypłatę ponad szkodę (art. 824¹ § 3 k.c.).",
+     "o4": "Wybór towarzystwa przy zgłoszeniu szkody nie przerzuca całego odszkodowania na jednego ubezpieczyciela. Kodeks rozkłada odpowiedzialność między obu ubezpieczycieli proporcjonalnie do ich sum ubezpieczenia (art. 824¹ § 2 k.c.)."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 824¹ § 1–3", "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)", "slug": null, "provision": "§ 23 ust. 1–2", "url": "https://www.pzu.pl/_fileserver/item/1549138", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Art. 824¹ § 2 k.c. mówi o podziale odpowiedzialności „między ubezpieczycielami”; w doktrynie bywa dyskutowane, czy ubezpieczony może żądać całości od jednego z nich (który rozlicza się potem z drugim). Niezależnie od tego ostateczny podział jest proporcjonalny, więc wybrana opcja jest jedyną zgodną z przepisem."
+  },
+  {
+   "id": "q_000420",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia to określona w umowie kwota stanowiąca górną granicę odpowiedzialności ubezpieczyciela, czyli najwyższe odszkodowanie, jakie może on wypłacić z polisy.",
+    "whyCorrect": "Art. 824 § 1 k.c. stanowi, że jeżeli nie umówiono się inaczej, suma ubezpieczenia ustalona w umowie stanowi górną granicę odpowiedzialności ubezpieczyciela. Tak samo definiują ją OWU, np. § 2 pkt 51 OWU mienia od ognia i innych żywiołów PZU: „określoną w umowie ubezpieczenia kwotę stanowiącą górną granicę odpowiedzialności PZU”. Sumę ustala się zwykle na podstawie wartości mienia (odtworzeniowej, rzeczywistej lub księgowej brutto), ale sama suma jest limitem wypłaty, a nie wartością mienia. Dlatego gdy szkoda jest większa od sumy ubezpieczenia, ubezpieczyciel i tak nie zapłaci więcej niż ta suma.",
+    "whyOthersWrong": {
+     "o1": "Koszt zabezpieczeń przeciwpożarowych może wpłynąć na ocenę ryzyka i wysokość składki, ale nie ma związku z sumą ubezpieczenia. Suma ubezpieczenia określa limit wypłaty ubezpieczyciela.",
+     "o2": "Wartość odtworzeniowa (koszt przywrócenia mienia do stanu nowego) to tylko jedna z podstaw, według których można ustalić sumę ubezpieczenia – obok wartości rzeczywistej i księgowej brutto (np. § 7 ust. 3 OWU PZU). Suma ubezpieczenia może być ustalona inaczej lub niżej, a jej istotą jest limit odpowiedzialności.",
+     "o3": "Wartość księgowa netto (po odjęciu umorzenia) nie jest definicją sumy ubezpieczenia; OWU PZU i Generali posługują się wartością księgową brutto, odtworzeniową lub rzeczywistą jako podstawą jej ustalenia. Sama suma ubezpieczenia to górna granica odpowiedzialności ubezpieczyciela."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 824 § 1", "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)", "slug": null, "provision": "§ 2 pkt 51, § 7 ust. 3", "url": "https://www.pzu.pl/_fileserver/item/1549138", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)", "slug": null, "provision": "§ 8 ust. 1, § 9 ust. 1", "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": ""
+  }
+ ]
+}

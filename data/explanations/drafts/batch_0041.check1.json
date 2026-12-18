@@ -1,0 +1,85 @@
+{
+ "batch": 41,
+ "results": [
+  {
+   "id": "q_000396",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o3 is correct (DORA art. 2 ust. 3 lit. e, verbatim); art. 2 ust. 1 lit. n/o/u, ust. 2, ust. 3 lit. b, art. 64 and Solvency II art. 4 verified in the library; DORA has no amending acts (only consolidated version 02022R2554-20221227). One imprecise definition in whyCorrect: 'Małe przedsiębiorstwo zatrudnia od 10 do mniej niż 50 osób, a jego obrót lub bilans nie przekracza 10 mln EUR' drops the lower threshold from art. 3 pkt 63 (roczny obrót lub bilans roczny 'przekracza 2 mln EUR, ale nie przekracza 10 mln EUR'), so the stated definition has a different scope than the legal one. The medium-enterprise sentence also omits 'niebędący małym przedsiębiorstwem' (art. 3 pkt 64). Everything else (whyOthersWrong for o1, o2, o4; form; no letter references) is fine.",
+   "suggestedFix": "Replace the two sentences, keeping 6 sentences in total: 'Małe przedsiębiorstwo zatrudnia co najmniej 10, ale mniej niż 50 osób, a jego roczny obrót lub bilans przekracza 2 mln EUR, ale nie przekracza 10 mln EUR. Średnie przedsiębiorstwo to podmiot niebędący małym przedsiębiorstwem, który zatrudnia mniej niż 250 osób i ma roczny obrót do 50 mln EUR lub bilans do 43 mln EUR.'"
+  },
+  {
+   "id": "q_000411",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Verified: KC art. 805 § 1 ('w zakresie działalności swego przedsiębiorstwa') and art. 820 (reasekuracja excluded); UDUiR art. 6 ust. 1-2, art. 7 ust. 1-2, art. 3 ust. 1 pkt 18-19. No provision says expressly that the terms are identical, but the other three options are refuted by the cited provisions and the text derives the conclusion rather than attributing it to a specific article, so the answer is not overstated. UDUiR does not use the word 'ubezpieczyciel' at all (grep), consistent with the purely terminological difference.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000422",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o2 is correct (UDUiR art. 15 ust. 4, quoted verbatim; ust. 3 and 5 correctly described; art. 54 of the Ombudsman act correct). Problem in whyOthersWrong.o3: 'Rzecznik może jedynie żądać od podmiotów rynku finansowego informacji i wyjaśnień' is an over-restriction. Art. 25 ust. 1 pkt 1 itself also covers 'udostępnienie akt oraz dokumentów', and the Rzecznik has further powers towards financial market entities (art. 17 ust. 1 pkt 5 - informing supervisory authorities about irregularities; art. 26 ust. 1 - bringing or joining civil proceedings). The word 'jedynie' makes the sentence literally false and could mislead a learner about the Ombudsman's competences.",
+   "suggestedFix": "o3: 'Żaden przepis nie każe zakładowi ubezpieczeń przekazywać wzorców umów Rzecznikowi Finansowemu do publikacji. Rzecznik może natomiast żądać od podmiotów rynku finansowego informacji, wyjaśnień i dokumentów, m.in. w sprawie postanowień wzorców umów, które uważa za niekorzystne dla klientów (art. 25 ust. 1 pkt 1 lit. b ustawy o rozpatrywaniu reklamacji), ale publikacja wzorców należy do samego zakładu.'"
+  },
+  {
+   "id": "q_000440",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o3 is correct (UDUiR art. 103 verbatim; art. 102, art. 6 ust. 1, KC art. 805 verified; no later amendment touches them). Problem in whyCorrect: '(art. 102), więc członkowie są jednocześnie współwłaścicielami i klientami towarzystwa' is legally imprecise and is presented as following from art. 102. The act does not make members co-owners: membership is as a rule tied to concluding an insurance contract (art. 111 ust. 1), while the share capital is contributed by 'osoby, które wniosły kapitał zakładowy', who need not be the insured members (art. 114 ust. 4 and 6); members do not answer for the society's obligations (art. 113 ust. 3).",
+   "suggestedFix": "Replace the second sentence with: 'Towarzystwo ubezpieczeń wzajemnych (TUW) to zakład ubezpieczeń, który ubezpiecza swoich członków na zasadzie wzajemności (art. 102), a członkostwo co do zasady uzyskuje się przez zawarcie z towarzystwem umowy ubezpieczenia (art. 111 ust. 1).' Add art. 111 ust. 1 to the sources (same act, same URL)."
+  },
+  {
+   "id": "q_000467",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Verified: UDUiR art. 3 ust. 1 pkt 50; art. 23 ust. 1 pkt 4 and 6 and ust. 4 pkt 1-2 really use 'jednostki uczestnictwa ubezpieczeniowego funduszu kapitałowego' (also art. 17 ust. 1 pkt 3); the act has no sentence 'UFK dzieli się na...', and the text correctly says the act 'posługuje się pojęciem' instead of inventing such a provision. Art. 117 ust. 1 of the investment funds act confirmed ('Fundusz inwestycyjny zamknięty emituje certyfikaty inwestycyjne'). 'Kohorty' does not appear in the act (grep).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000480",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o3 is correct: AML act art. 2 ust. 1 pkt 8 and 9 verified, including the exception for an agent of one insurer who does not collect premiums; amendments DU/2025/1669, DU/2026/875, DU/2026/1206 do not touch pkt 8-9 (DU/2026/1206 changes only pkt 1, from 2027-01-11). Annex titles of dział I and II correct. Style only: whyOthersWrong.o4 says 'poza opisanym wyjątkiem', which points to text shown under a different option (it is restated in the same parenthesis, so it remains understandable). Optional: 'nie są oni objęci jej obowiązkami' would be more exact as 'nie są instytucjami obowiązanymi'.",
+   "suggestedFix": "o4: replace 'poza opisanym wyjątkiem dla agenta jednego zakładu niepobierającego składek' with 'poza wyjątkiem dla agenta działającego na rzecz jednego zakładu ubezpieczeń, który nie pobiera składek ani kwot należnych klientowi'. Optionally end whyCorrect with '...więc w tym zakresie nie są oni instytucjami obowiązanymi i nie ciążą na nich obowiązki przewidziane dla takich instytucji.'"
+  },
+  {
+   "id": "q_000482",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. UDUiR art. 34 ust. 1 verified verbatim; the final answer repeats the provision; all three other options correctly refuted; consistent with q_000551.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000500",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. UDUiR art. 17 ust. 1 and ust. 3 (delegation) verified. Regulation Dz.U. 2015 poz. 2189 is not in the library; text fetched from api.sejm.gov.pl: status 'obowiązujący', in force since 2016-01-01, no amending acts. § 2 ust. 1 (separate sections, number of the editorial unit) and § 3 ('umieszcza się przed postanowieniami wzorca umowy', format at least A5, white background, Times New Roman/Arial/Tahoma, black, size at least 12) match the explanation. URL https://eli.gov.pl/eli/DU/2015/2189 returns 200.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000508",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o3 is correct (DORA art. 2 ust. 3 lit. e verbatim; art. 2 ust. 1 lit. o and art. 64 verified; no amending acts to DORA). Same imprecise definition as in q_000396: 'małe – od 10 do mniej niż 50 osób i do 10 mln EUR' is presented as the definition from art. 3 pkt 63 but omits the lower threshold (roczny obrót lub bilans roczny 'przekracza 2 mln EUR, ale nie przekracza 10 mln EUR'); medium omits 'niebędący małym przedsiębiorstwem' (pkt 64). whyOthersWrong for o1, o2, o4 is correct and complete; form is fine.",
+   "suggestedFix": "In the third sentence write: 'mikroprzedsiębiorstwo to mniej niż 10 osób i obrót lub bilans do 2 mln EUR, małe – co najmniej 10, ale mniej niż 50 osób oraz obrót lub bilans powyżej 2 mln EUR, ale nie więcej niż 10 mln EUR, średnie – podmiot niebędący małym, zatrudniający mniej niż 250 osób, z obrotem do 50 mln EUR lub bilansem do 43 mln EUR'."
+  },
+  {
+   "id": "q_000551",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. UDUiR art. 34 ust. 1-2, art. 37 ust. 1-2 and art. 38 ust. 1 and 6 verified in the consolidated text; the only later amendment in force (DU/2026/846) adds art. 35 ust. 6b and does not affect them. All three other options correctly explained as permitted on statutory conditions.",
+   "suggestedFix": ""
+  }
+ ]
+}

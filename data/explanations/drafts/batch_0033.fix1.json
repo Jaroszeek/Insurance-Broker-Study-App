@@ -1,0 +1,44 @@
+{
+  "batch": 33,
+  "questions": [
+    {
+      "id": "q_000246",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W polisie CAR/EAR ochronę w okresie konserwacji (czyli w okresie gwarancyjnym po odbiorze robót) dają klauzule konserwacyjne, które w wersji rozszerzonej obejmują szkody w ubezpieczonym obiekcie z przyczyn powstałych w czasie budowy, a ujawnionych po odbiorze, oraz szkody wyrządzone przez wykonawcę przy pracach gwarancyjnych.",
+        "whyCorrect": "Okres konserwacji to dodatkowy okres ubezpieczenia, który zaczyna się po odbiorze końcowym obiektu (albo od rozpoczęcia jego użytkowania) i w którym wykonawca usuwa usterki w ramach zobowiązań gwarancyjnych z kontraktu. Zakres ochrony w tym okresie określają klauzule konserwacyjne i jest on węższy niż w czasie budowy; w OWU Chubb (I/2026) obie takie klauzule są klauzulami dodatkowymi, a w OWU Warty C8392 podstawowa Klauzula 003 – Okres konserwacji wchodzi do podstawowego zakresu ochrony (§ 5 ust. 4 pkt 7: 6 lub 12 miesięcy), a rozszerzona Klauzula 004 jest klauzulą dodatkową. Wariant podstawowy (Klauzula 003 u obu ubezpieczycieli) obejmuje tylko szkody w obiekcie spowodowane przez ubezpieczonego przy czynnościach wykonywanych w celu wypełnienia zobowiązań gwarancyjnych. Wariant rozszerzony (Klauzula 004) dodaje szkody powstałe wskutek zdarzenia zaistniałego podczas robót w podstawowym okresie ubezpieczenia (Chubb), a w OWU Warty – szkody „wskutek przyczyny zaistniałej na Terenie budowy w okresie realizacji Robót budowlano – montażowych, która ujawniła się w dodatkowym okresie ubezpieczenia” (Klauzula 004 ust. 1 pkt 2). Opis łączący szkody z przyczyn powstałych w czasie budowy, ujawnione po odbiorze, ze szkodami wyrządzonymi przez wykonawcę przy pracach naprawczych odpowiada więc typowemu rozszerzonemu pokryciu okresu konserwacji.",
+        "whyOthersWrong": {
+          "o1": "Okres konserwacji nie jest chroniony w pełnym zakresie „od wszystkich ryzyk”, jak w czasie budowy: klauzule konserwacyjne obejmują tylko wymienione w nich rodzaje szkód, czyli szkody przy pracach gwarancyjnych i – w wersji rozszerzonej – szkody z przyczyn powstałych w czasie budowy. OWU Warty C8392 wprost zastrzegają też, że w okresie konserwacji, o ile nie umówiono się inaczej, nie stosuje się pozostałych klauzul umowy (Klauzula 003 ust. 4 i Klauzula 004 ust. 4).",
+          "o2": "Okres po zakończeniu robót może być objęty ochroną – służą temu klauzule konserwacyjne, a długość okresu konserwacji określa się w polisie (Chubb, Klauzule 003 i 004, ust. 2). W OWU Warty C8392 podstawowa ochrona w okresie konserwacji (6 lub 12 miesięcy) wchodzi nawet do podstawowego zakresu ubezpieczenia (§ 5 ust. 4 pkt 7).",
+          "o3": "Klauzule konserwacyjne 003 i 004 dotyczą szkód w samym ubezpieczonym obiekcie budowlanym lub montażowym, a nie odpowiedzialności cywilnej (OC) wykonawcy wobec osób trzecich. OC w okresie konserwacji bywa osobnym, dodatkowym rozszerzeniem (np. „Klauzula OC w okresie konserwacji” w OWU Warty C8392), więc ochrona w tym okresie nie sprowadza się wyłącznie do OC wykonawcy."
+        },
+        "sources": [
+          {
+            "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+            "slug": null,
+            "provision": "Załącznik nr 1 (Klauzule dodatkowe): Klauzula 003 Konserwacja, ust. 1–2; Klauzula 004 Konserwacja – rozszerzone pokrycie, ust. 1–2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392, stosowane do umów zawieranych od 17 maja 2026 r.",
+            "slug": null,
+            "provision": "§ 5 ust. 4 pkt 7",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392, stosowane do umów zawieranych od 17 maja 2026 r.",
+            "slug": null,
+            "provision": "Załącznik nr 1: Klauzula 003 – Okres konserwacji, ust. 1, 2 i 4 (klauzula podstawowa); Klauzula 004 – Okres konserwacji rozszerzonej, ust. 1 i 4 (klauzula dodatkowa); Klauzula OC w okresie konserwacji, ust. 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Answer o4 kept (confirmed in Chubb OWU I/2026 Klauzule 003/004 and Warta OWU C8392 Klauzula 004 ust. 1 pkt 1-2, which matches the option almost word for word). Fixed the false generalisation in whyCorrect that maintenance cover never comes from the basic scope: now says that in Chubb both maintenance clauses are additional clauses, while in Warta C8392 Klauzula 003 is a basic clause included in the basic scope (§ 5 ust. 4 pkt 7: 6 or 12 months) and only Klauzula 004 is additional. Limited the o3 sentence to clauses 003/004 and noted that OC in the maintenance period is a separate extension (Warta 'Klauzula OC w okresie konserwacji'). Added Warta-based arguments to o1 (Klauzula 003/004 ust. 4: other clauses do not apply in the maintenance period unless agreed) and o2 (§ 5 ust. 4 pkt 7). Added Warta C8392 as a source; both OWU downloaded and read on 2026-12-16 (Chubb I/2026 effective from 13.02.2026, Warta C8392 from 17.05.2026). Confidence raised to high: the other three options are contradicted by both OWU."
+    }
+  ]
+}

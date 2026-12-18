@@ -1,0 +1,373 @@
+{
+ "batch": 42,
+ "questions": [
+  {
+   "id": "q_000314",
+   "answerOptionId": "o2",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W typowej polisie CAR (standard monachijski) odpowiedzialność ubezpieczyciela za część robót odebraną przez inwestora lub oddaną do użytkowania wygasa z chwilą tego odbioru, a dalsza ochrona tej części wymaga dodatkowej klauzuli albo odrębnego ubezpieczenia mienia.",
+    "whyCorrect": "Polisa CAR (Contractors' All Risks – ubezpieczenie wszystkich ryzyk budowy) chroni roboty w toku, czyli mienie, za które w czasie budowy odpowiada wykonawca. W klauzuli o okresie ochrony (Period of Cover) wzorcowych warunków opartych na standardzie monachijskim zapisano, że odpowiedzialność ubezpieczyciela wygasa dla części ubezpieczonych robót przejętych (odebranych) lub oddanych do użytkowania, a najpóźniej w dniu wskazanym w polisie. Odbiór częściowy przenosi ryzyko tej części na inwestora – dokument roboczy IMIA (Międzynarodowego Stowarzyszenia Ubezpieczycieli Technicznych) wskazuje, że od tej chwili za odebraną część odpowiada klient i to on powinien ją ubezpieczyć. Jeżeli ochrona odebranej części ma trwać w ramach programu budowlanego, trzeba to uzgodnić dodatkową klauzulą rozszerzającą ochronę na obiekty odebrane lub przekazane do eksploatacji albo objąć tę część polisą mienia inwestora.",
+    "whyOthersWrong": {
+     "o1": "Polisa CAR nie przekształca się sama w ubezpieczenie mienia od ognia i innych zdarzeń losowych – dla odebranej części ochrona po prostu wygasa. Ciągłość ochrony daje dopiero odrębna umowa ubezpieczenia mienia (np. inwestora) albo dodatkowa klauzula w polisie CAR.",
+     "o3": "Ochrona nie trwa jednolicie do końcowego odbioru całości: warunki CAR wprost przewidują wygaśnięcie odpowiedzialności dla części przejętych lub oddanych do użytkowania, nawet jeśli pozostałe roboty trwają. Data końcowa z polisy jest tylko najpóźniejszym terminem ochrony, a nie gwarancją ochrony do tego dnia.",
+     "o4": "Sekcja odpowiedzialności cywilnej w polisie CAR dotyczy szkód wyrządzonych osobom trzecim, a jej warunki wyłączają koszty naprawy lub wymiany czegokolwiek, co jest lub może być objęte sekcją szkód materialnych. Odpowiedzialność wykonawcy za wady po odbiorze wynika z kontraktu (rękojmia, gwarancja) i nie oznacza, że szkody w odebranej części „przechodzą” na polisę OC."
+    },
+    "sources": [
+     {
+      "act": "Progressive Insurance Bhd – Contractors' All Risks Policy (wzorcowe warunki CAR w standardzie monachijskim), kod pib/hr/CAR/01/01/26/df",
+      "slug": null,
+      "provision": "Period of Cover (s. 1); Section 2 – Special Exclusions pkt 2",
+      "url": "https://www.progressiveinsurance.com.my/wp-content/uploads/Contractor-All-Risks-Policy.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA Working Group Paper 115 (19) – Construction to Operational Insurance",
+      "slug": null,
+      "provision": "rozdz. Risk Assessment & Technical Aspects – Partial completion / Partial possession / Sectional completion (s. 18–20)",
+      "url": "https://www.imia.com/wp-content/uploads/2023/09/IMIA-WGP-115-19-Construction-to-Operational-Insurance.c.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Brak przepisu prawa – praktyka ubezpieczeniowa. Brzmienie standardu monachijskiego sprawdzono na wzorcowych warunkach Progressive Insurance (Malezja, wersja 2026), których klauzula okresu ochrony, wyłączenia sekcji 1 i klauzule 003/004 pokrywają się z tekstem wzoru Munich Re przytaczanym w materiałach Swiss Re; oryginalnego formularza Munich Re nie udało się pobrać. Numeru klauzuli rozszerzającej ochronę na części odebrane/oddane do użytkowania (na rynku często podawany jako 116) nie zweryfikowano w żadnym źródle, dlatego wyjaśnienie go nie podaje."
+  },
+  {
+   "id": "q_000317",
+   "answerOptionId": "o1",
+   "confidence": "medium",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie na życie związane z ubezpieczeniowym funduszem kapitałowym (UFK) to w języku rynku produkt typu unit-linked.",
+    "whyCorrect": "Załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej (dział I, grupa 3) wymienia „ubezpieczenia na życie, jeżeli są związane z ubezpieczeniowym funduszem kapitałowym”. Ubezpieczeniowy fundusz kapitałowy to według art. 3 ust. 1 pkt 50 tej ustawy wydzielony fundusz aktywów tworzony ze składek i inwestowany w sposób określony w umowie, więc wartość świadczenia zależy od wyników tego funduszu. W praktyce wpłaty przelicza się na jednostki (ang. units) funduszu, stąd powszechna na rynku nazwa unit-linked, czyli „powiązane z jednostkami funduszu”. Ta sama grupa 3 obejmuje osobno ubezpieczenia, w których świadczenie ustala się w oparciu o indeksy lub inne wartości bazowe – to odrębny typ produktu. Podobny podział stosuje unijne rozporządzenie delegowane 2015/35, które w linii biznesowej 31 wymienia obok siebie ubezpieczenia związane z wartością indeksu i ubezpieczenia z UFK.",
+    "whyOthersWrong": {
+     "o2": "Index-linked to ubezpieczenie na życie, w którym świadczenie zależy od określonego indeksu lub innej wartości bazowej (np. indeksu giełdowego). Ustawa wymienia je w grupie 3 jako rodzaj odrębny od ubezpieczeń z UFK, więc nie jest to nazwa produktu z ubezpieczeniowym funduszem kapitałowym.",
+     "o3": "„Profit link” nie jest przyjętą nazwą typu ubezpieczenia. Produkty, w których klient uczestniczy w zyskach ubezpieczyciela, to ubezpieczenia z udziałem w zyskach, które rozporządzenie 2015/35 ujmuje w osobnej linii biznesowej, innej niż ubezpieczenia z UFK.",
+     "o4": "Określenie „ubezpieczenie strukturyzowane” nie jest nazwą przypisaną ubezpieczeniom z UFK – ani ustawa o działalności ubezpieczeniowej, ani rozporządzenie 2015/35 nie wyróżniają takiego rodzaju ubezpieczenia. Ubezpieczenia na życie z UFK określa się na rynku jako unit-linked."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I, grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 50",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie delegowane Komisji (UE) 2015/35 (Wypłacalność II)",
+      "slug": "rozporzadzenie_delegowane_solvency_ii",
+      "provision": "załącznik I, część D, linie biznesowe 30 i 31",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02015R0035-20241114",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Sama etykieta „unit-linked” nie występuje w polskich tekstach aktów z biblioteki; angielskiej wersji rozporządzenia 2015/35 (linia 31 „Index-linked and unit-linked insurance”) nie udało się pobrać z EUR-Lex, więc etykiety nie potwierdzono w źródle. Jest to powszechny termin rynkowy i odpowiedź merytorycznie nie budzi wątpliwości; confidence obniżone tylko z tego powodu."
+  },
+  {
+   "id": "q_000323",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Klauzule konserwacyjne 003 i 004 obejmują w okresie konserwacji szkody wyrządzone przez wykonawcę podczas prac konserwacyjnych lub naprawczych, a klauzula 004 dodatkowo szkody powstałe po odbiorze, których przyczyna zaistniała na placu budowy w okresie budowy.",
+    "whyCorrect": "Okres konserwacji (ang. maintenance period) to okres po odbiorze, w którym wykonawca musi z kontraktu usuwać usterki i wykonywać prace konserwacyjne. Klauzula 003 (Maintenance Visits Cover) przedłuża ochronę na ten okres wyłącznie w odniesieniu do szkód w robotach spowodowanych przez ubezpieczonego wykonawcę w trakcie prac wykonywanych w celu wypełnienia obowiązków konserwacyjnych z kontraktu. Klauzula 004 (Extended Maintenance Cover) obejmuje te same szkody oraz szkody powstałe w okresie konserwacji, jeżeli ich przyczyna zaistniała na placu budowy w okresie budowy, przed wydaniem świadectwa odbioru danej części. Opis obejmujący szkody, których przyczyna powstała jeszcze w trakcie budowy, a ujawniły się po odbiorze, oraz szkody związane z pracami naprawczymi lub konserwacyjnymi wykonawcy odpowiada więc łącznemu zakresowi obu klauzul (pełny zakres daje klauzula 004).",
+    "whyOthersWrong": {
+     "o1": "Klauzule konserwacyjne nie przedłużają pełnego zakresu „all risks” z okresu budowy. Obejmują tylko szkody spowodowane pracami konserwacyjnymi wykonawcy oraz – przy klauzuli 004 – szkody z przyczyn powstałych w okresie budowy; inne szkody w okresie konserwacji, np. niezwiązane z wykonawcą, nie są chronione.",
+     "o2": "Klauzule 003/004 rozszerzają ochronę szkód materialnych w samych robotach, a nie ubezpieczenie odpowiedzialności cywilnej wykonawcy wobec inwestora. Działają „z zastrzeżeniem” pozostałych warunków polisy, więc koszty samej naprawy wadliwych materiałów lub wykonania nadal pozostają wyłączone.",
+     "o4": "Bez klauzuli ochrona rzeczywiście kończy się z odbiorem, ale właśnie po to dokupuje się klauzule 003/004 – przedłużają one ochronę na okres konserwacji wskazany w polisie, w zakresie opisanym w ich treści."
+    },
+    "sources": [
+     {
+      "act": "Progressive Insurance Bhd – Contractors' All Risks Policy (wzorcowe warunki CAR w standardzie monachijskim), kod pib/hr/CAR/01/01/26/df",
+      "slug": null,
+      "provision": "Endorsement 003 – Maintenance Visits Cover; Endorsement 004 – Extended Maintenance Cover (s. 5–6)",
+      "url": "https://www.progressiveinsurance.com.my/wp-content/uploads/Contractor-All-Risks-Policy.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Swiss Re, Maintenance Covers – prezentacja seminarium Techsem Poland (16–19.05.1999), teksty klauzul MR003 i MR004",
+      "slug": null,
+      "provision": "slajdy MR003 Visits Maintenance Cover, MR004 Extended Maintenance Cover",
+      "url": "https://groups.google.com/group/insurance_surveyors/attach/3d03e5c34a5e3f96/1999%20Maintenance%20Covers-eng.pdf?part=0.1",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Brak przepisu prawa – praktyka ubezpieczeniowa. Teksty klauzul 003/004 w warunkach Progressive (2026) i w prezentacji Swiss Re (wzór Munich Re) są niemal identyczne. Prezentacja Swiss Re jest zamieszczona w serwisie zewnętrznym (Google Groups). Opcja uznana za prawidłową opisuje łączny zakres obu klauzul; sama klauzula 003 nie obejmuje szkód z przyczyn powstałych w okresie budowy."
+  },
+  {
+   "id": "q_000325",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Atak polegający na zajęciu wszystkich wolnych zasobów systemu lub usługi, przeprowadzany jednocześnie z wielu komputerów, to DDoS, czyli rozproszona odmowa usługi.",
+    "whyCorrect": "DDoS (ang. Distributed Denial of Service – rozproszona odmowa usługi) to atak na system komputerowy lub usługę sieciową, którego celem jest uniemożliwienie ich działania przez zajęcie wszystkich wolnych zasobów, np. przepustowości łącza lub mocy serwera. Słowo „rozproszony” oznacza, że atak prowadzi się jednocześnie z wielu komputerów, najczęściej przejętych urządzeń tworzących botnet, czyli sieć zainfekowanych maszyn sterowanych przez atakującego. CSIRT KNF w raporcie o cyberzagrożeniach w polskim sektorze finansowym (2026) opisuje DDoS jako narzędzie zakłócania dostępności usług, wykorzystujące m.in. własne botnety, urządzenia IoT i przejęte zasoby chmurowe do wysycenia łącza lub przeciążenia aplikacji. Opis z pytania odpowiada więc dokładnie atakowi DDoS.",
+    "whyOthersWrong": {
+     "o1": "Ransomware to złośliwe oprogramowanie, które szyfruje lub wykrada dane ofiary, by wymusić okup. Jego celem jest wymuszenie, a nie zablokowanie usługi przez zalanie jej ruchem z wielu komputerów.",
+     "o2": "Malware to ogólna nazwa wszelkiego złośliwego oprogramowania (wirusy, trojany, programy wykradające dane itp.), a nie nazwa konkretnego ataku na dostępność usługi. Złośliwe oprogramowanie może posłużyć do zbudowania botnetu, ale sam atak przeciążeniowy nazywa się DDoS.",
+     "o3": "Socjotechnika to manipulowanie ludźmi (np. phishing, podszywanie się pod zaufaną osobę), aby skłonić ich do ujawnienia danych lub wykonania określonej czynności. Nie polega na technicznym przeciążaniu zasobów systemu."
+    },
+    "sources": [
+     {
+      "act": "CSIRT KNF, Krajobraz cyberzagrożeń w polskim sektorze finansowym – 2026",
+      "slug": null,
+      "provision": "rozdz. 6.1.2 „DDoS jako narzędzie zakłócania dostępności usług” (s. 41); rozdz. 5 (ransomware) i rozdz. 2 (socjotechnika)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Krajobraz_cyberzagrozen_CSIRT_KNF_2026_99054.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia (pl), hasło „DDoS”",
+      "slug": null,
+      "provision": "definicja w akapicie wstępnym",
+      "url": "https://pl.wikipedia.org/wiki/DDoS",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Brak przepisu prawa. Treść pytania jest niemal dosłownie zgodna z definicją z polskiej Wikipedii; raport CSIRT KNF potwierdza charakter ataku (dostępność usług, botnety), ale nie zawiera formalnej definicji. Oficjalnych słowników (CERT Polska, NIST) nie udało się pobrać."
+  },
+  {
+   "id": "q_000326",
+   "answerOptionId": "o2",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W standardowej polisie CAR (wzór monachijski) szkody spowodowane błędami projektowymi są wyłączone z ochrony szkód materialnych, a zakres można rozszerzyć klauzulą nr 115 (ryzyko projektanta).",
+    "whyCorrect": "We wzorcowych warunkach CAR opartych na standardzie monachijskim wśród wyłączeń szczególnych sekcji 1 (szkody materialne) wymieniono szkody spowodowane wadliwym projektem (loss or damage due to faulty design). Klauzula Munich Re nr 115 „Cover for Designer's Risk” (ryzyko projektanta) za dodatkową składką skreśla to wyłączenie i nadaje nowe brzmienie wyłączeniu dotyczącemu wadliwych materiałów i wykonania, rozciągając je także na wadliwy projekt. W efekcie ubezpieczyciel pokrywa szkody w prawidłowo wykonanych elementach robót, które powstały wskutek błędu projektowego, ale nadal nie płaci za wymianę lub naprawę samego wadliwie zaprojektowanego elementu. W materiałach Swiss Re klauzula MR115 jest zestawiona z ograniczonym zakresem typu LEG 2/DE3 (wadliwa część wyłączona, szkody następcze objęte).",
+    "whyOthersWrong": {
+     "o1": "Szkody z błędów projektowych nie są standardowym elementem ochrony CAR – przeciwnie, standardowe warunki sekcji 1 wprost je wyłączają. Ochrona wymaga dokupienia rozszerzenia.",
+     "o3": "W standardzie monachijskim rozszerzenie CAR o błędy projektowe ma numer 115 (Cover for Designer's Risk); klauzula o numerze 100 nie jest klauzulą ryzyka projektanta.",
+     "o4": "Sekcja II polisy CAR to odpowiedzialność cywilna wobec osób trzecich, a nie szkody w przedmiocie robót. Jej warunki wyłączają koszty naprawy lub wymiany czegokolwiek, co jest lub może być objęte sekcją I, więc szkód w samych robotach sekcja II nie pokryje."
+    },
+    "sources": [
+     {
+      "act": "Progressive Insurance Bhd – Contractors' All Risks Policy (wzorcowe warunki CAR w standardzie monachijskim), kod pib/hr/CAR/01/01/26/df",
+      "slug": null,
+      "provision": "Section 1 – Special Exclusions lit. c i d; Section 2 – Special Exclusions pkt 2",
+      "url": "https://www.progressiveinsurance.com.my/wp-content/uploads/Contractor-All-Risks-Policy.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Swiss Re, Maintenance Covers – prezentacja seminarium Techsem Poland (16–19.05.1999), tekst klauzuli MR115 „Cover for Designer's Risk”",
+      "slug": null,
+      "provision": "slajdy „Faulty Design Cover in CAR/EAR” i „MR115”",
+      "url": "https://groups.google.com/group/insurance_surveyors/attach/3d03e5c34a5e3f96/1999%20Maintenance%20Covers-eng.pdf?part=0.1",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Brak przepisu prawa – praktyka ubezpieczeniowa. Tekst klauzuli MR115 pochodzi z prezentacji Swiss Re zamieszczonej w serwisie zewnętrznym (Google Groups); oficjalnego dokumentu Munich Re nie udało się pobrać. Treści klauzuli nr 100 nie weryfikowano – wyjaśnienie stwierdza tylko, że nie jest to klauzula ryzyka projektanta. Klauzula 115 nie pokrywa kosztu samego wadliwie zaprojektowanego elementu."
+  },
+  {
+   "id": "q_000327",
+   "answerOptionId": "o2",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Mienie osób trzecich znajdujące się w firmie (np. maszyny w leasingu czy rzeczy przyjęte do naprawy) jest objęte ubezpieczeniem mienia przedsiębiorstwa tylko wtedy, gdy wyraźnie włączono je do umowy jako odrębną kategorię mienia.",
+    "whyCorrect": "W ubezpieczeniach mienia przedmiotem ubezpieczenia jest mienie „określone w umowie ubezpieczenia” – tak stanowi np. § 3 ust. 1 OWU mienia od wszystkich ryzyk PZU, który osobno wymienia m.in. budynki, maszyny, środki obrotowe i mienie osób trzecich. Te same OWU osobno definiują „mienie osób trzecich” (rzeczy przyjęte w celu naprawy, obróbki, przechowania, sprzedaży itp. – § 2 pkt 29) i „mienie najmowane” (używane na podstawie najmu, dzierżawy, leasingu lub użyczenia – § 2 pkt 27). Sumę ubezpieczenia ustala się odrębnie dla poszczególnych kategorii mienia (§ 7 ust. 2), więc chronione jest tylko to, co wskazano w umowie, a cudze mienie trzeba do niej świadomie włączyć – jako mienie osób trzecich albo jako mienie użytkowane (najmowane, leasingowane) w ramach wskazanej kategorii, np. maszyn. Prawo pozwala na takie ubezpieczenie: przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy dający się ocenić w pieniądzu (art. 821 k.c.), a umowę można zawrzeć także na cudzy rachunek (art. 808 § 1 k.c.).",
+    "whyOthersWrong": {
+     "o1": "Nie ma ogólnej zasady, że mienie osób trzecich jest chronione automatycznie do 10% sumy ubezpieczenia. W OWU mienie osób trzecich jest odrębną kategorią, którą trzeba wskazać w umowie i dla której ustala się własną sumę ubezpieczenia; ewentualny „automatyczny” limit mógłby wynikać tylko z konkretnej klauzuli w danej umowie.",
+     "o3": "Brak własności nie wyklucza ubezpieczenia – przedmiotem ubezpieczenia może być każdy interes majątkowy, a OWU wprost przewidują ubezpieczenie mienia osób trzecich i mienia leasingowanego. Takie mienie nie jest więc „w każdym przypadku” wyłączone; trzeba je tylko włączyć do umowy.",
+     "o4": "Właściciel może ubezpieczyć swoją rzecz, ale to nie znaczy, że polisa przedsiębiorstwa nigdy jej nie obejmie. Przedsiębiorca może ubezpieczyć cudze mienie także na rachunek właściciela (art. 808 k.c.), a OWU przewidują taką kategorię mienia."
+    },
+    "sources": [
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023; dla ofert od 18.11.2023)",
+      "slug": null,
+      "provision": "§ 2 pkt 27 i 29; § 3 ust. 1; § 7 ust. 2 i 5",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 821",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Zasadę oparto na OWU jednego ubezpieczyciela (PZU – wersja wskazana na stronie produktu jako aktualna, dla ofert od 18.11.2023); OWU innych zakładów mogą zawierać klauzule automatycznie obejmujące część mienia osób trzecich z limitem, stąd confidence średnia. Kodeks cywilny potwierdza jedynie dopuszczalność ubezpieczenia cudzego mienia, a nie zasadę „braku automatyzmu”. Niuans: w OWU PZU mienie leasingowane/najmowane (§ 3 ust. 1 pkt 1 – mienie w posiadaniu na podstawie innego tytułu prawnego) może wejść do kategorii np. maszyn, jeśli ta kategoria jest w umowie, a przy braku zestawienia mienia obejmuje się całe mienie danej kategorii (§ 7 ust. 5) – nadal jednak decyduje treść umowy, a nie automatyczne włączenie."
+  },
+  {
+   "id": "q_000329",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Gdy ubezpieczony rolnik wyrządzi szkodę po użyciu środków odurzających, odszkodowanie z OC rolników wypłaca zakład ubezpieczeń, który może potem żądać od sprawcy zwrotu wypłaconej kwoty (regres).",
+    "whyCorrect": "Z obowiązkowego ubezpieczenia OC rolników przysługuje odszkodowanie, gdy rolnik, domownik lub osoba pracująca w gospodarstwie odpowiada za szkodę wyrządzoną w związku z posiadaniem gospodarstwa rolnego (art. 50 ust. 1 ustawy o ubezpieczeniach obowiązkowych). Ustawa nie zwalnia zakładu ubezpieczeń z wypłaty, gdy sprawca był pod wpływem środków odurzających – poszkodowany otrzymuje odszkodowanie od ubezpieczyciela. Zgodnie z art. 58 tej ustawy zakładowi ubezpieczeń przysługuje jednak prawo dochodzenia od sprawcy zwrotu wypłaconego odszkodowania, jeżeli wyrządził on szkodę umyślnie, w stanie po użyciu alkoholu lub w stanie nietrzeźwości albo po użyciu środków odurzających, substancji psychotropowych lub środków zastępczych. Takie prawo do zwrotu nazywa się regresem.",
+    "whyOthersWrong": {
+     "o2": "Zakład ubezpieczeń rzeczywiście płaci poszkodowanemu, ale nie traci prawa do zwrotu: art. 58 ustawy o ubezpieczeniach obowiązkowych wprost przyznaje mu regres wobec sprawcy działającego po użyciu środków odurzających.",
+     "o3": "Ubezpieczeniowy Fundusz Gwarancyjny wypłaca odszkodowanie z OC rolników, gdy rolnik nie był objęty obowiązkowym ubezpieczeniem (art. 98 ust. 1 pkt 3 lit. c ustawy) albo w razie upadłości lub likwidacji zakładu ubezpieczeń (art. 98 ust. 2). Tu rolnik był ubezpieczony, więc płaci zakład ubezpieczeń, a nie UFG.",
+     "o4": "UFG nie jest tu właściwy, bo rolnik miał ważne ubezpieczenie OC. Ponadto nawet gdy UFG wypłaca odszkodowanie w przypadkach z art. 98, art. 58 przyznaje również Funduszowi prawo dochodzenia zwrotu od sprawcy będącego po użyciu środków odurzających."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 58",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 50 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 1 pkt 3 lit. c",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Późniejsza zmiana ustawy (Dz.U. 2025 poz. 1843, w życiu od 24.06.2026) dotyczy pojazdów zautomatyzowanych i nie zmienia art. 50, 58 ani 98."
+  },
+  {
+   "id": "q_000334",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Klauzula 004 (Extended Maintenance) daje szerszą ochronę niż klauzula 003, bo oprócz szkód spowodowanych pracami konserwacyjnymi wykonawcy obejmuje też szkody w okresie konserwacji, których przyczyna powstała na placu budowy w okresie budowy.",
+    "whyCorrect": "Klauzula 003 (Maintenance Visits Cover, w pytaniu nazwana „Limited Maintenance”) przedłuża ochronę na okres konserwacji wyłącznie w odniesieniu do szkód w robotach spowodowanych przez wykonawcę w trakcie prac wykonywanych w ramach jego obowiązków konserwacyjnych z kontraktu. Klauzula 004 (Extended Maintenance Cover) obejmuje te same szkody, a ponadto szkody powstałe w okresie konserwacji, jeżeli ich przyczyna zaistniała na placu budowy w okresie budowy, przed wydaniem świadectwa odbioru danej części. Zakres klauzuli 004 jest więc szerszy właśnie o szkody, których źródło tkwi w okresie budowy, a które dają o sobie znać po odbiorze. Obie klauzule działają w tym samym okresie konserwacji wskazanym w polisie.",
+    "whyOthersWrong": {
+     "o1": "Zakresy nie są takie same: klauzula 003 obejmuje tylko szkody spowodowane przez wykonawcę podczas prac konserwacyjnych, a klauzula 004 dodaje szkody wynikające z przyczyn powstałych w okresie budowy.",
+     "o3": "Jest odwrotnie – to klauzula 003 nie obejmuje szkód z przyczyn powstałych w okresie budowy, a klauzula 004 właśnie je dodaje, więc jej zakres jest szerszy, a nie węższy.",
+     "o4": "Obie klauzule przedłużają ochronę na okres konserwacji wskazany w polisie; klauzula 004 nie skraca tego okresu, tylko poszerza zakres szkód objętych ochroną."
+    },
+    "sources": [
+     {
+      "act": "Progressive Insurance Bhd – Contractors' All Risks Policy (wzorcowe warunki CAR w standardzie monachijskim), kod pib/hr/CAR/01/01/26/df",
+      "slug": null,
+      "provision": "Endorsement 003 – Maintenance Visits Cover; Endorsement 004 – Extended Maintenance Cover (s. 5–6)",
+      "url": "https://www.progressiveinsurance.com.my/wp-content/uploads/Contractor-All-Risks-Policy.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Swiss Re, Maintenance Covers – prezentacja seminarium Techsem Poland (16–19.05.1999), teksty klauzul MR003 i MR004",
+      "slug": null,
+      "provision": "slajdy MR003 Visits Maintenance Cover, MR004 Extended Maintenance Cover",
+      "url": "https://groups.google.com/group/insurance_surveyors/attach/3d03e5c34a5e3f96/1999%20Maintenance%20Covers-eng.pdf?part=0.1",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Brak przepisu prawa – praktyka ubezpieczeniowa. Opcja mówi o szkodach „powstałych w trakcie budowy, ale ujawnionych po odbiorze”; dokładne brzmienie klauzuli 004 mówi o szkodach powstałych w okresie konserwacji, których przyczyna zaistniała na placu budowy w okresie budowy – opcja parafrazuje to luźno, ale sens jest zgodny. W źródłach klauzula 003 nosi nazwę „Maintenance Visits Cover”, a nie „Limited Maintenance”. W pytaniu literówka „klazuli” – zapis dosłowny."
+  },
+  {
+   "id": "q_000335",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Okres ubezpieczenia CAR ustala się od rozpoczęcia robót (przekazania placu budowy lub rozładunku mienia na budowie) do odbioru robót, a okres konserwacji (gwarancyjny) dodaje się osobno klauzulami konserwacyjnymi.",
+    "whyCorrect": "Według wzorcowych warunków CAR w standardzie monachijskim odpowiedzialność ubezpieczyciela zaczyna się z chwilą rozpoczęcia prac lub po rozładowaniu na placu budowy mienia wymienionego w polisie, niezależnie od wcześniejszej daty wpisanej w polisę. Wygasa ona dla części robót przejętych lub oddanych do użytkowania, a najpóźniej w dniu wskazanym w polisie; przedłużenie okresu wymaga zgody ubezpieczyciela. Okres konserwacji (odpowiadający okresowi gwarancyjnemu z kontraktu, w którym wykonawca usuwa usterki) nie jest objęty automatycznie – dodaje się go klauzulą 003 (wizyty konserwacyjne) lub 004 (rozszerzona konserwacja) na okres wpisany w polisie. Broker powinien więc ustalić okres ochrony od przekazania placu budowy lub rozpoczęcia robót do odbioru końcowego i w razie potrzeby rozszerzyć go o okres konserwacji.",
+    "whyOthersWrong": {
+     "o1": "Polisa CAR nie obejmuje fazy projektowej ani pełnego okresu gwarancji: ochrona zaczyna się z rozpoczęciem robót lub rozładunkiem mienia na budowie, a okres gwarancyjny można objąć tylko w ograniczonym zakresie klauzulami konserwacyjnymi, a nie pełną ochroną z okresu budowy.",
+     "o2": "Taki okres jest zbyt wąski: ochrona powinna trwać przez cały czas od rozpoczęcia prac lub rozładunku mienia na budowie do odbioru. Z góry pominięty okres po odbiorze pozbawia wykonawcę możliwej ochrony w okresie konserwacji, którą da się dodać klauzulą.",
+     "o4": "Daty decyzji administracyjnych (pozwolenia na budowę i na użytkowanie) nie wyznaczają okresu ochrony CAR. Ochrona zaczyna się z faktycznym rozpoczęciem robót lub rozładunkiem mienia na budowie i kończy z przejęciem robót lub oddaniem ich do użytkowania, najpóźniej w dniu wskazanym w polisie."
+    },
+    "sources": [
+     {
+      "act": "Progressive Insurance Bhd – Contractors' All Risks Policy (wzorcowe warunki CAR w standardzie monachijskim), kod pib/hr/CAR/01/01/26/df",
+      "slug": null,
+      "provision": "Period of Cover (s. 1); Endorsement 003 i Endorsement 004 (s. 5–6)",
+      "url": "https://www.progressiveinsurance.com.my/wp-content/uploads/Contractor-All-Risks-Policy.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA Working Group Paper 115 (19) – Construction to Operational Insurance",
+      "slug": null,
+      "provision": "rozdz. Risk Assessment & Technical Aspects – Practical completion (Provisional acceptance), maintenance coverage (s. 18)",
+      "url": "https://www.imia.com/wp-content/uploads/2023/09/IMIA-WGP-115-19-Construction-to-Operational-Insurance.c.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Brak przepisu prawa – praktyka ubezpieczeniowa. Odpowiedź zgodna z klauzulą okresu ochrony wzoru monachijskiego (sprawdzonego na warunkach Progressive Insurance 2026)."
+  },
+  {
+   "id": "q_000336",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W polisie budowlanej typu CAR z trzema sekcjami sekcja III obejmuje utratę spodziewanego zysku inwestora i zwiększone koszty wskutek opóźnienia oddania inwestycji spowodowanego szkodą materialną (ALOP/DSU).",
+    "whyCorrect": "Polisa dla inwestycji budowlanej składa się zwykle z kilku sekcji. Według dokumentu roboczego IMIA (Międzynarodowego Stowarzyszenia Ubezpieczycieli Technicznych) z 2026 r. sekcja 1 daje ochronę CAR (szkody materialne w robotach), sekcja 2 – OC wobec osób trzecich, a sekcja 3 – ubezpieczenie utraty spodziewanego zysku i opóźnienia w rozpoczęciu działalności (ALOP – Advance Loss of Profits, DSU – Delay in Start-Up). Sekcja ta chroni inwestora przed finansowymi skutkami opóźnionego oddania obiektu, ale tylko wtedy, gdy opóźnienie wynika ze szkody materialnej objętej sekcją 1. Munich Re również wymienia ALoP/DSU jako ochronę utraty zysku przy projektach budowlanych.",
+    "whyOthersWrong": {
+     "o1": "Szkody materialne w robotach kontraktowych, maszynach i materiałach na placu budowy to zakres sekcji I polisy CAR, a nie sekcji III.",
+     "o2": "Odpowiedzialność cywilna uczestników inwestycji wobec osób trzecich to zakres sekcji II polisy CAR, a nie sekcji III.",
+     "o4": "Koszty usunięcia wad projektowych i materiałowych są w CAR wyłączone (standardowe wyłączenia sekcji I obejmują wadliwy projekt i koszt naprawy wadliwych materiałów lub wykonania), a okres po odbiorze można objąć tylko w ograniczonym zakresie klauzulami konserwacyjnymi. Nie jest to treść sekcji III."
+    },
+    "sources": [
+     {
+      "act": "IMIA Working Group Paper 140 (26) – Boundaries Between CAR and PI Insurance (07.09.2026)",
+      "slug": null,
+      "provision": "rozdz. 2.4.1 Separate Concepts (s. 20–21)",
+      "url": "https://www.imia.com/wp-content/uploads/2026/10/IMIA-WGP-140-26-Boundaries-Between-CAR-and-PI-Insurance.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Munich Re Facultative & Corporate – Covers and services for construction projects",
+      "slug": null,
+      "provision": "Time element cover / Business interruption – ALoP/DSU",
+      "url": "https://www.munichre.com/en/solutions/for-industry-clients/covers-and-services-for-construction-projects.item-b0c1d605d391668847f6c5de6853b1ff.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Progressive Insurance Bhd – Contractors' All Risks Policy (wzorcowe warunki CAR w standardzie monachijskim), kod pib/hr/CAR/01/01/26/df",
+      "slug": null,
+      "provision": "Section 1 – Special Exclusions lit. c i d",
+      "url": "https://www.progressiveinsurance.com.my/wp-content/uploads/Contractor-All-Risks-Policy.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Brak przepisu prawa – praktyka ubezpieczeniowa. Wzorcowa polisa CAR w standardzie monachijskim (sprawdzona w wersji Progressive) ma tylko sekcje 1 i 2; sekcja III (ALOP/DSU) występuje w rozszerzonych polisach projektowych (OCIP), co IMIA opisuje jako typowy układ („typically”)."
+  }
+ ]
+}

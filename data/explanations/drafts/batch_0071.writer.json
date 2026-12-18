@@ -1,0 +1,366 @@
+{
+ "batch": 71,
+ "questions": [
+  {
+   "id": "q_000592",
+   "answerOptionId": "o4",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn od awarii sumę ubezpieczenia ustala się co do zasady według wartości odtworzeniowej (nowej), czyli kosztu kupna nowej maszyny tego samego rodzaju i o zbliżonych parametrach.",
+    "whyCorrect": "Ubezpieczenie maszyn od awarii (machinery breakdown) pokrywa koszty naprawy albo odtworzenia maszyny, a suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego), więc powinna wystarczyć na kupno nowej maszyny. OWU Chubb (I/2026) w § 8 ust. 2 stanowią wprost, że suma ubezpieczenia „jest określona wg wartości odtworzeniowej (nowej)”, a § 2 pkt 7 ppkt 1 definiuje tę wartość jako koszt zakupu lub wytworzenia nowego przedmiotu tego samego rodzaju, typu i o tych samych lub najbardziej zbliżonych parametrach, powiększony o koszty transportu i montażu. Gdy suma jest niższa od tej wartości (niedoubezpieczenie), odszkodowanie zmniejsza się proporcjonalnie (§ 16 ust. 2 tych OWU). Podobnie OWU Warty C8042 definiują wartość odtworzeniową jako cenę fabrycznie nowej maszyny tego samego rodzaju i wydajności (§ 2 ust. 2 pkt 33) i wskazują ją jako podstawę ustalania sumy ubezpieczenia (§ 7 ust. 3 pkt 1).",
+    "whyOthersWrong": {
+     "o1": "Wartość księgowa brutto to początkowa wartość maszyny w księgach (ewentualnie po przeszacowaniu), czyli z definicji bez potrącania amortyzacji; wartość pomniejszona o amortyzację to wartość netto. Taka zaniżona kwota nie wystarczyłaby na nową maszynę i prowadziłaby do niedoubezpieczenia.",
+     "o2": "Wartość rynkowa pomniejszona o zużycie odpowiada w praktyce wartości rzeczywistej (wartość nowa minus stopień zużycia technicznego), którą OWU stosują najwyżej przy wyliczaniu odszkodowania za szkodę całkowitą starszej maszyny, a nie jako podstawę sumy ubezpieczenia. Suma ustalona w ten sposób byłaby zbyt niska wobec kosztów naprawy, a ubezpieczyciel mógłby zastosować zasadę proporcji.",
+     "o3": "Niektóre OWU (np. Warta C8042, § 7 ust. 3 pkt 2) dopuszczają sumę według wartości księgowej brutto, ale jest to rozwiązanie alternatywne, a nie zwyczajowa reguła. Wartość księgowa to historyczny koszt nabycia, który przez inflację i zmiany cen często nie wystarcza na kupno nowej maszyny o podobnych parametrach."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 pkt 7 ppkt 1, § 8 ust. 2, § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR „WARTA” S.A., symbol C8042 (dla umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 32–34, § 7 ust. 3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie z praktyki ubezpieczeniowej, nie z przepisu prawa. OWU Chubb (I/2026) przewidują wyłącznie wartość odtworzeniową (nową), ale OWU Warty C8042 dopuszczają alternatywnie wartość księgową brutto (bez amortyzacji) – dlatego confidence medium. Słowo „zwyczajowo” w pytaniu i uzasadnienie w treści odpowiedzi (zakup nowej maszyny o podobnych parametrach) wskazują na wartość odtworzeniową. Wariant „księgowa brutto z uwzględnieniem amortyzacji” jest wewnętrznie sprzeczny."
+  },
+  {
+   "id": "q_000597",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Spośród wymienionych aktów tylko rozporządzenie w sprawie obowiązkowego OC brokerów określa minimalną sumę gwarancyjną w euro (1 564 610 euro na jedno zdarzenie i 2 315 610 euro na wszystkie zdarzenia).",
+    "whyCorrect": "Zgodnie z § 4 ust. 1 rozporządzenia Ministra Finansów z 18 maja 2018 r. w sprawie obowiązkowego ubezpieczenia OC z tytułu wykonywania działalności brokerskiej minimalna suma gwarancyjna (najwyższa kwota, do której ubezpieczyciel odpowiada) wynosi, w okresie nie dłuższym niż 12 miesięcy, równowartość w złotych 1 564 610 euro na jedno zdarzenie i 2 315 610 euro na wszystkie zdarzenia. Według § 4 ust. 2 kwoty te przelicza się po średnim kursie euro ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy. Kwoty w euro wynikają z dyrektywy IDD, którą rozporządzenie wdraża; obecne wysokości obowiązują od 9 października 2024 r. po waloryzacji kwot bazowych rozporządzeniem delegowanym Komisji (UE) 2024/896, ale walutą była i jest euro.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie z 14 września 2011 r. dotyczące OC osoby eksploatującej urządzenie jądrowe określa minimalną sumę gwarancyjną w SDR (specjalnych prawach ciągnienia – jednostce rozrachunkowej MFW): 400 000 SDR na jedno zdarzenie (§ 2), a nie w euro.",
+     "o2": "Takie rozporządzenie nie istnieje: nie ma obowiązkowego ubezpieczenia OC podmiotów eksploatujących stacje transformatorowe, a data „31 czerwca” jest niemożliwa, bo czerwiec ma 30 dni.",
+     "o3": "Rozporządzenie z 27 grudnia 2012 r. dotyczące OC przewoźników lotniczych, obsługi naziemnej i instytucji zapewniających służby żeglugi powietrznej wyraża wszystkie minimalne sumy gwarancyjne w SDR (§ 4–7), przeliczane według kursu SDR ogłaszanego przez NBP (§ 8)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 18 maja 2018 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej z tytułu wykonywania działalności brokerskiej (t.j. Dz.U. 2025 poz. 1466)",
+      "slug": "rozp_2018_1085",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2018/1085",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 14 września 2011 r. w sprawie minimalnej sumy gwarancyjnej obowiązkowego ubezpieczenia odpowiedzialności cywilnej osoby eksploatującej urządzenie jądrowe (Dz.U. 2011 nr 206 poz. 1217)",
+      "slug": "rozp_2011_1217",
+      "provision": "§ 2",
+      "url": "https://eli.gov.pl/eli/DU/2011/1217",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej (Dz.U. 2013 poz. 67)",
+      "slug": "rozp_2013_67",
+      "provision": "§ 4–8",
+      "url": "https://eli.gov.pl/eli/DU/2013/67",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Opcja o stacjach transformatorowych jest fikcyjna (nieistniejąca data 31 czerwca)."
+  },
+  {
+   "id": "q_000600",
+   "answerOptionId": "o2",
+   "confidence": "medium",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Gwarancja ubezpieczeniowa nie ma w polskim prawie ustawowej regulacji ani definicji, dlatego jest umową nienazwaną, zawieraną na podstawie zasady swobody umów.",
+    "whyCorrect": "Umowa nazwana to taka, której nazwę i podstawowe obowiązki stron określa ustawa – tak jak umowę ubezpieczenia w art. 805 § 1 Kodeksu cywilnego. Dla gwarancji ubezpieczeniowej takiej regulacji nie ma: ustawa o działalności ubezpieczeniowej i reasekuracyjnej jedynie wymienia zawieranie i wykonywanie „umów gwarancji ubezpieczeniowych” wśród czynności ubezpieczeniowych (art. 4 ust. 7 pkt 1) oraz jako grupę 15 działu II w załączniku do ustawy, ale nie określa ich treści. Strony kształtują więc tę umowę same, na podstawie zasady swobody umów z art. 353¹ Kodeksu cywilnego, zwykle według ogólnych warunków gwarancji danego zakładu ubezpieczeń. Dlatego gwarancję ubezpieczeniową uznaje się za umowę nienazwaną.",
+    "whyOthersWrong": {
+     "o1": "W polskim prawie nie ma „kodeksu administracyjnego”. Istnieje Kodeks postępowania administracyjnego, który reguluje postępowanie przed organami administracji, a nie umowy cywilnoprawne, takie jak gwarancja ubezpieczeniowa.",
+     "o3": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej tylko wspomina o umowach gwarancji ubezpieczeniowych (jako czynności ubezpieczeniowej i grupie 15 działu II załącznika), ale nie określa ich treści ani praw i obowiązków stron. Samo użycie nazwy w ustawie nie czyni umowy nazwaną.",
+     "o4": "Żaden akt prawny nie zawiera definicji gwarancji ubezpieczeniowej; jej treść wynika z porozumienia stron i ogólnych warunków zakładów ubezpieczeń. Poza tym „umowa zdefiniowana” nie jest kategorią prawa cywilnego – rozróżnia się umowy nazwane i nienazwane."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 353¹",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 7 pkt 1; załącznik, dział II grupa 15",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Wniosek o nienazwanym charakterze umowy wynika z braku ustawowej regulacji jej treści (przepisy przejrzane w bibliotece: k.c., ustawa o działalności ubezpieczeniowej i reasekuracyjnej) oraz z utrwalonego poglądu doktryny; nie znalazłem przepisu, który mówi to wprost, i nie mogłem sprawdzić orzecznictwa SN (limit wyszukiwań), stąd confidence medium."
+  },
+  {
+   "id": "q_000602",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Katalog szkód wyłączonych z obowiązkowego ubezpieczenia OC firmy audytorskiej zawiera § 2 ust. 2 rozporządzenia Ministra Rozwoju i Finansów z 7 listopada 2017 r.",
+    "whyCorrect": "Art. 53 ust. 6 ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym upoważnia ministra właściwego do spraw instytucji finansowych do określenia w rozporządzeniu szczegółowego zakresu tego ubezpieczenia oraz minimalnej sumy gwarancyjnej. Na tej podstawie wydano rozporządzenie Ministra Rozwoju i Finansów z 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia OC firmy audytorskiej. Jego § 2 ust. 2 wymienia szkody nieobjęte ubezpieczeniem: szkody rzeczowe wyrządzone osobom bliskim, szkody wyrządzone po skreśleniu z listy firm audytorskich, kary umowne oraz szkody wynikłe z działań wojennych, rozruchów, zamieszek i aktów terroru. Zgodnie z § 2 ust. 3 poza tymi wyłączeniami zakład ubezpieczeń nie może umownie ograniczyć swojej odpowiedzialności.",
+    "whyOthersWrong": {
+     "o1": "Nie ma ustawy „o sprawozdaniach finansowych firm audytorskich”. Obowiązek ubezpieczenia OC firmy audytorskiej wynika z ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (art. 53), a wyłączenia określa wydane na jej podstawie rozporządzenie.",
+     "o2": "Kodeks postępowania cywilnego reguluje postępowanie przed sądami w sprawach cywilnych; nie określa zakresu ani wyłączeń żadnego obowiązkowego ubezpieczenia OC.",
+     "o3": "Ustawa o dystrybucji ubezpieczeń reguluje działalność dystrybutorów ubezpieczeń (np. agentów i brokerów), a nie ubezpieczenie OC firm audytorskich."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej (Dz.U. 2017 poz. 2074)",
+      "slug": "rozp_2017_2074",
+      "provision": "§ 2 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2074",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym",
+      "slug": "ustawa_biegli_rewidenci",
+      "provision": "art. 53 ust. 6",
+      "url": "https://eli.gov.pl/eli/DU/2017/1089",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000603",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Gdy z tym samym zakładem ubezpieczeń zawarto kilka umów OC rolników dla tego samego gospodarstwa i na ten sam okres, zakładowi należy się składka tylko z jednej umowy.",
+    "whyCorrect": "Tak stanowi art. 46a ust. 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK: jeśli doszło do zawarcia kilku umów ubezpieczenia OC rolników w odniesieniu do tego samego gospodarstwa rolnego, z tym samym okresem ubezpieczenia, z jednym zakładem ubezpieczeń, zakładowi należy się składka z tytułu jednej umowy. Przepis chroni rolnika przed płaceniem kilka razy za tę samą ochronę u tego samego ubezpieczyciela, a jednocześnie ubezpieczyciel, który przez ten czas udziela ochrony, zachowuje prawo do składki z jednej umowy. Inną sytuację – podwójne ubezpieczenie w dwóch lub więcej różnych zakładach – reguluje art. 46a ust. 1: rolnik może wtedy na piśmie wypowiedzieć umowę zawartą w trybie automatycznego przedłużenia (art. 46 ust. 1). Takie same zasady ustawa przewiduje dla OC posiadaczy pojazdów (art. 28a ust. 3) i ubezpieczenia budynków rolniczych (art. 62a ust. 3).",
+    "whyOthersWrong": {
+     "o2": "Ustawa nie pozbawia zakładu ubezpieczeń całej składki – udziela on ochrony w tym okresie, więc należy mu się składka z tytułu jednej umowy (art. 46a ust. 3).",
+     "o3": "Pobieranie składki ze wszystkich umów oznaczałoby, że rolnik płaci kilka razy za tę samą ochronę u tego samego ubezpieczyciela; art. 46a ust. 3 wprost ogranicza należną składkę do jednej umowy.",
+     "o4": "Ustawa nie przewiduje nieważności takich umów – rozstrzyga jedynie, że zakładowi należy się składka z jednej z nich. Gospodarstwo pozostaje więc ubezpieczone."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 46a ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 46a ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000605",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Okres odszkodowawczy w ubezpieczeniu utraty zysku to liczony od dnia szkody w mieniu czas, za który ubezpieczyciel pokrywa skutki przerwy lub zakłóceń w działalności, ograniczony maksymalnym okresem wskazanym w umowie.",
+    "whyCorrect": "W ubezpieczeniu utraty zysku (business interruption, BI) ubezpieczyciel pokrywa utracony zysk brutto i stałe koszty działalności, gdy szkoda w mieniu spowoduje przerwę lub zakłócenia działalności. OWU określają, za jaki najdłuższy czas wypłaca się takie odszkodowanie. Przykładowo OWU Warty C8042 (§ 9 ust. 2 pkt 5) definiują maksymalny okres odszkodowawczy jako okres rozpoczynający się w dniu powstania szkody w mieniu, w którym Warta odpowiada za utratę zysku brutto; powinien on obejmować czas potrzebny na odtworzenie mienia i powrót do dawnego poziomu obrotu. Sam okres odszkodowawczy to rzeczywisty czas przerwy, który zaczyna się w dniu powstania szkody i trwa, dopóki szkoda obniża obrót, nie dłużej jednak niż maksymalny okres odszkodowawczy (§ 9 ust. 2 pkt 9).",
+    "whyOthersWrong": {
+     "o1": "Okres prób i testów w ubezpieczeniu EAR (ubezpieczeniu ryzyk montażowych) to końcowa faza montażu, w której uruchamia się i sprawdza maszyny lub instalacje; dotyczy ochrony montowanego mienia, a nie czasu wypłaty odszkodowania za przerwę w działalności.",
+     "o3": "Okres ubezpieczenia to czas, w którym musi zajść zdarzenie, aby ubezpieczyciel odpowiadał (np. rok trwania polisy); nie liczy się go od dnia szkody i nie wyznacza on, jak długo pokrywa się skutki przerwy w działalności.",
+     "o4": "Przedawnienie to termin na dochodzenie roszczeń – roszczenia z umowy ubezpieczenia przedawniają się co do zasady z upływem trzech lat (art. 819 § 1 Kodeksu cywilnego). Nie jest to okres, za który wypłaca się odszkodowanie."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR „WARTA” S.A., symbol C8042 (dla umów zawieranych od 17 maja 2026 r.), Sekcja II – Ubezpieczenie Utraty zysku brutto wskutek Szkody w Maszynach i Urządzeniach",
+      "slug": null,
+      "provision": "§ 9 ust. 2 pkt 5 i pkt 9",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pojęcie z praktyki (OWU), brak definicji ustawowej. Pytanie opisuje ściśle „maksymalny okres odszkodowawczy”; odpowiedź używa nazwy ogólnej „okres odszkodowawczy”, co jest zgodne z praktyką rynkową. Opis okresu prób i testów w EAR podano z wiedzy ogólnej, bez cytowanych OWU EAR."
+  },
+  {
+   "id": "q_000606",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna w obowiązkowym OC podmiotu przeprowadzającego przeglądy techniczne jachtów komercyjnych wynosi równowartość w złotych 250 000 euro.",
+    "whyCorrect": "Zgodnie z § 4 ust. 1 rozporządzenia Ministra Rozwoju i Finansów z 13 stycznia 2017 r. w sprawie obowiązkowego ubezpieczenia OC podmiotu upoważnionego do przeprowadzania przeglądów technicznych jachtów komercyjnych minimalna suma gwarancyjna na jedno zdarzenie i wszystkie zdarzenia objęte umową wynosi równowartość w złotych 250 000 euro. Według § 4 ust. 2 kwotę tę przelicza się po średnim kursie euro ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy. Rozporządzenie wydano na podstawie art. 26 ust. 2b ustawy o bezpieczeństwie morskim.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie posługuje się dolarem amerykańskim – § 4 ust. 1 wskazuje równowartość w złotych kwoty wyrażonej w euro.",
+     "o2": "SDR stosuje się np. w obowiązkowym OC przewoźników lotniczych czy osoby eksploatującej urządzenie jądrowe, ale nie w tym rozporządzeniu – tu suma gwarancyjna jest określona w euro.",
+     "o4": "Frank szwajcarski nie występuje w tym rozporządzeniu; suma gwarancyjna to równowartość w złotych 250 000 euro."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 13 stycznia 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu upoważnionego do przeprowadzania przeglądów technicznych jachtów komercyjnych (Dz.U. 2017 poz. 141)",
+      "slug": "rozp_2017_141",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/141",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000607",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Nabywca zarejestrowanego pojazdu, którego poprzedni posiadacz nie miał wymaganego OC, musi zawrzeć umowę OC w dniu nabycia pojazdu, a najpóźniej z chwilą wprowadzenia go do ruchu.",
+    "whyCorrect": "Art. 31 ust. 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że w razie przejścia lub przeniesienia własności zarejestrowanego pojazdu, którego posiadacz wbrew obowiązkowi nie zawarł umowy OC, nowy posiadacz jest obowiązany zawrzeć tę umowę w dniu przejścia lub przeniesienia prawa własności, ale nie później niż z chwilą wprowadzenia pojazdu do ruchu. Oznacza to, że jeśli nabywca chce tego samego dnia wyjechać pojazdem na drogę, musi mieć OC już przed wyjazdem. Inaczej jest, gdy sprzedawca miał ważne OC: wtedy umowa przechodzi na nabywcę (art. 31 ust. 1), który może ją wypowiedzieć. Ten sam przepis nakłada analogiczny obowiązek na osobę, która przejęła posiadanie pojazdu bez przejścia własności.",
+    "whyOthersWrong": {
+     "o2": "Ustawa nie daje nabywcy 7 dni na zawarcie umowy. Obowiązek powstaje w dniu nabycia (art. 31 ust. 3).",
+     "o3": "Termin 30 dni nie dotyczy nabywcy pojazdu bez OC. W ustawie 30 dni pojawia się w innym kontekście, np. jako termin, po którym strony mogą odstąpić od umowy OC zawartej przed rejestracją, jeśli pojazdu nie zarejestrowano (art. 29 ust. 3).",
+     "o4": "Po zbyciu pojazdu obowiązek ubezpieczenia ciąży na nowym posiadaczu – art. 31 ust. 3 nakłada go wprost na osobę, na którą przeszła własność. Zaniedbanie poprzedniego posiadacza nie zwalnia nabywcy z obowiązku."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 31 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 31 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 29 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Art. 31 ust. 1 zmieniono ustawą z 5 sierpnia 2025 r. (Dz.U. 2025 poz. 1175, w życiu od 10 września 2025 r.), ale ust. 3, na którym opiera się odpowiedź, nie ma odnośnika o zmianie; reguła „w dniu nabycia” obowiązywała także w dniu egzaminu."
+  },
+  {
+   "id": "q_000608",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Pojazd mechaniczny, który ma co najmniej 40 lat, jest pojazdem historycznym w rozumieniu ustawy o ubezpieczeniach obowiązkowych bez spełniania innych warunków.",
+    "whyCorrect": "Art. 2 ust. 1 pkt 11 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK definiuje pojazd historyczny jako pojazd mechaniczny, który jest pojazdem zabytkowym w rozumieniu Prawa o ruchu drogowym (lit. a tego przepisu), pojazdem mającym co najmniej 40 lat (lit. b tego przepisu) albo pojazdem mającym co najmniej 25 lat, uznanym przez rzeczoznawcę samochodowego za unikatowy lub szczególnie ważny dla historii motoryzacji (lit. c tego przepisu). Tylko przesłanka z lit. b opiera się wyłącznie na wieku pojazdu – 40 lat wystarczy bez żadnych dodatkowych warunków. Status pojazdu historycznego ma znaczenie m.in. dlatego, że dla takich pojazdów można zawrzeć krótkoterminowe OC na co najmniej 30 dni (art. 27 ust. 5).",
+    "whyOthersWrong": {
+     "o1": "Roczny pojazd nie spełnia przesłanki wieku z art. 2 ust. 1 pkt 11 – ustawa wymaga co najmniej 40 lat, a przy 25 latach dodatkowo uznania przez rzeczoznawcę.",
+     "o2": "Dziesięć lat to za mało – nawet niższy próg 25 lat z art. 2 ust. 1 pkt 11 lit. c wymaga uznania pojazdu przez rzeczoznawcę za unikatowy lub ważny dla historii motoryzacji.",
+     "o4": "Ustawa nie przewiduje progu 100 lat. Wystarczy 40 lat zgodnie z art. 2 ust. 1 pkt 11 lit. b, więc 100 lat nie jest minimalnym wiekiem z pytania."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 11",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000613",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Abandon to instytucja ubezpieczenia morskiego: ubezpieczający zrzeka się na rzecz ubezpieczyciela praw do statku (lub ładunku) i żąda zapłaty pełnej sumy ubezpieczenia.",
+    "whyCorrect": "Abandon reguluje Kodeks morski w rozdziale „Abandon przedmiotu ubezpieczenia” (art. 330–335). Zgodnie z art. 330 § 1 ubezpieczający może, zrzekając się praw do przedmiotu ubezpieczenia na rzecz ubezpieczyciela, żądać pełnej sumy ubezpieczenia, gdy całkowita strata jest nieunikniona albo zapobieżenie jej byłoby niewspółmiernie drogie. Art. 330 § 2 wymienia typowe przypadki dotyczące statku: zaginięcie bez wieści, zabranie jako łup lub przez piratów oraz uszkodzenie, po którym statek nie nadaje się do naprawy lub nie jest jej wart – to właśnie sytuacje z ubezpieczenia casco morskiego (ubezpieczenia samego statku). Abandon zgłasza się na piśmie w ciągu 6 miesięcy (art. 331), a prawa do przedmiotu przechodzą na ubezpieczyciela z chwilą przyjęcia abandonu (art. 334).",
+    "whyOthersWrong": {
+     "o2": "W ubezpieczeniu odpowiedzialności cywilnej ubezpieczyciel pokrywa szkody wyrządzone osobom trzecim; nie ma tam ubezpieczonej rzeczy, której prawa można by przenieść na ubezpieczyciela w zamian za pełną sumę ubezpieczenia.",
+     "o3": "Ubezpieczenia ryzyk politycznych nie są miejscem regulacji abandonu – instytucję tę przewiduje Kodeks morski w przepisach o ubezpieczeniu morskim (art. 330–335).",
+     "o4": "Ubezpieczenia budowlano-montażowe (CAR/EAR) chronią mienie na budowie lub w montażu; przepisy nie przewidują w nich abandonu, który jest instytucją ubezpieczenia morskiego z Kodeksu morskiego."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 330 § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 331 § 1 i 2, art. 334 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Abandon dotyczy też ładunku (art. 330 § 3 k.m.), ale spośród podanych opcji tylko casco morskie należy do ubezpieczeń morskich."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "batch": 3,
+ "results": [
+  {
+   "id": "q_000084",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Verified in research/law/ustawa_ubezpieczenia_obowiazkowe/text.txt: art. 140 ust. 1-3 (4 months / audit, 6 months / approval by Walne Zgromadzenie, report presented to the minister właściwy do spraw instytucji finansowych and organ nadzoru), art. 2 ust. 1 pkt 6 (organ nadzoru = KNF), art. 139 ust. 3 (minister approves the statute), art. 121 ust. 1 (members = insurers writing compulsory motor TPL). Later amendment DU/2025/1843 does not touch these provisions. No other option is supported by the act. Form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000089",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o4 holds: art. 11 ust. 1 ustawy o dystrybucji ubezpieczeń names zakład ubezpieczeń, broker ubezpieczeniowy and agent ubezpieczeniowy 'którzy tworzą produkt ubezpieczeniowy' (exact quote verified); art. 3 ust. 1 pkt 1 excludes credit institutions from 'agent oferujący ubezpieczenia uzupełniające', so a bank-agent is an 'agent ubezpieczeniowy' (pkt 2); art. 3 ust. 1 pkt 15 verified; POG 2017/2358 art. 2 (quote exact) and art. 3 ust. 1-2 verified. The three named options are nested (bank-agent is an agent, an agent is an intermediary), so none of them can be the entity that 'cannot'. Amendment DU/2026/644 enters into force only in 2030. Wording only: the phrase in quotation marks „banku będącym agentem ubezpieczeniowym” is not verbatim - art. 53 ust. 3 reads „banku będącego agentem ubezpieczeniowym” (case changed inside the quote).",
+   "suggestedFix": "Optional: make the quote verbatim, e.g. 'ustawa wprost wspomina o przymusowej restrukturyzacji „banku będącego agentem ubezpieczeniowym” (art. 53 ust. 3)', or drop the quotation marks."
+  },
+  {
+   "id": "q_000090",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 98b verified verbatim (health data, 'w zakresie niezbędnym do realizacji zadań, o których mowa w art. 98 ust. 1-2a i art. 102a'); art. 98 ust. 1-2a and art. 102a ust. 1 match the description; RODO art. 9 ust. 1 and ust. 2 lit. f, g verified in research/law/rodo/text.txt. No provision makes processing conditional on consent of the KNF chairman or Prezes UODO, and there is no statutory ban. Form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000091",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o1 is correct and matches the KNF key; art. 111 ust. 1-2, art. 98 ust. 2a, art. 34 ust. 1, art. 98 ust. 1 pkt 1-2 all verified and in force (current art. 98 ust. 2 pkt 1 covers only art. 4 pkt 2 i 3; motor TPL is in ust. 2a - confirmed, and the 2022 consolidated text Dz.U. 2022 poz. 2277 indeed had 'art. 4 pkt 1-3'). One legally imprecise parenthetical in whyCorrect: art. 98 ust. 2a is paraphrased as '(dla poszkodowanych mieszkających w Polsce, za zdarzenia w Polsce)', while the provision covers 'poszkodowanych lub uprawnionych do odszkodowania, mających miejsce zamieszkania lub siedzibę na terytorium Rzeczypospolitej Polskiej' - the paraphrase drops persons entitled to compensation and entities with a seat in Poland (e.g. companies), narrowing the personal scope. Style: that sentence is also very long.",
+   "suggestedFix": "Replace the parenthetical with: '(dla poszkodowanych lub uprawnionych mających miejsce zamieszkania lub siedzibę w Polsce, za zdarzenia w Polsce)'. Optionally split the sentence: 'Zakres tych świadczeń wyznacza art. 98 ust. 2a. Fundusz zaspokaja roszczenia ... w granicach rozdziału 2 ustawy, czyli tak, jak zrobiłby to ubezpieczyciel.' (stays within 6 sentences)."
+  },
+  {
+   "id": "q_000092",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Both IAIS pages fetched (HTTP 200). 'What we do' reads verbatim: 'Established in 1994, the IAIS is a voluntary membership organisation of insurance supervisors from over 200 jurisdictions, constituting 97% of the world's insurance premiums' - the quoted source text, the year, 200+ jurisdictions and 97% all match. 'How to join': 'Insurance regulators and supervisors can apply for IAIS Membership'; required documents (description of the organisation, extract of the law stating its authority, confirmation that it does not underwrite/sell/provide insurance or reinsurance) match the explanation; no criterion about independence from the executive or about the place of supervision in the national system. Nit, no effect: the page says to send the form 'to the IAIS' (it does not literally say 'Sekretariat').",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000099",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Downloaded KNF Part A spreadsheets for 4/2025 and 3/2026 from the cited pages (both HTTP 200). Table A.1 as of 31.12.2025: 20 life insurers, legal form 19 joint-stock / 1 TUW; the only TUW name is 'TUW REJENT-LIFE'; 'OPEN LIFE TU ŻYCIE S.A.', 'SALTUS TU ŻYCIE SA', 'UNUM ŻYCIE TUiR S.A.' as quoted. Table A.1 as of 30.09.2026: same 19/1 split, TUW REJENT-LIFE still the only TUW. Saltus TUW is listed in table A.12 (dział II). Art. 102 ustawy o działalności ubezpieczeniowej i reasekuracyjnej verified ('Zakład ubezpieczeń, który ubezpiecza swoich członków na zasadzie wzajemności, jest towarzystwem ubezpieczeń wzajemnych'). Form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000111",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 2 ust. 1 pkt 1 verified verbatim (biuro narodowe = organisation of insurers writing motor TPL only); art. 121 ust. 1 (with art. 4 pkt 1) and art. 122 ust. 1 pkt 2 verified; dyrektywa 2009/103/WE art. 1 pkt 3 ('krajowe biuro ubezpieczeniowe' - insurers authorised for 'ubezpieczeń od odpowiedzialności cywilnej lądowych pojazdów mechanicznych') verified in the consolidated text. OC rolników and farm-building insurance are not in the definition. Form OK, no letter references (the 'all of the above' option is described by content).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000118",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 104 ust. 7 verified verbatim ('Udostępnianie danych jest bezpłatne i podlega ewidencjonowaniu'), art. 102 ust. 1-3 and art. 104 ust. 1 (recipients incl. organ nadzoru in pkt 3) verified; no fee provision exists in art. 102-105 (art. 105 ust. 3a also makes transfers to the Fund free). The claim about the 2022 consolidated text checked against Dz.U. 2022 poz. 2277 (api.sejm.gov.pl): art. 104 ust. 7 identical. Matches KNF key o1. Form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000128",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Downloaded the cited file A_informacje_IVQ2025_98556.xlsx (HTTP 200, linked from the cited 4_2025 page). Table A.12 as of 31.12.2025: 27 non-life insurers, 22 joint-stock / 5 TUW (AGRO UBEZPIECZENIA TUW, TUW-CUPRUM, TUW PZUW, SALTUS TUW, TUW TUW). Table A.14, gross written premium 01.01-31.12.2025 (thous. zł): TUW PZUW 1 558 010.7; TUW TUW 717 826.8; AGRO UBEZPIECZENIA TUW 605 595.4; SALTUS TUW 158 373.8; TUW-CUPRUM 98 172.6 - all figures and the ranking in the explanation match. The parenthetical definition of składka przypisana brutto is consistent with § 2 pkt 15 lit. b and pkt 17 of the MF regulation of 12.04.2016 on insurers' accounting (Dz.U. 2016 poz. 562). The 'Argo'/'Agro' spelling is handled by content, without letter references.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000140",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o2 is correct: art. 8 ust. 1 ustawy o dystrybucji ubezpieczeń verified verbatim ('w celu umożliwienia klientowi podjęcia świadomej decyzji'); art. 8 ust. 2-3 and art. 7 ust. 1 verified; all three whyOthersWrong entries are correct. One imprecise parenthetical definition in whyCorrect: 'dystrybutor ubezpieczeń (zakład ubezpieczeń, agent albo broker)'. Art. 3 ust. 1 pkt 8 defines dystrybutor ubezpieczeń as zakład ubezpieczeń, agent ubezpieczeniowy, agent oferujący ubezpieczenia uzupełniające lub broker ubezpieczeniowy. The shorthand omits the agent oferujący ubezpieczenia uzupełniające as a separate statutory category and the bare word 'broker' suggests that a broker reasekuracyjny is included (he is a dystrybutor reasekuracji under pkt 7, not a dystrybutor ubezpieczeń) - a distinction that is itself exam material.",
+   "suggestedFix": "Replace the parenthetical with: '(zakład ubezpieczeń, agent ubezpieczeniowy, agent oferujący ubezpieczenia uzupełniające albo broker ubezpieczeniowy – art. 3 ust. 1 pkt 8)' and add art. 3 ust. 1 pkt 8 to sources; or delete the parenthetical."
+  }
+ ]
+}

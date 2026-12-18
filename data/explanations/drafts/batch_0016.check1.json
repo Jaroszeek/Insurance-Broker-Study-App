@@ -1,0 +1,85 @@
+{
+  "batch": 16,
+  "results": [
+    {
+      "id": "q_000146",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (Ubezpieczeniowy Fundusz Gwarancyjny) poprawna i zgodna z kluczem KNF. Sprawdzono w t.j. DU/2026/783: art. 14 ust. 4 i 4a, art. 98 ust. 1 pkt 3 lit. a, art. 123 ust. 1 istnieją i mówią to, co podano; zmiana DU/2025/1843 (art. 2, 23, 27 i in.) ich nie dotyczy; adres ELI działa (HTTP 200). Błąd: whyCorrect nieściśle oddaje art. 14 ust. 2 – „14 dni od ich wyjaśnienia, najpóźniej 90 dni od zgłoszenia”. Ustawa: 14 dni od dnia, w którym przy zachowaniu należytej staranności wyjaśnienie okoliczności było możliwe, nie później jednak niż 90 dni od zawiadomienia o szkodzie, „chyba że ustalenie odpowiedzialności zakładu ubezpieczeń albo wysokości odszkodowania zależy od toczącego się postępowania karnego lub cywilnego”. Tekst przedstawia 90 dni jako granicę bezwzględną i pomija wyjątek (często sprawdzany na egzaminie) oraz zmienia początek biegu terminu 14 dni. Drobne: pominięto zastrzeżenie art. 14a przy opisie art. 14 ust. 4a; art. 98 ust. 1 pkt 3 jest przywołany w tekście, a nie ma go w sources. Forma bez zastrzeżeń (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione poprawnie, brak odwołań do liter).",
+      "suggestedFix": "Zdanie o terminach zastąpić: „Terminy te to co do zasady 30 dni od zawiadomienia o szkodzie, a gdy wyjaśnienie okoliczności w tym czasie było niemożliwe – 14 dni od dnia, w którym przy zachowaniu należytej staranności dało się je wyjaśnić, nie później jednak niż 90 dni od zawiadomienia, chyba że ustalenie odpowiedzialności albo wysokości odszkodowania zależy od toczącego się postępowania karnego lub cywilnego (art. 14 ust. 1 i 2)”. Opcjonalnie dopisać przy ust. 4a: w razie sporu między UFG a zakładem o to, kto ma zapłacić, wypłaty dokonuje zakład w 30 dni od otrzymania akt szkody od UFG (art. 14a). Dodać art. 98 ust. 1 pkt 3 do sources."
+    },
+    {
+      "id": "q_000148",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Art. 63 (cytat dosłowny), art. 3 ust. 1 pkt 12 i art. 62 ust. 1 istnieją i brzmią jak podano (t.j. DU/2026/12; zmiana DU/2026/644 wchodzi w życie dopiero w 2030 r.); adres ELI działa. Pozostałe trzy odpowiedzi omówione poprawnie; summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter. Uwaga redakcyjna: „rozdziału 6 ustawy o nadzorze nad dystrybucją ubezpieczeń” brzmi jak nazwa odrębnej ustawy; tytuł rozdziału 6 to „Nadzór nad dystrybucją ubezpieczeń i dystrybucją reasekuracji”.",
+      "suggestedFix": "„Przepis ten znajduje się w rozdziale 6 tej ustawy („Nadzór nad dystrybucją ubezpieczeń i dystrybucją reasekuracji”), obok art. 62 ust. 1, który powierza KNF nadzór nad wykonywaniem dystrybucji ubezpieczeń i reasekuracji.”"
+    },
+    {
+      "id": "q_000149",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (30 dni) poprawna: art. 109 ust. 1 i 2 brzmią jak podano (30 dni od otrzymania akt szkody od zakładu ubezpieczeń lub syndyka; 14 dni od wyjaśnienia okoliczności; część bezsporna w 30 dni), art. 105 ust. 2 i 4 oraz art. 14 ust. 1 – zgodne; brak klucza KNF, ale przepis rozstrzyga jednoznacznie (art. 109 ust. 1a–1b to odrębna ścieżka z art. 98 ust. 2a). Błąd w uzasadnieniu odrzucenia 90 dni: „90 dni to najdłuższy termin wypłaty przez zakład ubezpieczeń” – art. 14 ust. 2 przewiduje wyjątek („chyba że ustalenie odpowiedzialności zakładu ubezpieczeń albo wysokości odszkodowania zależy od toczącego się postępowania karnego lub cywilnego”), więc 90 dni nie jest granicą bezwzględną. Poza tym forma bez zastrzeżeń (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter).",
+      "suggestedFix": "„90 dni to co do zasady najdłuższy termin wypłaty przez zakład ubezpieczeń, gdy wyjaśnienie okoliczności w 30 dni było niemożliwe (art. 14 ust. 2; wyjątkiem są sprawy, w których ustalenie odpowiedzialności albo wysokości odszkodowania zależy od toczącego się postępowania karnego lub cywilnego), a nie podstawowy termin UFG. Fundusz ma na zaspokojenie roszczenia 30 dni od otrzymania akt szkody.”"
+    },
+    {
+      "id": "q_000152",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna (dosłownie art. 4 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń, t.j. DU/2026/12); art. 6 pkt 2 i 4 oraz art. 3 ust. 1 pkt 8 zgodne, trzy pozostałe odpowiedzi omówione poprawnie, adres działa. Nieścisłość: zdanie „Pozostałe elementy definicji to zawieranie takich umów (…) oraz pomoc pośrednika (…)” przedstawia dystrybucję ubezpieczeń jako zamknięty katalog trzech czynności z art. 4 ust. 1. Tymczasem według art. 4 ust. 2 i ust. 6 dystrybucja „polega również” na udzielaniu informacji i tworzeniu rankingów w porównywarkach, przez które klient może zawrzeć umowę, oraz na organizowaniu i nadzorowaniu czynności agencyjnych i brokerskich – pominięcie może wprowadzić w błąd przy innych pytaniach o definicję dystrybucji. Drobne: przykład „(np. wadium w przetargu)” jest nietrafny – wadium nie jest zobowiązaniem, którego zleceniodawca nie wykonuje (chodzi o gwarancję wadialną); nawias „(zakład ubezpieczeń, agenta lub brokera)” pomija agenta oferującego ubezpieczenia uzupełniające i nie zaznacza, że chodzi o brokera ubezpieczeniowego (art. 3 ust. 1 pkt 8). Forma poza tym poprawna (summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter).",
+      "suggestedFix": "Ostatnie zdanie whyCorrect: „W art. 4 ust. 1 wymieniono ponadto zawieranie takich umów (pkt 2) oraz pomoc pośrednika w administrowaniu umowami i ich wykonywaniu, także w sprawach o odszkodowanie (pkt 3); dystrybucją jest też prowadzenie porównywarek, przez które klient może zawrzeć umowę (ust. 2), oraz organizowanie i nadzorowanie czynności agencyjnych i brokerskich (ust. 6)”. Przykład gwarancji: „(np. gwarancja wadialna w przetargu albo gwarancja należytego wykonania umowy)”. Nawias: „(zakład ubezpieczeń, agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające lub brokera ubezpieczeniowego)”. Dopisać art. 4 ust. 2 i 6 do sources."
+    },
+    {
+      "id": "q_000157",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Art. 94 ust. 1 i 2, art. 88 ust. 1, ust. 2 pkt 2, ust. 7 i 8 oraz art. 4 pkt 2 (t.j. DU/2026/783) istnieją i mówią to, co podano; zmiana DU/2025/1843 ich nie dotyczy; adres działa. Brak klucza KNF, ale art. 94 ust. 1 wskazuje wprost UFG. Pozostałe trzy odpowiedzi omówione poprawnie; summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter. Drobiazg: art. 94 ust. 2 jest przywołany w tekście, a w sources figuruje tylko art. 94 ust. 1.",
+      "suggestedFix": "W sources zmienić „art. 94 ust. 1” na „art. 94 ust. 1 i 2”."
+    },
+    {
+      "id": "q_000179",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "Brak zastrzeżeń. Sprawdzono w pobranym PDF Dz. Urz. KNF z 2026 r. poz. 10 (HTTP 200): uchwała nr 190/2026 z 26 czerwca 2026 r., podstawa prawna art. 365 ust. 1 pkt 2 lit. a–c; „Zakres podmiotowy” (krajowe zakłady, główne oddziały, zakłady z UE/EFTA w zakresie rekomendacji 4–28; rekomendacje 11–23 odpowiednio do współpracy z pośrednikami z innych państw UE); „Zakres przedmiotowy” wymienia wprost „współpracy zakładu ubezpieczeń z brokerami”; Rekomendacje 21–23 (regulacje wewnętrzne, pełnomocnictwo klienta, wynagrodzenie nienaruszające niezależności, zakaz konkursów sprzedażowych, dokumentowanie) – zgodne z opisem; zasada „zastosuj lub wyjaśnij” i art. 365 ust. 5 – zgodne (art. 365 niezmieniony przez DU/2026/846, 176, 644). Dokument nie przewiduje dobrowolnego stosowania przez brokerów ani obowiązków nakładanych bezpośrednio na brokerów; „Broker” zdefiniowano jako brokera ubezpieczeniowego. Brak klucza KNF, ale tekst Rekomendacji rozstrzyga jednoznacznie. Forma poprawna (summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000196",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (1 lipca 2027 r.) poprawna – sprawdzono w PDF Dz. Urz. KNF z 2026 r. poz. 10 (HTTP 200): § 2 ust. 1 i 2, § 4 i § 5 uchwały oraz część „Wdrożenie Rekomendacji” (stosowanie nie później niż od 1 lipca 2027 r.; rekomendacja 7.9 w zakresie części oszczędnościowej – od 1 lipca 2028 r.; informacja do KNF do 15 lipca 2027 r.; Wytyczne z 24 czerwca 2014 r. do czasu dostosowania) brzmią jak podano. Nieścisłość w uzasadnieniu odrzucenia daty 1 lipca 2026 r.: „weszła w życie dzień po ogłoszeniu w Dzienniku Urzędowym KNF (29 czerwca 2026 r.)” – zdanie jest dwuznaczne i może być odczytane tak, że uchwała weszła w życie 29 czerwca 2026 r. Faktycznie: ogłoszona 29 czerwca 2026 r., weszła w życie 30 czerwca 2026 r. (§ 5: „z dniem następującym po dniu ogłoszenia”). Poprawka jednozdaniowa; poza tym bez zastrzeżeń (summary 1 zdanie, whyCorrect 5 zdań, pozostałe odpowiedzi omówione poprawnie, brak odwołań do liter).",
+      "suggestedFix": "„Uchwałę przyjęto 26 czerwca 2026 r., ogłoszono w Dzienniku Urzędowym KNF 29 czerwca 2026 r. i weszła w życie następnego dnia, czyli 30 czerwca 2026 r., ale KNF dała zakładom czas na dostosowanie do 1 lipca 2027 r. Data 1 lipca 2026 r. nie jest terminem stosowania Rekomendacji.”"
+    },
+    {
+      "id": "q_000203",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Art. 105 ust. 4 zacytowany dosłownie; art. 105 ust. 2 i 3a, art. 102 ust. 1 i 2, art. 104 ust. 9 (t.j. DU/2026/783) istnieją i mówią to, co podano; zmiana DU/2025/1843 ich nie dotyczy; adres działa. Brak klucza KNF, ale odpowiedź powtarza przepis. Pozostałe trzy odpowiedzi omówione poprawnie; summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter. Drobiazg: art. 104 ust. 9 jest przywołany w tekście, a nie ma go w sources.",
+      "suggestedFix": "Dodać art. 104 ust. 9 do sources."
+    },
+    {
+      "id": "q_000205",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Odpowiedź powtarza art. 4 ust. 1 pkt 3 ustawy o dystrybucji ubezpieczeń; art. 3 ust. 1 pkt 15 oraz art. 6 pkt 2 i 4 brzmią jak podano (t.j. DU/2026/12); adres działa. Pozostałe trzy odpowiedzi omówione poprawnie; summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter. Uwaga redakcyjna: „obsługi roszczeń przez sam zakład ubezpieczeń” zawęża art. 6 pkt 2, który mówi o „obsłudze roszczeń kierowanych do zakładu ubezpieczeń” (także wykonywanej na zlecenie zakładu przez podmiot zewnętrzny); zdanie jest prawdziwe, ale lepiej trzymać się brzmienia przepisu. „Niemal dosłownie” – odpowiedź jest dosłownym powtórzeniem przepisu.",
+      "suggestedFix": "„Trzeba to odróżnić od obsługi roszczeń kierowanych do zakładu ubezpieczeń (likwidacji szkód prowadzonej przez zakład lub na jego zlecenie), która dystrybucją nie jest (art. 6 pkt 2).”"
+    },
+    {
+      "id": "q_000210",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "Brak zastrzeżeń. Art. 7 ust. 1 i 2 oraz art. 3 ust. 1 pkt 8 ustawy o dystrybucji ubezpieczeń (t.j. DU/2026/12) i art. 17 ust. 1 dyrektywy IDD (wersja skonsolidowana 02016L0097-20241009) istnieją i brzmią jak podano; oba adresy działają (HTTP 200). Sformułowanie „najlepiej pojęty interes” nie występuje w ustawie o działalności ubezpieczeniowej i reasekuracyjnej, a w ustawie o dystrybucji – poza art. 7 – tylko w przepisie przejściowym art. 101, więc żadna inna odpowiedź nie ma oparcia w przepisach. Pozostałe trzy odpowiedzi omówione poprawnie; summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter.",
+      "suggestedFix": ""
+    }
+  ]
+}

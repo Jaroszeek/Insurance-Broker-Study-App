@@ -1,0 +1,125 @@
+{
+  "batch": 20,
+  "questions": [
+    {
+      "id": "q_000163",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Minimalna suma gwarancyjna obowiązkowego OC przedsiębiorcy wykonującego czynności rzeczoznawstwa majątkowego (równowartość 25 000 euro) odnosi się do jednego zdarzenia oraz do wszystkich zdarzeń w okresie ubezpieczenia nie dłuższym niż 12 miesięcy.",
+        "whyCorrect": "Zasadę tę określa § 4 ust. 1 rozporządzenia Ministra Finansów z 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego (Dz.U. 2019 poz. 805). Suma gwarancyjna to ustalona w umowie górna granica odpowiedzialności ubezpieczyciela w ubezpieczeniu OC; rozporządzenie wyznacza tylko jej najniższą dopuszczalną wysokość (minimalną sumę gwarancyjną), a w umowie można przyjąć sumę wyższą. Zgodnie z § 4 ust. 1 minimalna suma gwarancyjna „w odniesieniu do jednego zdarzenia oraz do wszystkich zdarzeń w okresie ubezpieczenia nie dłuższym niż 12 miesięcy” wynosi równowartość w złotych 25 000 euro. Minimum musi więc być dostępne w ramach okresu ubezpieczenia trwającego najwyżej 12 miesięcy, a nie rozłożone na dłuższy okres. Kwotę przelicza się na złote po kursie średnim euro ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2). Rozporządzenie nie było zmieniane i obowiązuje w tym brzmieniu.",
+        "whyOthersWrong": {
+          "o1": "Rozporządzenie wyraźnie ogranicza okres, do którego odnosi się minimalna suma gwarancyjna – nie może on przekraczać 12 miesięcy. Przy „dowolnym” okresie jedna minimalna suma mogłaby obejmować wszystkie zdarzenia z kilku lat i ochrona poszkodowanych byłaby słabsza.",
+          "o3": "Przepis nie przewiduje okresu 24 miesięcy; granicą jest 12 miesięcy. Suma odniesiona do okresu 24-miesięcznego nie spełniałaby wymogu minimalnej sumy gwarancyjnej.",
+          "o4": "Przepis nie przewiduje okresu 48 miesięcy; minimalna suma dotyczy okresu ubezpieczenia nie dłuższego niż 12 miesięcy. Odniesienie jej do czterech lat oznaczałoby czterokrotnie niższą ochronę w przeliczeniu na rok."
+        },
+        "sources": [
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego (Dz.U. 2019 poz. 805)",
+            "slug": "rozp_2019_805",
+            "provision": "§ 4 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2019/805",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego (Dz.U. 2019 poz. 805)",
+            "slug": "rozp_2019_805",
+            "provision": "§ 4 ust. 2",
+            "url": "https://eli.gov.pl/eli/DU/2019/805",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "",
+      "changes": "Usunięto nawias, który utożsamiał minimalną sumę gwarancyjną z górną granicą odpowiedzialności ubezpieczyciela. Dodano zdanie: suma gwarancyjna to ustalona w umowie górna granica odpowiedzialności, rozporządzenie wyznacza tylko jej minimum, a umowa może przewidywać sumę wyższą. Doprecyzowano wyjaśnienie przy „dowolnym okresie” (zamiast „wystarczać” – „obejmować wszystkie zdarzenia z kilku lat”). Treść § 4 ust. 1 i 2 ponownie sprawdzona w research/law/rozp_2019_805 (brak późniejszych zmian, akt obowiązuje). Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000178",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Aby współubezpieczeni w polisie CAR/EAR mogli dochodzić między sobą roszczeń z Sekcji II (OC) tak, jakby byli osobami trzecimi, do umowy trzeba włączyć klauzulę odpowiedzialności wzajemnej (cross liability).",
+        "whyCorrect": "Polisa CAR/EAR (ubezpieczenie budowy lub montażu od wszystkich ryzyk) składa się zwykle z Sekcji I – szkody w mieniu oraz Sekcji II – OC wobec osób trzecich (w OWU PZU te części nazywają się Rozdział I i Rozdział II). Standardowe OWU wyłączają w części OC roszczenia między uczestnikami robót objętymi tą samą umową: § 15 pkt 3 OWU Budowy/Montażu od Wszystkich Ryzyk Chubb (I/2026) wyłącza szkody „powodujące roszczenia odszkodowawcze pomiędzy osobami biorącymi udział w wykonaniu robót budowlano-montażowych”, o ile zakresu nie zmieniono klauzulą, a § 14 ust. 2 pkt 1 OWU CAR/EAR PZU SA – szkody „wyrządzone przez jednego Ubezpieczonego innemu Ubezpieczonemu objętych jedną umową ubezpieczenia”, o ile nie włączono odpowiedniej klauzuli. Rozszerzenie daje Klauzula 002 „Odpowiedzialność wzajemna” (Chubb) i Klauzula nr 002 „Odpowiedzialność cywilna wzajemna” (PZU), na rynku nazywana cross liability. Dzięki niej roszczenia między współubezpieczonymi są objęte OC tak, jakby każdy z nich był wobec pozostałych osobą trzecią – z wyłączeniem szkód w mieniu ubezpieczonym lub mogącym być ubezpieczonym w części majątkowej polisy (Sekcja I, w PZU Rozdział I) oraz szkód wyrządzonych pracownikom.",
+        "whyOthersWrong": {
+          "o1": "Osobne polisy OC uczestników budowy nie zmieniają warunków wspólnej polisy CAR/EAR – jej część OC nadal wyłączałaby roszczenia między współubezpieczonymi. Do objęcia tych roszczeń wspólną polisą służy klauzula odpowiedzialności wzajemnej.",
+          "o2": "Zrzeczenie się roszczeń działałoby odwrotnie – pozbawiałoby uczestników możliwości dochodzenia odszkodowania od siebie nawzajem. Nie rozszerza ono ochrony OC, tylko usuwa samo roszczenie.",
+          "o3": "Standardowa Sekcja II chroni przed roszczeniami osób trzecich spoza kręgu ubezpieczonych, a roszczenia między współubezpieczonymi są w OWU wyłączone, dopóki nie włączy się klauzuli (np. § 15 pkt 3 OWU Chubb, § 14 ust. 2 pkt 1 OWU PZU). Bez klauzuli taka ochrona nie działa automatycznie."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 15 pkt 3; Załącznik nr 1 – Klauzula 002 Odpowiedzialność wzajemna",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 Zarządu PZU SA z 21.08.2008 r. ze zmianami, ostatnio uchwałą nr UZ/215/2018 z 6.07.2018 r.; obowiązują od 15.09.2018 r.)",
+            "slug": null,
+            "provision": "§ 14 ust. 2 pkt 1; Załącznik – Klauzula nr 002 Odpowiedzialność cywilna wzajemna",
+            "url": "https://www.pzu.pl/_fileserver/item/1513636",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pytanie z zakresu praktyki (OWU). OWU Chubb: plik pod stałym adresem chubb.com, pobrany 16.12.2026, to edycja I/2026 (nie sprawdzano osobno listy dokumentów Chubb pod kątem nowszej edycji). OWU CAR/EAR PZU: na stronie produktu pzu.pl (ubezpieczenie-wszystkich-ryzyk-budowlano-montazowych-car-ear) jako aktualne podane są OWU „od 15.09.2018” (item 1513636, zmiany uchwałą UZ/215/2018); wersja „od 1.01.2016” (item 1505235) jest w zakładce „Dokumenty archiwalne”. W aktualnej wersji PZU § 14 ust. 2 pkt 1 i Klauzula nr 002 mają tę samą numerację i treść.",
+      "changes": "Zgodnie z uwagą recenzenta wymieniono źródło PZU z wersji archiwalnej (item 1505235, zmiany do UZ/430/2015) na aktualną (item 1513636, zmiany uchwałą UZ/215/2018, obowiązują od 15.09.2018) – sprawdzone na stronie produktu i w zakładce archiwalnej pzu.pl oraz w pobranym PDF (§ 14 ust. 2 pkt 1 i Klauzula nr 002 bez zmian). Usunięto z notatki zastrzeżenie o niepotwierdzonej aktualności. Dodano, że w OWU PZU części polisy to Rozdział I i II, nie Sekcje. Uzupełniono cytat z § 15 pkt 3 OWU Chubb o urwane słowa „budowlano-montażowych” i podano dosłowny cytat z § 14 ust. 2 pkt 1 OWU PZU. Odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000184",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Osoba obejmująca gospodarstwo rolne w posiadanie odpowiada wobec zakładu ubezpieczeń za składkę OC rolników należną za okres od dnia objęcia gospodarstwa w posiadanie.",
+        "whyCorrect": "Reguluje to art. 48 ust. 3 ustawy z 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych. Zgodnie z nim osoba obejmująca gospodarstwo rolne w posiadanie „ponosi odpowiedzialność wobec zakładu ubezpieczeń za zapłatę składki należnej za okres od dnia, w którym nastąpiło objęcie gospodarstwa rolnego w posiadanie”. Wynika to z tego, że gdy posiadanie gospodarstwa przechodzi na inną osobę, przechodzą na nią prawa i obowiązki rolnika z umowy OC rolników (art. 47 ust. 2). Ustawa wiąże te skutki z posiadaniem (faktycznym władaniem gospodarstwem), a nie z własnością – rolnikiem jest osoba fizyczna, w której posiadaniu jest gospodarstwo (art. 2 ust. 1 pkt 12), a posiadaczem jest też np. dzierżawca (art. 336 Kodeksu cywilnego). Dotychczasowy rolnik odpowiada z nowym posiadaczem solidarnie (zakład może żądać całej kwoty od każdego z nich) za składkę od dnia objęcia gospodarstwa przez nowego posiadacza do dnia powiadomienia zakładu o zmianie. Powiadomić zakład na piśmie w ciągu 14 dni od zmiany posiadania powinien dotychczasowy rolnik, a gdy zmiana nastąpiła wskutek jego śmierci – osoba obejmująca gospodarstwo (art. 48 ust. 1).",
+        "whyOthersWrong": {
+          "o1": "Ustawa nie obciąża nowego posiadacza składką za czas, gdy gospodarstwo było jeszcze w posiadaniu poprzednika. Jego odpowiedzialność zaczyna się od dnia objęcia gospodarstwa w posiadanie (art. 48 ust. 3).",
+          "o3": "To odwrócenie zasady: art. 48 ust. 3 wiąże odpowiedzialność nowego posiadacza z okresem od dnia objęcia gospodarstwa w posiadanie, a nie z okresem wcześniejszym. Składka za czas sprzed objęcia obciąża dotychczasowego rolnika, który był wtedy posiadaczem gospodarstwa i stroną umowy.",
+          "o4": "Prawa i obowiązki z umowy OC rolników przechodzą na nowego posiadacza (art. 47 ust. 2), a art. 48 ust. 3 wprost przewiduje jego odpowiedzialność za składkę od dnia objęcia gospodarstwa. Nie jest więc zwolniony z zapłaty."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 48 ust. 3",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 47 ust. 2",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 48 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 2 ust. 1 pkt 12",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 336",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Identyczna reguła dla ubezpieczenia budynków rolniczych jest w art. 64 ust. 3. Późniejsza zmiana Dz.U. 2025 poz. 1843 nie dotyczy art. 47–48.",
+      "changes": "Zgodnie z uwagami recenzenta: (1) przy odpowiedzi „cały okres ubezpieczenia” zastąpiono język własności („należało do poprzednika”) językiem posiadania („było w posiadaniu poprzednika”); w whyCorrect dodano, że ustawa wiąże skutki z posiadaniem, a nie z własnością (definicja rolnika – art. 2 ust. 1 pkt 12; posiadacz zależny, np. dzierżawca – art. 336 k.c.); (2) ostatnie zdanie whyCorrect uzupełniono o art. 48 ust. 1 zd. 2: gdy zmiana posiadania nastąpiła wskutek śmierci rolnika, zawiadomić zakład musi osoba obejmująca gospodarstwo; doprecyzowano też, że 14 dni liczy się od zmiany posiadania. Przy odpowiedzi o okresie do dnia objęcia oparto argument wprost na art. 48 ust. 3. Wszystkie przepisy sprawdzone w research/law (t.j. Dz.U. 2026 poz. 783; zmiana DU/2025/1843 nie dotyczy art. 2 ust. 1 pkt 12, 47–48). Odpowiedź bez zmian."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+ "batch": 30,
+ "answers": [
+  {
+   "id": "q_000291",
+   "optionId": "o1",
+   "confidence": "high",
+   "basis": "PN-B-02852:2001, do której odsyła załącznik nr 3 do rozporządzenia w sprawie warunków technicznych budynków (Dz.U. 2022 poz. 1225), wzór Qd = ΣGi·Qci / F; definicja przytoczona w raporcie rzeczoznawcy ppoż. (https://www.gov.pl/attachment/86283683-87a1-43db-8199-62080e38b68d): energia cieplna [MJ] ze spalenia materiałów palnych w strefie przypadająca na 1 m² powierzchni. Stąd 8 000 000 MJ / 2000 m² = 4000 MJ/m²."
+  },
+  {
+   "id": "q_000297",
+   "optionId": "o3",
+   "confidence": "medium",
+   "basis": "https://continuuiti.com/blog/estimated-maximum-loss/: PML zakłada awarię jednego lub dwóch kluczowych zabezpieczeń. https://hgh.ch/lexikon/en/knowledge/risk-engineering/loss-estimation-mfl-eml/: scenariusz realistycznie niekorzystny, w którym większość, ale nie wszystkie zabezpieczenia działają. PIU (https://piu.org.pl/glossary/pml-probable-maximum-loss/) mówi o normalnym funkcjonowaniu zabezpieczeń. Brak aktywnych przy skutecznych pasywnych to MPL/MFL (por. q_000583); całkowita zawodność i działanie idealne to skrajności. Definicje rynkowe są niejednolite; blog dr. P. Sikory wiąże PML z całkowitą awarią tryskaczy."
+  },
+  {
+   "id": "q_000368",
+   "optionId": "o3",
+   "confidence": "medium",
+   "basis": "MPL/MFL: całkowita niesprawność zabezpieczeń aktywnych, ograniczają tylko bariery bierne, w tym odległość (https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss; https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/ zalicza odległość między budynkami do zabezpieczeń pasywnych). O wydzieleniu decydują odległość i wysokość (ryzyko zawalenia na sąsiada): https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/. Budynki 20 m i 10 m oddalone o 80 m to osobne kompleksy, a tryskacze się nie liczą, więc MPL = hala 100 mln zł."
+  },
+  {
+   "id": "q_000388",
+   "optionId": "o4",
+   "confidence": "medium",
+   "basis": "EML uwzględnia zadziałanie zabezpieczeń, w tym tryskaczy (https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/: zadziałanie wszystkich zabezpieczeń; https://hgh.ch/lexikon/en/knowledge/risk-engineering/loss-estimation-mfl-eml/: większość zabezpieczeń działa). Budynki oddalone o 50 m (więcej niż ich wysokość) to osobne kompleksy. Hala w pełni chroniona tryskaczami ma szkodę ograniczoną, więc największa jest utrata biurowca bez tryskaczy: 50 mln zł. Spór definicyjny: polisoteka.pl i continuuiti.com łączą EML z awarią zabezpieczeń, co dawałoby 100 mln zł."
+  },
+  {
+   "id": "q_000473",
+   "optionId": "o2",
+   "confidence": "low",
+   "basis": "Całkowita niesprawność głównego zabezpieczenia aktywnego (tryskacze w ogóle nie działają) odpowiada scenariuszowi MPL/MFL, czyli nieskuteczności zabezpieczeń aktywnych przy pozostawieniu barier biernych (https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss; por. q_000583). PML i EML zakładają działanie zabezpieczeń normalne lub częściowe (PIU: https://piu.org.pl/glossary/pml-probable-maximum-loss/; hgh.ch). Pytanie sporne: https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/ wiąże awarię tryskaczy z PML i uznaje także tę odpowiedź."
+  },
+  {
+   "id": "q_000533",
+   "optionId": "o1",
+   "confidence": "high",
+   "basis": "PN-B-02852:2001, do której odsyła załącznik nr 3 do rozporządzenia w sprawie warunków technicznych budynków (Dz.U. 2022 poz. 1225); definicja w raporcie rzeczoznawcy ppoż. (https://www.gov.pl/attachment/86283683-87a1-43db-8199-62080e38b68d): gęstość obciążenia ogniowego to energia cieplna w MJ, która może powstać przy spaleniu materiałów palnych w strefie pożarowej, przypadająca na 1 m² jej powierzchni."
+  },
+  {
+   "id": "q_000546",
+   "optionId": "o4",
+   "confidence": "high",
+   "basis": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/: zabezpieczenia aktywne to tryskacze, straż pożarna i czujki dymu, a pasywne to ściany i drzwi ognioodporne oraz odległości między budynkami. Ściana oddzielenia przeciwpożarowego o klasie odporności ogniowej (rozporządzenie w sprawie warunków technicznych budynków, Dz.U. 2022 poz. 1225) jest zabezpieczeniem biernym. Tryskacze, SSP i hydranty to zabezpieczenia czynne."
+  },
+  {
+   "id": "q_000554",
+   "optionId": "o1",
+   "confidence": "high",
+   "basis": "MPL/MFL: całkowita niesprawność zabezpieczeń aktywnych (tryskacze się nie liczą), ograniczają tylko bariery bierne (https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss). Budynki 15 m oddalone o nie więcej niż 10 m nie są wydzielone, bo grozi przeniesienie ognia i zawalenie na sąsiada (https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/: 'sakramentalne' 10 m). Tworzą więc jeden kompleks ogniowy, a MPL = 3 × 10 mln zł = 30 mln zł."
+  },
+  {
+   "id": "q_000562",
+   "optionId": "o4",
+   "confidence": "medium",
+   "basis": "https://continuuiti.com/blog/estimated-maximum-loss/: PML zakłada awarię jednego lub dwóch kluczowych zabezpieczeń, czyli częściowe ich działanie. Pytania KNF łączą też 'prawdopodobną' szkodę z 'częściowym działaniem zabezpieczeń' (dystraktor w q_000583), a MPL z nieskutecznością wszystkich zabezpieczeń aktywnych. Prawdopodobieństwo pożaru nie jest scenariuszem szkody. Konwencje się różnią: polisoteka.pl przypisuje częściową lub całkowitą awarię EML, a hgh.ch traktuje EML i PML zamiennie."
+  },
+  {
+   "id": "q_000583",
+   "optionId": "o3",
+   "confidence": "high",
+   "basis": "https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss: MPL/MFL to scenariusz skrajny o maksymalnej ekspozycji, z całkowitą niesprawnością zabezpieczeń (zostają tylko bariery bierne). https://hgh.ch/lexikon/en/knowledge/risk-engineering/loss-estimation-mfl-eml/: teoretyczny przypadek skrajny. Pozostałe opcje opisują PML, wartość oczekiwaną i szkodowość historyczną."
+  }
+ ]
+}

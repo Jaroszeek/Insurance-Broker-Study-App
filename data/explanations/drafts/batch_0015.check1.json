@@ -1,0 +1,85 @@
+{
+  "batch": 15,
+  "results": [
+    {
+      "id": "q_000040",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (Halley) zgodna z kluczem KNF i ze źródłami: MacTutor („In 1693 he published... mortality tables for the city of Breslau”, „one of the earliest works to relate mortality and age”, wpływ na tablice aktuarialne) oraz transkrypcja York (tytuł, Phil. Trans. t. 17, s. 596–610, tablica rent dożywotnich) – oba adresy działają. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi, brak liter). Drobne: kategoryczne „Lorenzo Tonti nie był lekarzem, lecz bankierem z Neapolu” nie ma źródła w sources (sprawdzono: en.wikipedia „Lorenzo de Tonti” – „Neapolitan banker”, więc treść jest zgodna z encyklopedią, ale opcja KNF nazywa go lekarzem i tak bywa opisywany w części polskich podręczników); opisy Huygensa i Pascala także bez źródła.",
+      "suggestedFix": "W whyOthersWrong.o3 złagodzić: „Lorenzo Tonti jest w encyklopediach opisywany jako bankier z Neapolu; jego nazwisko upamiętnia tontynę...”. Opcjonalnie dopisać do sources stronę encyklopedyczną o Tontim."
+    },
+    {
+      "id": "q_000127",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono w tekstach Dz.U. (api.sejm.gov.pl/eli): dekret z 3.01.1947 r. (Dz.U. nr 19 poz. 72) art. 1 ust. 1 („P.Z.U.W. prowadzi działalność ubezpieczeniową”) i art. 3 ust. 1 („instytucją prawno-publiczną, opartą na wzajemności, mającą na celu ogólną użyteczność”); ustawa z 28.03.1952 r. (Dz.U. nr 20 poz. 130) art. 13 ust. 1 („Powszechny Zakład Ubezpieczeń Wzajemnych przekształca się na Państwowy Zakład Ubezpieczeń”). PIU, s. 16: „już w dwa tygodnie po ustaniu działań wojennych, PZUW wznowił pracę i wziął czynny udział w odbudowie zniszczonych budynków” – zgodne. Strona PZU potwierdza rok 1952 i przekształcenie w spółkę akcyjną po 1989 r. Odpowiedź zgodna z kluczem KNF; pozostałe trzy opcje omówione poprawnie; forma bez zastrzeżeń.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000208",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Sprawdzono tekst ustawy z 20.09.1984 r. (Dz.U. nr 45 poz. 242): art. 20 (spółdzielczy zakład ubezpieczeń za zgodą Ministra Finansów), art. 21 ust. 1 (spółka z udziałem Skarbu Państwa co najmniej 51%), art. 22 (niepaństwowy zakład), art. 64 ust. 1 (PZU i TUiR „WARTA” S.A.); ustawa nie zna formy wzajemnej; ustawa z 1986 r. art. 7 ust. 1 wymienia ubezpieczenia. Handschke, WU 3/2009, s. 57: „złamanie monopolu de facto nastąpiło dopiero w maju 1988 r., kiedy został zarejestrowany Zakład Ubezpieczeń Westa, który posiadał status spółdzielni ubezpieczeniowej” – zgodne; formy S.A. i TUW po 1990 r. – zgodne (tamże). Brak klucza KNF dla tego pytania, ale identyczna treść w q_000416 ma klucz KNF „zakładu spółdzielczego”, więc odpowiedź nie jest niepewna. Drobne (styl): w o2 zwrot „Jedyna działająca wtedy obok PZU spółka akcyjna” można odczytać tak, jakby PZU też był spółką akcyjną.",
+      "suggestedFix": "W whyOthersWrong.o2: „Jedyna wtedy ubezpieczeniowa spółka akcyjna – TUiR „Warta” S.A., działająca obok państwowego PZU – istniała już przed wejściem ustawy w życie...”."
+    },
+    {
+      "id": "q_000319",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Karta Lloyd's (PDF pobrany, adres działa): polisa „printed according to the Form revised and confirmed at New Lloyd's” – „standardised marine policy wording in 1779”, „did not change significantly until the later 20th century”, do ok. 1795 r. formularze „SG” (Ship and Goods), „S”, „G” – wszystko zgodne z wyjaśnieniem. Marine Insurance Act 1906, First Schedule („Form of policy”, Lloyd's S.G. policy) – adres działa. Lloyd's „Chapter one”: 1688 – pierwsza wzmianka w London Gazette – zgodne. Odpowiedź zgodna z kluczem KNF (1779 r. = druga połowa XVIII w.); trzy pozostałe opcje omówione poprawnie; forma bez zastrzeżeń. Uwaga poza oceną: rozwinięcie skrótu S.G. jako „Ship and Goods” bywa w literaturze dyskutowane, ale tak podaje samo Lloyd's.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000397",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Transkrypcja York: tytuł pracy z „City of Breslaw”, Phil. Trans. t. 17, s. 596–610, dane z lat 1687–1691, „their Learned Author Dr. Newman of Breslaw”, tablica rent – zgodne; MacTutor potwierdza Breslau 1693. Dane Neumanna trafiły do Royal Society przez H. Justela („communicated... by Mr. Justell”), co nie przeczy zdaniu, że pochodziły od uczonego z Wrocławia. Odpowiedź zgodna z kluczem KNF; trzy pozostałe opcje omówione poprawnie; forma bez zastrzeżeń (summary 1 zdanie, whyCorrect 4 zdania).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000400",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (1 stycznia 1989 r.) zgodna z kluczem KNF i z tekstami ustaw: ustawa z 23.04.1986 r. art. 7 ust. 1 i 2 (zakaz dla ubezpieczeń z wyjątkiem „przypadków szczególnie uzasadnionych”), ustawa z 23.12.1988 r. (Dz.U. nr 41 poz. 325) art. 1 ust. 2, art. 2 ust. 1, art. 6 ust. 1, art. 53, art. 54 („wchodzi w życie z dniem 1 stycznia 1989 r.”), ustawa z 1984 r. art. 21 ust. 1 i wejście w życie 1.01.1985, nowela z 28.12.1989 r. (Dz.U. nr 74 poz. 442, w życie 1.01.1990; dotyczy wkładów i transferu zysku), ustawa z 28.07.1990 r. w życie 28.08.1990 – wszystko potwierdzone. Tabela 1 Handschkego: 1991 r. – 24,35% – zgodne. BŁĄD (major) w whyOthersWrong.o4: zdanie „Przystąpienie do Unii Europejskiej (1 maja 2004 r.) otworzyło rynek dla zagranicznych zakładów ubezpieczeń działających bez polskiej spółki” jest nieścisłe i sprzeczne z cytowanym źródłem – Handschke, s. 58: zakaz działalności zagranicznych zakładów ubezpieczeń obowiązywał „pierwotnie do 1993 r., a następnie do 1999 r.”, czyli zagraniczne zakłady mogły działać w Polsce (przez główny oddział) już od 1999 r.; akcesja dała zakładom z państw UE prawo działania na podstawie zezwolenia z kraju siedziby (oddział lub swoboda świadczenia usług). Uczący się może z tego zdania wynieść błędną datę otwarcia rynku. Drobne: (1) w sources jest nowela z 17.05.1989 r. (art. 1 pkt 3 – nowe brzmienie art. 21 ust. 1 bez progu 51%, w życie 26.05.1989), ale tekst wyjaśnienia jej nie wykorzystuje; whyCorrect nie mówi, że do 26.05.1989 r. Skarb Państwa musiał mieć w spółce ubezpieczeniowej co najmniej 51% (udział zagraniczny najwyżej 49%).",
+      "suggestedFix": "whyOthersWrong.o4: „Przystąpienie do Unii Europejskiej (1 maja 2004 r.) pozwoliło zakładom ubezpieczeń z innych państw członkowskich działać w Polsce na podstawie zezwolenia z kraju siedziby (przez oddział lub w ramach swobody świadczenia usług); zagraniczne zakłady mogły zresztą działać przez główny oddział już od 1999 r. Nie ma to związku z dopuszczeniem kapitału zagranicznego do polskich spółek – w 1991 r. kapitał zagraniczny miał już ok. 24% udziału w kapitałach podstawowych polskich ubezpieczycieli.” W ostatnim zdaniu whyCorrect dopisać: „do 26 maja 1989 r. przy co najmniej 51% udziału Skarbu Państwa (art. 21 ust. 1 ustawy z 1984 r.), który zniosła nowelizacja z 17 maja 1989 r.” – albo usunąć nowelę z sources."
+    },
+    {
+      "id": "q_000416",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych; odpowiedź zgodna z kluczem KNF. Potwierdzono: ustawa z 1984 r. art. 20, art. 21 ust. 1 (51% Skarbu Państwa), art. 64 ust. 1; brak formy wzajemnej i „korporacji” w ustawie; Handschke, WU 3/2009, s. 57 – „Westa” zarejestrowana w maju 1988 r. jako spółdzielnia ubezpieczeniowa; formy S.A. i TUW dopiero od ustawy z 1990 r. Forma poprawna (summary 1 zdanie, whyCorrect 3 zdania, trzy pozostałe opcje, brak liter). Drobne (styl): w o2 „Jedyna działająca wtedy obok PZU spółka akcyjna” – dwuznaczne (PZU nie był spółką akcyjną).",
+      "suggestedFix": "W whyOthersWrong.o2: „Jedyna wtedy ubezpieczeniowa spółka akcyjna – TUiR „Warta” S.A., działająca obok państwowego PZU – istniała już przed wejściem ustawy w życie...”."
+    },
+    {
+      "id": "q_000535",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź („Vesta”) zgodna z kluczem KNF i z Wikipedią (za: Dzieje Poznania, t. 2, s. 178): Poznań 1873, „pierwsze polskie prywatne towarzystwo ubezpieczeń życiowych założone na ziemiach polskich”, wsparcie ziemiaństwa i mieszczaństwa, zasięg na inne prowincje pruskie – potwierdzone. BŁĘDY (major): (1) whyOthersWrong.o1 i o2 to domysły z samej nazwy podane jak fakty („była to instytucja kredytowa (udzielająca kredytu ziemianom)”, „wąska kasa ubezpieczenia jednej grupy”) – autor sam przyznaje w notes, że nie znalazł żadnych danych o tych instytucjach; nie wiadomo nawet, w którym zaborze działały ani czy były prywatne, więc uzasadnienie błędności obu opcji jest niepotwierdzone (zasada projektu: nie zgadywać). (2) „statut zatwierdzono rozporządzeniem królewskim z 8 sierpnia 1873 r.” – tej daty nie ma w żadnym dostępnym źródle z sources (Wikipedia jej nie podaje; monografia Zalewskiego jest wskazana tylko ogólnie „rok założenia 1873”, bez strony, skan DjVu niedostępny do weryfikacji) – data niezweryfikowana. (3) Uogólnienie „Inne polskie instytucje ubezpieczeniowe w Poznaniu, jak „Warta”, powstały dopiero w niepodległej Polsce” nie ma oparcia w źródłach poza samą Wartą (1920). Drobne: dzień „3 września 1920 r.” nie wynika z podanej strony Warty (podaje tylko rok 1920); źródłem głównym jest Wikipedia.",
+      "suggestedFix": "o1: „Nie udało się potwierdzić w źródłach, by instytucja o tej nazwie prowadziła ubezpieczenia w zaborze pruskim – nazwa wskazuje na kasę kredytową. Literatura jako pierwszą polską prywatną instytucję ubezpieczeniową tego zaboru podaje „Vestę” (1873).” o2: analogicznie – „Nazwa wskazuje na kasę wypadkową dla strażaków; nie udało się potwierdzić, by była to polska prywatna instytucja ubezpieczeniowa zaboru pruskiego, a źródła wskazują „Vestę”.” – albo znaleźć i podać źródło (np. Szczęśniak, „Zarys dziejów ubezpieczeń na ziemiach polskich”; Sangowski 1988). Usunąć nawias z datą 8 sierpnia 1873 r. albo podać stronę monografii Zalewskiego. Ostatnie zdanie whyCorrect: „„Warta” powstała w Poznaniu dopiero w 1920 r., już w niepodległej Polsce.” W o3 podać „w 1920 r.” albo dodać źródło dnia."
+    },
+    {
+      "id": "q_000688",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych; odpowiedź zgodna z kluczem KNF. Strony Lloyd's działają i potwierdzają: 1688 – „Edward Lloyd's Coffee House in Tower Street was referred to for the first time in the London Gazette”, „Lloyd's coffee house specialised in shipping information”; 1779 – formularz polisy (karta Lloyd's). Forma poprawna (summary 1 zdanie, whyCorrect 4 zdania, trzy pozostałe opcje, brak liter). Drobne: pytanie mówi o „Korporacji Lloyd's”, a wyjaśnienie dla XIX w. nie tłumaczy, że osobowość prawną (korporację) Lloyd's uzyskał dopiero ustawą Lloyd's Act 1871 – to najbardziej prawdopodobny powód wyboru tej błędnej opcji przez uczącego się.",
+      "suggestedFix": "W whyOthersWrong.o3 dopisać: „W XIX w. Lloyd's uzyskał jedynie formalną osobowość prawną (Lloyd's Act 1871), ale pytanie dotyczy początków, które sięgają 1688 r., czyli XVII wieku.”"
+    },
+    {
+      "id": "q_000695",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Brak klucza KNF, ale źródła są zgodne i rozstrzygają: Bednaruk (Kościół i Prawo 2020, s. 185–187; DOI działa, PDF sprawdzony) – „monopolista ubezpieczeniowy”, „taksatorzy”, „W 1844 r. Dyrekcja Ubezpieczeń przychylając się do postulatów właścicieli nieruchomości poleciła, by przy szacowaniu wliczać... tylko 1/4 wartości murów”, „publiczny ubezpieczyciel” ubezpieczający majątki, ściągający składki i wypłacający odszkodowania; historia.org.pl – Dyrekcja Ubezpieczeń (1843) zastąpiła Dyrekcję Generalną Towarzystwa Ogniowego, miała monopol na działalność ubezpieczeniową, rozwiązana po powstaniu styczniowym (1867). Skoro miała monopol i sama ubezpieczała, nie była nadzorcą ani prawodawcą wobec innych zakładów; drugi solver doszedł niezależnie do tej samej odpowiedzi – nie ma podstaw do oznaczania odpowiedzi jako niepewnej. Drobne (styl/precyzja): (1) „Działała do połowy lat 60. XIX w., po upadku powstania styczniowego” – niezręczne i mniej dokładne niż samo pytanie (1866; historia.org.pl podaje 1867); (2) „swojego statutu” w o3 – bez źródła w sources.",
+      "suggestedFix": "Ostatnie zdanie whyCorrect: „Zlikwidowano ją po upadku powstania styczniowego (1866 r.; część źródeł podaje 1867 r.).” W o3 skrócić do: „...lecz sama wykonywała ubezpieczenia na podstawie przepisów władz Królestwa”."
+    }
+  ]
+}

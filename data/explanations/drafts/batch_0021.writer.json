@@ -1,0 +1,422 @@
+{
+ "batch": 21,
+ "questions": [
+  {
+   "id": "q_000186",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn od awarii (MB) sumę ubezpieczenia ustala się według wartości odtworzeniowej (nowej), czyli kosztu zakupu fabrycznie nowej maszyny tego samego rodzaju o takich samych lub najbardziej zbliżonych parametrach.",
+    "whyCorrect": "Ubezpieczenie maszyn od awarii (Machinery Breakdown, MB) chroni maszyny przed nagłymi uszkodzeniami, np. wskutek błędu obsługi, zwarcia czy wady materiałowej. Rynkowe OWU wymagają, by suma ubezpieczenia, czyli górna granica odpowiedzialności ubezpieczyciela, odpowiadała wartości odtworzeniowej: cenie zakupu fabrycznie nowej maszyny tego samego rodzaju i wydajności, o takich samych lub najbardziej zbliżonych parametrach, razem z kosztami transportu, montażu i uruchomienia. Tak stanowią np. Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń WARTA (symbol C8042, obowiązujące od 17 maja 2026 r.) w § 2 ust. 2 pkt 33 (definicja wartości odtworzeniowej) i § 7 ust. 3 pkt 1; jedyną alternatywą jest tam wartość księgowa brutto, czyli wartość początkowa bez odpisów amortyzacyjnych. Karta produktu Generali dla ubezpieczenia maszyn od awarii również wskazuje, że suma powinna odpowiadać nowej wartości odtworzeniowej maszyn lub wartości księgowej brutto. Tylko taka suma pozwala sfinansować naprawę lub wymianę maszyny po cenach nowych części, bez niedoubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Wartość rynkowa używanej maszyny uwzględnia jej zużycie i zwykle jest dużo niższa od kosztu nowej maszyny, a naprawy w MB rozlicza się po cenach nowych części. Suma ustalona według tej wartości oznaczałaby niedoubezpieczenie i proporcjonalne obniżenie odszkodowania (np. § 7 ust. 9 OWU WARTA C8042).",
+     "o3": "Wartość księgowa netto to wartość początkowa pomniejszona o odpisy amortyzacyjne, więc z biegiem lat spada nawet do zera, choć koszt naprawy lub odtworzenia maszyny nie maleje. OWU dopuszczają co najwyżej wartość księgową brutto (początkową, bez odejmowania amortyzacji), a nie netto.",
+     "o4": "Sumę deklaruje ubezpieczający, ale nie może być ona dowolna: powinna odpowiadać wartości odtworzeniowej maszyny. Suma zaniżona powoduje proporcjonalne obniżenie odszkodowania (zasada proporcji, np. § 7 ust. 9 OWU WARTA C8042), a zawyżona nie daje korzyści, bo odszkodowanie nie może przekroczyć poniesionej szkody (art. 824¹ § 1 Kodeksu cywilnego)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR WARTA S.A., symbol C8042 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 33; § 7 ust. 3; § 7 ust. 9",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – karta produktu: Ubezpieczenie maszyn od awarii",
+      "slug": null,
+      "provision": "część „Co jest przedmiotem ubezpieczenia?” – suma ubezpieczenia",
+      "url": "https://www.generali.pl/media/karta_produktu_generali_ubezpieczenie_maszyn_od_awarii_1012021_58269df78d.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie z praktyki rynkowej, nieregulowane ustawą. Sprawdzono aktualne OWU WARTA C8042 (od 17.05.2026) – dopuszczają wartość odtworzeniową albo księgową brutto (KB); karta produktu Generali (2021) – to samo. Odpowiedź o wartości odtworzeniowej (nowej) jest standardem rynkowym MB. Karta Generali ma datę 2021 r. i jest źródłem pomocniczym."
+  },
+  {
+   "id": "q_000187",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Z OC posiadaczy pojazdów mechanicznych ubezpieczyciel nie odpowiada m.in. za szkody polegające na utracie gotówki, biżuterii, papierów wartościowych, dokumentów i zbiorów kolekcjonerskich (art. 38 ust. 1 pkt 3 ustawy o ubezpieczeniach obowiązkowych).",
+    "whyCorrect": "Art. 38 ust. 1 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych zawiera katalog szkód, za które zakład ubezpieczeń nie odpowiada z OC posiadaczy pojazdów mechanicznych. Pkt 3 tego przepisu wymienia szkody „polegające na utracie gotówki, biżuterii, papierów wartościowych, wszelkiego rodzaju dokumentów oraz zbiorów filatelistycznych, numizmatycznych i podobnych”. Utrata biżuterii jest więc wprost wyłączona i poszkodowany nie dostanie za nią odszkodowania z polisy OC sprawcy. Inne wyłączenia z tego przepisu to m.in. szkody w mieniu wyrządzone przez kierującego posiadaczowi pojazdu, szkody w ładunkach, przesyłkach lub bagażu przewożonych za opłatą oraz szkody polegające na zanieczyszczeniu lub skażeniu środowiska.",
+    "whyOthersWrong": {
+     "o1": "Szkoda wyrządzona umyślnie jest objęta OC komunikacyjnym: art. 9 ust. 2 ustawy stanowi, że to ubezpieczenie obejmuje również szkody wyrządzone umyślnie lub w wyniku rażącego niedbalstwa. Ubezpieczyciel płaci poszkodowanemu, a potem może żądać zwrotu wypłaconej kwoty od kierującego (regres – art. 43 pkt 1).",
+     "o2": "Szkoda powstała podczas bezpośredniego załadowywania lub rozładowywania pojazdu jest z mocy art. 34 ust. 2 pkt 2 ustawy traktowana jak szkoda powstała w związku z ruchem pojazdu, więc jest objęta ochroną, a nie wyłączona.",
+     "o4": "Szkoda wyrządzona przez kierującego po użyciu alkoholu lub w stanie nietrzeźwości jest pokrywana z OC i poszkodowany dostaje odszkodowanie. Ubezpieczyciel ma jedynie regres, czyli prawo żądania od kierującego zwrotu wypłaconego odszkodowania (art. 43 pkt 1 ustawy)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 38 ust. 1 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 34 ust. 2 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 9 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 43 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Tekst jednolity Dz.U. 2026 poz. 783; późniejsza zmiana (Dz.U. 2025 poz. 1843, od 24.06.2026) dotyczy pojazdów zautomatyzowanych i nie zmienia art. 34, 38 ani 43."
+  },
+  {
+   "id": "q_000191",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie sprzętu elektronicznego od wszystkich ryzyk standardowo nie obejmuje szkód, za które z tytułu gwarancji lub rękojmi odpowiada producent, sprzedawca lub dostawca.",
+    "whyCorrect": "Polisa „od wszystkich ryzyk” (all risks) obejmuje każde nagłe, nieprzewidziane i niezależne od woli ubezpieczającego zdarzenie, które nie zostało wprost wyłączone w ogólnych warunkach ubezpieczenia (OWU). Jednym ze standardowych wyłączeń są szkody, za które na podstawie umowy lub przepisów prawa odpowiada producent, sprzedawca, dostawca lub serwisant, w szczególności z tytułu gwarancji lub rękojmi. Przykładowo Ogólne Warunki Ubezpieczenia Sprzętu Elektronicznego WARTA (symbol C8052, obowiązujące od 17 maja 2026 r.) w § 6 ust. 2 pkt 1 wyłączają takie szkody, chyba że gwarant pisemnie zakwestionował swoją odpowiedzialność, jest w upadłości likwidacyjnej albo nie występuje już w obrocie; § 6 ust. 4 pkt 3 wyłącza też koszty naprawy gwarancyjnej. Awarię podzespołu spowodowaną ukrytą wadą fabryczną objętą gwarancją usuwa więc producent w ramach gwarancji, a nie ubezpieczyciel.",
+    "whyOthersWrong": {
+     "o2": "Przepięcie w sieci elektrycznej to typowe nagłe zdarzenie losowe, które polisa sprzętu elektronicznego od wszystkich ryzyk obejmuje; nie ma go wśród wyłączeń (np. § 6 OWU WARTA C8052). OWU wymagają jedynie, by ubezpieczający miał urządzenia zabezpieczające przed przepięciami (§ 21 ust. 4 OWU WARTA C8052).",
+     "o3": "Niekontrolowane wydostanie się wody z instalacji wodociągowej wskutek jej awarii to „zalanie” w rozumieniu OWU (np. § 2 ust. 2 pkt 29 OWU WARTA C8052), czyli zdarzenie objęte ochroną, a nie wyłączone.",
+     "o4": "Przypadkowe upuszczenie sprzętu przez pracownika to nagłe i nieprzewidziane zdarzenie, typowo objęte polisą od wszystkich ryzyk. OWU wyłączają tylko szkody wyrządzone umyślnie lub przez rażące niedbalstwo reprezentantów ubezpieczającego, czyli osób kierujących firmą (§ 6 ust. 2 pkt 2 OWU WARTA C8052), a nie zwykłą nieostrożność pracownika."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Sprzętu Elektronicznego TUiR WARTA S.A., symbol C8052 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 1; § 6 ust. 2 pkt 1 i 2; § 6 ust. 4 pkt 3; § 2 ust. 2 pkt 29 i 31; § 21 ust. 4",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie z praktyki ubezpieczeniowej. Oparto się na aktualnych OWU WARTA C8052 (od 17.05.2026); wyłączenie szkód objętych gwarancją/rękojmią jest standardem rynkowym (podobne zapisy w innych OWU, np. BNP Paribas/PZU dla sprzętu konsumenckiego). Konkretna polisa może je modyfikować."
+  },
+  {
+   "id": "q_000192",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Po przejściu posiadania gospodarstwa rolnego prawa i obowiązki z umowy OC rolników przechodzą na nowego posiadacza, a umowa trwa do końca okresu 12 miesięcy, chyba że nowy posiadacz wypowie ją na piśmie (art. 47 ust. 2 ustawy o ubezpieczeniach obowiązkowych).",
+    "whyCorrect": "Zgodnie z art. 47 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, jeżeli po zawarciu przez rolnika umowy OC rolników posiadanie gospodarstwa przeszło na inną osobę, prawa i obowiązki rolnika wynikające z tej umowy przechodzą na tę osobę. Umowa rozwiązuje się z upływem 12 miesięcy, na które ją zawarto, „chyba że osoba obejmująca gospodarstwo rolne w posiadanie wypowie ją na piśmie”. Wypowiedzenie jest więc uprawnieniem nowego posiadacza; umowa rozwiązuje się wtedy z dniem wskazanym w wypowiedzeniu (nie wcześniejszym niż dzień jego złożenia), a gdy dnia nie wskazano – z dniem wypowiedzenia. Kto wypowie umowę, musi zawrzeć nową najpóźniej w ostatnim dniu przed rozwiązaniem wypowiedzianej (art. 47 ust. 4).",
+    "whyOthersWrong": {
+     "o1": "Zmiana posiadacza nie rozwiązuje umowy z mocy prawa. Przeciwnie, art. 47 ust. 2 przenosi prawa i obowiązki z umowy na nowego posiadacza, a umowa trwa do końca okresu, na który ją zawarto, chyba że zostanie wypowiedziana.",
+     "o3": "Prawo wypowiedzenia ustawa przyznaje wyłącznie osobie obejmującej gospodarstwo w posiadanie. Dotychczasowy posiadacz przestaje być stroną umowy, bo jego prawa i obowiązki przechodzą na nabywcę; musi jedynie w ciągu 14 dni zawiadomić zakład ubezpieczeń o zmianie posiadacza (art. 48 ust. 1).",
+     "o4": "Ustawa nie nakłada obowiązku wypowiedzenia. Nowy posiadacz może korzystać z przejętej umowy do końca okresu ubezpieczenia; wypowiedzenie jest jego wyborem („chyba że … wypowie ją na piśmie”)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 47 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 47 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 48 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Art. 47 ust. 2 ma brzmienie nadane ustawą z 5.08.2025 r. (Dz.U. 2025 poz. 1175, w życiu od 10.09.2025 r.). Poprzednie brzmienie (t.j. Dz.U. 2025 poz. 367, sprawdzone) również przyznawało prawo wypowiedzenia osobie obejmującej gospodarstwo; zmiana dotyczyła tylko dnia rozwiązania umowy (wcześniej: z dniem wypowiedzenia). Odpowiedź dla egzaminu z 2024 r. jest taka sama."
+  },
+  {
+   "id": "q_000194",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie w sprawie obowiązkowego OC zarządcy nieruchomości określa zakres tego ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną – równowartość 50 000 euro.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z 26 kwietnia 2019 r. wydano na podstawie art. 186 ust. 4 ustawy o gospodarce nieruchomościami, który upoważnia ministra do określenia szczegółowego zakresu ubezpieczenia, terminu powstania obowiązku ubezpieczenia oraz minimalnej sumy gwarancyjnej. Zgodnie z § 4 ust. 1 rozporządzenia minimalna suma gwarancyjna, czyli najniższa dopuszczalna górna granica odpowiedzialności ubezpieczyciela, wynosi równowartość w złotych 50 000 euro na jedno zdarzenie i na wszystkie zdarzenia w okresie ubezpieczenia nie dłuższym niż 12 miesięcy. Kwotę przelicza się po średnim kursie euro NBP ogłoszonym po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2). Pozostałe przepisy rozporządzenia dotyczą zakresu i wyłączeń (§ 2) oraz terminu powstania obowiązku (§ 3).",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie reguluje zwrotu składki. Zasadę zwrotu składki za okres niewykorzystanej ochrony przy wcześniejszym wygaśnięciu umowy zawiera art. 813 § 1 Kodeksu cywilnego.",
+     "o3": "Rozporządzenie nie zawiera zasad regresu. Prawo zakładu ubezpieczeń do żądania od ubezpieczonego zwrotu wypłaconego odszkodowania w obowiązkowych ubezpieczeniach OC zawodowych (np. przy rażącym niedbalstwie albo działaniu po użyciu alkoholu) wynika z art. 11 ust. 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK.",
+     "o4": "Rozporządzenie nie określa, kiedy umowa się rozwiązuje; ma tylko przepisy o przedmiocie regulacji, zakresie i wyłączeniach, terminie powstania obowiązku, minimalnej sumie gwarancyjnej i wejściu w życie. Upoważnienie z art. 186 ust. 4 ustawy o gospodarce nieruchomościami nie obejmuje przesłanek rozwiązania umowy."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej zarządcy nieruchomości",
+      "slug": "rozp_2019_802",
+      "provision": "§ 1; § 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2019/802",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami",
+      "slug": "ustawa_gospodarka_nieruchomosciami",
+      "provision": "art. 186 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/1997/741",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 813 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 11 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Rozporządzenie obowiązuje od 1.05.2019 r., bez późniejszych zmian."
+  },
+  {
+   "id": "q_000195",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Wspólną polisę CAR/EAR zawiera się zwykle na rachunek wszystkich uczestników inwestycji wskazanych w umowie: inwestora, generalnego wykonawcy i podwykonawców.",
+    "whyCorrect": "Ubezpieczenie CAR/EAR (Contractors' All Risks / Erection All Risks – ubezpieczenie budowy i montażu od wszystkich ryzyk) chroni roboty budowlano-montażowe, w których interes majątkowy ma jednocześnie kilka podmiotów. Dlatego polisę zawiera się zwykle na cudzy rachunek (art. 808 § 1 Kodeksu cywilnego): ubezpieczającym, czyli stroną płacącą składkę, jest jeden podmiot, np. inwestor albo generalny wykonawca, a ubezpieczonymi są wszyscy uczestnicy wskazani w umowie. Przykładowo Ogólne Warunki Ubezpieczenia ryzyk budowy-montażu WARTA (symbol C8392, obowiązujące od 17 maja 2026 r.) w § 2 ust. 2 pkt 55 definiują ubezpieczonego jako podmiot określony w umowie, „w tym inwestor (zamawiający), wykonawca, podwykonawca”, związany z realizacją ubezpieczonych robót, a § 1 ust. 5 dopuszcza zawarcie umowy na cudzy rachunek. Jedna wspólna polisa usuwa luki w ochronie i ogranicza spory między uczestnikami budowy o to, kto ma pokryć szkodę.",
+    "whyOthersWrong": {
+     "o2": "Inwestor jest typowym ubezpieczonym, ale nie jedynym: OWU CAR/EAR obejmują także wykonawców i podwykonawców, którzy do odbioru robót ponoszą ryzyko ich zniszczenia. Wyłącznie inwestor jest ubezpieczonym tylko w szczególnych rozszerzeniach, np. w ubezpieczeniu utraty przyszłego zysku inwestora (§ 2 ust. 2 pkt 55 OWU WARTA C8392).",
+     "o3": "Generalny wykonawca często zawiera polisę jako ubezpieczający, ale zwykle także na rachunek inwestora i podwykonawców. Ograniczenie kręgu ubezpieczonych tylko do niego przeczy idei wspólnej polisy dla całego projektu.",
+     "o4": "Słowo „jedynie” pomija inwestora i podwykonawców, którzy standardowo są ubezpieczonymi. Projektant nie jest typowym ubezpieczonym w polisie CAR/EAR; jego błędy zawodowe chroni zwykle odrębne ubezpieczenie OC zawodowej."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 1 ust. 5; § 2 ust. 2 pkt 55",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie z praktyki rynkowej. Definicja ubezpieczonego sprawdzona w aktualnych OWU WARTA C8392 (od 17.05.2026); podobne rozwiązania stosują inni ubezpieczyciele (np. wniosek InterRisk CAR/EAR z 02.2026 przewiduje role: zamawiający/inwestor, generalny wykonawca, podwykonawca). Konkretna polisa może zawęzić krąg ubezpieczonych."
+  },
+  {
+   "id": "q_000198",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Taryfy i wysokość składek we wszystkich ubezpieczeniach obowiązkowych, w tym w ubezpieczeniu budynków rolniczych, ustala zakład ubezpieczeń (art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych).",
+    "whyCorrect": "Ubezpieczenie budynków wchodzących w skład gospodarstwa rolnego od ognia i innych zdarzeń losowych jest ubezpieczeniem obowiązkowym na podstawie art. 4 pkt 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK. Art. 8 ust. 1 tej ustawy stanowi: „Taryfy oraz wysokość składek ubezpieczeniowych za ubezpieczenia obowiązkowe ustala zakład ubezpieczeń”. Taryfa to cennik ubezpieczyciela, czyli zasady i stawki, według których oblicza on składkę. Każdy zakład sam kalkuluje więc składkę, a rolnik może wybrać ubezpieczyciela (art. 5 ust. 1), który – jeśli prowadzi takie ubezpieczenia – nie może odmówić zawarcia umowy (art. 5 ust. 2).",
+    "whyOthersWrong": {
+     "o2": "Ustawa o ubezpieczeniach obowiązkowych wskazuje jedynie, kto ustala składkę – zakład ubezpieczeń (art. 8 ust. 1) – ale sama nie określa jej wysokości ani stawek.",
+     "o3": "Kodeks cywilny zawiera tylko ogólne zasady dotyczące składki, np. że oblicza się ją za czas trwania odpowiedzialności ubezpieczyciela i kiedy należy ją zapłacić (art. 813), ale nie określa wysokości składek w żadnym ubezpieczeniu.",
+     "o4": "Ustawa nie upoważnia ministra do określania składek płaconych przez rolników. Rozporządzenia ministra właściwego do spraw instytucji finansowych wydawane na jej podstawie dotyczą np. procentu składki, którą zakłady ubezpieczeń wpłacają na rzecz Ubezpieczeniowego Funduszu Gwarancyjnego (art. 117 ust. 5), a to zupełnie inna składka."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 8 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 5 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 117 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 813",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Przeszukano ustawę pod kątem wszystkich upoważnień „w drodze rozporządzenia” – żadne nie dotyczy składki płaconej przez ubezpieczającego w ubezpieczeniu budynków rolniczych. Art. 8 ust. 2 i 3 są uchylone."
+  },
+  {
+   "id": "q_000200",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Abandon to zrzeczenie się przez ubezpieczającego praw do przedmiotu ubezpieczenia na rzecz ubezpieczyciela w zamian za zapłatę pełnej sumy ubezpieczenia – instytucja ubezpieczenia morskiego, typowa dla casco statku (art. 330 Kodeksu morskiego).",
+    "whyCorrect": "Abandon uregulowano w Kodeksie morskim, w tytule o ubezpieczeniu morskim (rozdział „Abandon przedmiotu ubezpieczenia”). Zgodnie z art. 330 § 1 ubezpieczający może, zrzekając się na rzecz ubezpieczyciela praw do przedmiotu ubezpieczenia, żądać zapłaty pełnej sumy ubezpieczenia, jeżeli całkowita strata jest nieunikniona albo zapobieżenie jej wymagałoby wydatków niewspółmiernie wysokich wobec wartości przedmiotu. Art. 330 § 2 wymienia typowe sytuacje dotyczące statku: zaginięcie bez wieści, zabranie jako łup lub zagarnięcie przez piratów, wypadek, po którym statek jest niezdatny do naprawy albo niewart naprawy. Dlatego abandon kojarzy się przede wszystkim z casco morskim, czyli ubezpieczeniem samego statku; przepis stosuje się odpowiednio także do ładunku (art. 330 § 3). Abandon zgłasza się na piśmie w ciągu 6 miesięcy (art. 331), a prawa do przedmiotu przechodzą na ubezpieczyciela z chwilą przyjęcia abandonu (art. 334).",
+    "whyOthersWrong": {
+     "o1": "W ubezpieczeniu odpowiedzialności cywilnej ubezpieczyciel płaci za szkody wyrządzone osobom trzecim, więc nie ma rzeczy (przedmiotu ubezpieczenia), której ubezpieczający mógłby się zrzec na rzecz ubezpieczyciela.",
+     "o2": "Abandon nie jest instytucją ubezpieczeń ryzyk politycznych. Choć jedną z jego przesłanek bywa zabranie statku jako łupu, abandon uregulowano wyłącznie w przepisach o ubezpieczeniu morskim (art. 330 Kodeksu morskiego).",
+     "o3": "W ubezpieczeniach budowlano-montażowych szkody rozlicza się według OWU, zwykle jako koszt naprawy lub odtworzenia robót. Zrzeczenie się przedmiotu ubezpieczenia na rzecz ubezpieczyciela przewiduje Kodeks morski tylko dla ubezpieczenia morskiego."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 330 § 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 331 § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 334 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Abandon dotyczy też ładunku (cargo), ale wśród opcji jedynie casco morskie odnosi się do ubezpieczenia morskiego. Późniejsza zmiana Kodeksu morskiego (Dz.U. 2026 poz. 1004, od 27.08.2026) nie dotyczy art. 330–335."
+  },
+  {
+   "id": "q_000204",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Minimalną sumę gwarancyjną w SDR określa rozporządzenie o obowiązkowym OC operatora systemu bezzałogowego statku powietrznego (drona) o masie startowej od 0,25 kg do 20 kg: równowartość 50 000 SDR na jedno zdarzenie.",
+    "whyCorrect": "Art. 209 ust. 1a Prawa lotniczego nakłada na operatorów systemów bezzałogowych statków powietrznych o masie startowej od 0,25 kg do 20 kg obowiązek ubezpieczenia OC za szkody związane z wykonywanymi operacjami, a art. 209 ust. 8 upoważnia ministra do określenia minimalnej sumy gwarancyjnej. Na tej podstawie wydano rozporządzenie Ministra Finansów i Gospodarki z 24 października 2025 r. (obowiązuje od 13 listopada 2025 r.), którego § 4 ust. 1 stanowi, że minimalna suma gwarancyjna wynosi równowartość w złotych 50 000 SDR na jedno zdarzenie w okresie ubezpieczenia nie dłuższym niż 12 miesięcy. Kwotę przelicza się po średnim kursie SDR ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2). SDR (Special Drawing Rights, specjalne prawa ciągnienia) to jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego, typowa dla prawa lotniczego i przewozowego.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie w sprawie obowiązkowego OC podmiotu wykonującego działalność leczniczą określa minimalne sumy gwarancyjne w euro, np. 100 000 euro na jedno zdarzenie i 500 000 euro na wszystkie zdarzenia (§ 3 ust. 1 pkt 1), a nie w SDR.",
+     "o3": "Nie znalazłem przepisu ustanawiającego obowiązkowe OC właścicieli aptek z minimalną sumą gwarancyjną określoną w SDR; OC apteki jest na rynku oferowane jako ubezpieczenie dobrowolne. Nie może to więc być ubezpieczenie z sumą wyrażoną w SDR.",
+     "o4": "Rozporządzenie w sprawie obowiązkowego OC komorników sądowych określa minimalną sumę gwarancyjną w euro: równowartość 100 000 euro na jedno zdarzenie (§ 4 ust. 1), a nie w SDR."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego",
+      "slug": "rozp_2025_1485",
+      "provision": "§ 2 ust. 1; § 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2025/1485",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 3 lipca 2002 r. Prawo lotnicze",
+      "slug": "prawo_lotnicze",
+      "provision": "art. 209 ust. 1a i ust. 8",
+      "url": "https://eli.gov.pl/eli/DU/2002/1112",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą",
+      "slug": "rozp_2019_866",
+      "provision": "§ 3 ust. 1 pkt 1 i ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2019/866",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 25 czerwca 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej komorników sądowych",
+      "slug": "rozp_2019_1321",
+      "provision": "§ 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/1321",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Rozporządzenie o OC operatora drona obowiązuje od 13.11.2025 r., więc było w mocy w dniu egzaminu (14.07.2026). Opcja o OC właścicieli aptek: nie znaleziono przepisu ustanawiającego takie ubezpieczenie obowiązkowe (brak takiego aktu w bibliotece; źródła rynkowe, np. PZU, opisują OC apteki jako dobrowolne; możliwe obowiązki umowne wobec NFZ nie są przepisem o sumie w SDR)."
+  },
+  {
+   "id": "q_000206",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Katalog szkód wyłączonych z obowiązkowego OC adwokatów zawiera rozporządzenie Ministra Finansów z 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia OC adwokatów (§ 2 ust. 2).",
+    "whyCorrect": "Prawo o adwokaturze w art. 8a ust. 1 nakłada na adwokata obowiązek ubezpieczenia OC za szkody wyrządzone przy wykonywaniu czynności zawodowych, a w art. 8b upoważnia ministra właściwego do spraw instytucji finansowych do określenia w rozporządzeniu szczegółowego zakresu tego ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej. Wydane na tej podstawie rozporządzenie Ministra Finansów z 11 grudnia 2003 r. w § 2 ust. 2 wylicza szkody nieobjęte ubezpieczeniem: szkody w mieniu wyrządzone osobom bliskim (np. małżonkowi, wstępnym, zstępnym, rodzeństwu) lub innemu ubezpieczonemu będącemu wspólnikiem, szkody wyrządzone po skreśleniu z listy adwokatów lub w okresie zawieszenia prawa do wykonywania zawodu oraz szkody powstałe wskutek działań wojennych, stanu wojennego, rozruchów, zamieszek i aktów terroru. Poza tym katalogiem ubezpieczyciel nie może umownie ograniczyć wypłaty odszkodowań (§ 2 ust. 3).",
+    "whyOthersWrong": {
+     "o1": "Nie ma ustawy o takiej nazwie – zawód adwokata reguluje ustawa Prawo o adwokaturze. Ustawa ta jedynie wprowadza obowiązek ubezpieczenia (art. 8a) i odsyła do rozporządzenia (art. 8b), nie wymieniając wyłączeń.",
+     "o2": "Takie zarządzenie nie istnieje. Ustawa (art. 8b Prawa o adwokaturze) powierza określenie zakresu ubezpieczenia rozporządzeniu ministra właściwego do spraw instytucji finansowych, a nie Prezesowi Rady Ministrów.",
+     "o3": "Ustawa o dystrybucji ubezpieczeń (tak brzmi jej prawidłowa nazwa) reguluje zasady sprzedaży ubezpieczeń przez zakłady ubezpieczeń, agentów i brokerów, a nie zakres obowiązkowego OC adwokatów."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej adwokatów",
+      "slug": "rozp_2003_2134",
+      "provision": "§ 2 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/2134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 26 maja 1982 r. Prawo o adwokaturze",
+      "slug": "prawo_o_adwokaturze",
+      "provision": "art. 8a ust. 1; art. 8b",
+      "url": "https://eli.gov.pl/eli/DU/1982/124",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Rozporządzenie z 2003 r. nadal obowiązuje (bez zmian). Ustawa z 4.09.2026 r. (Dz.U. 2026 poz. 1290, od 17.10.2026) zmieniła tylko art. 8a ust. 3 (kontrola przez okręgowe rady) i dodała m.in. umowy generalne NRA; art. 8b bez zmian. Uwaga: analogiczne rozporządzenie dla radców prawnych (Dz.U. 2003 poz. 2135) zostaje zastąpione 19.12.2026 r. nowym (Dz.U. 2026 poz. 1652) – dla adwokatów takiej zmiany nie ma."
+  }
+ ]
+}

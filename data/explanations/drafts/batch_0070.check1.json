@@ -1,0 +1,85 @@
+{
+ "batch": 70,
+ "results": [
+  {
+   "id": "q_000637",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano w research/law/ustawa_dzialalnosc_ubezpieczeniowa/text.txt (załącznik): dział II gr. 3 = casco pojazdów lądowych z wyjątkiem szynowych (pojazdy samochodowe; pojazdy lądowe bez własnego napędu), gr. 4 = casco pojazdów szynowych, gr. 5 = casco statków powietrznych, gr. 10 = OC pojazdów lądowych z napędem własnym łącznie z OC przewoźnika, gr. 14 = kredyt; dział I gr. 3 = UFK/indeksy. Zmiany DU/2026/846, 176, 644 nie dotyczą załącznika. Bliźniacze pytanie q_001885 z kluczem KNF potwierdza treść gr. 3 działu I.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000640",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 276 ust. 10 UDUiR zgodny z cytatem. Rozporządzenie spoza biblioteki sprawdzone w api.sejm.gov.pl/eli/acts/DU/2025/505 oraz w tekście PDF: Rozporządzenie Ministra Finansów z dnia 10 lutego 2025 r., Dz.U. 2025 poz. 505, ogłoszone 17.04.2025, wejście w życie 18.05.2025, status obowiązujący (IN_FORCE), podstawa prawna art. 276 ust. 10; § 1 i § 38 brzmią tak, jak podano; § 3 określa dopuszczalne lokaty środków UFK. URL-e działają (HTTP 200).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000696",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o3 prawidłowa i zgodna z linią KNF (bliźniacze q_001555 z kluczem KNF: „Wizerunek twarzy i dane daktyloskopijne to: dane biometryczne”; q_002080: wszystkie przesłanki łącznie). Cytaty art. 4 pkt 1, 13, 14 i art. 9 ust. 1–2 RODO zgodne z tekstem; brak późniejszych wersji skonsolidowanych RODO (sprawdzone w Urzędzie Publikacji UE). Problem: uzasadnienie odrzucenia opcji o „zwykłej” danej osobowej jest kategoryczne („nie jest to więc »zwykła« dana osobowa spoza szczególnych kategorii”) i całe wyjaśnienie pomija zastrzeżenie z motywu 51 RODO (zweryfikowany dosłownie: „fotografie są objęte definicją »danych biometrycznych« tylko w przypadkach, gdy są przetwarzane specjalnymi metodami technicznymi, umożliwiającymi jednoznaczną identyfikację osoby fizycznej lub potwierdzenie jej tożsamości”). Uczący się wyniesie błędny wniosek, że każde zdjęcie twarzy jest daną szczególnej kategorii z art. 9. Autor sam odnotował ten niuans w notes, ale nie w tekście dla użytkownika.",
+   "suggestedFix": "1) whyCorrect – dodać zdanie (będzie 5 zdań): „Trzeba przy tym pamiętać o motywie 51 RODO: fotografie są objęte definicją danych biometrycznych tylko wtedy, gdy są przetwarzane specjalnymi metodami technicznymi umożliwiającymi jednoznaczną identyfikację osoby lub potwierdzenie jej tożsamości (np. w systemie rozpoznawania twarzy) – pytanie odnosi się do wizerunku twarzy w tym właśnie znaczeniu z art. 4 pkt 14.” 2) whyOthersWrong.o2 – zastąpić: „W definicji danych biometrycznych (art. 4 pkt 14 RODO) wizerunek twarzy jest wprost wymieniony jako przykład, a dane biometryczne przetwarzane w celu jednoznacznego zidentyfikowania osoby należą do szczególnych kategorii z art. 9 ust. 1 – dlatego w ujęciu przepisów, do których odwołuje się pytanie, nie jest to odpowiedź prawidłowa. W praktyce zwykłe zdjęcie twarzy, którego nie przetwarza się specjalnymi metodami technicznymi służącymi identyfikacji, pozostaje jednak „zwykłą” daną osobową (motyw 51 RODO).” 3) sources – dodać: RODO, motyw 51, URL https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32016R0679 (tekst w bibliotece nie zawiera motywów)."
+  },
+  {
+   "id": "q_000703",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano: art. 3 ust. 1 pkt 40 (ryzyko operacyjne), pkt 39, 41, 42, 43 oraz art. 47 ust. 2 UDUiR; art. 3 pkt 1 i art. 6 ust. 1 DORA – treść zgodna z opisem. Żaden przepis nie mówi dosłownie o „części ryzyka operacyjnego”, ale wniosek wynika wprost z definicji ryzyka operacyjnego (straty z działań systemów/zdarzeń zewnętrznych) i z DORA (m.in. zmieniany przez DORA przepis mówi o „ryzykach operacyjnych ... innych niż ryzyka związane z ICT”); pozostałe opcje nie dają się obronić. Tekst nie zawyża pewności.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000759",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano: załącznik dział I gr. 3, art. 3 ust. 1 pkt 50, art. 23 ust. 2 pkt 4, art. 276 ust. 7, art. 277 ust. 3 pkt 6 UDUiR – istnieją, obowiązują i mają podaną treść; późniejsze zmiany ich nie dotyczą.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000766",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Te same przepisy co w q_000759 – zweryfikowane; wszystkie trzy błędne opcje omówione poprawnie.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000774",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano w tekście DORA: art. 2 ust. 1 lit. o), art. 2 ust. 3 lit. e), art. 3 pkt 60, 63, 64 (progi: <250 osób, obrót ≤ 50 mln EUR lub bilans ≤ 43 mln EUR), art. 64 (stosowanie od 17.01.2025). Urząd Publikacji UE nie wykazuje wersji skonsolidowanej późniejszej niż 02022R2554-20221227.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000781",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o1 prawidłowa (art. 103 UDUiR dosłownie; bliźniacze q_000977 z kluczem KNF). Problem: w whyCorrect dopisek przypisany art. 102 – „członkowie są jednocześnie ubezpieczonymi i współwłaścicielami towarzystwa” – jest nieprecyzyjny prawnie: (1) art. 102 tego nie stanowi; (2) według art. 111 ust. 1 członkostwo jest związane z zawarciem umowy ubezpieczenia, czyli dotyczy ubezpieczającego, a nie „ubezpieczonego” (to różne pojęcia egzaminacyjne), i to tylko „jeżeli statut nie stanowi inaczej”; (3) TUW ma osobowość prawną (art. 105 ust. 2) i samo jest właścicielem majątku – członkowie nie są „współwłaścicielami” w sensie prawnym; (4) TUW może też ubezpieczać osoby niebędące członkami (art. 111 ust. 2). Pozostałe elementy (art. 103, opisy trzech błędnych opcji) poprawne.",
+   "suggestedFix": "Zastąpić pierwsze zdanie whyCorrect: „Zgodnie z art. 102 ustawy o działalności ubezpieczeniowej i reasekuracyjnej towarzystwem ubezpieczeń wzajemnych (TUW) jest zakład ubezpieczeń, który ubezpiecza swoich członków na zasadzie wzajemności; członkostwo – jeżeli statut nie stanowi inaczej – uzyskuje się przez zawarcie umowy ubezpieczenia (art. 111 ust. 1).” Do sources dodać art. 111 ust. 1 UDUiR (ten sam akt i URL)."
+  },
+  {
+   "id": "q_000786",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 34 ust. 1 i 2 UDUiR zgodne z cytatem i opisem; obowiązują, późniejsze zmiany ich nie dotyczą. Bliźniacze q_001066 i q_001312 z kluczem KNF potwierdzają odpowiedź (ciąża i macierzyństwo).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000808",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Merytorycznie poprawne: art. 98b ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK zacytowany dosłownie, art. 98 ust. 1 i art. 102a ust. 1 oraz art. 9 ust. 1 i ust. 2 lit. f), g) RODO zgodne; zmiana DU/2025/1843 nie dotyczy tych przepisów. Drobiazg redakcyjny: skrót „nieubezpieczonych sprawców” – ustawa mówi o nieustalonej tożsamości posiadacza/kierującego oraz o posiadaczu pojazdu (rolniku) bez obowiązkowego OC (art. 98 ust. 1 pkt 1 i 3).",
+   "suggestedFix": "Opcjonalnie: „...za szkody na osobie, gdy nie ustalono tożsamości sprawcy albo posiadacz pojazdu (lub rolnik) nie miał obowiązkowego ubezpieczenia OC (art. 98 ust. 1)...”."
+  }
+ ]
+}

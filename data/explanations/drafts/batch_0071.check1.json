@@ -1,0 +1,85 @@
+{
+ "batch": 71,
+ "results": [
+  {
+   "id": "q_000592",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Answer o4 is the best-supported one, but the sources do not settle it: there is no KNF key, Chubb OWU I/2026 § 8 ust. 2 allow only replacement (new) value, while Warta C8042 § 7 ust. 3 list 'Wartości odtworzeniowej (O) albo Wartości księgowej brutto (KB)' as two equal bases, and KB (§ 2 ust. 2 pkt 32: initial book value with revaluations, i.e. without depreciation) is exactly option o3. The text overstates certainty: (1) the o3 entry says KB is 'rozwiązanie alternatywne, a nie zwyczajowa reguła' with no source for what is customary; (2) whyCorrect says Warta 'wskazują ją jako podstawę ustalania sumy ubezpieczenia (§ 7 ust. 3 pkt 1)', which hides that pkt 2 gives KB the same rank; (3) the o2 entry says OWU use actual value 'najwyżej przy wyliczaniu odszkodowania za szkodę całkowitą starszej maszyny', but Chubb § 15 ust. 2-3 use wartość rzeczywista for every total loss and for non-restoration with no age condition (only Warta § 8 ust. 3 pkt 1 has the 5-year limit); the same entry also equates market value with the OWU 'wartość rzeczywista' (replacement value less technical wear), which is only an approximation. All quoted OWU provisions exist and both PDFs open (HTTP 200); art. 824 § 1 k.c. is quoted correctly. Further OWU could not be sampled because the session's web-search budget was used up.",
+   "suggestedFix": "Keep o4 but mark the question needs_review and do not present the answer as settled. whyCorrect: say that Chubb § 8 ust. 2 require replacement (new) value, and that Warta § 7 ust. 3 allow either replacement value (pkt 1) or gross book value (pkt 2); add that the word 'zwyczajowo' and the reason given in the answer text (being able to buy a new machine of similar parameters) point to replacement value, and that KNF published no key. o3: replace 'a nie zwyczajowa reguła' with a neutral statement, e.g. 'Część OWU (np. Warta C8042, § 7 ust. 3 pkt 2) dopuszcza ją na równi z wartością odtworzeniową, ale wartość księgowa to historyczny koszt nabycia, który przy wzroście cen może nie wystarczyć na nową maszynę – dlatego za wzorcową podstawę przyjmuje się wartość odtworzeniową'. o2: 'OWU stosują wartość rzeczywistą (odtworzeniową pomniejszoną o zużycie techniczne) przy ustalaniu odszkodowania za szkodę całkowitą – Chubb § 15 ust. 2 zawsze, Warta § 8 ust. 3 pkt 1 dla maszyn starszych niż 5 lat – a nie jako podstawę sumy ubezpieczenia'; add Chubb § 15 and Warta § 8 ust. 3 to sources."
+  },
+  {
+   "id": "q_000597",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o4 is correct (rozp. 2018/1085 t.j. Dz.U. 2025 poz. 1466 § 4 ust. 1-2: 1 564 610 / 2 315 610 euro; aviation rozp. 2013/67 § 4-8 and nuclear rozp. 2011/1217 § 2 use SDR; no later amendments). Problem in the o1 entry: it gives '400 000 SDR na jedno zdarzenie (§ 2)' as the minimum sum for OC of a nuclear installation operator without the scope limit. § 2 covers only a research reactor, an installation storing material from a research reactor, and transport of that material; for other nuclear installations art. 103 ust. 6 Prawa atomowego (t.j. Dz.U. 2026 poz. 1; not changed by Dz.U. 2026 poz. 1097) sets 300 000 000 SDR. A learner would memorise a wrong general amount. Minor: IDD art. 10 ust. 4 and rozp. delegowane (UE) 2024/896 are cited in whyCorrect but missing from sources (dyrektywa_idd is in the library and confirms the amounts).",
+   "suggestedFix": "o1: 'Rozporządzenie z 14 września 2011 r. określa minimalną sumę gwarancyjną w SDR (specjalnych prawach ciągnienia – jednostce rozrachunkowej MFW): 400 000 SDR na jedno zdarzenie dla reaktora badawczego, urządzenia przechowującego lub składującego materiał jądrowy z takiego reaktora oraz transportu tego materiału (§ 2). Dla pozostałych urządzeń jądrowych minimalną sumę – 300 000 000 SDR – określa art. 103 ust. 6 Prawa atomowego. W obu przypadkach nie jest to euro.' Add sources: Prawo atomowe art. 103 ust. 6-7 (https://eli.gov.pl/eli/DU/2001/18) and dyrektywa (UE) 2016/97 art. 10 ust. 4 (slug dyrektywa_idd)."
+  },
+  {
+   "id": "q_000600",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o2 matches the KNF key and the cited provisions say what is claimed (k.c. art. 353¹, art. 805 § 1; ustawa o działalności ubezpieczeniowej i reasekuracyjnej art. 4 ust. 7 pkt 1 and załącznik dział II grupa 15 'Gwarancja ubezpieczeniowa'; no relevant later amendments). Minor wording: the summary says the guarantee 'nie ma w polskim prawie ustawowej regulacji ani definicji' as an absolute, while special statutes regulate fragments of particular guarantees (e.g. ustawa o ubezpieczeniach gwarantowanych przez Skarb Państwa art. 12a – KUKE's rights against the zleceniodawca; ustawa o imprezach turystycznych – content of the tour operator's guarantee). None of them defines the contract or its essential terms, so the conclusion stands.",
+   "suggestedFix": "Summary: 'Gwarancja ubezpieczeniowa nie ma w polskim prawie ogólnej ustawowej regulacji ani definicji (ustawy tylko o niej wspominają lub regulują wycinkowo szczególne gwarancje), dlatego jest umową nienazwaną, zawieraną na podstawie zasady swobody umów.'"
+  },
+  {
+   "id": "q_000602",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000603",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o1 is correct: art. 46a ust. 3 ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783) is quoted accurately; art. 46a ust. 1, art. 46 ust. 1, art. 28a ust. 3 and art. 62a ust. 3 say what is claimed; later amendment Dz.U. 2025 poz. 1843 does not touch them. Minor: art. 46 ust. 1, art. 28a ust. 3 and art. 62a ust. 3 are cited in whyCorrect but missing from the sources list.",
+   "suggestedFix": "Add art. 46 ust. 1, art. 28a ust. 3 and art. 62a ust. 3 to sources (same act, same URL)."
+  },
+  {
+   "id": "q_000605",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o2 is correct and Warta C8042 § 9 ust. 2 pkt 5 and pkt 9 say what is claimed. Problem in whyCorrect sentence 1: 'ubezpieczyciel pokrywa utracony zysk brutto i stałe koszty działalności' treats fixed costs as something separate from gross profit. In the cited OWU 'Zysk brutto obejmuje swoim zakresem wszystkie rodzaje Kosztów stałych' (§ 9 ust. 2 pkt 14); what is covered in addition are Zwiększone koszty działalności (§ 9 ust. 2 pkt 11 and 13, § 10 ust. 2). The sentence teaches a wrong meaning of 'zysk brutto' in BI insurance.",
+   "suggestedFix": "Replace sentence 1 with: 'W ubezpieczeniu utraty zysku (business interruption, BI) ubezpieczyciel pokrywa utratę zysku brutto – czyli zysku razem z kosztami stałymi, które firma ponosi mimo przestoju – oraz zwiększone koszty działalności, gdy szkoda w mieniu spowoduje przerwę lub zakłócenia działalności.' Add § 9 ust. 2 pkt 14 and § 10 to the Warta source."
+  },
+  {
+   "id": "q_000606",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o3 is correct: rozp. Dz.U. 2017 poz. 141 § 4 ust. 1-2 (250 000 euro, NBP average rate first published in the year of the contract) is in force and unamended; art. 26 ust. 2b ustawy o bezpieczeństwie morskim is the legal basis as stated. Minor: art. 26 ust. 2b is cited in whyCorrect but missing from the sources list.",
+   "suggestedFix": "Add to sources: Ustawa z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim, art. 26 ust. 2a-2b, slug ustawa_bezpieczenstwo_morskie, https://eli.gov.pl/eli/DU/2011/1368."
+  },
+  {
+   "id": "q_000607",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o1 is correct: art. 31 ust. 3 (unchanged by Dz.U. 2025 poz. 1175 and poz. 1843) requires the new owner to conclude the contract on the day ownership passes, not later than when the vehicle is put into traffic; art. 31 ust. 1 and art. 29 ust. 3 say what is claimed. Minor wording: the last sentence of whyCorrect starts 'Ten sam przepis', directly after a sentence about art. 31 ust. 1, although the rule on taking over possession is in art. 31 ust. 3 zdanie drugie.",
+   "suggestedFix": "Change 'Ten sam przepis nakłada...' to 'Art. 31 ust. 3 nakłada też analogiczny obowiązek na osobę, która przejęła posiadanie pojazdu bez przejścia własności – zawiera ona umowę w dniu wejścia w posiadanie.'"
+  },
+  {
+   "id": "q_000608",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000613",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o1 matches the KNF key; Kodeks morski art. 330 § 1-2, art. 331 § 1-2 and art. 334 § 1 say what is claimed (t.j. Dz.U. 2023 poz. 1309; amendment Dz.U. 2026 poz. 1004 only adds art. 37a). Minor: 'w ciągu 6 miesięcy (art. 331)' omits the starting point – the day the insured learned of the circumstances justifying abandon (art. 331 § 2).",
+   "suggestedFix": "'Abandon zgłasza się na piśmie, nie później niż w ciągu 6 miesięcy od dnia, w którym ubezpieczający dowiedział się o okolicznościach go uzasadniających (art. 331 § 1 i 2)...'"
+  }
+ ]
+}

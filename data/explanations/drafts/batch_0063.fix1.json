@@ -1,0 +1,223 @@
+{
+ "batch": 63,
+ "questions": [
+  {
+   "id": "q_000509",
+   "finalOptionId": "o3",
+   "confidence": "high",
+   "explanation": {
+    "summary": "Gdy ubezpieczający podał nieprawdziwe odpowiedzi na pytania ubezpieczyciela, ubezpieczyciel nie odpowiada za skutki okoliczności, których nie podano mu do wiadomości, a przy winie umyślnej domniemywa się, że wypadek jest ich skutkiem (art. 815 § 3 k.c.).",
+    "whyCorrect": "Art. 815 § 1 k.c. nakłada na ubezpieczającego obowiązek podania wszystkich znanych mu okoliczności, o które ubezpieczyciel pytał w formularzu oferty albo przed zawarciem umowy w innych pismach. Skutek naruszenia tego obowiązku określa art. 815 § 3 zdanie pierwsze k.c.: ubezpieczyciel nie ponosi odpowiedzialności za skutki okoliczności, które z naruszeniem tych przepisów nie zostały podane do jego wiadomości. Zwolnienie jest więc ograniczone – obejmuje tylko wypadki będące skutkiem zatajonych lub przeinaczonych okoliczności. Przy winie umyślnej, jak w pytaniu, art. 815 § 3 zdanie drugie k.c. dodaje domniemanie: w razie wątpliwości przyjmuje się, że wypadek i jego następstwa są skutkiem tych okoliczności. Domniemanie to założenie przyjmowane przez prawo, dopóki ktoś nie wykaże czegoś innego – ubezpieczający może więc dowodzić, że wypadek nie miał związku z nieprawdziwymi odpowiedziami.",
+    "whyOthersWrong": {
+     "o1": "Kodeks cywilny nie przewiduje zwolnienia „zawsze bez żadnych ograniczeń”. Nawet przy winie umyślnej zwolnienie dotyczy tylko skutków niepodanych okoliczności (art. 815 § 3 k.c.), a umyślność rodzi jedynie domniemanie związku, które można obalić.",
+     "o2": "Trzyletni termin pochodzi z art. 834 k.c. i działa odwrotnie: dotyczy tylko ubezpieczeń na życie i oznacza, że jeżeli do wypadku doszło po upływie trzech lat od zawarcia umowy, ubezpieczyciel nie może już podnieść zarzutu podania nieprawdziwych wiadomości (umowa lub OWU mogą ten termin skrócić). Nie daje on nieograniczonego zwolnienia w pierwszych trzech latach – także przy wypadku w tym okresie obowiązuje ograniczenie z art. 815 § 3 k.c.",
+     "o4": "Kodeks cywilny nie uzależnia zwolnienia od wykazania, że przy prawdziwych odpowiedziach ubezpieczyciel nie zawarłby umowy. Decyduje związek między niepodanymi okolicznościami a wypadkiem (art. 815 § 3 k.c.), a nie hipotetyczna decyzja o przyjęciu ryzyka."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 815 § 1 i § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 834",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Poprawiono tylko uzasadnienie wariantu o trzech latach: art. 834 k.c. wiąże zakaz podnoszenia zarzutu z datą wypadku („jeżeli do wypadku doszło po upływie lat trzech od zawarcia umowy ubezpieczenia na życie”), a nie z chwilą podnoszenia zarzutu; dodano, że umowa lub OWU mogą ten termin skrócić (art. 834 zd. 2 k.c.). Brzmienie sprawdzone w research/law/kodeks_cywilny/text.txt. Odpowiedź bez zmian."
+  },
+  {
+   "id": "q_000542",
+   "finalOptionId": "o3",
+   "confidence": "low",
+   "explanation": {
+    "summary": "Roszczenia z umowy ubezpieczenia przedawniają się z upływem 3 lat (art. 819 § 1 k.c.), liczonych od wymagalności roszczenia (art. 120 § 1 k.c.), czyli od dnia, w którym ubezpieczyciel musiałby zapłacić, gdyby szkodę zgłoszono najwcześniej, jak to możliwe – żaden z podanych wariantów nie oddaje tej reguły dokładnie.",
+    "whyCorrect": "Art. 819 § 1 k.c. stanowi, że roszczenia z umowy ubezpieczenia przedawniają się z upływem lat trzech (przedawnienie oznacza, że po tym czasie ten, przeciwko komu przysługuje roszczenie, może uchylić się od zapłaty, podnosząc zarzut przedawnienia – art. 117 § 2 k.c.). Przepis ten nie określa początku terminu, więc stosuje się art. 120 § 1 k.c.: bieg przedawnienia zaczyna się od dnia, w którym roszczenie stało się wymagalne (czyli od kiedy można żądać zapłaty), a gdy wymagalność zależy od czynności uprawnionego – od dnia, w którym roszczenie stałoby się wymagalne, gdyby podjął ją w najwcześniej możliwym terminie. Świadczenie ubezpieczyciela staje się wymagalne dopiero po zawiadomieniu go o wypadku – ma on na zapłatę 30 dni od otrzymania zawiadomienia (art. 817 § 1 k.c.) – więc 3 lata liczy się tak, jakby szkodę zgłoszono najwcześniej, jak to możliwe. Ustawa nie mówi wprost, czy ten najwcześniejszy możliwy termin zależy od tego, kiedy uprawniony dowiedział się o szkodzie (w praktyce szkodę zgłasza się, gdy się o niej wie, ale przepis tego nie przesądza), dlatego zarówno liczenie 3 lat od dowiedzenia się o szkodzie, jak i od dnia jej powstania jest tylko przybliżeniem tej reguły (gdy o szkodzie wiadomo od razu, oba dają podobny wynik). Wybrano liczenie od dnia, w którym uprawniony dowiedział się o szkodzie, bo takie ujęcie Kodeks stosuje wprost np. przy czynach niedozwolonych, czyli szkodach wyrządzonych poza umową – 3 lata od dnia, w którym poszkodowany dowiedział się albo przy zachowaniu należytej staranności mógł się dowiedzieć o szkodzie i o osobie obowiązanej do jej naprawienia (art. 442[1] § 1 k.c.) – a do tych przepisów albo do przepisów o niewykonaniu zobowiązania odsyła art. 819 § 3 k.c. przy roszczeniu poszkodowanego do ubezpieczyciela odpowiedzialności cywilnej. Samo zgłoszenie roszczenia lub zdarzenia ubezpieczycielowi przerywa bieg przedawnienia, który zaczyna się na nowo od dnia otrzymania na piśmie jego oświadczenia o przyznaniu lub odmowie świadczenia (art. 819 § 4 k.c.).",
+    "whyOthersWrong": {
+     "o1": "Długość terminu się zgadza, ale nie jego początek: przedawnienie biegnie od wymagalności roszczenia (art. 120 § 1 k.c.), a roszczenie o świadczenie powstaje dopiero po zajściu wypadku. Liczenie terminu od zawarcia umowy mogłoby sprawić, że roszczenie przedawni się, zanim w ogóle dojdzie do szkody.",
+     "o2": "Dla roszczeń z umowy ubezpieczenia Kodeks cywilny przewiduje termin 3 lat, a nie 10 lat (art. 819 § 1 k.c.), i nie wiąże jego początku z końcem okresu ubezpieczenia. Dziesięć lat pojawia się w art. 442[1] § 1 k.c. jako górna granica trzyletniego terminu przy czynach niedozwolonych, liczona od dnia zdarzenia wywołującego szkodę.",
+     "o4": "Kodeks nie liczy przedawnienia roszczeń z umowy ubezpieczenia wprost od dnia powstania szkody, lecz od wymagalności roszczenia (art. 120 § 1 k.c.), która zależy od zgłoszenia wypadku ubezpieczycielowi (art. 817 § 1 k.c.). Wariant ten jest jednak bliski przepisom, bo przy zgłoszeniu w najwcześniej możliwym terminie bieg zaczyna się niedługo po zdarzeniu, i nie można wykluczyć, że to on był odpowiedzią oczekiwaną przez komisję."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 1, § 3 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 120 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 117 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 817 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 442[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Obniżono pewność tekstu zgodnie z uwagami sprawdzającego: (1) definicja przedawnienia poprawiona według art. 117 § 2 k.c. (dłużnik może uchylić się od zapłaty, podnosząc zarzut), zamiast „sąd nie zasądzi”; (2) przeformułowano wyprowadzanie kryterium wiedzy z art. 120 § 1 zd. 2 k.c. – tekst mówi teraz, że ustawa tego nie rozstrzyga (zgłaszanie szkody po dowiedzeniu się o niej podano tylko jako praktykę, której przepis nie przesądza), oba warianty („od dowiedzenia się” i „od powstania szkody”) są przybliżeniami, a wybór oparto na zbieżności brzmienia z regułą z art. 442[1] § 1 k.c.; (3) wariant „od dnia powstania szkody” nie jest już odrzucany kategorycznie; (4) dodano art. 442[1] § 1 k.c. (z pełnym kryterium: „dowiedział się albo przy zachowaniu należytej staranności mógł się dowiedzieć o szkodzie i o osobie obowiązanej”) jako przykład reguły opartej na wiedzy oraz art. 819 § 3 k.c. z zaznaczeniem, że odsyła do przepisów o czynach niedozwolonych albo o niewykonaniu zobowiązania; (5) w uzasadnieniu wariantu 10-letniego wskazano, skąd pochodzi liczba 10 lat (art. 442[1] § 1 zd. 2 k.c. – górna granica trzyletniego terminu deliktowego, liczona od zdarzenia; nie jest to najdłuższy termin deliktowy, bo § 2 przewiduje 20 lat przy przestępstwach). Wszystkie przepisy sprawdzone w research/law/kodeks_cywilny/text.txt. Odpowiedź bez zmian (o3, zgodna z drugim rozwiązującym), pewność niska – źródła nie rozstrzygają początku biegu terminu; wyszukiwarka internetowa była niedostępna (wyczerpany limit), a strony LEX zwróciły pustą treść, więc nie sprawdzono orzecznictwa ani publikacji Rzecznika Finansowego. Uwagi o statusie celowo nie umieszczono w tekście wyjaśnienia (status nadaje skrypt)."
+  },
+  {
+   "id": "q_000544",
+   "finalOptionId": "o4",
+   "confidence": "medium",
+   "explanation": {
+    "summary": "Świadome podanie nieprawdziwych informacji wpływających na ocenę ryzyka zwalnia ubezpieczyciela z odpowiedzialności za wypadki będące skutkiem tych okoliczności (art. 815 § 3 k.c.), a jeśli było podstępem, pozwala mu uchylić się od skutków zawarcia umowy (art. 86 k.c.) – w praktyce wycofać się z umowy i odmówić wypłaty.",
+    "whyCorrect": "Zgodnie z art. 815 § 1 i § 2[1] k.c. obowiązek podania znanych okoliczności, o które ubezpieczyciel pytał przed zawarciem umowy, ciąży na ubezpieczającym, a przy umowie na cudzy rachunek także na ubezpieczonym (chyba że nie wiedział o umowie). Gdy obowiązek ten naruszono, ubezpieczyciel nie ponosi odpowiedzialności za skutki niepodanych okoliczności, a przy winie umyślnej w razie wątpliwości przyjmuje się, że wypadek jest ich skutkiem (art. 815 § 3 k.c.) – jeżeli więc wypadek wynika z zatajonych lub przeinaczonych okoliczności, ubezpieczyciel może odmówić wypłaty świadczenia. Świadome wprowadzenie ubezpieczyciela w błąd może ponadto stanowić podstęp, który pozwala mu uchylić się od skutków prawnych własnego oświadczenia woli, czyli w praktyce wycofać się z umowy (art. 86 § 1 k.c.); robi się to pisemnym oświadczeniem w ciągu roku od wykrycia błędu (art. 88 k.c.). Spośród podanych możliwości tylko ta, która mówi o odstąpieniu od umowy i odmowie wypłaty świadczenia, oddaje te skutki. Trzeba jednak pamiętać, że Kodeks nie używa tu słowa „odstąpienie”, a w ubezpieczeniu na życie ubezpieczyciel nie może podnieść zarzutu podania nieprawdziwych wiadomości, jeżeli do wypadku doszło po upływie 3 lat od zawarcia umowy (umowa lub OWU mogą ten termin skrócić – art. 834 k.c.).",
+    "whyOthersWrong": {
+     "o1": "Możliwość żądania zmiany składki dotyczy ujawnienia okoliczności istotnie zmieniającej prawdopodobieństwo wypadku (art. 816 k.c.) i nie jest jedynym skutkiem świadomego podania nieprawdy. Przy umyślnym naruszeniu obowiązku informacyjnego ubezpieczyciel nie odpowiada za skutki zatajonych okoliczności (art. 815 § 3 k.c.), więc słowo „jedynie” czyni ten wariant błędnym.",
+     "o2": "Przepisy nie przewidują takiej reguły: jeżeli wypadek jest skutkiem zatajonych okoliczności, ubezpieczyciel nie ponosi odpowiedzialności i nie wypłaca odszkodowania (art. 815 § 3 k.c.), a mimo naruszenia odszkodowanie należy się tylko wtedy, gdy wypadek nie ma związku z tymi okolicznościami. Art. 815 k.c. nie przewiduje też wypowiedzenia umowy jako skutku podania nieprawdy; umowę zawartą na czas określony ubezpieczyciel może wypowiedzieć jedynie w przypadkach wskazanych w ustawie albo z ważnych powodów określonych w umowie lub OWU (art. 812 § 5 k.c.).",
+     "o3": "Kodeks cywilny nie przewiduje obniżenia odszkodowania o stałe 50% za podanie nieprawdziwych informacji. Skutkiem jest brak odpowiedzialności za skutki zatajonych okoliczności (art. 815 § 3 k.c.), a nie procentowe potrącenie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 815 § 1, § 2[1] i § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 86 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 88 § 1 i § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 5",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 816",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 834",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "(1) Art. 834 k.c. opisano zgodnie z brzmieniem: decyduje to, czy do wypadku doszło po upływie 3 lat od zawarcia umowy, a umowa lub OWU mogą termin skrócić. (2) Uzasadnienie wariantu o wypłacie i wypowiedzeniu przepisano: zwolnienie z art. 815 § 3 k.c. obejmuje tylko wypadki będące skutkiem zatajonych okoliczności (bez związku odszkodowanie się należy); dodano człon o wypowiedzeniu – art. 815 k.c. go nie przewiduje, a wypowiedzenie umowy na czas określony jest możliwe tylko w przypadkach z art. 812 § 5 k.c. (bez twierdzenia, że ustawa w ogóle nie zna wypowiedzenia, bo przewiduje je np. art. 816 zd. 2 k.c.). (3) „Jest podstępem” zmieniono na „może stanowić podstęp”, zgodnie z warunkowym summary. (4) W whyCorrect odmowę wypłaty uzależniono od tego, że wypadek wynika z zatajonych okoliczności. Dodano źródło art. 812 § 5 k.c. Przepisy sprawdzone w research/law/kodeks_cywilny/text.txt. Odpowiedź bez zmian."
+  },
+  {
+   "id": "q_000574",
+   "finalOptionId": "o3",
+   "confidence": "low",
+   "explanation": {
+    "summary": "Ubezpieczyciel zwraca celowe koszty ratowania mienia i zmniejszania szkody „w granicach sumy ubezpieczenia” (art. 826 § 4 k.c.), a przy wykładni przyjętej w tym wyjaśnieniu, bo przepis nie rozstrzyga tego wprost, jest to limit odrębny od odszkodowania, więc łącznie z nim koszty te mogą przekroczyć sumę ubezpieczenia.",
+    "whyCorrect": "Art. 826 § 1 k.c. nakłada na ubezpieczającego obowiązek użycia dostępnych mu środków, by po zajściu wypadku ratować przedmiot ubezpieczenia oraz zapobiec szkodzie lub zmniejszyć jej rozmiary (wydatki na to nazywa się kosztami ratownictwa). Art. 826 § 4 k.c. zobowiązuje ubezpieczyciela do zwrotu tych kosztów „w granicach sumy ubezpieczenia”, jeżeli środki były celowe, chociażby okazały się bezskuteczne, a umowa lub OWU mogą zawierać postanowienia korzystniejsze dla ubezpieczającego. Przepis nie mówi wprost, czy suma ubezpieczenia jest dla tych kosztów limitem odrębnym, czy wspólnym z odszkodowaniem – za limitem wspólnym mogłoby przemawiać to, że jeżeli nie umówiono się inaczej, suma ubezpieczenia stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Wybrana odpowiedź opiera się na wykładni, że zwrot kosztów ratownictwa jest świadczeniem odrębnym od odszkodowania, a suma ubezpieczenia ogranicza same te koszty; przemawia za tym to, że art. 826 § 4 k.c. osobno zastrzega granicę sumy ubezpieczenia dla kosztów, choć ogólną granicę odpowiedzialności wyznacza już art. 824 § 1 k.c. Wprost taką regułę zawiera np. art. 327 § 2 Kodeksu morskiego dla ubezpieczeń morskich („choćby kwoty wydatków łącznie z odszkodowaniem ubezpieczeniowym przekroczyły sumę ubezpieczenia”), ale przepisów Kodeksu cywilnego o umowie ubezpieczenia nie stosuje się do ubezpieczeń morskich (art. 820 k.c.), więc w ubezpieczeniach lądowych odpowiedź wynika z wykładni, a nie z dosłownego brzmienia przepisu.",
+    "whyOthersWrong": {
+     "o1": "Kodeks cywilny nie przewiduje wprost, że zwrot kosztów ratownictwa pomniejsza sumę ubezpieczenia tak jak wypłata odszkodowania; przy przyjętej wykładni art. 826 § 4 k.c. koszty te mają własny limit równy sumie ubezpieczenia. Gdyby jednak uznać, że limit jest wspólny z odszkodowaniem (art. 824 § 1 k.c.), ten wariant byłby bliższy prawdy – dlatego odpowiedź na to pytanie nie jest w pełni pewna.",
+     "o2": "Art. 826 § 4 k.c. uzależnia zwrot tylko od celowości zastosowanych środków (nawet jeśli okazały się bezskuteczne), a nie od wcześniejszego zgłoszenia kosztów ubezpieczycielowi. Ratowanie mienia odbywa się zwykle w trakcie zdarzenia, gdy uprzednie zgłoszenie nie jest możliwe.",
+     "o4": "Koszty ratownictwa podlegają zwrotowi – art. 826 § 4 k.c. wprost zobowiązuje do tego ubezpieczyciela, jeśli środki były celowe. Umowa lub OWU mogą przewidywać zasady korzystniejsze dla ubezpieczającego, ale nie mogą tego zwrotu wyłączyć, bo postanowienia sprzeczne z przepisami Kodeksu cywilnego o umowie ubezpieczenia są nieważne (art. 807 § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 826 § 1 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 807 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 820",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+      "slug": "kodeks_morski",
+      "provision": "art. 327 § 2",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Tekst nie podaje już wykładni jako dosłownej treści art. 826 § 4 k.c.: zaznaczono, że przepis mówi tylko „w granicach sumy ubezpieczenia” i nie rozstrzyga, czy limit jest odrębny, czy wspólny z odszkodowaniem; jako argument za limitem wspólnym przytoczono art. 824 § 1 k.c., a za odrębnym – samodzielne zastrzeżenie granicy w art. 826 § 4 k.c. Dodano porównanie z art. 327 § 2 Kodeksu morskiego (reguła wyrażona wprost, sprawdzona w research/law/kodeks_morski/text.txt; późniejsza zmiana DU/2026/1004 nie dotyczy art. 327) wraz z art. 820 k.c. (k.c. nie stosuje się do ubezpieczeń morskich). Złagodzono odrzucenie wariantu o pomniejszaniu sumy ubezpieczenia. Dodano źródła: art. 824 § 1 i art. 820 k.c., art. 327 § 2 k.m. Odpowiedź bez zmian (o3, zgodna z drugim rozwiązującym), pewność obniżona do niskiej – nie udało się sprawdzić doktryny ani orzecznictwa (wyszukiwarka niedostępna – wyczerpany limit; strony LEX zwróciły pustą treść). Uwagi o statusie celowo nie umieszczono w tekście wyjaśnienia."
+  },
+  {
+   "id": "q_000581",
+   "finalOptionId": "o2",
+   "confidence": "high",
+   "explanation": {
+    "summary": "Dwuletni termin, po którym samobójstwo ubezpieczonego nie zwalnia ubezpieczyciela od świadczenia, umowa lub OWU mogą skrócić najwyżej do 6 miesięcy (art. 833 k.c.).",
+    "whyCorrect": "Zgodnie z art. 833 zdanie pierwsze k.c. przy ubezpieczeniu na życie samobójstwo ubezpieczonego nie zwalnia ubezpieczyciela od obowiązku świadczenia, jeżeli nastąpiło po upływie dwóch lat od zawarcia umowy. Wynika z tego (wnioskując z przeciwieństwa), że samobójstwo popełnione przed upływem dwóch lat od zawarcia umowy zwalnia ubezpieczyciela z obowiązku świadczenia. Zdanie drugie tego przepisu pozwala umowie lub ogólnym warunkom ubezpieczenia (OWU) skrócić ten termin, „nie bardziej jednak niż do 6 miesięcy”. Sześć miesięcy to zatem granica skrócenia: OWU mogą przewidzieć, że samobójstwo zwalnia ubezpieczyciela tylko w pierwszych 6 miesiącach od zawarcia umowy, ale termin krótszy niż 6 miesięcy byłby sprzeczny z art. 833 k.c.",
+    "whyOthersWrong": {
+     "o1": "Skrócenie do 3 miesięcy przekracza granicę z art. 833 k.c., który pozwala skrócić dwuletni termin najwyżej do 6 miesięcy. Takie postanowienie OWU byłoby sprzeczne z ustawą.",
+     "o3": "Skrócenie do 12 miesięcy jest dopuszczalne, ale nie jest maksymalnym skróceniem – art. 833 k.c. pozwala skrócić termin aż do 6 miesięcy. Pytanie dotyczy granicy skrócenia, a ta wynosi 6 miesięcy.",
+     "o4": "Skrócenie do 18 miesięcy również jest dopuszczalne, lecz nie stanowi granicy; ustawa pozwala skrócić termin dalej, do 6 miesięcy (art. 833 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 833",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Zdanie „samobójstwo w pierwszych dwóch latach może zostać wyłączone z ochrony” zastąpiono wnioskiem z art. 833 zd. 1 k.c.: samobójstwo przed upływem dwóch lat zwalnia ubezpieczyciela z mocy przepisu (bez potrzeby postanowienia umowy). Przeredagowano też ostatnie zdanie whyCorrect, które powtarzało ujęcie „wyłączenia” – teraz mówi o granicy skrócenia terminu. Brzmienie art. 833 sprawdzone w research/law/kodeks_cywilny/text.txt. Odpowiedź bez zmian."
+  }
+ ]
+}

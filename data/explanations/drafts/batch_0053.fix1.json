@@ -1,0 +1,100 @@
+{
+ "batch": 53,
+ "questions": [
+  {
+   "id": "q_000475",
+   "finalOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "explanation": {
+    "summary": "Wzorcowa polisa budowlano-montażowa w standardzie monachijskim (Munich Re) ma trzy sekcje: I – szkody materialne w robotach i mieniu na placu budowy, II – odpowiedzialność cywilną (OC) wobec osób trzecich, III – utratę zysku inwestora z powodu opóźnienia rozpoczęcia działalności.",
+    "whyCorrect": "Wzorcowa polisa Munich Re „Contractors’ all risks policy” (formularz E 111.3-E), udostępniona przez IMIA – międzynarodowe stowarzyszenie ubezpieczycieli ryzyk technicznych – dzieli ochronę na „Section 1 – Material damage” (szkody materialne), „Section 2 – Third party liability” (OC wobec osób trzecich) i „Section 3 – Principal’s advance loss of profits” (utrata zysku inwestora). Sekcja 1 obejmuje roboty kontraktowe, stałe i tymczasowe, razem z materiałami (także dostarczonymi przez inwestora), a ponadto sprzęt i maszyny budowlane oraz koszty uprzątnięcia pozostałości po szkodzie. Sekcja 2 chroni przed roszczeniami osób trzecich za szkody na osobie i w mieniu, które powstały w bezpośrednim związku z budową, na placu budowy lub w jego bezpośrednim sąsiedztwie. Sekcja 3, zwana ALOP (Advance Loss of Profits – utrata zysku z wyprzedzeniem) lub DSU (Delay in Start-Up – opóźnienie rozpoczęcia działalności), wypłaca inwestorowi wskazanemu w polisie jako „Principal” utracony zysk brutto i dodatkowe koszty działalności, gdy szkoda objęta sekcją 1 opóźni rozpoczęcie jego działalności. Materiały IMIA również opisują sekcję utraty zysku (Advance Loss of Profits Section) jako odrębną część polisy obok sekcji szkód materialnych (Material Damage Section).",
+    "whyOthersWrong": {
+     "o1": "W tym zestawieniu brakuje sekcji OC wobec osób trzecich, która we wzorcu monachijskim jest sekcją 2. „Mienie otaczające” nie jest osobną sekcją: szkody w mieniu osób trzecich obok budowy pokrywa sekcja OC, a mienie już istniejące, należące do ubezpieczonego lub będące pod jego pieczą, dołącza się do sekcji szkód materialnych klauzulą dodatkową (Endorsement 119).",
+     "o2": "Szkody materialne i OC wobec osób trzecich wskazano poprawnie, ale trzecią sekcją nie jest mienie otaczające, tylko utrata zysku inwestora. Mienie istniejące dołącza się klauzulą rozszerzającą sekcję szkód materialnych (Endorsement 119), a szkody w mieniu osób trzecich obok budowy pokrywa sekcja OC.",
+     "o4": "Wzorzec nie dzieli szkód materialnych na sekcje według właściciela mienia: roboty kontraktowe, materiały dostarczone przez inwestora oraz sprzęt i maszyny budowlane to pozycje jednej sekcji szkód materialnych. W tym zestawieniu brakuje ponadto sekcji OC wobec osób trzecich i sekcji utraty zysku, a mienie otaczające nie jest odrębną sekcją."
+    },
+    "sources": [
+     {
+      "act": "Munich Re, Contractors’ all risks policy (wzorcowa polisa CAR, formularz E 111.3-E), publikacja IMIA – Examples of standard policies and clauses",
+      "slug": null,
+      "provision": "Section 1 – Material damage (z Schedule: poz. 1 Contract works, 1.2 Materials or items supplied by the Principal(s), 2 Construction plant and equipment, 3 Construction machinery, 4 Clearance of debris); Section 2 – Third party liability; Section 3 – Principal’s advance loss of profits (Definitions)",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Endorsement 119 „Existing property or property belonging to or held in care, custody or control by the insured” (klauzula do wzorcowej polisy CAR, formularz E 244.1-E), publikacja IMIA – Examples of standard policies and clauses",
+      "slug": null,
+      "provision": "Endorsement 119 – rozszerzenie Section 1 o mienie istniejące lub pozostające pod pieczą ubezpieczonego",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/119-Existing-property.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA WGP 11 (00) Risk Control and Claims Handling in Advance Loss of Profits Insurance (ALOP)",
+      "slug": null,
+      "provision": "opis szkody: „Material Damage Section of the Policy” i „Advance Loss of Profits Section of the Policy”; pojęcie „Delay in Start-Up”",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-011-00-AlOP-Risk-control-and-claims-handling-.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Odpowiedź bez zmian (o3). Zgodnie z uwagą recenzenta dodano źródło, które wprost potwierdza trzy sekcje: wzorcową polisę Munich Re „Contractors’ all risks policy” (formularz E 111.3-E; na stronie IMIA opisana jako „Munich Re – CAR Contractors All Risk”), z nagłówkami „Section 1 – Material damage”, „Section 2 – Third party liability”, „Section 3 – Principal’s advance loss of profits”; PDF pobrany i przeczytany 2026-12-16. Przepisano whyCorrect: opis każdej sekcji według tekstu wzorca (zakres Section 1 według Schedule; Section 2 – szkody osób trzecich na placu budowy lub w jego bezpośrednim sąsiedztwie; Section 3 – inwestor „named as Principal”, zysk brutto i dodatkowe koszty działalności, gdy szkoda z Section 1 opóźni rozpoczęcie działalności). Odwołania do Klauzuli nr 119 OWU CAR/EAR PZU zastąpiono Endorsement 119 do wzorca monachijskiego (PDF z IMIA, przeczytany), bo pytanie dotyczy standardu monachijskiego, a nie potwierdzono, która wersja OWU PZU obowiązuje dziś. Usunięto źródła, których nie sprawdzono w tej poprawce (IMIA WGP 40 (05), IMIA 6-48 (93), OWU CAR/EAR PZU). Ich treść pokrywa teraz wzorzec polisy. Zostało IMIA WGP 11 (00) (przeczytane: „Material Damage Section of the Policy”, „Advance Loss of Profits Section of the Policy”, „Delay in Start-Up”/„DSU”). Pewność podniesiono do high."
+  },
+  {
+   "id": "q_000488",
+   "finalOptionId": "o1",
+   "confidence": "medium",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "explanation": {
+    "summary": "Upadek statku powietrznego jest jednym ze zdarzeń losowych wymienionych w art. 67 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, więc z obowiązkowego ubezpieczenia budynków rolniczych przysługuje za takie szkody odszkodowanie.",
+    "whyCorrect": "Art. 67 ust. 1 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych stanowi, że z ubezpieczenia budynków rolniczych przysługuje odszkodowanie za szkody w budynkach powstałe na skutek ognia, huraganu, powodzi, podtopienia, deszczu nawalnego, gradu, opadów śniegu, uderzenia pioruna, eksplozji, obsunięcia się ziemi, tąpnięcia, lawiny lub upadku statku powietrznego. Art. 67 ust. 2 pkt 13 wyjaśnia, że chodzi o szkody wskutek katastrofy lub przymusowego lądowania samolotu silnikowego, bezsilnikowego lub innego obiektu latającego, a także upadku ich części lub przewożonego ładunku. Zakres tego ubezpieczenia obowiązkowego wynika wprost z ustawy, więc tego ryzyka nie trzeba dodatkowo włączać do umowy. Ogólne wyłączenia z art. 73 (np. szkody wyrządzone umyślnie albo wskutek rażącego niedbalstwa, czyli skrajnego braku ostrożności, przez ubezpieczającego) oraz z art. 72 (np. budynki przeznaczone do rozbiórki) obowiązują przy każdym zdarzeniu losowym, także przy tym. Żadne z nich nie dotyczy jednak szczególnie upadku statku powietrznego, a pytanie powtarza brzmienie art. 67 ust. 1.",
+    "whyOthersWrong": {
+     "o2": "Odpowiedź przecząca jest sprzeczna z art. 67 ust. 1 ustawy, który wprost wymienia upadek statku powietrznego wśród zdarzeń losowych objętych obowiązkowym ubezpieczeniem budynków rolniczych.",
+     "o3": "Ten wariant da się obronić: art. 73 wyłącza odpowiedzialność zakładu ubezpieczeń m.in. za szkody wyrządzone umyślnie lub wskutek rażącego niedbalstwa przez ubezpieczającego, osobę, za którą on odpowiada, albo osobę pozostającą z nim we wspólnym gospodarstwie domowym, a art. 72 wyłącza z ubezpieczenia niektóre budynki (np. przeznaczone do rozbiórki) – i te przepisy stosuje się także do szkód z upadku statku powietrznego. Żadne z tych wyłączeń nie dotyczy jednak szczególnie tego zdarzenia, a pytanie powtarza brzmienie art. 67 ust. 1, który wymienia upadek statku powietrznego bez zastrzeżeń, dlatego za trafniejszą przyjęto odpowiedź „tak”. KNF nie opublikowała klucza do tego pytania, więc wybór między tymi dwiema odpowiedziami nie jest pewny.",
+     "o4": "Upadek statku powietrznego jest objęty ochroną z mocy art. 67 ust. 1 ustawy, bo zakres obowiązkowego ubezpieczenia budynków rolniczych wynika z ustawy, a nie z dodatkowych postanowień umowy. Nie trzeba go więc włączać na szczególnych warunkach, a twierdzenie, że to ryzyko nie jest objęte ochroną, jest błędne."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 67 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 67 ust. 2 pkt 13",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 72",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 73 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 73 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Odpowiedź bez zmian (o1), pewność medium, zalecany status needs_review. Przepisy sprawdzone w t.j. DU/2026/783 (stan prawny 2026-05-27): art. 67 ust. 1, art. 67 ust. 2 pkt 13, art. 72, art. 73. Jedyna późniejsza zmiana (DU/2025/1843) nie dotyczy art. 67–73 tej ustawy. Zgodnie z uwagami recenzenta: (1) usunięto zawyżające pewność sformułowania „bez dodatkowych zastrzeżeń” i „po prostu «tak»”; (2) w whyCorrect dopisano, że ogólne wyłączenia z art. 73 i art. 72 obowiązują przy każdym zdarzeniu, także przy upadku statku powietrznego, ale żadne nie dotyczy go szczególnie; objaśniono pojęcie rażącego niedbalstwa; (3) whyOthersWrong.o3 przepisano według propozycji recenzenta: wariant da się obronić, wybór „tak” uzasadniono brzmieniem art. 67 ust. 1, a uczący się widzi, że brak klucza KNF i wybór nie jest pewny; (4) w sources art. 73 rozbito na pkt 1 i pkt 2 i dodano art. 72.",
+   "notes": "NEEDS_REVIEW: brak klucza KNF (i brak wcześniejszego wystąpienia tego pytania z kluczem). Odpowiedź „tak, z określonymi w ustawie wyłączeniami” jest prawnie do obrony, bo art. 72 (budynki nieobjęte ubezpieczeniem) i art. 73 (umyślność i rażące niedbalstwo ubezpieczającego oraz osób mu bliskich, szkody górnicze, trzęsienie ziemi) stosują się do wszystkich zdarzeń z art. 67 ust. 1, także do upadku statku powietrznego. Wybrano „tak”, bo pytanie powtarza brzmienie art. 67 ust. 1, a żadne wyłączenie nie dotyczy szczególnie tego zdarzenia."
+  }
+ ]
+}

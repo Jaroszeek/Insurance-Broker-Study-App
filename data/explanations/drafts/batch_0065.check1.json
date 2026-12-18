@@ -1,0 +1,85 @@
+{
+  "batch": 65,
+  "results": [
+    {
+      "id": "q_000541",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (umowa – art. 860 § 1 KC) jest poprawna; solver2 zgodny. Sprawdzono w bibliotece: art. 860 § 1, art. 863 § 1, art. 864, art. 33¹ § 1 KC (t.j. DU/2026/795) oraz art. 4 § 1 pkt 1 i 2 i art. 8 § 1 KSH – istnieją, brzmienie zgodne z wyjaśnieniem, obowiązują; DU/2026/507 dodaje do art. 860 tylko § 3 i 4 (od 2028-11-01), § 1 bez zmian. Błąd w whyOthersWrong.o1: zdanie „Spółkami osobowymi są wyłącznie spółki handlowe wymienione w art. 4 § 1 pkt 1 KSH (...), a nie spółka z Kodeksu cywilnego” jest nieścisłe. Art. 4 § 1 KSH zaczyna się od słów „Użyte w ustawie określenia oznaczają” – to definicja na potrzeby KSH, a nie całego prawa. W piśmiennictwie spółkę cywilną często zalicza się do spółek typu osobowego (w odróżnieniu od kapitałowych), choć bywa to sporne. Uczący się wyniesie błędne przekonanie, że spółka cywilna „nie jest spółką osobową”, i może się na tym potknąć w innym pytaniu. Rzeczywistym powodem błędności tej opcji jest przypisanie spółce cywilnej zdolności do czynności prawnych oraz opisanie jej jako podmiotu, a nie umowy. Forma poza tym poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy opcje omówione, brak odwołań do liter).",
+      "suggestedFix": "whyOthersWrong.o1: „Kodeks cywilny nie opisuje spółki jako podmiotu, lecz jako umowę wspólników (art. 860 § 1 KC). Spółka cywilna nie ma zdolności prawnej ani zdolności do czynności prawnych – prawa i obowiązki przysługują samym wspólnikom. Ustawowe pojęcie spółki osobowej pochodzi z Kodeksu spółek handlowych i obejmuje tam spółkę jawną, partnerską, komandytową i komandytowo-akcyjną (art. 4 § 1 pkt 1 KSH); niezależnie od tego, czy spółkę cywilną zaliczy się do spółek o charakterze osobowym (w piśmiennictwie bywa tak klasyfikowana), nie jest ona podmiotem prawa.”"
+    },
+    {
+      "id": "q_000564",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Merytorycznie bez zastrzeżeń. Art. 70 § 2 KC (t.j. DU/2026/795) istnieje, obowiązuje i brzmi tak, jak podano: przy ofercie składanej w postaci elektronicznej – miejsce zamieszkania albo siedziba składającego ofertę w chwili zawarcia umowy; żadna inna opcja nie znajduje oparcia w przepisie; solver2 zgodny. Trzy pozostałe opcje omówione poprawnie. Tylko styl: pierwsze zdanie whyCorrect jest niezgrabne („czyli wtedy, gdy strony nie ustaliły inaczej, kiedy chodzi o miejsce zawarcia umowy w trybie oferty”).",
+      "suggestedFix": "Opcjonalnie: „Art. 70 § 2 KC zawiera regułę stosowaną «w razie wątpliwości», czyli wtedy, gdy miejsca zawarcia umowy w trybie oferty nie da się ustalić inaczej, np. z ustaleń stron.”"
+    },
+    {
+      "id": "q_000594",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 422 i art. 441 § 1 KC sprawdzone w bibliotece – brzmienie zgodne, obowiązują. Wybrana opcja jako jedyna nie zawęża kręgu odpowiedzialnych słowem „tylko”; wyjaśnienie uczciwie zaznacza pominięcie pomocnika. Pozostałe trzy opcje omówione poprawnie; solver2 zgodny; forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000617",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 411 pkt 1–4 oraz art. 410 § 1 i 2 KC sprawdzone – brzmienie zgodne (art. 411 ma dokładnie cztery punkty, wyliczenie „pozostałych przypadków” jest kompletne), obowiązują. Opcje o konsumencie, małoletnim i błędzie samodzielnie wywołanym nie mają oparcia w art. 411 KC; solver2 zgodny; forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000628",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Merytorycznie bez zastrzeżeń. Art. 385¹ § 1 zd. 2 i § 3 KC sprawdzone – „jeżeli zostały sformułowane w sposób jednoznaczny”; obowiązują; solver2 zgodny; trzy pozostałe opcje omówione poprawnie. Tylko styl: „tzw. niedozwolone postanowienia umowne” – to termin ustawowy (definicja nawiasowa w art. 385¹ § 1 KC), więc „tzw.” jest zbędne.",
+      "suggestedFix": "Opcjonalnie w whyCorrect: „(niedozwolone postanowienia umowne, potocznie klauzule abuzywne)” – bez „tzw.”."
+    },
+    {
+      "id": "q_000670",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 427, art. 426 i art. 362 KC sprawdzone – brzmienie zgodne (KC: „szkoda byłaby powstała”), obowiązują. Wybrana opcja to niemal dosłowny cytat art. 427 KC; pozostałe trzy opcje omówione poprawnie; solver2 zgodny; forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000684",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 77², art. 77³ i art. 78¹ § 1 KC oraz art. 2 pkt 4 ustawy o prawach konsumenta (t.j. DU/2026/1244) sprawdzone – istnieją, brzmienie zgodne, obowiązują. Samo zapisanie na nośniku nie wystarcza, trwały nośnik i postać fizyczna nie są wymagane; solver2 zgodny; forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000713",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (przymus ekonomiczny) jest poprawna – pozorność (art. 83), podstęp (art. 86) i groźba (art. 87) są wprost nazwanymi wadami z działu IV „Wady oświadczenia woli” (art. 82–88 KC, sprawdzone); solver2 zgodny. Błędy w tekście: (1) whyCorrect: „Wykorzystanie przymusowego położenia drugiej strony może co najwyżej uzasadniać zarzut wyzysku z art. 388 KC” – zawyżona kategoryczność. Sam autor przyznaje w polu notes, że nacisk ekonomiczny może w konkretnym stanie faktycznym wyczerpać znamiona bezprawnej groźby (art. 87 KC wymienia „poważne niebezpieczeństwo (...) majątkowe”); uczący się wyniesie błędny wniosek, że nacisk ekonomiczny nigdy nie pozwala uchylić się od skutków oświadczenia. Ponadto art. 388 KC nie daje „zarzutu”, lecz uprawnienia: żądanie zmniejszenia swego świadczenia, zwiększenia świadczenia należnego albo unieważnienia umowy. (2) whyOthersWrong.o3: definicja nawiasowa „podstęp, czyli umyślne wywołanie błędu przez drugą stronę” jest za wąska – art. 86 § 2 KC zrównuje z podstępem strony podstęp osoby trzeciej (gdy strona o nim wiedziała i nie zawiadomiła drugiej strony albo gdy czynność była nieodpłatna). Forma poza tym poprawna.",
+      "suggestedFix": "whyCorrect, dwa ostatnie zdania: „«Przymus ekonomiczny» nie jest w Kodeksie cywilnym nazwaną wadą oświadczenia woli – sama trudna sytuacja ekonomiczna nie pozwala uchylić się od skutków oświadczenia. Wykorzystanie przymusowego położenia przez kontrahenta może uzasadniać uprawnienia z tytułu wyzysku (art. 388 § 1 KC: żądanie zmiany wysokości świadczeń albo unieważnienia umowy, przy rażącej dysproporcji świadczeń), a dopiero gdy nacisk przybiera postać bezprawnej groźby drugiej strony lub osoby trzeciej – uchylenie się od skutków oświadczenia na podstawie art. 87 KC, czyli z powodu groźby, a nie «przymusu ekonomicznego».” whyOthersWrong.o3: „Podstęp, czyli umyślne wprowadzenie w błąd przez drugą stronę (a w przypadkach z art. 86 § 2 KC także przez osobę trzecią), jest wadą oświadczenia woli z art. 86 KC; ...”. Do sources dodać art. 86 § 2 KC."
+    },
+    {
+      "id": "q_000726",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (zasady ogólne – art. 436 § 2 zd. 2 KC) jest poprawna; art. 436 § 1 i 2, art. 435 § 1, art. 415, art. 428 i art. 417² KC sprawdzone, obowiązują; solver2 zgodny. Błędy w tekście: (1) whyOthersWrong.o2 powołuje art. 417² KC, którego nie ma w sources, i opisuje go nieściśle: przepis dotyczy wyłącznie szkody na osobie wyrządzonej zgodnym z prawem wykonywaniem władzy publicznej, a w tekście pominięto „na osobie”. (2) whyOthersWrong.o2 i o3 przedstawiają „słuszność” i „zasady współżycia społecznego” jako dwie odrębne podstawy odpowiedzialności, a art. 428 KC jako przykład tej drugiej. Tymczasem art. 428 KC (obok art. 431 § 2 i art. 417² KC) jest w piśmiennictwie wskazywany jako przykład odpowiedzialności na zasadzie słuszności – przepis tylko posługuje się zwrotem „zasady współżycia społecznego”. Uczący się może przez to błędnie odpowiedzieć na pytanie o zasadę odpowiedzialności z art. 428 KC. (3) whyCorrect: „poszkodowany pasażer musi wykazać winę posiadacza” – zawężenie zasad ogólnych do art. 415 KC; gdy pojazdem kieruje inna osoba niż posiadacz, zasady ogólne obejmują także odpowiedzialność posiadacza za kierowcę (art. 429 i 430 KC – wina w wyborze lub wina podwładnego). Forma poza tym poprawna (summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter).",
+      "suggestedFix": "whyCorrect, zdanie 3: „Zasady ogólne oznaczają przede wszystkim odpowiedzialność na zasadzie winy (art. 415 KC), więc poszkodowany pasażer musi wykazać winę posiadacza albo – gdy pojazd prowadził ktoś inny – przesłanki odpowiedzialności posiadacza za tę osobę (art. 429 lub 430 KC).” whyOthersWrong.o2: „Odpowiedzialność na zasadzie słuszności ma charakter wyjątkowy i występuje tylko tam, gdzie przewiduje ją przepis, np. art. 428 KC (szkoda wyrządzona przez osobę, której nie można przypisać winy), art. 431 § 2 KC (szkoda wyrządzona przez zwierzę) czy art. 417² KC (szkoda na osobie wyrządzona zgodnym z prawem wykonywaniem władzy publicznej). Art. 436 § 2 KC nie odsyła do niej, lecz do zasad ogólnych.” whyOthersWrong.o3: „Zasady współżycia społecznego nie są samodzielną zasadą odpowiedzialności za szkodę; Kodeks cywilny odwołuje się do nich w przepisach o odpowiedzialności na zasadzie słuszności (np. art. 428 KC). Wobec pasażera przewożonego z grzeczności art. 436 § 2 KC przewiduje odpowiedzialność wyłącznie na zasadach ogólnych.” Do sources dodać art. 417², art. 431 § 2 oraz art. 429 i 430 KC."
+    },
+    {
+      "id": "q_000728",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Merytorycznie bez zastrzeżeń. Wybrana opcja to dosłowny cytat art. 101 § 1 KC (sprawdzony, obowiązuje); pozostałe trzy opcje omówione poprawnie; solver2 zgodny; forma poprawna. Tylko błąd gramatyczny w whyCorrect: „w wykonaniu której pełnomocnictwo udzielono” – powinno być „pełnomocnictwa udzielono”.",
+      "suggestedFix": "whyCorrect: „np. umowy, w wykonaniu której pełnomocnictwa udzielono”."
+    }
+  ]
+}

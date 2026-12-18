@@ -1,0 +1,85 @@
+{
+  "batch": 51,
+  "results": [
+    {
+      "id": "q_000417",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono: art. 8 ust. 1 oraz ust. 2 i 3 „(uchylony)” w t.j. DU/2026/783; dawne brzmienie ust. 2–3 w t.j. DU/2022/2277 (organ nadzoru, ubezpieczenia z art. 4 pkt 1–3, 14 dni, analiza szkodowości i kosztów obsługi) – zgodne z opisem; art. 11 pkt 1 ustawy z 16.08.2023 (DU/2023/1723): „w art. 8 uchyla się ust. 2 i 3”, art. 73 tej ustawy nie przewiduje dla art. 11 wyjątku, ogłoszenie 29.08.2023, wejście w życie 29.09.2023 (potwierdza też api.sejm.gov.pl); tekst pierwotny z 2003 r. – adresatem był organ nadzoru, nie minister rolnictwa; art. 335 ust. 4 pkt 5 u.d.u.r. (t.j. DU/2025/1526) – uprawnienie KNF do żądania taryf, zgodne. Nowelizacja DU/2025/1843 nie dotyczy art. 8. W obu ustawach nie ma innego przepisu o przekazywaniu taryf KNF, UOKiK ani ministrowi rolnictwa, więc innej odpowiedzi nie da się obronić. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000418",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono w pobranym PDF OWU PZU Doradca (HTTP 200; uchwała UZ/333/2020 ze zmianami, ostatnio UZ/77/2026 z 27.04.2026; strona produktu pzu.pl podaje obowiązywanie od 23.05.2026): Załącznik nr 8 § 2 pkt 5, 7, 8 i 13, § 3 ust. 1, 4 i 7, § 5 ust. 1 pkt 1 i 2 – istnieją i mówią to, co podano (warunek szkody w mieniu objętej ubezpieczeniem mienia, okres odszkodowawczy, zwiększone koszty działalności, niezależność od franszyzy). Pozostałe odpowiedzi (koniunktura, dowolna przyczyna przerwy, próg 50% majątku) nie mają oparcia w żadnym standardzie BI. Forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000425",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna. Sprawdzono w pobranych PDF (HTTP 200): OWU PZU Doradca § 2 pkt 32 i 75, § 9 ust. 1, § 10 ust. 1 pkt 2 (limit 1 000 PLN) i ust. 2, § 11 ust. 1 pkt 8 („powstałe w wyniku kradzieży mienia bez włamania”) oraz OWU UNIQA 2519 § 2 pkt 6 (cytat dosłowny) – istnieją i są zgodne. Błąd: zdanie w whyCorrect „Jeżeli brak jest widocznych śladów włamania, zdarzenie nie spełnia tej definicji i jest tzw. kradzieżą zwykłą” jest zbyt kategoryczne i sprzeczne z cytowanym § 2 pkt 32 OWU PZU Doradca. Definicja obejmuje też: (lit. a) otwarcie zamków kluczem oryginalnym, podrobionym lub innym urządzeniem, które sprawca zdobył przez kradzież z włamaniem z innego lokalu albo w wyniku rabunku – czyli bez śladów na zabezpieczeniach ubezpieczonego lokalu; (lit. b, pominięta w wyjaśnieniu) zabór przez sprawcę, który ukrył się w lokalu przed zamknięciem i zostawił ślady ukrycia się. Autor odnotował to w notes, ale tekst dla uczącego się przedstawia regułę jako bezwyjątkową. Drobne: parafraza „z zamkniętego pomieszczenia” – w PZU „z budynku, lokalu, środka transportu, zabezpieczonych zgodnie z wymogami Załącznika nr 9”.",
+      "suggestedFix": "W whyCorrect opisać definicję pełniej i złagodzić wniosek, np.: „Kradzież z włamaniem to w OWU zabór (lub usiłowanie zaboru) mienia z zabezpieczonego budynku lub lokalu po usunięciu zabezpieczeń siłą lub narzędziami, po otwarciu zamków kluczem zdobytym przez włamanie do innego lokalu albo rabunek, albo przez sprawcę, który ukrył się w lokalu przed zamknięciem i zostawił ślady ukrycia się (np. § 2 pkt 32 OWU PZU Doradca). Jeżeli nie ma śladów pokonania zabezpieczeń ani żadnej z tych szczególnych okoliczności, zdarzenie jest tzw. kradzieżą zwykłą”. Resztę pozostawić."
+    },
+    {
+      "id": "q_000427",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Sprawdzono art. 46 ust. 1, art. 46a ust. 1 i 2 w t.j. DU/2026/783 – brzmienie zgodne (wypowiedzenie na piśmie umowy zawartej w trybie art. 46 ust. 1; zakład „może żądać zapłaty składki ubezpieczeniowej za okres, przez który ponosił odpowiedzialność”); nowelizacja DU/2025/1843 nie dotyczy tych przepisów. Pozostałe odpowiedzi poprawnie odrzucone. Uwaga drobna: zasada, że umowę OC rolników zawiera się na 12 miesięcy, wynika z art. 45 ust. 1, a w tekście i w sources przywołano tylko art. 46 ust. 1.",
+      "suggestedFix": "Opcjonalnie: w pierwszym zdaniu whyCorrect dopisać „(art. 45 ust. 1)” po słowach „na 12 miesięcy” i dodać art. 45 ust. 1 do sources."
+    },
+    {
+      "id": "q_000428",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna i zgodna ze standardem rynkowym (wyłączenie błędów projektowych potwierdzają także inne OWU CAR/EAR; kradzież z włamaniem, błędy ludzkie i żywioły są objęte formułą all risks). Sprawdzono w pobranym PDF OWU UNIQA 2519 (HTTP 200; uchwała 4/27/02/2024, umowy od 15.03.2024): § 2 pkt 5 i 6, § 3 ust. 1 pkt 7, § 13 ust. 2, § 14 ust. 3 pkt 1, 3 i 7, § 15 – istnieją i są zgodne. Błędy: (1) whyOthersWrong dla odpowiedzi o nieumyślnym błędzie pracownika: „OWU UNIQA wyłączają tylko winę umyślną lub rażące niedbalstwo reprezentantów…” oraz „Nie jest pokrywany jedynie koszt poprawienia samego wadliwie wykonanego elementu” – oba stwierdzenia są wyczerpujące, a to nieprawda: ten sam § 14 ust. 3 w pkt 9 wyłącza szkody wyrządzone przez osobę zatrudnioną wykonującą roboty bez wymaganych uprawnień zawodowych albo z zakazem lub zawieszonym prawem ich wykonywania. Ponadto § 14 ust. 3 pkt 3 mówi o „szkodach w elementach… spowodowanych wadliwym wykonaniem tych elementów”, nie o „koszcie poprawienia”. (2) whyCorrect: „Błąd w projekcie nie jest bowiem nagłym zdarzeniem na budowie, tylko wadą istniejącą od początku” – uzasadnienie nieścisłe: wyłączenie dotyczy szkód (zwykle nagłych, np. zawalenia) spowodowanych błędem projektowym; OWU nie wiążą go z brakiem nagłości, a powodem jest to, że ryzyko projektu obciąża projektanta (jego OC zawodowe). (3) Drobne: przymiotnik „nagłych” wynika z definicji zdarzenia w § 2 pkt 23, a przywołano tylko § 13 ust. 2.",
+      "suggestedFix": "(1) Dla odpowiedzi o błędzie pracownika: „Nieumyślny błąd pracownika to typowe zdarzenie objęte formułą wszystkich ryzyk; ze względu na winę OWU UNIQA wyłączają dopiero winę umyślną lub rażące niedbalstwo reprezentantów ubezpieczającego lub ubezpieczonego (§ 3 ust. 1 pkt 7). Poza ochroną są też m.in. szkody w samych wadliwie wykonanych elementach, z wyjątkiem błędów montażowych, za które ubezpieczyciel odpowiada (§ 14 ust. 3 pkt 3), oraz szkody wyrządzone przez pracownika bez wymaganych uprawnień zawodowych (§ 14 ust. 3 pkt 9)”. (2) Zdanie trzecie whyCorrect zastąpić np.: „Skutki wadliwego projektu to ryzyko, za które odpowiada projektant (jego ubezpieczenie OC), dlatego standardowo nie obciąża ono ubezpieczyciela budowy”. (3) Dopisać § 2 pkt 23 i § 14 ust. 3 pkt 9 do sources."
+    },
+    {
+      "id": "q_000430",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna. Sprawdzono: art. 10 ust. 2 i art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) – brzmienie zgodne, przepis ogólny dotyczy wszystkich ubezpieczeń obowiązkowych; rozporządzenie MF z 19.12.2003 (DU/2003/2283) § 1 – zgodne, status „obowiązujący” potwierdzony w api.sejm.gov.pl; art. 420 ust. 1 i 2 u.d.u.r. – zgodne. Błąd: ostatnie zdanie whyCorrect „Spór o to, czy detektyw ma obowiązek posiadania polisy i czy go spełnił…” – obowiązek ubezpieczenia ciąży na przedsiębiorcy wykonującym działalność w zakresie usług detektywistycznych, a nie na detektywie. Rozporządzenie wyraźnie rozróżnia te podmioty (§ 2 ust. 1: odpowiedzialność cywilna przedsiębiorcy za szkody wyrządzone działaniem lub zaniechaniem detektywa); detektyw będący pracownikiem takiego obowiązku nie ma. Skrót może wprowadzić uczącego się w błąd co do podmiotu zobowiązanego.",
+      "suggestedFix": "Ostatnie zdanie whyCorrect: „Spór o to, czy przedsiębiorca świadczący usługi detektywistyczne ma obowiązek posiadania polisy i czy go spełnił, rozstrzyga więc sąd powszechny”."
+    },
+    {
+      "id": "q_000431",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Sprawdzono § 4 ust. 1 i 2 rozporządzenia MF z 26.04.2019 (DU/2019/802, obowiązuje, bez zmian): „w odniesieniu do jednego zdarzenia oraz do wszystkich zdarzeń w okresie ubezpieczenia nie dłuższym niż 12 miesięcy… równowartość w złotych 50 000 euro”; kurs średni NBP ogłoszony po raz pierwszy w roku zawarcia umowy – zgodne. Podstawa (art. 186 ust. 3 u.g.n.) nadal obowiązuje, nowelizacje jej nie zmieniły. Uwaga drobna (styl): przy odpowiedzi o dowolnym okresie zwrot „§ 4 ust. 1 wprost ogranicza go do najwyżej 12 miesięcy” można odczytać tak, jakby rozporządzenie ograniczało czas trwania umowy, a ono określa tylko okres, do którego odnosi się minimalna suma.",
+      "suggestedFix": "Opcjonalnie: „Minimalna suma nie odnosi się do dowolnego okresu – § 4 ust. 1 wiąże ją z okresem ubezpieczenia nie dłuższym niż 12 miesięcy, aby jedna minimalna suma nie musiała wystarczyć na wszystkie szkody z wieloletniej umowy”."
+    },
+    {
+      "id": "q_000432",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Sprawdzono: rozporządzenie MF z 14.08.2024 (DU/2024/1279, obowiązuje) § 3, § 4 ust. 1 („w okresie ubezpieczenia nie dłuższym niż 12 miesięcy, w odniesieniu do jednego zdarzenia i wszystkich zdarzeń… równowartość w złotych 250 000 euro”) i ust. 2 – zgodne; art. 8a ust. 1 pkt 1 i ust. 9 ustawy o bezpieczeństwie morskim (t.j. DU/2026/529) – zgodne (statki rybackie do 24 m i jachty do 24 m, powierzenie w drodze umowy). Kwoty 750 000, 1 250 000 i 1 500 000 euro nie występują w rozporządzeniu. Uwaga drobna: definicja uznanej organizacji (uznana przez Komisję Europejską) pochodzi z art. 5 pkt 17 ustawy, którego nie ma w sources.",
+      "suggestedFix": "Opcjonalnie dopisać art. 5 pkt 17 ustawy o bezpieczeństwie morskim do sources (i w nawiasie przy definicji)."
+    },
+    {
+      "id": "q_000433",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych; odpowiedź zgodna ze standardem MB. Sprawdzono w pobranym PDF Warunków ubezpieczenia maszyn od awarii UNIQA, indeks UK054/20/12/22 (HTTP 200; § 20 ust. 6: uchwała Zarządu z 22.12.2020): § 1 ust. 1, § 5 ust. 2 pkt 1, 5, 6 i 8 („rozdarcie na skutek sił odśrodkowych”), § 6 ust. 3, § 6 ust. 4 pkt 6, § 6 ust. 5 pkt 1, 2 i 3 – istnieją i są zgodne. Uwaga drobna (styl): przy odpowiedzi o ukrytej wadzie materiałowej wtrącenie „– w pierwszej kolejności –” jest niejasne; § 6 ust. 5 pkt 1 obejmuje też warsztat naprawczy i przewiduje, że UNIQA wypłaci odszkodowanie, jeśli te podmioty negują swój obowiązek naprawy.",
+      "suggestedFix": "Opcjonalnie: „…oraz szkody, za które z mocy prawa lub umowy odpowiada producent, dostawca lub warsztat naprawczy – chyba że podmioty te odmawiają naprawy, wtedy UNIQA wypłaca odszkodowanie (§ 6 ust. 5 pkt 1)”."
+    },
+    {
+      "id": "q_000435",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna i zgodna z kluczem KNF. Sprawdzono art. 16 ust. 1 pkt 1–3 i ust. 2 w t.j. DU/2026/783 – pkt 3 brzmi dosłownie jak wybrana odpowiedź; nowelizacja DU/2025/1843 nie dotyczy art. 16. Błąd: zdanie w whyCorrect „Uczestnicy muszą wtedy przekazać sobie dane potrzebne do identyfikacji zakładu ubezpieczeń i niezwłocznie powiadomić ubezpieczyciela (art. 16 ust. 2)” nieściśle oddaje przepis. Art. 16 ust. 2 nakłada te obowiązki tylko na uczestniczącą w zdarzeniu osobę objętą ubezpieczeniem (nie na wszystkich uczestników, np. poszkodowanego pieszego) i obowiązują one „ponadto”, czyli zawsze, a nie tylko wtedy, gdy nie trzeba wzywać Policji. Adresat i zakres obowiązku są więc przedstawione błędnie.",
+      "suggestedFix": "Zastąpić zdanie np.: „Niezależnie od tego uczestnik objęty ubezpieczeniem musi podać pozostałym uczestnikom informacje pozwalające zidentyfikować zakład ubezpieczeń, łącznie z danymi umowy ubezpieczenia, oraz niezwłocznie powiadomić o zdarzeniu zakład ubezpieczeń (art. 16 ust. 2)”. W kolejnym zdaniu zmienić początek na „Każdy uczestnik ma też…”."
+    }
+  ]
+}

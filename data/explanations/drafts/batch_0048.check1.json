@@ -1,0 +1,85 @@
+{
+ "batch": 48,
+ "results": [
+  {
+   "id": "q_000386",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano w research/law/kodeks_cywilny/text.txt: art. 8 § 1, art. 10 § 1, art. 11, art. 12, art. 15 KC – brzmienie zgodne z wyjaśnieniem, przepisy obowiązują (jedyna późniejsza zmiana KC, Dz.U. 2026 poz. 507, dotyczy art. 860 i wchodzi w życie 2028-11-01). Nieścisłość pytania („zdolność prawna” zamiast „zdolność do czynności prawnych”) została poprawnie opisana i nie podważa odpowiedzi. Pozostałe progi wiekowe (7, 10, 15 lat) nie występują w art. 12–15 KC.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000408",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 356 § 1 i § 2 KC zweryfikowane – odpowiedź powtarza § 2 („chociażby działała bez wiedzy dłużnika”). Trzy pozostałe opcje poprawnie opisane jako warunki, których przepis nie stawia.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000413",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (prokura) i przepisy poprawne (art. 109^1 § 1 i 2, art. 109^2 § 1 i 2, art. 98 KC zweryfikowane). Błąd w summary: „przedsiębiorcę wpisanego do CEIDG albo KRS” – art. 109^1 § 1 KC mówi o przedsiębiorcy „podlegającym obowiązkowi wpisu” do CEIDG albo do „rejestru przedsiębiorców” KRS. „Wpisany” ≠ „podlegający obowiązkowi wpisu”, a KRS obejmuje też inne rejestry (np. stowarzyszeń); to sformułowanie bywa przedmiotem pytań egzaminacyjnych. Drobne: (1) w opisie pełnomocnictwa ogólnego nawias pomija końcówkę art. 98 („chyba że ustawa wymaga pełnomocnictwa do poszczególnej czynności”); (2) opis Prokuratorii Generalnej RP bez źródła – merytorycznie poprawny (ustawa z 15.12.2016 r., Dz.U. 2016 poz. 2261, obowiązuje wg api.sejm.gov.pl), można zostawić.",
+   "suggestedFix": "summary: „Prokura to szczególne pełnomocnictwo udzielane przez przedsiębiorcę podlegającego obowiązkowi wpisu do CEIDG albo do rejestru przedsiębiorców KRS, obejmujące czynności sądowe i pozasądowe związane z prowadzeniem przedsiębiorstwa.” Opcjonalnie w o4: „(do czynności przekraczających ten zakres potrzebne jest pełnomocnictwo określające ich rodzaj, a gdy ustawa tego wymaga – pełnomocnictwo do poszczególnej czynności)”."
+  },
+  {
+   "id": "q_000421",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i art. 442^1 § 1–4 KC zweryfikowane, whyOthersWrong poprawne. Nieścisłość w ostatnim zdaniu whyCorrect: „szkód małoletnich (art. 442^1 § 3 i 4)” – § 4 dotyczy wyłącznie roszczeń osoby małoletniej o naprawienie szkody NA OSOBIE (nie wszelkich szkód małoletnich), więc sformułowanie jest szersze niż przepis i może wprowadzić w błąd.",
+   "suggestedFix": "Zmienić końcówkę na: „…oraz szkód na osobie, w tym wyrządzonych małoletnim (art. 442^1 § 3 i 4)” albo pełniej: „…oraz szkód na osobie (przedawnienie nie kończy się wcześniej niż po 3 latach od dowiedzenia się o szkodzie i o osobie obowiązanej do jej naprawienia, § 3; przy szkodzie na osobie małoletniego – nie wcześniej niż 2 lata po uzyskaniu pełnoletności, § 4)”."
+  },
+  {
+   "id": "q_000449",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Merytorycznie poprawne (art. 29 § 1 i 2, art. 30 § 1–3 KC zweryfikowane: 10 lat, 5 lat przy 70 latach, 6 miesięcy, 1 rok). Drobne: w o1 powołano „art. 29 § 1 zdanie drugie”, a § 1 jest jednym zdaniem ze średnikiem – reguła 5 lat znajduje się w części po średniku.",
+   "suggestedFix": "W o1 zamienić „(art. 29 § 1 zdanie drugie)” na „(art. 29 § 1, część po średniku)” lub „(art. 29 § 1 in fine)”."
+  },
+  {
+   "id": "q_000481",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i przepisy poprawne (art. 435 § 1, art. 437, art. 362 KC zweryfikowane). Błędy redakcyjne dające fałszywe twierdzenia o przepisie: (1) o4: „Przepis nie mówi o osobie…, i pomija warunek »wyłącznej« winy” – podmiotem zdania jest „przepis”, więc wynika z niego, że art. 435 § 1 pomija warunek wyłącznej winy (jest odwrotnie; warunek pomija oceniana odpowiedź). (2) o2: „z art. 435 § 1 zwalnia tylko szkoda wynikła wyłącznie z winy poszkodowanego lub osoby trzeciej” – słowo „tylko” pomija siłę wyższą; niezgrabne „zwalnia szkoda”. W o2 warto też wskazać, że odpowiedź opuszcza „wyłącznie” przy winie osoby trzeciej.",
+   "suggestedFix": "o4: „Ta odpowiedź pomija warunek, że wina musi być wyłączną przyczyną szkody, i dodaje przesłankę, której w art. 435 § 1 nie ma: winę osoby, którą poszkodowany posługiwał się przy wykonywaniu czynności. Zwalnia tylko siła wyższa albo wyłączna wina poszkodowanego lub osoby trzeciej, za którą prowadzący przedsiębiorstwo nie odpowiada.” o2: „…Według art. 362 przyczynienie prowadzi jedynie do odpowiedniego zmniejszenia odszkodowania. Poza siłą wyższą z odpowiedzialności z art. 435 § 1 zwalnia tylko to, że szkoda nastąpiła wyłącznie z winy poszkodowanego lub osoby trzeciej, a ta odpowiedź pomija słowo »wyłącznie«.”"
+  },
+  {
+   "id": "q_000495",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna; art. 298 § 1 i 2, art. 32, art. 34 § 1a pkt 1, art. 37a § 1 KK zweryfikowane (zmiana Dz.U. 2026 poz. 1466 dotyczy tylko art. 42 i 84 § 2); nagana jako kara w art. 18 Kodeksu wykroczeń potwierdzona (t.j. Dz.U. 2026 poz. 1372). Błąd w o3: „Grzywna mogłaby zostać orzeczona zamiast pozbawienia wolności tylko wyjątkowo, na podstawie ogólnej instytucji z art. 37a” – to nie jedyna podstawa: przy nadzwyczajnym złagodzeniu kary (art. 60 § 6 pkt 4 KK; zagrożenie od 3 miesięcy do 5 lat) sąd wymierza grzywnę albo ograniczenie wolności, a ponadto grzywnę można orzec OBOK pozbawienia wolności (art. 33 § 2 KK – czyn w celu osiągnięcia korzyści majątkowej, typowe dla tego przestępstwa). Słowo „wyjątkowo” nie wynika z art. 37a. Analogicznie zdanie w whyCorrect „Ustawa przewiduje za nie wyłącznie karę pozbawienia wolności” jest za szerokie – wyłącznie pozbawienie wolności przewiduje sankcja art. 298 § 1, nie cała ustawa. Drobne: w summary „sam powoduje” – słowa „sam” nie ma w przepisie (sprawcą może być każdy, nie tylko ubezpieczony).",
+   "suggestedFix": "whyCorrect: „Sankcja art. 298 § 1 przewiduje wyłącznie karę pozbawienia wolności.” o3: „Art. 298 § 1 nie przewiduje grzywny, lecz wyłącznie pozbawienie wolności od 3 miesięcy do lat 5. Sąd może wprawdzie orzec grzywnę na podstawie przepisów ogólnych Kodeksu karnego – zamiast pozbawienia wolności (np. art. 37a § 1) albo obok niego (art. 33 § 2) – ale nie jest to kara, którą za ten czyn przewiduje art. 298.” Dodać do sources art. 33 § 2 KK (ten sam URL). summary: usunąć „sam”."
+  },
+  {
+   "id": "q_000507",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i przepisy poprawne (art. 750, art. 627, art. 758 § 1, tytuł o zleceniu art. 734–751 KC zweryfikowane). Nieścisły nawias w o1: „Przepisy o przedstawicielstwie (pełnomocnictwie)” utożsamia przedstawicielstwo z pełnomocnictwem, a według art. 96 KC przedstawicielstwo obejmuje przedstawicielstwo ustawowe i pełnomocnictwo (pełnomocnictwo jest tylko jednym z jego rodzajów) – rozróżnienie istotne egzaminacyjnie.",
+   "suggestedFix": "o1: „Przepisy o przedstawicielstwie (obejmującym przedstawicielstwo ustawowe i pełnomocnictwo, art. 95–96) dotyczą działania w cudzym imieniu, a nie treści umowy o świadczenie usług. Art. 750 odsyła do przepisów o zleceniu, nie o przedstawicielstwie.” Dodać art. 96 KC do sources."
+  },
+  {
+   "id": "q_000516",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i art. 101 § 1 i 2 KC zweryfikowane, whyOthersWrong poprawne (KC nie zawiera zakazu konsumenckiego; art. 385^3 nie wymienia pełnomocnictwa nieodwołalnego). Jedna nieścisłość doktrynalna w whyCorrect: „stosunek, z którego wynika umocowanie” – umocowanie pełnomocnika wynika z oświadczenia mocodawcy (pełnomocnictwa, art. 96 KC), a nie ze stosunku podstawowego; przepis mówi o „stosunku prawnym będącym podstawą pełnomocnictwa” (np. zlecenie). Sformułowanie miesza umocowanie ze stosunkiem podstawowym.",
+   "suggestedFix": "Zmienić zdanie na: „Pełnomocnictwo nieodwołalne jest więc dopuszczalne, ale tylko wyjątkowo – gdy przemawia za tym treść stosunku prawnego będącego podstawą pełnomocnictwa (np. umowy, w związku z którą go udzielono i w której pełnomocnik ma własny interes w dokonaniu czynności).”"
+  },
+  {
+   "id": "q_000528",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 385^2, art. 385^1 § 1, art. 385 § 2 i art. 5 KC zweryfikowane – odpowiedź powtarza art. 385^2; opisy pozostałych opcji zgodne z przepisami.",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+  "batch": 40,
+  "results": [
+    {
+      "id": "q_000373",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono w t.j. DU/2026/12: art. 7 ust. 1 i 2 oraz art. 3 ust. 1 pkt 8 brzmią tak, jak podano; jedyna późniejsza zmiana (DU/2026/644, w mocy od 2030-01-10) ich nie dotyczy. Obowiązek z art. 7 ust. 1 ciąży na każdym dystrybutorze ubezpieczeń, więc żadna z trzech pierwszych odpowiedzi nie jest prawidłowa. Wyłączenie z art. 2 dotyczy przedsiębiorców niebędących agentami oferującymi ubezpieczenia uzupełniające i nie zmienia wyniku. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000385",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (złożenie deklaracji członkowskiej) poprawna i zgodna z kluczem KNF: art. 121 ust. 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (t.j. DU/2026/783) brzmi dosłownie tak jak pytanie; zmiana DU/2025/1843 nie dotyczy art. 121 ani art. 97. Błąd: wyjaśnienie zawęża art. 121 ust. 2 do zakładów krajowych. W whyCorrect: „Krajowe zakłady ubezpieczeń stają się członkami z dniem uzyskania zezwolenia KNF (art. 121 ust. 2)”, a przy odpowiedzi o notyfikacji KNF wprost: „zezwolenie na działalność wyznacza początek członkostwa tylko krajowych zakładów ubezpieczeń”. Art. 121 ust. 2 mówi o „zakładach, o których mowa w ust. 1”, które uzyskały zezwolenie organu nadzoru – słowa „krajowe” tam nie ma. Zezwolenie KNF uzyskuje także zakład spoza UE działający przez główny oddział (art. 177 ust. 1 i 3 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), a art. 12 ust. 1 pkt 2 lit. c tej ustawy stanowi wprost, że taki zakład staje się członkiem PBUK z dniem uzyskania zezwolenia przez główny oddział. Słowo „tylko” jest więc nieprawdziwe i może wprowadzić w błąd przy pytaniu o zakład spoza UE.",
+      "suggestedFix": "whyCorrect: „Zakłady działające na podstawie zezwolenia KNF, czyli krajowe oraz zakłady spoza UE działające w Polsce przez główny oddział, stają się członkami z dniem uzyskania tego zezwolenia (art. 121 ust. 2)”. Przy odpowiedzi o notyfikacji KNF: „Zezwolenie KNF wyznacza początek członkostwa tych zakładów, które je uzyskują (krajowych i – przez główny oddział – spoza UE), a nie zakładów z innych państw UE (art. 121 ust. 2 i 3)”. Opcjonalnie dopisać do sources art. 12 ust. 1 pkt 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (https://eli.gov.pl/eli/DU/2015/1844)."
+    },
+    {
+      "id": "q_000389",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 97 ust. 1, 6 i 7 oraz art. 4 pkt 1 i 2 (t.j. DU/2026/783) brzmią tak, jak podano; ust. 6 dosłownie przewiduje ustanie członkostwa z upływem roku kalendarzowego. Ustawa nie zna zawieszenia ani przedłużenia członkostwa w UFG. Zmiana DU/2025/1843 nie dotyczy art. 97. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000391",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Art. 4 ust. 7 ustawy o dystrybucji ubezpieczeń (t.j. DU/2026/12) brzmi dosłownie jak prawidłowa odpowiedź; art. 3 ust. 1 pkt 1 lit. b i c oraz pkt 8 i opis grupy 3 działu I załącznika (t.j. DU/2025/1526) zgodne z tekstem. Drobna uwaga: objaśnienie UFK w nawiasie („wydzielona część aktywów inwestowana na ryzyko klienta”) jest własną parafrazą, a nie definicją ustawową z art. 3 ust. 1 pkt 50 ustawy o działalności ubezpieczeniowej i reasekuracyjnej („wydzielony fundusz aktywów stanowiący rezerwę tworzoną ze składek ubezpieczeniowych, inwestowany w sposób określony w umowie ubezpieczenia”). Nie jest to błąd, ale warto zbliżyć brzmienie do ustawy.",
+      "suggestedFix": "Opcjonalnie: „(UFK, czyli wydzielonym funduszem aktywów tworzonym ze składek i inwestowanym w sposób określony w umowie; ryzyko inwestycyjne ponosi klient)”."
+    },
+    {
+      "id": "q_000398",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Art. 3 ust. 1 pkt 7, 8 i 15 (t.j. DU/2026/12) brzmią tak, jak podano: w obu definicjach (dystrybutor ubezpieczeń i pośrednik ubezpieczeniowy) występują agent ubezpieczeniowy, agent oferujący ubezpieczenia uzupełniające i broker ubezpieczeniowy; zakład ubezpieczeń tylko w pkt 8, broker reasekuracyjny tylko w pkt 15 (i w pkt 7 jako dystrybutor reasekuracji). Tylko język: dwa razy „pomija obu rodzajów agentów” (błąd gramatyczny).",
+      "suggestedFix": "Zamienić w obu miejscach na „pomija oba rodzaje agentów”."
+    },
+    {
+      "id": "q_000401",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Zweryfikowano w pobranych źródłach KNF (wszystkie trzy adresy HTTP 200). Plik XLSX części II Biuletynu rocznego „Rynek ubezpieczeń 2024” (strona zaktualizowana 29.08.2025): Tablica II.1, stan na 31.12.2024, wymienia z nazwy 20 zakładów na życie; wiersz „Zakłady prowadzące działalność” = 20, kapitał przeważający krajowy 7, zagraniczny 13; Tablica II.2 „Razem” = 20. Sprawozdanie UKNF/KNF za 2024 r., s. 79, pkt 11.1: 50 krajowych zakładów, w tym 21 działu I, przypis 34 „W tym jeden zakład w likwidacji”. Oba źródła prowadzą do 20; żadne dane KNF za koniec 2024 r. nie dają 13, 17 ani 24 jako liczby zakładów na życie. Wyjaśnienie poprawnie tłumaczy rozbieżność 20/21. Forma poprawna (summary 1 zdanie, whyCorrect 6 zdań).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000410",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (organ odszkodowawczy) poprawna: art. 83 ust. 3, art. 122 ust. 1 pkt 6 i art. 2 ust. 1 pkt 7 (t.j. DU/2026/783) brzmią tak, jak podano; ośrodkiem informacji jest UFG (art. 102 ust. 1 i 2), reprezentanta ustanawia zagraniczny zakład (art. 2 ust. 1 pkt 11a). Wszystkie twierdzenia merytoryczne są prawdziwe. Usterka dotyczy wyłącznie powołania przepisów: (1) termin 3 miesięcy na odpowiedź reprezentanta przypisano do art. 83 ust. 1, a wynika on z art. 82 ust. 1 – art. 83 ust. 1 pkt 1 lit. a tylko do niego odsyła i liczby nie zawiera; art. 82 nie jest nigdzie wskazany; (2) art. 80 ust. 2 (pełnomocnictwo reprezentanta) jest powołany w tekście, ale brakuje go w sources. Poprawka jest mechaniczna.",
+      "suggestedFix": "W whyCorrect: „…gdy reprezentant do spraw roszczeń zagranicznego ubezpieczyciela nie udzielił odpowiedzi w terminie 3 miesięcy (art. 82 ust. 1), gdy ubezpieczyciel nie ustanowił reprezentanta albo gdy nie udało się ustalić ubezpieczyciela lub pojazdu (art. 83 ust. 1)”. Do sources dopisać art. 80 ust. 2 i art. 82 ust. 1 tej samej ustawy (https://eli.gov.pl/eli/DU/2003/1152)."
+    },
+    {
+      "id": "q_000423",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (ubezpieczeniowy produkt inwestycyjny) poprawna: pytanie dosłownie powtarza art. 4 pkt 2 rozporządzenia (UE) nr 1286/2014 (wersja 02014R1286-20240109); art. 4 pkt 1 oraz art. 2 ust. 1 pkt 17 dyrektywy 2016/97 z wyłączeniami z lit. a i b brzmią tak, jak podano; grupa 16 działu II zgodna z załącznikiem. Polskie ustawy (o dystrybucji ubezpieczeń, o działalności ubezpieczeniowej i reasekuracyjnej) nie mają własnej definicji tego pojęcia. Błąd w uzasadnieniu odrzucenia odpowiedzi „ubezpieczenie na życie lub dożycie”: nazwano ją „ogólną nazwą ubezpieczeń z działu I”. To nieprawda – dział I załącznika nosi nazwę „Ubezpieczenia na życie” i obejmuje pięć grup (na życie; posagowe i zaopatrzenia dzieci; z UFK lub indeksowane; rentowe; wypadkowe i chorobowe uzupełniające). „Ubezpieczenie na życie lub dożycie” to typ umowy, a nie nazwa działu; ustawa używa tego określenia w art. 26 ust. 1 dla konkretnej umowy, w której świadczenie z tytułu dożycia równa się składce powiększonej o wskaźnik, i traktuje ją tak jak umowy z grupy 3. Zdanie uczy więc błędnej klasyfikacji i sugeruje, że taka umowa z natury nie jest inwestycyjna.",
+      "suggestedFix": "Zastąpić: „„Ubezpieczenie na życie lub dożycie” to typ umowy ubezpieczenia na życie z działu I, w której świadczenie jest wypłacane w razie śmierci albo dożycia określonego terminu. Tej nazwy nie definiuje narażenie na wahania rynków: wiele takich umów ma z góry ustalone świadczenie i nie jest produktem inwestycyjnym, a te, w których wypłata zależy od rynku, są właśnie ubezpieczeniowymi produktami inwestycyjnymi”."
+    },
+    {
+      "id": "q_000424",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 102a ust. 1 i 2 (t.j. DU/2026/783): dane przechowywane „przez 20 lat od dnia dokonania wpisu”; art. 97a ust. 1–3 zgodny z opisem uczestnictwa w bazie. Okres 21 lat z art. 102 ust. 5 dotyczy innego zbioru (ośrodek informacji) i wyjaśnienie go nie myli. Zmiana DU/2025/1843 nie dotyczy art. 102a. Forma poprawna (summary 1 zdanie, whyCorrect 4 zdania).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000434",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (brak obowiązku stosowania tych wymogów) poprawna: art. 11 ust. 1, 4 i 5 ustawy o dystrybucji ubezpieczeń (t.j. DU/2026/12) nakładają trzy wymienione obowiązki, a ust. 8 wyłącza ust. 1–7 dla produktu obejmującego duże ryzyka; zmiana DU/2026/644 tego nie dotyczy. Błąd: nieścisły opis dużych ryzyk w whyCorrect względem art. 3 ust. 1 pkt 6 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (t.j. DU/2025/1526). (1) „ubezpieczenia kredytu i gwarancje dla przedsiębiorców” – lit. b wymaga, aby ubezpieczający wykonywał działalność gospodarczą lub wolny zawód ORAZ aby ryzyko wiązało się z tą działalnością; pominięto wolny zawód i związek ryzyka z działalnością. (2) „gdy ubezpieczający przekracza ustawowe progi wielkości” – lit. c wymaga przekroczenia co najmniej dwóch z trzech progów (suma aktywów bilansu 6,6 mln euro, przychody netto 13,6 mln euro, średnioroczne zatrudnienie 250 osób); sformułowanie sugeruje, że trzeba przekroczyć wszystkie. To treść typowo egzaminacyjna, więc nieścisłość może wprowadzić w błąd.",
+      "suggestedFix": "Zastąpić zdanie: „Należą do nich także ubezpieczenia kredytu i gwarancje ubezpieczeniowe, gdy ubezpieczający prowadzi działalność gospodarczą lub wykonuje wolny zawód, a ryzyko wiąże się z tą działalnością, oraz m.in. ubezpieczenia mienia i OC ogólnej, gdy ubezpieczający przekracza co najmniej dwa z trzech progów: 6,6 mln euro sumy bilansowej, 13,6 mln euro przychodów netto, średnio 250 zatrudnionych”."
+    }
+  ]
+}

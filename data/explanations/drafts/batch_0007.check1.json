@@ -1,0 +1,85 @@
+{
+ "batch": 7,
+ "results": [
+  {
+   "id": "q_000030",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i przepisy potwierdzone w tekście ustawy (art. 34 ust. 1, art. 35 ust. 1, art. 43 pkt 2 u.u.o.; art. 7 § 1 k.k.), wszystkie obowiązują. Uwaga redakcyjna: dwukrotnie użyto sformułowania „pełne odszkodowanie” (ostatnie zdanie whyCorrect oraz o1) – odszkodowanie z OC ppm ustala się w granicach odpowiedzialności cywilnej kierującego i do sumy gwarancyjnej (art. 36 ust. 1), więc lepiej napisać „bez pomniejszenia z tego powodu”. Pole notes (poza treścią wyjaśnienia) błędnie podaje, że Dz.U. 2025 poz. 1843 nie dotyczy art. 35 ust. 1 – to właśnie art. 3 pkt 8 tej ustawy oznaczył dotychczasową treść art. 35 jako ust. 1 i dodał ust. 2 (w życiu od 2026-06-24); cytowanie „art. 35 ust. 1” jest więc dziś poprawne.",
+   "suggestedFix": "whyCorrect, ostatnie zdanie: „W efekcie poszkodowany dostaje odszkodowanie bez pomniejszenia z tego powodu (w granicach odpowiedzialności cywilnej kierującego i sumy gwarancyjnej), a zakład ubezpieczeń może potem żądać zwrotu wypłaconej kwoty od sprawcy.” o1: „…Poszkodowany otrzymuje odszkodowanie na zwykłych zasadach, a zakład ubezpieczeń może odzyskać wypłaconą kwotę od sprawcy w drodze regresu (art. 43 pkt 2).” notes: poprawić na „Dz.U. 2025 poz. 1843 oznaczył dotychczasową treść art. 35 jako ust. 1 i dodał ust. 2 (pojazdy zautomatyzowane); nie zmienia to odpowiedzi”."
+  },
+  {
+   "id": "q_000032",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 1,5 mln zł poprawna; opis klauzuli zgodny z artykułem Warty (sprawdzony, URL działa). Błąd prawny: art. 824¹ § 1 k.c. przedstawiono jako regułę bezwzględną („wypłata nie może być wyższa od poniesionej szkody” w whyCorrect; „świadczenie nie może być wyższe od poniesionej szkody” w o4), tymczasem przepis zaczyna się od „O ile nie umówiono się inaczej” – jest dyspozytywny (por. też art. 824¹ § 3). Pominięcie zastrzeżenia może wprowadzić w błąd przy pytaniach wprost o ten przepis. Drobne: art. 824 § 1 k.c. jest w sources, ale nie pada w tekście (a dotyczy sumy ubezpieczenia, nie limitu klauzuli).",
+   "suggestedFix": "whyCorrect, ostatnie zdanie: „Limit klauzuli jest tylko górną granicą odpowiedzialności, a według art. 824¹ § 1 Kodeksu cywilnego – o ile strony nie umówiły się inaczej – suma wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody.” o4: „Limit klauzuli (2 mln zł) wyznacza maksymalną odpowiedzialność ubezpieczyciela, a nie kwotę do wypłaty. Zgodnie z art. 824¹ § 1 Kodeksu cywilnego, o ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody, czyli od wartości spalonej linii – 1,5 mln zł.” sources: usunąć art. 824 § 1 k.c. albo przywołać go w tekście wyłącznie jako ogólną zasadę, że suma ubezpieczenia (jeżeli nie umówiono się inaczej) jest górną granicą odpowiedzialności."
+  },
+  {
+   "id": "q_000033",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna; OWU Chubb (I/2026) i Warta (C8042) pobrane i sprawdzone – § 5 ust. 1 Chubb, § 2 ust. 2 pkt 3, § 6 ust. 1 pkt 5 i § 6 ust. 2 pkt 1 Warty oraz § 7 ust. 1 pkt 1 Chubb mówią to, co podano. Dwa błędy w treści: (1) o3 przypisuje OWU Chubb § 7 ust. 1 pkt 2 wyłączenie szkód, za które producent odpowiada „na podstawie umowy lub przepisów, m.in. z tytułu gwarancji lub rękojmi” – to brzmienie tylko Warty § 6 ust. 2 pkt 1; Chubb § 7 ust. 1 pkt 2 mówi wyłącznie o odpowiedzialności osób trzecich (dostawcy, producenta, sprzedawcy, wykonawcy napraw itd.) „na podstawie obowiązujących przepisów”, bez umowy i bez słowa o gwarancji. Pominięto też istotne zastrzeżenie Warty („chyba że podmiot ten pisemnie zakwestionował swoją odpowiedzialność, jest w upadłości likwidacyjnej lub nie występuje w obrocie”). (2) whyCorrect i o2 twierdzą, że „wyłączone są tylko wady”, o których ubezpieczający wiedział – to za mocne i sprzeczne z o3, bo te same OWU wyłączają także szkody z wad, za które odpowiada producent/dostawca.",
+   "suggestedFix": "whyCorrect, zdanie 4: „Wyłączone są natomiast wady, o których ubezpieczający wiedział lub przy należytej staranności mógł się dowiedzieć w chwili zawarcia umowy (Warta § 6 ust. 1 pkt 5, Chubb § 7 ust. 1 pkt 1), oraz szkody, za które odpowiada producent, sprzedawca lub dostawca (Warta § 6 ust. 2 pkt 1, Chubb § 7 ust. 1 pkt 2).” Zdanie 5: „Tu wada była ukryta i niemożliwa do wykrycia podczas standardowych przeglądów, a pytanie nie wspomina o odpowiedzialności producenta, więc pęknięcie wirnika jest typową szkodą objętą ochroną MB.” o2: „…Wyłączenie dotyczy wad znanych ubezpieczającemu (lub możliwych do wykrycia przy należytej staranności) w chwili zawarcia umowy oraz szkód, za które odpowiada producent lub dostawca – a nie każdej wady produkcyjnej; tu wada była ukryta.” o3: „Jest odwrotnie: OWU Warty wyłączają szkody, za które na podstawie umowy lub przepisów prawa (w tym z tytułu gwarancji lub rękojmi) odpowiada producent, sprzedawca, dostawca lub wykonawca usługi, chyba że podmiot ten pisemnie zakwestionował odpowiedzialność, jest w upadłości likwidacyjnej lub nie występuje w obrocie (§ 6 ust. 2 pkt 1); OWU Chubb wyłączają szkody, za które na podstawie obowiązujących przepisów odpowiadają osoby trzecie, m.in. dostawca, producent lub sprzedawca (§ 7 ust. 1 pkt 2). Gdy za szkodę odpowiada producent, pierwszeństwo ma więc jego odpowiedzialność, a ochrona MB obejmuje szkody z ukrytych wad także po upływie gwarancji.”"
+  },
+  {
+   "id": "q_000035",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000036",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000037",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000039",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000041",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000042",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000044",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "batch": 24,
+ "results": [
+  {
+   "id": "q_000141",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "No substantive errors. Answer o1 is correct and certain: art. 30 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526) reads „o ile zostały złożone na piśmie lub na innym trwałym nośniku”; ust. 2 forbids the insurer to exclude or limit the agent's authority. The only later amendment already in force (Dz.U. 2026 poz. 846, od 2026-10-01) changes only art. 35; poz. 176 (art. 81, od 2027-02-18) and poz. 644 (od 2030-01-10) do not touch art. 30. Art. 3 ust. 1 pkt 49 of that act and art. 2 pkt 4 ustawy o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244) exist and say what is claimed (pkt 49 refers to the act as a whole, the definition sits in art. 2 pkt 4). All three other options refuted correctly; form OK (summary 1 sentence, whyCorrect 5 sentences, no option letters); both ELI URLs return HTTP 200. Wording nit only: whyOthersWrong.o3 says „w formie pisemnej lub na trwałym nośniku”, while the statute says „na piśmie” – in the Civil Code „forma pisemna” (art. 78 k.c.) is a narrower term (own signature). No effect on the result, because any writing is also a durable medium and whyCorrect quotes the statute exactly.",
+   "suggestedFix": "Optional, whyOthersWrong.o3: „Ustawa nie wymaga żadnego potwierdzenia ze strony zakładu ubezpieczeń. Wystarczy złożenie oświadczenia agentowi na piśmie lub na innym trwałym nośniku.”"
+  },
+  {
+   "id": "q_000147",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o1 is correct and certain: art. 4 ust. 7 ustawy o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12) – „może wykonywać wyłącznie agent ubezpieczeniowy, broker ubezpieczeniowy lub zakład ubezpieczeń”; the only later amendment (Dz.U. 2026 poz. 644, od 2030-01-10) adds art. 3 ust. 1 pkt 18a and art. 87 ust. 5a–5b only. Art. 3 ust. 1 pkt 1, art. 4 ust. 5 and załącznik dział I grupa 3 confirmed; three other options refuted correctly; form OK; URLs HTTP 200. Error (major, imprecise parenthetical definition): whyCorrect says „ubezpieczeniowym funduszem kapitałowym (UFK, czyli ubezpieczenia o charakterze inwestycyjnym)”. Read literally this defines UFK as a kind of insurance. UFK has its own statutory definition – art. 3 ust. 1 pkt 50 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: „wydzielony fundusz aktywów stanowiący rezerwę tworzoną ze składek ubezpieczeniowych, inwestowany w sposób określony w umowie ubezpieczenia” – it is a fund, not an insurance. The definition of UFK is itself exam material, so the gloss can cost a learner a point elsewhere. Cosmetic: art. 4 ust. 5 is cited in whyOthersWrong.o4 but missing from sources.",
+   "suggestedFix": "whyCorrect, second sentence: „Grupa 3 działu I obejmuje ubezpieczenia na życie związane z ubezpieczeniowym funduszem kapitałowym (UFK – wydzielonym funduszem aktywów tworzonym ze składek i inwestowanym w sposób określony w umowie ubezpieczenia) oraz ubezpieczenia na życie, w których świadczenie ustala się na podstawie indeksów lub innych wartości bazowych. Są to ubezpieczenia o charakterze inwestycyjnym.” Add to sources: ustawa o działalności ubezpieczeniowej i reasekuracyjnej art. 3 ust. 1 pkt 50; ustawa o dystrybucji ubezpieczeń art. 4 ust. 5."
+  },
+  {
+   "id": "q_000160",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "No substantive errors. Answer o1 is correct and certain: the question repeats art. 4 ust. 3 ustawy o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12). Art. 4 ust. 4 and 5, art. 27 ust. 1, art. 3 ust. 1 pkt 2, 8 and 15 exist and say what is claimed; the broader terms (pośrednik, dystrybutor) are rightly rejected because they also cover the broker acting for the client. Form OK (summary 1 sentence, whyCorrect 4), no letters, URL HTTP 200. Wording nits in whyOthersWrong.o4: (1) „najszersza kategoria” is not strictly true – „pośrednik ubezpieczeniowy” (pkt 15) also covers the reinsurance broker, who is not a „dystrybutor ubezpieczeń” (pkt 8) but a „dystrybutor reasekuracji” (pkt 7), so neither term contains the other; (2) „agentów i brokera” – the statute lists agent ubezpieczeniowy, agent oferujący ubezpieczenia uzupełniające and broker ubezpieczeniowy only. Cosmetic: art. 27 ust. 1 and art. 4 ust. 5 are cited in the text but missing from sources.",
+   "suggestedFix": "Optional, whyOthersWrong.o4: „„Dystrybutor ubezpieczeń” to szeroka kategoria: obejmuje zakład ubezpieczeń, agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające i brokera ubezpieczeniowego (art. 3 ust. 1 pkt 8 ustawy o dystrybucji ubezpieczeń). Broker reprezentuje klienta, a zakład ubezpieczeń dystrybuuje ubezpieczenia bezpośrednio, przez swoich pracowników (art. 4 ust. 5).” Optional, o3: name the members exactly (agent ubezpieczeniowy, agent oferujący ubezpieczenia uzupełniające, broker ubezpieczeniowy, broker reasekuracyjny). Add art. 27 ust. 1 and art. 4 ust. 5 to sources."
+  },
+  {
+   "id": "q_000265",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o3 is the only defensible one (settled by elimination: no statutory ban, no separate permit for an agent, and requirements do exist), both solvers agree. Verified: ustawa o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12) art. 3 ust. 1 pkt 2 and 5, art. 19 ust. 1 and 5, art. 53 ust. 1 and 3, art. 54 ust. 1, art. 55 ust. 2 pkt 2 lit. d – all say what is claimed. Prawo bankowe is not in the library; checked on api.sejm.gov.pl: t.j. Dz.U. 2026 poz. 38 exists (obwieszczenie z 10.12.2025), act IN_FORCE; art. 6 ust. 1 pkt 8 reads „wykonywać inne czynności, jeżeli przepisy odrębnych ustaw uprawniają je do tego”; ISAP unified text (stan 2026-12-10, incl. Dz.U. 2026 poz. 176, 331, 340, 644, 846, 1206, 1604) shows art. 6 unchanged, so the writer's open point about later amendments is closed. URLs HTTP 200. Errors: (1) MAJOR – whyCorrect: „Szczególne jest tylko to, że…” is false. The same act contains other bank-specific rules: art. 3 ust. 1 pkt 1 excludes credit institutions from the definition of „agent oferujący ubezpieczenia uzupełniające” (and art. 3 pkt 1 lit. a ustawy o nadzorze uzupełniającym, t.j. Dz.U. 2020 poz. 1413, counts a „bank krajowy” as a credit institution), so a bank can only be an „agent ubezpieczeniowy”; plus art. 53 ust. 3–4 (przymusowa restrukturyzacja) and art. 55 ust. 2 pkt 2 lit. d, both cited by the writer himself. The exclusion from the supplementary-agent status is exam-relevant and the sentence denies it. (2) Imprecise – whyOthersWrong.o2: „Bank działający jako agent nie potrzebuje zezwolenia KNF” is too categorical. No permit for insurance intermediation is needed, but the bank may only perform activities covered by its statute, and any change of the statute requires KNF permission (art. 34 ust. 2 Prawa bankowego: „Zmiana statutu banku wymaga zezwolenia Komisji Nadzoru Finansowego”). (3) Not verified (web search unavailable in this session): the text bases the bank's capacity solely on art. 6 ust. 1 pkt 8; pkt 7 („świadczyć inne usługi finansowe”) is at least equally apt and, as far as I recall, is the basis usually named for bancassurance. KNF Rekomendacja U (2014) names no Prawo bankowe basis. Cosmetic: art. 3 ust. 1 pkt 2 and 5 cited in the text but missing from sources.",
+   "suggestedFix": "whyCorrect – replace the last two sentences with: „Przepisy szczególne dla banków nie wprowadzają dodatkowego zezwolenia. Osoby wykonujące w banku czynności agencyjne wyłącznie dla umów zawieranych przez bank lub za jego pośrednictwem zdają egzamin w ograniczonym zakresie (art. 19 ust. 5), co jest ułatwieniem. Bank jako instytucja kredytowa nie może natomiast mieć statusu agenta oferującego ubezpieczenia uzupełniające (art. 3 ust. 1 pkt 1).” First sentence: „Prawo bankowe pozwala bankom, poza czynnościami bankowymi, świadczyć inne usługi finansowe oraz wykonywać inne czynności, jeżeli uprawniają je do tego przepisy odrębnych ustaw (art. 6 ust. 1 pkt 7 i 8 ustawy – Prawo bankowe).” whyOthersWrong.o2, first sentence: „Bank działający jako agent nie potrzebuje odrębnego zezwolenia KNF na pośrednictwo ubezpieczeniowe.” Add to sources: ustawa o dystrybucji ubezpieczeń art. 3 ust. 1 pkt 1, 2 and 5; Prawo bankowe art. 6 ust. 1 pkt 7. Keep status confirmed."
+  },
+  {
+   "id": "q_000309",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "No substantive errors. Answer o1 is correct and certain: art. 52 ust. 4 ustawy o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12) is quoted verbatim (public for current data from art. 55 ust. 1–3, except PESEL / passport / ID number and place of residence); art. 52 ust. 5 (historical data on request of the person concerned) and art. 55 ust. 1 pkt 2 lit. a–c, ust. 1 pkt 5 lit. a, ust. 2 pkt 5 lit. a confirmed. Three other options refuted correctly; form OK (summary 1 sentence, whyCorrect 4), no letters, URL HTTP 200. Nits: (1) grammar in whyOthersWrong.o4 – „Informacje … udziela się” should be „Informacji … udziela się”; (2) art. 55 ust. 1 pkt 5 lit. a and ust. 2 pkt 5 lit. a are cited in whyCorrect but missing from sources.",
+   "suggestedFix": "whyOthersWrong.o4: „Jawność obejmuje tylko dane aktualne. Informacji z rejestru agentów dotyczących danych historycznych udziela się wyłącznie na wniosek agenta albo innej osoby, której te informacje dotyczą (art. 52 ust. 5 ustawy o dystrybucji ubezpieczeń).” Optional: add art. 55 ust. 1 pkt 5 lit. a and ust. 2 pkt 5 lit. a to sources."
+  },
+  {
+   "id": "q_000321",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "No substantive errors. Answer o3 is correct and certain: art. 21 ust. 4 ustawy o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12) – „Pełnomocnictwo udzielone przez zakład ubezpieczeń nie może zawierać upoważnienia do udzielania dalszych pełnomocnictw”. Art. 21 ust. 1 and ust. 2 pkt 1–3, art. 19 ust. 2 and art. 22 ust. 6 exist and say what is claimed; the three other options are mandatory content of the power of attorney and are refuted correctly. Form OK (summary 1 sentence, whyCorrect 4), no letters, URL HTTP 200. Nits: (1) whyCorrect paraphrases art. 21 ust. 1 as „na piśmie, pod rygorem nieważności”, the statute says „w formie pisemnej, pod rygorem nieważności” – better to keep the statutory wording, which exam questions repeat; (2) art. 19 ust. 2 and art. 22 ust. 6 cited in the text but missing from sources.",
+   "suggestedFix": "Optional, whyCorrect first sentence: „Zakład ubezpieczeń udziela agentowi upoważnionemu do zawierania w jego imieniu umów ubezpieczenia pełnomocnictwa w formie pisemnej, pod rygorem nieważności (art. 21 ust. 1 ustawy o dystrybucji ubezpieczeń).” Optional: add art. 19 ust. 2 and art. 22 ust. 6 to sources."
+  },
+  {
+   "id": "q_000426",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "No substantive errors. Answer o2 is correct and certain (art. 30 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, t.j. Dz.U. 2025 poz. 1526; later amendments do not touch art. 30 – see q_000141). Art. 30 ust. 2, art. 3 ust. 1 pkt 49 and art. 2 pkt 4 ustawy o prawach konsumenta confirmed. The option „zawsze (niezależnie od ich formy)” is refuted correctly and with a proper hedge („nie jest automatycznie uważana”); the other two as well. Form OK (summary 1 sentence, whyCorrect 4), no letters, URLs HTTP 200. Wording nit only: whyOthersWrong.o1 says the provision „wymaga formy pisemnej lub trwałego nośnika”; the statute says „na piśmie” („forma pisemna” is the narrower Civil Code term, art. 78 k.c.). No effect on the result.",
+   "suggestedFix": "Optional, whyOthersWrong.o1: „Skutek nie następuje niezależnie od formy. Art. 30 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej wymaga złożenia na piśmie lub na innym trwałym nośniku, więc np. ustna informacja przekazana agentowi nie jest automatycznie uważana za złożoną zakładowi ubezpieczeń.”"
+  },
+  {
+   "id": "q_000438",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "No substantive errors. Same provision and same text as q_000321: answer o3 correct and certain (art. 21 ust. 4 ustawy o dystrybucji ubezpieczeń, t.j. Dz.U. 2026 poz. 12); art. 21 ust. 1, ust. 2 pkt 1–3, art. 19 ust. 2, art. 22 ust. 6 confirmed; three other options refuted correctly; form OK; URL HTTP 200. Same nits: „na piśmie, pod rygorem nieważności” instead of the statutory „w formie pisemnej, pod rygorem nieważności”; art. 19 ust. 2 and art. 22 ust. 6 missing from sources.",
+   "suggestedFix": "Optional, whyCorrect first sentence: „Zakład ubezpieczeń udziela agentowi upoważnionemu do zawierania w jego imieniu umów ubezpieczenia pełnomocnictwa w formie pisemnej, pod rygorem nieważności (art. 21 ust. 1 ustawy o dystrybucji ubezpieczeń).” Optional: add art. 19 ust. 2 and art. 22 ust. 6 to sources."
+  },
+  {
+   "id": "q_000651",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12) reads „zgodnie z najlepiej pojętym interesem klientów”; art. 7 ust. 2, art. 3 ust. 1 pkt 8 and 10, art. 4 ust. 3 and art. 17 ust. 1 dyrektywy IDD (consolidated 02016L0097-20241009) say what is claimed. Three other options refuted correctly; form OK (summary 1 sentence, whyCorrect 5), no letters; ELI URL HTTP 200, EUR-Lex responds. Cosmetic only: art. 4 ust. 3 is cited in whyOthersWrong.o4 but not listed in sources.",
+   "suggestedFix": "Optional: add art. 4 ust. 3 ustawy o dystrybucji ubezpieczeń to sources."
+  },
+  {
+   "id": "q_000694",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "No substantive errors. Answer o3 is correct and certain (art. 30 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, t.j. Dz.U. 2025 poz. 1526; later amendments do not touch art. 30 – see q_000141). The distractor about the insurer not having excluded or limited the agent's authority is rightly rejected: under art. 30 ust. 2 such exclusion is not allowed at all, so it is not a statutory condition. Other two options refuted correctly; form OK (summary 1 sentence, whyCorrect 4), no letters, URLs HTTP 200. Wording nit only: whyOthersWrong.o1 („wymaga formy pisemnej lub trwałego nośnika”) and o2 („wyłącznie forma pisemna lub trwały nośnik”) use „forma pisemna”, while the statute says „na piśmie”. No effect on the result.",
+   "suggestedFix": "Optional: o1 → „Dowolna forma nie wystarcza. Art. 30 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej wymaga złożenia na piśmie lub na innym trwałym nośniku, więc np. ustna informacja przekazana agentowi nie jest automatycznie uważana za złożoną zakładowi ubezpieczeń.”; o2, last sentence → „Warunkiem skutku jest wyłącznie złożenie na piśmie lub na innym trwałym nośniku.”"
+  }
+ ]
+}

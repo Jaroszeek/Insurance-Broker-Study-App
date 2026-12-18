@@ -1,0 +1,85 @@
+{
+  "batch": 55,
+  "results": [
+    {
+      "id": "q_000429",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Art. 821 k.c. (t.j. DU/2026/795) brzmi dokładnie tak, jak podano; późniejsza zmiana DU/2026/507 dotyczy tylko art. 860 (wejście w życie 2028-11-01). Żadna inna odpowiedź nie jest cechą wymienioną w art. 821. Adres ELI działa. Forma poprawna (summary 1 zdanie, whyCorrect 4 zdania, trzy pozostałe odpowiedzi omówione, brak odwołań do liter). Drobiazg redakcyjny: objaśnienie „nadawał się do egzekwowania, czyli do przymusowego ściągnięcia przez komornika” jest węższe niż sam zwrot (egzekucja bywa też administracyjna).",
+      "suggestedFix": "Opcjonalnie: „…»nadawał się do egzekwowania«, czyli do przymusowego wyegzekwowania (np. przez komornika)”. Można też dopisać przy zasadach współżycia społecznego, że to kryterium ważności czynności prawnej z art. 58 § 2 k.c., a nie cecha interesu z art. 821."
+    },
+    {
+      "id": "q_000436",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna. Art. 834 k.c. (3 lata, możliwość skrócenia w umowie lub OWU) i art. 833 k.c. (2 lata przy samobójstwie) – brzmienie zgodne z t.j. DU/2026/795, bez późniejszych zmian; adres ELI działa, forma poprawna. Błąd: zdania „Po trzech latach ubezpieczyciel traci więc możliwość odmowy wypłaty z powodu błędnych odpowiedzi…” (whyCorrect) oraz „po trzech latach ubezpieczyciel już nie może podnieść tego zarzutu” (przy pięciu latach) są nieścisłe prawnie: o utracie zarzutu decyduje to, że wypadek nastąpił po upływie 3 lat od zawarcia umowy, a nie sam upływ 3 lat. Przy wypadku z drugiego roku umowy zarzut pozostaje, nawet gdy ubezpieczyciel podnosi go po trzech latach – z tych zdań wynika coś przeciwnego.",
+      "suggestedFix": "whyCorrect: „Jeżeli wypadek nastąpił po upływie trzech lat od zawarcia umowy, ubezpieczyciel nie może już odmówić wypłaty z powodu błędnych odpowiedzi w ankiecie medycznej czy wniosku.” Przy pięciu latach: „Pięć lat to termin dłuższy niż przewidziany w art. 834 Kodeksu cywilnego; zarzut odpada już wtedy, gdy wypadek nastąpił po upływie trzech lat od zawarcia umowy.”"
+    },
+    {
+      "id": "q_000443",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "Brak. Art. 814 § 3 k.c. (t.j. DU/2026/795) wymaga łącznie: przewidzenia skutku w umowie lub OWU oraz wezwania po upływie terminu z zagrożeniem ustania odpowiedzialności przy braku zapłaty w 7 dni od otrzymania wezwania – wyjaśnienie oddaje to wiernie. Wersja z „informacją o sposobie wpłaty” dodaje wymóg nieznany ustawie, dwie pierwsze pomijają któryś z warunków. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, brak liter), adres ELI działa.",
+      "suggestedFix": "Opcjonalnie jedno zdanie w whyCorrect: przepis mówi „umowa lub ogólne warunki ubezpieczenia”, a odpowiedź wymienia tylko OWU – to uproszczenie pytania."
+    },
+    {
+      "id": "q_000464",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (ubezpieczenia na życie) jest trafna – „umowa ubezpieczenia na okaziciela” występuje w k.c. tylko w art. 831 § 1 (Dział III „Ubezpieczenia osobowe”), a żadna z pozostałych odpowiedzi nie dotyczy ubezpieczeń osobowych. Błąd: wyjaśnienie trzykrotnie zawęża przepis do ubezpieczenia na życie: summary „…na wypadek śmierci ubezpieczonego, czyli w ubezpieczeniu na życie”, whyCorrect „dotyczy świadczenia na wypadek śmierci, a więc ubezpieczenia na życie”, przy papierach wartościowych „przewiduje je tylko przy ubezpieczeniu na życie”, przy wierzytelnościach „występuje wyłącznie w art. 831 § 1 Kodeksu cywilnego, przy ubezpieczeniu na życie”. Art. 831 stoi w dziale o ubezpieczeniach osobowych i mówi o sumie „w razie śmierci osoby ubezpieczonej”, a świadczenie na wypadek śmierci jest też w ubezpieczeniu NNW (art. 829 § 1 pkt 2 k.c.: „śmierci wskutek nieszczęśliwego wypadku”). Wniosek „śmierć, a więc życie” i słowa „tylko/wyłącznie” nie wynikają z przepisu. Ponadto objaśnienie, że świadczenie przypada temu, kto przedstawi dokument ubezpieczenia, to wykładnia doktrynalna – nie udało się jej potwierdzić w źródle internetowym (wyczerpany limit wyszukiwań); jest podana ostrożnie („Przyjmuje się”), więc może zostać w tej formie. Pozostałe elementy (art. 831 § 1[1], art. 808 § 1) zgodne z tekstem; forma i adres ELI poprawne.",
+      "suggestedFix": "Summary: „Umowę ubezpieczenia na okaziciela Kodeks cywilny przewiduje tylko w przepisach o ubezpieczeniach osobowych, przy sumie ubezpieczenia wypłacanej w razie śmierci ubezpieczonego – typowo w ubezpieczeniu na życie (art. 831 § 1).” whyCorrect, zdanie 2: „Przepis ten znajduje się w dziale o ubezpieczeniach osobowych i dotyczy sumy wypłacanej w razie śmierci ubezpieczonego, czyli przede wszystkim ubezpieczenia na życie; spośród podanych odpowiedzi tylko ono jest ubezpieczeniem osobowym.” Przy papierach wartościowych i wierzytelnościach zamiast „tylko/wyłącznie przy ubezpieczeniu na życie”: „tylko w przepisach o ubezpieczeniach osobowych (art. 831 § 1), a nie przy ubezpieczeniach majątkowych”."
+    },
+    {
+      "id": "q_000466",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna – art. 829 § 2 zdanie trzecie k.c. (t.j. DU/2026/795) brzmi tak, jak podano. Błędy: (1) przy „na niekorzyść ubezpieczającego”: „Ubezpieczający jest stroną umowy, więc sam decyduje o jej zmianie” – nieścisłe prawnie: zmiana umowy wymaga zgodnych oświadczeń obu stron (ubezpieczającego i ubezpieczyciela), ubezpieczający nie zmienia jej sam. (2) Kto płaci składkę: whyCorrect „ubezpieczający (strona umowy płacąca składkę)” i przy składce „Składkę płaci ubezpieczający (art. 808 § 2 Kodeksu cywilnego)” – art. 808 § 2 mówi tylko, że roszczenie o zapłatę składki przysługuje ubezpieczycielowi wyłącznie przeciwko ubezpieczającemu; koszt składki może finansować ubezpieczony (art. 18 ust. 1 zd. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), i wtedy podwyżka składki bywa właśnie zmianą na jego niekorzyść. Summary bez zastrzeżeń; forma i adres ELI poprawne.",
+      "suggestedFix": "whyCorrect: zamiast „(strona umowy płacąca składkę)” – „(strona umowy zobowiązana do zapłaty składki)”. Przy „na niekorzyść ubezpieczającego”: „Ubezpieczający jest stroną umowy, więc zmiana i tak wymaga jego zgody. Art. 829 § 2 chroni ubezpieczonego, który stroną nie jest: jego zgoda jest potrzebna przy zmianie na jego niekorzyść, a nie na niekorzyść ubezpieczającego.” Przy składce: „Wobec ubezpieczyciela do zapłaty składki zobowiązany jest ubezpieczający (art. 805 § 1 i art. 808 § 2 Kodeksu cywilnego), a art. 829 § 2 nie wiąże zgody ze zmianą składki jako taką. Zgoda jest potrzebna tylko wtedy, gdy zmiana pogarsza sytuację ubezpieczonego (np. gdy to on finansuje składkę, a ta rośnie).” Dopisać art. 805 § 1 do sources."
+    },
+    {
+      "id": "q_000468",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "Brak. Art. 829 § 2 zd. 1 i 2 k.c. (t.j. DU/2026/795) wiąże oświadczenie ubezpieczonego z początkiem odpowiedzialności ubezpieczyciela („niewcześniej niż następnego dnia po tym, gdy ubezpieczony oświadczył…”; oświadczenie obejmuje też sumę ubezpieczenia) – wyjaśnienie zgodne z tekstem. Art. 808 § 1 potwierdza, że umowę zawiera ubezpieczający. Sprawdzono też art. 19 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: mówi o zgodzie ubezpieczonego „na udzielenie ochrony ubezpieczeniowej”, nie na wniosek ani zawarcie umowy, więc nie podważa odpowiedzi. Forma poprawna (4 zdania, brak liter), adres ELI działa.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000472",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna (art. 809 § 2 k.c.; art. 809 § 1, 811, 813 § 2, 814 § 1 – zgodne z t.j. DU/2026/795). Błąd w whyCorrect: „Jest to reguła stosowana wtedy, gdy strony nie ustaliły inaczej chwili zawarcia umowy” – to błędne odczytanie przepisu. Art. 809 § 2 mówi „w razie wątpliwości”: jest to reguła na wypadek wątpliwości co do chwili zawarcia umowy (ustępuje, gdy z okoliczności wynika inna chwila, np. wcześniejsze przyjęcie oferty), a nie reguła dyspozytywna typu „jeżeli nie umówiono się inaczej”, jak w art. 813 § 2 i 814 § 1. Uczący się może pomylić te dwie konstrukcje. Drobniej: opis art. 811 pomija, że skutek z § 2 następuje tylko wtedy, gdy ubezpieczyciel zwrócił na piśmie uwagę na odstępstwa i wyznaczył co najmniej 7-dniowy termin na sprzeciw (inaczej umowa jest zawarta zgodnie z ofertą – § 1 zd. 2). Forma i adres ELI poprawne.",
+      "suggestedFix": "Zastąpić zdanie: „Jest to reguła na wypadek wątpliwości: stosuje się ją, gdy nie da się inaczej ustalić, w której chwili umowa została zawarta.” Zdanie o art. 811: „Wyjątek dotyczy sytuacji z art. 811: gdy dokument odbiega na niekorzyść ubezpieczającego od jego oferty, a ubezpieczyciel zwrócił na to uwagę na piśmie i wyznaczył co najmniej 7-dniowy termin na sprzeciw, to przy braku sprzeciwu umowa dochodzi do skutku zgodnie z treścią dokumentu następnego dnia po upływie tego terminu.”"
+    },
+    {
+      "id": "q_000492",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "Brak. Art. 29 ust. 2, ust. 4 pkt 2 i ust. 5 pkt 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (t.j. DU/2025/1526) istnieją i mówią to, co podano. Późniejsze zmiany nie dotyczą art. 29: DU/2026/846 zmienia art. 35, DU/2026/176 – art. 81 (wejście 2027-02-18; „w art. 29 uchyla się ust. 5” w tym akcie odnosi się do ustawy o gospodarce opakowaniami), DU/2026/644 (2030) nie zawiera zmian art. 29. Każda z trzech odpowiedzi zaprzeczających jest sprzeczna z przepisem. Wyjaśnienie nie odwołuje się do liter (litery „a-c” są tylko w dosłownej treści odpowiedzi KNF). Forma poprawna, adres ELI działa.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000503",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź jest pewna przez eliminację: trzy pozostałe są wprost sprzeczne z art. 826 § 3 k.c. (obejmuje także rażące niedbalstwo i nie wymaga odstąpienia; wymaga związku ze szkodą; pozwala na zwolnienie z odpowiedzialności). Tekst wymaga jednak poprawek. (1) whyCorrect: „Tę samą zasadę związku przyczynowego … Kodeks stosuje … przy obowiązku zawiadomienia o wypadku (art. 818 § 3)” – nieścisłe: art. 818 § 3 pozwala zmniejszyć świadczenie także wtedy, gdy naruszenie „uniemożliwiło ubezpieczycielowi ustalenie okoliczności i skutków wypadku”, czyli bez wpływu na szkodę. (2) Zakres art. 826: § 1 dotyczy środków stosowanych „w razie zajścia wypadku”, a § 3 wyłącznie „środków określonych w § 1”. Wyjaśnienie wstawia między § 1 a § 3 obowiązki z OWU (utrzymywanie zabezpieczeń) i pisze „nie zastosował tych środków”, co sugeruje, że art. 826 § 3 wprost reguluje naruszenie umownych obowiązków sprzed wypadku. Kodeks nie zna pojęcia „obowiązki prewencyjne” – autor przyznaje to w notes, ale w tekście dla uczącego się tego nie ma, a pierwsze zdanie podaje definicję jak ustawową. (3) Pominięty próg winy: summary („może ograniczyć wypłatę … tylko w takim zakresie, w jakim naruszenie wpłynęło…”) i uzasadnienie dla „nigdy” („wprost zwalnia go od odpowiedzialności za szkody wynikłe z naruszenia”) nie mówią, że art. 826 § 3 działa tylko przy umyślności lub rażącym niedbalstwie – wynika z nich, że wystarczy sam związek ze szkodą. Brzmienie art. 826 § 1, 3, 5, art. 818 § 3 i art. 815 § 3 zgodne z t.j. DU/2026/795; forma (4 zdania, brak liter) i adres ELI poprawne.",
+      "suggestedFix": "Summary: „Za naruszenie obowiązku zapobiegania szkodzie i jej ograniczania ubezpieczyciel odpowiada w mniejszym zakresie tylko wtedy, gdy naruszenie (umyślne lub rażąco niedbałe) wpłynęło na powstanie szkody lub jej rozmiar (art. 826 § 3 Kodeksu cywilnego).” whyCorrect: (a) zacząć od zastrzeżenia: „Kodeks cywilny nie używa pojęcia »obowiązki prewencyjne«; najbliższy przepis to art. 826, który w razie zajścia wypadku nakazuje użyć dostępnych środków, by ratować przedmiot ubezpieczenia, zapobiec szkodzie lub zmniejszyć jej rozmiary”; (b) „Według art. 826 § 3, jeżeli ubezpieczający umyślnie lub wskutek rażącego niedbalstwa nie zastosował środków z § 1, ubezpieczyciel jest wolny od odpowiedzialności tylko za szkody »powstałe z tego powodu«…”; (c) obowiązki zabezpieczające z OWU opisać osobno i ostrożnie: „Obowiązki nakładane w OWU (np. utrzymywanie zabezpieczeń) nie są objęte wprost tym przepisem; odpowiedź opiera się na tej samej zasadzie – liczy się wpływ naruszenia na szkodę” (ewentualne powołanie orzecznictwa tylko po sprawdzeniu sygnatury); (d) analogię ograniczyć do art. 815 § 3 albo napisać o art. 818 § 3 dokładnie: „świadczenie można zmniejszyć, jeżeli naruszenie przyczyniło się do zwiększenia szkody lub uniemożliwiło ustalenie okoliczności i skutków wypadku”. Przy „nigdy”: dopisać „przy naruszeniu umyślnym lub rażąco niedbałym”."
+    },
+    {
+      "id": "q_000504",
+      "ok": false,
+      "severity": "critical",
+      "answerUncertain": false,
+      "problems": "Odpowiedź i przepis są poprawne (art. 822 § 2 i § 3 k.c., t.j. DU/2026/795 – brzmienie zgodne). Błąd merytoryczny w whyCorrect: regułę z art. 822 § 2 nazwano „tzw. zasada zdarzenia (ang. »loss occurrence«)”. To zła nazwa triggera. „Loss occurrence” oznacza szkody powstałe w okresie ubezpieczenia (wariant z § 3), a reguła domyślna z § 2 – zdarzenie w okresie ubezpieczenia – to „act committed”. Potwierdza to sama KNF w pytaniu q_001382 (egzamin 2024-02-13, data/explanations/input/batch_0147.json): „triggera act committed tj. uzależniającego odpowiedzialność ubezpieczyciela za szkody będące następstwem zdarzenia, które miało miejsce w okresie ubezpieczenia” oraz „triggera loss occurance, tj. … za szkody, które powstały w okresie ubezpieczenia”. Wyjaśnienie przypisuje więc prawidłowej odpowiedzi nazwę odpowiedzi błędnej („powstałe w okresie ubezpieczenia”), a KNF pyta o te nazwy w innych pytaniach (m.in. batch_0109, 0114, 0121, 0134, 0195) – uczący się odpowie na nie źle. Poza tym tekst zgodny z przepisem; forma (3 zdania, brak liter) i adres ELI poprawne. Uwaga: potwierdzenia w źródle internetowym nie uzyskano (wyczerpany limit wyszukiwań); podstawą jest terminologia KNF z bazy pytań.",
+      "suggestedFix": "whyCorrect: „Jest to tzw. trigger zdarzenia (ang. »act committed«): liczy się to, kiedy nastąpiło zdarzenie wywołujące szkodę, a nie kiedy szkoda powstała, ujawniła się lub została zgłoszona.” W whyOthersWrong dodać właściwe nazwy: szkody powstałe w okresie ubezpieczenia – „loss occurrence”; ujawnione – „loss manifestation”; zgłoszone – „claims made” (już jest)."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "batch": 10,
+  "questions": [
+    {
+      "id": "q_000086",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Przy zapasach o mocno zmiennej wartości stosuje się ubezpieczenie na sumy zmienne: sumę ubezpieczenia ustala się według przewidywanej maksymalnej wartości zapasów (uzgodniony limit), a składkę rozlicza się na podstawie okresowo zgłaszanych stanów zapasów.",
+        "whyCorrect": "System sum zmiennych jest przeznaczony dla mienia, którego wartość w okresie ubezpieczenia się zmienia, przede wszystkim dla środków obrotowych, czyli zapasów towarów, surowców i wyrobów. OWU ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała UZ/333/2020 ze zmianami z uchwały UZ/296/2023) w § 2 pkt 62 określają ubezpieczenie na sumy zmienne jako system, w którym suma ubezpieczenia ustalana jest na podstawie przewidywanej w okresie ubezpieczenia maksymalnej wartości danej kategorii mienia – to jest właśnie uzgodniony limit. Według klauzuli ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne (Załącznik nr 1, włączana na wniosek na podstawie § 4 ust. 6 pkt 12) na początku okresu ubezpieczający płaci składkę zaliczkową (depozytową) w wysokości 50% składki od sumy ubezpieczenia, która jest zarazem minimalną, bezzwrotną składką. Najpóźniej 30 dni po zakończeniu okresu ubezpieczenia podaje on stany zapasów (remanentów, czyli spisanych zapasów) z ostatniego dnia każdego miesiąca, a składka ostateczna to iloczyn średniej z tych stanów i stawki taryfowej. Jeżeli składka ostateczna przekracza depozytową, ubezpieczający dopłaca różnicę, więc płaci zasadniczo za przeciętny poziom zapasów, a nie za wartość szczytową przez cały rok. Dokładnie taki model opisuje pytanie: okresowe deklaracje stanów przy uzgodnionym limicie.",
+        "whyOthersWrong": {
+          "o2": "Ubezpieczenie na pierwsze ryzyko polega na ustaleniu sumy ubezpieczenia niezależnie od całkowitej wartości mienia, w oparciu o szacowaną maksymalną wysokość szkody (§ 2 pkt 60 OWU PZU). Taką sumę ustala się z góry w umowie i nie dostosowuje się ona sama do bieżącego stanu zapasów – zmniejsza się jedynie o wypłacone odszkodowania (tzw. konsumpcja sumy), chyba że ubezpieczający za zgodą PZU ją uzupełni, płacąc składkę uzupełniającą (§ 7 ust. 11 OWU PZU). Ten system nie przewiduje rozliczania składki według deklarowanych stanów.",
+          "o3": "W systemie sum stałych suma ubezpieczenia odpowiada całkowitej wartości mienia (§ 2 pkt 61 OWU PZU), a dla środków obrotowych – ich najwyższej wartości przewidzianej w okresie ubezpieczenia (§ 7 ust. 6 pkt 1), i od tej sumy liczy się składkę (§ 8 ust. 18). Brakuje tu mechanizmu okresowego deklarowania stanów i rozliczania składki według średniego stanu, więc przy mocno wahających się zapasach płaci się przez cały rok za wartość szczytową.",
+          "o4": "Pytanie dotyczy zapasów hurtowni (środków obrotowych), a nie budynku. Wartość księgowa netto to sposób wyceny środka trwałego (w OWU PZU budynki ubezpiecza się zresztą według wartości odtworzeniowej, rzeczywistej albo księgowej brutto – § 7 ust. 3) i nie ma związku z rozliczaniem składki według okresowych deklaracji stanów zapasów."
+        },
+        "sources": [
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 Zarządu PZU SA z 1.12.2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 2 pkt 60–62; § 4 ust. 6 pkt 12; § 7 ust. 3, ust. 6 pkt 1 i ust. 11; § 8 ust. 18; Załącznik nr 1 – Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pkt 1–4",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "whyOthersWrong.o2: usunięto fałszywe zdanie, że limit w pierwszym ryzyku jest stały w okresie ubezpieczenia; dodano, że suma maleje o wypłacone odszkodowania i może być uzupełniona za dopłatą (§ 7 ust. 11 OWU PZU, sprawdzone w tekście). whyCorrect: dodano, że składka depozytowa (50% składki od sumy ubezpieczenia) jest minimalną, bezzwrotną składką, oraz dopłatę różnicy (klauzula pkt 4 lit. a, b, c, e); wyjaśniono termin remanent. whyOthersWrong.o3: oparto na § 7 ust. 6 pkt 1 i § 8 ust. 18. whyOthersWrong.o4: dodano § 7 ust. 3 (budynki wg wartości odtworzeniowej, rzeczywistej lub księgowej brutto). W sources dopisano § 7 ust. 3, 6 pkt 1, 11 i § 8 ust. 18. Na stronie produktu PZU (dla-firm-i-pracownikow/.../ubezpieczenie-mienia-od-wszystkich-ryzyk) 16.12.2026 nadal podlinkowana jest ta wersja OWU (item 1549134). Odpowiedź bez zmian (o1)."
+    }
+  ]
+}

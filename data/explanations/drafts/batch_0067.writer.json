@@ -1,0 +1,422 @@
+{
+ "batch": 67,
+ "questions": [
+  {
+   "id": "q_000676",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu odszkodowanie za szkodę częściową najpierw zmniejsza się proporcjonalnie (suma ubezpieczenia : faktyczna wartość mienia), a dopiero od tej kwoty odejmuje się franszyzę redukcyjną: 300 000 zł × 1/2,5 = 120 000 zł, minus 10 000 zł = 110 000 zł.",
+    "whyCorrect": "Maszyna jest niedoubezpieczona: suma ubezpieczenia (1 mln zł) to tylko 40% jej faktycznej wartości odtworzeniowej (2,5 mln zł), czyli kosztu zakupu nowej, takiej samej maszyny. Typowe OWU mienia (np. § 19 ust. 11 OWU mienia od ognia i innych żywiołów PZU) przewidują wtedy zasadę proporcji: odszkodowanie wypłaca się w takim stosunku do szkody, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia – 300 000 zł × 1 000 000 / 2 500 000 = 120 000 zł. Franszyza redukcyjna to kwota odejmowana od każdego odszkodowania (tu 1% sumy ubezpieczenia = 10 000 zł); według § 19 ust. 14 tych OWU pomniejsza się o nią kwotę odszkodowania ustaloną według wcześniejszych zasad, czyli już po zastosowaniu proporcji. Wynik: 120 000 zł − 10 000 zł = 110 000 zł. Kwota mieści się w sumie ubezpieczenia, która zgodnie z art. 824 § 1 k.c. stanowi górną granicę odpowiedzialności ubezpieczyciela.",
+    "whyOthersWrong": {
+     "o1": "120 000 zł to kwota po zastosowaniu samej zasady proporcji (300 000 zł × 40%), ale bez odjęcia franszyzy redukcyjnej 10 000 zł, którą umowa przewiduje dla każdej szkody.",
+     "o3": "290 000 zł to pełna szkoda pomniejszona tylko o franszyzę, z pominięciem niedoubezpieczenia: maszyna warta 2,5 mln zł była ubezpieczona tylko na 1 mln zł, więc odszkodowanie trzeba najpierw zmniejszyć do 40% szkody.",
+     "o4": "100 000 zł nie wynika z poprawnego liczenia: po proporcji wychodzi 120 000 zł, a franszyza to 1% z 1 mln zł, czyli 10 000 zł (nie 20 000 zł), więc do wypłaty jest 110 000 zł."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 11",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 14",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 16",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Zasada proporcji i kolejność potrąceń nie wynikają z kodeksu cywilnego, lecz z OWU. W OWU PZU proporcji nie stosuje się m.in., gdy szkoda nie przekracza 10 000 zł albo wartość mienia nie przekracza 120% sumy ubezpieczenia (§ 19 ust. 13) – tu żaden wyjątek nie zachodzi (wartość = 250% sumy). Gdyby franszyzę odjąć przed proporcją, wyszłoby 116 000 zł – takiej kwoty nie ma wśród odpowiedzi, co potwierdza zamierzony sposób liczenia."
+  },
+  {
+   "id": "q_000679",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Franszyza redukcyjna to ustalona kwota lub procent, o które pomniejsza się każde odszkodowanie.",
+    "whyCorrect": "Opis z pytania – potrącenie ustalonej kwoty lub procentu z każdego odszkodowania – to dokładnie franszyza redukcyjna. OWU mienia od ognia i innych żywiołów PZU definiują ją w § 2 pkt 16 jako „ustaloną w OWU lub umowie ubezpieczenia wartość kwotową, procentowo-kwotową albo procentową, o jaką będzie pomniejszona wysokość każdego odszkodowania”. Zgodnie z § 19 ust. 14 tych OWU kwotę odszkodowania ustaloną według pozostałych zasad pomniejsza się o kwotę franszyzy. Oznacza to, że tę część każdej szkody ubezpieczony zawsze pokrywa sam, co w praktyce eliminuje drobne szkody i obniża składkę.",
+    "whyOthersWrong": {
+     "o1": "Sublimit (podlimit, limit odpowiedzialności) to niższa niż suma ubezpieczenia górna granica wypłaty dla określonych przedmiotów lub ryzyk, np. limity i podlimity dla biżuterii czy ryzyk kradzieżowych w § 46 ust. 1 OWU PZU Dom. Ogranicza on maksymalną wypłatę, a nie potrąca stałej kwoty z każdego odszkodowania.",
+     "o2": "Franszyza integralna działa inaczej: szkody nieprzekraczające ustalonego progu nie są w ogóle wypłacane, a gdy szkoda przekroczy próg, ubezpieczyciel wypłaca ją w całości, bez żadnego potrącenia.",
+     "o3": "Zachowek to instytucja prawa spadkowego (art. 991 k.c.) – suma należna zstępnym, małżonkowi i rodzicom spadkodawcy, którzy byliby powołani do spadku z ustawy (połowa, a w niektórych przypadkach dwie trzecie wartości udziału ustawowego). Nie ma związku z ustalaniem odszkodowania."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 16",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 14",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia PZU Dom (uchwała nr UZ/218/2026 z 16.09.2026 r.; obowiązują od 1.10.2026 r.)",
+      "slug": null,
+      "provision": "§ 46 ust. 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1576463",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 991 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pojęcie z praktyki ubezpieczeniowej, definiowane w OWU, nie w ustawie. Opis franszyzy integralnej oparty na powszechnie przyjętym rozumieniu terminu – w przeczytanych OWU (PZU mienie od ognia, PZU mienie od wszystkich ryzyk, PZU Doradca, PZU Dom, WARTA DOM) nie znaleziono jej definicji."
+  },
+  {
+   "id": "q_000704",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela, więc przy szkodzie całkowitej niedoubezpieczonego transformatora wypłata wyniesie 1,5 mln zł.",
+    "whyCorrect": "Zgodnie z art. 824 § 1 k.c., jeżeli nie umówiono się inaczej, suma ubezpieczenia ustalona w umowie stanowi górną granicę odpowiedzialności ubezpieczyciela. Transformator był wart 3,0 mln zł (koszt nowego, identycznego urządzenia), a ubezpieczono go tylko na 1,5 mln zł – to niedoubezpieczenie. Typowe OWU (np. § 19 ust. 11 OWU mienia od ognia i innych żywiołów PZU) stosują wtedy zasadę proporcji: 3,0 mln zł × 1,5 / 3,0 = 1,5 mln zł, „jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia”. Przy szkodzie całkowitej obie reguły dają ten sam wynik – 1,5 mln zł, a pozostałe 1,5 mln zł ubezpieczony pokrywa sam.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczyciel nie zapłaci pełnej ceny nowego transformatora (3,0 mln zł), bo odpowiada tylko do wysokości sumy ubezpieczenia (art. 824 § 1 k.c.), a ta wynosiła 1,5 mln zł.",
+     "o2": "0,75 mln zł to wynik podwójnego zastosowania proporcji (1,5 mln zł × 50%). Proporcję stosuje się raz – do wysokości szkody (3,0 mln zł × 50% = 1,5 mln zł), a nie do sumy ubezpieczenia.",
+     "o4": "2,25 mln zł nie wynika ani z sumy ubezpieczenia, ani z zasady proporcji i przekracza sumę ubezpieczenia 1,5 mln zł, która jest górną granicą wypłaty."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 11",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "W OWU PZU wypłata według wartości odtworzeniowej zależy od odtworzenia lub zakupu nowego mienia w ciągu 12 miesięcy (§ 19 ust. 4–5); faktura za nowy transformator wskazuje, że warunek jest spełniony. W treści pytania literówka „typowiej” – zachowana zgodnie z zasadą dosłownego zapisu."
+  },
+  {
+   "id": "q_000720",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Wartość odtworzeniowa to koszt przywrócenia mienia do stanu nowego (odbudowy, zakupu lub wytworzenia nowego przedmiotu tego samego rodzaju) bez potrącania zużycia.",
+    "whyCorrect": "OWU mienia od ognia i innych żywiołów PZU (§ 2 pkt 69) definiują wartość odtworzeniową jako „wartość odpowiadającą kosztom przywrócenia mienia do stanu nowego, lecz nie ulepszonego”. Dla budynków to koszt remontu lub odbudowy w tym samym miejscu, z dotychczasową technologią, konstrukcją i standardem wykończenia; dla maszyn i urządzeń – koszt zakupu, naprawy lub wytworzenia nowego przedmiotu tego samego rodzaju, typu i o tych samych parametrach, wraz z transportem i montażem. W odróżnieniu od wartości rzeczywistej (§ 2 pkt 70) nie odejmuje się tu stopnia zużycia technicznego. Dlatego opis „koszt odbudowy lub odtworzenia mienia jako nowego, bez uwzględnienia zużycia” jest prawidłowy.",
+    "whyOthersWrong": {
+     "o2": "Wartość pomniejszona o zużycie (amortyzację) to cecha wartości rzeczywistej – w OWU PZU jest nią wartość odtworzeniowa pomniejszona o stopień zużycia technicznego (§ 2 pkt 70). Wartość odtworzeniowa takiego potrącenia nie zawiera.",
+     "o3": "Wartość wynikająca z ewidencji księgowej to odrębna podstawa ustalania sumy ubezpieczenia – w OWU PZU „wartość księgowa brutto” (§ 2 pkt 68), czyli ewidencyjna wartość początkowa z przeszacowaniami. Nie jest to wartość odtworzeniowa.",
+     "o4": "Wartość mienia nie zależy od deklaracji ubezpieczającego: suma ubezpieczenia powinna odpowiadać wartości mienia (§ 7 ust. 3 OWU PZU), a wypłata nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), więc zawyżona deklaracja nic nie daje."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 69",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 68 i pkt 70",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 3",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Definicja pochodzi z OWU (brak definicji ustawowej). Szczegóły definicji różnią się między ubezpieczycielami, ale istota – koszt odtworzenia jako nowego bez potrącenia zużycia – jest wspólna."
+  },
+  {
+   "id": "q_000736",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Szkody wyrządzone umyślnie są wyłączone z odpowiedzialności ubezpieczyciela – wynika to z art. 827 § 1 k.c. i jest powtarzane w OWU.",
+    "whyCorrect": "Art. 827 § 1 k.c. stanowi, że ubezpieczyciel jest wolny od odpowiedzialności, jeżeli ubezpieczający wyrządził szkodę umyślnie, a przy umowie zawartej na cudzy rachunek zasadę tę stosuje się odpowiednio do ubezpieczonego (art. 827 § 4 k.c.). Ubezpieczenie chroni przed zdarzeniami przyszłymi i niepewnymi, a nie przed szkodą, którą ktoś świadomie sam spowodował. Dlatego OWU powtarzają to wyłączenie, np. § 6 ust. 1 pkt 1 OWU mienia od ognia i innych żywiołów PZU: PZU nie odpowiada za szkody wyrządzone umyślnie przez ubezpieczającego lub ubezpieczonego. Kodeks pozwala umówić się inaczej tylko w przypadku rażącego niedbalstwa (czyli skrajnego braku staranności) oraz w ubezpieczeniu odpowiedzialności cywilnej (art. 827 § 2 k.c.).",
+    "whyOthersWrong": {
+     "o1": "Pełna ochrona szkód umyślnych byłaby sprzeczna z art. 827 § 1 k.c. Poza ubezpieczeniem OC (art. 827 § 2 k.c.) kodeks nie przewiduje tu wyjątku, a postanowienia OWU sprzeczne z przepisami o umowie ubezpieczenia są nieważne (art. 807 § 1 k.c.).",
+     "o3": "Ani kodeks, ani typowe OWU nie przewidują wykupienia ochrony od własnej umyślnej szkody za dodatkową składką – takie zdarzenie nie jest losowe, a ubezpieczyciel jest od niego wolny z mocy art. 827 § 1 k.c.",
+     "o4": "Nie istnieje reguła pokrywania szkód umyślnych do 50% sumy ubezpieczenia; ubezpieczyciel jest od nich całkowicie wolny od odpowiedzialności (art. 827 § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 2 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 807 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 6 ust. 1 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "W ubezpieczeniu OC strony mogą ustalić inne zasady (art. 827 § 2 k.c.); pytanie dotyczy typowych OWU, które szkody umyślne wyłączają."
+  },
+  {
+   "id": "q_000742",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu (w ubezpieczeniu na sumy stałe) odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia.",
+    "whyCorrect": "Niedoubezpieczenie to sytuacja, w której suma ubezpieczenia jest niższa od faktycznej wartości mienia. Typowe OWU – np. § 19 ust. 11 OWU mienia od ognia i innych żywiołów PZU – stanowią, że wtedy „odszkodowanie wypłaca się w takim stosunku (proporcji) do wysokości powstałej szkody, w jakim przyjęta suma ubezpieczenia pozostaje do faktycznej wartości ubezpieczonego mienia, jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia”. Przykład: mienie warte 2 mln zł ubezpieczone na 1 mln zł, szkoda 200 000 zł – odszkodowanie 100 000 zł. Zasada ma największe znaczenie przy szkodach częściowych, bo to one zwykle mieszczą się w sumie ubezpieczenia. Jest to rozwiązanie umowne (z OWU), działające w granicach sumy ubezpieczenia jako górnej granicy odpowiedzialności (art. 824 § 1 k.c.).",
+    "whyOthersWrong": {
+     "o2": "Wypłata pełnej szkody do wysokości sumy ubezpieczenia bez względu na niedoubezpieczenie to cecha ubezpieczenia na pierwsze ryzyko, w którym proporcji się nie stosuje (§ 19 ust. 13 pkt 1 OWU PZU) – to przeciwieństwo zasady proporcji.",
+     "o3": "Zasada proporcji dotyczy każdej szkody, w tym częściowej – właśnie przy szkodach częściowych ma praktyczne znaczenie. Przy szkodzie całkowitej proporcja i tak prowadzi do wypłaty równej sumie ubezpieczenia.",
+     "o4": "Jest odwrotnie: w ubezpieczeniu na pierwsze ryzyko (suma ustalana według szacowanej maksymalnej szkody, a nie całej wartości mienia) redukcji proporcjonalnej się nie stosuje (§ 19 ust. 13 pkt 1 OWU PZU); stosuje się ją w ubezpieczeniu na sumy stałe."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 11",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 57 i pkt 58",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Kodeks cywilny nie zawiera zasady proporcji – wynika ona z OWU. W OWU PZU są od niej wyjątki: pierwsze ryzyko, szkoda do 10 000 zł, wartość mienia nieprzekraczająca 120% sumy ubezpieczenia (§ 19 ust. 13)."
+  },
+  {
+   "id": "q_000751",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Zgodnie z art. 821 k.c. przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu.",
+    "whyCorrect": "Art. 821 k.c. brzmi: „Przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu”. Oba warunki muszą być spełnione łącznie: interes musi być legalny i musi mieć wartość wyrażalną w pieniądzu. Interes majątkowy to korzyść, jaką dana osoba ma w tym, by szkoda nie wystąpiła (np. właściciel w zachowaniu budynku, przedsiębiorca w tym, by nie musiał płacić odszkodowania). Tylko odpowiedź wymieniająca oba kryteria oddaje treść przepisu.",
+    "whyOthersWrong": {
+     "o1": "Pomija warunek zgodności z prawem – nie da się ubezpieczyć interesu sprzecznego z prawem (np. towaru z przemytu), nawet jeśli ma on wartość pieniężną.",
+     "o2": "Pomija warunek wymierności w pieniądzu – interes, którego nie da się wycenić w pieniądzu, nie może być przedmiotem ubezpieczenia majątkowego (art. 821 k.c.).",
+     "o4": "Przepis nie wymaga, by interes przysługiwał ubezpieczającemu – można zawrzeć umowę na cudzy rachunek (art. 808 § 1 k.c.). Kryterium „niepopełnienia czynu zabronionego” jest węższe od wymaganej zgodności z prawem, a odpowiedź pomija wymóg wyceny w pieniądzu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 821",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000754",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Podwójne ubezpieczenie zachodzi, gdy ten sam przedmiot jest w tym samym czasie ubezpieczony od tego samego ryzyka u dwóch lub więcej ubezpieczycieli na sumy, które łącznie przewyższają jego wartość ubezpieczeniową.",
+    "whyCorrect": "Definicję zawiera art. 824¹ § 2 k.c.: ten sam przedmiot, ten sam czas, to samo ryzyko, dwóch lub więcej ubezpieczycieli oraz sumy ubezpieczenia, które łącznie przewyższają wartość ubezpieczeniową (czyli wartość przedmiotu ubezpieczenia). Skutek: ubezpieczający nie może żądać świadczenia wyższego od szkody, a ubezpieczyciele odpowiadają między sobą w stosunku, w jakim suma przyjęta przez każdego z nich pozostaje do łącznej sumy. Wynika to z zasady, że wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.). Jeżeli łączne sumy nie przekraczają wartości przedmiotu, podwójnego ubezpieczenia w rozumieniu kodeksu nie ma.",
+    "whyOthersWrong": {
+     "o1": "Samo ubezpieczenie u dwóch ubezpieczycieli nie wystarcza – kodeks wymaga jeszcze, aby łączne sumy ubezpieczenia przewyższały wartość ubezpieczeniową przedmiotu (art. 824¹ § 2 k.c.).",
+     "o3": "Pokrywanie się okresów ochrony jest już zawarte w warunku „w tym samym czasie”; brakuje natomiast kluczowego elementu – przekroczenia wartości ubezpieczeniowej przez łączne sumy ubezpieczenia.",
+     "o4": "Przynależność ubezpieczycieli do różnych grup kapitałowych nie ma żadnego znaczenia dla definicji podwójnego ubezpieczenia w art. 824¹ § 2 k.c."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_000757",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Przy ubezpieczeniu na sumy stałe i niedoubezpieczeniu odszkodowanie = szkoda × (suma ubezpieczenia / faktyczna wartość mienia): 200 000 zł × 1/2 = 100 000 zł.",
+    "whyCorrect": "Ubezpieczenie na sumy stałe to system, w którym suma ubezpieczenia ustalana jest na podstawie całkowitej wartości mienia (§ 2 pkt 58 OWU mienia od ognia i innych żywiołów PZU). Budynek o wartości odtworzeniowej 2 mln zł ubezpieczono na 1 mln zł, czyli w 50% – to niedoubezpieczenie. Według typowych OWU (np. § 7 ust. 4 i § 19 ust. 11 OWU PZU) odszkodowanie wypłaca się wtedy w takiej proporcji do szkody, w jakiej suma ubezpieczenia pozostaje do faktycznej wartości mienia: 200 000 zł × 1 000 000 / 2 000 000 = 100 000 zł. Pozostałe 100 000 zł szkody ponosi sam ubezpieczony.",
+    "whyOthersWrong": {
+     "o1": "Pełne pokrycie szkody częściowej mimo niedoubezpieczenia byłoby właściwe w ubezpieczeniu na pierwsze ryzyko, a pytanie dotyczy wprost sum stałych, w których stosuje się zasadę proporcji.",
+     "o3": "150 000 zł nie wynika z proporcji: suma ubezpieczenia stanowi 50%, a nie 75% wartości budynku, więc pokrywa się połowę szkody.",
+     "o4": "50 000 zł to wynik dwukrotnego zastosowania proporcji (200 000 zł × 50% × 50%); poprawnie pomniejsza się szkodę tylko raz, w stosunku 1 : 2."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 11",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 4",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 58",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "W OWU PZU proporcji nie stosuje się m.in., gdy wartość mienia nie przekracza 120% sumy ubezpieczenia lub szkoda nie przekracza 10 000 zł (§ 19 ust. 13) – tu wartość wynosi 200% sumy, więc proporcja ma zastosowanie."
+  },
+  {
+   "id": "q_000789",
+   "answerOptionId": "o1",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W OWU huragan (silny wiatr) definiuje się przez minimalną prędkość wiatru rzędu kilkunastu m/s (często ok. 17–17,5 m/s), a gdy pomiaru brak, jego wystąpienie ustala się na podstawie rozmiaru szkód w okolicy.",
+    "whyCorrect": "Definicja huraganu nie wynika z ustawy, lecz z OWU, które ustalają progową prędkość wiatru oraz sposób wykazania huraganu, gdy brak pomiaru. Np. OWU WARTA DOM (C7177, od 17.05.2026 r.) w § 2 ust. 43 definiują silny wiatr jako ruch powietrza o prędkości nie mniejszej niż 17,5 m/s (63 km/h), wyrządzający masowe szkody. OWU PZU Dom (od 1.10.2026 r.) w § 2 pkt 17 przyjmują próg 13,8 m/s ustalany przez IMGW, a gdy nie można uzyskać opinii IMGW, huragan stwierdza się na podstawie stanu faktycznego i rozmiaru szkód w miejscu ich powstania lub w bezpośrednim sąsiedztwie. Odpowiedź z progiem 17 m/s (ok. 60 km/h) i dowodem z masowych szkód w okolicy najlepiej oddaje tę typową konstrukcję i rząd wielkości, a pozostałe odpowiedzi są wyraźnie błędne.",
+    "whyOthersWrong": {
+     "o2": "Próg 30 m/s (ok. 108 km/h) jest wielokrotnie wyższy niż w OWU, które przyjmują zwykle kilkanaście m/s (np. 13,8 m/s w PZU Dom, 17,5 m/s w WARTA DOM); przy takim progu większość szkód od wichur nie byłaby objęta ochroną.",
+     "o3": "5 m/s to słaby wiatr, występujący niemal codziennie; żadne OWU nie uznają go za huragan, bo ochrona dotyczy wiatru o niszczycielskiej sile.",
+     "o4": "OWU nie odsyłają do kwalifikacji dokonywanej każdorazowo przez IMGW dla danego regionu – same ustalają stały próg prędkości wiatru; IMGW co najwyżej podaje pomiar (np. w PZU Dom), a przy jego braku decyduje rozmiar szkód."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia WARTA DOM, symbol C7177 (TUiR WARTA SA; obowiązują od 17.05.2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 43",
+      "url": "https://www.warta.pl/documents/oferta_dla_ciebie/OWU_Warta_Dom_C7177_int.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia PZU Dom (uchwała nr UZ/218/2026 z 16.09.2026 r.; obowiązują od 1.10.2026 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 17",
+      "url": "https://www.pzu.pl/_fileserver/item/1576463",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Progi różnią się między OWU: PZU Dom (2026) – 13,8 m/s, WARTA DOM (2026) – 17,5 m/s; spotykane są też inne wartości. Żadne z przeczytanych aktualnych OWU nie podaje dokładnie 17 m/s, ale odpowiedź z 17 m/s i dowodem z masowych szkód jest jedyną zgodną z praktyką rynkową. Pytanie nie ma podstawy ustawowej. Nie udało się porównać więcej OWU (limit wyszukiwań; strony części ubezpieczycieli niedostępne). W WARTA DOM numer jednostki podano za odesłaniami w samym OWU („§ 2 ust. 50”), bo nagłówek paragrafu nie został odczytany z PDF."
+  }
+ ]
+}

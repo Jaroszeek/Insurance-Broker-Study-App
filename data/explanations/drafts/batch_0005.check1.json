@@ -1,0 +1,90 @@
+{
+  "batch": 5,
+  "reviewerNotes": "Przepisy sprawdzone w research/law (ustawa o działalności ubezpieczeniowej i reasekuracyjnej – t.j. Dz.U. 2025 poz. 1526; ustawa o dystrybucji ubezpieczeń – t.j. Dz.U. 2026 poz. 12; RODO, DORA, IDD, PRIIP – wersje skonsolidowane z biblioteki). Późniejsze zmiany ustawy o działalności ubezpieczeniowej (Dz.U. 2026 poz. 846 – art. 35 ust. 6b, obowiązuje od 2026-10-01; poz. 176 – art. 81, od 2027-02-18; poz. 644 – art. 3 ust. 1 pkt 8a, 9a, 9b, 19a, art. 174, art. 222da, od 2030-01-10) nie dotyczą żadnego z powołanych przepisów. Brak klucza KNF dla wszystkich pytań; niezależny drugi solver (batch_0005.solver2.json) wskazał te same odpowiedzi. Ograniczenie: aktualności RODO i DORA nie udało się potwierdzić niezależnie poza biblioteką (EUR-Lex zwraca narzędziom pustą stronę / HTTP 202, limit wyszukiwań w sesji wyczerpany); meta.json obu aktów (pobrane 2026-12-16) nie wykazuje późniejszych zmian. Adresy eli.gov.pl odpowiadają HTTP 200.",
+  "results": [
+    {
+      "id": "q_000004",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (żaden z wymienionych podmiotów) poprawna i pewna: art. 7 ust. 1 i 2, art. 6 ust. 1, art. 4 ust. 2 i 4 istnieją, brzmią jak podano i obowiązują; art. 53 ust. 3 ustawy o dystrybucji ubezpieczeń rzeczywiście mówi o „banku będącym agentem ubezpieczeniowym”. Forma poprawna (1 zdanie summary, 5 zdań whyCorrect, brak odwołań do liter, trzy pozostałe warianty omówione). Błąd (major): summary twierdzi, że działalność ubezpieczeniową może wykonywać „wyłącznie zakład ubezpieczeń, który uzyskał zezwolenie KNF”. To nieścisłe: zagraniczny zakład ubezpieczeń z innego państwa członkowskiego UE wykonuje działalność ubezpieczeniową w Polsce na podstawie zezwolenia uzyskanego w państwie siedziby, bez zezwolenia KNF (art. 204 ust. 1; przez oddział – art. 206, w ramach swobody świadczenia usług – art. 207). Zezwolenie KNF dotyczy krajowego zakładu ubezpieczeń (art. 3 ust. 1 pkt 18) i głównego oddziału zakładu z państwa trzeciego (art. 177). Zdanie w tej postaci może zmylić uczącego się przy pytaniach o jednolity paszport. Drobne: (1) agent wykonuje czynności „w imieniu lub na rzecz” zakładu ubezpieczeń (art. 4 ust. 3 ustawy o dystrybucji ubezpieczeń), a nie tylko „w imieniu”; (2) ZUS opisano jako jednostkę „obsługującą obowiązkowe ubezpieczenia społeczne” – ZUS realizuje także ubezpieczenia dobrowolne; ustawy o systemie ubezpieczeń społecznych nie ma w bibliotece, więc opis lepiej ująć ogólniej.",
+      "suggestedFix": "summary: „Działalność ubezpieczeniową w rozumieniu ustawy może wykonywać wyłącznie zakład ubezpieczeń (krajowy – po uzyskaniu zezwolenia KNF), więc nie może jej prowadzić ani bank, ani zakład reasekuracji, ani Zakład Ubezpieczeń Społecznych.” Opcjonalnie w whyCorrect po zdaniu o art. 7 ust. 1 dopisać: „Zakład z innego państwa UE działa w Polsce na podstawie zezwolenia państwa swojej siedziby (art. 204 ust. 1)” i dodać art. 204 ust. 1 do sources (whyCorrect miałoby wtedy 6 zdań). whyOthersWrong.o1: „…ale wtedy działa w imieniu lub na rzecz zakładu ubezpieczeń i sam nie przejmuje ryzyka.” whyOthersWrong.o3: „Zakład Ubezpieczeń Społecznych jest państwową jednostką organizacyjną realizującą zadania z zakresu ubezpieczeń społecznych na podstawie odrębnych przepisów. …” (reszta bez zmian)."
+    },
+    {
+      "id": "q_000011",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (towarzystwo ubezpieczeń wzajemnych) poprawna i pewna: art. 102 zacytowany dosłownie; art. 104, art. 3 ust. 1 pkt 53a, art. 101 ust. 1, art. 109 ust. 1 i art. 6 ust. 1 istnieją i mówią to, co podano; ustawa nie zna pojęcia „mały zakład ubezpieczeń”. Forma poprawna. Błąd 1 (major, błędnie oddany przepis): ostatnie zdanie whyCorrect podaje, że TUW ma „obowiązek i wyłączne prawo używania w firmie wyrazów »towarzystwo ubezpieczeń wzajemnych« oraz skrótu »TUW«”. Według art. 7 ust. 4 obowiązek i wyłączne prawo dotyczą tylko wyrazów „towarzystwo ubezpieczeń wzajemnych” w firmie; skrót ustawa jedynie dopuszcza: „Dopuszczalne jest używanie w obrocie skrótu »TUW«”. Błąd 2 (nieścisłość): zdanie „osoby ubezpieczone są zarazem członkami towarzystwa i wspólnie ponoszą ryzyko” jest zbyt kategoryczne. Członkostwo – jeżeli statut nie stanowi inaczej – wiąże się z zawarciem umowy ubezpieczenia (art. 111 ust. 1), statut może przewidywać ubezpieczanie także osób niebędących członkami (art. 111 ust. 2; składki od nich do 10% składki przypisanej brutto – ust. 3), a członkowie nie odpowiadają za zobowiązania towarzystwa (art. 113 ust. 3). Bez zastrzeżenia uczący się może uznać, że TUW ubezpiecza wyłącznie członków.",
+      "suggestedFix": "whyCorrect, zdanie 2: „Zasada wzajemności oznacza, że towarzystwo ubezpiecza co do zasady własnych członków, a członkostwo – jeżeli statut nie stanowi inaczej – uzyskuje się przez zawarcie umowy ubezpieczenia (art. 111 ust. 1).” whyCorrect, zdanie 4: „Taki zakład ma obowiązek i wyłączne prawo używania w firmie wyrazów „towarzystwo ubezpieczeń wzajemnych”, a w obrocie może używać skrótu „TUW” (art. 7 ust. 4).” Dodać art. 111 ust. 1 do sources."
+    },
+    {
+      "id": "q_000018",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none",
+      "suggestedFix": "",
+      "verified": "Art. 23 ust. 5–7 i art. 24 ust. 3–4 brzmią jak opisano (okres ubezpieczenia przy umowie do 5 lat; nie krócej niż 5 lat przy umowie dłuższej lub bezterminowej; wyjątek z art. 23 ust. 7 tylko dla umów z UFK). Definicja UFK z art. 3 ust. 1 pkt 50 i grupa 3 działu I załącznika zgodne. Pozostałe trzy warianty obalone poprawnie; słowo „wyłącznie” w wariancie o samych indeksach trafnie wskazane jako błąd."
+    },
+    {
+      "id": "q_000025",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none",
+      "suggestedFix": "",
+      "verified": "Art. 76 ust. 1 zacytowany wiernie („nie można wyłączyć ani ograniczyć”), ust. 2 dotyczy cedentów; definicja outsourcingu z art. 3 ust. 1 pkt 27 obejmuje dalsze powierzenie innym podmiotom; art. 74 pkt 3 przewiduje możliwość kontroli dostawcy usług przez organ nadzoru. Przepisy bez zmian po tekście jednolitym."
+    },
+    {
+      "id": "q_000043",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna i pewna: art. 4 ust. 8 pkt 5 lit. a wprost wymienia postępowania regresowe i windykacyjne związane z wykonywaniem umów ubezpieczenia i umów gwarancji ubezpieczeniowych; art. 4 ust. 10 i art. 7 ust. 1 zgodne. Drobne (bez wpływu na poprawność): definicja postępowania windykacyjnego jest podana jak fakt, choć ustawa jej nie zawiera, a przykład (zwrot sumy wypłaconej beneficjentowi od zleceniodawcy gwarancji) w praktyce rynkowej bywa nazywany roszczeniem zwrotnym/regresowym. Ustawa wymienia oba rodzaje postępowań obok siebie, więc kwalifikacja się nie zmienia.",
+      "suggestedFix": "whyCorrect, zdanie 2: „Ustawa nie definiuje postępowania windykacyjnego; w praktyce chodzi o dochodzenie przez zakład ubezpieczeń należnych mu kwot, np. od podmiotu, na którego zlecenie gwarancję wystawiono (zwrot wypłaconej sumy bywa też nazywany regresem).”"
+    },
+    {
+      "id": "q_000073",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none",
+      "suggestedFix": "",
+      "verified": "Art. 5 ust. 1 lit. a–f i ust. 2 RODO zawierają dokładnie wymienione zasady; brak wśród nich działania w najlepszym interesie klientów. Art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń: dystrybutor „postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów”. Trzy pozostałe warianty przypisane do właściwych liter art. 5 ust. 1 (lit. a, b, c – to oznaczenia przepisu, nie odpowiedzi)."
+    },
+    {
+      "id": "q_000106",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna i pewna: grupa 3 działu I załącznika zacytowana dosłownie; art. 5 i art. 3 ust. 1 pkt 50 zgodne; definicja z art. 2 ust. 1 pkt 17 IDD oddana poprawnie; polskie ustawy (o działalności ubezpieczeniowej i o dystrybucji ubezpieczeń) nie definiują „ubezpieczeniowego produktu inwestycyjnego” przez odesłanie do grupy 3. Drobne: (1) sformułowanie, że pojęcie „pochodzi z dyrektywy IDD”, jest zawężające – definicję zawiera też wcześniejsze rozporządzenie PRIIP (art. 4 pkt 2); (2) ustawa o funduszach inwestycyjnych jest przywołana w tekście bez pozycji w sources i pod skróconą nazwą.",
+      "suggestedFix": "whyOthersWrong.o2: „Pojęcie „ubezpieczeniowy produkt inwestycyjny” jest zdefiniowane w prawie UE (rozporządzenie PRIIP, art. 4 pkt 2; dyrektywa IDD, art. 2 ust. 1 pkt 17) i oznacza…” (reszta bez zmian); opcjonalnie dodać do sources rozporządzenie PRIIP (slug rozporzadzenie_priips) oraz ustawę o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi (slug ustawa_fundusze_inwestycyjne)."
+    },
+    {
+      "id": "q_000112",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna i pewna: nagłówki załącznika to „DZIAŁ I Ubezpieczenia na życie” i „DZIAŁ II Pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe”; art. 5 i art. 9 ust. 1 zgodne; grupy 1 i 2 działu II to ubezpieczenia wypadku i choroby. Forma poprawna. Nieścisłość (major wg przyjętej reguły – pominięte zastrzeżenie zawyża regułę): whyCorrect podaje bez wyjątku, że „ubezpieczenia osobowe inne niż na życie, np. ubezpieczenia wypadku i choroby, należą do działu II”, a uzasadnienie wariantu o „ubezpieczeniach osobowych” – że dział I obejmuje „tylko ubezpieczenia na życie”, zaś ubezpieczenia NNW i choroby załącznik umieszcza w dziale II. Tymczasem dział I grupa 5 obejmuje „ubezpieczenia wypadkowe i chorobowe, jeżeli są uzupełnieniem ubezpieczeń wymienionych w grupach 1–4”. To typowy punkt egzaminacyjny i wyjaśnienie, dlaczego zakład działu I może mimo art. 9 ust. 1 oferować umowy dodatkowe wypadkowe i chorobowe; bez zastrzeżenia uczący się może uznać, że każde ubezpieczenie wypadkowe lub chorobowe należy do działu II. Sama odpowiedź i ocena pozostałych wariantów pozostają trafne.",
+      "suggestedFix": "whyCorrect, zdanie 3: „Słowo „pozostałe” jest kluczowe: samodzielne ubezpieczenia osobowe inne niż na życie, np. ubezpieczenia wypadku (grupa 1) i choroby (grupa 2), należą do działu II razem z ubezpieczeniami majątkowymi i odpowiedzialności cywilnej, a w dziale I mieszczą się tylko ubezpieczenia wypadkowe i chorobowe będące uzupełnieniem ubezpieczeń na życie (grupa 5).” whyOthersWrong.o2: „Dział I nosi nazwę „Ubezpieczenia na życie” i nie obejmuje wszystkich ubezpieczeń osobowych: samodzielne ubezpieczenia wypadku i choroby załącznik umieszcza w dziale II (grupy 1 i 2), a w dziale I tylko takie, które uzupełniają ubezpieczenia na życie (grupa 5).” W sources doprecyzować: „załącznik, dział I (w tym grupa 5) i dział II (grupy 1 i 2)”."
+    },
+    {
+      "id": "q_000114",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna i pewna: art. 2 ust. 3 lit. e DORA brzmi dokładnie jak wybrany wariant; art. 2 ust. 1 lit. a, o, u, art. 1 ust. 1 lit. c oraz art. 3 pkt 60, 63 i 64 (progi średniego przedsiębiorstwa: poniżej 250 osób, obrót do 50 mln EUR lub bilans do 43 mln EUR) zgodne z tekstem. Wszystkie trzy pozostałe warianty obalone poprawnie. Drobne: wtrącona definicja operacyjnej odporności cyfrowej („zdolność do zapobiegania zakłóceniom systemów informatycznych i radzenia sobie z ich skutkami”) jest swobodną parafrazą art. 3 pkt 1, który mówi o zdolności do budowania, gwarantowania i weryfikowania operacyjnej integralności i niezawodności, także w trakcie zakłóceń; nie wprowadza w błąd, ale warto zbliżyć ją do przepisu. Zastrzeżenie: aktualność DORA potwierdzona tylko według biblioteki (brak późniejszych zmian w meta.json); niezależne sprawdzenie w EUR-Lex nie było możliwe.",
+      "suggestedFix": "whyCorrect, zdanie 1: „DORA ustanawia wymogi dotyczące operacyjnej odporności cyfrowej, czyli zdolności podmiotu finansowego do zapewnienia integralności i niezawodności swojego działania przez bezpieczeństwo sieci i systemów informatycznych, także w trakcie zakłóceń (art. 3 pkt 1).” Dodać art. 3 pkt 1 do sources."
+    },
+    {
+      "id": "q_000156",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none",
+      "suggestedFix": "",
+      "verified": "Art. 5 ust. 1 lit. a i c oraz ust. 2 RODO to zasady przetwarzania (zgodność z prawem, rzetelność i przejrzystość; minimalizacja danych; rozliczalność). Art. 22 nosi tytuł „Zautomatyzowane podejmowanie decyzji w indywidualnych przypadkach, w tym profilowanie”, leży w rozdziale III „Prawa osoby, której dane dotyczą” i w ust. 1 daje prawo, by nie podlegać decyzji opartej wyłącznie na zautomatyzowanym przetwarzaniu. Definicja profilowania z art. 4 pkt 4 oddana poprawnie. Aktualność RODO potwierdzona według biblioteki (brak późniejszych zmian)."
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "batch": 26,
+  "questions": [
+    {
+      "id": "q_000177",
+      "finalOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "Według KNF wskaźnik rentowności działalności technicznej to wynik techniczny podzielony przez składkę zarobioną na udziale własnym, pomnożony przez 100%.",
+        "whyCorrect": "Komisja Nadzoru Finansowego w „Biuletynie Kwartalnym. Rynek ubezpieczeń” (część C „Zagregowane wskaźniki efektywności krajowych zakładów ubezpieczeń”, Tablica C.1 „Formuły wskaźników efektywności”, najnowsze wydanie III/2026) podaje dla tego wskaźnika wzór: (wynik techniczny / składka zarobiona na udziale własnym) × 100%. Wynik techniczny to wynik z technicznego rachunku ubezpieczeń, czyli z samej działalności ubezpieczeniowej: przychody ze składek i pozostałe przychody techniczne pomniejszone o odszkodowania i świadczenia, zmianę rezerw techniczno-ubezpieczeniowych, koszty działalności ubezpieczeniowej i pozostałe koszty techniczne, z uwzględnieniem udziału reasekuratorów (art. 44 ust. 2 ustawy o rachunkowości). W rachunku technicznym są też pozycje przychodów z lokat: w ubezpieczeniach na życie – przychody z lokat, a w ubezpieczeniach majątkowych i osobowych – przychody z lokat netto przeniesione z ogólnego rachunku zysków i strat (art. 44 ust. 2 zdanie drugie i załącznik nr 3 do tej ustawy), więc wynik techniczny może je obejmować. Składka zarobiona to składka przypisana skorygowana o zmianę rezerwy składek, czyli tej części składki, która przypada na następne okresy (§ 2 ust. 1 pkt 16 i § 34 ust. 1 rozporządzenia Ministra Finansów w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji), a „na udziale własnym” oznacza po uwzględnieniu udziału reasekuratorów (§ 2 ust. 1 pkt 18 tego rozporządzenia). Wskaźnik pokazuje więc, ile zysku (lub straty) z działalności ubezpieczeniowej zakład osiąga na każde 100 zł składki zarobionej, którą zatrzymuje na własne ryzyko.",
+        "whyOthersWrong": {
+          "o1": "Składka przypisana to składka należna, nierozłożona na okresy ochrony: co do zasady składki należne w okresie sprawozdawczym, a w dziale II (pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe) przy określonym okresie odpowiedzialności – składki za cały ten okres z umów zawartych w okresie sprawozdawczym (§ 2 ust. 1 pkt 15 rozporządzenia Ministra Finansów w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji). Wzór KNF z Tablicy C.1 używa składki zarobionej, a składkę przypisaną (brutto) KNF stosuje np. we wskaźniku rentowności sprzedaży (wynik finansowy netto / składka przypisana brutto).",
+          "o2": "Składka zarobiona brutto to składka przed uwzględnieniem udziału reasekuratorów (§ 2 ust. 1 pkt 17 rozporządzenia Ministra Finansów w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji), czyli łącznie z częścią oddaną reasekuratorom. Wzór KNF odnosi wynik techniczny do składki zarobionej na udziale własnym, czyli po odliczeniu udziału reasekuratorów – tak samo jak sam wynik techniczny liczy się z uwzględnieniem udziału reasekuratorów (art. 44 ust. 2 ustawy o rachunkowości).",
+          "o4": "Wynik finansowy netto obejmuje nie tylko wynik techniczny, lecz także m.in. wynik z działalności lokacyjnej niezaliczony do wyniku technicznego, pozostałe przychody i koszty oraz podatek dochodowy (art. 44 ust. 1 ustawy o rachunkowości), więc nie mierzy samej działalności technicznej. Wynik finansowy netto KNF stosuje w innych wskaźnikach rentowności: sprzedaży, kapitałów własnych i majątku (Tablica C.1)."
+        },
+        "sources": [
+          {
+            "act": "Komisja Nadzoru Finansowego, Biuletyn Kwartalny. Rynek ubezpieczeń III/2026, część C: Zagregowane wskaźniki efektywności krajowych zakładów ubezpieczeń",
+            "slug": null,
+            "provision": "Tablica C.1 „Formuły wskaźników efektywności” – wskaźnik rentowności działalności technicznej oraz wskaźniki rentowności sprzedaży, kapitałów własnych i majątku",
+            "url": "https://www.knf.gov.pl/knf/en/komponenty/img/C_Aggregated_efficiency_ratios_IIIQ2026_101135.xlsx",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości",
+            "slug": "ustawa_rachunkowosc",
+            "provision": "art. 44 ust. 1 i 2; załącznik nr 3 (techniczny rachunek ubezpieczeń majątkowych i osobowych oraz techniczny rachunek ubezpieczeń na życie)",
+            "url": "https://eli.gov.pl/eli/DU/1994/591",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 15, 16, 17 i 18; § 34 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2016/562",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Wzór sprawdzony w pierwotnym źródle KNF: pliki części C Biuletynu Kwartalnego IV/2025, II/2026 i III/2026 (Tablica C.1, brzmienie identyczne); wydanie III/2026 jest wymienione na stronie https://www.knf.gov.pl/en/REPORTS_AND_ANALYSIS/Insurance/Quarterly_data/3_2026 (plik dwujęzyczny PL/EN). W tablicach C.3–C.5 (wskaźniki według grup i klas) KNF podaje też odrębnie nazwane wskaźniki „rentowności działalności technicznej brutto” i „…na udziale własnym”; Tablica C.1 nie podaje dla nich wzoru, więc nie użyto ich w wyjaśnieniu. Rozporządzenie MF z 12.04.2016 (nie ma go w bibliotece) sprawdzone w tekście ogłoszonym (api.sejm.gov.pl, ELI DU/2016/562) oraz w jedynej zmianie DU/2025/1894 (od 2026-01-01), która dotyczy § 2 ust. 1 pkt 30–30g, § 19, § 22, § 29 i załączników nr 1, 4 i 6, a nie § 2 ust. 1 pkt 15–18 ani § 34. Zmiany ustawy o rachunkowości po tekście jednolitym (DU/2026/640, DU/2026/644, DU/2026/1206) nie zmieniają art. 44 ust. 1–2 (DU/2026/644 dodaje art. 44 ust. 2a–2b w innej ustawie – o nadzorze makroostrożnościowym).",
+      "changes": "Odpowiedź bez zmian (o3 = klucz KNF, potwierdzony w Tablicy C.1 Biuletynu Kwartalnego KNF). Zgodnie z uwagami recenzenta: (1) w uzasadnieniu dla składki przypisanej zastąpiono błędną definicję („cała składka z umów zawartych w okresie”) dokładnym brzmieniem § 2 ust. 1 pkt 15 rozporządzenia MF z 12.04.2016 – z zachowaniem warunku, że reguła „za cały okres” dotyczy działu II tylko przy określonym okresie odpowiedzialności; (2) opis wyniku technicznego oparto na art. 44 ust. 2 ustawy o rachunkowości (łącznie z pozostałymi kosztami technicznymi) i dodano, że oba rachunki techniczne – ubezpieczeń na życie oraz majątkowych i osobowych – mają pozycję przychodów z lokat (zdanie drugie art. 44 ust. 2, zał. nr 3); (3) jako pierwsze źródło podano pierwotną publikację KNF w najnowszym wydaniu (III/2026, sprawdzone także IV/2025 i II/2026), a dwa źródła wtórne (artykuł z 2011 r. i raport UKNF z 2012 r.) usunięto, bo nie zostały ponownie otwarte, a Tablica C.1 obejmuje wszystkie przytoczone wzory. Dodano definicje składki zarobionej, brutto i na udziale własnym (§ 2 ust. 1 pkt 16–18, § 34 ust. 1 rozporządzenia) oraz art. 44 ust. 1 ustawy o rachunkowości dla wyniku finansowego netto; nazwę wskaźnika „rentowności aktywów” poprawiono na używaną przez KNF „rentowności majątku”. Pewność podniesiona do wysokiej."
+    },
+    {
+      "id": "q_000658",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "Kapitałowy wymóg wypłacalności odpowiada takiej wysokości dopuszczonych środków własnych, która pozwala zakładowi ubezpieczeń pokryć znaczne, nieoczekiwane straty i daje ubezpieczonym wystarczającą pewność, że świadczenia zostaną wypłacone.",
+        "whyCorrect": "Tak opisuje kapitałowy wymóg wypłacalności (KWW, ang. SCR) motyw 62, czyli punkt wstępu (preambuły) dyrektywy 2009/138/WE (Wypłacalność II): ma on odzwierciedlać taką wysokość dopuszczonych środków własnych, która pozwala zakładom pokryć znaczne straty, a ubezpieczającym i beneficjentom daje wystarczającą pewność, że płatności zostaną zrealizowane, gdy staną się wymagalne. Dopuszczone środki własne to kapitał zakładu zaliczony do kategorii jakości 1, 2 lub 3, który może pokrywać ten wymóg (art. 248 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), a zakład musi je posiadać w wysokości nie niższej niż KWW (art. 239 ust. 1 ustawy, art. 100 dyrektywy). KWW oblicza się tak, by uwzględniał wszystkie mierzalne rodzaje ryzyka (art. 249 ust. 3 ustawy), a w odniesieniu do prowadzonej działalności pokrywa on nieoczekiwane straty (art. 101 ust. 3 dyrektywy). Jego wysokość odpowiada wartości narażonej na ryzyko zmiany podstawowych środków własnych na poziomie ufności 99,5% w okresie jednego roku (art. 249 ust. 5 ustawy), czyli takiej stracie, której w ciągu roku nie przekroczy się z prawdopodobieństwem 99,5%. Dzięki temu nawet po bardzo dużej, nieprzewidzianej stracie zakład powinien nadal móc wypłacać świadczenia, co zabezpiecza interes ubezpieczonych.",
+        "whyOthersWrong": {
+          "o1": "Rezerwy techniczno-ubezpieczeniowe dla celów wypłacalności są przeznaczone na pokrycie bieżących i przyszłych zobowiązań z zawartych umów (art. 224 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), czyli spodziewanych wypłat, a ustawa zalicza je do zobowiązań zakładu dla celów wypłacalności (art. 223 ust. 2). Nie są więc środkami własnymi, które obejmują m.in. nadwyżkę aktywów nad zobowiązaniami (art. 241 ust. 1 pkt 1); kapitał na nieoczekiwane straty zakład utrzymuje ponad rezerwami.",
+          "o2": "Kapitał gwarancyjny i jego minimalna wysokość to pojęcia dawnego systemu wypłacalności z uchylonej ustawy z 2003 r. o działalności ubezpieczeniowej (art. 146 ust. 1 i 2). Obowiązująca ustawa z 2015 r. ich nie używa: wymaga dopuszczonych środków własnych na pokrycie kapitałowego wymogu wypłacalności i minimalnego wymogu kapitałowego (art. 239 ust. 1 i 2).",
+          "o3": "Minimalny wymóg kapitałowy (ang. MCR) to kwota dopuszczonych podstawowych środków własnych (czyli m.in. nadwyżki aktywów nad zobowiązaniami), poniżej której ubezpieczeni byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej) – to dolna granica bezpieczeństwa, a nie poziom pozwalający pokryć znaczne straty. Kalibruje się go na poziomie ufności 85%, a nie 99,5% jak kapitałowy wymóg wypłacalności (art. 271 ust. 5). Co do zasady wynosi od 25% do 45% kapitałowego wymogu wypłacalności (art. 273 ust. 1), ale nie mniej niż nieprzekraczalny dolny próg, czyli obowiązująca kwota bazowa zależna od rodzaju działalności zakładu, nie niższa od równowartości w złotych kwot w euro wskazanych w ustawie (art. 272 ust. 1, art. 273 ust. 2)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "art. 239 ust. 1 i 2, art. 248 ust. 1, art. 249 ust. 3 i 5",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+            "slug": "dyrektywa_solvency_ii",
+            "provision": "art. 100, art. 101 ust. 3",
+            "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II) – tekst pierwotny (Dz.U. L 335 z 17.12.2009)",
+            "slug": "dyrektywa_solvency_ii",
+            "provision": "motyw 62",
+            "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32009L0138",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "art. 223 ust. 2, art. 224 ust. 1, art. 241 ust. 1 pkt 1, art. 271 ust. 2 i 5, art. 272 ust. 1, art. 273 ust. 1 i 2",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (uchylona z dniem 1 stycznia 2016 r.)",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa_2003",
+            "provision": "art. 146 ust. 1 i 2",
+            "url": "https://eli.gov.pl/eli/DU/2003/1151",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Sformułowanie pytania odpowiada motywowi 62 dyrektywy 2009/138/WE, a nie motywowi 64 (ten opisuje kalibrację: upadłość nie częściej niż raz na 200 przypadków / 99,5%). Motyw 62 sprawdzony w tekście pierwotnym Dz.U. L 335 z 17.12.2009 pobranym z Urzędu Publikacji UE (https://publications.europa.eu/resource/celex/32009L0138; strona EUR-Lex zwracała stronę weryfikacji bota); motyw mówi o „znacznych stratach” – określenie „nieoczekiwane straty” pochodzi z art. 101 ust. 3 dyrektywy, dlatego w wyjaśnieniu motyw jest parafrazowany, nie cytowany. Wersja skonsolidowana dyrektywy w bibliotece nie zawiera motywów. Późniejsza wersja skonsolidowana 02009L0138-20270130 (zmiany z dyrektywy (UE) 2025/2) jeszcze nie obowiązuje. Zmiany ustawy po tekście jednolitym: DU/2026/846 dotyczy tylko art. 35, DU/2026/176 – art. 81, DU/2026/644 wchodzi w życie 2030-01-10; żadna nie zmienia art. 223–273. Pojęcie „kapitał gwarancyjny” nie występuje w ustawie z 2015 r. Brak klucza KNF; odpowiedź wynika jednoznacznie z ustawy i dyrektywy.",
+      "changes": "Odpowiedź bez zmian (o4). Zgodnie z uwagami recenzenta: (1) w uzasadnieniu dla minimalnego wymogu kapitałowego usunięto kategoryczne „wynosi od 25% do 45%” – teraz „co do zasady” 25–45% (art. 273 ust. 1), ale nie mniej niż nieprzekraczalny dolny próg (art. 272 ust. 1, art. 273 ust. 2); błąd tego uzasadnienia oparto na funkcji wymogu (art. 271 ust. 2, poziom ufności 85% z art. 271 ust. 5), a nie na tym, że jest zawsze niższy; przywrócono „dopuszczonych podstawowych środków własnych” z art. 271 ust. 2; (2) obowiązek posiadania dopuszczonych środków własnych nie niższych niż KWW przypisano art. 239 ust. 1, a art. 248 ust. 1 zostawiono tylko dla kategorii jakości; art. 239 dodano do sources. Dodatkowo: brzmienie pytania powiązano z motywem 62 dyrektywy (sprawdzonym w tekście pierwotnym, z osobnym źródłem i adresem tekstu pierwotnego) i poprawiono notatkę (wcześniej błędnie motyw 64); w uzasadnieniu dla rezerw dodano podstawę z art. 223 ust. 2 i art. 241 ust. 1 pkt 1; objaśniono pojęcia motywu (punkt preambuły), dopuszczonych środków własnych, wartości narażonej na ryzyko i nieprzekraczalnego dolnego progu (kwoty bazowe z art. 272 ust. 1)."
+    },
+    {
+      "id": "q_000747",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "Na pokrycie bieżących i przyszłych zobowiązań z zawartych umów ubezpieczenia, umów gwarancji ubezpieczeniowych i umów reasekuracji zakład ubezpieczeń tworzy rezerwy techniczno-ubezpieczeniowe.",
+        "whyCorrect": "Art. 224 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że zakład ubezpieczeń tworzy rezerwy techniczno-ubezpieczeniowe dla celów wypłacalności, przeznaczone na pokrycie bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia, umów gwarancji ubezpieczeniowych lub umów reasekuracji. Takie samo przeznaczenie mają rezerwy techniczno-ubezpieczeniowe dla celów rachunkowości (art. 277 ust. 1 ustawy). Rezerwy to kwoty, które zakład odkłada na wypłatę odszkodowań i świadczeń z już zawartych umów, np. na szkody zgłoszone, ale jeszcze niewypłacone. Pytanie powtarza niemal dosłownie brzmienie tych przepisów.",
+        "whyOthersWrong": {
+          "o2": "Kapitałowy wymóg wypłacalności nie jest pulą środków na wypłaty, tylko wymogiem określającym, ile dopuszczonych środków własnych (kapitału zaliczonego do odpowiednich kategorii jakości) zakład musi posiadać (art. 239 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej); oblicza się go tak, by uwzględniał wszystkie mierzalne rodzaje ryzyka (art. 249 ust. 3). W odniesieniu do prowadzonej działalności pokrywa on tylko nieoczekiwane straty (art. 101 ust. 3 dyrektywy 2009/138/WE), a nie zwykłe, spodziewane zobowiązania z umów, na które tworzy się rezerwy.",
+          "o3": "Minimalny wymóg kapitałowy to kwota dopuszczonych podstawowych środków własnych, poniżej której ubezpieczeni byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej); zakład musi mieć takie środki co najmniej w tej wysokości (art. 239 ust. 2). Jest to więc próg wymaganego kapitału, a nie źródło środków na wypłaty z umów.",
+          "o4": "Fundusz prewencyjny zakład może (ale nie musi) tworzyć w ciężar kosztów, w wysokości nieprzekraczającej 1% składki przypisanej na udziale własnym w ostatnim roku obrotowym (art. 278 ust. 1 i 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Finansuje się z niego działania zapobiegające powstawaniu zdarzeń losowych albo zmniejszające ich skutki (art. 4 ust. 9 pkt 4 ustawy), a nie wypłaty z umów."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "art. 224 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "art. 277 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "art. 239 ust. 1 i 2, art. 249 ust. 3, art. 271 ust. 2, art. 278 ust. 1 i 2, art. 4 ust. 9 pkt 4",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+            "slug": "dyrektywa_solvency_ii",
+            "provision": "art. 101 ust. 3",
+            "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Zmiany ustawy po tekście jednolitym DU/2025/1526: DU/2026/846 dotyczy tylko art. 35, DU/2026/176 – art. 81, DU/2026/644 wchodzi w życie 2030-01-10; żadna nie zmienia art. 4, 224, 239, 249, 271, 277 ani 278. Wersja skonsolidowana dyrektywy 02009L0138-20270130 jeszcze nie obowiązuje. Brak klucza KNF; odpowiedź wynika wprost z art. 224 ust. 1 i art. 277 ust. 1 ustawy.",
+      "changes": "Odpowiedź bez zmian (o1). Zgodnie z uwagami recenzenta poprawiono uzasadnienie dla kapitałowego wymogu wypłacalności: obowiązek posiadania dopuszczonych środków własnych przypisano art. 239 ust. 1 (zamiast art. 248 ust. 1 i art. 249), art. 249 ust. 3 przywołano tylko dla zakresu ryzyk, a stwierdzenie o pokrywaniu nieoczekiwanych strat oparto na art. 101 ust. 3 dyrektywy 2009/138/WE, którą dodano do sources; w sources art. 248 ust. 1 zastąpiono art. 239 ust. 1 i dodano art. 249 ust. 3. Dodatkowo w uzasadnieniu dla minimalnego wymogu kapitałowego przywrócono „dopuszczonych podstawowych środków własnych” (art. 271 ust. 2) i dodano art. 239 ust. 2."
+    }
+  ]
+}

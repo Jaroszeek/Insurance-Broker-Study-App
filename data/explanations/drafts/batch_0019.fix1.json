@@ -1,0 +1,155 @@
+{
+  "batch": 19,
+  "questions": [
+    {
+      "id": "q_000130",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "Ubezpieczenie utraty zysku (Business Interruption, BI) działa tylko wtedy, gdy przerwę lub zakłócenie działalności wywołała szkoda w mieniu objęta ubezpieczeniem majątkowym, a strata polega na utracie zysku brutto lub poniesieniu zwiększonych kosztów działalności.",
+        "whyCorrect": "Ubezpieczenie utraty zysku jest uzupełnieniem ubezpieczenia mienia: chroni zysk brutto (w uproszczeniu obrót pomniejszony o koszty zmienne), którego firma nie osiągnie, bo jej działalność została przerwana lub zakłócona, a także zwiększone koszty działalności, czyli niezbędne dodatkowe wydatki poniesione po szkodzie, by utrzymać obrót (Ogólne Warunki Ubezpieczenia, czyli OWU, Utraty Zysku Chubb I/2026, § 2 ust. 1 pkt 1 i 3). Kluczowy jest warunek szkody materialnej: przyczyną przerwy musi być fizyczna szkoda w mieniu, za którą odpowiada ubezpieczenie majątkowe. W tych OWU przedmiotem ubezpieczenia jest szacowany zysk brutto, który firma osiągnęłaby, gdyby jej działalność nie została przerwana lub zakłócona „na skutek szkody w mieniu” (§ 3 ust. 1). Według § 5 ust. 2 ubezpieczyciel odpowiada tylko wtedy, gdy jednocześnie: przerwa powstała wskutek szkody w mieniu spowodowanej zdarzeniem losowym w miejscu i okresie ubezpieczenia, ubezpieczający ma w dniu szkody ważną umowę ubezpieczenia majątkowego obejmującą tę szkodę oraz bez nieuzasadnionej zwłoki podejmuje wszelkie możliwe czynności, by przywrócić działalność. Dlatego umowę utraty zysku można zawrzeć tylko po wcześniejszym lub równoczesnym zawarciu ubezpieczenia mienia (§ 1 ust. 5), a § 8 ust. 1 wyłącza odpowiedzialność, gdy szkoda w mieniu wynika ze zdarzenia, za które ubezpieczyciel nie odpowiada w ubezpieczeniu mienia. Tak samo w OWU Maszyn i Urządzeń Warty (C8042) ubezpieczenie utraty zysku brutto wskutek szkody w maszynach i urządzeniach jest rozszerzeniem ubezpieczenia maszyn i urządzeń i nie może być zawarte samodzielnie (§ 1 ust. 3).",
+        "whyOthersWrong": {
+          "o1": "Spadek przychodów wskutek gorszej koniunktury czy utraty kontrahenta to zwykłe ryzyko handlowe, a nie skutek szkody w mieniu, więc ubezpieczenie utraty zysku go nie obejmuje. Zmiany trendu rynkowego służą w OWU tylko do skorygowania wyliczenia zysku, który firma osiągnęłaby bez szkody (Chubb § 2 ust. 1 pkt 8, § 6 ust. 3 pkt 1).",
+          "o3": "Ubezpieczenie utraty zysku nie chroni przed przerwą z dowolnej przyczyny. Przerwa bez fizycznej szkody w mieniu (np. z powodu strajku, braku zamówień czy decyzji władz) nie spełnia warunku z § 5 ust. 2 pkt 1 OWU Chubb, a straty związane z chorobami zakaźnymi (np. zamknięcie firmy w czasie epidemii) są tam wprost wyłączone Klauzulą Chorób Zakaźnych LMA 5393 (pkt 8.2 OWU).",
+          "o4": "Samo nagłe i nieprzewidziane zdarzenie losowe nie wystarczy. Musi ono najpierw spowodować szkodę w mieniu objętą ubezpieczeniem majątkowym, a dopiero ta szkoda ma wywołać przerwę w działalności (Chubb § 5 ust. 2 pkt 1 i 2); to sformułowanie pomija ten kluczowy warunek."
+        },
+        "sources": [
+          {
+            "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), stosowane do umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 1 ust. 5, § 2 ust. 1 pkt 1, 3 i 8, § 3 ust. 1, § 5 ust. 2, § 6 ust. 3 pkt 1, § 8 ust. 1, pkt 8.2 (Klauzula Chorób Zakaźnych LMA 5393)",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042 (obowiązują od 17.05.2026)",
+            "slug": null,
+            "provision": "§ 1 ust. 3",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Poprawki recenzenta: (1) § 5 ust. 2 – podano wszystkie trzy warunki łączne, w tym działanie bez nieuzasadnionej zwłoki w celu przywrócenia działalności (brzmienie OWU); (2) zwiększone koszty działalności opisano zgodnie z definicją § 2 ust. 1 pkt 3 (wydatki w celu utrzymania obrotu), a nie jako koszty skrócenia przestoju; (3) Warta § 1 ust. 3 – doprecyzowano, że chodzi o utratę zysku wskutek szkody w maszynach jako rozszerzenie ubezpieczenia maszyn i urządzeń. Dodatkowo: wymóg zawarcia ubezpieczenia mienia oparto na § 1 ust. 5 OWU Chubb; w omówieniu przerwy z dowolnej przyczyny usunięto niesprawdzone twierdzenie o odrębnych klauzulach (OWU Chubb ich nie zawierają) i zastąpiono je sprawdzonym wyłączeniem chorób zakaźnych (pkt 8.2); usunięto angielską nazwę warunku; do sources dodano § 1 ust. 5, § 2 ust. 1 pkt 1, 3 i 8, § 6 ust. 3 pkt 1 i pkt 8.2. Treść sprawdzona w PDF pobranych 16.12.2026.",
+      "notes": "Pytanie z praktyki ubezpieczeniowej, bez przepisu ustawowego. W definicji umowy ubezpieczenia majątkowego (§ 2 ust. 1 pkt 15) OWU Chubb odsyłają do „§1 ust. 3”, ale wymóg uprzedniego lub równoczesnego zawarcia ubezpieczenia mienia jest w § 1 ust. 5 – cytowano § 1 ust. 5."
+    },
+    {
+      "id": "q_000133",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "W ubezpieczeniu robót budowlano-montażowych (CAR/EAR) standardowym wyłączeniem są wady projektu, materiałów i wykonania: ubezpieczyciel nie płaci za usunięcie samej wady, a w klasycznym wzorcu ogólnych warunków ubezpieczenia (OWU), dopóki nie włączono klauzuli ryzyka projektanta, także za szkody spowodowane błędami projektowymi.",
+        "whyCorrect": "Ubezpieczenie CAR/EAR (Contractors' All Risks / Erection All Risks – ubezpieczenie robót budowlanych i montażowych od wszystkich ryzyk) obejmuje nagłe szkody w robotach z każdej przyczyny, której OWU wyraźnie nie wyłączają (OWU Budowy/Montażu od Wszystkich Ryzyk Chubb I/2026, § 7 ust. 1). Ma ono chronić przed zdarzeniami losowymi, a nie finansować poprawiania błędów projektanta czy wykonawcy, dlatego standardowo wyłącza koszty usunięcia samych wad (naprawy lub wymiany elementów z wadliwego materiału albo źle wykonanych), a w klasycznym wzorcu także szkody spowodowane błędami projektowymi. W OWU Chubb § 8 ust. 2 pkt 1 wyłącza w obiektach budowlanych koszty naprawy i wymiany wadliwego materiału lub złego wykonawstwa, a pkt 3 – szkody spowodowane błędami projektowymi. Klauzula 115 (ryzyko projektanta) skreśla to drugie wyłączenie i obejmuje szkody w mieniu wykonanym prawidłowo, spowodowane wadliwym materiałem, złym wykonawstwem lub błędami projektowymi, ale nadal nie koszt naprawy samej wady. W OWU ryzyk budowy-montażu Warty (C8392) klauzule 115 (ryzyko projektanta, dla obiektu budowlanego) i 200 (ryzyko producenta, dla obiektu montażowego) są klauzulami podstawowymi (§ 5 ust. 4 pkt 10–11), a szkody z błędów projektowych są wyłączone, jeżeli z zakresu ochrony wyłączono klauzulę 115 lub 200 (§ 6 ust. 2 pkt 3). Także tam wyłączone są koszty poprawiania wad materiałowych, błędów projektowych i złego wykonawstwa (§ 6 ust. 2 pkt 6), a o ile nie umówiono się inaczej – koszty naprawy lub wymiany mienia z wadą materiałową, błędnie zaprojektowanego lub źle wykonanego (§ 6 ust. 3 pkt 1), choć szkody w częściach robót wykonanych poprawnie, powstałe wskutek wad materiałowych lub złego wykonawstwa, są objęte (§ 6 ust. 2 pkt 4).",
+        "whyOthersWrong": {
+          "o1": "Powódź i huragan to typowe zdarzenia losowe objęte formułą wszystkich ryzyk: Chubb odpowiada za szkody z każdej przyczyny niewyłączonej w § 8 (§ 7 ust. 1), a § 8 ich nie wymienia. Ryzyko powodzi można najwyżej wyłączyć odrębną klauzulą (Klauzula 010 w OWU Chubb), czyli odwrotnie, niż zakłada to sformułowanie.",
+          "o2": "Pożar na terenie budowy to jedno z podstawowych ryzyk objętych CAR/EAR – § 8 OWU Chubb go nie wyłącza. Klauzula 112 Chubb uzależnia jedynie odpowiedzialność za pożar od spełnienia warunków bezpieczeństwa przeciwpożarowego budowy (np. podręczny sprzęt gaśniczy, systematyczne usuwanie odpadów), ale pożaru nie wyłącza.",
+          "o3": "Nieumyślny błąd pracownika (nieostrożność, niezręczność) to klasyczne ryzyko objęte CAR/EAR, bo OWU go nie wyłączają. Wyłączenia dotyczą m.in. winy umyślnej lub rażącego niedbalstwa ubezpieczającego lub ubezpieczonego (Chubb § 8 ust. 1 pkt 2), u Warty – jego reprezentantów (§ 6 ust. 2 pkt 1), a także szkód wyrządzonych przez osoby bez wymaganych uprawnień lub kwalifikacji (Warta § 6 ust. 2 pkt 18)."
+        },
+        "sources": [
+          {
+            "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 7 ust. 1, § 8 ust. 1 pkt 2, § 8 ust. 2 pkt 1 i 3, Klauzula 010, Klauzula 112, Klauzula 115",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (obowiązują od 17.05.2026)",
+            "slug": null,
+            "provision": "§ 5 ust. 4 pkt 10–11, § 6 ust. 2 pkt 1, 3, 4, 6 i 18, § 6 ust. 3 pkt 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Poprawki recenzenta: zdanie o tym, że CAR/EAR „wyłącza skutki wad projektu, materiału i wykonawstwa”, zastąpiono precyzyjnym: wyłączony jest koszt usunięcia samej wady, a w klasycznym wzorcu (Chubb § 8 ust. 2 pkt 3) także szkody z błędów projektowych; dodano, że u Warty klauzule 115 i 200 są klauzulami podstawowymi (§ 5 ust. 4 pkt 10–11), a szkody z błędów projektowych są wyłączone, gdy te klauzule wyłączono (§ 6 ust. 2 pkt 3), oraz że szkody w częściach wykonanych poprawnie są objęte (§ 6 ust. 2 pkt 4); w omówieniu pożaru podano numer Klauzuli 112. Dodatkowo: tak samo zawężono streszczenie (powtarzało zbyt szerokie twierdzenie); w omówieniu błędu pracownika usunięto słowo „tylko” i dodano wyłączenie szkód wyrządzonych przez osoby bez uprawnień lub kwalifikacji (Warta § 6 ust. 2 pkt 18); wskazano, której części robót dotyczą klauzule 115 i 200; uzupełniono sources. Treść sprawdzona w PDF pobranych 16.12.2026.",
+      "notes": "Rynek nie jest jednolity: w OWU Warty C8392 klauzule 115 i 200 są klauzulami podstawowymi (§ 5 ust. 4 pkt 10–11), ale mają zastosowanie tylko, gdy wymieniono je w dokumencie ubezpieczenia (§ 5 ust. 9); szkody z błędów projektowych są wyłączone, gdy klauzule te wyłączono (§ 6 ust. 2 pkt 3), a koszt usunięcia samej wady pozostaje wyłączony (§ 6 ust. 3 pkt 1, klauzule 115 i 200 ust. 2). U Chubb (wzór klasyczny) błędy projektowe są wyłączone bez Klauzuli 115. Odpowiedź o wadach projektu, materiałów i wykonania jest jedyną pasującą do pytania – pozostałe opcje to ryzyka objęte ochroną."
+    },
+    {
+      "id": "q_000154",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "Typowa polisa maszyn od awarii (MB) wyłącza szkody wynikające ze stopniowego zużycia eksploatacyjnego, korozji i innych powolnych procesów, bo nie są one nagłym zdarzeniem.",
+        "whyCorrect": "Ubezpieczenie maszyn od awarii chroni przed nagłymi i nieprzewidzianymi uszkodzeniami, a stopniowe zużycie jest procesem przewidywalnym, nieuniknionym przy normalnej pracy i usuwanym w ramach konserwacji. Dlatego OWU Maszyn i Urządzeń od Awarii Chubb (I/2026) w § 7 ust. 1 pkt 4 wyłączają szkody wynikające z naturalnego zużycia lub starzenia się mienia przy normalnym użytkowaniu, a także z korozji, kawitacji (niszczenia powierzchni przez pęcherzyki pary w płynie), procesów oksydacyjnych, osadzania się kamienia kotłowego i powolnego, systematycznego oddziaływania warunków atmosferycznych. Podobnie OWU Maszyn i Urządzeń Warty (C8042) w § 6 ust. 2 pkt 12 wyłączają szkody będące bezpośrednim następstwem ciągłej eksploatacji, w szczególności normalnego i ponadnormatywnego zużycia, erozji, kawitacji, korozji, utlenienia i powstawania osadów. Z tego samego powodu oba OWU wyłączają części szybko zużywające się i okresowo wymieniane (Chubb § 7 ust. 1 pkt 9, Warta § 6 ust. 2 pkt 15).",
+        "whyOthersWrong": {
+          "o2": "Ukryta wada materiałowa to klasyczna, objęta ochroną przyczyna awarii: Chubb wymienia wady odlewnicze i materiałowe w § 5 ust. 1, a Warta zalicza wady materiałowe do przyczyn awarii mechanicznej (§ 2 ust. 2 pkt 3). Wyłączone są natomiast wady istniejące już przy zawarciu umowy, o których ubezpieczający wiedział lub przy należytej staranności mógł się dowiedzieć (Chubb § 7 ust. 1 pkt 1, Warta § 6 ust. 1 pkt 5), oraz szkody, za które z mocy przepisów odpowiada osoba trzecia, np. dostawca, producent, sprzedawca lub wykonawca napraw (Chubb § 7 ust. 1 pkt 2).",
+          "o3": "Nieumyślny błąd operatora jest wprost objęty ochroną – Chubb w § 5 ust. 1 wymienia nieostrożność, brak kwalifikacji i błąd operatora, a Warta niewłaściwą obsługę (§ 2 ust. 2 pkt 3). Wyłączenie dotyczy dopiero winy umyślnej lub rażącego niedbalstwa ubezpieczającego (Chubb § 6 ust. 1 pkt 5) albo jego reprezentantów (Warta § 6 ust. 2 pkt 2).",
+          "o4": "Rozerwanie wskutek siły odśrodkowej (np. wirnika pracującej maszyny) to nagła awaria wewnętrzna, którą OWU Chubb wprost wymieniają jako objętą ochroną (§ 5 ust. 1)."
+        },
+        "sources": [
+          {
+            "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), stosowane do umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 5 ust. 1, § 6 ust. 1 pkt 5, § 7 ust. 1 pkt 1, 2, 4 i 9",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042 (obowiązują od 17.05.2026)",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 3, § 6 ust. 1 pkt 5, § 6 ust. 2 pkt 2, 12 i 15",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Poprawka recenzenta: w omówieniu ukrytej wady materiałowej zastąpiono zawężające „wyłączone są tylko wady znane ubezpieczającemu” pełnym brzmieniem wyłączenia (wady istniejące przy zawarciu umowy, o których ubezpieczający wiedział lub przy należytej staranności mógł się dowiedzieć – Chubb § 7 ust. 1 pkt 1, Warta § 6 ust. 1 pkt 5) i poszerzono krąg osób trzecich (dostawca, producent, sprzedawca, wykonawca napraw – Chubb § 7 ust. 1 pkt 2). Dodatkowo: w omówieniu błędu operatora dodano wyłączenie winy umyślnej i rażącego niedbalstwa reprezentantów u Warty (§ 6 ust. 2 pkt 2); doprecyzowano brzmienie wyłączenia działania warunków atmosferycznych; uzupełniono sources o Warta § 6 ust. 1 pkt 5 i § 6 ust. 2 pkt 2. Treść sprawdzona w PDF pobranych 16.12.2026.",
+      "notes": "Dwa aktualne OWU (Chubb I/2026, Warta C8042) są zgodne co do wyłączenia zużycia i korozji oraz objęcia wad materiałowych i błędów obsługi."
+    },
+    {
+      "id": "q_000159",
+      "finalOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "Ustalenia, czy obowiązek ubezpieczenia OC (także rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych) został spełniony albo czy w ogóle istnieje, można dochodzić przed sądem powszechnym.",
+        "whyCorrect": "Rzeczoznawca do spraw zabezpieczeń przeciwpożarowych podlega obowiązkowemu ubezpieczeniu OC na podstawie art. 11m ust. 1 ustawy o ochronie przeciwpożarowej, a szczegóły określa rozporządzenie Ministra Finansów z 4 stycznia 2016 r. (Dz.U. 2016 poz. 47). Jest to więc ubezpieczenie obowiązkowe wynikające z odrębnej ustawy (art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK), do którego stosuje się przepisy ogólne tej ustawy. Jej art. 10 ust. 2 stanowi: „Ustalenia spełnienia lub nieistnienia obowiązku ubezpieczenia można dochodzić przed sądem powszechnym”. Sąd powszechny to zwykły sąd, któremu prawo powierza rozpoznawanie spraw cywilnych, o ile nie należą one do sądów szczególnych (art. 2 § 1 Kodeksu postępowania cywilnego) – nie jest to organ administracji ani minister. Obowiązek uważa się za spełniony, gdy zawarta umowa daje ochronę o czasie trwania i zakresie zgodnym z przepisami (art. 10 ust. 1).",
+        "whyOthersWrong": {
+          "o1": "Minister właściwy do spraw instytucji finansowych jedynie określa w rozporządzeniu zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (art. 11m ust. 3 ustawy o ochronie przeciwpożarowej). Nie rozstrzyga sporów o istnienie lub spełnienie obowiązku, a słowo „wyłącznie” wyklucza właściwą drogę sądową.",
+          "o2": "Komendant Główny Państwowej (nie „Polskiej”) Straży Pożarnej sprawuje nadzór nad działalnością rzeczoznawców (art. 11n ust. 1 ustawy o ochronie przeciwpożarowej), ale nie ustala spełnienia obowiązku ubezpieczenia; tę sprawę rozstrzyga sąd powszechny (art. 10 ust. 2 ustawy o ubezpieczeniach obowiązkowych).",
+          "o4": "Minister właściwy do spraw wewnętrznych jedynie uzgadnia treść rozporządzenia o tym ubezpieczeniu (porozumienie z art. 11m ust. 3 ustawy o ochronie przeciwpożarowej). Nie jest organem, przed którym dochodzi się ustalenia spełnienia lub nieistnienia obowiązku ubezpieczenia."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 4 pkt 4, art. 10 ust. 1 i 2",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 17 listopada 1964 r. - Kodeks postępowania cywilnego",
+            "slug": "kodeks_postepowania_cywilnego",
+            "provision": "art. 2 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/296",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (t.j. Dz.U. 2025 poz. 188)",
+            "slug": null,
+            "provision": "art. 11m ust. 1 i 3, art. 11n ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/1991/351",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 4 stycznia 2016 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych (Dz.U. 2016 poz. 47)",
+            "slug": "rozp_2016_47",
+            "provision": "§ 1",
+            "url": "https://eli.gov.pl/eli/DU/2016/47",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Poprawka recenzenta: usunięto niepełną definicję „sąd powszechny to zwykły sąd (rejonowy lub okręgowy)”, która pomijała sądy apelacyjne; termin wyjaśniono na podstawie art. 2 § 1 KPC z biblioteki (sądy powszechne rozpoznają sprawy cywilne, o ile nie należą do sądów szczególnych) i dodano KPC do sources. Ustawy – Prawo o ustroju sądów powszechnych nie cytowano, bo nie ma jej w bibliotece, a po t.j. DU/2024/334 ma wiele zmian. Połączono dwa wpisy sources dotyczące tej samej ustawy. Pozostała treść bez zmian (zweryfikowana).",
+      "notes": "Ustawy o ochronie przeciwpożarowej nie ma w bibliotece; art. 11m i 11n odczytano z tekstu jednolitego Dz.U. 2025 poz. 188 (api.sejm.gov.pl). Jedyna późniejsza zmiana tej ustawy (DU/2026/815, art. 5) dotyczy tylko art. 14fa ust. 3. Zmiana ustawy o ubezpieczeniach obowiązkowych DU/2025/1843 nie dotyczy art. 4 ani art. 10. Art. 2 § 1 KPC bez zmian w późniejszych nowelizacjach z biblioteki."
+    }
+  ]
+}

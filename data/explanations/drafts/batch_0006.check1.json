@@ -1,0 +1,86 @@
+{
+  "batch": 6,
+  "reviewerNotes": "Przepisy sprawdzone w research/law: ustawa o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783; zmiana Dz.U. 2025 poz. 1843 dotyczy art. 2, 23, 27, 29, 32, 33, 33a, 35, 41 – nie dotyka art. 4, 6, 8, 21), Kodeks morski (t.j. Dz.U. 2023 poz. 1309; zmiana Dz.U. 2026 poz. 1004 dodaje przepis po art. 37), ustawa o bezpieczeństwie imprez masowych (zmiana Dz.U. 2026 poz. 875 od 2027-01-01, nie dotyczy art. 24 i 53), ustawa o działalności ubezpieczeniowej (art. 420 bez zmian), KC art. 446 i 824, rozporządzenia: Dz.U. 2010 poz. 323 (brak jakiejkolwiek wzmianki o składce/taryfie w całym tekście), t.j. Dz.U. 2025 poz. 272, Dz.U. 2013 poz. 67, Dz.U. 2025 poz. 1485, Dz.U. 2011 poz. 986, Dz.U. 2003 poz. 2283 – wszystkie obowiązują (meta.json: IN_FORCE, brak późniejszych zmian). OWU pobrane z podanych adresów (HTTP 200) i przeczytane: Warta C8392 (obowiązuje od 17 maja 2026 r.), PZU CAR/EAR (uchwała UZ/415/2008 ze zm. do UZ/215/2018 – aktualność potwierdza karta produktu pzu.pl/_fileserver/item/1568778), PZU Doradca (UZ/333/2020 ze zm. do UZ/77/2026); wszystkie powołane jednostki redakcyjne istnieją i mają podaną treść. Adresy eli.gov.pl odpowiadają HTTP 200. Forma: summary 1 zdanie, whyCorrect 4–6 zdań, po trzy wpisy whyOthersWrong, brak odwołań do liter/pozycji odpowiedzi – we wszystkich 10 pytaniach. Niezależny solver (batch_0006.solver2.json) wskazał te same odpowiedzi.",
+  "results": [
+    {
+      "id": "q_000005",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 8 ust. 1, art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, art. 53 ust. 1 i art. 24 ustawy o bezpieczeństwie imprez masowych, § 1 rozp. Dz.U. 2010 poz. 323 i art. 420 ust. 2 ustawy o działalności ubezpieczeniowej istnieją, brzmią jak podano i obowiązują; rozporządzenie w całym tekście nie zawiera słowa o składce ani taryfie. Żadna inna opcja nie ma oparcia w prawie.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000006",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Odpowiedź zgodna z kluczem KNF. Art. 250 § 1, 252 § 1, 255 § 1, § 1a i § 2 Kodeksu morskiego przytoczone wiernie; Kodeks morski wspomina dyspaszera wyłącznie w art. 255–256 (awaria wspólna), więc stwierdzenia przy błędnych opcjach są trafne. Tytuł VII dział I – nazwy zgodne z ustawą.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000007",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź trafna (zgodna z OWU Warty, PZU, InterRisk – mienie istniejące nigdzie nie wchodzi automatycznie w sumę robót, a sekcje OC je wyłączają). Błędy tekstu: (1) Klauzula 119 opisana bez jej kluczowego ograniczenia: Warta, Klauzula 119 ust. 1 obejmuje tylko „Szkody powstałe bezpośrednio wskutek realizacji Robót budowlano-montażowych”, PZU, Klauzula nr 119 – „pod warunkiem, że szkody w tym mieniu powstały bezpośrednio wskutek realizacji tych prac”; dla szkód od wibracji lub osłabienia elementów nośnych oba OWU wymagają zawalenia albo uszkodzenia kwalifikującego obiekt do rozbiórki (Warta ust. 2). Wyjaśnienie sugeruje ochronę wszelkich szkód w istniejących budynkach i nazywa ją „najszerszą dostępną ochroną” – uczący się uzna, że klauzula 119 pokrywa np. pożar niezwiązany z robotami. (2) „Odrębna pozycja Sekcji I z własną sumą lub limitem” utożsamiona wyłącznie z klauzulą 119, choć OWU przewidują też zgłoszenie mienia istniejącego jako odrębnego przedmiotu ubezpieczenia (PZU § 3 ust. 1 pkt 4 – wspomniane tylko przy błędnej opcji; Warta § 3 ust. 4: wyłączenie z § 6 nie działa, gdy ubezpieczający odrębnie zawnioskował o objęcie mienia ochroną). Wniosek końcowy „daje więc najszerszą dostępną ochronę” nie wynika z przytoczonych postanowień. Drobne: przy opcji o polisie OC wykonawcy wyjaśnienie mówi głównie o Sekcji II polisy CAR, a nie o odrębnej polisie OC. Pozostałe cytaty (Warta § 6 ust. 3 pkt 4, § 12 ust. 2 pkt 3, § 2 pkt 75, Klauzula 119 ust. 6, Klauzula 119/1; PZU § 3 ust. 1 pkt 4) zweryfikowane.",
+      "suggestedFix": "whyCorrect: po opisie klauzuli 119 dodać, że obejmuje ona tylko szkody powstałe bezpośrednio wskutek prowadzonych robót (Warta, Klauzula 119 ust. 1; PZU, Klauzula nr 119), a szkody od wibracji lub osłabienia elementów nośnych – tylko gdy doszło do zawalenia albo obiekt nadaje się do rozbiórki. Dodać, że mienie istniejące można też zgłosić jako odrębny przedmiot ubezpieczenia z własną sumą (PZU § 3 ust. 1 pkt 4; Warta § 3 ust. 4). Ostatnie zdanie zastąpić np.: „Spośród podanych możliwości tylko wydzielenie mienia istniejącego w Sekcji I jako osobnej pozycji z własną sumą lub limitem daje ochronę samego mienia (a nie tylko odpowiedzialności), dlatego jest to najszerszy dostępny zakres – zwykle jednak ograniczony do szkód spowodowanych robotami”. Przy opcji o polisie OC dodać, że sekcje OC wyłączają mienie istniejące inwestora (PZU § 14 ust. 1 pkt 6; Warta § 12 ust. 2 pkt 3), a OC wykonawcy działa tylko, gdy wykonawca odpowiada za szkodę."
+    },
+    {
+      "id": "q_000008",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź pewna (§ 3 ust. 1 rozp. t.j. Dz.U. 2025 poz. 272 – euro; § 4–8 rozp. Dz.U. 2013 poz. 67 i § 4 rozp. Dz.U. 2025 poz. 1485 – SDR). Błąd w whyCorrect: „do 100 000 euro na jedno zdarzenie i 500 000 euro na wszystkie zdarzenia dla podmiotów leczniczych” – to nieprawda dla ogółu podmiotów leczniczych. § 3 ust. 1 pkt 1 dotyczy tylko podmiotu leczniczego udzielającego stacjonarnych i całodobowych świadczeń szpitalnych (art. 8 pkt 1 lit. a ustawy o działalności leczniczej); pozostałe podmioty lecznicze (pkt 2) oraz praktyki lekarskie (pkt 3–4) mają 75 000 euro i 350 000 euro. Reszta (kwoty 30 000/150 000, § 3 ust. 3, kwoty SDR, brak rozporządzenia dla maszyn przędzalniczych) poprawna.",
+      "suggestedFix": "Zmienić zdanie na: „Wynoszą one od 30 000 euro na jedno zdarzenie i 150 000 euro na wszystkie zdarzenia (np. praktyki pielęgniarek, fizjoterapeutów, diagnostów laboratoryjnych), przez 75 000 euro i 350 000 euro (praktyki lekarskie i podmioty lecznicze inne niż szpitale), do 100 000 euro na jedno zdarzenie i 500 000 euro na wszystkie zdarzenia dla podmiotów leczniczych udzielających świadczeń szpitalnych.”"
+    },
+    {
+      "id": "q_000009",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź pewna (art. 21 ust. 1 w zw. z art. 4 pkt 2 – przytoczony wiernie, obowiązuje). Nieścisłości: (1) definicja w whyCorrect: „Uznanie roszczenia to przyznanie przez sprawcę, że odpowiada za szkodę i jest winien odszkodowanie w żądanej wysokości” – uznanie roszczenia nie wymaga akceptacji żądanej kwoty; może dotyczyć samej zasady odpowiedzialności. (2) Przy opcji o klauzuli umownej: zdania „Ustawa nie pozwala uchylić tej zasady klauzulą w umowie” i „odmienna klauzula i tak nie zmieniłaby tej reguły” (z art. 6) to wnioskowanie podane jako pewnik. Art. 21 ust. 1 uzależnia skutek wyłącznie od uprzedniej zgody ubezpieczyciela (co wyjaśnienie samo przyznaje przy opcji o dopuszczalności uznania), a art. 6 mówi o umowie zawartej z naruszeniem ustawy – nie rozstrzyga, czy zgoda udzielona z góry w umowie narusza ustawę. Opcja jest błędna z prostszego powodu: przepis nie zna takiej przesłanki, a w pytaniu ubezpieczyciel zgody nie wyraził.",
+      "suggestedFix": "(1) „Uznanie roszczenia to przyznanie przez sprawcę wobec poszkodowanego, że jego roszczenie o naprawienie szkody istnieje – co do zasady, a czasem także co do wysokości.” (2) Wpis dla opcji o klauzuli: „Przepis nie uzależnia skutków uznania od klauzuli w umowie ubezpieczenia, tylko od tego, czy ubezpieczyciel wyraził wcześniej zgodę (art. 21 ust. 1). W pytaniu ubezpieczyciel takiej zgody nie wyraził, więc uznanie nie ma wobec niego skutków, a treść ubezpieczenia OC rolników wyznacza ustawa, nie strony (art. 6).”"
+    },
+    {
+      "id": "q_000013",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź pewna (art. 260 § 1 Kodeksu morskiego – przytoczony dosłownie; art. 258 § 1, 260 § 2, 252 § 1 – poprawnie). Nieścisłość przy opcji o podziale proporcjonalnym: „przy jednakowej lub nieustalonej winie w równych częściach (art. 259 § 1)”. Art. 259 § 1 dotyczy sytuacji, gdy wina kilku statków jest ustalona, a jednakowy jest albo nie daje się ustalić STOPIEŃ winy. „Nieustalona wina” brzmi jak brak ustalenia winy/przyczyny, czyli przypadek z art. 260 § 1 (każdy ponosi własną szkodę) – to dokładnie rozróżnienie, którego dotyczy pytanie, więc skrót może wprowadzić w błąd.",
+      "suggestedFix": "„…wtedy każdy odpowiada w stosunku do stopnia swojej winy, a gdy stopień winy jest jednakowy albo nie da się go ustalić – w równych częściach (art. 259 § 1).”"
+    },
+    {
+      "id": "q_000016",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Merytorycznie bez zastrzeżeń: § 2 ust. 2 i 3 oraz § 4 ust. 1 rozp. Dz.U. 2011 poz. 986 przytoczone poprawnie, akt obowiązuje bez zmian. Stylistycznie: przy opcji z kwotą w euro „najniższa dopuszczalna granica odpowiedzialności” – czytelniej „najniższa dopuszczalna suma gwarancyjna, czyli górna granica odpowiedzialności ubezpieczyciela”.",
+      "suggestedFix": "Opcjonalnie doprecyzować sformułowanie o minimalnej sumie gwarancyjnej jak wyżej."
+    },
+    {
+      "id": "q_000023",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Merytorycznie bez zastrzeżeń: § 4 ust. 1 (15 000 euro na jedno zdarzenie) i § 4 ust. 2 rozp. Dz.U. 2003 poz. 2283 zgodne z tekstem, akt obowiązuje; ta sama formuła rzeczywiście jest w § 4 ust. 2 rozp. o rzecznikach patentowych i § 3 ust. 3 rozp. o podmiotach leczniczych. Drobiazg: „z góry znany kurs” nie jest ścisłe dla umów zawieranych przed ogłoszeniem pierwszej tabeli NBP w danym roku – słowa te można pominąć.",
+      "suggestedFix": "Opcjonalnie: „…obowiązuje ten sam kurs – z pierwszej tabeli kursów średnich NBP ogłoszonej w tym roku.”"
+    },
+    {
+      "id": "q_000026",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź oczywista i poprawna; PZU Doradca § 2 pkt 81, § 12 ust. 8, Załącznik nr 9 § 5 ust. 3–4 (Tabela nr 1) oraz art. 824 § 1 KC istnieją i mają podaną treść. Niepełna kwota: „10 000 zł dla kaset stalowych i kas fiskalnych” – Załącznik nr 9 § 5 ust. 3 pkt 1 lit. a stanowi „10 000 PLN, jednakże nie więcej niż 2 500 PLN w jednej kasecie albo kasie fiskalnej”. Pytanie dotyczy limitu dla konkretnego schowka, a z wyjaśnienia wynika, że pojedyncza kaseta ma limit 10 000 zł, co jest nieprawdą (2 500 zł).",
+      "suggestedFix": "„…np. łącznie 10 000 zł dla kaset stalowych i kas fiskalnych (nie więcej niż 2 500 zł w jednej kasecie lub kasie), 30 000 zł dla szaf bez udokumentowanej klasy…” – reszta bez zmian."
+    },
+    {
+      "id": "q_000028",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": true,
+      "problems": "Wybrana odpowiedź jest najlepiej uzasadniona (pozostałe opcje są błędne w każdym OWU), ale źródła jej nie przesądzają: brak klucza KNF, a aktualne OWU Warty C8392 mają Klauzulę 220 – Transport na liście klauzul PODSTAWOWYCH (§ 5 ust. 4 pkt 12; transport w RP od producenta na teren budowy, limit 5% sumy ubezpieczenia, maks. 500 000 PLN), więc przy tych OWU polisa bez dodatkowych rozszerzeń pokryłaby taką szkodę do limitu – wbrew treści wybranej opcji. Pytanie powinno mieć status „do sprawdzenia”. Tekst zawyża pewność: summary („Polisa EAR chroni mienie na placu montażu, więc szkoda… wymaga odrębnego ubezpieczenia”), zdanie „Transport lądowy na teren budowy można dołączyć tylko klauzulą dodatkową za dodatkową składką” oraz pierwsze zdanie przy opcji o pełnym pokryciu („Polisa EAR bez rozszerzeń nie obejmuje transportu”) brzmią jak reguła powszechna, a dalsze zdania o Warcie im przeczą. Pominięto też, że w OWU Warty klauzule podstawowe muszą być wymienione w dokumencie ubezpieczenia (§ 5 ust. 9). Cytaty PZU (§ 4 ust. 1, § 18 ust. 2, Klauzula nr 220, Klauzula 50/50) i Warty zweryfikowane – zgodne.",
+      "suggestedFix": "Status needs_review. Summary: „W typowej konstrukcji polisy EAR ochrona zaczyna się dopiero po wyładunku mienia na placu montażu, więc szkoda w transporcie z fabryki wymaga odrębnego ubezpieczenia cargo albo klauzuli transportowej – choć część OWU włącza ograniczoną ochronę transportu do zakresu podstawowego.” W whyCorrect: „W OWU PZU transport lądowy na teren budowy można dołączyć tylko klauzulą dodatkową…”; dodać zdanie, że odpowiedź zależy od OWU i odpowiada standardowej konstrukcji EAR, a w OWU Warty C8392 Klauzula 220 należy do klauzul podstawowych (limit 5% sumy ubezpieczenia, maks. 500 000 zł; musi być wymieniona w dokumencie ubezpieczenia – § 5 ust. 9). Przy opcji o pełnym pokryciu zacząć od „W typowych OWU (np. PZU § 4 ust. 1 i § 18 ust. 2) polisa EAR bez rozszerzeń nie obejmuje transportu…”."
+    }
+  ]
+}

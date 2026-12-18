@@ -3,7 +3,7 @@ export const meta = {
   description: 'Independent audit of random final questions: blind answer first, then review of answer, status and explanation (fresh agents)',
   phases: [
     { title: 'Blind', detail: 'fresh agent answers without seeing the app answer' },
-    { title: 'Review', detail: 'fresh agent reviews answer, status and explanation', model: 'fable' },
+    { title: 'Review', detail: 'fresh agent reviews answer, status and explanation' },
   ],
 }
 
@@ -44,6 +44,6 @@ Return results for every question, with concrete details (what is wrong and the 
 const files = args.files || []
 const out = await pipeline(files,
   f => agent(blindPrompt(f), { label: `blind ${f.split('/').pop()}`, phase: 'Blind', schema: BLIND }),
-  (b, f) => agent(reviewPrompt(f, b ? b.answers.map(a => ({ id: a.id, optionId: a.optionId })) : []), { label: `review ${f.split('/').pop()}`, phase: 'Review', schema: REVIEW, model: 'fable' })
+  (b, f) => agent(reviewPrompt(f, b ? b.answers.map(a => ({ id: a.id, optionId: a.optionId })) : []), { label: `review ${f.split('/').pop()}`, phase: 'Review', schema: REVIEW, model: args.model || undefined })
     .then(r => ({ file: f, blind: b && b.answers, results: r && r.results })))
 return out
