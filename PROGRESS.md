@@ -14,7 +14,7 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 | 5 | Biblioteka prawa | GOTOWY | każdy akt: źródło, data, status |
 | 6 | Próbka wyjaśnień | GOTOWY 2026-12-16 (2 iteracje, docs/RAPORT_ETAP6.md) | 30 pytań bez błędów merytorycznych |
 | 7 | Aplikacja | GOTOWY | testy+lint, emulator API 35, zrzuty obu motywów |
-| 8 | Wyjaśnienia (30 agentów) | W TOKU: seria 1/3 (paczki 1–74, run wf_d08bd650-655) | 100% pytań, audyt 150 < 2% błędów |
+| 8 | Wyjaśnienia (30 agentów) | W TOKU: seria 1 dokończenie (run wf_015beaf4-630) + seria 2 (run wf_c76487af-bad) równolegle | 100% pytań, audyt 150 < 2% błędów |
 | 9 | Wydanie | przygotowane: keystore poza repo, APK release (R8) działa | podpisany APK, release v1.0.0, docs/REVIEW.md |
 
 ## Decyzje
@@ -159,4 +159,11 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
   `data/explanations/incomplete_batches.json` → usuń ich szkice w `drafts/` i uruchom ponownie tylko te paczki.
 - Potem: `scripts/make_consistency.py groups` + `scripts/workflows/consistency.js`, `scripts/build_db.py` (bez --allow-missing),
   audyt `scripts/make_audit.py sample <seed>` + `scripts/workflows/audit.js` + `make_audit.py score`, `scripts/make_review.py`.
+- Limity użycia: 2026-12-16 ok. 04:04 wyczerpał się limit modelu Fable, potem tygodniowy limit konta (reset 2026-12-18 15:00).
+  Seria 1 stanęła w połowie kontroli (run wf_d08bd650-655, ponowna próba wf_3330650c-b59 – wszyscy agenci odrzuceni przez limit).
+- Wznawianie po limicie: `scripts/resume_state.py <args serii> <args wznowienia> <runId>...` czyta journal.jsonl przebiegów,
+  koduje zapisane wyniki kroków w polu `r` paczki (explain.js odtwarza je bez agentów) i usuwa szkice kroków bez wyniku.
+  Wznowienie serii 1: `data/tasks/expl_args_series1_resume.json` (67 paczek po check1, 7 częściowych).
+- Kontroler: najpierw najmocniejszy model (`fable`), a gdy agent nie odpowie (np. limit) – model sesji (Opus 5.5); etykieta
+  agenta dostaje wtedy dopisek „(fallback)”. Opisane w raporcie końcowym.
 - Klucz podpisu: `C:\Users\jasio\Desktop\Claude Projects\BrokerStudyKeystore\` (poza repo).
