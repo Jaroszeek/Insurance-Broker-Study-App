@@ -129,7 +129,7 @@ def assemble(b):
             incomplete.append("brak kontroli")
         elif fix_rounds and max(fix_rounds) >= last_round:
             incomplete.append(f"poprawka fix{max(fix_rounds)} bez ponownej kontroli")
-        elif not last.get("ok") and last_round < 3 and not fix_rounds:
+        elif not last.get("ok") and last_round < 3 and last_round not in fix_rounds:  # fixN must follow a rejection in checkN
             incomplete.append(f"odrzucone w check{last_round}, brak poprawki")
         if not key and s2 is None:
             incomplete.append("brak drugiego rozwiązania")

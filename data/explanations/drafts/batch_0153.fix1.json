@@ -1,0 +1,71 @@
+{
+ "batch": 153,
+ "questions": [
+  {
+   "id": "q_001483",
+   "finalOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń może tworzyć w ciężar kosztów fundusz prewencyjny w wysokości nieprzekraczającej 1% składki przypisanej na udziale własnym w ostatnim roku obrotowym (art. 278 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
+    "whyCorrect": "Art. 278 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej pozwala zakładowi ubezpieczeń i zakładowi reasekuracji tworzyć w ciężar kosztów fundusz prewencyjny, czyli fundusz na finansowanie działań zapobiegających szkodom. Art. 278 ust. 2 wprost określa jego górną granicę: fundusz tworzy się w wysokości nieprzekraczającej 1% składki przypisanej na udziale własnym w ostatnim roku obrotowym. Składka przypisana to kwota składek należnych z umów ubezpieczenia, niezależnie od tego, czy zostały już zapłacone; w ubezpieczeniach majątkowych i pozostałych osobowych (dział II), gdy okres ochrony jest określony, przypisuje się składkę za cały ten okres z umów zawartych w danym okresie sprawozdawczym, a w ubezpieczeniach na życie (dział I) składkę należną w tym okresie (§ 2 ust. 1 pkt 15 rozporządzenia w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji). Określenie „na udziale własnym” oznacza kwotę po uwzględnieniu udziału reasekuratorów, czyli tylko tę część, którą zakład zatrzymuje na własnym ryzyku (§ 2 ust. 1 pkt 18 tego rozporządzenia). Podstawą limitu jest więc składka przypisana po odjęciu udziału reasekuratorów, a nie składka brutto, składka zarobiona ani odszkodowania.",
+    "whyOthersWrong": {
+     "o1": "Składka przypisana brutto to składka przed uwzględnieniem udziału reasekuratorów (§ 2 ust. 1 pkt 17 rozporządzenia w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji), więc obejmuje także część przekazaną reasekuratorom. Art. 278 ust. 2 każe liczyć limit od składki przypisanej na udziale własnym, czyli po uwzględnieniu udziału reasekuratorów.",
+     "o3": "Ustawa nie wiąże wysokości funduszu prewencyjnego z odszkodowaniami: podstawą limitu w art. 278 ust. 2 jest składka przypisana na udziale własnym, a nie odszkodowania i świadczenia, nawet liczone na udziale własnym.",
+     "o4": "Składka zarobiona to składka przypisana w okresie sprawozdawczym pomniejszona o stan rezerwy składek na koniec tego okresu i powiększona o jej stan na początek okresu (§ 2 ust. 1 pkt 16 rozporządzenia w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji); rezerwa składek to część składki przypisanej przypadająca na następne okresy sprawozdawcze (§ 34 ust. 1 tego rozporządzenia). W uproszczeniu jest to więc część składki przypadająca na ochronę udzieloną w danym okresie sprawozdawczym, a art. 278 ust. 2 posługuje się pojęciem składki przypisanej, nie zarobionej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 278 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 15, 16, 17 i 18, § 34 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Zgodnie z recenzją poprawiono definicję składki przypisanej we whyCorrect: poprzednia wersja oddawała tylko § 2 ust. 1 pkt 15 lit. a (dział I). Teraz opis obejmuje też lit. b (dział II, określony okres odpowiedzialności: składka za cały okres z umów zawartych w okresie sprawozdawczym); lit. c (dział II bez określonego okresu) i lit. d (reasekuracja czynna) pominięto jako szczegół. W o4 doprecyzowano składkę zarobioną dosłownie według pkt 16 (korekta o stan rezerwy składek na początek i koniec okresu sprawozdawczego) i dodano definicję rezerwy składek z § 34 ust. 1; usunięto niejasny zwrot „okres ochrony, który już upłynął”. W o1 dodano podstawę definicji „brutto” (§ 2 ust. 1 pkt 17). Tekst rozporządzenia przeczytany 19.12.2026 z api.sejm.gov.pl (DU/2016/562, text.html); jedyna nowelizacja DU/2025/1894 (od 2026-01-01) przeczytana w całości: zmienia tylko § 2 ust. 1 pkt 30 i dodaje pkt 30a–30g, § 19, § 22, § 29 oraz załączniki 1, 4 i 6, więc pkt 15–18 i § 34 obowiązują w brzmieniu pierwotnym. Art. 278 sprawdzony w bibliotece (t.j. DU/2025/1526); późniejsze nowelizacje DU/2026/846, 176 i 644 go nie zmieniają.",
+   "notes": "Ten sam limit (1% składki przypisanej na udziale własnym) zawierała uchylona ustawa z 2003 r. o działalności ubezpieczeniowej (art. 149 ust. 2 pkt 1), więc odpowiedź nie zależy od daty egzaminu. Rozporządzenie Dz.U. 2016 poz. 562 jest spoza biblioteki; brzmienie § 2 ust. 1 pkt 15–18 i § 34 ust. 1 potwierdzono w tekście z api.sejm.gov.pl oraz sprawdzono, że nowelizacja DU/2025/1894 ich nie dotyczy."
+  },
+  {
+   "id": "q_001592",
+   "finalOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "explanation": {
+    "summary": "System zarządzania zakładu ubezpieczeń obejmuje cztery kluczowe funkcje: zarządzania ryzykiem, zgodności z przepisami, audytu wewnętrznego i aktuarialną (art. 3 ust. 1 pkt 46 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
+    "whyCorrect": "Art. 3 ust. 1 pkt 46 ustawy o działalności ubezpieczeniowej i reasekuracyjnej definiuje system zarządzania jako system obejmujący funkcję zarządzania ryzykiem, funkcję zgodności z przepisami, funkcję audytu wewnętrznego i funkcję aktuarialną, który zapewnia prawidłowe i ostrożne zarządzanie zakładem. Te same cztery funkcje ustawa wymienia w definicji osób pełniących kluczowe funkcje (art. 3 ust. 1 pkt 26 lit. a), obok członków zarządu i rady nadzorczej. Każdą z nich ustawa reguluje osobno: funkcję zarządzania ryzykiem (art. 60), funkcję zgodności z przepisami, czyli tzw. compliance (art. 64 ust. 2), funkcję audytu wewnętrznego (art. 65) i funkcję aktuarialną (art. 66). Funkcji zarządzania ryzykiem nie należy mylić z systemem zarządzania ryzykiem z art. 56, czyli zestawem strategii, procesów i procedur do określania, pomiaru i monitorowania ryzyk: według art. 60 funkcja ta ma być zorganizowana tak, aby ułatwiać wdrożenie tego systemu.",
+    "whyOthersWrong": {
+     "o2": "Funkcja aktuarialna rzeczywiście jest funkcją kluczową, ale likwidacja szkód i underwriting (ocena i przyjmowanie ryzyka do ubezpieczenia) to obszary działalności operacyjnej, a nie funkcje systemu zarządzania z art. 3 ust. 1 pkt 46. Brakuje też funkcji zarządzania ryzykiem, zgodności z przepisami i audytu wewnętrznego.",
+     "o3": "Sprzedaż i likwidacja szkód to działalność operacyjna zakładu, a nie kluczowe funkcje systemu zarządzania. Z czterech funkcji ustawowych zestaw ten zawiera tylko funkcję aktuarialną.",
+     "o4": "Ustawa nie zalicza do kluczowych funkcji ani sprzedaży, ani underwritingu (oceny i przyjmowania ryzyka do ubezpieczenia). Poprawny zestaw z art. 3 ust. 1 pkt 46 obejmuje zarządzanie ryzykiem, zgodność z przepisami, audyt wewnętrzny i funkcję aktuarialną."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 46",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 26 lit. a, art. 56 ust. 1, art. 60, art. 64 ust. 2, art. 65 ust. 1, art. 66 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Zgodnie z recenzją poprawiono powołanie przepisu dla funkcji zarządzania ryzykiem: zamiast art. 56 (system zarządzania ryzykiem) podano art. 60, który ustanawia funkcję zarządzania ryzykiem. Dodano zdanie rozróżniające funkcję (art. 60) od systemu zarządzania ryzykiem (art. 56 ust. 1), aby uczący się nie uznał ich za to samo. Art. 60 dodano do źródeł. Art. 3 ust. 1 pkt 26 lit. a i pkt 46, art. 56 ust. 1, art. 60, art. 64 ust. 2, art. 65 ust. 1 i art. 66 ust. 1 przeczytane w bibliotece (t.j. DU/2025/1526); nowelizacje DU/2026/846, 176 i 644 tych przepisów nie zmieniają (DU/2026/644 dodaje w art. 3 ust. 1 tylko pkt 8a, 9a, 9b i 19a, od 2030-01-10).",
+   "notes": ""
+  }
+ ]
+}
