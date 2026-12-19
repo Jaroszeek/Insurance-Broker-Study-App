@@ -1,0 +1,186 @@
+{
+  "batch": 60,
+  "questions": [
+    {
+      "id": "q_000520",
+      "finalOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Standardowa polisa EAR (ubezpieczenie wszystkich ryzyk montażu) chroni mienie w miejscu montażu, dlatego szkody w transporcie urządzenia do tego miejsca co do zasady są wyłączone i ubezpiecza się je osobno, zwykle polisą transportową (cargo).",
+        "whyCorrect": "EAR (Erection All Risks) to ubezpieczenie wszystkich ryzyk montażu, które chroni maszyny i urządzenia w miejscu montażu wskazanym w polisie; np. OWU ryzyk budowy – montażu Warty (C8392, § 4 ust. 1) obejmują mienie ochroną na terenie budowy wskazanym w dokumencie ubezpieczenia. Dokument roboczy IMIA z 1996 r. (IMIA to międzynarodowe stowarzyszenie ubezpieczycieli technicznych) wyjaśnia, że ochrona w EAR i CAR zaczyna się dopiero po rozładunku przedmiotów ubezpieczenia na placu budowy lub montażu, a transport poza placem – śródlądowy, morski czy lotniczy – jest wyłączony i należy do ubezpieczenia transportowego. Prezentacja grupy roboczej IMIA z 2010 r. potwierdza, że przewóz od dostawcy na plac budowy lub do magazynu obejmuje osobna polisa cargo, a transport lądowy (inland transit) dołącza się do polisy CAR/EAR tylko jako rozszerzenie. W części polskich OWU takie rozszerzenie jest wbudowane w zakres: Warta (§ 5 ust. 4 pkt 12 i Klauzula 220 – Transport) obejmuje transport mienia na plac budowy, ale tylko na terytorium Polski, bez transportu wodnego i lotniczego i do limitu 5% sumy ubezpieczenia, najwyżej 500 000 zł. Nie jest to więc pełna ochrona transportu, a dostawę urządzenia, zwłaszcza z zagranicy, w praktyce ubezpiecza się odrębną polisą transportową – i to opisuje odpowiedź o standardowym wyłączeniu.",
+        "whyOthersWrong": {
+          "o1": "Transport lotniczy nie jest wyjątkiem objętym ochroną, lecz raczej odwrotnie: według IMIA wyłączenie dotyczy każdego transportu poza placem montażu, także lotniczego. Klauzule transportowe do polis budowlano-montażowych (np. Klauzula 220 w OWU Warty) obejmują transport lądowy i wprost wyłączają transport lotniczy i wodny.",
+          "o2": "Ochrona EAR dotyczy miejsca montażu i nie obejmuje automatycznie każdego transportu. Nawet gdy ubezpieczyciel włącza transport do zakresu, jak Warta w Klauzuli 220, ochrona jest ograniczona do transportu lądowego w Polsce i do limitu 5% sumy ubezpieczenia (najwyżej 500 000 zł), więc nie jest to ochrona „zawsze” ani „w pełnym zakresie”.",
+          "o4": "Warunki EAR nie uzależniają ochrony od tego, czyj jest środek transportu. Według IMIA wyłączony jest każdy transport poza placem montażu, a Klauzula 220 Warty obejmuje mienie należące do ubezpieczonego lub będące w jego posiadaniu, bez wymogu, by przewoził je własnym pojazdem."
+        },
+        "sources": [
+          {
+            "act": "IMIA WGP 6-53 (96) E, D. Göbel, R. Glückler, „New Developments in Advance Loss of Profits (ALoP)”, 1996",
+            "slug": null,
+            "provision": "część „Insured Risks”, pkt 2 „Marine Risks”",
+            "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "IMIA WGP 66 (10), M. Benz, „Inland Transit Coverage” – prezentacja grupy roboczej, konferencja IMIA, Berlin 2010",
+            "slug": null,
+            "provision": "slajdy 5, 6 i 8",
+            "url": "https://www.imia.com/wp-content/uploads/2024/05/WGP-66-10-Inland-Transit-Presentation.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR „WARTA” S.A., symbol C8392 (umowy zawierane od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 4 ust. 1; § 5 ust. 4 pkt 12; Załącznik nr 1 – Klauzula 220 – Transport, ust. 1 i ust. 4 pkt 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Odpowiedź opisuje klasyczny model polisy EAR (IMIA). Polskie OWU różnią się: w OWU Warty C8392 transport lądowy w Polsce jest klauzulą podstawową z limitem (5% sumy ubezpieczenia, najwyżej 500 000 zł), w OWU PZU CAR/EAR (wersja dla umów od 1.01.2016, plik pzu.pl/_fileserver/item/1505235) Klauzula nr 220 Transport lądowy to rozszerzenie za dodatkową składką – nie zacytowano jej w źródłach, bo nie udało się potwierdzić, że ta wersja OWU PZU jest nadal aktualna. Mimo tych różnic pozostałe trzy odpowiedzi są fałszywe przy każdym sprawdzonym wzorcu, a o3 jest najlepsza.",
+      "changes": "Usunięto kategoryczne zdanie, że rozszerzenie o transport lądowy to zawsze dodatek, a nie ochrona standardowa; dodano informację, że w OWU Warty C8392 transport lądowy w Polsce jest w zakresie podstawowym, ale z limitem i bez transportu wodnego i lotniczego (§ 5 ust. 4 pkt 12, Klauzula 220). Przeredagowano whyOthersWrong dla wszystkich trzech błędnych odpowiedzi, opierając je na Klauzuli 220 (transport lotniczy wyłączony, limit, mienie ubezpieczonego bez wymogu własnego pojazdu). Dodano źródło: OWU Warty C8392 (pobrane i odczytane, wersja od 17.05.2026). Cytaty IMIA ponownie sprawdzono w pobranych plikach."
+    },
+    {
+      "id": "q_000521",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Ubezpieczenie utraty zysku (BI) wyrównuje tylko rzeczywiście poniesioną stratę, więc jeśli ubezpieczony ograniczy spadek zysku, np. produkując w innym miejscu, odszkodowanie odpowiednio się zmniejszy.",
+        "whyCorrect": "Polisa BI (business interruption – ubezpieczenie utraty zysku wskutek przerwy w działalności) jest ubezpieczeniem majątkowym, więc obowiązuje w niej zasada odszkodowania: według art. 824¹ § 1 Kodeksu cywilnego, o ile nie umówiono się inaczej, kwota wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody. Jeśli dzięki produkcji w innej lokalizacji lub zapasowym mocom obrót spadł mniej, to mniejsza jest też utrata zysku i tylko ją się wyrównuje. Polskie OWU mówią to wprost: w OWU ryzyk budowy – montażu Warty (C8392, § 20 ust. 2, sekcja utraty przyszłego zysku inwestora) przychody z działalności prowadzonej w okresie odszkodowawczym w innym miejscu wlicza się do obrotu uzyskanego w tym okresie, więc pomniejszają one stratę. Ograniczanie szkody jest zresztą obowiązkiem ubezpieczającego (art. 826 § 1 k.c.), a celowe koszty takich działań ubezpieczyciel zwraca w granicach sumy ubezpieczenia (art. 826 § 4 k.c.). Wzorcowa formuła opisana przez IMIA (międzynarodowe stowarzyszenie ubezpieczycieli technicznych) również liczy odszkodowanie od faktycznego spadku obrotu, odejmuje kwoty zaoszczędzone wskutek szkody i opiera się na zasadzie wypłaty tylko rzeczywiście poniesionej straty.",
+        "whyOthersWrong": {
+          "o1": "Wypłata całej pierwotnie prognozowanej kwoty, „jak gdyby przerwa trwała dłużej”, oznaczałaby zarabianie na szkodzie, a według art. 824¹ § 1 k.c. – o ile nie umówiono się inaczej – wypłata nie może być wyższa od poniesionej szkody. Odszkodowanie liczy się od rzeczywistego spadku obrotu i zysku, a nie od wcześniejszej prognozy.",
+          "o3": "Wznowienie działalności nie odbiera prawa do odszkodowania: ubezpieczyciel pokrywa stratę rzeczywiście poniesioną w okresie odszkodowawczym (czyli w okresie, za który polisa wyrównuje utracony zysk). Ograniczanie szkody to obowiązek ubezpieczającego z art. 826 § 1 k.c., więc nie może pozbawiać go ochrony.",
+          "o4": "Podjęte działania nie powodują jedynie doliczenia kosztów relokacji do niezmienionego odszkodowania. Skoro spadek obrotu jest mniejszy, mniejsze jest też odszkodowanie za utracony zysk, a celowe koszty przeniesienia produkcji ubezpieczyciel zwraca dodatkowo (art. 826 § 4 k.c.) – w polisach BI jako zwiększone koszty działalności, zwykle tylko do wysokości straty, której dzięki nim uniknięto (tak np. § 20 ust. 1 pkt 1 lit. b OWU Warty C8392)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824¹ § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 826 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 826 § 4",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR „WARTA” S.A., symbol C8392 (umowy zawierane od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 20 ust. 1 pkt 1 lit. b i ust. 2; § 2 ust. 2 pkt 77",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "IMIA 6-48 (93) E, V. K. Tavakka, „Advance Loss of Profits (ALOP)”, 1993",
+            "slug": null,
+            "provision": "część „Claims Handling and Loss Settlement”",
+            "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00093-4-Advance-Loss-of-Profits-6-48.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "IMIA WGP 6-53 (96) E, D. Göbel, R. Glückler, „New Developments in Advance Loss of Profits (ALoP)”, 1996",
+            "slug": null,
+            "provision": "część „Indemnity”",
+            "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Odpowiedź wynika z zasady odszkodowania (art. 824¹ § 1 k.c., przepis względnie obowiązujący) i praktyki BI. Polski przykład klauzuli sprzedaży zastępczej pochodzi z OWU Warty C8392, ale dotyczy sekcji utraty przyszłego zysku inwestora w polisie budowlano-montażowej (ALoP), a nie samodzielnej polisy BI; mechanizm jest ten sam. Formuła IMIA odejmuje „sum saved”, czyli koszty, które wskutek szkody ustały; pytanie używa słowa „zaoszczędzoną” szerzej, na określenie straty, której uniknięto dzięki produkcji zastępczej.",
+      "changes": "o4: przeredagowano tak, by odpowiadało tezie odpowiedzi (że działania jedynie powiększają odszkodowanie o koszty relokacji) – wyjaśniono, że odszkodowanie za utracony zysk maleje, a koszty zwraca się dodatkowo; poprawiono termin na „zwiększone koszty działalności” (OWU Warty C8392, § 2 ust. 2 pkt 77, § 20 ust. 1 pkt 1 lit. b). o1: dodano zastrzeżenie „o ile nie umówiono się inaczej” z art. 824¹ § 1 k.c. zamiast sformułowania o bezwzględnym zakazie. W whyCorrect dodano polski przykład z OWU Warty C8392 § 20 ust. 2 (przychody z działalności w innym miejscu wlicza się do obrotu). Dodano źródło OWU Warty; przepisy k.c. i dokumenty IMIA sprawdzono ponownie."
+    },
+    {
+      "id": "q_000522",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Okres na początku przerwy w działalności, za który ubezpieczyciel nie płaci (np. pierwsze 5, 10 lub 14 dni), to franszyza czasowa (okres wyczekiwania), czyli franszyza redukcyjna wyrażona w dniach.",
+        "whyCorrect": "Franszyza redukcyjna to określona w umowie wartość, o którą pomniejsza się odszkodowanie, więc tę część szkody zawsze ponosi sam ubezpieczony (w odróżnieniu od franszyzy integralnej, przy której szkodę powyżej progu pokrywa się w całości); może być wyrażona kwotą, procentem albo czasem. W ubezpieczeniu utraty zysku często stosuje się franszyzę czasową (ang. time excess): stratę z określonej w umowie liczby pierwszych dni przerwy ponosi ubezpieczony, a ubezpieczyciel płaci za dalszą część okresu odszkodowawczego. Polskie OWU opisują to wprost: według § 2 ust. 2 pkt 10 lit. c OWU ryzyk budowy – montażu Warty (C8392) franszyza redukcyjna w ubezpieczeniu utraty zysku może być czasowa (w dniach), a jej wartość to średnia dzienna utrata zysku brutto w okresie odszkodowawczym pomnożona przez liczbę dni wskazaną w umowie. Tak samo ujmują to dokumenty IMIA (międzynarodowego stowarzyszenia ubezpieczycieli technicznych): udział własny może być wyrażony w czasie, w pieniądzu albo łącznie i działa od początku okresu odszkodowawczego (1993 r.), a franszyzę czasową zaleca się liczyć jako przeciętną dzienną stratę razy liczbę dni (1996 r.). Dokładnie taki mechanizm opisuje pytanie.",
+        "whyOthersWrong": {
+          "o1": "Maksymalny okres odpowiedzialności ubezpieczyciela to maksymalny okres odszkodowawczy (np. 12 miesięcy), czyli najdłuższy czas, za który wyrównuje się utracony zysk. Wyznacza on koniec ochrony, a nie pierwsze dni przerwy wyłączone z wypłaty.",
+          "o2": "Karencja to okres liczony od zawarcia umowy lub początku ochrony, w którym ubezpieczyciel jeszcze nie odpowiada albo odpowiada w ograniczonym zakresie; występuje m.in. w ubezpieczeniach osobowych, ale też majątkowych – np. w obowiązkowym ubezpieczeniu upraw odpowiedzialność za powódź, suszę, grad i przymrozki wiosenne zaczyna się po 14 dniach od zawarcia umowy (art. 10c ust. 4 pkt 2 ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich). Karencja nie dotyczy pierwszych dni każdej przerwy po szkodzie, więc nie jest franszyzą czasową.",
+          "o3": "Okres prób i testów to etap w ubezpieczeniu budowlano-montażowym, gdy zamontowane urządzenia są uruchamiane i sprawdzane (np. ochrona w okresie prób gorących w OWU Warty C8392, § 5 ust. 4 pkt 2 i 3). Dotyczy ochrony mienia na budowie lub placu montażu, a nie dni przerwy wyłączonych z odszkodowania za utratę zysku."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR „WARTA” S.A., symbol C8392 (umowy zawierane od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 10 lit. a i c; § 5 ust. 4 pkt 2 i 3",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "IMIA 6-48 (93) E, V. K. Tavakka, „Advance Loss of Profits (ALOP)”, 1993",
+            "slug": null,
+            "provision": "część „Terms and Conditions – Deductible”",
+            "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00093-4-Advance-Loss-of-Profits-6-48.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "IMIA WGP 6-53 (96) E, D. Göbel, R. Glückler, „New Developments in Advance Loss of Profits (ALoP)”, 1996",
+            "slug": null,
+            "provision": "część „Conditions”, pkt 1 „Time Excess”",
+            "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (t.j. Dz.U. 2025 poz. 251)",
+            "slug": "ustawa_ubezpieczenia_upraw",
+            "provision": "art. 10c ust. 4 pkt 2",
+            "url": "https://eli.gov.pl/eli/DU/2005/1249",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pojęcie z praktyki ubezpieczeniowej; w OWU Warty C8392 nazwane „Franszyzą redukcyjną” wyrażoną czasowo (w dniach), w pytaniu – franszyzą czasową (okresem wyczekiwania). Art. 10c ust. 4 pkt 2 ustawy o ubezpieczeniach upraw sprawdzono w tekście jednolitym Dz.U. 2025 poz. 251; późniejsza nowelizacja Dz.U. 2026 poz. 965 nie zmienia art. 10c.",
+      "changes": "Summary i pierwsze zdanie whyCorrect: zamiast utożsamiać franszyzę z udziałem własnym, wskazano, że chodzi o franszyzę redukcyjną (wyrażoną w dniach), i odróżniono ją od franszyzy integralnej. o2: poprawiono niespójny opis karencji i usunięto sugestię, że występuje ona głównie w ubezpieczeniach osobowych – dodano przykład karencji majątkowej z art. 10c ust. 4 pkt 2 ustawy o ubezpieczeniach upraw (14 dni). Dodano polskie źródło: OWU Warty C8392 § 2 ust. 2 pkt 10 lit. c (franszyza czasowa = średnia dzienna utrata zysku brutto × liczba dni) oraz § 5 ust. 4 pkt 2–3 (próby gorące) dla o3."
+    },
+    {
+      "id": "q_000534",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Gwarancja warunkowa to gwarancja, z której gwarant płaci dopiero wtedy, gdy beneficjent spełni i udokumentuje warunki określone w jej treści, a ta nazwa nie jest synonimem gwarancji pośredniej, odwołalnej ani nieodwołalnej.",
+        "whyCorrect": "Gwarancje dzieli się według kilku niezależnych kryteriów i każda z tych nazw opisuje inną cechę. W ogólnych warunkach umów o udzielanie gwarancji ubezpieczeniowych Warty (C7164) ze względu na charakter zobowiązania gwaranta gwarancje są warunkowe albo bezwarunkowe (§ 5 ust. 1): warunkowa to zobowiązanie do zapłaty zależne od spełnienia warunków określonych w gwarancji, np. przedstawienia orzeczenia sądu albo protokołów odbioru prac (§ 6 ust. 1 i 3), a bezwarunkowa jest płatna na samo pisemne wezwanie do zapłaty (§ 6 ust. 4). Te same OWU osobno dzielą gwarancje na odwołalne i nieodwołalne (§ 7), czyli według tego, czy gwarant może cofnąć zobowiązanie bez zgody beneficjenta (osoby uprawnionej do zapłaty). Jeszcze inną kwestią jest to, czy gwarant płaci sam, czy przez inny bank – art. 81 ust. 1 Prawa bankowego wymienia ją niezależnie od warunków zapłaty, mówiąc o świadczeniu „bezpośrednio albo za pośrednictwem innego banku”. Gwarancja warunkowa może więc być jednocześnie np. nieodwołalna i wykonywana bezpośrednio, dlatego nie jest synonimem żadnej z pozostałych nazw.",
+        "whyOthersWrong": {
+          "o1": "Gwarancja pośrednia opisuje udział pośrednika – innego banku lub gwaranta – w udzieleniu lub wykonaniu gwarancji, a nie warunki wypłaty. Taka gwarancja może być zarówno warunkowa, jak i bezwarunkowa.",
+          "o3": "Odwołalność oznacza, że gwarant może cofnąć zobowiązanie w sytuacjach opisanych w treści gwarancji (§ 7 ust. 2 OWU Warty C7164), a to inne kryterium niż warunki wypłaty. Gwarancja warunkowa może być odwołalna albo nieodwołalna.",
+          "o4": "Gwarancji nieodwołalnej nie można bez zgody beneficjenta odwołać ani zmienić tak, by ograniczyć zobowiązanie gwaranta (§ 7 ust. 3 OWU Warty C7164); nie mówi to nic o warunkach wypłaty. Gwarancja nieodwołalna może być zarówno warunkowa, jak i bezwarunkowa."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Umów o udzielanie gwarancji ubezpieczeniowych TUiR „WARTA” S.A., symbol C7164 (umowy zawierane od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 5 ust. 1; § 6 ust. 1–4; § 7 ust. 1–3",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Gwarancji_Ubezpieczeniowych_C7164.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 29 sierpnia 1997 r. – Prawo bankowe (t.j. Dz.U. 2026 poz. 38)",
+            "slug": null,
+            "provision": "art. 81 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/1997/939",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Podział na gwarancje warunkowe/bezwarunkowe i odwołalne/nieodwołalne potwierdzają aktualne OWU gwarancji ubezpieczeniowych Warty C7164 (§ 5–7). Pojęcia gwarancji pośredniej nie znaleziono w tych OWU ani w innym odczytanym źródle (wyczerpany limit wyszukiwania), dlatego opisano ją ogólnie i nie przypisano jej żadnemu przepisowi; art. 81 ust. 1 Prawa bankowego przytoczono tylko dosłownie. Prawa bankowego nie ma w bibliotece; art. 81 ust. 1 odczytano z t.j. Dz.U. 2026 poz. 38 (api.sejm.gov.pl); nowelizacje po tym tekście (Dz.U. 2026 poz. 176, 331, 340, 644, 846, 1206, 1604, 1669) sprawdzono – żadna nie zmienia art. 81.",
+      "changes": "Usunięto nadinterpretację, że art. 81 ust. 1 Prawa bankowego zawiera podział gwarancji na odwołalne/nieodwołalne i bezpośrednie/pośrednie; przepis zostawiono tylko jako dosłowną ilustrację, że wykonanie „bezpośrednio albo za pośrednictwem innego banku” to kwestia odrębna od warunków zapłaty. Klasyfikację oparto na OWU gwarancji ubezpieczeniowych Warty C7164 (§ 5 ust. 1, § 6 ust. 1–4, § 7 ust. 1–3), dodanych jako źródło (pobrane i odczytane, wersja od 17.05.2026). W o3 i o4 dodano odwołania do § 7 ust. 2 i 3 tych OWU. Pewność podniesiono do wysokiej, bo rozróżnienie kryteriów ma teraz potwierdzenie w źródle."
+    }
+  ]
+}

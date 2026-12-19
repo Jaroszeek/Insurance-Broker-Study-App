@@ -1,0 +1,52 @@
+{
+  "batch": 32,
+  "questions": [
+    {
+      "id": "q_000207",
+      "finalOptionId": "o3",
+      "confidence": "low",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W standardowym wzorcu polisy CAR łączna suma ubezpieczenia Sekcji I (ubezpieczenie mienia) obejmuje roboty kontraktowe – stałe i tymczasowe, razem z materiałami – oraz osobną sumę na objęte ochroną koszty uprzątnięcia pozostałości po szkodzie, czyli tutaj 18 + 1 + 0,5 = 19,5 mln zł.",
+        "whyCorrect": "Polisa CAR (Contractors' All Risks – ubezpieczenie budowy od wszystkich ryzyk) ma Sekcję I, czyli ubezpieczenie mienia związanego z budową, i Sekcję II, czyli odpowiedzialność cywilną wobec osób trzecich. We wzorcu polisy CAR udostępnianym przez IMIA (międzynarodowe stowarzyszenie ubezpieczycieli ryzyk inżynieryjnych; formularz E 111.3-E) pierwszą pozycją Sekcji I są roboty kontraktowe – stałe i tymczasowe, łącznie z materiałami do wbudowania – ubezpieczane na pełną wartość kontraktu (Memo 1), a roboty tymczasowe zaliczają do przedmiotu ubezpieczenia także OWU Warty (§ 2 ust. 2 pkt 40) i InterRisk (§ 15 ust. 1). Koszty uprzątnięcia pozostałości po szkodzie (rozbiórka, demontaż i wywóz zniszczonych elementów, aby można było naprawić szkodę) nie należą do wartości robót: według wzorca IMIA ubezpieczyciel zwraca je tylko wtedy, gdy wpisano dla nich osobną sumę, która jest pozycją 4 Sekcji I i wchodzi do wiersza „Total sum insured under Section 1”, czyli łącznej sumy ubezpieczenia Sekcji I. Podobnie OWU InterRisk z 2026 r. pokrywają te koszty pod warunkiem ustalenia w umowie „odrębnej sumy ubezpieczenia ponad wartość kontraktu” (§ 20 ust. 1 pkt 2, § 15 ust. 2 pkt 1). Nie wszystkie polskie OWU są tak zbudowane – w OWU Chubb koszty uprzątnięcia mają limit odpowiedzialności z klauzuli dodatkowej, a w OWU Warty ich limit (10% wartości szkody, najwyżej 500 000 zł) obowiązuje ponad sumę ubezpieczenia (§ 5 ust. 5 pkt 3 i ust. 6) – ale pytanie podaje te koszty jako objęty ochroną składnik do wyliczenia sumy Sekcji I, co odpowiada układowi wzorca. Łączna suma Sekcji I wynosi więc 18 mln zł (roboty stałe i materiały) + 1 mln zł (roboty tymczasowe) + 0,5 mln zł (koszty uprzątnięcia) = 19,5 mln zł.",
+        "whyOthersWrong": {
+          "o1": "Kwota 18 mln zł obejmuje tylko roboty stałe i materiały, a pomija roboty tymczasowe (1 mln zł) i objęte ochroną koszty uprzątnięcia (0,5 mln zł). Tak zaniżona suma robót kontraktowych oznacza niedoubezpieczenie, czyli sumę niższą od wymaganej, przez które odszkodowanie obniża się proporcjonalnie (wzorzec CAR IMIA, Memo 1; OWU Chubb § 9 ust. 5).",
+          "o2": "19 mln zł to tylko wartość robót kontraktowych, stałych i tymczasowych, z materiałami. Pomija 0,5 mln zł kosztów uprzątnięcia pozostałości, które według zadania są objęte ochroną; we wzorcu polisy CAR mają one osobną sumę w Sekcji I, wliczaną do jej łącznej sumy. Taka kwota pasowałaby do umowy, w której koszty uprzątnięcia pokrywa limit ponad sumę ubezpieczenia (jak w OWU Warty), ale pytanie podaje je jako składnik sumy Sekcji I.",
+          "o4": "Kwota 18,5 mln zł dolicza koszty uprzątnięcia, ale pomija roboty tymczasowe za 1 mln zł. Roboty tymczasowe należą do pozycji „roboty kontraktowe” razem z robotami stałymi (wzorzec IMIA, poz. 1 Sekcji I; OWU InterRisk § 15 ust. 1), więc również muszą być ubezpieczone w Sekcji I."
+        },
+        "sources": [
+          {
+            "act": "Contractors' All Risks Policy – wzorzec polisy CAR (formularz E 111.3-E) udostępniony przez IMIA (International Association of Engineering Insurers)",
+            "slug": null,
+            "provision": "Section 1 – Material damage (zwrot kosztów uprzątnięcia: „provided a separate sum therefor has been entered in the Schedule”); Memo 1 – Sums insured; Schedule, Section 1: poz. 1 „Contract works (permanent and temporary works, including all materials to be incorporated herein)”, poz. 4 „Clearance of debris”, „Total sum insured under Section 1”",
+            "url": "https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlano-montażowych (CAR/EAR), uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.",
+            "slug": null,
+            "provision": "§ 15 ust. 1, § 15 ust. 2 pkt 1, § 18 ust. 2 pkt 4, § 20 ust. 1 pkt 2",
+            "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-ryzyk-budowlanych-i-montazowych-od-02.2026.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu (symbol C8392), obowiązujące od 17 maja 2026 r.",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 40; § 5 ust. 5 pkt 3 i ust. 6",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), dla umów zawieranych od 13 lutego 2026 r.",
+            "slug": null,
+            "provision": "§ 9 ust. 1 pkt 1, § 9 ust. 5; Klauzula ubezpieczenia kosztów uprzątnięcia pozostałości po szkodzie, ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Brak klucza KNF; pytanie nie wskazuje wzorca umowy. Wybrana odpowiedź 19,5 mln zł jest najlepiej uzasadniona (dopisek „(objęte ochroną)”, wzorzec CAR IMIA z kosztami uprzątnięcia jako osobną pozycją 4 wliczaną do „Total sum insured under Section 1”, OWU InterRisk 2026 § 20 ust. 1 pkt 2: odrębna suma „ponad wartość kontraktu”, § 18 ust. 2 pkt 4), ale źródła rynkowe są rozbieżne: Warta C8392 – limit kosztów uprzątnięcia ponad sumę ubezpieczenia (§ 5 ust. 5 pkt 3 i ust. 6, § 7 ust. 2 pkt 1 – suma = wartość robót z kontraktu); Chubb I/2026 – limit odpowiedzialności z klauzuli dodatkowej, suma ubezpieczenia = wartość kontraktu (§ 9 ust. 1 pkt 1); PZU CAR/EAR (UZ/415/2008 ze zm. do UZ/430/2015) – limit z klauzuli pokrycia kosztów usunięcia pozostałości po szkodzie. Przy takim układzie suma ubezpieczenia wyniosłaby 19 mln zł – stąd pewność niska i status do sprawdzenia (needs_review). OWU PZU usunięto ze źródeł, bo nie udało się potwierdzić, że wersja z 2015 r. jest aktualna (wyczerpany limit wyszukiwań; podstrony produktowe PZU zwracają 410). OWU InterRisk zastąpiono wersją z 2026 r. (uchwała 01/20/01/2026; plik na stronie produktu oznaczony „od 02.2026”, obok starszych wersji z 2021 i 2023 r.). Pliki źródeł sprawdzono 2026-12-19 (wszystkie URL zwracają PDF).",
+      "changes": "Usunięto przedstawianie spornego kroku jako pewnej reguły ogólnej: summary zawęża regułę do standardowego wzorca polisy CAR, w whyCorrect dodano zdanie o odmiennej konstrukcji polskich OWU (Chubb – limit z klauzuli; Warta – limit ponad sumę ubezpieczenia, § 5 ust. 5 pkt 3 i ust. 6) i o tym, dlaczego pytanie odpowiada układowi wzorca; wpis o 19 mln zł mówi teraz, że we wzorcu koszty uprzątnięcia mają osobną sumę w Sekcji I i w jakim układzie umowy 19 mln zł byłoby trafne. OWU InterRisk 2021 zastąpiono aktualną wersją z 2026 r. (§ 15 ust. 1 i ust. 2 pkt 1, § 18 ust. 2 pkt 4, § 20 ust. 1 pkt 2 – „odrębna suma ubezpieczenia ponad wartość kontraktu”); usunięto cytat § 7 ust. 3, którego nie ma w nowej wersji. Dodano źródła: Warta § 5 ust. 5 pkt 3 i ust. 6, Chubb § 9 ust. 1 pkt 1 i klauzulę kosztów uprzątnięcia; usunięto OWU PZU (nie potwierdzono aktualności). Pewność obniżono do niskiej (rozbieżne źródła rynkowe, brak klucza KNF) – zgodnie z sugestią sprawdzającego status powinien być needs_review. Odpowiedź bez zmian (o3)."
+    }
+  ]
+}

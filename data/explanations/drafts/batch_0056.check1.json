@@ -1,0 +1,85 @@
+{
+ "batch": 56,
+ "results": [
+  {
+   "id": "q_000531",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (cena nabycia lub koszt wytworzenia) pewna. Sprawdzono w pobranych PDF (HTTP 200): OWU Chubb I/2026 § 6 ust. 3 pkt 1–2 i § 15 ust. 6 (cytaty dosłowne), OWU PZU (UZ/333/2020 ze zm. UZ/296/2023) § 7 ust. 6 pkt 1, § 18 ust. 1 pkt 5, § 19 ust. 2 pkt 1, OWU Generali (od 20.01.2022) § 9 ust. 3 pkt 1 i § 25 ust. 1 pkt 3; art. 28 ust. 1 pkt 6 i ust. 11 pkt 1 ustawy o rachunkowości (t.j. DU/2026/522; zmiany DU/2026/640, 644, 1206 ich nie dotyczą). Trzy pozostałe odpowiedzi omówione poprawnie, forma OK (summary 1 zdanie, whyCorrect 5 zdań). Drobne: w whyOthersWrong.o3 tekst w cudzysłowie „nie większe jednak niż osiągalna cena sprzedaży” nie jest dosłowny – § 7 ust. 6 pkt 1 OWU PZU brzmi: „nie większym jednak niż osiągalna cena sprzedaży gotowego wyrobu” (zmieniona odmiana, ucięta końcówka; sens bez zmian).",
+   "suggestedFix": "o3: podać cytat dosłownie – (OWU PZU: suma ubezpieczenia odpowiada kosztom wytworzenia lub nabycia, „nie większym jednak niż osiągalna cena sprzedaży gotowego wyrobu”, § 7 ust. 6 pkt 1) – albo zdjąć cudzysłów i zostawić parafrazę."
+  },
+  {
+   "id": "q_000610",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 144 000 zł poprawna (240 000 zł × 60%; wariant degresywny 153 600 zł nie występuje wśród odpowiedzi). Sprawdzono: § 2 pkt 74 i § 18 ust. 1 pkt 3 OWU PZU, § 2 ust. 19 pkt 3 i § 15 ust. 4 OWU Chubb – istnieją i mówią to, co podano; wyliczenia w o2 (192 000 = jeden rok) i o4 (96 000 = trzy lata) poprawne; forma OK. Błąd prawny: art. 824[1] § 1 KC przedstawiono jako regułę bezwzględną – whyCorrect: „odszkodowanie nie może być wyższe od poniesionej szkody (art. 824[1] § 1 Kodeksu cywilnego)”, o1: „wypłata wartości nowej przekraczałaby rzeczywistą szkodę (art. 824[1] § 1 KC)”. Przepis zaczyna się od „O ile nie umówiono się inaczej” (jest dyspozytywny); pominięcie zastrzeżenia może zmylić przy pytaniach wprost o ten przepis (tę samą wadę oceniono jako major w paczkach 4, 7 i 21).",
+   "suggestedFix": "whyCorrect, ostatnie zdanie: „Przy szkodzie całkowitej szkoda równa się całej wartości rzeczywistej, a – o ile nie umówiono się inaczej – suma wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody (art. 824[1] § 1 Kodeksu cywilnego).” o1, drugie zdanie: „Przy ubezpieczeniu w wartości rzeczywistej trzeba odjąć zużycie; strony nie umówiły się na wypłatę wartości nowej, więc – zgodnie z art. 824[1] § 1 KC (o ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody) – należy się 144 000 zł, a nie 240 000 zł.”"
+  },
+  {
+   "id": "q_000615",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (ubezpieczenie na pierwsze ryzyko) pewna – zgodna także z kluczem KNF do pokrewnego q_001601. Sprawdzono: OWU Chubb § 2 ust. 14, 15, 16 i § 16 ust. 2; OWU PZU § 2 pkt 60 i 61, § 7 ust. 9, § 19 ust. 13 pkt 1; OWU Generali § 10 (rozliczenie składki zaliczkowej i ostatecznej) i § 11 (cytat dosłowny, pkt 5 – kradzież z włamaniem i rabunek). Wszystkie trzy pozostałe odpowiedzi omówione poprawnie; forma OK (summary 1 zdanie, whyCorrect 4 zdania). Drobne: w o2 zasadę proporcji podano bez zastrzeżenia („odszkodowanie obniża się proporcjonalnie”), a OWU przewidują wyjątki (PZU § 19 ust. 13 pkt 2–3; Chubb § 16 ust. 2 – niedoubezpieczenie do 10%).",
+   "suggestedFix": "o2: „…a gdy jest od niej niższa, odszkodowanie co do zasady obniża się proporcjonalnie (zasada proporcji).”"
+  },
+  {
+   "id": "q_000616",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono: art. 31 ust. 1 i 2 oraz art. 28 ust. 1 pkt 1 ustawy o rachunkowości (t.j. DU/2026/522; późniejsze zmiany ich nie dotyczą), art. 151 ust. 1 ustawy o gospodarce nieruchomościami (bez zmian w DU/2026/912, 875, 1542), OWU PZU § 2 pkt 72 i 73, § 7 ust. 3, OWU Chubb § 2 ust. 14, ust. 19 pkt 1 i 2, § 6 ust. 3 pkt 1, OWU Generali § 2 pkt 42 – wszystkie istnieją i mówią to, co podano. Trzy pozostałe odpowiedzi omówione poprawnie; forma OK (summary 1 zdanie, whyCorrect 4 zdania), URL działają.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000632",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (klauzula automatycznego pokrycia) poprawna. Sprawdzono: OWU Generali Załącznik nr 3 Klauzula 2 (cytat dosłowny; limit 20% łącznej sumy, nie więcej niż 5 mln zł; zgłoszenie w 60 dni od przyjęcia do ewidencji środków trwałych; składka pro rata) i Klauzula 29, OWU PZU Załącznik nr 1 (klauzula ubezpieczenia nowych inwestycji – cytat dosłowny; klauzula miejsca ubezpieczenia), OWU Chubb § 6 ust. 4. Błąd: whyCorrect podaje, że klauzula „rozszerza ochronę na mienie nowo nabyte” – tymczasem Klauzula 2 pkt 1 OWU Generali obejmuje nowo nabyte mienie „za wyjątkiem środków obrotowych i mienia osób trzecich oraz mienia pracowniczego”, a klauzula PZU dotyczy wyłącznie środków trwałych (budynki, budowle, lokale, maszyny, urządzenia, wyposażenie, sprzęt elektroniczny). Pominięcie tego ograniczenia uczy, że np. nowo kupione zapasy są objęte automatycznie. Drobne: opis klauzuli inflacyjnej w o1 nie ma źródła (oparty na nazwie; tekst tego nie ukrywa) – jest trafny i da się go podeprzeć artykułem Warty z 25.04.2024 („Pozwala na automatyczne dostosowywanie sumy ubezpieczenia do wzrostu cen w gospodarce”).",
+   "suggestedFix": "whyCorrect, zdanie 1: „Klauzula automatycznego pokrycia obejmuje ochroną nowo nabyte środki trwałe (w OWU Generali: nowo nabyte mienie z wyjątkiem środków obrotowych, mienia osób trzecich i mienia pracowniczego) oraz mienie, „którego wartość wzrosła wskutek dokonania inwestycji lub modernizacji”, bez zawierania nowej umowy (OWU Generali, Załącznik nr 3, Klauzula 2).” o1 (opcjonalnie): „Klauzula inflacyjna dotyczy wzrostu cen: pozwala automatycznie dostosować (zindeksować) sumę ubezpieczenia tego samego mienia do inflacji, a nie obejmuje nowego mienia z inwestycji.” i dodać źródło: Warta, „Aktualizacja sum ubezpieczenia w dobie inflacji” (25.04.2024), https://www.warta.pl/korpo/artykul/aktualizacja-sum-ubezpieczenia-w-dobie-inflacji/"
+  },
+  {
+   "id": "q_000633",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 5 mln zł poprawna i wystarczająco pewna: szkoda 8 mln × 5/8 = 5 mln, a suma ubezpieczenia i tak ogranicza wypłatę; klucze KNF do q_001406/q_001899 potrącają zużycie tylko przy wyraźnym „nie poddano odbudowie”, a założenie odbudowy tekst ujawnia. Sprawdzono: OWU PZU § 18 ust. 1 pkt 1, § 19 ust. 4, 5 i 11; OWU Chubb § 15 ust. 2 i § 16 ust. 2; OWU Generali § 9 ust. 1 pkt 3 i § 28 – istnieją i mówią to, co podano; rachunki w o1 (6,4 × 5/8 = 4) i o2 (8 × 80% = 6,4) poprawne; forma OK (whyCorrect 5 zdań). Błąd prawny: art. 824 § 1 KC podano trzykrotnie jako regułę bezwzględną – whyCorrect: „suma ubezpieczenia stanowi górną granicę odpowiedzialności ubezpieczyciela”, o2: „która jest górną granicą odpowiedzialności ubezpieczyciela”, o4: „Ubezpieczyciel nie wypłaci więcej niż suma ubezpieczenia”. Przepis zaczyna się od „Jeżeli nie umówiono się inaczej” (dyspozytywny); tę samą wadę oceniono jako major w paczce 4 (q_000113).",
+   "suggestedFix": "whyCorrect: „Ten sam wynik daje zasada, że – jeżeli nie umówiono się inaczej – suma ubezpieczenia stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego).” o2: „…Kwota ta przekracza sumę ubezpieczenia 5 mln zł, która – jeżeli nie umówiono się inaczej – jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 KC), i pomija niedoubezpieczenie.” o4: „8 mln zł to pełna wartość odtworzeniowa budynku. Jeżeli nie umówiono się inaczej, ubezpieczyciel odpowiada najwyżej do sumy ubezpieczenia, czyli 5 mln zł (art. 824 § 1 KC), a budynek był niedoubezpieczony.”"
+  },
+  {
+   "id": "q_000639",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 4,8 mln zł poprawna (8 mln × 60%; suma 5 mln zł = nadubezpieczenie). Sprawdzono: OWU PZU § 2 pkt 74, § 18 ust. 1 pkt 3, § 19 ust. 10; OWU Chubb § 2 ust. 19 pkt 3, § 15 ust. 4, § 16 ust. 3 – istnieją; pozostałe kwoty wyjaśnione poprawnie (3 mln = 5 mln × 60%); forma OK (whyCorrect 4 zdania). Błąd prawny: art. 824[1] § 1 KC przedstawiono jako regułę bezwzględną – whyCorrect: „Wynika to z ustawowej zasady odszkodowawczej: suma wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody”, o1: „wypłata 5 mln zł przekraczałaby szkodę (art. 824[1] § 1 KC)”. Przepis zaczyna się od „O ile nie umówiono się inaczej” (dyspozytywny) – ta sama wada co w paczkach 7 i 21 (major). Drobne: § 16 ust. 3 OWU Chubb mówi „odpowiada tylko do wysokości faktycznej szkody”, nie „do faktycznej wartości mienia” (przy szkodzie całkowitej bez różnicy w wyniku).",
+   "suggestedFix": "whyCorrect, zdanie 3: „Wynika to z zasady odszkodowawczej: o ile nie umówiono się inaczej, suma pieniężna wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody (art. 824[1] § 1 Kodeksu cywilnego).” whyCorrect, zdanie 2 (opcjonalnie): „…a wtedy ubezpieczyciel odpowiada tylko do faktycznej wartości mienia, czyli do wysokości faktycznej szkody (§ 19 ust. 10 OWU PZU; § 16 ust. 3 OWU Chubb).” o1: „Suma ubezpieczenia to górna granica odpowiedzialności, a nie kwota należna automatycznie. Skoro szkoda wynosi 4,8 mln zł, a strony nie umówiły się inaczej, wypłata 5 mln zł przekraczałaby szkodę (art. 824[1] § 1 KC).”"
+  },
+  {
+   "id": "q_000646",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (naprawa niemożliwa lub ekonomicznie nieuzasadniona) poprawna; trzy pozostałe odpadają przy każdej definicji. OWU Generali § 2 pkt 35 (cytat dosłowny) i pkt 36 oraz § 25 ust. 3 zweryfikowane; identyczną definicję szkody całkowitej mają OWU Warty maszyn i urządzeń C8042 (§ 2 ust. 2 pkt 26 lit. b, od 17.05.2026) i C8392, więc uogólnienie z jednego OWU jest uprawnione. Błąd: ostatnie zdanie whyCorrect – „Odszkodowanie odpowiada wtedy wartości mienia pomniejszonej o wartość pozostałości (…) (§ 25 ust. 3 OWU Generali)”. § 25 ust. 3 mówi tylko, że rozmiar szkody zmniejsza się o wartość pozostałości; podstawę wyliczenia określa § 25 ust. 1 (przy wartości odtworzeniowej i ewidencyjnej brutto – pełne koszty odbudowy, przy rzeczywistej – z potrąceniem zużycia), a górną granicę – suma ubezpieczenia (§ 27 ust. 2). Po zdaniach o „wartości mienia w dniu szkody” (wartość rzeczywista) czytelnik wyniesie, że przy szkodzie całkowitej zawsze wypłaca się wartość rzeczywistą, co jest nieprawdą dla ubezpieczenia w wartości odtworzeniowej (por. q_000633, q_001807). Drobne: źródłem jest jedno OWU – warto dodać drugie.",
+   "suggestedFix": "Zastąpić ostatnie zdanie whyCorrect: „Rozmiar szkody pomniejsza się wtedy o wartość pozostałości nadających się do dalszego użytku, przeróbki lub sprzedaży (§ 25 ust. 3 OWU Generali), a odszkodowanie liczy się według wartości przyjętej w umowie – odtworzeniowej, ewidencyjnej brutto albo rzeczywistej (§ 25 ust. 1) – i nie może przekroczyć sumy ubezpieczenia (§ 27 ust. 2).” Opcjonalnie po definicji Generali dodać: „Tak samo definiują ją OWU maszyn i urządzeń Warty (§ 2 ust. 2 pkt 26 lit. b).” oraz źródło: OWU ubezpieczenia maszyn i urządzeń TUiR Warta S.A. (C8042, od 17.05.2026), https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf; do sources Generali dopisać § 25 ust. 1 i § 27 ust. 2."
+  },
+  {
+   "id": "q_000661",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (rabunek) pewna. Sprawdzono: art. 280 § 1 KK (cytat dosłowny), art. 278 § 1 i art. 286 § 1 KK (t.j. DU/2026/1342; DU/2026/1466 ich nie zmienia), OWU PZU § 2 pkt 22 i 48, OWU Chubb § 2 ust. 22, OWU Generali § 2 pkt 9, 10 i 29. Trzy pozostałe odpowiedzi omówione poprawnie; forma OK (whyCorrect 4 zdania). Drobne: definicja w pierwszym zdaniu whyCorrect to brzmienie § 2 pkt 48 OWU PZU przypisane łącznie trzem OWU – Chubb (§ 2 ust. 22) mówi o przemocy „wobec Ubezpieczającego lub osób za które ponosi on odpowiedzialność”, a Generali (§ 2 pkt 29) o przemocy „na osobie” i nie wspomina o usiłowaniu. Istota definicji jest wspólna, więc nie wpływa to na poprawność.",
+   "suggestedFix": "whyCorrect, zdanie 1: „OWU PZU definiują rabunek jako dokonanie albo usiłowanie zaboru mienia z zastosowaniem przemocy fizycznej wobec ubezpieczonego lub jego pracowników albo groźby natychmiastowego jej użycia, ewentualnie z doprowadzeniem ich do nieprzytomności lub bezbronności (§ 2 pkt 48); podobnie OWU Chubb (§ 2 ust. 22 – przemoc wobec ubezpieczającego lub osób, za które ponosi on odpowiedzialność) i OWU Generali (§ 2 pkt 29 – przemoc „na osobie”).”"
+  },
+  {
+   "id": "q_000662",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (podwójne ubezpieczenie tego samego mienia) pewna. Art. 824[1] § 1–3 KC (t.j. DU/2026/795; DU/2026/507 wchodzi w życie w 2028 r. i ich nie dotyczy) – § 2 i § 3 oddane wiernie; art. 820, art. 805 § 2 pkt 2, art. 829 § 1 pkt 2, art. 509 § 1 KC i § 16 ust. 6 OWU Chubb zweryfikowane; trzy pozostałe odpowiedzi omówione poprawnie; forma OK (whyCorrect 5 zdań), URL działają. Drobne: zdanie „wypłata z ubezpieczenia majątkowego nie może być wyższa od poniesionej szkody (art. 824[1] § 1 KC)” pomija początek przepisu „O ile nie umówiono się inaczej”. Inaczej niż w q_000610/q_000639 nie oceniam tego jako major, bo następne zdanie (o § 3) wprost mówi, że w umowie można uzgodnić wypłatę ponad szkodę – dyspozytywny charakter reguły jest więc dla czytelnika widoczny; warto jednak ujednolicić.",
+   "suggestedFix": "whyCorrect, zdanie 3: „Jest to zastosowanie ogólnej zasady odszkodowawczej, że – o ile nie umówiono się inaczej – wypłata z ubezpieczenia majątkowego nie może być wyższa od poniesionej szkody (art. 824[1] § 1 KC), więc ubezpieczony nie powinien się na szkodzie wzbogacić.”"
+  }
+ ]
+}

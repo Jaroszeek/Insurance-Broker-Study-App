@@ -1,0 +1,29 @@
+{
+ "batch": 68,
+ "results": [
+  {
+   "id": "q_000674",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "No substantive errors. Verified: KNF communiqué of 25 July 2025 (articleId=94583), item 4, quoted verbatim and correctly (unanimous approval, whole portfolio, Polski Gaz TUW w likwidacji and PZU SA, agreement of 20 March 2025). KNF decision communiqués from Dec 2024 to Sep 2025 (incl. 7 and 21 March, 4 and 18 April 2025) contain no other insurance portfolio transfer and no MEDICUM item, so the explanation of the March/July date mismatch is right and o2-o4 are correctly rejected. polskigaztuw.pl homepage confirms transfer on 1 Aug 2025, voluntary liquidation opened 1 Nov 2024, no products offered. Art. 298 ust. 1-2 and art. 302 u.d.u.r. (t.j. Dz.U. 2025 poz. 1526) say what is claimed; later amendments (DU/2026/846 - art. 35; DU/2026/176 - art. 81; DU/2026/644 - art. 3, 174, 222da) do not touch them. Minor wording only: (1) 'decyzjach podjętych na posiedzeniu 25 lipca 2025 r.' - the communiqué does not use the word 'posiedzenie' (it says 'W głosowaniu udział wzięli'); (2) 'całość praw i obowiązków ... przysługuje PZU SA' - obligations do not 'przysługują' (style); (3) the opening description of 'portfel ubezpieczeń' is a common-sense description, not a statutory definition (the act has none) - acceptable, consistent with art. 301 and 304.",
+   "suggestedFix": "Optional: replace 'W komunikacie o decyzjach podjętych na posiedzeniu 25 lipca 2025 r.' with 'W komunikacie o decyzjach podjętych 25 lipca 2025 r.'; replace 'od tego dnia całość praw i obowiązków z umów ubezpieczenia i gwarancji ubezpieczeniowych Polski Gaz TUW przysługuje PZU SA' with 'od tego dnia całość praw i obowiązków z umów ubezpieczenia i gwarancji ubezpieczeniowych Polski Gaz TUW przeszła na PZU SA'."
+  },
+  {
+   "id": "q_000700",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer o2 is correct and certain: art. 117 ust. 2 (t.j. Dz.U. 2026 poz. 783) lists pkt 1-11 with no budget subsidy; 'dotacj' does not occur in the act; DU/2025/1843 does not touch art. 4, 88, 98a, 110, 117. All point numbers (pkt 1, 3a, 4, 5, 10, 11), art. 88 ust. 7-8, art. 4 pkt 1-2 and art. 110 ust. 1 check out. Two legally imprecise statements added in fix1: (1) whyCorrect describes art. 98a as tasks 'wykonywanych na podstawie ustawy o ochronie praw nabywcy lokalu mieszkalnego lub domu jednorodzinnego oraz Deweloperskim Funduszu Gwarancyjnym i ustawy o imprezach turystycznych' as if that were the whole article - this is only art. 98a ust. 1; art. 98a ust. 2 adds tasks under the act of 17 September 2020 amending the COVID-19 act (Dz.U. poz. 1639), so the closed-sounding parenthetical is incomplete. (2) whyOthersWrong o1: 'szkodę wyrządzoną przez kierowcę bez obowiązkowego OC' - the insurance duty lies on the posiadacz pojazdu, not the driver; art. 98 ust. 1 pkt 3 lit. a speaks of a vehicle whose posiadacz 'nie był ubezpieczony', and art. 110 ust. 1 itself separates 'sprawca szkody' from 'osoba, która nie dopełniła obowiązku zawarcia umowy'. Also the example covers only motor OC although art. 110 ust. 1 equally covers OC rolników (art. 4 pkt 2) - fine as an example ('np.'), but the wording should be precise. Everything else (summary, o3, o4, sources, form) is correct.",
+   "suggestedFix": "(1) In whyCorrect last sentence change the parenthetical to: '(są to m.in. zadania związane z Deweloperskim Funduszem Gwarancyjnym i funduszami turystycznymi, finansowane osobno)' or simply end the sentence at 'z wyłączeniem zadań z art. 98a.' (2) In o1 replace the example with: 'np. po wypłacie odszkodowania za szkodę wyrządzoną ruchem pojazdu, którego posiadacz nie miał obowiązkowego OC, sprawca szkody i osoba, która nie zawarła umowy ubezpieczenia, muszą zwrócić Funduszowi wypłaconą kwotę i poniesione koszty (art. 110 ust. 1 w związku z art. 98 ust. 1 pkt 3)'. No change to the answer or to other entries."
+  },
+  {
+   "id": "q_000706",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": true,
+   "problems": "Text is accurate and does not overstate certainty, but the ANSWER is not settled by the sources: the question does not say whether the decline is in % or in PLN, both leaders are options (OPEN LIFE by %, PKO ŻYCIE by amount) and KNF published no key - keep needs_review. Verified in the cited KNF xlsx (Biuletyn Kwartalny 4/2024, Tabl. A.3, gross written premium, tys. zł): OPEN LIFE 115 697,2 -> 47 350,2 (-59,07%); PKO ŻYCIE 552 512,4 -> 264 057,3 (-52,21%, -288,5 mln zł); EUROPA 358 181,2 -> 260 260,0 (-27,34%, -97,9 mln zł); CA ŻYCIE 477 390,2 -> 458 328,4 (-3,99%, -19,1 mln zł). Table A.3 has only a 'Zmiana (w %)' column, which favours the percentage reading (the options are the three biggest % declines plus CA ŻYCIE), but does not decide it. Definition verified: § 2 ust. 1 pkt 15 lit. a and pkt 17 of rozporządzenie MF z 12.04.2016 (Dz.U. 2016 poz. 562, in force; the only amendment Dz.U. 2025 poz. 1894 changes in § 2 ust. 1 only pkt 30 and adds pkt 30a-30g). Minor only: in the PKO ŻYCIE entry 'Kwotowo był to największy spadek w tablicy' lacks the qualifier used in whyCorrect - three rows (AEGON TU na ŻYCIE 395,6 mln zł, VIENNA LIFE (zamknięty) 369,3 mln zł, POLSKI GAZ TUW na ŻYCIE w likwidacji 23,8 mln zł) show '-' for 2024 with no change reported.",
+   "suggestedFix": "Optional: in o4 change 'Kwotowo był to największy spadek w tablicy (ok. 288,5 mln zł)' to 'Kwotowo był to największy spadek wśród zakładów, które wykazały składkę w obu latach (ok. 288,5 mln zł)'; likewise in whyCorrect 'w złotych najwięcej (ok. 288,5 mln zł) straciło wśród tych zakładów PKO ŻYCIE TU S.A.'. Status: needs_review (do sprawdzenia)."
+  }
+ ]
+}

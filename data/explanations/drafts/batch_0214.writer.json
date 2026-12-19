@@ -1,0 +1,80 @@
+{
+ "batch": 214,
+ "questions": [
+  {
+   "id": "q_002065",
+   "answerOptionId": "o2",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Franszyza integralna to próg porównywany z wartością szkody: szkody nieprzekraczające progu nie są pokrywane, a szkody wyższe ubezpieczyciel pokrywa w całości.",
+    "whyCorrect": "Franszyza integralna (zwana też warunkową) to ustalony w umowie próg, z którym porównuje się wartość szkody. Jeżeli wartość szkody nie przekracza tego progu, całe skutki zdarzenia ponosi ubezpieczający i odszkodowanie nie jest wypłacane. Jeżeli szkoda jest wyższa od progu, odszkodowanie wypłaca się w pełnej wysokości, bez potrącania franszyzy. Takie ujęcie podaje hasło „Franszyza” w polskiej Wikipedii, oparte na podręczniku akademickim „Ubezpieczenia” pod redakcją J. Handschke i J. Monkiewicza (Poltext 2010). Kodeks cywilny nie definiuje franszyzy, więc jej dokładne brzmienie zawsze wynika z ogólnych warunków ubezpieczenia (OWU), czyli wzorca umowy ustalonego przez ubezpieczyciela.",
+    "whyOthersWrong": {
+     "o1": "Do odszkodowania odnosi się franszyza redukcyjna (bezwarunkowa, w praktyce nazywana udziałem własnym), o którą ubezpieczyciel obniża odszkodowanie bez względu na wysokość szkody. Franszyza integralna niczego z odszkodowania nie potrąca, tylko rozstrzyga, czy szkoda w ogóle zostanie pokryta, a miarą jest wartość szkody.",
+     "o3": "Wartość ubezpieczonego mienia służy do ustalenia sumy ubezpieczenia i oceny niedoubezpieczenia, a nie do stosowania franszyzy. Nawet jeśli próg franszyzy wyrażono w umowie procentowo, porównuje się z nim wartość konkretnej szkody, a nie wartość całego mienia.",
+     "o4": "Jedna z podanych odpowiedzi jest prawidłowa: wysokość franszyzy integralnej odnosi się do wartości szkody."
+    },
+    "sources": [
+     {
+      "act": "Hasło „Franszyza”, Wikipedia, wolna encyklopedia (na podstawie: J. Handschke, J. Monkiewicz (red.), Ubezpieczenia. Podręcznik akademicki, Poltext, Warszawa 2010)",
+      "slug": null,
+      "provision": "definicje: franszyza integralna (warunkowa), franszyza redukcyjna (bezwarunkowa)",
+      "url": "https://pl.wikipedia.org/wiki/Franszyza",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie z praktyki ubezpieczeniowej; brak przepisu prawa. Limit wyszukiwań w sieci był wyczerpany, więc nie udało się pobrać aktualnych OWU ani strony Rzecznika Finansowego; jedyne zweryfikowane źródło to hasło Wikipedii powołujące podręcznik Handschke/Monkiewicz. Część OWU formułuje franszyzę integralną jako kwotę, do której ubezpieczyciel 'nie odpowiada za szkodę' lub 'nie wypłaca odszkodowania', co może dawać pole do sporu z odpowiedzią o odszkodowaniu. Recenzent powinien dodać źródło OWU (nazwa, kod, data, §) z definicją franszyzy integralnej."
+  },
+  {
+   "id": "q_002076",
+   "answerOptionId": "o4",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Przy ubezpieczeniu na pierwsze ryzyko szkodę mieszczącą się w limicie pokrywa się w pełnej wysokości, bez pomniejszania jej z powodu niedoubezpieczenia.",
+    "whyCorrect": "Ubezpieczenie na pierwsze ryzyko oznacza, że suma ubezpieczenia lub limit (tu limit na kradzież wyposażenia) ustala się niezależnie od pełnej wartości mienia, a w razie szkody nie stosuje się zasady proporcji, czyli obniżania odszkodowania w stosunku sumy ubezpieczenia do wartości mienia (niedoubezpieczenia). Limit 20% daje tu co najmniej 8 000 zł: 20% sumy ubezpieczenia 50 000 zł to 10 000 zł, a gdyby liczyć 20% od wartości wyposażenia, to przy wartości co najmniej 40 000 zł limit wynosi co najmniej 8 000 zł (20% × 40 000 zł). Szkoda 8 000 zł mieści się więc w limicie i jest pokrywana w całości. Zgodnie z art. 824 § 1 k.c. suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela (strony mogą ją dodatkowo ograniczyć limitem, jak tu dla kradzieży), a według art. 824¹ § 1 k.c. wypłata nie może być wyższa od poniesionej szkody; oba ograniczenia dają 8 000 zł. W treści pytania nie ma franszyzy ani udziału własnego, więc nic się nie potrąca.",
+    "whyOthersWrong": {
+     "o1": "Kwota 2 000 zł nie wynika z poprawnego wyliczenia: limit 20% sumy ubezpieczenia to 10 000 zł, więc szkoda 8 000 zł byłaby pokryta w całości. Nawet gdyby limit liczyć od wartości wyposażenia niższej niż 40 000 zł, wypłata zależałaby od tej wartości (20% wartości wyposażenia), a nie wynosiłaby stale 2 000 zł.",
+     "o2": "To 20% kwoty szkody (20% × 8 000 zł), czyli potraktowanie limitu jak procentu wypłaty. Limit jest tylko górną granicą odpowiedzialności; szkodę mieszczącą się w limicie pokrywa się w pełnej wysokości.",
+     "o3": "To szkoda pomniejszona o 20% (8 000 zł − 1 600 zł), czyli potraktowanie limitu jak franszyzy redukcyjnej (udziału własnego), która obniża odszkodowanie. W pytaniu nie ma udziału własnego, a przy pierwszym ryzyku nie stosuje się zasady proporcji, więc nie ma podstawy do obniżenia wypłaty."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Hasło „Franszyza”, Wikipedia, wolna encyklopedia (na podstawie: J. Handschke, J. Monkiewicz (red.), Ubezpieczenia. Podręcznik akademicki, Poltext, Warszawa 2010)",
+      "slug": null,
+      "provision": "definicja franszyzy redukcyjnej (bezwarunkowej)",
+      "url": "https://pl.wikipedia.org/wiki/Franszyza",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Zadanie rachunkowe z praktyki ubezpieczeniowej. Treść pytania jest niejednoznaczna: nie wiadomo, czy 20% liczy się od sumy ubezpieczenia (limit 10 000 zł), czy od wartości wyposażenia (warunek 'co najmniej 40 000 zł' w odpowiedziach sugeruje to drugie). W obu odczytaniach przy wartości wyposażenia co najmniej 40 000 zł wypłata wynosi 8 000 zł, więc wybór jest odporny na tę niejasność. Pojęcie 'pierwszego ryzyka' (brak zasady proporcji) pochodzi z OWU, nie z k.c.; z powodu wyczerpanego limitu wyszukiwań nie udało się pobrać aktualnych OWU mienia od wszystkich ryzyk z definicją pierwszego ryzyka. Recenzent powinien dodać takie źródło (nazwa, kod, data, §)."
+  }
+ ]
+}

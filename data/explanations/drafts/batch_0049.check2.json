@@ -1,0 +1,45 @@
+{
+ "batch": 49,
+ "results": [
+  {
+   "id": "q_000437",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (0,5 mln zł × 10/20 = 0,25 mln zł) poprawna i pewna; żadna inna opcja nie da się obronić (wyjątki od proporcji nie zachodzą, 0,20 mln zł nie wynika z żadnej reguły). Zweryfikowano w pobranych plikach (HTTP 200): OWU PZU all risks (plik 1549134, na stronie produktu nadal jako „do ofert od 18.11.2023 r.”) § 19 ust. 11 i ust. 13 pkt 1–3, § 2 pkt 60, § 7 ust. 1 i 4; OWU Chubb all risks I/2026 § 16 ust. 2; artykuł Warty z 25.04.2024 (fragment o klauzulach znoszących zasadę proporcji). Błąd w whyCorrect, ostatnie zdanie: „OWU Chubb (§ 16 ust. 2), które dla mienia ubezpieczonego w wartości odtworzeniowej odstępują od proporcji tylko wtedy, gdy suma jest zaniżona o nie więcej niż 10%” – słowo „tylko” jest niezgodne z powołanym przepisem. § 16 ust. 2 wyłącza proporcję także „dla mienia ubezpieczanego w systemie na pierwsze ryzyko lub zdarzeń losowych, dla których ustalono limit odpowiedzialności w systemie na pierwsze ryzyko” – a takie limity (kradzież z włamaniem, rabunek, wandalizm – § 7 ust. 5) mogą dotyczyć również mienia w wartości odtworzeniowej, podobnie jak pierwsze ryzyko dla nakładów adaptacyjnych (§ 7 ust. 4, § 6 ust. 3 pkt 1). To ten sam typ usterki (zamknięte wyliczenie z „tylko” pomijające wyjątki z cytowanego postanowienia), który w poprzedniej recenzji uznano za major w whyOthersWrong.o1; poprawka wprowadziła go w nowym miejscu. Drobne (bez wpływu na ocenę): (1) tekst nie mówi, dlaczego nie zachodzi wyjątek pierwszego ryzyka (budynki w OWU PZU można ubezpieczyć tylko na sumy stałe – § 7 ust. 1 pkt 1 lit. a); (2) cytowane OWU PZU mają domyślną franszyzę redukcyjną 300 zł (§ 4 ust. 8), której zadanie nie uwzględnia – wyjaśnienie trafnie zastrzega, że zadanie o franszyzie nie wspomina. Pozostałe elementy poprawne: summary 1 zdanie, whyCorrect 5 zdań, o1/o3/o4 trafne, brak odwołań do liter, adresy działają.",
+   "suggestedFix": "whyCorrect, ostatnie zdanie: „Podobną regułę mają OWU Chubb (§ 16 ust. 2): proporcji nie stosuje się tam m.in. do mienia ubezpieczonego w wartości odtworzeniowej, jeżeli suma jest zaniżona o nie więcej niż 10% – tu zaniżenie wynosi 50%.” Opcjonalnie w zdaniu o wyjątkach z § 19 ust. 13 dopisać: „budynek ubezpiecza się na sumy stałe, a nie na pierwsze ryzyko (§ 7 ust. 1)”."
+  },
+  {
+   "id": "q_000458",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź poprawna i pewna. Zweryfikowano: OWU PZU all risks § 19 ust. 11 (dosłowne brzmienie proporcji, „jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia”), § 19 ust. 13 pkt 1–3, § 2 pkt 60 i 61, § 7 ust. 4; OWU Chubb all risks I/2026 § 16 ust. 2 (proporcja według wartości w dniu powstania szkody, tolerancja 10% dla wartości odtworzeniowej, wyłączenie dla pierwszego ryzyka), § 2 pkt 14. Przykład liczbowy (1 mln zł / 800 tys. zł / szkoda 100 tys. zł → 80 tys. zł) zgodny z oboma OWU (wartość 125% sumy – ponad próg 120%; zaniżenie 20% – ponad 10%; szkoda ponad 10 000 zł). Wszystkie trzy pozostałe opcje omówione poprawnie. Drobne (redakcyjne): (1) w ostatnim zdaniu whyCorrect próg „szkoda do 10 000 zł” podano pod hasłem „niewielkiego zaniżenia sumy”, choć jest to wyjątek dla drobnej szkody, a nie dla małego zaniżenia sumy – treść wyjątku oddano jednak poprawnie; (2) twierdzenie z o4, że w OWU PZU proporcję stosuje się w systemie sum stałych, wynika z § 7 ust. 4, którego nie ma w sources (jest tylko definicja z § 2 pkt 61). Forma OK (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter).",
+   "suggestedFix": "Opcjonalnie: „…i dla niewielkiego zaniżenia sumy lub drobnej szkody (w PZU: wartość mienia do 120% sumy albo szkoda do 10 000 zł – § 19 ust. 13; w Chubb: zaniżenie do 10% przy wartości odtworzeniowej)”; w o4 dopisać „(§ 7 ust. 4, § 2 pkt 61)” i dodać § 7 ust. 4 do sources."
+  },
+  {
+   "id": "q_000459",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź (utrata zysku: BI/ALOP) poprawna i pewna – pozostałe trzy opcje dotyczą szkód rzeczowych w Sekcji I CAR/EAR. Zweryfikowano w pobranych plikach (HTTP 200): OWU Chubb MLOP I/2026 § 2 ust. 1 pkt 16, § 6 ust. 2 pkt 7, § 20 ust. 6 (brzmienie zgodne); OWU utraty zysku PZU UZ/137/2026 (plik 1573076, aktualny na stronie produktu „od 28.07.2026”) § 2 ust. 1 pkt 1 (franszyza kwotowa lub procentowa; kwota może być iloczynem średniej dziennej szkody i liczby dni roboczych); PZU Q&A utrata zysku cz. 2 pyt. 9 („czasowa franszyza dniowa”, 20 tys. zł × 5 dni = 100 tys. zł); PZU Q&A inwestycja budowlana pyt. 7 („pokrycie z działu III (ALOP)”); IMIA WGP 11 (00) pkt 1.2.2 („A time excess of a sufficient length must be agreed… This saves the insurer from indemnifying short, almost inevitable delays in the start-up”); OWU Chubb CAR/EAR I/2026 § 2 pkt 17 (próby gorące), § 11 ust. 2 pkt 2 (Sekcja I), klauzule 003 ust. 1–2, 004 ust. 1–2, 100 ust. 1. Uwagi z poprzedniej recenzji usunięte. Drobne (styl): whyCorrect ma 5 zdań, ale bardzo długich i gęstych od cytowań (zwłaszcza zdanie 1 ze średnikiem i zdanie 2) – utrudnia to lekturę; w o2 „OWU ustalają … franszyzę redukcyjną określaną w polisie” lepiej „OWU przewidują…”. Brak odwołań do liter.",
+   "suggestedFix": "Opcjonalnie skrócić zdanie 1 whyCorrect (rozdzielić na dwa: mechanizm okresu wyczekiwania / zapis OWU PZU), pozostając w limicie 6 zdań, oraz w o2 zamienić „OWU ustalają dla niej” na „OWU przewidują dla niej”."
+  },
+  {
+   "id": "q_000494",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź poprawna i pewna (suma franszyz, tryb płatności składki i liczba szkód nie są limitem odpowiedzialności). Zweryfikowano: § 4 ust. 1 rozporządzenia MF z 18.05.2018 r. w bibliotece (t.j. Dz.U. 2025 poz. 1466, brak późniejszych zmian, obowiązuje): równowartość w złotych 1 564 610 euro na jedno zdarzenie i 2 315 610 euro na wszystkie zdarzenia, w okresie nie dłuższym niż 12 miesięcy; OWU PZU all risks § 7 ust. 9 pkt 3, § 5 ust. 4 pkt 1 (limit 1 000 000 zł „w odniesieniu do wszystkich szkód powstałych w okresie ubezpieczenia”), § 2 pkt 16, § 19 ust. 14, § 8 ust. 19; OWU Chubb CAR/EAR § 16 ust. 2 – brzmienie zgodne z wyjaśnieniem. Poprawka definicji franszyzy z poprzedniej recenzji wprowadzona prawidłowo. Drobne: (1) żadne z powołanych źródeł nie używa słowa „agregat” (wyjaśnienie opisuje mechanizm, a nazwę przyjmuje z praktyki rynkowej – poprawnie; zewnętrznej definicji nie udało się sprawdzić, bo limit wyszukiwań w sesji był wyczerpany); (2) kwoty z § 4 ust. 1 obowiązują od 9.10.2024 r. (zmiana Dz.U. 2024 poz. 1431), a adres ELI prowadzi do aktu pierwotnego z 2018 r. – w nazwie źródła warto dodać tekst jednolity; (3) pominięto „równowartość w złotych”. Forma OK (summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter).",
+   "suggestedFix": "Opcjonalnie: w sources dopisać do nazwy rozporządzenia „(t.j. Dz.U. 2025 poz. 1466)”; w whyCorrect „…minimalną sumę gwarancyjną w wysokości równowartości w złotych 1 564 610 euro na jedno zdarzenie…”."
+  },
+  {
+   "id": "q_000512",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano: artykuł Warty z 25.04.2024 (HTTP 200) – klauzula inflacyjna „pozwala na automatyczne dostosowywanie sumy ubezpieczenia do wzrostu cen”, w razie szkody suma środków trwałych w wartości odtworzeniowej jest aktualizowana wskaźnikiem inflacji GUS (max. do ustalonego procentu w skali roku), liczonym od początku okresu ubezpieczenia do dnia szkody, a górną granicą odpowiedzialności jest zindeksowana suma; OWU Chubb all risks I/2026 § 6 ust. 4 i § 16 ust. 2 (wartość „w dniu powstania szkody”); OWU PZU all risks § 9 ust. 1–2, § 19 ust. 1 i 11 (niedoubezpieczenie według wartości „w dniu zawarcia umowy”), § 2 pkt 74, § 7 ust. 11; OWU utraty zysku PZU UZ/137/2026 § 6 ust. 3 (wzrost nie większy niż o 25%), § 10 ust. 1, § 2 ust. 1 pkt 9 – brzmienie zgodne z wyjaśnieniem. Błąd z poprzedniej recenzji (oparcie skutku wzrostu cen na § 19 ust. 11 OWU PZU) usunięty. Pozostałe opcje omówione poprawnie, w tym różnica między indeksacją sumy rozliczaną przy szkodzie a „aktualizacją wartości mienia po szkodzie”. Forma OK (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter, adresy działają).",
+   "suggestedFix": ""
+  }
+ ]
+}

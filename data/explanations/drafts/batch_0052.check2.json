@@ -1,0 +1,53 @@
+{
+  "batch": 52,
+  "results": [
+    {
+      "id": "q_000444",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono w t.j. DU/2026/783: art. 68 ust. 1 pkt 1 i ust. 2 (cytat dosłowny) oraz art. 71 ust. 1 (aktualizacja wartości budynków nie częściej niż w okresach rocznych, próg 20% odnosi się do zmiany wartości budynków) – zgodne; zmiana DU/2025/1843 nie dotyczy art. 68–71. Odpowiedź zgodna z kluczem KNF bliźniaczego q_001372. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter). Adres eli.gov.pl/eli/DU/2003/1152 odpowiadał niestabilnie (na przemian HTTP 200 i 500 w kolejnych próbach) – usterka serwera, nie błąd adresu.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000450",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono w t.j. DU/2026/783: art. 49 pkt 1–5 (pkt 2 – cytat dosłowny; pkt 5 – upływ 3 miesięcy od ogłoszenia upadłości), art. 2 ust. 1 pkt 4, art. 44, art. 47 ust. 2 (brzmienie obowiązujące od 10.09.2025: prawa i obowiązki przechodzą na obejmującego, umowa rozwiązuje się z upływem 12 miesięcy, chyba że obejmujący wypowie ją na piśmie), art. 56 ust. 1 pkt 2 – wszystko zgodne; zmiana DU/2025/1843 nie dotyczy tych przepisów. Poprawki z fix1 (przejście posiadania, upadłość) wprowadzone prawidłowo. Forma poprawna (whyCorrect 5 zdań, brak odwołań do liter).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000457",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono w PDF OWU CAR/EAR PZU (HTTP 200; UZ/415/2008 ze zm. do UZ/215/2018): § 18 ust. 2 pkt 1 (koniec odpowiedzialności z upływem okresu ubezpieczenia, nie później niż z chwilą ostatecznego odbioru lub rozpoczęcia eksploatacji), klauzula nr 003 (tylko szkody spowodowane przez ubezpieczonego przy czynnościach konserwacyjnych lub gwarancyjnych), klauzula nr 004 ust. 1 pkt 1 i 2 oraz ust. 2 pkt 3 (wyłączenie OC), § 14 ust. 1 pkt 4 (Rozdział II – OC: szkody powstałe w okresie konserwacji i gwarancji) – zgodne. Odpowiedź zgodna z kluczem KNF bliźniaczego q_001981 (klauzula 004 = oba człony). Forma poprawna (whyCorrect 6 zdań, brak odwołań do liter).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000461",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna (zgodna co do zasady z kluczem KNF q_001650); whyCorrect, o3, o4 i źródła zgodne z PDF OWU PZU (all risks: § 1 ust. 1, § 2 pkt 78, § 4 ust. 1, § 7 ust. 2; ogień: § 4 ust. 1–3, lista 20 zdarzeń) i z art. 824 § 1 k.c. Jedyny błąd – zdanie dodane w fix1 w whyOthersWrong.o1: „Zdarzenia typowe dla polisy od ognia, np. ogień, piorun czy eksplozja, są w niej objęte ochroną, bo OWU all risks ich nie wyłączają”. Twierdzenie jest zbyt kategoryczne i sprzeczne z cytowanymi OWU mienia od wszystkich ryzyk PZU: § 6 ust. 1 pkt 4 wyłącza eksplozję wywołaną przez ubezpieczonego w celach produkcyjnych, eksploatacyjnych, technologicznych itd., a § 6 ust. 5 wyłącza szkody wskutek ognia, eksplozji, dymu i sadzy oraz osmalenia dla wymienionych rodzajów działalności i mienia (produkcja peletu i brykietu, odpady i recykling, znicze i świece, fermy drobiu, budynki ze słomą lub sianem, obiekty kryte gontem lub strzechą), chyba że włączono odpowiednią klauzulę dodatkową. Dla brokera to istotna pułapka praktyczna, więc uczący się nie powinien zapamiętać, że all risks nigdy nie wyłącza ognia.",
+      "suggestedFix": "whyOthersWrong.o1, zdanie 2: „Zdarzenia typowe dla polisy od ognia, np. ogień, piorun czy eksplozja, są w niej co do zasady objęte ochroną, bo nie ma ich wśród ogólnych wyłączeń; wyłączenia dotyczą tylko szczególnych sytuacji, np. w OWU PZU ognia i eksplozji przy niektórych rodzajach działalności, takich jak produkcja peletu czy fermy drobiu, jeśli nie włączono klauzuli dodatkowej (§ 6 ust. 5).” Dopisać § 6 ust. 5 do provision w źródle OWU mienia od wszystkich ryzyk."
+    },
+    {
+      "id": "q_000465",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna: art. 27 ust. 6 – „na okres co najmniej 30 dni” (t.j. DU/2026/783; zmiana DU/2025/1843 zmienia w art. 27 tylko ust. 1, 7 i 8); strona PBUK (HTTP 200) zawiera dosłownie zdanie o 15 dniach w państwach Systemu Zielonej Karty i min. 30 dniach w Polsce. Definicje z art. 2 ust. 1 pkt 14, 15 i 17 oddane wiernie. Błąd w ostatnim zdaniu whyCorrect: „System Zielonej Karty to porozumienie biur narodowych różnych państw, dzięki któremu OC pojazdu zawarte w jednym kraju jest honorowane w pozostałych”. W Systemie uznawany jest certyfikat Zielonej Karty (art. 2 ust. 1 pkt 17), a nie samo krajowe OC: bez certyfikatu ochrona działa tylko w państwach Porozumienia Wielostronnego (art. 25 ust. 2), a w pozostałych państwach Systemu potrzebna jest Zielona Karta albo ubezpieczenie graniczne (art. 29 ust. 1 pkt 3) – czyli dokładnie to, o co pyta pytanie. Zdanie sugeruje, że samo OC wystarcza we wszystkich państwach Systemu, co jest typowym błędem egzaminacyjnym. Drobne: definicja biura narodowego pochodzi z art. 2 ust. 1 pkt 1, którego nie ma w sources; art. 29 ust. 1 pkt 3 jest w sources, ale nie jest powołany w tekście. Forma poprawna (whyCorrect 5 zdań, brak odwołań do liter).",
+      "suggestedFix": "Ostatnie zdanie whyCorrect: „System Zielonej Karty to porozumienie biur narodowych różnych państw, w którym Zielona Karta wystawiona w jednym państwie jest uznawana w pozostałych jako dowód wymaganego tam ubezpieczenia OC pojazdu.” W sources zmienić provision na „art. 2 ust. 1 pkt 1, 14, 15 i 17”; art. 29 ust. 1 pkt 3 powołać w zdaniu o art. 27 ust. 6 (np. „…przed przekroczeniem granicy (art. 29 ust. 1 pkt 3)…”) albo usunąć z sources."
+    },
+    {
+      "id": "q_000470",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna (pozostałe opcje to bezwzględne warunki, których OWU nie stawiają). Sprawdzono w PDF OWU kradzieży z włamaniem i rabunku PZU (HTTP 200; UZ/9/2016 ze zm. UZ/215/2018): § 4 ust. 1 pkt 3 i ust. 3, § 14 ust. 1 pkt 1 i 4, § 16 ust. 1 pkt 1, Załącznik nr 2 § 7 Tabela nr 2 (20 000 / 50 000 / 100 000 / 150 000 / 500 000 zł, bankowozy 5–10 mln zł) i ust. 3 – zgodne. Błąd w zdaniu dodanym w fix1: „Przy transporcie pieszo lub samochodem osobowym gotówkę powyżej 20 000 zł trzeba też przewozić w specjalistycznym pojemniku (§ 7 ust. 4)”. § 7 ust. 4 Załącznika nr 2 nie zawiera takiego ograniczenia („Wartości pieniężne powyżej kwoty 20 000 PLN transportowane są z użyciem pojemników specjalistycznych…”), a Tabela nr 2 zastrzega ust. 4 także dla transportu przystosowanymi samochodami i bankowozami – zawężenie do transportu pieszego i samochodem osobowym nie wynika z OWU i błędnie oddaje zakres wymogu. Drobne: (1) definicja w nawiasie („zabór mienia z użyciem przemocy lub groźby jej natychmiastowego użycia”) upraszcza § 2 pkt 24 – pomija usiłowanie, doprowadzenie do nieprzytomności lub bezbronności oraz zmuszenie osoby z kluczami do otwarcia; warto dodać „w uproszczeniu”; (2) obowiązek zawiadomienia policji o szkodzie z przestępstwa wynika najprościej z § 17 pkt 1 (§ 16 ust. 1 pkt 1 też o tym mówi, więc powołanie nie jest błędne). Forma poprawna (whyCorrect 5 zdań, brak odwołań do liter).",
+      "suggestedFix": "whyCorrect, zdanie 4: „Gotówkę powyżej 20 000 zł trzeba też przewozić w specjalistycznym pojemniku, niezależnie od rodzaju transportu (Załącznik nr 2 § 7 ust. 4).” W zdaniu 1 nawias: „(rabunek to, w uproszczeniu, zabór mienia z użyciem przemocy fizycznej lub groźby jej natychmiastowego użycia albo po doprowadzeniu osoby do nieprzytomności lub bezbronności)”. Opcjonalnie w o4 powołać § 17 pkt 1 obok § 16 ust. 1 pkt 1 i dopisać go do sources."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "batch": 20,
+  "results": [
+    {
+      "id": "q_000163",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono: § 4 ust. 1 i 2 rozp. MF z 26.04.2019 (Dz.U. 2019 poz. 805) w research/law/rozp_2019_805 – cytat dosłowny, 25 000 euro, kurs średni NBP ogłoszony po raz pierwszy w roku zawarcia umowy; akt obowiązuje bez zmian (meta.json i api.sejm.gov.pl: IN_FORCE, brak aktów zmieniających); delegacja – art. 175 ust. 4–5 ustawy o gospodarce nieruchomościami (t.j. 2026 poz. 399) – nietknięta zmianami DU/2026/875, 912, 1542. Żadna inna odpowiedź nie daje się obronić (przepis wprost: okres nie dłuższy niż 12 miesięcy). Poprawka z fix1 (suma gwarancyjna jako górna granica ustalona w umowie, rozporządzenie wyznacza tylko minimum) jest poprawna. Uzasadnienia trzech pozostałych odpowiedzi poprawne; forma zgodna (1 zdanie streszczenia, 6 zdań whyCorrect, brak odwołań do liter). Adres ELI poprawny (serwer eli.gov.pl odpowiada niestabilnie, na przemian 200/500 – także dla innych aktów; to nie wada adresu).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000178",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Sprawdzono w pobranych PDF (oba HTTP 200): Chubb OWU Budowy/Montażu od Wszystkich Ryzyk – na stronie tytułowej „(I/2026)”, strona produktu chubb.com (technical-insurance) linkuje ten sam plik jako jedyną edycję; § 15 pkt 3 cytat dosłowny, zastrzeżenie „O ile zakres ochrony ubezpieczeniowej nie został zmieniony za pomocą klauzul, wymienionych w Załączniku nr 1” jest we wstępie § 15; Klauzula 002 „Odpowiedzialność wzajemna” w Załączniku nr 1. PZU OWU CAR/EAR (item 1513636) – nagłówek: UZ/415/2008 z 21.08.2008, ostatnia zmiana UZ/215/2018 z 6.07.2018; strona produktu pzu.pl podaje ten plik jako aktualny „od 15.09.2018”, wersja „od 1.01.2016” (1505235) jest w dokumentach archiwalnych; § 14 ust. 2 pkt 1 cytat dosłowny wraz z zastrzeżeniem o klauzulach; Klauzula nr 002 „Odpowiedzialność cywilna wzajemna”; podział na Rozdział I (mienie) i Rozdział II (OC) potwierdzony. Wyłączenia w klauzulach: mienie ubezpieczone lub mogące być ubezpieczone w Sekcji I / Rozdziale I – zgodne w obu OWU. Odpowiedź pewna: oba sprawdzone tu OWU (Chubb, PZU) domyślnie wyłączają roszczenia między ubezpieczonymi i włączają je klauzulą 002; to samo według solver2 wynika z OWU InterRisk (nie otwierano go w tej weryfikacji); nie znaleziono OWU, w którym część OC obejmowałaby te roszczenia automatycznie; pozostałe odpowiedzi poprawnie odrzucone. Uwaga drobna (bez wpływu na poprawność): „szkód wyrządzonych pracownikom” to uproszczenie – w Klauzuli 002 Chubb wyłączenie dotyczy szkód pracowników, „które są lub mogłyby być ubezpieczone w ramach istniejącego systemu ubezpieczeń społecznych i/lub ubezpieczenia odpowiedzialności cywilnej pracodawcy za następstwa wypadków przy pracy” (węziej), ale ogólne wyłączenie § 14 ust. 1 pkt 5 OWU Chubb i tak obejmuje wszystkie szkody wyrządzone pracownikom uczestników robót; w PZU (Klauzula 002 pkt 2 i § 14 ust. 1 pkt 12) wyłączenie jest bezwarunkowe. Skutek opisany w wyjaśnieniu jest więc prawdziwy dla obu OWU.",
+      "suggestedFix": "Opcjonalnie doprecyzować końcówkę ostatniego zdania whyCorrect: „…oraz szkód wyrządzonych pracownikom uczestników robót.” Zmiana nie jest konieczna."
+    },
+    {
+      "id": "q_000184",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Sprawdzono w research/law/ustawa_ubezpieczenia_obowiazkowe (t.j. Dz.U. 2026 poz. 783): art. 48 ust. 3 – cytat dosłowny, zdanie drugie o solidarnej odpowiedzialności dotychczasowego rolnika (od dnia objęcia do dnia powiadomienia zakładu) oddane wiernie; art. 47 ust. 2 – przejście praw i obowiązków na osobę obejmującą posiadanie; art. 48 ust. 1 – 14 dni, forma pisemna, obowiązek dotychczasowego rolnika, a przy śmierci rolnika – osoby obejmującej gospodarstwo; art. 2 ust. 1 pkt 12 – definicja rolnika; art. 336 k.c. – dzierżawca jako posiadacz zależny. Zmiana DU/2025/1843 nie dotyczy art. 2 ust. 1 pkt 12 ani art. 47–48; przepisy obowiązują. Żadna inna odpowiedź nie daje się obronić (przepis wprost: okres od dnia objęcia w posiadanie). Poprawki z fix1 (język posiadania zamiast własności, przypadek śmierci rolnika) wprowadzone poprawnie. Uzasadnienia trzech pozostałych odpowiedzi poprawne; forma zgodna (1 zdanie streszczenia, 6 zdań whyCorrect, brak odwołań do liter). Adresy ELI poprawne (eli.gov.pl odpowiada niestabilnie, na przemian 200/500 – problem serwera, nie adresu). Uwaga drobna (bez wpływu na poprawność): parafraza definicji rolnika pomija słowa „lub współposiadaniu” z art. 2 ust. 1 pkt 12 – to skrót, nie błąd.",
+      "suggestedFix": "Opcjonalnie: „rolnikiem jest osoba fizyczna, w której posiadaniu lub współposiadaniu jest gospodarstwo rolne (art. 2 ust. 1 pkt 12)”. Zmiana nie jest konieczna."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "batch": 16,
+  "results": [
+    {
+      "id": "q_000146",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (Ubezpieczeniowy Fundusz Gwarancyjny) poprawna i zgodna z kluczem KNF. Sprawdzono w t.j. DU/2026/783: art. 14 ust. 1, 2, 4 i 4a, art. 14a, art. 98 ust. 1 pkt 3 lit. a, art. 4 pkt 1 i 2, rozdział 7 = UFG – brzmią jak podano; zmiana DU/2025/1843 dotyczy tylko art. 2, 23, 27, 29, 32, 33, 33a, 35 i 41; adres ELI działa (HTTP 200). Błąd (major): uzasadnienie odrzucenia Polskiego Biura Ubezpieczycieli Komunikacyjnych – „odpowiada przede wszystkim za szkody z wypadków w Polsce spowodowanych przez pojazdy zarejestrowane za granicą (art. 123 ust. 1 ustawy)” – rozszerza powołany przepis. Art. 123 ust. 1 obejmuje wyłącznie pojazdy zarejestrowane w państwach, których biura narodowe są sygnatariuszami Porozumienia Wielostronnego (pkt 1), oraz pojazdy zarejestrowane w państwach, których biura narodowe podpisały z Biurem umowy o wzajemnym uznawaniu dokumentów ubezpieczeniowych i zaspokajaniu roszczeń – te drugie tylko pod warunkiem istnienia ważnej Zielonej Karty wystawionej przez zagraniczne biuro narodowe (pkt 2). Uogólnienie „pojazdy zarejestrowane za granicą” obejmuje przypadki, których przepis nie obejmuje (pojazd z państwa spoza obu punktów albo z państwa z umową dwustronną, ale bez ważnej Zielonej Karty), a zakres art. 123 bywa pytaniem egzaminacyjnym. Drobne (minor): w summary „sprawca szkody” zamiast ustawowego „osoba odpowiedzialna za szkodę” (art. 14 ust. 4; umowę zawiera posiadacz pojazdu albo rolnik, a nie zawsze sprawca); opis art. 14a pomija „niezwłocznie” oraz to, że zwrot przez UFG dotyczy odpowiedzialności Funduszu „w całości lub w części”. Forma poprawna: summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter.",
+      "suggestedFix": "whyOthersWrong (PBUK) zastąpić: „Polskie Biuro Ubezpieczycieli Komunikacyjnych odpowiada za szkody z wypadków w Polsce powstałe w związku z ruchem pojazdów zarejestrowanych w państwach, których biura narodowe są sygnatariuszami Porozumienia Wielostronnego, a w przypadku pojazdów zarejestrowanych w państwach, których biura narodowe podpisały z Biurem umowy o wzajemnym uznawaniu dokumentów ubezpieczeniowych i zaspokajaniu roszczeń – tylko wtedy, gdy istnieje ważna Zielona Karta wystawiona przez zagraniczne biuro narodowe (art. 123 ust. 1 ustawy). Art. 14 ust. 4 wskazuje jako adresata dokumentacji wprost Ubezpieczeniowy Fundusz Gwarancyjny, a nie PBUK.” Opcjonalnie: w summary „czy osoba odpowiedzialna za szkodę miała ważną umowę obowiązkowego ubezpieczenia OC posiadaczy pojazdów mechanicznych (albo OC rolników)”; w zdaniu o art. 14a: „odszkodowanie wypłaca zakład ubezpieczeń niezwłocznie, najpóźniej w 30 dni od otrzymania akt szkody od UFG, a jeśli później okaże się, że w całości lub w części odpowiadał Fundusz, UFG zwraca zakładowi wypłaconą kwotę (lub jej część) i koszty”."
+    },
+    {
+      "id": "q_000149",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (30 dni) poprawna. Sprawdzono w t.j. DU/2026/783: art. 109 ust. 1 (30 dni od otrzymania akt szkody od zakładu ubezpieczeń lub syndyka upadłości) i ust. 2 (14 dni od wyjaśnienia okoliczności; część bezsporna w 30 dni), art. 14 ust. 1 i 2 (w tym wyjątek dla toczącego się postępowania karnego lub cywilnego), art. 105 ust. 2 i 4 (7 dni) – zgodne z tekstem; DU/2025/1843 ich nie zmienia; ELI HTTP 200. Brak klucza KNF, ale przepis rozstrzyga jednoznacznie (art. 109 ust. 1a–1b to odrębny tryb dla roszczeń z art. 98 ust. 2a: 3 miesiące liczone od zgłoszenia roszczenia, nie od otrzymania akt). Tylko uwaga redakcyjna (minor): w nawiasie „(np. gdy sprawca był nieznany albo nie miał OC)” skrót „sprawca nie miał OC” – art. 98 ust. 1 pkt 3 mówi o nieubezpieczonym posiadaczu pojazdu albo rolniku. Forma poprawna: summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter.",
+      "suggestedFix": "Opcjonalnie: nawias zmienić na „(np. gdy nie ustalono tożsamości sprawcy albo posiadacz pojazdu nie miał obowiązkowego ubezpieczenia OC)”. Opcjonalne wzbogacenie: termin 7 dni i granica 90 dni występują też w samej procedurze przekazywania akt do Funduszu przez zakład ubezpieczeń (art. 108 ust. 2 i 3) – można je wskazać jako bliższy kontekst błędnych odpowiedzi."
+    },
+    {
+      "id": "q_000152",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna – dosłowne brzmienie art. 4 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń (t.j. DU/2026/12); art. 3 ust. 1 pkt 8, art. 4 ust. 1 pkt 2 i 3, ust. 2 i 6, art. 6 pkt 2 i 4 zgodne z tekstem; DU/2026/644 (wejście w życie 2030-01-10) tych jednostek merytorycznie nie zmienia; ELI HTTP 200. Tylko uwagi redakcyjne (żadna nie prowadzi do błędnej kwalifikacji): (1) skrót art. 4 ust. 2 pomija przesłankę „na podstawie kryteriów wybranych przez klienta” – nie rozszerza to pojęcia dystrybucji, bo taka czynność i tak mieści się w ust. 1; (2) w objaśnieniu umowy gwarancji ubezpieczeniowej zaimek „jego klient” jest dwuznaczny (klient zakładu czy beneficjenta) – objaśnienie jest opisowe, ustawa nie definiuje tej umowy, a art. 3 ust. 1 pkt 10 lit. b potwierdza, że klientem jest zleceniodawca gwarancji; (3) „pomoc pośrednika ubezpieczeniowego udzielana klientowi w sprawach o odszkodowanie” – art. 4 ust. 1 pkt 3 nie ogranicza pomocy do klienta (zdanie prawdziwe, ale węższe niż przepis). Forma poprawna: summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter.",
+      "suggestedFix": "Opcjonalnie: (1) „…udzielanie informacji o umowach na podstawie kryteriów wybranych przez klienta i tworzenie rankingów produktów na stronach internetowych lub w innych mediach (np. w porównywarkach), jeżeli klient może przez nie pośrednio lub bezpośrednio zawrzeć umowę (art. 4 ust. 2)”; (2) „…zobowiązuje się zapłacić określoną kwotę beneficjentowi, jeżeli zleceniodawca gwarancji (klient zakładu ubezpieczeń) nie wykona swojego zobowiązania wobec beneficjenta…”; (3) „Nie należy tego mylić z pomocą pośrednika ubezpieczeniowego w administrowaniu umowami i ich wykonywaniu, także w sprawach o odszkodowanie lub świadczenie, która jest dystrybucją (art. 4 ust. 1 pkt 3).”"
+    },
+    {
+      "id": "q_000196",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none",
+      "suggestedFix": "Bez zmian. Sprawdzono w PDF Dz. Urz. KNF z 2026 r. poz. 10 (HTTP 200, ogłoszony 29 czerwca 2026 r.): § 2 ust. 1 (dostosowanie do 1 lipca 2027 r.; rekomendacja 7.9 w zakresie części oszczędnościowej produktu – do 1 lipca 2028 r.), § 2 ust. 2 i § 4 (Wytyczne z 24 czerwca 2014 r. do czasu dostosowania), § 5 (wejście w życie z dniem następującym po dniu ogłoszenia, tj. 30 czerwca 2026 r.), część „Wdrożenie Rekomendacji” (stosowanie nie później niż od 1 lipca 2027 r.; informacja do KNF do 15 lipca 2027 r.) oraz rekomendacja 7.9–7.10 (limit wpływu kosztów) – brzmią jak podano. Pozycje 11–33 Dz. Urz. KNF z 2026 r. (wszystkie późniejsze dostępne) nie zmieniają uchwały nr 190/2026. Brak klucza KNF, ale dokument źródłowy rozstrzyga jednoznacznie."
+    }
+  ]
+}

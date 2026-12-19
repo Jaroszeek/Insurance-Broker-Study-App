@@ -1,0 +1,170 @@
+{
+ "batch": 42,
+ "questions": [
+  {
+   "id": "q_000314",
+   "finalOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "explanation": {
+    "summary": "W typowej polisie CAR ochrona w Sekcji I (szkody materialne) dla części robót odebranej przez inwestora lub oddanej do użytkowania co do zasady kończy się z chwilą tego odbioru, a dalsza ochrona tej części wymaga dodatkowej klauzuli albo odrębnego ubezpieczenia mienia.",
+    "whyCorrect": "Polisa CAR (Contractors' All Risks – ubezpieczenie wszystkich ryzyk budowy) w Sekcji I chroni przed szkodami materialnymi roboty w toku, za które w czasie budowy odpowiada wykonawca. Polskie OWU Chubb Budowy/Montażu od Wszystkich Ryzyk (I/2026) stanowią w § 19 ust. 10 pkt 1, że – jeśli nie umówiono się inaczej – odpowiedzialność ubezpieczyciela za obiekty budowlane kończy się najpóźniej w dniu odbioru końcowego obiektu lub jego części albo w dniu przekazania go do użytkowania (eksploatacji), zależnie od tego, co nastąpi wcześniej; tak samo klauzula o okresie ochrony (Period of Cover) polisy CAR opartej na wzorze monachijskim mówi, że odpowiedzialność ubezpieczyciela wygasa dla części robót przejętych lub oddanych do użytkowania. Formalny odbiór odcinka zwykle – zgodnie z umową o roboty budowlane – przenosi ryzyko odebranej części na inwestora: według dokumentu roboczego IMIA (Międzynarodowego Stowarzyszenia Ubezpieczycieli Technicznych) przy przewidzianym w kontrakcie częściowym przejęciu za tę część odpowiada odtąd klient i to on powinien ją ubezpieczyć. Aby polisa budowlana nadal chroniła odebraną część, trzeba ją rozszerzyć dodatkową klauzulą – w OWU Chubb jest to Klauzula 116 „Rozszerzenie zakresu ochrony w odniesieniu do części obiektu budowlanego/montażowego po dokonaniu odbioru częściowego lub oddaniu do eksploatacji”. Klauzula ta nie przywraca pełnej ochrony: obejmuje tylko szkody w odebranych częściach, które powstaną w okresie ubezpieczenia i w związku z dalszym prowadzeniem robót ubezpieczonych w Sekcji I, więc przed pozostałymi ryzykami odebraną część powinno chronić ubezpieczenie mienia inwestora.",
+    "whyOthersWrong": {
+     "o1": "Polisa CAR nie przekształca się sama w ubezpieczenie mienia od ognia i innych zdarzeń losowych: dla odebranej części odpowiedzialność ubezpieczyciela po prostu się kończy (np. § 19 ust. 10 pkt 1 OWU Chubb). Ciągłość ochrony daje dopiero odrębna umowa ubezpieczenia mienia, zwykle zawierana przez inwestora, albo dodatkowa klauzula w polisie budowlanej.",
+     "o3": "Ochrona nie trwa jednolicie do zakończenia całości robót: warunki CAR wprost przewidują jej koniec dla części odebranych lub oddanych do użytkowania, nawet gdy pozostałe roboty trwają. Data końcowa z polisy to tylko najpóźniejszy termin ochrony, a nie gwarancja ochrony każdej części do tego dnia.",
+     "o4": "Sekcja odpowiedzialności cywilnej polisy CAR obejmuje odpowiedzialność wobec osób trzecich – w OWU Chubb wprost pozaumowną, czyli niewynikającą z umowy (§ 13 ust. 2) – a polisa w układzie wzoru monachijskiego wyłącza z niej koszty naprawy lub wymiany czegokolwiek, co jest lub może być objęte sekcją szkód materialnych. Odpowiedzialność wykonawcy za wady po odbiorze to rękojmia, czyli ustawowa odpowiedzialność za wady (art. 656 § 1 w zw. z art. 638 § 1 k.c.), oraz ewentualna gwarancja udzielona przez wykonawcę w umowie; nie oznacza to, że szkody w odebranej części „przechodzą” na polisę OC."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 19 ust. 10 pkt 1; § 13 ust. 2; Klauzula 116",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Progressive Insurance Bhd (Malezja) – Contractors' All Risks Policy (polisa CAR w układzie wzoru monachijskiego), kod pib/hr/CAR/01/01/26/df",
+      "slug": null,
+      "provision": "Period of Cover (s. 1); Section 2 – Special Exclusions pkt 2 (s. 4)",
+      "url": "https://www.progressiveinsurance.com.my/wp-content/uploads/Contractor-All-Risks-Policy.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA Working Group Paper 115 (19) – Construction to Operational Insurance",
+      "slug": null,
+      "provision": "rozdz. Underwriting Considerations – Partial completion / Partial possession / Sectional completion (s. 20–21 pliku PDF)",
+      "url": "https://www.imia.com/wp-content/uploads/2023/09/IMIA-WGP-115-19-Construction-to-Operational-Insurance.c.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 656 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 638 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Brak przepisu prawa – praktyka ubezpieczeniowa. Zasadę potwierdzają niezależnie: polskie OWU Chubb (I/2026; § 19 ust. 10 pkt 1 i Klauzula 116, której nazwa odpowiada treści poprawnej odpowiedzi) oraz klauzula Period of Cover polisy CAR Progressive w układzie monachijskim. Nie twierdzę, że Klauzula 116 Chubb ma ten sam numer we wzorze Munich Re – tego nie zweryfikowano. Zmiana k.c. DU/2026/507 wchodzi w życie 2028-11-01 i nie wpływa na odpowiedź. Skutek odbioru częściowego dla ryzyka wynika z umowy o roboty: k.c. nie przenosi go wprost (art. 652 – odpowiedzialność wykonawcy za szkody na przejętym terenie budowy do chwili oddania obiektu; art. 654 – obowiązek przyjmowania robót częściowo, bez mowy o ryzyku); IMIA WGP 115 (19) opisuje partial possession jako opcję oferowaną przez „many contracts” (rozdz. „Partial completion/Partial possession/Sectional completion”).",
+   "changes": "Za drugą recenzją: (1) zdanie o skutku odbioru częściowego w whyCorrect zastrzeżono jako skutek przewidziany w umowie o roboty budowlane (IMIA: „many contracts offer… partial possession”; „The client is responsible for that part and should insure it” – sprawdzone w PDF), bo k.c. nie zawiera takiej ogólnej reguły (art. 652, 654 – sprawdzone w bibliotece); (2) w uzasadnieniu opcji o przejściu szkód na polisę OC usunięto przypisanie gwarancji do art. 638 § 2 k.c. (art. 656 § 1 odsyła do przepisów o dziele tylko w zakresie rękojmi), a w źródłach zostawiono art. 638 § 1. Odpowiedź bez zmian."
+  },
+  {
+   "id": "q_000327",
+   "finalOptionId": "o2",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "explanation": {
+    "summary": "Mienie osób trzecich znajdujące się w firmie (np. maszyny w leasingu czy rzeczy przyjęte do naprawy) jest chronione polisą mienia przedsiębiorstwa tylko wtedy, gdy obejmuje je treść umowy – nie ma ogólnej zasady, że cudze mienie jest ubezpieczone automatycznie.",
+    "whyCorrect": "Polisa mienia przedsiębiorstwa chroni mienie wskazane w umowie, a o tym, czy obejmuje cudze rzeczy, decyduje treść konkretnej umowy i OWU (ogólnych warunków ubezpieczenia) danego zakładu. Na przykład według OWU mienia od wszystkich ryzyk PZU przedmiotem ubezpieczenia jest mienie „określone w umowie ubezpieczenia”, stanowiące własność ubezpieczonego lub będące w jego posiadaniu na podstawie innego tytułu prawnego (§ 3 ust. 1 pkt 1). Rzeczy przyjęte do naprawy, obróbki, przechowania czy sprzedaży to tam odrębna kategoria „mienie osób trzecich” (§ 2 pkt 29, § 3 ust. 1 pkt 1 lit. h), którą trzeba wskazać w umowie i dla której ustala się osobną sumę ubezpieczenia (§ 7 ust. 2 i ust. 6 pkt 2). Maszyny w leasingu to w tych OWU „mienie najmowane” (§ 2 pkt 27): nie tworzą odrębnej kategorii, ale są chronione w ramach wskazanej w umowie kategorii maszyn, urządzeń i wyposażenia, jeśli ubezpieczony je ewidencjonuje (§ 3 ust. 1 pkt 1 lit. e), a gdy do wniosku nie dołączono zestawienia mienia, ochrona obejmuje całe mienie danej kategorii w miejscu ubezpieczenia (§ 7 ust. 5). Ochrona cudzego mienia wynika więc zawsze z zakresu umowy – z tego, jakie kategorie mienia i z jakimi sumami ubezpieczenia w niej wskazano – a nie z samego faktu, że rzecz znajduje się w firmie; prawo na to pozwala, bo przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu (art. 821 k.c.), a umowę można zawrzeć także na cudzy rachunek (art. 808 § 1 k.c.).",
+    "whyOthersWrong": {
+     "o1": "Ani Kodeks cywilny, ani przykładowe OWU PZU nie przewidują automatycznej ochrony cudzego mienia do 10% sumy ubezpieczenia – rzeczy przyjęte do naprawy czy przechowania („mienie osób trzecich”) są tam odrębną kategorią z własną sumą ubezpieczenia, a mienie leasingowane jest chronione w ramach wskazanej w umowie kategorii, np. maszyn, urządzeń i wyposażenia. Taki limit mógłby wynikać tylko z konkretnej klauzuli w danej umowie.",
+     "o3": "Brak własności nie wyklucza ubezpieczenia: przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu (art. 821 k.c.), a OWU (np. PZU) wprost przewidują ochronę mienia posiadanego na innej podstawie niż własność, w tym mienia osób trzecich i mienia najmowanego. Takie mienie nie jest więc „w każdym przypadku” wyłączone.",
+     "o4": "Właściciel może ubezpieczyć swoją rzecz, ale nie tylko on: przedsiębiorca może zawrzeć umowę ubezpieczenia także na cudzy rachunek (art. 808 § 1 k.c.), a OWU (np. PZU) przewidują ochronę mienia osób trzecich i mienia leasingowanego. Twierdzenie, że polisa przedsiębiorstwa „nigdy” nie obejmie cudzego mienia, jest więc fałszywe."
+    },
+    "sources": [
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; na stronie produktu pzu.pl oznaczone jako „do ofert od 18.11.2023 r.”)",
+      "slug": null,
+      "provision": "§ 2 pkt 27 i 29; § 3 ust. 1 pkt 1 lit. e i h; § 7 ust. 2, ust. 5 i ust. 6 pkt 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – strona produktu „Ubezpieczenie mienia od wszystkich ryzyk” (wskazanie aktualnej wersji OWU)",
+      "slug": null,
+      "provision": "dokumenty do pobrania – OWU „do ofert od 18.11.2023 r.”",
+      "url": "https://www.pzu.pl/dla-firm-i-pracownikow/majatek-firmy-i-oc/majatek/ubezpieczenie-mienia-od-wszystkich-ryzyk",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 821",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Zasadę zilustrowano OWU jednego ubezpieczyciela (PZU); OWU innych zakładów mogą zawierać klauzule automatycznie obejmujące część mienia osób trzecich z limitem, stąd confidence średnia. Wersję OWU potwierdzono 16.12.2026 na stronie produktu PZU (link do pliku 1549134 z opisem „do ofert od 18.11.2023 r.”); sam plik PDF zawiera tylko daty uchwał. W OWU PZU nie ma postanowienia o automatycznej ochronie mienia osób trzecich do 10% sumy ubezpieczenia. Kodeks cywilny potwierdza jedynie dopuszczalność ubezpieczenia cudzego mienia, a nie zasadę „braku automatyzmu”. Zmiana k.c. DU/2026/507 wchodzi w życie 2028-11-01 i nie dotyczy art. 808 i 821 w sposób istotny dla pytania. Recenzja 2 oznaczyła odpowiedź jako niepewną (answerUncertain): brak klucza KNF, a w OWU PZU maszyny w leasingu są chronione w ramach wskazanej kategorii maszyn, jeśli są ewidencjonowane, bez osobnego „włączenia jako mienie użytkowane”. Odpowiedź pozostaje najlepsza z czterech (pozostałe są kategoryczne lub bez podstawy), ale zalecany status needs_review.",
+   "changes": "Za drugą recenzją: (1) ostatnie zdanie whyCorrect nie mówi już o „wskazanej kategorii mienia powierzonego lub użytkowanego” – ochrona wynika z tego, jakie kategorie mienia i z jakimi sumami wskazano w umowie (mienie najmowane w OWU PZU nie jest odrębną kategorią); (2) w uzasadnieniu opcji o 10% rozdzielono rzeczy przyjęte do usługi („mienie osób trzecich”, odrębna kategoria – § 2 pkt 29) od mienia leasingowanego (w ramach kategorii maszyn – § 2 pkt 27, § 3 ust. 1 pkt 1 lit. e); (3) art. 821 k.c. przytoczono w pełnym brzmieniu („który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu”) w obu miejscach. Postanowienia OWU PZU i brak limitu 10% dla cudzego mienia ponownie sprawdzono w pliku PDF. Confidence pozostaje medium; w notes zalecono needs_review."
+  },
+  {
+   "id": "q_000329",
+   "finalOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "explanation": {
+    "summary": "Gdy ubezpieczony rolnik wyrządzi szkodę po użyciu środków odurzających, odszkodowanie z OC rolników wypłaca zakład ubezpieczeń, który może potem żądać od sprawcy zwrotu wypłaconej kwoty (regres).",
+    "whyCorrect": "Z obowiązkowego ubezpieczenia OC rolników przysługuje odszkodowanie, gdy rolnik, domownik lub osoba pracująca w gospodarstwie odpowiada za szkodę wyrządzoną w związku z posiadaniem gospodarstwa rolnego (art. 50 ust. 1 ustawy o ubezpieczeniach obowiązkowych). Katalog wyłączeń odpowiedzialności zakładu ubezpieczeń w OC rolników (art. 53) nie obejmuje szkód wyrządzonych po użyciu środków odurzających, więc poszkodowany otrzymuje odszkodowanie od ubezpieczyciela. Zgodnie z art. 58 tej ustawy zakładowi ubezpieczeń przysługuje jednak prawo dochodzenia od sprawcy zwrotu wypłaconego odszkodowania, jeżeli wyrządził on szkodę umyślnie, w stanie po użyciu alkoholu lub w stanie nietrzeźwości albo po użyciu środków odurzających, substancji psychotropowych lub środków zastępczych. Takie prawo do zwrotu nazywa się regresem.",
+    "whyOthersWrong": {
+     "o2": "Zakład ubezpieczeń rzeczywiście płaci poszkodowanemu, ale nie traci prawa do zwrotu: art. 58 ustawy o ubezpieczeniach obowiązkowych wprost przyznaje mu regres wobec sprawcy działającego po użyciu środków odurzających.",
+     "o3": "Ubezpieczeniowy Fundusz Gwarancyjny wypłaca odszkodowanie z OC rolników, gdy rolnik nie był objęty obowiązkowym ubezpieczeniem OC rolników (art. 98 ust. 1 pkt 3 lit. c ustawy) albo gdy ogłoszono upadłość zakładu ubezpieczeń, oddalono wniosek o jej ogłoszenie lub umorzono postępowanie upadłościowe z braku majątku nawet na koszty postępowania, albo zarządzono likwidację przymusową zakładu, a roszczeń nie można pokryć z aktywów stanowiących pokrycie rezerw techniczno-ubezpieczeniowych, czyli środków odkładanych przez zakład na przyszłe wypłaty (art. 98 ust. 2 pkt 1). Tu rolnik był ubezpieczony, a nic nie wskazuje na upadłość czy likwidację jego ubezpieczyciela, więc płaci zakład ubezpieczeń, a nie UFG.",
+     "o4": "UFG nie jest tu właściwy, bo rolnik miał ważne ubezpieczenie OC, a odszkodowanie wypłaca zakład ubezpieczeń. Poza tym także Fundusz, gdy płaci, może żądać zwrotu: gdy zaspokaja roszczenia w przypadkach z art. 98 ust. 2 pkt 1 (m.in. upadłość lub likwidacja przymusowa zakładu ubezpieczeń), art. 58 daje mu regres wobec sprawcy działającego po użyciu środków odurzających, a gdy płaci za nieubezpieczonego rolnika, zwrotu od sprawcy i od osoby, która nie zawarła obowiązkowej umowy, dochodzi na podstawie art. 110 ust. 1."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 58",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 50 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 53",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 1 pkt 3 lit. c",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 110 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Późniejsza zmiana ustawy (Dz.U. 2025 poz. 1843, w życiu od 24.06.2026) dotyczy pojazdów zautomatyzowanych (art. 2, 23, 27 i dalsze) i nie zmienia art. 50, 53, 58, 98 ani 110. Uwaga do recenzji: art. 98 ust. 2 obejmuje zarówno upadłość zakładu ubezpieczeń (oraz oddalenie wniosku lub umorzenie postępowania z braku majątku), jak i likwidację przymusową; warunek niewystarczających aktywów dotyczy likwidacji przymusowej.",
+   "changes": "Za drugą recenzją: w uzasadnieniu opcji „UFG z prawem do zwrotu” usunięto słowo „tylko” i podano pełny katalog przypadków z art. 98 ust. 2 (upadłość, oddalenie wniosku lub umorzenie postępowania z braku majątku na koszty, likwidacja przymusowa) oraz dokładny warunek przy likwidacji – brak pokrycia w aktywach stanowiących pokrycie rezerw techniczno-ubezpieczeniowych (z krótkim objaśnieniem terminu); w uzasadnieniu opcji „UFG bez prawa do zwrotu” zastąpiono „upadły lub likwidowany zakład” odesłaniem „m.in.” do przypadków z art. 98 ust. 2 pkt 1. Brzmienie art. 58, 98 i 110 sprawdzone w t.j. Dz.U. 2026 poz. 783; zmiana Dz.U. 2025 poz. 1843 ich nie dotyczy."
+  }
+ ]
+}

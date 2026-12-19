@@ -1,0 +1,21 @@
+{
+ "batch": 7,
+ "results": [
+  {
+   "id": "q_000032",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 1,5 mln zł poprawna i wynika wprost z danych pytania (limit 20% × 10 mln zł = 2 mln zł; szkoda 1,5 mln zł). Sprawdzono: artykuł Warty z 01.02.2023 (URL działa; brzmienie o ochronie nowo nabytego lub zmodernizowanego mienia trwałego bez zgłaszania, rozliczeniu na koniec okresu, limicie 20% SU i aneksie po wyczerpaniu limitu – zgodne) oraz art. 824¹ § 1 k.c. w t.j. Dz.U. 2026 poz. 795 (obowiązuje; DU/2026/507 go nie zmienia; zastrzeżenie „o ile nie umówiono się inaczej” jest już w tekście). Forma poprawna, wszystkie trzy błędne opcje omówione prawidłowo. Błąd dodany w fix1 (whyCorrect, zdanie 4): nawias „franszyzy, czyli kwoty odejmowanej od odszkodowania” definiuje franszyzę ogólnie, a opis pasuje wyłącznie do franszyzy redukcyjnej. Franszyza integralna jest progiem: szkód do tej kwoty nie wypłaca się wcale, a wyższe wypłaca się w całości, bez potrącenia. Rozróżnienie obu franszyz to typowy temat egzaminacyjny, więc definicja może wprowadzić w błąd.",
+   "suggestedFix": "whyCorrect, zdanie 4: „Linia spłonęła, zatem szkoda i odszkodowanie wynoszą 1,5 mln zł (przy założeniu, że polisa nie przewiduje franszyzy redukcyjnej, czyli kwoty odejmowanej od odszkodowania, ani innych ograniczeń).” Reszta bez zmian."
+  },
+  {
+   "id": "q_000033",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna. Pobrano i sprawdzono oba OWU (URL działają): Chubb I/2026 (umowy od 13.02.2026) – § 5 ust. 1 („wady odlewniczej, materiałowej oraz wadliwego wykonania”), § 7 ust. 1 pkt 1 i 2; Warta C8042 (umowy od 17.05.2026) – § 2 ust. 2 pkt 3, § 6 ust. 1 pkt 5, § 6 ust. 2 pkt 1, § 8 ust. 6 pkt 2. Wszystkie mówią to, co podano; żadne z OWU nie przewiduje potrącenia połowy odszkodowania; pozostałe wyłączenia Warty (§ 6 ust. 2–3) nie podważają odpowiedzi. Błąd dodany w fix1 (o3): „(w tym z tytułu gwarancji lub rękojmi, czyli odpowiedzialności sprzedawcy za wady)” – dopowiedzenie jest trafne tylko dla rękojmi (art. 556 k.c.), a w tym układzie zdania czyta się je także jako definicję gwarancji. Gwarancja to zobowiązanie gwaranta (często producenta) wynikające z oświadczenia gwarancyjnego (art. 577 § 1 k.c.), a nie odpowiedzialność sprzedawcy za wady. Redakcyjnie (o3, ostatnie zdanie): „sama ochrona MB nie zależy od trwania gwarancji” brzmi niespójnie z opisanym zdanie wcześniej wyłączeniem szkód, za które producent odpowiada m.in. z gwarancji.",
+   "suggestedFix": "o3: „Jest odwrotnie: OWU Warty wyłączają szkody, za które na podstawie umowy lub przepisów (w tym z tytułu gwarancji lub rękojmi) odpowiada producent, sprzedawca, dostawca lub wykonawca usługi, chyba że podmiot ten pisemnie zakwestionował odpowiedzialność, jest w upadłości likwidacyjnej lub nie występuje w obrocie (§ 6 ust. 2 pkt 1), a OWU Chubb – szkody, za które na podstawie przepisów odpowiadają osoby trzecie, m.in. dostawca, producent lub sprzedawca (§ 7 ust. 1 pkt 2). Gdy za szkodę odpowiada producent (np. w okresie gwarancji), ubezpieczyciel MB co do zasady odsyła do niego. Ochrona MB nie jest więc ograniczona do okresu gwarancji: gdy producent ani sprzedawca nie odpowiadają już za szkodę (np. po upływie gwarancji i rękojmi), szkodę z ukrytej wady pokrywa ubezpieczenie MB.” Jeżeli objaśnienie pojęć ma zostać, przypiąć je do właściwych terminów w osobnym zdaniu: „Rękojmia to ustawowa odpowiedzialność sprzedawcy za wady rzeczy (art. 556 k.c.), a gwarancja – zobowiązanie gwaranta, zwykle producenta, z oświadczenia gwarancyjnego (art. 577 § 1 k.c.)” i dodać oba przepisy do sources (slug kodeks_cywilny, https://eli.gov.pl/eli/DU/1964/93). Reszta bez zmian."
+  }
+ ]
+}

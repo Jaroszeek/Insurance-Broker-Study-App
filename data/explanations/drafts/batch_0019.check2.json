@@ -1,0 +1,37 @@
+{
+ "batch": 19,
+ "results": [
+  {
+   "id": "q_000130",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Odpowiedź o szkodzie materialnej objętej ubezpieczeniem mienia jest jedyną możliwą i niesporną. Sprawdzono w pobranych PDF (oba adresy HTTP 200): Chubb OWU Utraty Zysku I/2026 (umowy od 13.02.2026) – § 1 ust. 5, § 2 ust. 1 pkt 1, 3, 8 i 14, § 3 ust. 1, § 5 ust. 2 (trzy warunki łączne podane w całości), § 6 ust. 3 pkt 1, § 8 ust. 1, pkt 8.2 (LMA 5393); Warta C8042 (od 17.05.2026) – § 1 ust. 3. Wszystkie przywołania zgodne z treścią, poprawki z check1 wprowadzone. Trzy pozostałe odpowiedzi omówione poprawnie. Forma: streszczenie 1 zdanie, whyCorrect 6 zdań, brak odwołań do liter. W żadnym z obu OWU nie ma ochrony bez szkody w mieniu (Chubb § 5 ust. 2: warunki „bezwzględne i konieczne”; Warta § 11 ust. 1: „wskutek Szkody w mieniu”), więc streszczenie nie przesadza.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000133",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź o wadach projektu, materiałów i wykonania jest jedyną możliwą w obu OWU (powódź/huragan, pożar i nieumyślny błąd pracownika są objęte formułą wszystkich ryzyk). Sprawdzono w pobranych PDF (oba adresy HTTP 200): Chubb OWU Budowy/Montażu I/2026 (umowy od 13.02.2026) – § 7 ust. 1, § 8 ust. 1 pkt 2, § 8 ust. 2 pkt 1 i 3, Klauzule 010, 112, 115; Warta C8392 (od 17.05.2026) – § 5 ust. 4 pkt 10–11, § 6 ust. 2 pkt 1, 3, 4, 6 i 18, § 6 ust. 3 pkt 1, treść Klauzul 115 (obiekt budowlany) i 200 (obiekt montażowy). Wszystkie przywołania zgodne z treścią; poprawki z check1 wprowadzone (zawężenie do kosztu usunięcia samej wady i szkód z błędów projektowych w klasycznym wzorcu). Sformułowanie „powódź można najwyżej wyłączyć odrębną klauzulą” jest poprawne mimo § 9 ust. 7 Chubb (limit dla powodzi) i Klauzuli 110 (warunki zabezpieczeń) – to mniej niż wyłączenie. Różnica Chubb/Warta (u Warty ryzyko projektanta w zakresie podstawowym) jest w tekście ujawniona i nie podważa odpowiedzi – żadna inna opcja nie jest wyłączeniem w żadnym z OWU. Forma: streszczenie 1 zdanie, whyCorrect 6 zdań (długich, ale w limicie), brak odwołań do liter. Drobiazgi redakcyjne: (1) „są klauzulami podstawowymi” – uczeń może nie wiedzieć, że oznacza to klauzule z podstawowego zakresu ochrony, stosowane, gdy wymieniono je w dokumencie ubezpieczenia (§ 5 ust. 8 pkt 1 i ust. 9); (2) Klauzula 112 Chubb działa tylko, gdy wprowadzono ją do umowy (§ 7 ust. 2) i dotyczy pożaru lub wybuchu.",
+   "suggestedFix": "Opcjonalnie: (1) „…są klauzulami podstawowymi, czyli należą do podstawowego zakresu ochrony (§ 5 ust. 4 pkt 10–11)…”; (2) w omówieniu pożaru: „Klauzula 112 Chubb, jeżeli ją włączono, uzależnia jedynie odpowiedzialność za pożar lub wybuch od spełnienia warunków…”. Poza tym bez zmian."
+  },
+  {
+   "id": "q_000154",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o stopniowym zużyciu i korozji poprawna i niesporna; whyCorrect, streszczenie oraz omówienia wady materiałowej i siły odśrodkowej zgodne z OWU (Chubb MB I/2026: § 5 ust. 1, § 6 ust. 1 pkt 5, § 7 ust. 1 pkt 1, 2, 4 i 9; Warta C8042: § 2 ust. 2 pkt 3, § 6 ust. 1 pkt 5, § 6 ust. 2 pkt 2, 12 i 15 – sprawdzone w PDF, oba adresy HTTP 200). Błąd w omówieniu błędu operatora: zdanie „Wyłączenie dotyczy dopiero winy umyślnej lub rażącego niedbalstwa ubezpieczającego (Chubb § 6 ust. 1 pkt 5) albo jego reprezentantów (Warta § 6 ust. 2 pkt 2)” jest zawężające i dla Warty nieprawdziwe. OWU Warty C8042 § 6 ust. 2 pkt 21 wyłącza szkody „powstałe wskutek użytkowania Maszyn i Urządzeń przez osoby nieposiadające wymaganych uprawnień” – także przy zwykłym, nieumyślnym błędzie takiej osoby. W połączeniu z poprzednim zdaniem (Chubb wymienia „brak kwalifikacji” jako objęty) uczeń dostaje obraz, że w typowej polisie MB jedynym ograniczeniem po stronie obsługi jest wina umyślna lub rażące niedbalstwo ubezpieczającego. To ta sama wada (słowo ograniczające), którą check1 uznał za istotną przy wadach materiałowych; w bliźniaczym omówieniu CAR (q_000133) fix1 dodał już odpowiednik – Warta C8392 § 6 ust. 2 pkt 18 – a tu go pominięto. Forma poza tym poprawna (streszczenie 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter).",
+   "suggestedFix": "Omówienie błędu operatora, zdanie drugie: „Wyłączone są natomiast m.in. szkody z winy umyślnej lub rażącego niedbalstwa ubezpieczającego (Chubb § 6 ust. 1 pkt 5) albo jego reprezentantów (Warta § 6 ust. 2 pkt 2), a u Warty także szkody powstałe wskutek użytkowania maszyn przez osoby bez wymaganych uprawnień (§ 6 ust. 2 pkt 21).” Do sources (Warta C8042) dopisać § 6 ust. 2 pkt 21."
+  },
+  {
+   "id": "q_000159",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono: ustawa o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) – art. 4 pkt 4, art. 10 ust. 1 i ust. 2 (cytat dosłowny); zmiana DU/2025/1843 (art. 3) dotyczy art. 2, 23, 27, 29, 32, 33, 35 i 41, nie art. 4 ani art. 10. KPC (t.j. DU/2026/468) art. 2 § 1 – brzmienie zgodne, późniejsze nowelizacje z biblioteki go nie zmieniają. Ustawa o ochronie przeciwpożarowej (t.j. Dz.U. 2025 poz. 188, api.sejm.gov.pl) – art. 11m ust. 1 i 3, art. 11n ust. 1 zgodne; jedyna późniejsza zmiana (DU/2026/815 art. 5) dotyczy art. 14fa ust. 3. Rozp. MF z 4.01.2016 (Dz.U. 2016 poz. 47) – obowiązujące, § 1 zgodny. Definicja sądu powszechnego poprawiona po check1 (oparta na art. 2 § 1 KPC). Adresy ELI działają (dwa zwróciły chwilowo 500, przy ponowieniu 200). Trzy pozostałe odpowiedzi odrzucone poprawnie; streszczenie 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter.",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "batch": 19,
+  "questions": [
+    {
+      "id": "q_000154",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "Typowa polisa maszyn od awarii (MB) wyłącza szkody wynikające ze stopniowego zużycia eksploatacyjnego, korozji i innych powolnych procesów, bo nie są one nagłym zdarzeniem.",
+        "whyCorrect": "Ubezpieczenie maszyn od awarii chroni przed nagłymi i nieprzewidzianymi uszkodzeniami, a stopniowe zużycie jest procesem przewidywalnym, nieuniknionym przy normalnej pracy i usuwanym w ramach konserwacji. Dlatego OWU Maszyn i Urządzeń od Awarii Chubb (I/2026) w § 7 ust. 1 pkt 4 wyłączają szkody wynikające z naturalnego zużycia lub starzenia się mienia przy normalnym użytkowaniu, a także z korozji, kawitacji (niszczenia powierzchni przez pęcherzyki pary w płynie), procesów oksydacyjnych, osadzania się kamienia kotłowego i powolnego, systematycznego oddziaływania warunków atmosferycznych. Podobnie OWU Maszyn i Urządzeń Warty (C8042) w § 6 ust. 2 pkt 12 wyłączają szkody będące bezpośrednim następstwem ciągłej eksploatacji, w szczególności normalnego i ponadnormatywnego zużycia, erozji, kawitacji, korozji, utlenienia i powstawania osadów. Z tego samego powodu oba OWU wyłączają części szybko zużywające się i okresowo wymieniane (Chubb § 7 ust. 1 pkt 9, Warta § 6 ust. 2 pkt 15).",
+        "whyOthersWrong": {
+          "o2": "Ukryta wada materiałowa to klasyczna, objęta ochroną przyczyna awarii: Chubb wymienia wady odlewnicze i materiałowe w § 5 ust. 1, a Warta zalicza wady materiałowe do przyczyn awarii mechanicznej (§ 2 ust. 2 pkt 3). Wyłączone są natomiast wady istniejące już przy zawarciu umowy, o których ubezpieczający wiedział lub przy należytej staranności mógł się dowiedzieć (Chubb § 7 ust. 1 pkt 1, Warta § 6 ust. 1 pkt 5), oraz szkody, za które z mocy przepisów odpowiada osoba trzecia, np. dostawca, producent, sprzedawca lub wykonawca napraw (Chubb § 7 ust. 1 pkt 2).",
+          "o3": "Nieumyślny błąd operatora jest wprost objęty ochroną – Chubb w § 5 ust. 1 wymienia nieostrożność, brak kwalifikacji i błąd operatora, a Warta zalicza niewłaściwą obsługę do przyczyn awarii mechanicznej (§ 2 ust. 2 pkt 3). Wyłączone są natomiast m.in. szkody z winy umyślnej lub rażącego niedbalstwa (skrajnego braku staranności) ubezpieczającego (Chubb § 6 ust. 1 pkt 5) albo jego reprezentantów, np. członków zarządu spółki (Warta § 6 ust. 2 pkt 2; przy rażącym niedbalstwie Warta wypłaca jednak odszkodowanie, jeśli przemawiają za tym względy słuszności). U Warty wyłączone są też szkody powstałe wskutek użytkowania maszyn przez osoby bez wymaganych uprawnień (§ 6 ust. 2 pkt 21), więc nawet nieumyślny błąd takiej osoby nie będzie pokryty.",
+          "o4": "Rozerwanie wskutek siły odśrodkowej (np. wirnika pracującej maszyny) to nagła awaria wewnętrzna, którą OWU Chubb wprost wymieniają jako objętą ochroną (§ 5 ust. 1)."
+        },
+        "sources": [
+          {
+            "act": "Chubb European Group SE – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), stosowane do umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 5 ust. 1, § 6 ust. 1 pkt 5, § 7 ust. 1 pkt 1, 2, 4 i 9",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042 (obowiązują od 17.05.2026)",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 3 i 22, § 6 ust. 1 pkt 5, § 6 ust. 2 pkt 2, 12, 15 i 21",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Poprawka recenzenta (check2): w omówieniu błędu operatora usunięto zawężające „wyłączenie dotyczy dopiero winy umyślnej lub rażącego niedbalstwa” i zastąpiono je wyliczeniem „m.in.”, dodając wyłączenie Warty dla szkód powstałych wskutek użytkowania maszyn przez osoby bez wymaganych uprawnień (C8042 § 6 ust. 2 pkt 21) – dotyczy ono także nieumyślnego błędu takiej osoby. Dodatkowo doprecyzowano, że Warta przy rażącym niedbalstwie reprezentantów wypłaca odszkodowanie, gdy przemawiają za tym względy słuszności (§ 6 ust. 2 pkt 2), objaśniono pojęcia „rażące niedbalstwo” i „reprezentant” (definicja § 2 ust. 2 pkt 22: m.in. członkowie zarządu i prokurenci spółek kapitałowych). Do sources Warty dopisano § 2 ust. 2 pkt 22 i § 6 ust. 2 pkt 21. Pozostałe fragmenty bez zmian – ponownie sprawdzone w PDF obu OWU pobranych 19.12.2026 (HTTP 200).",
+      "notes": "Dwa aktualne OWU (Chubb I/2026, Warta C8042) są zgodne co do wyłączenia zużycia i korozji oraz objęcia wad materiałowych i błędów obsługi. Różnią się co do obsługi przez osoby bez kwalifikacji/uprawnień: Chubb wymienia „brak kwalifikacji” wśród przyczyn objętych ochroną (§ 5 ust. 1 pkt 1), Warta wyłącza szkody spowodowane użytkowaniem przez osoby nieposiadające wymaganych uprawnień (§ 6 ust. 2 pkt 21). Nie wpływa to na wybór odpowiedzi."
+    }
+  ]
+}

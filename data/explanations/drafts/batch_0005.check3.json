@@ -1,0 +1,29 @@
+{
+ "batch": 5,
+ "results": [
+  {
+   "id": "q_000004",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź (żaden z wymienionych podmiotów) pewna. Zweryfikowano w bibliotece art. 3 ust. 1 pkt 23, art. 4 ust. 2, 3, 4, 6, 7 pkt 2 i 11 pkt 2, art. 6 ust. 1, art. 7 ust. 1 i 2, art. 204 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (obowiązująca zmiana Dz.U. 2026 poz. 846 dotyczy tylko art. 35; poz. 176 i 644 jeszcze nie weszły w życie) oraz art. 4 ust. 3 i art. 53 ust. 3 ustawy o dystrybucji ubezpieczeń; art. 66 ust. 1 i 3 oraz art. 68 ust. 1 pkt 1 ustawy o systemie ubezpieczeń społecznych odczytano w t.j. Dz.U. 2026 poz. 1474 (api.sejm.gov.pl) – zgodne, późniejsze zmiany (Dz.U. 2025 poz. 1413, Dz.U. 2026 poz. 1556) ich nie dotyczą. Adresy URL działają, forma poprawna. Drobne (minor): w uzasadnieniu dotyczącym zakładu reasekuracji dopowiedzenie „czyli przyjmuje ryzyko cedowane (przekazywane) przez zakłady ubezpieczeń lub inne zakłady reasekuracji” oddaje tylko pierwszy człon art. 4 ust. 2, który obejmuje też „dalsze cedowanie przyjętego ryzyka” (retrocesję). Zdanie nie jest fałszywe, a żadne pytanie w bazie nie sprawdza tej definicji w części dotyczącej dalszego cedowania (sprawdzono questions.json), więc poprawka jest opcjonalna. Trzecie zdanie whyCorrect jest bardzo długie (styl).",
+   "suggestedFix": "Opcjonalnie, whyOthersWrong.o2, zdanie 1: „Zakład reasekuracji wykonuje działalność reasekuracyjną, czyli przyjmuje ryzyko cedowane (przekazywane) przez zakłady ubezpieczeń lub inne zakłady reasekuracji i może je dalej cedować (art. 4 ust. 2), i nie może wykonywać innej działalności poza reasekuracyjną i czynnościami bezpośrednio z nią związanymi (art. 4 ust. 4).” Pozostałe teksty bez zmian."
+  },
+  {
+   "id": "q_000011",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź (towarzystwo ubezpieczeń wzajemnych) pewna – art. 102 zacytowany dosłownie. Zweryfikowano w bibliotece art. 102, 104, 111 ust. 1–3, art. 6 ust. 1, art. 7 ust. 4, art. 101 ust. 1, art. 109 ust. 1 i art. 3 ust. 1 pkt 53a; własne wyszukiwanie w tekście (po połączeniu przeniesionych wyrazów) potwierdza, że ustawa nie używa pojęcia „mały zakład ubezpieczeń” – zna tylko małą spółkę akcyjną i małe towarzystwo ubezpieczeń wzajemnych. Forma poprawna. Drobne (minor): w uzasadnieniu dotyczącym towarzystwa reasekuracji wzajemnej dopowiedzenie „reasekurację, czyli przejmowanie ryzyka od zakładów ubezpieczeń lub reasekuracji” pomija drugi człon art. 4 ust. 2 („dalsze cedowanie przyjętego ryzyka”); zdanie nie jest fałszywe i żadne pytanie w bazie nie sprawdza tego członu, poprawka opcjonalna. Opis wewnętrznego zakładu ubezpieczeń upraszcza art. 3 ust. 1 pkt 53a lit. a („podmiot finansowy spoza sektora ubezpieczeń”), ale wiernie co do sensu.",
+   "suggestedFix": "Opcjonalnie, whyOthersWrong.o3, zdanie 2: „Chodzi tu o reasekurację, czyli przyjmowanie ryzyka cedowanego przez zakłady ubezpieczeń lub zakłady reasekuracji i dalsze jego cedowanie (art. 4 ust. 2), a nie o ubezpieczanie członków.” (wtedy dopisać art. 4 ust. 2 w sources). Pozostałe teksty bez zmian."
+  },
+  {
+   "id": "q_000112",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": "Bez zmian. (Zweryfikowano w bibliotece: nagłówki załącznika „DZIAŁ I Ubezpieczenia na życie” i „DZIAŁ II Pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe”, grupa 5 działu I, grupy 1, 2 i 10–13 działu II, art. 5 i art. 9 ust. 1 – zgodne z opisem i obowiązujące; forma poprawna.)"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "batch": 11,
+  "results": [
+    {
+      "id": "q_000038",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Odpowiedź (zgłoszenie ubezpieczycielowi roszczenia lub zdarzenia objętego ubezpieczeniem) powtarza dosłownie art. 819 § 4 k.c. (t.j. Dz.U. 2026 poz. 795; jedyna późniejsza zmiana, Dz.U. 2026 poz. 507, dotyczy art. 860 i wchodzi w życie 1.11.2028 r.). Sprawdzono w bibliotece: art. 117 § 2, art. 123 § 1, art. 124 § 1, art. 819 § 1 i § 4 k.c. – brzmią tak, jak podano. Ustawa o Rzeczniku Finansowym (t.j. Dz.U. 2026 poz. 823): art. 2 pkt 2 (definicja reklamacji – „podmiot rynku finansowego”), art. 2 pkt 3 lit. f (zakład ubezpieczeń), art. 24 ust. 1 pkt 1, art. 27 pkt 2, art. 35, art. 35a ust. 1 – zgodne z tekstem; ustawa nie zawiera żadnego przepisu o przedawnieniu; zmiany Dz.U. 2026 poz. 1098 i 1206 (od 1 i 11.01.2027 r.) dotyczą tylko art. 2 pkt 1 lit. c i pkt 3 lit. b. Art. 36 ustawy z 23.09.2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich (Dz.U. 2016 poz. 1823; brak w bibliotece, sprawdzono w api.sejm.gov.pl: IN_FORCE, bez aktów zmieniających): „Wszczęcie postępowania w sprawie pozasądowego rozwiązywania sporów konsumenckich przerywa bieg przedawnienia roszczenia będącego przedmiotem sporu. Przedawnienie nie biegnie na nowo, dopóki postępowanie to nie zostanie zakończone.” – potwierdza rozróżnienie interwencja / postępowanie pozasądowe. Próba obalenia: reklamacja, dosyłanie dokumentów i wniosek o interwencję nie są wymienione ani w art. 819 § 4, ani w art. 123 § 1 k.c.; SN (IV CSK 472/18) przyjmuje, że nie każde kolejne pismo do ubezpieczyciela w tej samej sprawie przerywa bieg przedawnienia – żadna inna opcja się nie broni. Wszystkie trzy uzasadnienia błędnych odpowiedzi obecne i poprawne. Forma: summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter/pozycji, adresy ELI poprawne (eli.gov.pl/eli/DU/2015/1348 i DU/2016/1823 – 200; DU/1964/93 – 200, chwilowo także 500 po stronie serwera).",
+      "suggestedFix": "Bez zmian w tekście. Opcjonalnie (poza wyjaśnieniem): dodać ustawę z 23.09.2016 r. o pozasądowym rozwiązywaniu sporów konsumenckich do research/law, bo źródło ma slug = null."
+    },
+    {
+      "id": "q_000045",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych. Odpowiedź powtarza art. 827 § 1 k.c. (t.j. Dz.U. 2026 poz. 795, Dział II „Ubezpieczenia majątkowe”; zmiana Dz.U. 2026 poz. 507 go nie dotyczy): „w razie rażącego niedbalstwa odszkodowanie nie należy się, chyba że umowa lub ogólne warunki ubezpieczenia stanowią inaczej lub zapłata odszkodowania odpowiada w danych okolicznościach względom słuszności”. § 2 (ubezpieczenie OC – można ustalić inne zasady) i § 4 (odpowiednie stosowanie do ubezpieczonego przy umowie na cudzy rachunek) oddane wiernie. Próba obalenia: k.c. nie przewiduje ani pełnej wypłaty „zawsze”, ani połowy odszkodowania, ani „podwójnej franszyzy” (k.c. w ogóle nie używa pojęcia franszyzy) – pozostałe opcje błędne, uzasadnienia wszystkich trzech obecne i poprawne; definicja franszyzy po poprawce („ustalane zwykle w umowie lub OWU”) nie jest już zbyt kategoryczna. Forma: summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter/pozycji, URL poprawny. Drobne (bez wpływu na poprawność): (1) wyjaśnienie nie mówi wprost, że art. 827 dotyczy ubezpieczeń majątkowych; (2) zdanie „Wypłata jest możliwa tylko wtedy, gdy przewiduje ją umowa lub OWU albo przemawiają za nią względy słuszności” jest wiernym odwróceniem § 1, ale w obowiązkowych ubezpieczeniach OC posiadaczy pojazdów i rolników objęcie rażącego niedbalstwa wynika z samej ustawy (art. 9 ust. 2 ustawy o ubezpieczeniach obowiązkowych, t.j. Dz.U. 2026 poz. 783) – mieści się to w art. 827 § 2 k.c., który wyjaśnienie przywołuje, więc nie wprowadza w błąd.",
+      "suggestedFix": "Poprawka nie jest konieczna. Opcjonalnie w whyCorrect: „Regułę dla ubezpieczeń majątkowych zawiera art. 827 § 1 Kodeksu cywilnego (KC).”"
+    }
+  ]
+}

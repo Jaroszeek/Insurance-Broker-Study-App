@@ -1,0 +1,37 @@
+{
+  "batch": 28,
+  "results": [
+    {
+      "id": "q_000213",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych; odpowiedź (brak zasady proporcji) pewna, pozostałe trzy opcje obalone poprawnie. Sprawdzono w PDF pobranych 18.12.2026 (HTTP 200): OWU PZU mienia od ognia i innych żywiołów (UZ/333/2020 ze zm. UZ/296/2023; strona produktu pzu.pl nadal linkuje plik 1549138 „do ofert od 18.11.2023 r.”) § 2 pkt 57 i 58, § 7 ust. 11, § 8 ust. 19, § 19 ust. 11 i ust. 13 pkt 1; OWU Chubb ogień I/2026 (umowy od 13.02.2026) § 20 ust. 2 – brzmienie zgodne z wyjaśnieniem; poprawka z fix1 (uzupełnienie sumy „za zgodą ubezpieczyciela, opłacając składkę uzupełniającą”) wiernie oddaje § 7 ust. 11. Art. 824 § 1 KC (t.j. DU/2026/795) istnieje i obowiązuje. Uwaga drobna: ostatnie zdanie whyCorrect podaje regułę z art. 824 § 1 KC bez zastrzeżenia „jeżeli nie umówiono się inaczej” (w q_000342 tej samej partii zastrzeżenie dodano); w kontekście pierwszego ryzyka zdanie jest prawdziwe, więc bez wpływu na poprawność. Forma OK (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter, linki działają).",
+      "suggestedFix": "Opcjonalnie w ostatnim zdaniu whyCorrect: „…do wysokości sumy ubezpieczenia, która – jeżeli nie umówiono się inaczej – jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego)”."
+    },
+    {
+      "id": "q_000276",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Rachunek 2 mln zł × 6/8 = 1,5 mln zł poprawny; próg 120% (7,2 mln zł, 8/6 ≈ 133%) policzony poprawnie. Sprawdzono w PDF (HTTP 200): OWU PZU ogień § 2 pkt 58, § 19 ust. 11 („w takim stosunku (proporcji) do wysokości powstałej szkody, w jakim przyjęta suma ubezpieczenia pozostaje do faktycznej wartości ubezpieczonego mienia, jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia”) i ust. 13 pkt 1–3 (pierwsze ryzyko; szkoda do 10 000 PLN; wartość do 120% sumy); OWU Chubb ogień I/2026 § 20 ust. 2 (proporcja; wyjątek 10% przy wartości odtworzeniowej i pierwsze ryzyko) – zgodne. Poprawki z fix1 w whyOthersWrong (wyjątki od proporcji; 1 mln zł = suma równa 50% wartości) są rzetelne. Forma OK (summary 1 zdanie, whyCorrect 4 zdania, trzy pozostałe opcje omówione, brak odwołań do liter).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000299",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono w PDF (HTTP 200): OWU Chubb ogień I/2026 § 6 ust. 6 pkt 5 (wiatr ≥ 17,5 m/s zdolny wyrządzić masowe szkody; potwierdzenie IMGW; w razie braku możliwości jego uzyskania „stan faktyczny i rozmiar szkód w miejscu ich powstania lub w sąsiedztwie, świadczący wyraźnie o działaniu huraganu”; pojedyncze szkody tylko gdy rodzaj i rozmiar świadczą o wietrze ≥ 17,5 m/s) oraz OWU PZU Dom UZ/218/2026 z 16.09.2026 r. § 2 pkt 17 (≥ 13,8 m/s ustalane przez IMGW; przy braku opinii IMGW – stan faktyczny i rozmiar szkód w miejscu powstania lub w bezpośrednim sąsiedztwie); strona produktu pzu.pl opisuje plik 1576463 jako „obowiązujące od 1.10.2026 r.”. Wyjaśnienie po fix1 nie przedstawia już 17,5 m/s jako standardu rynkowego. Reguła dowodu zastępczego jest zgodna w sprawdzonych OWU, a pozostałe opcje („wyłącznie” IMGW, oświadczenie ubezpieczonego, wyłączenie odpowiedzialności) są błędne w każdym z nich, więc odpowiedź nie jest sporna. Forma OK (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000342",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Brak błędów merytorycznych; odpowiedź (3 mln zł + 2 mln zł, łącznie 5 mln zł) pewna. Sprawdzono w PDF (HTTP 200): OWU PZU mienia od wszystkich ryzyk (UZ/333/2020 ze zm. UZ/296/2023; strona produktu nadal linkuje plik 1549134) § 2 pkt 54 (limit stanowi górną granicę odpowiedzialności z tytułu szkód, których dotyczy), § 7 ust. 9 pkt 3 („limitami odpowiedzialności na jeden i wszystkie wypadki ubezpieczeniowe, które zaszły w okresie ubezpieczenia”) i ust. 11 (pierwsze ryzyko; obniżenie o wypłaty; uzupełnienie za zgodą PZU i składką uzupełniającą; nie dotyczy sum stałych); OWU Chubb Budowa/Montaż I/2026 § 16 ust. 1–2 (suma gwarancyjna w sekcji OC „na jedno i na wszystkie zdarzenia powstałe w okresie ubezpieczenia”); art. 824 § 1 KC oddany z zastrzeżeniem „jeżeli nie umówiono się inaczej” – wszystko zgodne. Uwaga drobna (styl): w whyOthersWrong dla rozliczenia 3 + 4 mln zł słowo „tylko” jest zbyt kategoryczne – taka wypłata byłaby możliwa także przy wyższym limicie łącznym albo po uzupełnieniu limitu, o którym mowa w whyCorrect; nie zmienia to wniosku. Zdania whyCorrect są długie, ale mieszczą się w limicie (5 zdań). Brak odwołań do liter.",
+      "suggestedFix": "Opcjonalnie w whyOthersWrong.o1 pierwsze zdanie: „Takie rozliczenie byłoby możliwe, gdyby 5 mln zł było limitem wyłącznie „na jedno zdarzenie”, a nie zarazem limitem łącznym na cały okres ubezpieczenia.”"
+    }
+  ]
+}

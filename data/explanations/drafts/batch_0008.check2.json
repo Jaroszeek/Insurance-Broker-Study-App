@@ -1,0 +1,45 @@
+{
+  "batch": 8,
+  "results": [
+    {
+      "id": "q_000048",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Verified in t.j. Dz.U. 2026 poz. 783: art. 12 ust. 1 and 2 (quoted accurately; Rozdział 1 „Przepisy ogólne”), art. 4 pkt 1, art. 6, art. 22 ust. 1, art. 33 (pkt 1–12, no ground related to an unpaid instalment; pkt 4 refers to art. 31 ust. 1 and 4, which concern termination by the new owner / the owner regaining possession; pkt 12 added by DU/2025/1843 concerns research permits for automated vehicles), art. 39 ust. 1 and 2 (now described correctly, each ustęp separately). Art. 814 § 3 KC verified in t.j. Dz.U. 2026 poz. 795 (contract/OWU must provide for it + call for payment with a 7-day warning). DU/2025/1843 art. 3 does not touch art. 12; DU/2026/507 (KC, from 2028-11-01) irrelevant. No other option can be correct: art. 12 ust. 2 settles the matter and art. 6 neutralises a contrary contract term. Both check1 defects are fixed. Form OK: summary 1 sentence, whyCorrect 4 sentences, three other options, no letter/position references. Note only: https://eli.gov.pl/eli/DU/2003/1152 answered HTTP 200 and HTTP 500 intermittently during the check (server-side instability; it is the canonical ELI address used across the library) – no change needed.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000053",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "whyOthersWrong.o3, last sentence, is imprecise against the cited document in two ways. (1) It says the periods of clauses 003, 004 and 201 „liczy się dopiero od odbioru lub rozpoczęcia eksploatacji”. Klauzula nr 003 itself states: „Jeżeli do umowy ubezpieczenia włączono Klauzulę 004 okres konserwacji prostej rozpoczyna się z dniem zakończenia okresu konserwacji rozszerzonej” – so with both clauses included the two maintenance periods run one after the other, not both from acceptance. (2) It reads as an exhaustive list („Czas po odbiorze można objąć tylko dodatkowymi klauzulami – w OWU PZU są to klauzule … 003 i 004 … oraz … 201”), while whyOthersWrong.o4 of the same explanation names Klauzula 116 as another extension covering a section after its acceptance – internally inconsistent. Everything else verified against the PDF downloaded from the cited URL (HTTP 200, 23 pages; title page lists uchwała UZ/415/2008 with changes up to UZ/215/2018): § 18 ust. 2 pkt 1 (end of the insurance period stated in the contract, not later than final acceptance or start of operation, whichever is earlier; applied separately to a part or stage), Klauzula 004, 201 (own „okres gwarancji” from acceptance/start of operation), 116 (damage to completed sections caused by works on other, unfinished parts). Answer o2 stands: it follows from the stem plus the „whichever is earlier” rule and no other option is defensible. Form OK: summary 1 sentence, whyCorrect 4 sentences, no letter references. check1 defects are fixed.",
+      "suggestedFix": "Replace whyOthersWrong.o3 with: „Okres gwarancji wykonawcy nie jest objęty podstawową ochroną CAR, bo kończy się ona najpóźniej z odbiorem robót lub rozpoczęciem ich eksploatacji. Czas po odbiorze można objąć tylko dodatkowymi klauzulami – w OWU PZU służą do tego m.in. klauzule konserwacyjne nr 003 i 004 (ochrona w okresie konserwacji) oraz klauzula nr 201 (szkody w okresie gwarancji wskutek błędów projektowych, wad materiałowych lub wadliwego wykonania). Okresy z tych klauzul zaczynają się najwcześniej z odbiorem lub rozpoczęciem eksploatacji; jeżeli włączono obie klauzule konserwacyjne, okres konserwacji prostej (nr 003) zaczyna się dopiero po zakończeniu okresu konserwacji rozszerzonej (nr 004).”"
+    },
+    {
+      "id": "q_000057",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "whyCorrect sentence 2 defines the maintenance period for both clauses 003 and 004 as „czas po odbiorze, liczony od ostatecznego odbioru robót albo rozpoczęcia ich eksploatacji”. For clause 004 this is exact, but Klauzula nr 003 adds: „Jeżeli do umowy ubezpieczenia włączono Klauzulę 004 okres konserwacji prostej rozpoczyna się z dniem zakończenia okresu konserwacji rozszerzonej”. The definition as written makes a learner think both periods always run together from acceptance – an imprecise definition of a term the explanation is built on. Everything else verified against the cited PDF: Klauzula 003 (only damage caused by the insured while performing maintenance/guarantee duties on site), Klauzula 004 ust. 1 pkt 1 and 2 (plus damage revealed in the maintenance period and resulting from an insured event that occurred at the insured location in the insurance period), Klauzula 115 (design errors), § 7 ust. 1 pkt 4 (design errors excluded without it), Klauzula 201 (separate extension: design errors, material/casting defects, faulty workmanship in the guarantee period), Klauzula 72 godzin (damage within any 72-hour window from one event = one insured event). check1 defects are fixed (claim limited to PZU OWU and OWU with the same numbering; 201 distinguished). Answer o3 stands: it is the only listed extension whose scope (pkt 2) matches the investor's requirement; 003 expressly does not. Form OK: summary 1 sentence, whyCorrect 5 sentences, no letter references.",
+      "suggestedFix": "Replace whyCorrect sentence 2 with: „Okres konserwacji to wskazany w umowie ubezpieczenia czas po odbiorze: zaczyna się z chwilą ostatecznego odbioru robót albo rozpoczęcia ich eksploatacji, zależnie od tego, co nastąpi wcześniej, a jeżeli do umowy włączono obie klauzule, okres konserwacji prostej zaczyna się dopiero z końcem okresu konserwacji rozszerzonej.” (whyCorrect stays at 5 sentences)."
+    },
+    {
+      "id": "q_000058",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Verified in t.j. Dz.U. 2026 poz. 783: art. 38 ust. 1 pkt 1–4 (pkt 3 names „papierów wartościowych” expressly; pkt 2 with its „chyba że” counter-exception; pkt 4 environment) and ust. 2 (leasing from the same lessor / transfer of ownership as security / retention of title for the same creditor), art. 9 ust. 2 (intentional damage and gross negligence covered in insurance under art. 4 pkt 1 and 2), art. 43 pkt 1 (recourse against the driver who caused damage intentionally), art. 34 ust. 2 pkt 2 (bezpośrednie załadowywanie lub rozładowywanie) and pkt 3 (zatrzymanie lub postój). DU/2025/1843 art. 3 does not change any of these. No other option can be correct. The check1 defect (exclusions listed without their statutory limits) is fixed. Form OK: summary 1 sentence, whyCorrect 4 sentences, three other options, no letter references. ELI URL: same intermittent HTTP 500/200 as noted for q_000048 – no change needed.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000063",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": true,
+      "problems": "Text is accurate and does not overstate certainty; the ANSWER is not settled by the sources, so the proposed status „confirmed” does not fit – show as needs_review. Reason: no KNF key, and the only cited source contradicts the fact pattern: a crane is a „maszyna budowlana” (§ 2 pkt 9) insurable under Rozdział I (§ 3 ust. 1 pkt 3), so damage to it is excluded from the liability part both by § 14 ust. 1 pkt 5 and by Klauzula 002 pkt 1 – even with cross liability included. o1 is the best option only as a necessary condition („tylko jeżeli”); „nigdy, niezależnie od treści polisy” is rightly rejected because the parties may depart from the OWU (§ 1 ust. 3). The explanation says all of this openly (whyCorrect sentences 4–5, whyOthersWrong.o3) and nowhere suggests that the clause alone gets this crane claim paid. Verified against the cited PDF: § 12 ust. 1, § 14 ust. 1 pkt 5, § 14 ust. 2 pkt 1, Klauzula 002 with both exclusions, § 2 pkt 9, § 3 ust. 1 pkt 3, § 1 ust. 3, § 21 ust. 1; in KC (t.j. Dz.U. 2026 poz. 795): art. 822 § 4 and art. 817 § 1. All check1 points are fixed. Form OK: summary 1 sentence, whyCorrect 5 sentences, three other options, no letter references.",
+      "suggestedFix": "No text change required. Set status needs_review (the draft's own notes recommend it)."
+    }
+  ]
+}

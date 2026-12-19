@@ -1,0 +1,85 @@
+{
+ "batch": 49,
+ "results": [
+  {
+   "id": "q_000437",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (0,5 mln zł × 10/20 = 0,25 mln zł) poprawna i pewna. Zweryfikowano w pobranych PDF (HTTP 200): OWU PZU all risks (plik 1549134) § 19 ust. 11 i ust. 13 pkt 1–3, § 7 ust. 1 pkt 1 lit. a (budynki tylko na sumy stałe); OWU Chubb all risks I/2026 § 16 ust. 2 (tolerancja 10% dla wartości odtworzeniowej, wyłączenie dla pierwszego ryzyka) – brzmienie zgodne z wyjaśnieniem. Błąd w whyOthersWrong.o1: „Pełne pokrycie szkody częściowej należałoby się tylko przy prawidłowej sumie ubezpieczenia, w ubezpieczeniu na pierwsze ryzyko albo przy wyraźnym umownym zniesieniu zasady proporcji” – wyliczenie z „tylko” pomija wyjątki z powołanych OWU, które whyCorrect tego samego wyjaśnienia samo wymienia (§ 19 ust. 13 pkt 2–3 OWU PZU: szkoda do 10 000 zł, wartość mienia do 120% sumy; § 16 ust. 2 OWU Chubb: zaniżenie do 10%). W tych przypadkach suma jest zaniżona, nie ma pierwszego ryzyka ani osobnej klauzuli znoszącej proporcję, a szkodę pokrywa się w całości. Analogiczne zdanie oceniono jako major w batch 28 (q_000276). Drobne: dopisek „do ofert od 18.11.2023 r.” w nazwie źródła nie wynika z samego PDF (to etykieta ze strony produktu PZU, potwierdzona w recenzjach batch 28 i 44; tu nie sprawdzano jej ponownie). Forma OK (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter).",
+   "suggestedFix": "whyOthersWrong.o1: „Pełne pokrycie szkody częściowej należałoby się przy prawidłowej sumie ubezpieczenia, w ubezpieczeniu na pierwsze ryzyko albo wtedy, gdy umowa wyłącza zasadę proporcji – w całości (klauzula znosząca proporcję) lub w określonych przypadkach (np. w OWU PZU przy szkodzie do 10 000 zł albo gdy wartość mienia nie przekracza 120% sumy ubezpieczenia). Żaden z tych przypadków tu nie zachodzi: suma stanowi połowę faktycznej wartości budynku, więc wypłata zostaje proporcjonalnie zmniejszona.”"
+  },
+  {
+   "id": "q_000441",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź pewna. Zweryfikowano: OWU PZU all risks § 2 pkt 60 (i pkt 61 – sumy stałe), § 7 ust. 8 i 11, § 8 ust. 18, § 19 ust. 1 i ust. 13 pkt 1; OWU Chubb all risks I/2026 § 2 pkt 14, § 16 ust. 2; art. 824 § 1 KC (t.j. Dz.U. 2026 poz. 795; oczekująca zmiana Dz.U. 2026 poz. 507 dotyczy spółki cywilnej i wchodzi w życie 1.11.2028). Drobne: (1) w whyOthersWrong.o1 art. 824 § 1 KC oddano bez zastrzeżenia „jeżeli nie umówiono się inaczej” („nie może przekroczyć”); (2) § 19 ust. 1 OWU PZU jest powołany w tekście, a nie ma go w sources. Forma OK (summary 1 zdanie, whyCorrect 4 zdania).",
+   "suggestedFix": "Opcjonalnie o1: „Co do zasady odszkodowanie nie przekracza sumy ubezpieczenia, bo – jeżeli nie umówiono się inaczej – jest ona górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.; § 19 ust. 1 OWU PZU).” Dodać § 19 ust. 1 OWU PZU all risks do sources."
+  },
+  {
+   "id": "q_000455",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano: art. 824 § 1 KC; OWU PZU ogień (plik 1549138, HTTP 200) § 19 ust. 1 (odszkodowanie w granicach sumy ubezpieczenia), ust. 4 (warunek odtworzenia w 12 miesięcy) i ust. 11 (proporcja „jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia”). Oba sposoby liczenia dają 2 mln zł, której nie ma wśród podanych kwot; innej odpowiedzi nie da się obronić. Uwaga bez wpływu na wynik: OWU PZU bada niedoubezpieczenie według wartości z dnia zawarcia umowy (zadanie jej nie podaje), ale limit sumy ubezpieczenia i tak daje 2 mln zł – wyjaśnienie trafnie zaznacza, że wynik nie zależy od zastosowania proporcji. Odmienne postanowienie umowne zaznaczono w o1. Forma OK (summary 1 zdanie, whyCorrect 5 zdań).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000456",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź pewna. Zweryfikowano: § 19 ust. 2 pkt 2 obu OWU PZU (dosłownie: „zmniejsza się o wartość pozostałości, które mogą być przeznaczone do dalszego użytku, przeróbki, odbudowy lub sprzedaży”), § 16 pkt 2 i § 5 ust. 4 pkt 1 OWU PZU all risks, § 16 ust. 1 pkt 2 OWU Chubb all risks, art. 824[1] § 1 i art. 828 § 1 KC. Pozostanie pozostałości przy ubezpieczonym jest wnioskiem z mechanizmu potrącenia (OWU nie mówią tego jednym zdaniem) – tekst tego nie przesadza. Drobne: (1) art. 824[1] § 1 KC powołany bez „o ile nie umówiono się inaczej”; (2) w o3 „może zwrócić” jest słabsze niż § 5 ust. 4 pkt 1 OWU PZU, według którego PZU „pokrywa” koszty uprzątnięcia pozostałości (do 10% wartości szkody, nie więcej niż 1 000 000 zł na wszystkie szkody w okresie ubezpieczenia). Forma OK (summary 1 zdanie, whyCorrect 4 zdania).",
+   "suggestedFix": "Opcjonalnie: w whyCorrect „…świadczenie z ubezpieczenia majątkowego, o ile nie umówiono się inaczej, nie może być wyższe od poniesionej szkody (art. 824[1] § 1 k.c.)”; w o3 „Koszty uprzątnięcia i utylizacji pozostałości ubezpieczyciel pokrywa w ramach limitu (§ 5 ust. 4 pkt 1 tych OWU)…”."
+  },
+  {
+   "id": "q_000458",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna i pewna. Zweryfikowano § 19 ust. 11 i ust. 13 pkt 1–3 OWU PZU all risks oraz § 16 ust. 2 OWU Chubb all risks. Przykład liczbowy (mienie 1 mln zł, suma 800 tys. zł, szkoda 100 tys. zł → 80 tys. zł) jest zgodny z powołanymi OWU (wartość = 125% sumy, czyli ponad próg 120%; zaniżenie 20% ponad próg 10%; szkoda ponad 10 000 zł). Błąd w whyOthersWrong.o1: „Zasada proporcji dotyczy każdej szkody” – stwierdzenie zbyt kategoryczne i sprzeczne z powołanym w tym samym wyjaśnieniu § 19 ust. 13 pkt 2–3 OWU PZU (proporcji nie stosuje się przy szkodzie do 10 000 zł ani gdy wartość mienia nie przekracza 120% sumy) oraz z tolerancją 10% z § 16 ust. 2 OWU Chubb. Sens zdania jest taki, że zasada obejmuje zarówno szkody częściowe, jak i całkowite – tak należy to napisać. Forma OK (summary 1 zdanie, whyCorrect 5 zdań).",
+   "suggestedFix": "whyOthersWrong.o1: „Zasada proporcji obejmuje zarówno szkody częściowe, jak i całkowite, a największe znaczenie ma właśnie przy częściowych. Przy szkodzie całkowitej wynik proporcji i tak równa się sumie ubezpieczenia, która jest górną granicą wypłaty.”"
+  },
+  {
+   "id": "q_000459",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (utrata zysku: BI/ALOP) poprawna i pewna – pozostałe trzy opcje dotyczą szkód rzeczowych. Zweryfikowano: OWU Chubb MLOP I/2026 § 2 ust. 1 pkt 16, § 6 ust. 2 pkt 7, § 20 ust. 6; PZU Q&A utrata zysku cz. 2 pyt. 9 („czasowa franszyza dniowa”, 20 tys. zł × 5 dni); prezentacja PZU (slajd z okresem wyczekiwania); PZU Q&A inwestycja budowlana pyt. 7 (dział III – ALOP); OWU Chubb CAR/EAR § 11 ust. 2 pkt 2, klauzule 003, 004, 100. Błędy: (1) whyCorrect: „udział własny ubezpieczonego wyraża się w dniach, a nie w złotych” – zbyt kategoryczne i sprzeczne z powołanym § 20 ust. 6 OWU Chubb MLOP, który najpierw potrąca zwykłe franszyzy redukcyjne „w wysokości wskazanej w polisie”, a okres wyczekiwania stosuje tylko, „jeżeli” wskazano go w polisie; także aktualne OWU PZU utraty zysku (UZ/137/2026, plik 1573076, § 2 ust. 1 pkt 1) definiują franszyzę redukcyjną jako kwotową lub procentową, która „może być” ustalona jako średnia dzienna szkoda × liczba dni. Ponadto „udział własny” to w OWU PZU odrębne pojęcie (procent odszkodowania – § 2 pkt 65 OWU all risks), a nie franszyza. (2) Twierdzenie, że ALOP posługuje się franszyzą czasową, nie ma żadnego źródła w sources (materiał PZU potwierdza tylko istnienie działu III) – jest prawdziwe (IMIA WGP 11(00), pkt 1.2.2: „A time excess of a sufficient length must be agreed”), ale trzeba dodać źródło. (3) whyOthersWrong.o2/o3/o4: „franszyzę redukcyjną wyrażoną kwotą”, „ustaloną kwotowo”, „z franszyzą kwotową” – powołane postanowienia tego nie mówią: § 11 ust. 2 pkt 2 OWU Chubb CAR/EAR to franszyza redukcyjna „w wysokości określonej w polisie, ustalona odrębnie dla poszczególnych ryzyk i/lub przedmiotów ubezpieczenia”, klauzule 003 i 004 ust. 2 stanowią tylko, że franszyzę określa się w polisie, a klauzula 100 w ogóle nie wspomina o franszyzie. (4) Cytowanie: definicja okresu wyczekiwania to § 2 ust. 1 pkt 16 (nie „§ 2 pkt 16”). Forma OK (summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter).",
+   "suggestedFix": "whyCorrect, zdanie 1: „W ubezpieczeniu utraty zysku szkodą jest strata finansowa narastająca z każdym dniem przestoju, dlatego franszyzę najczęściej określa się w dniach (okres wyczekiwania), choć OWU dopuszczają też zwykłą franszyzę kwotową lub procentową.” Poprawić cytat na „§ 2 ust. 1 pkt 16”. Koniec whyCorrect: „…jako ubezpieczenie straty finansowej również posługuje się franszyzą czasową (time excess) – opracowanie IMIA WGP 11(00) zaleca uzgodnienie w polisie ALOP odpowiednio długiej franszyzy czasowej.” Dodać do sources: IMIA – WGP 11 (00) E, „Risk Control and Claims Handling in Advance Loss of Profits Insurance (ALOP)”, pkt 1.2.2, https://www.imia.com/wp-content/uploads/2023/07/IMIA-WGP-011-00-AlOP-Risk-control-and-claims-handling-.pdf (HTTP 200); opcjonalnie OWU utraty zysku PZU SA (uchwała UZ/137/2026 z 7.07.2026), § 2 ust. 1 pkt 1, https://www.pzu.pl/_fileserver/item/1573076. o2: „…OWU ustalają dla niej okres konserwacji i franszyzę redukcyjną określaną w polisie (klauzule 003 i 004 OWU Chubb CAR/EAR), potrącaną od wysokości szkody, a nie franszyzę czasową.” o3: „…od szkody potrąca się franszyzę redukcyjną w wysokości określonej w polisie, ustalaną odrębnie dla poszczególnych ryzyk lub przedmiotów ubezpieczenia (§ 11 ust. 2 pkt 2 OWU Chubb CAR/EAR).” o4: „…(np. klauzula 100 OWU Chubb CAR/EAR) i rozliczane jak inne szkody w mieniu – z franszyzą redukcyjną potrącaną od wysokości szkody (§ 11 ust. 2 pkt 2).”"
+  },
+  {
+   "id": "q_000462",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź pewna. Zweryfikowano: OWU PZU all risks § 2 pkt 78 i 83, § 6 ust. 1 pkt 9 lit. a, § 6 ust. 3 pkt 3 lit. a; OWU PZU ogień § 2 pkt 74, § 4 ust. 2 pkt 1, 6 i 7, § 6 ust. 1 pkt 5 i pkt 9 lit. a – brzmienie zgodne z wyjaśnieniem. Drobne: (1) definicja powodzi w o3 to parafraza § 2 pkt 43 OWU PZU ogień (§ 2 pkt 45 OWU all risks) – przepisu nie powołano; (2) wyłączenie z § 6 ust. 1 pkt 9 lit. a działa tylko wtedy, gdy obowiązek konserwacji należał do ubezpieczonego i zaniedbanie miało wpływ na szkodę – tekst pomija te warunki, ale „zwykle” w summary i „najprawdopodobniej” w pytaniu to równoważą. Forma OK (summary 1 zdanie, whyCorrect 4 zdania).",
+   "suggestedFix": "Opcjonalnie: w o3 dopisać „(definicja: § 2 pkt 43 OWU PZU od ognia i innych żywiołów)”; w whyCorrect po „dachu” dodać „jeżeli konserwacja należała do ubezpieczonego”."
+  },
+  {
+   "id": "q_000494",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna i pewna. Zweryfikowano: § 4 ust. 1 rozporządzenia MF z 18.05.2018 r. (t.j. Dz.U. 2025 poz. 1466, bez późniejszych zmian, obowiązuje): 1 564 610 euro na jedno zdarzenie i 2 315 610 euro na wszystkie zdarzenia, w okresie nie dłuższym niż 12 miesięcy; OWU PZU all risks § 7 ust. 9 pkt 3, § 8 ust. 19, § 19 ust. 14; OWU Chubb CAR/EAR § 16 ust. 2. Błąd w whyOthersWrong.o1: „Franszyza to udział własny ubezpieczonego potrącany z odszkodowania” – nieścisła definicja. Powołane OWU PZU rozróżniają franszyzę redukcyjną (§ 2 pkt 16: wartość kwotowa, procentowo-kwotowa albo procentowa, o którą pomniejsza się każde odszkodowanie) i udział własny (§ 2 pkt 65: kwota wyrażona procentowo w stosunku do odszkodowania), a franszyzy integralnej w ogóle nie potrąca się z odszkodowania. Rozróżnienie franszyza integralna / redukcyjna / udział własny jest typowym tematem egzaminu, więc zdanie może wprowadzić w błąd. Drobne: § 5 ust. 4 pkt 1 OWU PZU figuruje w sources, a nie jest użyty w tekście. Forma OK (summary 1 zdanie, whyCorrect 4 zdania).",
+   "suggestedFix": "whyOthersWrong.o1: „Franszyza redukcyjna to kwota, o którą pomniejsza się każde odszkodowanie (§ 2 pkt 16 i § 19 ust. 14 OWU PZU od wszystkich ryzyk), czyli część szkody ponoszona przez samego ubezpieczonego, a agregat to limit odpowiedzialności ubezpieczyciela. Suma franszyz z całego roku nie jest agregatem rocznym.” W sources dopisać § 2 pkt 16; § 5 ust. 4 pkt 1 usunąć albo wykorzystać jako przykład limitu „na wszystkie szkody powstałe w okresie ubezpieczenia”."
+  },
+  {
+   "id": "q_000501",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano: § 7 ust. 11 i 12 obu OWU PZU (konsumpcja sumy i limitów w pierwszym ryzyku, uzupełnienie za zgodą PZU za składką uzupełniającą, ochrona od dnia następnego po zapłacie; zasada nie dotyczy sum stałych) oraz § 17 ust. 2 OWU Chubb all risks (wypłata nie zmniejsza sumy przy sumach stałych) – brzmienie zgodne z wyjaśnieniem. Uwaga: żadne z powołanych OWU nie zawiera klauzuli o tej nazwie, a definicji słownikowej (IRMI) nie udało się otworzyć (HTTP 403); wyjaśnienie nie przypisuje jednak OWU niczego, czego w nich nie ma, i nie przesadza pewności. Żadna z pozostałych opcji (waloryzacja składki, automatyczne przedłużenie polisy, malejąca franszyza) nie opisuje przywrócenia sumy ubezpieczenia, więc odpowiedź nie budzi wątpliwości. Forma OK (summary 1 zdanie, whyCorrect 4 zdania).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000512",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna i pewna (pozostałe opcje opisują inne mechanizmy). Zweryfikowano: § 6 ust. 4 OWU Chubb all risks, § 9 ust. 1–2 i § 2 pkt 74 OWU PZU all risks, PZU Q&A utrata zysku cz. 1 pyt. 40 (wzrost sumy maks. do 25%, składka depozytowa – potwierdzone też w aktualnych OWU PZU utraty zysku UZ/137/2026, § 6 ust. 3 i § 10 ust. 1), § 20 ust. 5 pkt 1 OWU Chubb MLOP. Błąd w whyCorrect: „Jeśli tego nie zrobi, przy szkodzie grozi mu proporcjonalne obniżenie odszkodowania z powodu niedoubezpieczenia (§ 19 ust. 11 OWU PZU)” – powołany przepis tego nie potwierdza. OWU PZU bada niedoubezpieczenie według wartości mienia „w dniu zawarcia umowy” (§ 19 ust. 11, § 19 ust. 13 pkt 3, § 7 ust. 3–4), więc sam wzrost cen w trakcie umowy nie uruchamia tam proporcji (skutkiem jest tylko to, że wypłata nie przekroczy sumy ubezpieczenia). Zdanie potwierdza natomiast § 16 ust. 2 OWU Chubb all risks, który porównuje sumę z faktyczną wartością mienia „w dniu powstania szkody”. Drobne: whyOthersWrong.o4 polemizuje z przywracaniem sumy ubezpieczenia, a opcja mówi o „aktualizacji wartości mienia po szkodzie” – warto odnieść się do treści opcji. Forma OK (summary 1 zdanie, whyCorrect 5 zdań).",
+   "suggestedFix": "whyCorrect, zdanie 3: „Jeśli tego nie zrobi, przy szkodzie grozi mu proporcjonalne obniżenie odszkodowania z powodu niedoubezpieczenia – np. § 16 ust. 2 OWU Chubb porównuje sumę ubezpieczenia z faktyczną wartością mienia w dniu powstania szkody (OWU PZU badają niedoubezpieczenie według wartości z dnia zawarcia umowy – § 19 ust. 11 – ale i tam wypłata nie przekroczy sumy ubezpieczenia).” Dodać do sources § 16 ust. 2 OWU Chubb all risks; opcjonalnie OWU utraty zysku PZU SA (UZ/137/2026), § 6 ust. 3 i § 10 ust. 1, https://www.pzu.pl/_fileserver/item/1573076. Opcjonalnie o4: „Klauzula indeksacyjna nie aktualizuje wartości mienia po szkodzie – działa niezależnie od szkody i podwyższa sumę ubezpieczenia w trakcie umowy. Z sytuacją po szkodzie wiąże się inna klauzula: automatycznego odnowienia (przywrócenia) sumy ubezpieczenia po wypłacie odszkodowania.”"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "batch": 81,
+ "results": [
+  {
+   "id": "q_000712",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 32 ust. 1 pkt 4 ustawy o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12) zacytowany dosłownie i rozstrzyga odpowiedź (liczba „wystarczająca do opracowania rekomendacji najwłaściwszej umowy”; brak progu liczbowego; rezygnacja z porady w formie dokumentowej). Jedyna późniejsza zmiana, DU/2026/644 (art. 17, wejście w życie 10.01.2030), dodaje tylko art. 3 ust. 1 pkt 18a i art. 87 ust. 5a–5b. Drugi solver zgodny. Wszystkie trzy uzasadnienia odrzuceń poprawne, forma w normie.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000722",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź zgodna z kluczem KNF. Sprawdzone: art. 29 ust. 1 (odesłanie wyłącznie do art. 34 ust. 4 pkt 1 lit. a–e + wpis do rejestru brokerów), art. 34 ust. 4 pkt 1 lit. a–g (pełna zdolność, niekaralność, rękojmia, wykształcenie średnie lub średnie branżowe, egzamin albo zwolnienie; lit. f: co najmniej 2 lata w okresie 8 lat przed wnioskiem; lit. g: OC), art. 28 ust. 1 (polisa brokera obejmuje szkody osób, przy pomocy których działa) – brzmią tak, jak podano. Tylko drobiazg: zdanie o znaczeniu „rękojmi” to objaśnienie własne (ustawa pojęcia nie definiuje); jest oznaczone „w uproszczeniu”, więc nie wprowadza w błąd, ale można to powiedzieć wprost.",
+   "suggestedFix": "Opcjonalnie w whyCorrect: „Ustawa nie definiuje rękojmi (art. 34 ust. 4 pkt 1 lit. c); w uproszczeniu chodzi o to, że dotychczasowe postępowanie danej osoby pozwala zaufać, iż będzie działać uczciwie i profesjonalnie.”"
+  },
+  {
+   "id": "q_000732",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa: art. 32 ust. 1 pkt 7 (wysokość honorarium z pkt 6 lit. a, a gdy to niemożliwe – metoda wyliczenia), pkt 6 (tylko charakter wynagrodzenia), pkt 5 (próg 10% głosów dotyczy akcji/udziałów) i ust. 2 (wskaźnik kosztów dystrybucji przy grupie 3 działu I) brzmią tak, jak podano; żaden przepis ustawy (art. 9, art. 32) nie nakazuje brokerowi ujawniać wysokości prowizji. Drugi solver zgodny. Drobiazg: nawias opisujący grupę 3 działu I jako ubezpieczenia „związane z ubezpieczeniowym funduszem kapitałowym albo z indeksami” jest skrótem – załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej mówi o ubezpieczeniach związanych z UFK oraz takich, w których świadczenie jest ustalane „w oparciu o określone indeksy lub inne wartości bazowe”.",
+   "suggestedFix": "W whyCorrect zamienić nawias na: „(związanych z ubezpieczeniowym funduszem kapitałowym albo takich, w których świadczenie ustala się w oparciu o indeksy lub inne wartości bazowe)”."
+  },
+  {
+   "id": "q_000761",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa i pewna: art. 44 ust. 1 (oddział) i art. 48 ust. 1 (swoboda świadczenia usług) wprost wskazują otrzymanie przez organ nadzoru od właściwego organu państwa członkowskiego odpowiednich danych i informacji; art. 42 ust. 1, art. 44 ust. 2 i art. 48 ust. 2 zgodne z opisem; drugi solver zgodny. Błąd w uzasadnieniu odrzucenia opcji „uzyskanie zezwolenia Komisji Nadzoru Finansowego”: zdanie „wystarczy wpis do rejestru w państwie macierzystym (art. 42 ust. 1) i przekazanie danych do KNF przez organ tego państwa” jest nieścisłe dla działalności przez oddział. Zgodnie z art. 44 ust. 3–4 podmiot może rozpocząć działalność przez oddział dopiero po otrzymaniu od organu swojego państwa informacji o zasadach dobra ogólnego obowiązujących w Polsce (KNF przekazuje je w terminie miesiąca) i pod warunkiem ich przestrzegania, a gdy KNF ich nie przekaże – po upływie miesiąca od otrzymania danych przez KNF. Samo przekazanie danych „wystarcza” tylko w trybie art. 48. Tekst widoczny dla uczącego się nigdzie o tym nie wspomina (jest to tylko w polu notes), więc uczący się może błędnie odpowiedzieć na pytanie o moment rozpoczęcia działalności przez oddział.",
+   "suggestedFix": "W whyOthersWrong dla opcji o zezwoleniu KNF: „Pośrednik z innego państwa UE nie potrzebuje zezwolenia KNF – podstawą jest wpis do rejestru w państwie macierzystym (art. 42 ust. 1) oraz przekazanie KNF danych przez organ tego państwa (art. 44 ust. 1, art. 48 ust. 1). Zezwolenie KNF (art. 34) dotyczy podmiotów, które chcą zostać brokerami wpisanymi do polskiego rejestru brokerów.” Dodatkowo dopisać w whyCorrect jedno zdanie (zmieści się w limicie 6 zdań): „Przy oddziale podmiot może faktycznie rozpocząć działalność po otrzymaniu od organu swojego państwa informacji o zasadach dobra ogólnego obowiązujących w Polsce, a jeśli KNF nie przekaże ich w ciągu miesiąca – po upływie miesiąca od otrzymania danych przez KNF (art. 44 ust. 3–4).” i dodać art. 44 ust. 3–4 do sources."
+  },
+  {
+   "id": "q_000773",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa i rozstrzygnięta przez źródła: art. 84 ust. 2–4 ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783; zmiana DU/2025/1843 dotyczy art. 2, 23, 27 i dalszych, nie art. 22 ani 84) przypisuje kontrolę OC posiadaczy pojazdów, OC rolników i ubezpieczenia budynków rolniczych innym organom dokładnie tak, jak opisano (KNF wśród nich nie ma); art. 22 ust. 3 odsyła co do ubezpieczeń z art. 4 pkt 4 do ustaw odrębnych; po stronie brokera art. 28 ust. 1, art. 34 ust. 4 pkt 1 lit. g, art. 62 ust. 2 pkt 3, art. 70 ust. 1–2 i art. 84 ust. 2 ustawy o dystrybucji ubezpieczeń brzmią tak, jak podano. Potwierdzone, że ustawa nie zawiera dla brokerów odpowiednika art. 20 ust. 11 (jedyne wystąpienie zwrotu „kontroli spełnienia obowiązku zawarcia umowy” dotyczy agentów) – tekst tego nie udaje i wywodzi kompetencję KNF z nadzoru ogólnego, więc nie przecenia pewności. Drugi solver zgodny. Drobiazgi: (1) powołane w tekście art. 34 ust. 4 pkt 1 lit. g i art. 3 ust. 1 pkt 12 nie figurują w sources; (2) warto powiedzieć wprost, że osobnego przepisu o kontroli OC brokera nie ma, i wzmocnić wywód art. 39 ust. 1 pkt 1 (KNF cofa zezwolenie, gdy broker przestał spełniać wymogi ustawy).",
+   "suggestedFix": "Opcjonalnie: dodać do sources art. 34 ust. 4 pkt 1 lit. g i art. 3 ust. 1 pkt 12; w whyCorrect zastąpić zdanie o art. 84 ust. 2 zdaniem: „Ustawa nie ma dla brokerów osobnego przepisu o kontroli tej polisy (jak art. 20 ust. 11 dla agentów), ale KNF egzekwuje ten obowiązek w ramach nadzoru: za jego naruszenie może nakazać zaprzestanie naruszeń albo cofnąć zezwolenie (art. 84 ust. 2), a cofa je, gdy broker przestał spełniać wymogi ustawy (art. 39 ust. 1 pkt 1).”"
+  },
+  {
+   "id": "q_000780",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa i pewna: art. 34 ust. 4 (zezwolenie na wniosek osoby fizycznej albo osoby prawnej), art. 3 ust. 1 pkt 4 i 5, art. 19 ust. 3 pkt 2 ustawy o dystrybucji ubezpieczeń oraz art. 4 § 1 pkt 1–2 i art. 12 k.s.h. brzmią tak, jak podano (zmiany k.s.h. DU/2024/96, DU/2026/176, 187, 644 i 1440 nie dotykają art. 4 § 1 ani art. 12); drugi solver zgodny. Błąd w uzasadnieniu odrzucenia spółki akcyjnej: „może więc uzyskać zezwolenie brokerskie (art. 34 ust. 4 pkt 2), jeśli spełnia warunki dotyczące zarządu i ubezpieczenia OC” – wyliczenie warunków dla osoby prawnej jest niepełne. Art. 34 ust. 4 pkt 2 ma trzy warunki: lit. a (członkowie zarządu spełniają lit. a–d, a co najmniej połowa także lit. e i f albo ust. 8 lub 9), lit. b (umowa OC) oraz pominięty lit. c – udziały, o których mowa w art. 59 ust. 2 pkt 8, i bliskie powiązania z art. 59 ust. 2 pkt 9 nie mogą uniemożliwiać organowi nadzoru skutecznego sprawowania nadzoru. Zdanie bez „m.in.” sugeruje, że warunki są dwa (przy osobie fizycznej autor użył „m.in.”).",
+   "suggestedFix": "W whyOthersWrong dla spółki akcyjnej ostatnie zdanie zastąpić: „Jako osoba prawna może więc uzyskać zezwolenie brokerskie, jeśli spełnia warunki z art. 34 ust. 4 pkt 2: dotyczące członków zarządu, zawarcia umowy ubezpieczenia OC oraz tego, by struktura udziałów i bliskie powiązania nie uniemożliwiały KNF skutecznego sprawowania nadzoru.”"
+  },
+  {
+   "id": "q_000785",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa: art. 12 ust. 1 (co najmniej 15 godzin rocznie szkolenia zawodowego z tematów z załącznika), ust. 2 i ust. 3 (maksymalnie 8 godzin dziennie) brzmią tak, jak podano; DU/2026/644 nie zmienia art. 12. Drugi solver zgodny. Drobiazg: zdanie „Obowiązek powstaje z pierwszym dniem roku kalendarzowego następującego po roku wpisu do rejestru pośredników ubezpieczeniowych” jest prawdziwe dla osób wykonujących czynności brokerskie (i agencyjne), ale poprzednie zdanie wymienia w nawiasie także osoby wykonujące czynności dystrybucyjne zakładu ubezpieczeń, dla których art. 12 ust. 2 liczy termin od roku następującego po roku faktycznego rozpoczęcia tych czynności (nie są wpisywane do rejestru).",
+   "suggestedFix": "W whyCorrect doprecyzować: „Dla osób wykonujących czynności brokerskie obowiązek powstaje z pierwszym dniem roku kalendarzowego następującego po roku wpisu do rejestru pośredników ubezpieczeniowych (art. 12 ust. 2).”"
+  },
+  {
+   "id": "q_000798",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa: art. 3 ust. 1 pkt 12 i art. 62 ust. 2 pkt 3 ustawy o dystrybucji ubezpieczeń, art. 26 i art. 30 ust. 1 pkt 2 tej ustawy oraz art. 1 ust. 2 pkt 3, art. 3 ust. 4 pkt 1–2 i ust. 5 ustawy o nadzorze nad rynkiem finansowym (t.j. Dz.U. 2026 poz. 935; zmiany DU/2026/1003, 1098 i 1206 nie dotykają art. 1 ust. 2 pkt 3 ani art. 3) brzmią tak, jak podano. Drugi solver zgodny. Tylko uchybienie formalne: powołane w tekście art. 34 ust. 1, art. 70 i art. 84 ustawy o dystrybucji ubezpieczeń nie figurują w sources, a przykład rozporządzenia o OC brokerów nie ma wskazanej podstawy (art. 28 ust. 4).",
+   "suggestedFix": "Opcjonalnie: dodać do sources art. 34 ust. 1, art. 70, art. 84 i art. 28 ust. 4 ustawy o dystrybucji ubezpieczeń; w uzasadnieniu dla Ministra Finansów dopisać „(art. 28 ust. 4)” przy rozporządzeniu o obowiązkowym OC brokerów."
+  },
+  {
+   "id": "q_000806",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 4 ust. 3, 4 i 5, art. 3 ust. 1 pkt 8 i 15, art. 25, art. 27 ust. 1 i art. 30 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12) brzmią tak, jak podano; art. 4 ust. 4 rozstrzyga odpowiedź. Drugi solver zgodny. Trzy uzasadnienia odrzuceń poprawne, forma w normie.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000827",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 32 ust. 3 pkt 4 (10 lat od dnia zakończenia współpracy z klientem; w szczególności pełnomocnictwa i dokumenty dotyczące wynagrodzenia) oraz art. 32 ust. 5 pkt 1 (odpowiednie stosowanie ust. 3 pkt 4 do brokera reasekuracyjnego) brzmią tak, jak podano; brak późniejszych zmian tego przepisu. Drugi solver zgodny. Forma w normie.",
+   "suggestedFix": ""
+  }
+ ]
+}

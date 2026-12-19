@@ -1,0 +1,408 @@
+{
+  "batch": 198,
+  "questions": [
+    {
+      "id": "q_001876",
+      "answerOptionId": "o3",
+      "confidence": "medium",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Klauzula leeway wyłącza stosowanie zasady proporcji przy niedoubezpieczeniu, dopóki wartość mienia w dniu szkody nie przekracza sumy ubezpieczenia o więcej niż ustalony w klauzuli procent (np. 130% sumy).",
+        "whyCorrect": "Zasada proporcji oznacza, że przy niedoubezpieczeniu (gdy suma ubezpieczenia jest niższa od faktycznej wartości mienia) ubezpieczyciel zmniejsza odszkodowanie w takiej proporcji, w jakiej suma ubezpieczenia pozostaje do wartości mienia w dniu szkody (tak np. § 20 ust. 2 OWU Chubb (I/2026)). Klauzula leeway to dodatkowe postanowienie umowy, w którym ubezpieczyciel rezygnuje z tej redukcji, jeżeli niedoubezpieczenie nie przekracza ustalonego poziomu. Polska Izba Ubezpieczeń w swoim słowniku opisuje ją jako postanowienie umowy zawartej w systemie odpowiedzialności proporcjonalnej, które zwalnia ze stosowania zasady proporcji, jeśli niedoubezpieczenie nie przekracza z góry określonego poziomu, i które chroni klienta przed drobnymi błędami w oszacowaniu wartości mienia. Stąd dopisek „w określonych warunkach”: przy klauzuli leeway 130% proporcji nie stosuje się, dopóki wartość mienia nie przekracza 130% sumy ubezpieczenia.",
+        "whyOthersWrong": {
+          "o1": "Klauzula leeway nie dotyczy tego, kto reprezentuje ubezpieczającego (to wynika z przepisów o reprezentacji i z dokumentów rejestrowych). Reguluje sposób liczenia odszkodowania przy niedoubezpieczeniu.",
+          "o2": "Wzrost wartości mienia w trakcie umowy to typowa przyczyna niedoubezpieczenia, które klauzula łagodzi, ale istotą klauzuli leeway jest rezygnacja z zasady proporcji do określonego progu. Działa ona tak samo, gdy niedoubezpieczenie wynika z błędnego oszacowania wartości już przy zawarciu umowy.",
+          "o4": "Klauzula leeway nie wybiera rodzaju wartości (odtworzeniowej, rzeczywistej, księgowej), według której ustala się sumę ubezpieczenia i odszkodowanie – to określają umowa i OWU. Jej jedyną rolą jest złagodzenie skutków niedoubezpieczenia."
+        },
+        "sources": [
+          {
+            "act": "Polska Izba Ubezpieczeń – słownik pojęć, hasło „Leeway clause”",
+            "slug": null,
+            "provision": "hasło „Leeway clause”",
+            "url": "https://piu.org.pl/?p=11733",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+            "slug": null,
+            "provision": "§ 20 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Definicja PIU (angielska wersja słownika) podaje typowy próg niedoubezpieczenia 10–15%; w pytaniach egzaminacyjnych występuje zapis „leeway 130%”. OWU Chubb zawierają tolerancję 10% dla wartości odtworzeniowej, ale bez nazwy „leeway”. Część źródeł rynkowych opisuje leeway także jako ochronę wzrostu wartości mienia w okresie ubezpieczenia, więc opcja o zwiększeniu wartości mienia jest bliskim dystraktorem – warto porównać z kluczem KNF. Wyszukiwanie w sieci było ograniczone (wyczerpany limit), nie znaleziono polskiego OWU z klauzulą nazwaną „leeway”."
+    },
+    {
+      "id": "q_001878",
+      "answerOptionId": "o4",
+      "confidence": "medium",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Franszyza integralna eliminuje tylko szkody nieprzekraczające jej kwoty (wyższe płaci się w całości), a suma ubezpieczenia na pierwsze ryzyko jest górną granicą wypłat i zmniejsza się o wypłacone kwoty, więc łącznie można otrzymać 15 000 zł.",
+        "whyCorrect": "Franszyza integralna to kwota, do wysokości której świadczenie nie jest wypłacane, a powyżej której jest wypłacane w całości, bez potrącania franszyzy (słownik PIU). Szkoda 900 zł jest niższa od franszyzy 1000 zł, więc nie podlega wypłacie; trzy pozostałe szkody (5 000 + 6 000 + 5 000 zł) przekraczają franszyzę i kwalifikują się do wypłaty w pełnej wysokości, razem 16 000 zł. Zgodnie z art. 824 § 1 Kodeksu cywilnego, jeżeli nie umówiono się inaczej, suma ubezpieczenia stanowi górną granicę odpowiedzialności ubezpieczyciela. W systemie na pierwsze ryzyko (suma ustalona niezależnie od całej wartości mienia, zwykle na poziomie przewidywanej maksymalnej szkody) OWU przewidują konsumpcję sumy ubezpieczenia, czyli zmniejszanie jej o każdą wypłatę (np. § 21 ust. 2 OWU Chubb (I/2026)). Po wypłatach 5 000 i 6 000 zł zostaje 4 000 zł sumy, więc ostatnia szkoda zostanie pokryta tylko do tej kwoty, a łączna wypłata wyniesie 15 000 zł.",
+        "whyOthersWrong": {
+          "o1": "16 900 zł to suma wszystkich czterech szkód – pomija franszyzę integralną (szkoda 900 zł jest poniżej 1000 zł i nie jest wypłacana) oraz górną granicę, jaką jest suma ubezpieczenia 15 000 zł.",
+          "o2": "16 000 zł poprawnie pomija szkodę 900 zł i wypłaca pozostałe w całości, ale nie uwzględnia, że suma ubezpieczenia na pierwsze ryzyko (15 000 zł) jest górną granicą odpowiedzialności i zmniejsza się o wypłacone odszkodowania.",
+          "o3": "13 000 zł wychodzi po odjęciu 1000 zł od każdej z trzech większych szkód, czyli po potraktowaniu franszyzy jak franszyzy redukcyjnej. Franszyza integralna działa inaczej: szkodę wyższą od jej kwoty płaci się w całości."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera F), hasło „Franszyza integralna”",
+            "slug": null,
+            "provision": "hasło „Franszyza integralna”",
+            "url": "https://piu.org.pl/letter/f",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera K), hasło „Konsumpcja sumy ubezpieczenia”",
+            "slug": null,
+            "provision": "hasło „Konsumpcja sumy ubezpieczenia”",
+            "url": "https://piu.org.pl/letter/k",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+            "slug": null,
+            "provision": "§ 2 pkt 16, § 21 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Obecny art. 824 KC nie przewiduje automatycznej konsumpcji sumy ubezpieczenia; wynika ona z OWU (przy pierwszym ryzyku jest standardem, np. Chubb § 21 ust. 2). Gdyby umowa przewidywała limit tylko na jedno zdarzenie bez konsumpcji, łączna wypłata mogłaby wynieść 16 000 zł. Wybór 15 000 zł opiera się na standardzie rynkowym i treści pytania („na pierwsze ryzyko”)."
+    },
+    {
+      "id": "q_001899",
+      "answerOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Gdy budynek ubezpieczony według wartości odtworzeniowej nie zostaje odbudowany, odszkodowanie liczy się z potrąceniem rzeczywistego zużycia i wartości pozostałości: 30 mln × 80% − 1 mln = 23 mln zł.",
+        "whyCorrect": "Wartość odtworzeniowa to koszt odbudowy obiektu jako nowego; bez potrąceń za zużycie ubezpieczyciel pokrywa go wtedy, gdy mienie jest faktycznie odtwarzane. Standardowe OWU stanowią, że w razie zaniechania odbudowy wysokość szkody ustala się z uwzględnieniem stopnia faktycznego zużycia mienia w dniu szkody (np. § 19 ust. 2 OWU Chubb (I/2026)), czyli w praktyce według wartości rzeczywistej: 30 mln × 0,8 = 24 mln zł. Od tej kwoty odejmuje się wartość pozostałości, czyli tej części mienia, która nadaje się jeszcze do użytku, sprzedaży lub przeróbki (§ 20 ust. 1 pkt 1 tych OWU): 24 mln − 1 mln = 23 mln zł. Wynik mieści się w sumie ubezpieczenia (30 mln zł), a przy braku franszyz i udziałów własnych nic więcej się nie potrąca; zgodnie z art. 824¹ § 1 KC odszkodowanie nie może przekroczyć poniesionej szkody.",
+        "whyOthersWrong": {
+          "o1": "19 mln zł wychodzi z potrącenia zużycia od wartości księgowej (25 mln × 0,8 − 1 mln). Wartość księgowa nie ma tu znaczenia, bo budynek ubezpieczono według wartości odtworzeniowej, więc zużycie odejmuje się od kosztu odtworzenia (30 mln zł).",
+          "o3": "24 mln zł uwzględnia zużycie, ale pomija wartość pozostałości (1 mln zł), które zostają przy ubezpieczonym; bez ich odjęcia otrzymałby on więcej, niż wynosi jego strata.",
+          "o4": "Klauzula leeway łagodzi tylko skutki niedoubezpieczenia, a tu suma ubezpieczenia równa się wartości odtworzeniowej, więc nie ma czego łagodzić. 29 mln zł (30 mln − 1 mln) należałoby się dopiero przy odbudowie; skoro budynku nie odbudowano, trzeba potrącić 20% zużycia."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+            "slug": null,
+            "provision": "§ 2 pkt 21, § 19 ust. 2, § 20 ust. 1 pkt 1",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824¹ § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Rachunek opiera się na standardzie rynkowym (przy braku odbudowy – potrącenie zużycia, zawsze – potrącenie pozostałości), zilustrowanym OWU Chubb; konkretne OWU mogą się różnić szczegółami. To samo zadanie występuje też jako q_002012 (inne brzmienie opcji)."
+    },
+    {
+      "id": "q_001900",
+      "answerOptionId": "o4",
+      "confidence": "medium",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Ubezpieczenie według wartości księgowej brutto ogranicza odszkodowanie do historycznej wartości początkowej środka trwałego, więc gdy mienie kupiono taniej (promocja, rabat ilościowy), odszkodowanie za szkodę całkowitą może nie wystarczyć na zakup nowego.",
+        "whyCorrect": "Wartość księgowa brutto to wartość początkowa środka trwałego według ewidencji, bez odpisów amortyzacyjnych (umorzeniowych), z uwzględnieniem ewentualnych przeszacowań (§ 2 pkt 21 OWU Chubb (I/2026)). Wartość początkową ustala się według ceny nabycia, która zgodnie z art. 28 ust. 2 ustawy o rachunkowości jest obniżona o rabaty, opusty i inne podobne zmniejszenia. Typowe OWU stanowią, że przy ubezpieczeniu według wartości księgowej brutto wysokość szkody liczy się jak przy wartości odtworzeniowej (koszt naprawy albo zakupu nowego przedmiotu), ale całkowita wysokość szkody nie może przekroczyć wartości księgowej brutto (§ 19 ust. 3 OWU Chubb (I/2026)). Jeżeli więc środek trwały kupiono w promocji albo z rabatem za ilość, jego wartość księgowa jest niższa od ceny, jaką trzeba zapłacić za nowy egzemplarz, i odszkodowanie za szkodę całkowitą nie pokryje w całości kosztu odtworzenia.",
+        "whyOthersWrong": {
+          "o1": "Odszkodowanie jest ograniczone do wartości księgowej brutto, czyli wartości historycznej; gdy koszt odtworzenia jest wyższy (wzrost cen, zakup z rabatem), nie wystarczy ono na doprowadzenie mienia do stanu „jak nowy”. Słowa „w każdym przypadku” czynią to twierdzenie fałszywym.",
+          "o2": "Ubezpieczenie według wartości księgowej brutto nie oznacza z zasady tylko częściowego pokrycia straty: koszt naprawy lub odtworzenia jest pokrywany w pełni, o ile mieści się w limicie wartości księgowej brutto (przy szkodzie częściowej – w odpowiadającej jej części tej wartości). Opisany mechanizm stałego częściowego pokrycia przypomina raczej zasadę proporcji przy niedoubezpieczeniu.",
+          "o3": "Wartość księgowa brutto nie jest pomniejszana o umorzenie, więc także środek trwały całkowicie zamortyzowany w księgach ma dodatnią wartość brutto i może zostać objęty ubezpieczeniem oraz odszkodowaniem. Stopień zużycia nie przesądza o prawie do odszkodowania."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+            "slug": null,
+            "provision": "§ 2 pkt 21 ppkt 1, § 19 ust. 3",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości",
+            "slug": "ustawa_rachunkowosc",
+            "provision": "art. 28 ust. 1 pkt 1, art. 28 ust. 2",
+            "url": "https://eli.gov.pl/eli/DU/1994/591",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Standard rynkowy zilustrowano jednym aktualnym OWU (Chubb I/2026), które przy szkodzie częściowej ogranicza szkodę do części wartości księgowej brutto odpowiadającej procentowi uszkodzenia – to sformułowanie przypomina jedną z opcji, ale ta opcja błędnie przedstawia je jako zasadę stałego częściowego pokrycia straty. Warto porównać z kluczem KNF."
+    },
+    {
+      "id": "q_001910",
+      "answerOptionId": "o2",
+      "confidence": "medium",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Zasada proporcji przy niedoubezpieczeniu ma praktyczne znaczenie przy szkodach częściowych: odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia.",
+        "whyCorrect": "Zasada proporcji oznacza, że gdy suma ubezpieczenia jest niższa od wartości mienia (niedoubezpieczenie), ubezpieczyciel wypłaca odszkodowanie w takim stosunku do szkody, w jakim suma ubezpieczenia pozostaje do wartości mienia (np. § 20 ust. 2 OWU Chubb (I/2026); w ubezpieczeniach morskich wprost art. 302 § 4 Kodeksu morskiego). Rzecznik Finansowy, opisując praktykę rynku, wskazuje, że przy szkodzie całkowitej odszkodowanie jest ograniczone do sumy ubezpieczenia, a przy szkodzie częściowej wypłaca się je proporcjonalnie do sumy ubezpieczenia. Przy szkodzie całkowitej wynik i tak równa się sumie ubezpieczenia, bo ta jest górną granicą odpowiedzialności (art. 824 § 1 KC), więc proporcja niczego nie zmienia. Realne znaczenie ma przy szkodach częściowych: jeśli mienie warte 10 mln zł ubezpieczono na 4 mln zł, szkoda częściowa 300 000 zł zostanie pokryta tylko w 40%, czyli kwotą 120 000 zł.",
+        "whyOthersWrong": {
+          "o1": "Przy szkodzie całkowitej odszkodowanie ogranicza już sama suma ubezpieczenia (art. 824 § 1 KC); proporcja dałaby ten sam wynik, dlatego Rzecznik Finansowy opisuje ten przypadek jako ograniczenie do sumy ubezpieczenia, a nie proporcję.",
+          "o3": "Przy podwójnym ubezpieczeniu art. 824¹ § 2 KC chroni przed wzbogaceniem: ubezpieczający nie dostanie więcej niż wynosi szkoda, a ubezpieczyciele dzielą się wypłatą w stosunku przyjętych przez siebie sum. To podział odpowiedzialności między ubezpieczycieli, a nie zasada proporcji obniżająca odszkodowanie z powodu niedoubezpieczenia – ubezpieczający otrzymuje pełne odszkodowanie.",
+          "o4": "Połączenie szkody całkowitej i częściowej nie oddaje istoty zasady: przy szkodzie całkowitej wypłata i tak równa się sumie ubezpieczenia, a proporcja realnie obniża odszkodowanie tylko przy szkodach częściowych."
+        },
+        "sources": [
+          {
+            "act": "Rzecznik Finansowy – Oświadczenie Rzecznika Finansowego zawierające istotny pogląd dla sprawy (zasada proporcji w ubezpieczeniu mienia)",
+            "slug": null,
+            "provision": "część dotycząca systemu odpowiedzialności proporcjonalnej (szkoda całkowita a częściowa)",
+            "url": "https://rf.gov.pl/wp-content/uploads/2024/04/zasada_proporcji_RF.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+            "slug": null,
+            "provision": "§ 20 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824 § 1, art. 824¹ § 2",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+            "slug": "kodeks_morski",
+            "provision": "art. 302 § 4",
+            "url": "https://eli.gov.pl/eli/DU/2001/1545",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "G. Wolak, Klauzula proporcji w umowie ubezpieczenia majątkowego. Glosa do wyroku SN z 28.05.2019 r., II CSK 454/18, Studia Prawnicze KUL 1(85) 2021",
+            "slug": null,
+            "provision": "s. 321 i nast. (przykład: szkody częściowe kompensowane najwyżej w 40%)",
+            "url": "https://doi.org/10.31743/sp.5452",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Rzecznik Finansowy zaznacza, że na rynku spotyka się też OWU stosujące proporcję do obu rodzajów szkód (np. Chubb § 20 ust. 2 nie rozróżnia szkód), choć przy szkodzie całkowitej wynik równa się sumie ubezpieczenia. Proporcjonalny podział między ubezpieczycieli z art. 824¹ § 2 KC bywa potocznie nazywany „proporcją”, co tworzy pewną niejednoznaczność pytania."
+    },
+    {
+      "id": "q_001923",
+      "answerOptionId": "o1",
+      "confidence": "low",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Udział własny i limity odpowiedzialności (a także franszyza, pisana przez „sz”) to techniczne ograniczenia odpowiedzialności ubezpieczyciela, natomiast „franczyza” (przez „cz”) oznacza franchising – model współpracy gospodarczej, a nie narzędzie ubezpieczeniowe.",
+        "whyCorrect": "W ubezpieczeniach majątkowych odpowiedzialność ubezpieczyciela ogranicza się kwotowo: sumą ubezpieczenia i odrębnymi limitami odpowiedzialności, franszyzami (integralną i redukcyjną) oraz udziałem własnym – literatura wymienia sumę ubezpieczenia jako limit odpowiedzialności oraz „inne ograniczenia odpowiedzialności (np. udziały własne, franszyzy redukcyjne)” (glosa G. Wolaka), a OWU przewidują potrącanie franszyz i limity odpowiedzialności (§ 20 ust. 4 i § 21 ust. 2 OWU Chubb (I/2026)). Termin ubezpieczeniowy to „franszyza” – część szkody pozostawiona na ryzyku ubezpieczającego (słownik PIU). „Franczyza” to inne pojęcie: franchising, czyli umowa, w której przedsiębiorca prowadzi działalność pod marką i według systemu innej firmy; nie jest to metoda ograniczania odpowiedzialności ubezpieczyciela. Ponieważ udział własny i limity odpowiedzialności należą do tych metod, z wymienionych pozycji jedynie „franczyza” do nich nie należy.",
+        "whyOthersWrong": {
+          "o2": "Udział własny to umowna część każdej szkody (kwotowo lub procentowo), którą ponosi sam ubezpieczony; jest klasycznym technicznym ograniczeniem odpowiedzialności ubezpieczyciela, więc do tych metod należy.",
+          "o3": "Limit odpowiedzialności (np. osobny limit dla określonego mienia lub kosztów) obniża górną granicę wypłaty poniżej sumy ubezpieczenia; to również techniczne ograniczenie odpowiedzialności ubezpieczyciela.",
+          "o4": "Ta opcja oznaczałaby, że żadna z trzech wymienionych pozycji nie jest taką metodą. Tymczasem udział własny i limity odpowiedzialności (a także franszyza pisana poprawnie przez „sz”) są typowymi technicznymi ograniczeniami odpowiedzialności."
+        },
+        "sources": [
+          {
+            "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera F), hasła „Franszyza integralna” i „Franszyza redukcyjna”",
+            "slug": null,
+            "provision": "hasła „Franszyza integralna”, „Franszyza redukcyjna”",
+            "url": "https://piu.org.pl/letter/f",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+            "slug": null,
+            "provision": "§ 20 ust. 4, § 21 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "G. Wolak, Klauzula proporcji w umowie ubezpieczenia majątkowego. Glosa do wyroku SN z 28.05.2019 r., II CSK 454/18, Studia Prawnicze KUL 1(85) 2021",
+            "slug": null,
+            "provision": "fragment o systemie pierwszego ryzyka (suma ubezpieczenia jako limit odpowiedzialności, udziały własne, franszyzy redukcyjne)",
+            "url": "https://doi.org/10.31743/sp.5452",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pytanie wadliwie sformułowane (needs_review). Opcje są w dopełniaczu, więc pytanie od początku miało przeczenie „nie zalicza się”. Jeżeli pisownia „Franczyzy” to tylko literówka zamiast „franszyzy”, wszystkie trzy pierwsze pozycje są metodami ograniczania odpowiedzialności i żadna opcja nie jest poprawna merytorycznie; klucz KNF może wtedy wskazywać opcję zbiorczą („A–C”). Wybór oparto na dosłownym brzmieniu (franczyza = franchising; polska Wikipedia przy haśle „Franszyza” zaznacza „nie mylić z: Franczyza”). Nie znaleziono źródła z dokładną klasyfikacją „metod techniczno-ubezpieczeniowych” (wyczerpany limit wyszukiwania)."
+    },
+    {
+      "id": "q_001973",
+      "answerOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Przy klauzuli leeway 130% zasady proporcji nie stosuje się, dopóki wartość mienia w dniu szkody nie przekracza 130% sumy ubezpieczenia; tu 8,5 mln zł mieści się w progu 9,1 mln zł, więc szkoda 7 mln zł jest pokryta w całości.",
+        "whyCorrect": "Suma ubezpieczenia wynosi 7 mln zł, a wartość budynku w dniu szkody 8,5 mln zł, więc zachodzi niedoubezpieczenie. Bez klauzuli ubezpieczyciel zastosowałby zasadę proporcji: 7 mln × 7/8,5 ≈ 5,76 mln zł (por. § 20 ust. 2 OWU Chubb (I/2026)). Klauzula leeway 130% wyłącza tę redukcję, dopóki wartość mienia nie przekracza 130% sumy ubezpieczenia, czyli 7 mln × 1,3 = 9,1 mln zł (słownik PIU, hasło „Leeway clause”). Ponieważ 8,5 mln zł mieści się w tym progu, odszkodowanie równa się szkodzie, czyli 7 mln zł; nie przekracza ono ani szkody (art. 824¹ § 1 KC), ani sumy ubezpieczenia (art. 824 § 1 KC).",
+        "whyOthersWrong": {
+          "o1": "5,76 mln zł to wynik zastosowania zasady proporcji (7 mln × 7/8,5), czyli pominięcia klauzuli leeway. Klauzula wyłącza proporcję, bo wartość 8,5 mln zł nie przekracza 130% sumy ubezpieczenia (9,1 mln zł).",
+          "o3": "7,49 mln zł to błędne pomnożenie odszkodowania proporcjonalnego przez 1,3 (5,76 mln × 1,3). Klauzula leeway nie podwyższa odszkodowania o 30%, tylko wyłącza redukcję proporcjonalną; poza tym wypłata przekraczałaby szkodę 7 mln zł (art. 824¹ § 1 KC).",
+          "o4": "Odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 KC), a szkoda wynosi 7 mln zł; klauzula leeway nie daje prawa do kwoty wyższej niż szkoda."
+        },
+        "sources": [
+          {
+            "act": "Polska Izba Ubezpieczeń – słownik pojęć, hasło „Leeway clause”",
+            "slug": null,
+            "provision": "hasło „Leeway clause”",
+            "url": "https://piu.org.pl/?p=11733",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+            "slug": null,
+            "provision": "§ 20 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824 § 1, art. 824¹ § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Treść pytania rozumiem tak, że 8,5 mln zł to wartość budynku w dniu szkody, a 7 mln zł to wysokość szkody częściowej. Niezależnie od tego, czy leeway rozumieć jako wyłączenie proporcji do 130%, czy jako automatyczne podwyższenie sumy do 130%, wynik wynosi 7 mln zł."
+    },
+    {
+      "id": "q_001982",
+      "answerOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Franszyza integralna odcina drobne szkody, których obsługa kosztowałaby nieraz więcej niż one same, więc ogranicza liczbę i koszt likwidacji szkód.",
+        "whyCorrect": "Franszyza integralna to kwota, do wysokości której świadczenie nie jest wypłacane, a powyżej której jest wypłacane w całości (słownik PIU). Według PIU jej działanie wiąże się najczęściej z odcięciem drobnych szkód, których koszt likwidacji może być nawet wyższy od wysokości samej szkody. Likwidacja szkody to ustalenie stanu faktycznego, udokumentowanie szkody i wycena strat – każda drobna sprawa generuje więc koszty pracy i ekspertyz. Wyłączenie takich szkód z wypłat zmniejsza liczbę prowadzonych postępowań i ich łączny koszt, co pozwala też obniżyć składkę.",
+        "whyOthersWrong": {
+          "o2": "Franszyza nie wpływa na to, jak często drobne szkody się zdarzają – sprawia jedynie, że nie są one wypłacane ani likwidowane. Funkcję prewencyjną (wzmacnianie zainteresowania klienta ryzykiem) PIU przypisuje raczej franszyzie redukcyjnej, która obniża każde odszkodowanie.",
+          "o3": "Franszyza integralna nie nakłada na ubezpieczającego obowiązku prowadzenia ewidencji drobnych szkód; szkody nieprzekraczające jej kwoty po prostu nie są wypłacane.",
+          "o4": "Franszyza nie służy angażowaniu poszkodowanego w likwidację szkód – przeciwnie, drobne szkody w ogóle nie są likwidowane przez ubezpieczyciela."
+        },
+        "sources": [
+          {
+            "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera F), hasła „Franszyza integralna” i „Franszyza redukcyjna”",
+            "slug": null,
+            "provision": "hasła „Franszyza integralna”, „Franszyza redukcyjna”",
+            "url": "https://piu.org.pl/letter/f",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera L), hasło „Likwidacja szkody”",
+            "slug": null,
+            "provision": "hasło „Likwidacja szkody”",
+            "url": "https://piu.org.pl/letter/l",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": ""
+    },
+    {
+      "id": "q_001988",
+      "answerOptionId": "o2",
+      "confidence": "medium",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Kulancja to wyjątkowa, dobrowolna wypłata ubezpieczyciela wychodząca poza jego obowiązek wynikający z umowy, dokonywana z powodów pozaubezpieczeniowych (dobro klienta, względy społeczne lub marketingowe).",
+        "whyCorrect": "Z umowy ubezpieczenia ubezpieczyciel jest zobowiązany spełnić świadczenie w razie zajścia wypadku przewidzianego w umowie (art. 805 § 1 KC). Kulancja to odstępstwo od tej reguły: Polska Izba Ubezpieczeń definiuje ją jako wyjątkową wypłatę świadczenia, gdy odpowiedzialność ubezpieczyciela nie jest w pełni potwierdzona, ale ze względu na dobro klienta decyduje się on zapłacić; za kulancję uznaje się też wypłaty „marketingowe”, gdy wiadomo, że ubezpieczyciel nie odpowiada, lecz płaci ze względów społecznych lub marketingowych. Jest to więc świadome wyjście poza treść stosunku ubezpieczenia (jego „naruszenie” na korzyść klienta) z przyczyn leżących poza samym ubezpieczeniem – i to właśnie opisuje sformułowanie o pozaubezpieczeniowym naruszeniu stosunku ubezpieczenia.",
+        "whyOthersWrong": {
+          "o1": "Ugoda wymaga wzajemnych ustępstw obu stron w zakresie istniejącego stosunku prawnego (art. 917 KC), a kulancja jest jednostronnym, dobrowolnym gestem ubezpieczyciela. Nie wynika z obawy przed procesem i nie polega na zawyżeniu należnego odszkodowania, lecz na wypłacie mimo braku lub niepewności obowiązku.",
+          "o3": "Kulancja może mieć motywy społeczne, ale także np. dbałość o dobrą relację z klientem lub względy marketingowe; nic nie ogranicza jej do osób fizycznych, więc słowo „tylko” czyni to twierdzenie błędnym.",
+          "o4": "Kulancja nie jest uregulowana w ustawie. Przepisy art. 383–387 KC dotyczą zupełnie innych spraw: m.in. wierzycieli świadczenia niepodzielnego (art. 383), wzorców umów i niedozwolonych postanowień umownych (art. 384 i nast.) oraz umowy o świadczenie niemożliwe (art. 387)."
+        },
+        "sources": [
+          {
+            "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera K), hasło „Kulancja”",
+            "slug": null,
+            "provision": "hasło „Kulancja”",
+            "url": "https://piu.org.pl/letter/k",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 805 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 917",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 383, art. 384, art. 385¹, art. 387",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Sformułowanie „pozaubezpieczeniowe naruszenie stosunku ubezpieczenia” jest nieostre; wybór opiera się na definicji PIU i na tym, że każda z pozostałych opcji zawiera wyraźny błąd. Pierwsza część definicji PIU (wypłata przy niepewnej odpowiedzialności) zbliża kulancję do opisu z opcji o ugodzie, ale kulancja nie jest ugodą w rozumieniu art. 917 KC i nie wynika z obawy przed procesem."
+    },
+    {
+      "id": "q_002012",
+      "answerOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Gdy budynek ubezpieczony według wartości odtworzeniowej nie zostaje odbudowany, odszkodowanie liczy się z potrąceniem rzeczywistego zużycia i wartości pozostałości: 30 mln × 80% − 1 mln = 23 mln zł.",
+        "whyCorrect": "Wartość odtworzeniowa to koszt odbudowy obiektu jako nowego; bez potrąceń za zużycie ubezpieczyciel pokrywa go wtedy, gdy mienie jest faktycznie odtwarzane. Standardowe OWU stanowią, że w razie zaniechania odbudowy wysokość szkody ustala się z uwzględnieniem stopnia faktycznego zużycia mienia w dniu szkody (np. § 19 ust. 2 OWU Chubb (I/2026)), czyli w praktyce według wartości rzeczywistej: 30 mln × 0,8 = 24 mln zł. Od tej kwoty odejmuje się wartość pozostałości, czyli tej części mienia, która nadaje się jeszcze do użytku, sprzedaży lub przeróbki (§ 20 ust. 1 pkt 1 tych OWU): 24 mln − 1 mln = 23 mln zł. Wynik mieści się w sumie ubezpieczenia (30 mln zł), a przy braku franszyz i udziałów własnych nic więcej się nie potrąca; zgodnie z art. 824¹ § 1 KC odszkodowanie nie może przekroczyć poniesionej szkody.",
+        "whyOthersWrong": {
+          "o1": "19 mln zł wychodzi z potrącenia zużycia od wartości księgowej (25 mln × 0,8 − 1 mln). Wartość księgowa nie ma tu znaczenia, bo budynek ubezpieczono według wartości odtworzeniowej, więc zużycie odejmuje się od kosztu odtworzenia (30 mln zł).",
+          "o3": "24 mln zł uwzględnia zużycie, ale pomija wartość pozostałości (1 mln zł), które zostają przy ubezpieczonym; bez ich odjęcia otrzymałby on więcej, niż wynosi jego strata.",
+          "o4": "Klauzula leeway łagodzi tylko skutki niedoubezpieczenia, a tu suma ubezpieczenia równa się wartości odtworzeniowej, więc nie ma czego łagodzić. 29 mln zł (30 mln − 1 mln) należałoby się dopiero przy odbudowie; skoro budynku nie odbudowano, trzeba potrącić 20% zużycia."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+            "slug": null,
+            "provision": "§ 2 pkt 21, § 19 ust. 2, § 20 ust. 1 pkt 1",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824¹ § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Rachunek opiera się na standardzie rynkowym (przy braku odbudowy – potrącenie zużycia, zawsze – potrącenie pozostałości), zilustrowanym OWU Chubb; konkretne OWU mogą się różnić szczegółami. To samo zadanie występuje też jako q_001899."
+    }
+  ]
+}

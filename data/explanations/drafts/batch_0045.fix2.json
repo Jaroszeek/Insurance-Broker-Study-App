@@ -1,0 +1,42 @@
+{
+  "batch": 45,
+  "questions": [
+    {
+      "id": "q_000395",
+      "finalOptionId": "o1",
+      "explanation": {
+        "summary": "Ubezpieczenie maszyn od awarii (MB) pokrywa nagłe uszkodzenia maszyn z przyczyn wewnętrznych powstałe w czasie ich pracy, czyli szkody, których polisa ogniowa nie obejmuje.",
+        "whyCorrect": "Ubezpieczenie maszyn od awarii (Machinery Breakdown, MB) obejmuje nagłe i nieprzewidziane szkody związane z eksploatacją maszyn, wynikające przede wszystkim z przyczyn wewnętrznych. Przykładowo OWU maszyn od uszkodzeń PZU (§ 4 ust. 1–2) wymieniają błędy konstrukcyjne, wadliwy materiał, działanie sił odśrodkowych, nadmierne ciśnienie lub temperaturę wewnątrz maszyny i błędy w obsłudze. Polisa ogniowa takich szkód nie obejmuje: w OWU PZU mienia od ognia i innych żywiołów wariant od ryzyk nazwanych chroni tylko przed zdarzeniami wymienionymi w § 4 ust. 2, takimi jak ogień, eksplozja, zalanie czy uderzenie pojazdu, i nie ma wśród nich awarii mechanicznej maszyny (nie ma jej też na liście ryzyk w § 4 OWU Chubb mienia od ognia). Nawet wariant od wszystkich ryzyk (ochrona od każdego zdarzenia, którego OWU wprost nie wyłączają) wyłącza szkody w maszynach powstałe w wyniku awarii elektrycznych lub mechanicznych, z zastrzeżeniem dokupionej klauzuli przepięć, czyli rozszerzenia o szkody od nagłej zmiany napięcia (§ 6 ust. 2 pkt 5, § 4 ust. 4 pkt 1). Pęknięcie wału turbiny sprężarki wskutek nagłej awarii wewnętrznej podczas normalnej pracy jest więc typową szkodą likwidowaną z polisy MB.",
+        "whyOthersWrong": {
+          "o2": "Zniszczenie silnika prasy w pożarze hali to klasyczna szkoda z polisy ogniowej, bo ogień jest jej podstawowym ryzykiem (OWU PZU mienia od ognia, § 4 ust. 2 pkt 1). OWU MB wprost wyłączają szkody spowodowane ogniem (OWU PZU maszyn od uszkodzeń, § 5 ust. 2 pkt 2).",
+          "o3": "Zalanie panelu sterowania wodą z wadliwej instalacji tryskaczowej to w polisie mienia ryzyko zalania, które obejmuje m.in. awarię instalacji i samoczynne uruchomienie tryskaczy (OWU PZU mienia od ognia, § 2 pkt 77, § 4 ust. 2 pkt 20). OWU MB wyłączają szkody od wody z instalacji i od samoczynnego otworzenia się główek tryskaczowych (OWU PZU maszyn od uszkodzeń, § 5 ust. 2 pkt 2).",
+          "o4": "Celowe uderzenie maszyny wózkiem widłowym przez pracownika to zdarzenie zewnętrzne i umyślne, a nie awaria wewnętrzna, i w polisie mienia odpowiadają mu ryzyka uderzenia pojazdu oraz dewastacji, których zakres zależy od konkretnych OWU. W OWU PZU mienia od ognia mieści się ono w podstawowym ryzyku uderzenia pojazdu, bo wózki widłowe są tam wprost zaliczone do pojazdów mechanicznych (§ 4 ust. 2 pkt 15, § 2 pkt 42 i 61), a umyślne zniszczenie przez pracownika, który jest tam osobą trzecią (każdą osobą poza ubezpieczającym i ubezpieczonym), można dodatkowo objąć klauzulą dewastacji (§ 2 pkt 10 i 38, § 4 ust. 4 pkt 3); z kolei OWU Chubb mienia od ognia (I/2026) mają uderzenie pojazdu tylko w zakresie rozszerzonym i wyłączają z niego pojazdy należące do ubezpieczającego lub będące w jego posiadaniu (§ 6 ust. 3 pkt 5 i ust. 6 pkt 9). Niektóre OWU MB też obejmują celowe zniszczenie przez osoby trzecie (OWU PZU maszyn od uszkodzeń, § 4 ust. 2 pkt 4), więc przy takiej szkodzie o tym, która polisa zapłaci, decydują postanowienia konkretnych umów, a jednoznacznie szkodą „z MB, a nie z polisy ogniowej” jest tylko nagła awaria wewnętrzna maszyny."
+        },
+        "sources": [
+          {
+            "act": "Ogólne warunki ubezpieczenia maszyn od uszkodzeń PZU SA (uchwała nr UZ/432/2007 z 26.07.2007 r. ze zmianami, ostatnio uchwałą nr UZ/215/2018 z 6.07.2018 r.; wersja „od 15.09.2018 r.” udostępniona jako aktualna na stronie produktu)",
+            "slug": null,
+            "provision": "§ 4 ust. 1 i ust. 2 pkt 1, 3, 4, 5 i 7; § 5 ust. 2 pkt 2",
+            "url": "https://www.pzu.pl/_fileserver/item/1515499",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 4 ust. 2 (w tym pkt 1, 4, 15 i 20); § 4 ust. 4 pkt 1 i 3; § 6 ust. 2 pkt 5; § 2 pkt 10, 38, 42, 61 i 77",
+            "url": "https://www.pzu.pl/_fileserver/item/1549138",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych Chubb European Group SE Oddział w Polsce (I/2026)",
+            "slug": null,
+            "provision": "§ 4; § 6 ust. 3 pkt 5; § 6 ust. 6 pkt 9",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Za recenzentem: wyjaśnienie dla odpowiedzi o celowym uderzeniu wózkiem widłowym nie opiera się już tylko na OWU PZU i nie kończy się kategorycznym stwierdzeniem, że taka szkoda nie trafia do MB. Teraz: zdarzenie zewnętrzne i umyślne, którego ochrona zależy od OWU; w PZU uderzenie pojazdu jest w zakresie podstawowym (§ 4 ust. 2 pkt 15, § 2 pkt 42 i 61), a dewastacja to klauzula (§ 2 pkt 10 i 38, § 4 ust. 4 pkt 3); w OWU Chubb (I/2026) uderzenie pojazdu jest tylko w zakresie rozszerzonym i nie obejmuje pojazdów należących do ubezpieczającego lub będących w jego posiadaniu (§ 6 ust. 3 pkt 5, ust. 6 pkt 9); niektóre OWU MB obejmują celowe zniszczenie przez osoby trzecie (PZU MB § 4 ust. 2 pkt 4), więc wynik zależy od umów, a jednoznacznie szkodą z MB jest tylko awaria wewnętrzna. Zamiast proponowanych przez recenzenta OWU Generali (od 20.01.2022; § 7 pkt 10 i 14, klauzule nr 22 i 29 – treść sprawdzona) jako kontrprzykład podano OWU Chubb, bo stały adres Chubb podaje wersję I/2026, czyli aktualną, a tego, czy wersję Generali nadal się oferuje, nie udało się potwierdzić (strona Generali dla dużych przedsiębiorstw nie wymienia tego pliku). Wyjaśnienie dla tej odpowiedzi skrócono do 3 zdań (poprzednio 4, ponad limit). W whyCorrect dodano, że awarii maszyny nie ma też na liście ryzyk w § 4 OWU Chubb. Pobrano ponownie oba pliki OWU PZU (bez zmian względem wersji wcześniej sprawdzonej) i potwierdzono wszystkie przywołane jednostki. Odpowiedź bez zmian (o1), pewność wysoka."
+    }
+  ]
+}

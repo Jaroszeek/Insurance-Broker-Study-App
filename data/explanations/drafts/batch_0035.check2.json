@@ -1,0 +1,21 @@
+{
+ "batch": 35,
+ "results": [
+  {
+   "id": "q_000307",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i powołane przepisy poprawne: § 1, § 2 ust. 2 pkt 2–4, § 2 ust. 3 i § 2 ust. 4 rozporządzenia MF z 29.04.2019 (t.j. Dz.U. 2025 poz. 272; jedyna zmiana – Dz.U. 2023 poz. 1930 – ujęta w t.j., akt obowiązuje, potwierdzone w api.sejm.gov.pl) oraz art. 2 ust. 1 pkt 5 i art. 4 ust. 1 ustawy o działalności leczniczej (t.j. Dz.U. 2026 poz. 156; nowelizacje Dz.U. 2026 poz. 972 i 1607 zmieniają tylko art. 26–27a) są zgodne z tekstem, adresy URL działają. Trzy pozostałe odpowiedzi to dosłowne wyłączenia z § 2 ust. 2 pkt 2, 3 i 4 – przypisane trafnie. Błąd (major): w uzasadnieniu dla kar umownych dodano definicję „kwot, które strony umówiły się zapłacić za niewykonanie lub złe wykonanie umowy”. Jest prawnie nieprecyzyjna: według art. 483 § 1 Kodeksu cywilnego karę umowną zastrzega się jako naprawienie szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania niepieniężnego. Pominięcie słowa „niepieniężnego” uczy błędnej definicji (typowy temat pytań egzaminacyjnych), a definicja nie ma powołanego przepisu. Ten sam błąd oceniono jako major w batch_0032 (q_000227). Forma poza tym poprawna: summary 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter.",
+   "suggestedFix": "Uzasadnienie dla kar umownych: „§ 2 ust. 2 pkt 3 rozporządzenia wyłącza szkody polegające na zapłacie kar umownych, czyli sum zastrzeżonych w umowie jako naprawienie szkody wynikłej z niewykonania lub nienależytego wykonania zobowiązania niepieniężnego (art. 483 § 1 Kodeksu cywilnego).” Dodać do sources: Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), slug kodeks_cywilny, art. 483 § 1, https://eli.gov.pl/eli/DU/1964/93. Alternatywnie usunąć definicję i zostawić samo wyłączenie."
+  },
+  {
+   "id": "q_000313",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych. Wyłączony wymagany alarm to jedyny przypadek naruszenia warunku umowy związanego z ryzykiem; pozostałe trzy nie dają podstawy do odmowy, więc odpowiedź nie jest sporna mimo braku klucza KNF. Sprawdzone w pobranym PDF OWU PZU (uchwały UZ/9/2016 i UZ/215/2018, URL działa): § 2 pkt 37 i 38, § 6 ust. 3 pkt 9 i 12, § 7 ust. 3 pkt 2, § 14 ust. 1 pkt 1 i ust. 3, § 15 ust. 1 i 3, § 19 ust. 1 pkt 1 – zgodne z opisem. Art. 818 § 3 i art. 827 § 1 Kodeksu cywilnego (t.j. Dz.U. 2026 poz. 795; nowelizacja Dz.U. 2026 poz. 507 ich nie dotyczy) oddane wiernie, łącznie z wyjątkiem słusznościowym. Forma poprawna: summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter. Drobne, bez wpływu na poprawność: (1) w uzasadnieniu dla amortyzacji § 7 ust. 3 pkt 2 OWU dotyczy tylko ubezpieczenia na sumy stałe (§ 7 ust. 6) – brak tego zastrzeżenia; (2) nie wyjaśniono, że „wartość księgowa brutto” to wartość początkowa bez odpisów amortyzacyjnych, co wprost odpowiada na „zerową wartość bilansową”; (3) „zgłoszenie po dobie zwykle mieści się w terminie z OWU” to uogólnienie oparte na jednym OWU, a „po upływie doby” nie mówi, ile dokładnie minęło; (4) zdania 3. i 4. whyCorrect są bardzo długie. Nie potwierdzono niezależnie na stronie produktu PZU, że to nadal jedyna aktualna wersja OWU (próby otwarcia strony dały HTTP 410); OWU służy tylko jako przykład, więc nie wpływa to na ocenę.",
+   "suggestedFix": "Opcjonalnie: „Przy ubezpieczeniu na sumy stałe sumę ubezpieczenia maszyn i wyposażenia stanowi wartość odtworzeniowa (koszt zakupu nowego przedmiotu tego samego rodzaju), księgowa brutto (wartość początkowa, bez odpisów amortyzacyjnych) albo rzeczywista (§ 7 ust. 3 pkt 2 i § 2 pkt 37 OWU PZU)…”. Podzielić najdłuższe zdania whyCorrect na krótsze."
+  }
+ ]
+}

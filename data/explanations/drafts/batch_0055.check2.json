@@ -1,0 +1,53 @@
+{
+  "batch": 55,
+  "results": [
+    {
+      "id": "q_000436",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000464",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna (art. 831 § 1 k.c., dział „Ubezpieczenia osobowe”; zgodna z brzmieniem pytań KNF q_000833 i q_000590). Art. 831 § 1 i § 1[1], 829 § 1 pkt 1, 808 § 1 i § 3, 921[12] k.c. istnieją i brzmią jak podano (t.j. DU/2026/795; zmiana DU/2026/507 dotyczy tylko art. 860, od 2028-11-01). Błędy: (1) whyCorrect, ostatnie zdanie: „potrzebna jest uprzednia zgoda ubezpieczonego, chyba że umowa lub ogólne warunki ubezpieczenia pozwalają mu działać samodzielnie” – zaimek „mu” jest dwuznaczny, a w naturalnym odczytaniu („działać samodzielnie” = bez cudzej zgody) wskazuje na ubezpieczającego. To byłoby sprzeczne z art. 831 § 1[1] k.c.: przepis nie pozwala znieść wymogu zgody, tylko dopuszcza, by umowa lub OWU przewidywały, że uprawnienia te wykonuje samodzielnie ubezpieczony. (2) whyOthersWrong dla ubezpieczeń praw związanych z papierami wartościowymi: „ale to inna instytucja niż ubezpieczenie na okaziciela” – twierdzenie doktrynalne bez źródła; biblioteka go nie potwierdza, a kwalifikacja polisy na okaziciela (dokument na okaziciela / znak legitymacyjny) nie została sprawdzona (limit wyszukiwań internetowych wyczerpany). Zdanie jest zbędne: ta odpowiedź odpada, bo chodzi o ubezpieczenie majątkowe.",
+      "suggestedFix": "whyCorrect, ostatnie zdanie: „Ubezpieczający może takie zastrzeżenie w każdym czasie zmienić lub odwołać; przy umowie na cudzy rachunek potrzebuje do tego uprzedniej zgody ubezpieczonego, a umowa lub ogólne warunki ubezpieczenia mogą przewidywać, że uprawnienia te ubezpieczony wykonuje samodzielnie (art. 831 § 1¹).” Papiery wartościowe: „Kodeks cywilny używa określenia »na okaziciela« także w przepisach o papierach wartościowych (np. art. 921¹²: przeniesienie praw z dokumentu na okaziciela wymaga wydania tego dokumentu), ale przepisy te nie dotyczą ubezpieczenia praw z papierów wartościowych. Takie ubezpieczenie jest ubezpieczeniem majątkowym, a umowę ubezpieczenia na okaziciela Kodeks przewiduje tylko w przepisach o ubezpieczeniach osobowych (art. 831 § 1).” Nie rozszerzać tekstu w stronę NNW (w q_000833 KNF traktuje NNW jako odpowiedź błędną)."
+    },
+    {
+      "id": "q_000466",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź poprawna; art. 829 § 2 zd. 3, art. 805 § 1 i art. 808 § 2 k.c. oraz art. 18 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej brzmią jak podano (późniejsze zmiany DU/2026/846, 176 i 644 nie dotyczą art. 18). Błąd w whyOthersWrong dla zmiany „w zakresie składki”: „Zgoda jest potrzebna tylko wtedy, gdy zmiana pogarsza sytuację ubezpieczonego” – słowo „tylko” wyklucza drugi przypadek z art. 829 § 2 zd. 3 k.c., czyli zmianę na niekorzyść osoby uprawnionej do otrzymania sumy ubezpieczenia w razie śmierci ubezpieczonego. Zdanie jest nieścisłe i niespójne z resztą wyjaśnienia, która podaje oba przypadki.",
+      "suggestedFix": "„Zgoda jest potrzebna tylko wtedy, gdy zmiana pogarsza sytuację ubezpieczonego lub osoby uprawnionej do sumy ubezpieczenia na wypadek jego śmierci – może tak być np. przy podwyżce składki, której koszt ubezpieczony finansuje na podstawie zobowiązania wobec ubezpieczającego (art. 18 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).”"
+    },
+    {
+      "id": "q_000472",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000503",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź dobrze uzasadniona: trzy pozostałe są wprost sprzeczne z art. 826 § 3 k.c., a tekst uczciwie zaznacza, że „obowiązki prewencyjne” nie są pojęciem ustawowym i że odpowiedź pomija próg winy – nie ma podstaw do answerUncertain. Art. 826 § 1, § 3 i § 5 oraz art. 815 § 3 k.c. oddane wiernie. Błąd: whyCorrect, ostatnie zdanie – art. 818 § 3 k.c. opisano jako „może zmniejszyć świadczenie, jeżeli naruszenie przyczyniło się do zwiększenia szkody lub uniemożliwiło ustalenie okoliczności i skutków wypadku”, pomijając przesłankę „z winy umyślnej lub rażącego niedbalstwa” (oraz słowo „odpowiednio”). Z tekstu wynika, że wystarczy każde naruszenie obowiązku zawiadomienia o wypadku – to niezgodne z przepisem. Drobiazg redakcyjny: summary „Za naruszenie obowiązku … ubezpieczyciel odpowiada w mniejszym zakresie” brzmi, jakby ubezpieczyciel odpowiadał za naruszenie.",
+      "suggestedFix": "whyCorrect, koniec ostatniego zdania: „…a przy obowiązku zawiadomienia o wypadku, naruszonym z winy umyślnej lub wskutek rażącego niedbalstwa, może odpowiednio zmniejszyć świadczenie, jeżeli naruszenie przyczyniło się do zwiększenia szkody lub uniemożliwiło ustalenie okoliczności i skutków wypadku (art. 818 § 3).” Summary: „W razie naruszenia obowiązku zapobiegania szkodzie i zmniejszania jej rozmiarów ubezpieczyciel może ograniczyć swoją odpowiedzialność tylko wtedy, gdy naruszenie – umyślne lub wskutek rażącego niedbalstwa – wpłynęło na powstanie szkody lub jej rozmiar (art. 826 § 3 Kodeksu cywilnego).”"
+    },
+    {
+      "id": "q_000504",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none",
+      "suggestedFix": ""
+    }
+  ]
+}

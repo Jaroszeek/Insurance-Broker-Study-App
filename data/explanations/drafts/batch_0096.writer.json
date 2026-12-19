@@ -1,0 +1,471 @@
+{
+ "batch": 96,
+ "questions": [
+  {
+   "id": "q_000919",
+   "answerOptionId": "o3",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Suma prewencyjna (przezorna) to dodatkowa kwota, która po szkodzie podwyższa sumę ubezpieczenia obiektu, w którym wykryto niedoubezpieczenie; jeśli wystarcza na pokrycie całego niedoboru, odszkodowania nie zmniejsza się proporcjonalnie.",
+    "whyCorrect": "Budynek ubezpieczono na 500.000 zł, a w dniu pożaru był wart 800.000 zł, więc wystąpiło niedoubezpieczenie (suma ubezpieczenia niższa od wartości mienia) o 300.000 zł. Bez dodatkowych ustaleń odszkodowanie zmniejszono by według zasady proporcji, czyli w stosunku sumy ubezpieczenia do wartości mienia (np. § 28 OWU mienia od wszystkich ryzyk Generali): 80.000 × 500.000/800.000 = 50.000 zł. Suma prewencyjna służy jednak właśnie do pokrycia takiego niedoubezpieczenia i trafia do tych obiektów, w których po szkodzie stwierdzono niedoubezpieczenie – tak stanowi np. klauzula 4 ust. 2–3 OWU mienia od wszystkich ryzyk Generali oraz § 5 ust. 5 OWU sprzętu elektronicznego Warty (C8052). Szkodę poniósł tylko ten jeden budynek, więc może on skorzystać z sumy prewencyjnej aż do 500.000 zł; do wyrównania niedoboru wystarcza 300.000 zł, a suma ubezpieczenia (500.000 + 300.000 = 800.000 zł) zrównuje się z wartością budynku. Zasada proporcji nie obniża więc odszkodowania i wynosi ono pełne 80.000 zł, czyli tyle, ile szkoda – więcej być nie może (art. 824¹ § 1 k.c.).",
+    "whyOthersWrong": {
+     "o1": "To wynik samej zasady proporcji (500.000/800.000 × 80.000 zł), czyli rozliczenie tak, jakby sumy prewencyjnej w ogóle nie było. Pomija ono, że suma prewencyjna została ustanowiona właśnie po to, by pokryć niedoubezpieczenie.",
+     "o2": "Tę kwotę otrzymuje się, dzieląc sumę prewencyjną po równo na 5 obiektów (po 100.000 zł) i dodając do budynku tylko 100.000 zł: 600.000/800.000 × 80.000 zł. Suma prewencyjna nie jest jednak z góry dzielona między obiekty – przydziela się ją po szkodzie tym obiektom, w których stwierdzono niedoubezpieczenie, a tu szkodę poniósł tylko jeden budynek.",
+     "o4": "To odwrócona proporcja (80.000 × 800.000/500.000 zł). Odszkodowanie nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), a szkoda wynosi 80.000 zł."
+    },
+    "sources": [
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "Klauzula 4 Prewencyjnej sumy ubezpieczenia, ust. 1–4",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 28",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego, symbol C8052 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 5",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Brak klucza KNF. Pytanie nie podaje sum ubezpieczenia ani wartości pozostałych 4 obiektów; wzmianka o 5 obiektach może sugerować podział sumy prewencyjnej po równo (wynik 60.000 zł, opcja o2). Przyjęto zasadę z przeczytanych OWU (Generali – klauzula 4 ust. 2–3, Warta C8052 – § 5 ust. 5): suma prewencyjna trafia do przedmiotów, w których po szkodzie stwierdzono niedoubezpieczenie. Klauzula Generali pochodzi z OWU mienia od wszystkich ryzyk (OWU Generali od ognia i innych zdarzeń losowych takiej klauzuli nie zawierają), więc służy jako ilustracja praktyki rynkowej, nie jako warunki z pytania. Nie znaleziono nowszej wersji OWU Generali niż od 20.01.2022. Zasada proporcji jest postanowieniem umownym (OWU), a nie przepisem k.c.; Rzecznik Finansowy kwestionuje ją w umowach z konsumentami. Część OWU ma wbudowane tolerancje (np. klauzula Leeway Generali: szkoda ≤ 20% sumy ubezpieczenia), ale pytanie ich nie przewiduje; wynik i tak wynosiłby 80.000 zł."
+  },
+  {
+   "id": "q_000930",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W systemie na pierwsze ryzyko (limit ustalony niezależnie od wartości całego mienia) szkodę mieszczącą się w limicie pokrywa się w pełnej wysokości, bez zasady proporcji.",
+    "whyCorrect": "Limit 200.000 zł na kradzież z włamaniem ustalono w systemie na pierwsze ryzyko, czyli kwotę odpowiedzialności przyjęto niezależnie od całkowitej wartości zapasów, np. w oparciu o szacowaną maksymalną szkodę (§ 2 ust. 14 OWU mienia od wszystkich ryzyk Chubb). OWU przewidują takie limity właśnie dla kradzieży z włamaniem, rabunku i wandalizmu (§ 7 ust. 5 OWU Chubb). Przy takim limicie nie bada się niedoubezpieczenia (sytuacji, w której suma ubezpieczenia jest niższa od wartości mienia): § 16 ust. 2 OWU Chubb wprost wyłącza zasadę proporcji, czyli zmniejszanie odszkodowania w stosunku sumy ubezpieczenia do wartości mienia, dla zdarzeń, dla których ustalono limit odpowiedzialności w systemie na pierwsze ryzyko. To, że zapasy są warte 1.000.000 zł, nie wpływa więc na wypłatę. Szkoda 20.000 zł mieści się w limicie 200.000 zł, a pytanie nie przewiduje żadnej kwoty potrącanej z odszkodowania (franszyzy ani udziału własnego), dlatego odszkodowanie wynosi 20.000 zł.",
+    "whyOthersWrong": {
+     "o1": "Ta kwota nie wynika z żadnej reguły rozliczenia: w pytaniu nie ma franszyzy ani udziału własnego, a szkoda w całości mieści się w limicie, więc ubezpieczyciel nie ma podstaw, by wypłacić tylko 1.000 zł.",
+     "o2": "To wynik zastosowania zasady proporcji (200.000/1.000.000 × 20.000 zł). W systemie na pierwsze ryzyko proporcji się nie stosuje – właśnie po to ustala się limit niezależnie od wartości całego mienia.",
+     "o4": "To wysokość limitu, a nie odszkodowanie. Limit jest tylko górną granicą odpowiedzialności, a wypłata nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), która wynosi 20.000 zł."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 14",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Zasady systemu na pierwsze ryzyko wynikają z OWU, nie z k.c.; przykładowo cytowano aktualne OWU Chubb (I/2026). Analogicznie OWU Generali (§ 11) dopuszczają ubezpieczenie na pierwsze ryzyko m.in. w ubezpieczeniu od kradzieży z włamaniem i rabunku."
+  },
+  {
+   "id": "q_000944",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Klauzula Leeway łagodzi zasadę proporcji: jeśli niedoubezpieczenie (lub szkoda) mieści się w ustalonym progu, ubezpieczyciel nie zmniejsza odszkodowania proporcjonalnie.",
+    "whyCorrect": "Zasada proporcji polega na zmniejszeniu odszkodowania w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia w dniu szkody (np. § 28 OWU mienia od wszystkich ryzyk Generali). Klauzula Leeway wyłącza ten mechanizm w określonych granicach: Polska Izba Ubezpieczeń opisuje ją jako postanowienie umowy zawartej w systemie odpowiedzialności proporcjonalnej, które zwalnia z zasady proporcji, gdy niedoubezpieczenie mieści się w ustalonym limicie (według PIU zwykle 10–15% sumy ubezpieczenia). W OWU Generali (klauzula 3 Leeway) ubezpieczyciel odstępuje od zasady proporcji, gdy wartość przedmiotu w dniu szkody nie przekracza 120% sumy ubezpieczenia albo szkoda nie przekracza 20% sumy ubezpieczenia tego przedmiotu. Poza tymi granicami proporcja nadal działa, dlatego chodzi o częściowe, a nie całkowite zniesienie zasady proporcji. Progi różnią się między ubezpieczycielami, ale cel klauzuli jest zawsze ten sam: ochrona przed skutkami niewielkiego niedoszacowania sumy ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "W systemie na pierwsze ryzyko zasady proporcji w ogóle się nie stosuje (np. § 16 ust. 2 OWU Chubb), więc nie ma czego łagodzić. Klauzula Leeway ma sens tylko tam, gdzie działa proporcja.",
+     "o2": "Jest odwrotnie: zasada proporcji dotyczy przede wszystkim mienia ubezpieczonego na sumy stałe (suma ubezpieczenia odpowiada całkowitej wartości mienia), więc właśnie tam stosuje się klauzulę Leeway. Według PIU jest to postanowienie umów zawieranych w systemie odpowiedzialności proporcjonalnej.",
+     "o3": "Sprzęt elektroniczny także ubezpiecza się na sumy stałe z zasadą proporcji (§ 35 OWU sprzętu elektronicznego od wszystkich ryzyk Generali), a te same OWU zawierają klauzulę nr 11 Leeway. Podobne progi tolerancji niedoubezpieczenia mają np. OWU sprzętu elektronicznego Warty (§ 7 ust. 11–12)."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń – Glossary: Leeway clause",
+      "slug": null,
+      "provision": "hasło „Leeway clause”",
+      "url": "https://piu.org.pl/?p=11733",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "Klauzula 3 Leeway; § 28",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia sprzętu elektronicznego od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "Klauzula nr 11 Leeway; § 35",
+      "url": "https://www.generali.pl/media/OWU_sprzetu_elektronicznego_od_wszystkich_ryzyk_od_20_01_2022_65f532eadb.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego, symbol C8052 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 10–12",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Progi klauzuli Leeway nie są jednolite: PIU podaje zwykle 10–15% sumy ubezpieczenia, Generali 120% wartości/20% szkody, Warta C8052 130% wartości odtworzeniowej oraz szkodę do 20% sumy i 40.000 zł, Chubb ma wbudowaną tolerancję 10% dla wartości odtworzeniowej. Hasło PIU jest dostępne tylko po angielsku. Nie znaleziono nowszych OWU Generali niż od 20.01.2022."
+  },
+  {
+   "id": "q_000952",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Franszyza integralna (próg, poniżej którego ubezpieczyciel nic nie płaci) nie pomniejsza odszkodowania, gdy szkoda ją przekracza, ale niedoubezpieczenie nadal obniża odszkodowanie proporcjonalnie.",
+    "whyCorrect": "Wyposażenie ubezpieczono na 70.000 zł, a jego wartość odtworzeniowa (koszt zakupu nowego mienia tego samego rodzaju) wynosi 100.000 zł, więc wystąpiło niedoubezpieczenie. Według zasady proporcji odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia (np. § 16 ust. 2 OWU Chubb, § 28 OWU Generali): 30.000 × 70.000/100.000 = 21.000 zł. Franszyza integralna oznacza, że ubezpieczyciel nie odpowiada za szkody nieprzekraczające ustalonej kwoty, a po jej przekroczeniu wypłaca należne odszkodowanie w całości (definicje w § 2 ust. 1 pkt 6 OWU mienia od wszystkich ryzyk InterRisk i § 2 pkt 4 OWU sprzętu elektronicznego TUW). Szkoda 30.000 zł przekracza próg 500 zł, więc franszyza nie zmniejsza wypłaty. Odszkodowanie wynosi zatem 21.000 zł.",
+    "whyOthersWrong": {
+     "o1": "To wynik potraktowania franszyzy integralnej jak redukcyjnej, czyli odjęcia 500 zł od odszkodowania wyliczonego z proporcji (21.000 − 500). Franszyzy integralnej nie odejmuje się, gdy szkoda przekracza ustalony próg.",
+     "o3": "Tu pominięto niedoubezpieczenie i jeszcze błędnie odjęto 500 zł franszyzy (30.000 − 500). Suma ubezpieczenia jest niższa od wartości wyposażenia, więc proporcja ma zastosowanie, a franszyzy integralnej się nie potrąca.",
+     "o4": "To pełna wartość szkody – taką kwotę wypłacono by, gdyby suma ubezpieczenia odpowiadała wartości wyposażenia. Przy sumie 70.000 zł i wartości 100.000 zł zasada proporcji obniża odszkodowanie do 70% szkody."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 28",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała Zarządu nr 05/06/07/2021 z 6 lipca 2021 r., dla umów od 1 sierpnia 2021 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 6",
+      "url": "https://www.sgb.pl/wp-content/uploads/2023/06/Ubezpieczenie-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUW „TUW” – Ogólne warunki ubezpieczenia sprzętu elektronicznego WU-27.01 (zatwierdzone uchwałą Zarządu nr 243/18 z 21 sierpnia 2018 r., dla umów od 1 października 2018 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 4",
+      "url": "https://tuw.pl/wp-content/uploads/2023/03/OWU-sprzetu-elektronicznego-WU-27.01.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Sprawdzono, że wbudowane tolerancje znanych OWU nie wyłączają tu proporcji: niedoubezpieczenie wynosi 30% (Chubb toleruje do 10%), wartość to 143% sumy, a szkoda 43% sumy (InterRisk § 9 ust. 2 i klauzula Leeway Generali działają do 120% wartości lub 20% szkody). Nie udało się potwierdzić, czy OWU InterRisk (2021, plik udostępniony przez SGB) i TUW WU-27.01 (2018) są nadal najnowszymi wersjami – limit wyszukiwań został wyczerpany; definicja franszyzy integralnej jest w nich jednak typowa dla rynku."
+  },
+  {
+   "id": "q_000994",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Sumę ubezpieczenia środków obrotowych (zapasów: materiałów, towarów, wyrobów) ustala się według najwyższej przewidywanej w okresie ubezpieczenia wartości, liczonej według ceny nabycia lub kosztu wytworzenia.",
+    "whyCorrect": "Środki obrotowe to mienie zaliczane do rzeczowych aktywów obrotowych, czyli materiały, półprodukty, wyroby gotowe i towary (§ 2 pkt 37 OWU mienia od wszystkich ryzyk Generali). Ich stan zmienia się w ciągu roku, dlatego sumę ubezpieczenia ustala się na poziomie najwyższej wartości przewidywanej w okresie ubezpieczenia, żeby w szczycie zapasów nie powstało niedoubezpieczenie. Wartość tę liczy się według kosztów zakupu albo wyprodukowania: § 9 ust. 3 pkt 1 OWU Generali wskazuje jako podstawę „najwyższą przewidywaną w okresie ubezpieczenia wartość odpowiadającą cenie ich nabycia lub kosztom wytworzenia”. Tak samo § 6 ust. 3 pkt 2 OWU Chubb (I/2026): suma ubezpieczenia środków obrotowych jest ustalana według ceny nabycia lub kosztu wytworzenia i odpowiada najwyższej dziennej wartości przewidywanej w okresie ubezpieczenia. Odpowiada to dokładnie treści tej odpowiedzi.",
+    "whyOthersWrong": {
+     "o2": "Najwyższą wartość rzeczywistą (czyli z uwzględnieniem zużycia) przyjmuje się w OWU Generali dla mienia osób trzecich i mienia pracowniczego (§ 9 ust. 3 pkt 4), a nie dla środków obrotowych.",
+     "o3": "Wartość odpowiadająca wydatkom poniesionym lub przewidywanym w okresie ubezpieczenia to podstawa sumy ubezpieczenia nakładów inwestycyjnych, np. adaptacji wynajętych pomieszczeń (§ 9 ust. 3 pkt 2 OWU Generali). Wartość odtworzeniową stosuje się z kolei do budynków, maszyn i wyposażenia, a nie do zapasów.",
+     "o4": "Wartość nominalną (kwotę wskazaną na banknocie lub monecie) przyjmuje się dla wartości pieniężnych, np. gotówki (§ 9 ust. 3 pkt 3 OWU Generali; § 6 ust. 3 pkt 5 OWU Chubb), a nie dla środków obrotowych."
+    },
+    "sources": [
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 9 ust. 3 pkt 1–4",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 37",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 6 ust. 3 pkt 2 i 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Treść czterech opcji odpowiada niemal dosłownie § 9 ust. 3 pkt 1–4 OWU Generali (środki obrotowe, nakłady inwestycyjne, wartości pieniężne, mienie osób trzecich i pracownicze). Nie znaleziono nowszej wersji tych OWU niż od 20.01.2022; OWU Chubb z 2026 r. potwierdzają tę samą zasadę."
+  },
+  {
+   "id": "q_000998",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Franszyza integralna wyłącza odpowiedzialność tylko za szkody nie większe niż ustalony próg; gdy szkoda go przekracza, odszkodowanie wypłaca się w pełnej wysokości, bez potrącenia.",
+    "whyCorrect": "Franszyza integralna to ustalona kwota, do której ubezpieczyciel nie odpowiada, a po jej przekroczeniu wypłaca należne odszkodowanie w całości – tak definiuje ją § 2 pkt 4 OWU sprzętu elektronicznego TUW „TUW” (WU-27.01). Te same OWU stosują ją w § 5 ust. 6: towarzystwo nie odpowiada za szkody, których wartość nie przekracza 400 zł. W pytaniu szkoda częściowa wynosi 1.500 zł, czyli przekracza próg 300 zł. Franszyzy integralnej się więc nie odejmuje i odszkodowanie wynosi pełne 1.500 zł. Tym różni się ona od franszyzy redukcyjnej, którą odejmuje się od każdego odszkodowania (§ 2 pkt 5 tych OWU).",
+    "whyOthersWrong": {
+     "o1": "300 zł to wysokość progu franszyzy, a nie odszkodowanie. Próg decyduje tylko o tym, czy ubezpieczyciel w ogóle płaci, a nie o kwocie wypłaty.",
+     "o2": "Tak wyglądałoby rozliczenie przy franszyzie redukcyjnej, którą odejmuje się od każdego odszkodowania (1.500 − 300). Franszyza integralna po przekroczeniu progu niczego nie pomniejsza.",
+     "o4": "Franszyzy nigdy nie dolicza się do odszkodowania. Odszkodowanie nie może też przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), która wynosi 1.500 zł."
+    },
+    "sources": [
+     {
+      "act": "TUW „TUW” – Ogólne warunki ubezpieczenia sprzętu elektronicznego WU-27.01 (zatwierdzone uchwałą Zarządu nr 243/18 z 21 sierpnia 2018 r., dla umów od 1 października 2018 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 4 i 5",
+      "url": "https://tuw.pl/wp-content/uploads/2023/03/OWU-sprzetu-elektronicznego-WU-27.01.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUW „TUW” – Ogólne warunki ubezpieczenia sprzętu elektronicznego WU-27.01 (zatwierdzone uchwałą Zarządu nr 243/18 z 21 sierpnia 2018 r., dla umów od 1 października 2018 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 6",
+      "url": "https://tuw.pl/wp-content/uploads/2023/03/OWU-sprzetu-elektronicznego-WU-27.01.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała Zarządu nr 05/06/07/2021 z 6 lipca 2021 r., dla umów od 1 sierpnia 2021 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 6 i 7",
+      "url": "https://www.sgb.pl/wp-content/uploads/2023/06/Ubezpieczenie-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie nie podaje sumy ubezpieczenia ani wartości sprzętu, więc zakłada brak niedoubezpieczenia. Nie udało się potwierdzić, czy OWU TUW WU-27.01 (2018) są nadal najnowszą wersją – limit wyszukiwań został wyczerpany; definicja franszyzy integralnej jest jednak zgodna z OWU InterRisk."
+  },
+  {
+   "id": "q_001010",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na pierwsze ryzyko szkodę w granicach sumy ubezpieczenia pokrywa się bez proporcji, a franszyzę redukcyjną odejmuje się od każdego odszkodowania.",
+    "whyCorrect": "Gotówkę ubezpiecza się zwykle w systemie na pierwsze ryzyko, w którym sumę ubezpieczenia ustala się niezależnie od całkowitej wartości mienia (§ 2 ust. 14 i § 7 ust. 4 OWU mienia od wszystkich ryzyk Chubb; § 11 pkt 3 OWU Generali). W tym systemie nie stosuje się zasady proporcji, czyli zmniejszania odszkodowania w stosunku sumy ubezpieczenia do wartości mienia (§ 16 ust. 2 OWU Chubb), więc szkoda 15.000 zł, mieszcząca się w sumie 50.000 zł, jest uznawana w całości. Franszyza redukcyjna to ustalona kwota lub procent, o które pomniejsza się każde odszkodowanie (§ 2 ust. 18 OWU Chubb; § 2 pkt 7 OWU Generali); potrąca się ją od ostatecznie wyliczonej kwoty (§ 16 ust. 5 OWU Chubb, § 29 ust. 1 OWU Generali). Odszkodowanie wynosi więc 15.000 − 1.000 = 14.000 zł.",
+    "whyOthersWrong": {
+     "o1": "1.000 zł to wysokość franszyzy redukcyjnej, czyli kwota, którą ponosi sam ubezpieczony, a nie wypłata ubezpieczyciela.",
+     "o2": "Ten wynik powstaje przez błędne zastosowanie proporcji (15.000/50.000 × 15.000 zł). W systemie na pierwsze ryzyko nie porównuje się sumy ubezpieczenia z wartością mienia ani ze szkodą – szkodę w granicach sumy pokrywa się w całości.",
+     "o4": "Pomija franszyzę redukcyjną, którą zgodnie z umową odejmuje się od każdego odszkodowania (np. § 16 ust. 5 OWU Chubb)."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 14 i 18",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 16 ust. 2 i 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 7, § 11 pkt 3, § 29 ust. 1",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "q_001023",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu odszkodowanie zmniejsza się w stosunku sumy ubezpieczenia do wartości mienia, a następnie pomniejsza o procentowy udział własny.",
+    "whyCorrect": "Budynek ubezpieczono na 12 mln zł, a jego wartość odtworzeniowa (koszt odbudowy w tym samym standardzie) wynosi 16 mln zł, więc suma ubezpieczenia pokrywa tylko 75% wartości. Zgodnie z zasadą proporcji odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia w dniu szkody (np. § 16 ust. 2 OWU Chubb, § 28 OWU Generali): 8 mln × 12/16 = 6 mln zł. Udział własny 5% to część szkody, którą ubezpieczony ponosi sam; działa jak procentowa franszyza redukcyjna odejmowana od wyliczonego odszkodowania (por. § 2 ust. 18 i § 16 ust. 5 OWU Chubb; OWU sprzętu elektronicznego Generali przewidują np. udział własny w wysokości „10% wartości szkody” – klauzula nr 6 ust. 4). 6 mln − 5% (0,3 mln) = 5,7 mln zł. Ten sam wynik daje odjęcie 5% od szkody przed zastosowaniem proporcji: (8 − 0,4) × 12/16 = 5,7 mln zł.",
+    "whyOthersWrong": {
+     "o2": "To odszkodowanie po zastosowaniu proporcji, ale bez potrącenia udziału własnego 5%, który zgodnie z umową pomniejsza wypłatę.",
+     "o3": "Tu odjęto udział własny (8 mln − 5%), ale pominięto niedoubezpieczenie: suma ubezpieczenia 12 mln zł jest niższa od wartości budynku 16 mln zł, więc odszkodowanie trzeba jeszcze zmniejszyć proporcjonalnie.",
+     "o4": "To pełna wysokość szkody – pomija zarówno niedoubezpieczenie, jak i udział własny."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 16 ust. 2 i 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 18",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 28",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia sprzętu elektronicznego od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "Klauzula nr 6 ust. 4",
+      "url": "https://www.generali.pl/media/OWU_sprzetu_elektronicznego_od_wszystkich_ryzyk_od_20_01_2022_65f532eadb.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Żadne z przeczytanych OWU nie definiuje wprost pojęcia „udział własny” (OWU Generali dla sprzętu elektronicznego używają go jako procentu wartości szkody, np. klauzula nr 6 ust. 4); potraktowano go jak procentową franszyzę redukcyjną. Wynik 5,7 mln zł nie zależy od kolejności odliczenia (przed proporcją czy po niej). Wbudowane tolerancje nie wyłączają tu proporcji: niedoubezpieczenie 25% przekracza 10% z OWU Chubb, a wartość 133% sumy i szkoda 67% sumy przekraczają progi klauzuli Leeway Generali (120%/20%)."
+  },
+  {
+   "id": "q_001041",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Suma przezorna (prewencyjna) to dodatkowa rezerwa sumy ubezpieczenia, która po szkodzie uzupełnia sumę ubezpieczenia przedmiotów niedoubezpieczonych i w ten sposób ogranicza skutki niedoubezpieczenia.",
+    "whyCorrect": "Mimo nazwy suma przezorna nie finansuje prewencji, tylko chroni przed skutkami niedoubezpieczenia, czyli sytuacji, w której suma ubezpieczenia jest niższa od wartości mienia i odszkodowanie zmniejsza się według zasady proporcji. Klauzula 4 OWU mienia od wszystkich ryzyk Generali stanowi, że ubezpieczający może ustalić dodatkową, prewencyjną sumę ubezpieczenia „w celu ograniczenia ewentualnego niedoubezpieczenia” (ust. 1). Ma ona zastosowanie do pozycji ubezpieczonych na sumy stałe (suma ubezpieczenia ustalona na pełną wartość mienia), w których po szkodzie stwierdzono niedoubezpieczenie; dodaje się ją proporcjonalnie do ich sum ubezpieczenia i ponownie oblicza niedoubezpieczenie (ust. 2–3). Podobnie § 5 ust. 5 OWU sprzętu elektronicznego Warty (C8052) przewiduje prewencyjną sumę ubezpieczenia rozdzielaną na przedmioty, w których po szkodzie stwierdzono niedoubezpieczenie.",
+    "whyOthersWrong": {
+     "o1": "Suma przezorna nie służy do opłacania działań zapobiegawczych przed szkodą. Słowo „prewencyjna” oznacza tu zapobieganie skutkom niedoubezpieczenia, a nie finansowanie zabezpieczeń.",
+     "o2": "Koszty ratowania mienia i zmniejszania rozmiarów szkody po jej wystąpieniu ubezpieczyciel zwraca na podstawie art. 826 § 4 k.c., w granicach sumy ubezpieczenia (tak też § 5 ust. 3 OWU Warty C8052), a nie z sumy przezornej.",
+     "o4": "Suma przezorna nie rozszerza zakresu ochrony. Działa tylko przy szkodach objętych ubezpieczeniem, w pozycjach, w których po szkodzie stwierdzono niedoubezpieczenie (klauzula 4 ust. 2 OWU Generali); szkody wyłączone, np. wynikające ze zużycia, nadal nie są pokrywane."
+    },
+    "sources": [
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "Klauzula 4 Prewencyjnej sumy ubezpieczenia, ust. 1–3",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego, symbol C8052 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 3 i 5",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 826 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Nie znaleziono nowszej wersji OWU Generali niż od 20.01.2022; tę samą funkcję sumy prewencyjnej potwierdzają aktualne OWU Warty C8052 (od 17.05.2026)."
+  },
+  {
+   "id": "q_001073",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Gdy suma ubezpieczenia jest niższa od wartości mienia, odszkodowanie za szkodę częściową zmniejsza się w stosunku sumy ubezpieczenia do wartości mienia (zasada proporcji).",
+    "whyCorrect": "Budynek ubezpieczono na 20 mln zł w wartości odtworzeniowej (czyli według kosztu odbudowy w tym samym standardzie), a w toku likwidacji szkody (ustalania jej przez ubezpieczyciela) jego wartość oszacowano na 32 mln zł, więc wystąpiło niedoubezpieczenie. W ubezpieczeniu od ognia i innych zdarzeń losowych OWU przewidują wtedy zasadę proporcji: odszkodowanie zmniejsza się w takiej proporcji, w jakiej w dniu szkody suma ubezpieczenia pozostaje do wartości przedmiotu (np. § 27 OWU od ognia i innych zdarzeń losowych Generali). Odszkodowanie wynosi więc 8 mln × 20/32 = 5 mln zł. Szkoda jest częściowa i niższa od sumy ubezpieczenia, więc górna granica odpowiedzialności, którą stanowi suma ubezpieczenia (art. 824 § 1 k.c.), nie ogranicza tu dodatkowo wypłaty.",
+    "whyOthersWrong": {
+     "o1": "Ta kwota nie wynika z prawidłowej proporcji: stosunek sumy ubezpieczenia do wartości budynku (20/32, czyli 62,5%) zastosowany do szkody 8 mln zł daje 5 mln zł, a nie 2 mln zł.",
+     "o3": "To pełna wysokość szkody. Taką kwotę wypłacono by, gdyby suma ubezpieczenia odpowiadała wartości budynku; przy niedoubezpieczeniu zasada proporcji obniża odszkodowanie.",
+     "o4": "Odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 k.c.), a szkoda wynosi 8 mln zł."
+    },
+    "sources": [
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia od ognia i innych zdarzeń losowych (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 27",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_ognia_i_innych_zdarzen_losowych_od_20_01_2022_151b441cfe.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Zasada proporcji wynika z OWU, nie z k.c. Wbudowane tolerancje nie wyłączają tu proporcji: wartość 160% sumy i szkoda 40% sumy przekraczają progi klauzuli Leeway Generali (120%/20%). Nie znaleziono nowszej wersji OWU Generali od ognia niż od 20.01.2022."
+  }
+ ]
+}

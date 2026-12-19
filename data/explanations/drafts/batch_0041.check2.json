@@ -1,0 +1,37 @@
+{
+ "batch": 41,
+ "results": [
+  {
+   "id": "q_000396",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Verified in the library (rozporzadzenie_dora/text.txt): art. 2 ust. 1 lit. n, o, u; ust. 2 ('podmioty finansowe' = lit. a-t, so ICT providers are covered but are not financial entities); ust. 3 lit. b and lit. e (lit. e is verbatim the final answer); art. 3 pkt 60, 63, 64 (all thresholds in whyCorrect now match the text: <10 persons and turnover or balance sheet <= 2 mln EUR; >=10 and <50 persons and >2 mln but <=10 mln EUR; not a small enterprise, <250 persons, turnover <=50 mln EUR or balance sheet <=43 mln EUR); art. 64 (applies from 17.01.2025). Solvency II art. 4 ('Wyłączenie z zakresu stosowania ze względu na wielkość') confirmed. DORA has no amending acts: EU Publications Office SPARQL returns only a proposal to amend (52023PC0360) and a single consolidated version 02022R2554-20221227. No other option can be correct: insurers are excluded only under art. 4 Solvency II, not generally; 'all intermediaries' is too broad; ICT third-party providers are expressly in scope. Form: summary 1 sentence, whyCorrect 6 sentences, all three other options explained, no option-letter references ('lit.' refers to provisions of the regulation). URLs: EUR-Lex answers 202 (bot challenge) to curl, CELEX ids are valid.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000422",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Verified: UDUiR art. 15 ust. 4 quoted verbatim; ust. 3 ('formułowane jednoznacznie i w sposób zrozumiały') and ust. 5 (ambiguous provisions interpreted in favour of ubezpieczający, ubezpieczony or uprawniony z umowy ubezpieczenia) correctly paraphrased. Ombudsman act (t.j. DU/2026/823): art. 25 ust. 1 pkt 1 lit. b reads 'występować ... o udzielenie informacji lub wyjaśnień, udostępnienie akt oraz dokumentów, w szczególności ... w sprawach postanowień wzorców umów, które według Rzecznika są niekorzystne dla klientów' - the corrected o3 text matches and no longer says 'jedynie'; art. 54 ('Rzecznik Ubezpieczonych z dniem wejścia w życie ustawy staje się Rzecznikiem Finansowym'), act in force since 2015-10-11. No provision in either act obliges an insurer to hand its model terms to the Rzecznik Finansowy for publication (grep 'wzorc' / 'Rzecznik'). Later amendments checked against the Sejm API list: UDUiR DU/2026/176 (art. 81), DU/2026/644 (ESAP, from 2030), DU/2026/846 (art. 35 ust. 6b) and Ombudsman act DU/2026/1098, DU/2026/1206 (art. 2 only, from 2027) do not touch the cited provisions. Form fine: summary 1 sentence, whyCorrect 4 sentences, three other options explained, no letter references. eli.gov.pl URLs resolve (the server intermittently returns 500, repeat requests return 200).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000440",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Verified: UDUiR art. 103 is verbatim the question stem plus the final answer; art. 102 (definition of TUW), art. 6 ust. 1 (TUW as a permitted form of an insurance undertaking), art. 111 ust. 1 ('Jeżeli statut ... nie stanowi inaczej, uzyskanie członkostwa ... jest związane z zawarciem umowy ubezpieczenia' - 'co do zasady' correctly reflects the statute reservation) and ust. 2 (statute may allow insuring non-members), art. 15; KC art. 805 § 1. The 'współwłaściciele' claim criticised earlier is gone. The compulsory-insurance act contains no mention of mutual insurance societies or public procurement (grep), and the Civil Code has no TUW exception, so no other option is supported. No later amendment touches art. 6, 15, 102, 103 or 111. Form fine: summary 1 sentence, whyCorrect 4 sentences, three other options explained, no letter references. Note, not blocking and not verified online (web search budget exhausted): the sentence that a public-sector member may contract with its TUW without a procurement procedure states the literal effect of art. 103; in practice the provision is read alongside EU procurement law, but this goes beyond what the exam question tests and the text does not misstate the statute.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000508",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer o3 is correct and settled by the text: DORA art. 2 ust. 3 lit. e is verbatim the final answer; art. 2 ust. 1 lit. o, art. 3 pkt 60, 63, 64 (thresholds now match the text exactly) and art. 64 verified; no amending acts to DORA (only consolidated version 02022R2554-20221227). The 'marginal ICT risk' criterion appears nowhere in art. 2, large intermediaries are in scope, 'all intermediaries' is too broad - all three other options correctly refuted. Form fine: summary 1 sentence, whyCorrect 5 sentences, no letter references. Wording only: the gloss 'operacyjnej odporności cyfrowej, czyli zdolności do utrzymania bezpiecznego działania systemów informatycznych' is a simplification of art. 3 pkt 1, which also stresses continuity of financial services, including during disruptions; it is not wrong and does not affect the answer.",
+   "suggestedFix": "Optional: '...operacyjnej odporności cyfrowej, czyli zdolności do zapewnienia bezpieczeństwa i niezawodnego działania sieci i systemów informatycznych, tak aby usługi były świadczone bez przerw, także w razie zakłóceń (art. 3 pkt 1), ...' and add art. 3 pkt 1 to the provision list of the DORA source."
+  }
+ ]
+}

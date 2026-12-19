@@ -1,0 +1,94 @@
+{
+  "batch": 4,
+  "questions": [
+    {
+      "id": "q_000201",
+      "finalOptionId": "o2",
+      "confidence": "low",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Przy kryterium, które pytanie najpewniej zakłada (budynki są oddzielone, gdy odstęp między nimi jest co najmniej równy wysokości wyższego z nich), i z pominięciem tryskaczy budynki A i B (12 m od siebie) tworzą jeden obszar pożarowy wart 100 mln zł, a budynek C, oddalony o 60–65 m, jest odrębny – dlatego uproszczony MPL wynosi 100 mln zł.",
+        "whyCorrect": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to scenariusz najgorszego przypadku: według M. Korna (Risk & Insurance) jest zbliżony do MFL, w którym tryskacze nie działają, a pożar zatrzymuje dopiero znacząca ściana ogniowa lub odstęp między budynkami, a według artykułu WTW ogień pali się, dopóki nie wyczerpie materiału palnego albo nie zatrzymają go przeszkody nie do przejścia. Tryskacze w budynku A nie zmniejszają więc szacunku (także serwis TestyNaBrokera przyjmuje dla MPL, że nie działa żadne zabezpieczenie aktywne, a pasywne działają w ograniczony sposób), a o wyniku decyduje to, które budynki są skutecznie oddzielone – przy czym przepisy nie określają, jak liczyć MPL, a kryteria oddzielenia nie są jednolite. Warunki techniczne (§ 238 ust. 1 w związku z § 283 ust. 1–4 rozporządzenia z 20 listopada 2026 r., Dz.U. 2026 poz. 1579) uznają budynek za odrębną strefę pożarową (część zabudowy wydzieloną tak, by pożar nie przeszedł dalej), jeśli od sąsiedniego dzieli go pas wolnego terenu nie węższy niż wymagana odległość: według tabeli od 8 do 20 m, zależnie od rodzaju budynków (np. mieszkalne, produkcyjno-magazynowe) i gęstości obciążenia ogniowego (ilości ciepła, jaką mogą wydzielić materiały palne na 1 m² powierzchni), a przy ścianach lub dachach słabiej chroniących przed ogniem – więcej, nie zależy ona jednak od wysokości budynków. Pytanie nie podaje tych danych, podaje natomiast wysokości budynków, co wskazuje na regułę taką jak w wytycznych niemieckich ubezpieczycieli VdS 2234 (pkt 3.3, gdzie służy ona do wyznaczania kompleksów, czyli grup budynków oddzielonych od innych, przy ocenie prawdopodobnej szkody maksymalnej): budynki o wysokości od 5 do 20 m są oddzielone przestrzennie, jeśli odstęp między nimi jest co najmniej równy wysokości wyższego z nich. Odstęp między A i B (12 m) jest mniejszy od wysokości budynku A (20 m), więc przy tym kryterium pożar może przenieść się między nimi i trzeba je liczyć łącznie: 60 + 40 = 100 mln zł. Budynek C, oddalony o 65 m od A i 60 m od B, jest oddzielony także według poradnika PZU „Ryzyko pożaru” (odrębne strefy pożarowe przy odległości ponad 20 m) i tworzy osobny obszar wart 25 mln zł, więc MPL to wartość największego obszaru, czyli 100 mln zł – wynik zależy jednak od przyjętej definicji MPL i kryterium oddzielenia, a KNF nie opublikowała klucza do tego pytania.",
+        "whyOthersWrong": {
+          "o1": "Kwota 60 mln zł to wartość samego budynku A, czyli założenie, że A jest oddzielony od B. Przy odstępie 12 m i wysokości A wynoszącej 20 m kryterium VdS nie jest spełnione – 60 mln zł wyszłoby tylko przy łagodniejszym kryterium, np. stałym odstępie 10 m, o którym wspomina dr P. Sikora, albo podstawowej odległości 8 m z tabeli w § 283 ust. 1 warunków technicznych (między budynkami mieszkalnymi, użyteczności publicznej, inwentarskimi lub produkcyjno-magazynowymi o gęstości obciążenia ogniowego do 1000 MJ/m²), do której zastosowania pytanie nie daje danych. Tryskacze w A nie mogą tu pomóc, bo w MPL nie uwzględnia się zabezpieczeń aktywnych.",
+          "o3": "Kwota 125 mln zł to suma wartości wszystkich trzech budynków, czyli założenie, że spłonie cała lokalizacja. Pomija ona to, że budynek C jest oddalony od pozostałych o 60–65 m; taki wynik dałoby tylko założenie, że w MPL zawodzą także odległości między budynkami (tak MPL opisuje dr P. Sikora), tymczasem podanie w pytaniu odległości i wysokości budynków wskazuje, że mają one znaczenie dla wyniku.",
+          "o4": "Kwota 40 mln zł to wartość samego budynku B. Nie jest to największy obszar – budynek B nie jest oddzielony od A, więc trzeba je liczyć razem, a nawet sam budynek A jest od niego droższy."
+        },
+        "sources": [
+          {
+            "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+            "slug": null,
+            "provision": "opis scenariuszy MFL oraz MPL (Maximum Possible Loss „more akin to the MFL”; tryskacze nie działają, pożar zatrzymuje ściana ogniowa lub odstęp)",
+            "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+            "slug": null,
+            "provision": "Appendix 1 – Definitions: „Possible Maximum Loss (PML)” / Maximum Possible Loss (MPL)",
+            "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+            "slug": null,
+            "provision": "tabela „Hierarchia EML/PML/MPL” (wiersz MPL)",
+            "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 238 ust. 1",
+            "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 283 ust. 1–4",
+            "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 220 ust. 1",
+            "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "VdS 2234:2012-07 (06) „Brand- und Komplextrennwände – Merkblatt für die Anordnung und Ausführung” (z uzupełnieniem VdS 2234-S1:2018-01), VdS Schadenverhütung",
+            "slug": null,
+            "provision": "pkt 3.3 „Komplex” – räumliche Komplextrennung (odstęp równy wysokości wyższego budynku dla budynków 5–20 m; kompleks jako podstawa oceny „wahrscheinlicher Höchstschaden”)",
+            "url": "https://vds.de/fileadmin/Website_Content_Images/VdS_Publikationen/vds_2234_web.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "PZU, „Ryzyko pożaru – poradnik dla przedsiębiorców” (materiał marketingowy)",
+            "slug": null,
+            "provision": "rozdz. I – „Wydzielenia pożarowe przestrzenne” (odległość ponad 20 m; poniżej 20 m ocena indywidualna)",
+            "url": "https://pzu.pl/_fileserver/item/1548185",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+            "slug": null,
+            "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (MPL – całkowita zawodność zabezpieczeń aktywnych i pasywnych, w tym odległości między budynkami)",
+            "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Sikora, „Test egzaminacyjny z dnia 22 kwietnia 2025 r. – część I – wskaźnik PML i EML”, blog.drpawelsikora.pl, 06.05.2025",
+            "slug": null,
+            "provision": "omówienie pytania nr 23 („sakramentalne” 10 m odległości między budynkami)",
+            "url": "https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zgodnie z check2: usunięto nieścisłe twierdzenie, że kryterium oddzielenia „nie wynika z przepisów”. W whyCorrect (nadal 6 zdań) dodano, że przepisy nie określają sposobu liczenia MPL, ale warunki techniczne (Dz.U. 2026 poz. 1579, obowiązujące od 1.12.2026; § 238 ust. 1 w zw. z § 283 ust. 1–4, rodzaje budynków z § 220 ust. 1 – sprawdzone w tekście PDF) wyznaczają odrębne strefy pożarowe według minimalnej odległości 8–20 m (z powiększeniami), zależnej od rodzaju budynków i gęstości obciążenia ogniowego, a nie od wysokości; pytanie tych danych nie podaje, a podaje wysokości – stąd reguła VdS 2234 pkt 3.3. Zdania 1–2 dawnego tekstu połączono w jedno, a dwa ostatnie zdania scalono, by zmieścić nowe zdanie w limicie. W o1 dodano podstawową odległość 8 m z § 283 ust. 1 (ZL, IN, PM do 1000 MJ/m²) jako drugie kryterium dające 60 mln zł. Dodano źródła: rozporządzenie Dz.U. 2026 poz. 1579 (§ 238 ust. 1, § 283 ust. 1–4, § 220 ust. 1). Z opisu poradnika PZU usunięto rok „2024”, który nie wynika z dokumentu. Odpowiedź (100 mln zł) i pewność „low” bez zmian; status: do sprawdzenia.",
+      "notes": "NEEDS_REVIEW: brak klucza KNF (egzamin 14.07.2026); wynik zależy od definicji MPL i kryterium oddzielenia. Za 100 mln zł: kryterium odstęp ≥ wysokość wyższego budynku (VdS 2234 pkt 3.3; dr P. Sikora 16.03.2026 zalicza do zabezpieczeń pasywnych „odległości między budynkami większe niż ich wysokość”) oraz MPL ograniczony oddzieleniami (Korn, WTW, TestyNaBrokera); także § 283 ust. 1 warunków technicznych, jeśli wymagana odległość wynosi 15–20 m (PM o gęstości obciążenia ogniowego powyżej 1000 MJ/m²) lub jest powiększona z ust. 2–4. Za 60 mln zł: płaskie kryterium 10 m (dr P. Sikora, 6.05.2025) albo podstawowe 8 m z § 283 ust. 1 (ZL, IN, PM do 1000 MJ/m²). Za 125 mln zł: MPL jako całkowita zawodność także zabezpieczeń biernych, w tym odległości (dr P. Sikora 16.03.2026 i 23.09.2025). Warunki techniczne Dz.U. 2026 poz. 1579 weszły w życie 1.12.2026 (§ 395); w dniu egzaminu obowiązywało rozporządzenie z 12.04.2002 (t.j. Dz.U. 2022 poz. 1225) – jego tabeli odległości nie porównywano. Pod wpisem dr. Sikory z 6.05.2025 r. anonimowy zdający podaje (niezweryfikowane), że w analogicznym pytaniu z 22.04.2025 r. liczyła się relacja odległości do wysokości budynku – zgodnie z przyjętym tu rozwiązaniem. Spójne z q_000368 (batch 30), q_000003 i q_000103."
+    }
+  ]
+}

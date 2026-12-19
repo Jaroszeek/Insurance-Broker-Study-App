@@ -1,0 +1,167 @@
+{
+  "batch": 9,
+  "questions": [
+    {
+      "id": "q_000068",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Ubezpieczenie maszyn od awarii (MB) standardowo wyłącza szkody, za które odpowiada producent, sprzedawca lub dostawca z tytułu gwarancji albo rękojmi, bo polisa nie zastępuje tej odpowiedzialności.",
+        "whyCorrect": "Ubezpieczenie maszyn od awarii (MB, Machinery Breakdown) chroni przed nagłymi, nieprzewidzianymi uszkodzeniami maszyn, np. awarią mechaniczną lub elektryczną, ale nie ma zastępować odpowiedzialności producenta lub dostawcy za wady maszyny. Dlatego w Ogólnych Warunkach Ubezpieczenia (OWU) Maszyn i Urządzeń WARTA (symbol C8042, dla umów zawieranych od 17 maja 2026 r.) § 6 ust. 2 pkt 1 wyłącza szkody, za które na podstawie umowy lub przepisów prawa, „w tym z tytułu gwarancji lub rękojmi”, odpowiada producent, sprzedawca, dostawca lub wykonawca usługi. Podobnie Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii Chubb (I/2026), § 7 ust. 1 pkt 2, wyłączają szkody, za które na podstawie przepisów odpowiadają m.in. dostawca, producent, sprzedawca lub wykonawca prac naprawczych lub remontowych. Wyłączenie dotyczy tylko szkód, za które odpowiadają takie podmioty: np. niewłaściwa obsługa maszyny mieści się w definicji awarii mechanicznej (§ 2 ust. 2 pkt 3 OWU WARTA), a gdy za szkodę odpowiada inna osoba trzecia, ubezpieczyciel wypłaca odszkodowanie i dochodzi od niej zwrotu, czyli regresu (art. 828 § 1 Kodeksu cywilnego, § 25 ust. 1 OWU WARTA). Szkodę, za którą odpowiada producent, sprzedawca, dostawca lub wykonawca usługi, OWU WARTA (§ 6 ust. 2 pkt 1) pokrywają tylko wyjątkowo: gdy ten odpowiedzialny podmiot pisemnie zakwestionował swoją odpowiedzialność, nie może realizować zobowiązań z powodu upadłości likwidacyjnej albo nie występuje już w obrocie gospodarczym; OWU Chubb takiego wyjątku nie przewidują.",
+        "whyOthersWrong": {
+          "o1": "Ochrona nie działa równolegle do gwarancji. Szkody, za które odpowiada producent, sprzedawca lub dostawca, są wyłączone: w OWU WARTA C8042 (§ 6 ust. 2 pkt 1) wprost także wtedy, gdy odpowiada on z tytułu gwarancji lub rękojmi, a w OWU Chubb (§ 7 ust. 1 pkt 2) wtedy, gdy odpowiada na podstawie obowiązujących przepisów. Tylko OWU WARTA przewidują wyjątek: ochronę, gdy taki podmiot na piśmie zakwestionuje swoją odpowiedzialność, jest w upadłości likwidacyjnej albo nie występuje już w obrocie gospodarczym.",
+          "o3": "W sprawdzonych OWU (WARTA C8042, Chubb I/2026) nie ma mechanizmu, w którym cesja, czyli przeniesienie uprawnień gwarancyjnych na ubezpieczyciela, włącza takie szkody do ochrony. Wyłączenie zależy od tego, czy za szkodę odpowiada producent, sprzedawca lub dostawca, a nie od cesji.",
+          "o4": "Ograniczenie ochrony do pierwszego roku eksploatacji nie wynika ze sprawdzonych OWU. W pierwszym okresie eksploatacji maszyna zwykle jest na gwarancji, więc szkody gwarancyjne są wtedy właśnie wyłączone, a nie objęte."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042 (TUiR WARTA S.A., dla umów zawieranych od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 6 ust. 2 pkt 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042 (TUiR WARTA S.A., dla umów zawieranych od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 3; § 25 ust. 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13 lutego 2026 r.)",
+            "slug": null,
+            "provision": "§ 7 ust. 1 pkt 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 828 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pytanie z praktyki ubezpieczeniowej (OWU), brak przepisu prawa. Dwa niezależne OWU (WARTA C8042 od 17.05.2026, Chubb I/2026 od 13.02.2026; PDF pobrane i przeczytane 2026-12-16) zawierają zgodne wyłączenie. Zakres wyłączenia w OWU Chubb jest szerszy (obejmuje też m.in. spedytora, przewoźnika i innych usługodawców), co nie zmienia odpowiedzi. § 7 ust. 1 pkt 2 OWU Chubb mówi o odpowiedzialności „na podstawie obowiązujących przepisów” i nie wymienia wprost gwarancji ani rękojmi; wyjątki (pisemne zakwestionowanie odpowiedzialności, upadłość likwidacyjna, zniknięcie z obrotu) występują tylko w OWU WARTA. Nazwę zakładu sprawdzono w OWU Chubb: „Chubb European Group SE Spółka Europejska Oddział w Polsce”.",
+      "changes": "Poprawiono nazwę ubezpieczyciela w sources na brzmienie z OWU: „Chubb European Group SE Spółka Europejska Oddział w Polsce” (zamiast nieistniejącej formy „SE Sp. z o.o.”). W o1 rozdzielono treść obu OWU: gwarancja i rękojmia są wymienione wprost tylko w § 6 ust. 2 pkt 1 OWU WARTA, § 7 ust. 1 pkt 2 OWU Chubb mówi o odpowiedzialności na podstawie przepisów, a wyjątki od wyłączenia przypisano wyłącznie OWU WARTA. W ostatnim zdaniu whyCorrect zamiast „gwarant” – „odpowiedzialny podmiot” (producent, sprzedawca, dostawca lub wykonawca usługi, jak w § 6 ust. 2 pkt 1) i dopisano, że OWU Chubb takiego wyjątku nie mają. Tekst OWU WARTA C8042 i OWU Chubb MB I/2026 ponownie pobrano i sprawdzono. Odpowiedź bez zmian (o2)."
+    },
+    {
+      "id": "q_000070",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W ubezpieczeniu utraty zysku (BI) koszt najmu obiektu zastępczego jest pokrywany jako dodatkowy (zwiększony) koszt działalności, jeśli był niezbędny i uzasadniony oraz pozwolił uniknąć lub zmniejszyć spadek obrotu, co do zasady do wysokości straty zysku brutto, której dzięki niemu uniknięto.",
+        "whyCorrect": "Ubezpieczenie utraty zysku (BI, Business Interruption) chroni przed skutkami przerwy w działalności po szkodzie w mieniu: obejmuje nieosiągnięty zysk brutto (w uproszczeniu obrót pomniejszony o koszty zmienne) oraz konieczność ponoszenia zwiększonych kosztów działalności, czyli dodatkowych wydatków na utrzymanie obrotu (§ 5 ust. 1 Ogólnych Warunków Ubezpieczenia Utraty Zysku Chubb, I/2026). Według § 16 ust. 2 pkt 2 tych OWU ubezpieczyciel pokrywa w ramach ubezpieczenia zysku brutto „wzrost kosztów działalności”, czyli dodatkowe, niezbędne i uzasadnione wydatki poniesione w celu uniknięcia lub zmniejszenia spadku obrotu, ale nie więcej niż wskaźnik zysku brutto pomnożony przez spadek obrotu, którego dzięki nim uniknięto. Część wydatków przekraczającą ten limit OWU Chubb nazywają „zwiększonymi kosztami działalności” (§ 2 ust. 1 pkt 3) i pokrywają ją tylko wtedy, gdy w umowie wykupiono dodatkowy limit odpowiedzialności na te koszty (§ 3 ust. 3, § 16 ust. 5). Tak samo działa ubezpieczenie utraty zysku w OWU Maszyn i Urządzeń WARTA (C8042, Sekcja II): zwiększone koszty działalności to udokumentowane i ekonomicznie uzasadnione dodatkowe koszty poniesione, by ograniczyć lub uniknąć spadku obrotu (§ 9 ust. 2 pkt 13), zwracane do wysokości unikniętej straty zysku brutto, a ponad sumę ubezpieczenia tylko w ramach dodatkowego limitu (§ 14 ust. 1 pkt 1 lit. b i § 11 ust. 4). Najem hali zastępczej, który pozwolił utrzymać produkcję, jest typowym przykładem takiego wydatku, więc obciąża polisę BI, o ile był celowy i rzeczywiście ograniczył utratę zysku.",
+        "whyOthersWrong": {
+          "o1": "Wynajęcie obiektu zastępczego nie jest prywatną decyzją bez znaczenia dla polisy. OWU BI wprost pokrywają dodatkowe wydatki poniesione, by uniknąć lub zmniejszyć spadek obrotu (§ 16 ust. 2 pkt 2 OWU Chubb, § 14 ust. 1 pkt 1 lit. b OWU WARTA C8042), a OWU Chubb wręcz wymagają od ubezpieczającego podejmowania bez nieuzasadnionej zwłoki działań w celu przywrócenia działalności (§ 5 ust. 2 pkt 3). Także Kodeks cywilny wymaga, by w razie zajścia wypadku (zdarzenia objętego ubezpieczeniem) ubezpieczający, a przy ubezpieczeniu na cudzy rachunek również ubezpieczony, użył dostępnych mu środków w celu ratowania przedmiotu ubezpieczenia oraz zapobieżenia szkodzie lub zmniejszenia jej rozmiarów (art. 826 § 1 i § 5 k.c.).",
+          "o2": "Standardowe ubezpieczenie mienia pokrywa fizyczną szkodę w hali i jej wyposażeniu, czyli koszt naprawy lub odtworzenia. Koszt najmu obiektu zastępczego, poniesiony, by utrzymać produkcję i obrót, jest skutkiem przerwy w działalności, który obejmuje ubezpieczenie utraty zysku (§ 5 ust. 1 OWU Chubb); polisa mienia może pokryć takie dodatkowe koszty najwyżej w ramach osobno wykupionej klauzuli (np. klauzule kosztów wynajmu zastępczych maszyn lub zwiększonych kosztów działalności w Sekcji I OWU WARTA C8042, § 2 ust. 2 pkt 10), więc nie obciąża on wyłącznie polisy mienia.",
+          "o3": "Zwrot nie jest bezwarunkowy ani nieograniczony. Wydatek musi być niezbędny i uzasadniony, a w podstawowym zakresie jest pokrywany najwyżej do kwoty unikniętej straty zysku brutto (§ 16 ust. 2 pkt 2 OWU Chubb); nadwyżkę pokrywa się tylko w ramach dodatkowego limitu i wyłącznie za okres odszkodowawczy (§ 16 ust. 1 i 5)."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13 lutego 2026 r.)",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 3; § 3 ust. 3; § 5 ust. 1 i ust. 2 pkt 3; § 16 ust. 1, ust. 2 pkt 2 i ust. 5",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042 (TUiR WARTA S.A., dla umów zawieranych od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 10; § 9 ust. 2 pkt 13; § 11 ust. 4; § 14 ust. 1 pkt 1 lit. b",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 826 § 1 i § 5",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pytanie z praktyki ubezpieczeniowej (OWU BI). Nazewnictwo różni się między OWU: Chubb (I/2026) rozróżnia „wzrost kosztów działalności” pokrywany w ramach ubezpieczenia zysku brutto do limitu ekonomicznego (§ 16 ust. 2 pkt 2) i „zwiększone koszty działalności” jako nadwyżkę ponad ten limit, objętą tylko dodatkowym limitem (§ 2 ust. 1 pkt 3, § 3 ust. 3, § 16 ust. 5); WARTA C8042 (Sekcja II) nazywa „Zwiększonymi kosztami działalności” całość takich wydatków i również ogranicza je limitem ekonomicznym, a nadwyżkę pokrywa w ramach dodatkowego limitu (§ 9 ust. 2 pkt 13, § 11 ust. 4, § 14 ust. 1 pkt 1 lit. b). Po angielsku: Increased Cost of Working (ICOW). Różnice nazewnicze nie wpływają na odpowiedź – w obu OWU zasada jest ta sama. Art. 826 k.c. podano tylko przy obowiązku ograniczania szkody (o1); zwrot kosztów z art. 826 § 4 działa inaczej (w granicach sumy ubezpieczenia, także przy bezskuteczności), więc nie przedstawiono go jako podstawy zwrotu w BI. Nazwę zakładu sprawdzono w OWU Chubb: „Chubb European Group SE Spółka Europejska Oddział w Polsce”.",
+      "changes": "Poprawiono nazwę ubezpieczyciela w sources na brzmienie z OWU: „Chubb European Group SE Spółka Europejska Oddział w Polsce” (zamiast nieistniejącej formy „SE Sp. z o.o.”). W o1 oddano art. 826 § 1 k.c. zgodnie z jego treścią: obowiązek powstaje w razie zajścia wypadku i polega na użyciu dostępnych środków w celu ratowania przedmiotu ubezpieczenia oraz zapobieżenia szkodzie lub zmniejszenia jej rozmiarów (a nie stały obowiązek prewencji). Z nazwy wpisu OWU WARTA C8042 w sources usunięto „Sekcja II”, bo wpis obejmuje też § 2 ust. 2 pkt 10 (definicje ogólne). Treść OWU Chubb BI I/2026 i WARTA C8042 ponownie sprawdzona. Odpowiedź bez zmian (o4)."
+    },
+    {
+      "id": "q_000074",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Rozporządzenie w sprawie obowiązkowego OC świadczeniodawcy niebędącego podmiotem wykonującym działalność leczniczą reguluje tylko szczegółowy zakres ubezpieczenia, termin powstania obowiązku ubezpieczenia i minimalną sumę gwarancyjną.",
+        "whyCorrect": "Rozporządzenie Ministra Finansów z dnia 22 grudnia 2011 r. (Dz.U. 2011 nr 293 poz. 1728) zostało wydane na podstawie art. 136b ust. 2 ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, który upoważnia ministra do określenia tylko trzech spraw: szczegółowego zakresu ubezpieczenia, terminu powstania obowiązku ubezpieczenia i minimalnej sumy gwarancyjnej. Dotyczy ono świadczeniodawców z art. 5 pkt 41 lit. b i d tej ustawy, czyli osób z fachowymi uprawnieniami do udzielania świadczeń zdrowotnych, które udzielają ich w ramach działalności gospodarczej, ale nie są podmiotem wykonującym działalność leczniczą (ani podmiotem leczniczym, ani praktyką zawodową lekarza, pielęgniarki, fizjoterapeuty lub diagnosty laboratoryjnego – art. 2 ust. 1 pkt 5 ustawy o działalności leczniczej), oraz podmiotów zajmujących się zaopatrzeniem w wyroby medyczne. Zgodnie z upoważnieniem § 1 rozporządzenia wymienia te trzy sprawy, a § 3 stanowi, że obowiązek ubezpieczenia OC powstaje nie później niż w dniu poprzedzającym dzień, od którego świadczeniodawca jest obowiązany na podstawie umowy o udzielanie świadczeń opieki zdrowotnej wykonywać te świadczenia. Potwierdza to art. 22 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK: przy ubezpieczeniach obowiązkowych wynikających z odrębnych ustaw szczegółowy zakres ubezpieczenia, termin powstania obowiązku ubezpieczenia i minimalną sumę gwarancyjną określają odrębne przepisy. Regulacja terminu powstania obowiązku ubezpieczenia jest więc wprost zawarta w tym rozporządzeniu.",
+        "whyOthersWrong": {
+          "o1": "Rozporządzenie nie ustala taryf. Taryfy i wysokość składek w ubezpieczeniach obowiązkowych ustala zakład ubezpieczeń (art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK), a minimalna suma gwarancyjna z § 4 rozporządzenia nie jest taryfą.",
+          "o3": "Rozporządzenie nie zawiera przesłanek rozwiązania umowy, bo upoważnienie z art. 136b ust. 2 obejmuje tylko zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną. W sprawach nieuregulowanych w ustawie do umów ubezpieczenia obowiązkowego stosuje się Kodeks cywilny (art. 22 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK), który reguluje m.in. odstąpienie od umowy (art. 812 § 4 k.c.), wypowiedzenie przez ubezpieczyciela umowy zawartej na czas określony – jedynie w przypadkach wskazanych w ustawie lub z ważnych powodów określonych w umowie albo OWU (art. 812 § 5 k.c.) – oraz wypowiedzenie ze skutkiem natychmiastowym, gdy ubezpieczyciel ponosi odpowiedzialność jeszcze przed zapłatą składki, a składki lub jej pierwszej raty nie zapłacono w terminie (art. 814 § 2 k.c.).",
+          "o4": "Zasad zwrotu składki za niewykorzystany okres ochrony rozporządzenie nie reguluje. Wynikają one z ustawy: art. 813 § 1 Kodeksu cywilnego przyznaje ubezpieczającemu zwrot składki za okres niewykorzystanej ochrony, gdy stosunek ubezpieczenia wygaśnie przed końcem okresu, na jaki zawarto umowę."
+        },
+        "sources": [
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 22 grudnia 2011 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej świadczeniodawcy niebędącego podmiotem wykonującym działalność leczniczą, udzielającego świadczeń opieki zdrowotnej (Dz.U. 2011 nr 293 poz. 1728)",
+            "slug": "rozp_2011_1728",
+            "provision": "§ 1, § 3 i § 4",
+            "url": "https://eli.gov.pl/eli/DU/2011/1728",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (t.j. Dz.U. 2025 poz. 1461)",
+            "slug": "ustawa_swiadczenia_opieki_zdrowotnej",
+            "provision": "art. 136b ust. 2",
+            "url": "https://eli.gov.pl/eli/DU/2004/2135",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (t.j. Dz.U. 2025 poz. 1461)",
+            "slug": "ustawa_swiadczenia_opieki_zdrowotnej",
+            "provision": "art. 5 pkt 41 lit. b i d",
+            "url": "https://eli.gov.pl/eli/DU/2004/2135",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej (t.j. Dz.U. 2026 poz. 156)",
+            "slug": "ustawa_dzialalnosc_lecznicza",
+            "provision": "art. 2 ust. 1 pkt 5",
+            "url": "https://eli.gov.pl/eli/DU/2011/654",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 22 ust. 1 i 2",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 8 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 813 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 812 § 4 i § 5; art. 814 § 2",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Rozporządzenie obowiązuje bez zmian od 2012-01-01 (ELI: IN_FORCE, brak nowelizacji). Późniejsze nowelizacje ustawy o świadczeniach (po t.j. Dz.U. 2025 poz. 1461) nie zmieniają art. 5 pkt 41 ani art. 136b; nowelizacje ustawy o działalności leczniczej DU/2026/972 i DU/2026/1607 nie zmieniają art. 2. Praktyki zawodowe lekarzy, pielęgniarek itd. jako podmioty wykonujące działalność leczniczą podlegają innemu rozporządzeniu (Dz.U. 2019 poz. 866).",
+      "changes": "W o3 uzupełniono streszczenia przepisów k.c. o ich ustawowe przesłanki: art. 812 § 5 dotyczy wyłącznie umowy zawartej na czas określony, a art. 814 § 2 – sytuacji, gdy ubezpieczyciel ponosi odpowiedzialność jeszcze przed zapłatą składki lub jej pierwszej raty, która nie została zapłacona w terminie (wypowiedzenie ze skutkiem natychmiastowym). Pozostałe przepisy (rozporządzenie § 1, § 3, § 4; art. 136b ust. 2 i art. 5 pkt 41 lit. b i d u.ś.o.z.; art. 2 ust. 1 pkt 5 u.d.l.; art. 8 ust. 1 i art. 22 ust. 1–2 u.u.o.; art. 813 § 1 k.c.) ponownie sprawdzone w bibliotece – bez zmian. Odpowiedź bez zmian (o2)."
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "batch": 49,
+  "questions": [
+    {
+      "id": "q_000437",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Gdy mienie ubezpieczono na sumę niższą od jego faktycznej wartości, typowa polisa all risks (od wszystkich ryzyk) stosuje zasadę proporcji: odszkodowanie = szkoda × (suma ubezpieczenia / faktyczna wartość), czyli tu 0,5 mln zł × 10/20 = 0,25 mln zł.",
+        "whyCorrect": "Budynek, którego wartość odtworzeniowa (koszt odbudowy w nowym stanie) wynosi 20 mln zł, ubezpieczono tylko na 10 mln zł, więc występuje niedoubezpieczenie o połowę. Typowe OWU mienia, np. OWU PZU od wszystkich ryzyk (§ 19 ust. 11), stanowią, że odszkodowanie wypłaca się w takim stosunku do wysokości szkody, w jakim przyjęta suma ubezpieczenia pozostaje do faktycznej wartości mienia. Stosunek 10 do 20 to 1/2, więc ze szkody 0,5 mln zł należy się 0,25 mln zł (w treści odpowiedzi zapisano to z literówką „0,25 ml zł”). Wyjątki z § 19 ust. 13 tych OWU – ubezpieczenie na pierwsze ryzyko (suma ustalana niezależnie od wartości mienia, według szacowanej maksymalnej szkody), szkoda do 10 000 zł, wartość mienia nieprzekraczająca 120% sumy ubezpieczenia – tu nie zachodzą: szkoda wynosi 0,5 mln zł, a wartość budynku to 200% sumy. Podobną regułę mają OWU Chubb (§ 16 ust. 2), które dla mienia ubezpieczonego w wartości odtworzeniowej odstępują od proporcji tylko wtedy, gdy suma jest zaniżona o nie więcej niż 10% – tu zaniżenie wynosi 50%.",
+        "whyOthersWrong": {
+          "o1": "Pełne pokrycie szkody częściowej należałoby się przy prawidłowej sumie ubezpieczenia, w ubezpieczeniu na pierwsze ryzyko albo wtedy, gdy umowa wyłącza zasadę proporcji – w całości (klauzula znosząca proporcję) lub w określonych przypadkach (np. w OWU PZU przy szkodzie do 10 000 zł albo gdy wartość mienia nie przekracza 120% sumy ubezpieczenia). Żaden z tych przypadków tu nie zachodzi: suma stanowi połowę faktycznej wartości budynku, więc wypłata zostaje proporcjonalnie zmniejszona.",
+          "o3": "Kwota 0,20 mln zł nie wynika z zasady proporcji: stosunek sumy do wartości 10/20 zastosowany do szkody 0,5 mln zł daje 0,25 mln zł. Zadanie nie wspomina też o franszyzie redukcyjnej (kwocie potrącanej z odszkodowania), która mogłaby dodatkowo obniżyć wypłatę.",
+          "o4": "Stwierdzenie, że żadna z podanych kwot nie jest właściwa, jest błędne, bo prawidłowy wynik 0,25 mln zł znajduje się wśród odpowiedzi (choć zapisany z literówką „ml zł”)."
+        },
+        "sources": [
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 19 ust. 11",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 19 ust. 13; § 2 pkt 60",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 16 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR Warta SA, Serwis dla Brokera, artykuł „Aktualizacja sum ubezpieczenia w dobie inflacji” (25.04.2024)",
+            "slug": null,
+            "provision": "fragment o klauzulach znoszących zasadę proporcji",
+            "url": "https://www.warta.pl/korpo/artykul/aktualizacja-sum-ubezpieczenia-w-dobie-inflacji/",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "whyOthersWrong.o1: usunięto „tylko” i wyliczenie zamknięte – teraz uwzględnia wyjątki z § 19 ust. 13 OWU PZU (szkoda do 10 000 zł, wartość do 120% sumy) oraz klauzule znoszące proporcję (zgodnie z uwagą recenzenta). whyCorrect: zdanie o OWU Chubb doprecyzowano – tolerancja 10% dotyczy tylko mienia w wartości odtworzeniowej (brzmienie § 16 ust. 2); dodano krótkie objaśnienie „pierwszego ryzyka” (§ 2 pkt 60 OWU PZU); „szkoda jest duża” zastąpiono kwotą. o3: złagodzono „z żadnego poprawnego wyliczenia” i objaśniono franszyzę redukcyjną. Dodano źródło Warta (istnienie klauzul znoszących proporcję). Etykietę „do ofert od 18.11.2023 r.” potwierdzono na aktualnej stronie produktu PZU (link do pliku 1549134).",
+      "notes": "Treść odpowiedzi zawiera literówkę „0,25 ml zł” – chodzi o 0,25 mln zł. Zasada proporcji nie wynika z kodeksu cywilnego, tylko z OWU; wynik zakłada brak franszyzy i brak klauzuli znoszącej proporcję."
+    },
+    {
+      "id": "q_000458",
+      "finalOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Zasada proporcji oznacza, że przy niedoubezpieczeniu odszkodowanie, także za szkodę częściową, zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia.",
+        "whyCorrect": "Niedoubezpieczenie występuje, gdy suma ubezpieczenia jest niższa od faktycznej wartości mienia. Typowe OWU (np. § 19 ust. 11 OWU PZU od wszystkich ryzyk) przewidują wtedy, że odszkodowanie wypłaca się w takim stosunku do wysokości szkody, w jakim przyjęta suma ubezpieczenia pozostaje do faktycznej wartości mienia, lecz nie więcej niż suma ubezpieczenia. Przykład: mienie warte 1 mln zł ubezpieczone na 800 tys. zł, szkoda 100 tys. zł – wypłata wyniesie 80 tys. zł. Zasada ma praktyczne znaczenie przede wszystkim przy szkodach częściowych, bo przy szkodzie całkowitej wypłatę i tak ogranicza sama suma ubezpieczenia. Podobny zapis zawiera § 16 ust. 2 OWU Chubb od wszystkich ryzyk, a oba OWU przewidują wyjątki – m.in. dla ubezpieczenia na pierwsze ryzyko (suma ustalana niezależnie od wartości mienia, według szacowanej maksymalnej szkody) i dla niewielkiego zaniżenia sumy (w PZU: wartość mienia do 120% sumy albo szkoda do 10 000 zł – § 19 ust. 13; w Chubb: zaniżenie do 10% przy wartości odtworzeniowej).",
+        "whyOthersWrong": {
+          "o1": "Zasada proporcji obejmuje zarówno szkody częściowe, jak i całkowite, a największe znaczenie ma właśnie przy częściowych. Przy szkodzie całkowitej wynik proporcji i tak równa się sumie ubezpieczenia, która jest górną granicą wypłaty.",
+          "o2": "Pełna wypłata do wysokości sumy bez względu na zaniżenie sumy to cecha ubezpieczenia na pierwsze ryzyko (albo umownego zniesienia proporcji), a nie opis zasady proporcji – ta właśnie obniża wypłatę.",
+          "o4": "Jest odwrotnie: OWU wyłączają redukcję proporcjonalną właśnie w ubezpieczeniu na pierwsze ryzyko (§ 19 ust. 13 pkt 1 OWU PZU). W OWU PZU stosuje się ją w systemie sum stałych, w którym suma ubezpieczenia ma odpowiadać całkowitej wartości mienia (§ 2 pkt 61)."
+        },
+        "sources": [
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 19 ust. 11",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 19 ust. 13; § 2 pkt 60 i 61",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 16 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "whyOthersWrong.o1: „dotyczy każdej szkody” zastąpiono „obejmuje zarówno szkody częściowe, jak i całkowite” (zgodnie z uwagą recenzenta – OWU mają wyjątki z § 19 ust. 13 PZU i tolerancję 10% Chubb). whyCorrect, ostatnie zdanie: dopisano wyjątki od zasady proporcji (pierwsze ryzyko z objaśnieniem wg § 2 pkt 60, progi PZU i Chubb), by tekst nie sugerował, że proporcja działa zawsze. o4: doprecyzowano, że system sum stałych dotyczy OWU PZU, i dodano jego definicję (§ 2 pkt 61).",
+      "notes": "Zasada proporcji jest postanowieniem umownym (OWU), a nie przepisem kodeksu cywilnego."
+    },
+    {
+      "id": "q_000459",
+      "finalOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Franszyza czasowa (okres wyczekiwania liczony w dniach) jest typowa dla ubezpieczeń utraty zysku – zarówno po szkodzie w działającym zakładzie (business interruption), jak i z powodu opóźnionego rozruchu inwestycji (ALOP).",
+        "whyCorrect": "W ubezpieczeniu utraty zysku szkodą jest strata finansowa narastająca z każdym dniem przestoju, dlatego franszyzę można tu wyrazić w dniach jako tzw. okres wyczekiwania – obok zwykłej franszyzy redukcyjnej (kwoty potrącanej od odszkodowania) ustalanej kwotowo lub procentowo; OWU utraty zysku PZU pozwalają ustalić tę kwotę jako iloczyn średniej dziennej szkody i określonej w umowie liczby dni roboczych (§ 2 ust. 1 pkt 1). OWU Chubb utraty zysku wskutek awarii maszyn definiują okres wyczekiwania jako liczony w dniach roboczych okres od dnia szkody w maszynach, po którego upływie zaczyna się odpowiedzialność ubezpieczyciela (§ 2 ust. 1 pkt 16), wyłączają przerwy nie dłuższe niż ten okres (§ 6 ust. 2 pkt 7) i – jeśli polisa go wskazuje – pomniejszają odszkodowanie o średnią dzienną stratę pomnożoną przez liczbę dni wyczekiwania (§ 20 ust. 6). PZU w materiałach dla pośredników nazywa ten mechanizm „czasową franszyzą dniową”: przy średniej dziennej szkodzie 20 tys. zł i 5 dniach roboczych franszyza wynosi 100 tys. zł. ALOP (Advance Loss of Profits) to ubezpieczenie utraty zysku z powodu opóźnionego rozpoczęcia działalności po szkodzie powstałej w trakcie budowy lub montażu, oferowane jako osobny dział (dział III) ubezpieczenia budowlano-montażowego. Także tu stosuje się franszyzę czasową (ang. time excess): opracowanie IMIA WGP 11 (00) wskazuje, że w ALOP trzeba uzgodnić odpowiednio długą franszyzę czasową, aby ubezpieczyciel nie płacił za krótkie, niemal nieuniknione opóźnienia rozruchu.",
+        "whyOthersWrong": {
+          "o2": "Ochrona w okresie gwarancyjnym (konserwacji) to rozszerzenie ubezpieczenia mienia w polisie CAR (ubezpieczenie budowy od wszystkich ryzyk) o szkody w obiekcie powstałe w dodatkowym okresie ubezpieczenia, np. przy wykonywaniu zobowiązań gwarancyjnych. OWU ustalają dla niej okres konserwacji i franszyzę redukcyjną określaną w polisie (klauzule 003 i 004 OWU Chubb CAR/EAR), potrącaną od wysokości szkody, a nie franszyzę czasową.",
+          "o3": "Sekcja I polis CAR/EAR (budowa/montaż od wszystkich ryzyk) to ubezpieczenie mienia, czyli szkód rzeczowych w budowanym lub montowanym obiekcie. Od wysokości takiej szkody potrąca się franszyzę redukcyjną w wysokości określonej w polisie, ustalaną odrębnie dla poszczególnych ryzyk lub przedmiotów ubezpieczenia (§ 11 ust. 2 pkt 2 OWU Chubb CAR/EAR), a franszyza czasowa, liczona w dniach przestoju, jest charakterystyczna dla straty finansowej, nie dla szkody rzeczowej.",
+          "o4": "Szkody powstałe podczas testów (prób gorących, czyli testowania obiektu pod pełnym obciążeniem lub ruchu próbnego z użyciem mediów) to nadal szkody rzeczowe w mieniu, obejmowane rozszerzeniem w postaci klauzuli prób gorących (np. klauzula 100 OWU Chubb CAR/EAR). Rozlicza się je jak inne szkody w mieniu – z franszyzą redukcyjną potrącaną od wysokości szkody (§ 11 ust. 2 pkt 2), a nie z franszyzą czasową, która wiąże się ze stratą finansową w czasie przerwy lub opóźnienia."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Utraty Zysku wskutek Awarii Maszyn (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 16; § 6 ust. 2 pkt 7; § 20 ust. 6",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-utraty-zysku-wskutek-awarii-maszyn.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA, ustalone uchwałą nr UZ/137/2026 Zarządu PZU SA z 7.07.2026 r.",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 1",
+            "url": "https://www.pzu.pl/_fileserver/item/1573076",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "PZU SA, Q&A Ubezpieczenie Utraty Zysku – część 2 (materiały dla pośredników)",
+            "slug": null,
+            "provision": "pytanie 9 („Jak wylicza się franszyzę czasową dniową?”)",
+            "url": "https://www.pzu.pl/_fileserver/item/1535916",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "PZU SA, Q&A Inwestycja budowlana – produkt, szkody, zabezpieczenia",
+            "slug": null,
+            "provision": "pytanie 7 (pokrycie z działu III – ALOP)",
+            "url": "https://www.pzu.pl/_fileserver/item/1538613",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "IMIA – WGP 11 (00) E, „Risk Control and Claims Handling in Advance Loss of Profits Insurance (ALOP)”, International Association of Engineering Insurers",
+            "slug": null,
+            "provision": "pkt 1.2.2 „Adequate duration of time excess”",
+            "url": "https://www.imia.com/wp-content/uploads/2023/07/IMIA-WGP-011-00-AlOP-Risk-control-and-claims-handling-.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 2 (definicja „Próby gorące”); § 11 ust. 2 pkt 2; Klauzula 003 ust. 2; Klauzula 004 ust. 2; Klauzula 100 ust. 1",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "whyCorrect, zdanie 1: usunięto kategoryczne „udział własny … wyraża się w dniach, a nie w złotych” (sprzeczne z § 20 ust. 6 OWU Chubb MLOP i § 2 ust. 1 pkt 1 OWU utraty zysku PZU UZ/137/2026, które przewidują też franszyzę kwotową/procentową; „udział własny” to w OWU PZU odrębne pojęcie) – teraz franszyza dniowa opisana jako możliwość obok franszyzy kwotowej lub procentowej, ze źródłem w aktualnych OWU PZU. Poprawiono cytat na „§ 2 ust. 1 pkt 16”. Twierdzenie o franszyzie czasowej w ALOP poparto źródłem: IMIA WGP 11 (00), pkt 1.2.2 (pobrany PDF, HTTP 200). o2/o3/o4: zamiast „franszyzy kwotowej” – „franszyza redukcyjna określona w polisie, potrącana od wysokości szkody” zgodnie z brzmieniem § 11 ust. 2 pkt 2 i klauzul 003/004; klauzulę 100 powołano tylko jako rozszerzenie o próby gorące; „nie ma tu zastosowania” złagodzono; dodano definicję prób gorących z § 2 OWU Chubb CAR/EAR. Usunięto prezentację PZU (nieużyta w tekście). Pewność podniesiono do high – twierdzenie o ALOP ma teraz źródło.",
+      "notes": "Franszyzę czasową (okres wyczekiwania) w ubezpieczeniach utraty zysku potwierdzają OWU Chubb MLOP, OWU utraty zysku PZU i materiały PZU; dla ALOP – opracowanie IMIA WGP 11 (00). Pozostałe opcje dotyczą szkód rzeczowych (Sekcja I CAR/EAR, konserwacja, próby gorące), rozliczanych z franszyzą redukcyjną potrącaną od wysokości szkody."
+    },
+    {
+      "id": "q_000494",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Agregat roczny to górny limit łącznych wypłat ubezpieczyciela za wszystkie szkody powstałe w rocznym okresie ubezpieczenia.",
+        "whyCorrect": "Sumę ubezpieczenia lub sumę gwarancyjną (górną granicę odpowiedzialności ubezpieczyciela w ubezpieczeniu OC) można ustalić „na jedno zdarzenie” oraz „na wszystkie zdarzenia w okresie ubezpieczenia” – ten drugi limit to agregat, a przy rocznym okresie ubezpieczenia agregat roczny. Każda wypłata zmniejsza dostępny agregat, a po jego wyczerpaniu ubezpieczyciel nie płaci już za kolejne szkody w tym okresie. Przykład z przepisów: obowiązkowe OC brokera ma minimalną sumę gwarancyjną 1 564 610 euro na jedno zdarzenie i 2 315 610 euro na wszystkie zdarzenia w okresie nie dłuższym niż 12 miesięcy (§ 4 ust. 1 rozporządzenia w sprawie obowiązkowego OC brokerów). Podobnie w OWU: limity „na jeden i wszystkie wypadki ubezpieczeniowe, które zaszły w okresie ubezpieczenia” (§ 7 ust. 9 pkt 3 OWU PZU od wszystkich ryzyk), limit kosztów uprzątnięcia pozostałości po szkodzie „w odniesieniu do wszystkich szkód powstałych w okresie ubezpieczenia” (§ 5 ust. 4 pkt 1 tych OWU) czy suma gwarancyjna ustalana „na jedno i na wszystkie zdarzenia powstałe w okresie ubezpieczenia” (§ 16 ust. 2 OWU Chubb CAR/EAR).",
+        "whyOthersWrong": {
+          "o1": "Franszyza redukcyjna to ustalona w umowie wartość kwotowa, procentowo-kwotowa albo procentowa, o jaką pomniejsza się każde odszkodowanie (§ 2 pkt 16 i § 19 ust. 14 OWU PZU od wszystkich ryzyk), czyli część szkody ponoszona przez samego ubezpieczonego, a agregat to limit odpowiedzialności ubezpieczyciela. Suma franszyz z całego roku nie jest więc agregatem rocznym.",
+          "o3": "Sposób płatności składki (przy zawarciu umowy albo w ratach) to odrębna kwestia umowy (np. § 8 ust. 19 OWU PZU od wszystkich ryzyk) i nie ma związku z limitem odpowiedzialności.",
+          "o4": "Agregat jest limitem kwotowym, a nie liczbą szkód: nie określa, ile szkód można zgłosić w roku, tylko ile łącznie ubezpieczyciel wypłaci za wszystkie szkody w okresie ubezpieczenia."
+        },
+        "sources": [
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 18 maja 2018 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej z tytułu wykonywania działalności brokerskiej",
+            "slug": "rozp_2018_1085",
+            "provision": "§ 4 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2018/1085",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 7 ust. 9 pkt 3; § 5 ust. 4 pkt 1",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 16 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 2 pkt 16; § 19 ust. 14; § 8 ust. 19",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "whyOthersWrong.o1: nieścisłą definicję „franszyza to udział własny” zastąpiono brzmieniem § 2 pkt 16 OWU PZU (franszyza redukcyjna – wartość kwotowa, procentowo-kwotowa albo procentowa pomniejszająca każde odszkodowanie); „udział własny” to w tych OWU odrębne pojęcie (§ 2 pkt 65). Dodano § 2 pkt 16 do źródeł. § 5 ust. 4 pkt 1 OWU PZU wykorzystano w tekście jako przykład limitu na wszystkie szkody w okresie ubezpieczenia. Objaśniono pojęcie sumy gwarancyjnej. o3: „jednorazowo z góry” zastąpiono brzmieniem § 8 ust. 19 („przy zawarciu umowy albo w ratach”). o4: zamiast twierdzenia o polisie w ogóle („nie ogranicza liczby zgłoszeń”) – twierdzenie o samym agregacie.",
+      "notes": "Żadne z odczytanych źródeł nie używa dosłownie słowa „agregat”; mechanizm limitu „na wszystkie zdarzenia w okresie ubezpieczenia” jest jednak opisany wprost w rozporządzeniu i OWU. Na rynku funkcjonuje też odrębne pojęcie franszyzy agregatowej (łącznej rocznej kwoty szkód ponoszonej przez ubezpieczonego), ale samo „agregat roczny” oznacza limit wypłat."
+    },
+    {
+      "id": "q_000512",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Klauzula indeksacyjna (inflacyjna) automatycznie podwyższa sumę ubezpieczenia w trakcie umowy według wskaźnika wzrostu cen, np. inflacji, aby wzrost wartości mienia nie doprowadził do niedoubezpieczenia.",
+        "whyCorrect": "Suma ubezpieczenia ustalona na początku umowy może w trakcie jej trwania przestać odpowiadać wartości mienia, bo rosną ceny i koszty odbudowy. Bez specjalnej klauzuli ubezpieczający musi sam zadbać o podwyższenie sumy – np. § 6 ust. 4 OWU Chubb od wszystkich ryzyk nakłada na niego obowiązek niezwłocznej zmiany sumy przy istotnym wzroście cen (np. wskutek inflacji), a § 9 ust. 1–2 OWU PZU od wszystkich ryzyk przewiduje podwyższenie sumy w porozumieniu z PZU za dopłatą składki. Jeśli tego nie zrobi, grozi mu niedoubezpieczenie (suma niższa od wartości mienia): § 16 ust. 2 OWU Chubb porównuje sumę z faktyczną wartością mienia w dniu powstania szkody i proporcjonalnie obniża odszkodowanie, a OWU PZU oceniają niedoubezpieczenie według wartości z dnia zawarcia umowy (§ 19 ust. 11), ale i tam wypłata nie przekroczy sumy ubezpieczenia (§ 19 ust. 1). Klauzula inflacyjna rozwiązuje ten problem automatycznie: Warta opisuje ją jako dostosowanie sumy ubezpieczenia do wzrostu cen – w razie szkody suma środków trwałych w wartości odtworzeniowej jest indeksowana wskaźnikiem inflacji GUS od początku okresu ubezpieczenia do dnia szkody (do ustalonego limitu procentowego w skali roku), a górną granicą odpowiedzialności jest zindeksowana suma. Podobny cel ma w ubezpieczeniu utraty zysku uzgodniony dopuszczalny wzrost sumy ubezpieczenia (w PZU najwyżej o 25%), przy którym składka jest składką depozytową, czyli zaliczkową, rozliczaną po okresie ubezpieczenia (§ 6 ust. 3 i § 10 ust. 1 OWU utraty zysku PZU).",
+        "whyOthersWrong": {
+          "o1": "Uzależnienie składki od szkodowości (liczby i wartości szkód w przeszłości) to taryfikacja według przebiegu ubezpieczenia, czyli zniżki i zwyżki składki, a nie indeksacja. Klauzula inflacyjna zmienia sumę ubezpieczenia według wskaźnika cen, a nie składkę według historii szkód.",
+          "o3": "Pomniejszanie wartości o zużycie techniczne służy ustaleniu wartości rzeczywistej mienia – według § 2 pkt 74 OWU PZU od wszystkich ryzyk to wartość odtworzeniowa pomniejszona o stopień zużycia technicznego. Klauzula inflacyjna sumę ubezpieczenia podwyższa, a nie obniża.",
+          "o4": "Klauzula inflacyjna nie aktualizuje wartości samego mienia, lecz podwyższa sumę ubezpieczenia, a przyczyną zmiany jest wzrost cen w czasie trwania umowy, a nie szkoda – nawet gdy indeksację rozlicza się przy szkodzie, mierzy ona inflację od początku okresu ubezpieczenia do dnia szkody. Z sytuacją po szkodzie wiąże się co innego: uzupełnienie sumy ubezpieczenia pomniejszonej o wypłacone odszkodowanie (np. w ubezpieczeniu na pierwsze ryzyko według § 7 ust. 11 OWU PZU od wszystkich ryzyk, za składką uzupełniającą)."
+        },
+        "sources": [
+          {
+            "act": "TUiR Warta SA, Serwis dla Brokera, artykuł „Aktualizacja sum ubezpieczenia w dobie inflacji” (25.04.2024)",
+            "slug": null,
+            "provision": "część „Dodatkowe pomocne rozwiązania – klauzula inflacyjna w umowie ubezpieczenia”",
+            "url": "https://www.warta.pl/korpo/artykul/aktualizacja-sum-ubezpieczenia-w-dobie-inflacji/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 6 ust. 4; § 16 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 9 ust. 1–2; § 19 ust. 1 i 11; § 2 pkt 74; § 7 ust. 11",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA, ustalone uchwałą nr UZ/137/2026 Zarządu PZU SA z 7.07.2026 r.",
+            "slug": null,
+            "provision": "§ 6 ust. 3; § 10 ust. 1; § 2 ust. 1 pkt 9",
+            "url": "https://www.pzu.pl/_fileserver/item/1573076",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "whyCorrect, zdanie 3: usunięto błędne oparcie na § 19 ust. 11 OWU PZU (tam niedoubezpieczenie ocenia się według wartości z dnia zawarcia umowy) – skutek wzrostu cen w trakcie umowy wskazano na § 16 ust. 2 OWU Chubb (wartość w dniu powstania szkody), a dla PZU tylko ograniczenie wypłaty do sumy (§ 19 ust. 1). Dodano źródło nazywające wprost klauzulę inflacyjną (artykuł Warty z 25.04.2024, strona działa) i opisano jej działanie. Analogię z utratą zysku oparto na aktualnych OWU PZU UZ/137/2026 (§ 6 ust. 3, § 10 ust. 1, def. składki depozytowej) zamiast Q&A do starszych OWU; usunięto nieużyte w tekście źródło Chubb MLOP. o4: odniesiono się do treści opcji (aktualizacja wartości mienia po szkodzie) i uwzględniono, że w klauzuli Warty indeksację rozlicza się przy szkodzie; przywracanie sumy oparto na § 7 ust. 11 OWU PZU. Pewność podniesiono do high (definicja klauzuli ma teraz bezpośrednie źródło).",
+      "notes": "W OWU PZU i Chubb nie ma klauzuli nazwanej „indeksacyjną”; jej działanie opisuje Warta (klauzula inflacyjna oparta na wskaźniku GUS, z limitem procentowym w skali roku). Rzecznik Finansowy w opracowaniu „Ubezpieczenia w czasie inflacji” (2023) również zaleca aktualizowanie sum ubezpieczenia, by uniknąć niedoubezpieczenia."
+    }
+  ]
+}

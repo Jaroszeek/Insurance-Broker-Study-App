@@ -1,0 +1,85 @@
+{
+  "batch": 57,
+  "results": [
+    {
+      "id": "q_000513",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź i przepisy poprawne: art. 33 ustawy o reklamacjach (t.j. DU/2026/823) – brzmienie zgodne co do słowa (45 dni, Rzecznik, trzy elementy sprawozdania); art. 2 pkt 2, art. 2 pkt 3 lit. f i art. 11 istnieją i mówią to, co podano; zmiany DU/2026/1098 (art. 2 pkt 1 lit. c, od 1.01.2027) i DU/2026/1206 (art. 2 pkt 3 lit. b, od 11.01.2027) nie dotyczą art. 33. Żadna inna odpowiedź nie da się obronić, forma poprawna. Błąd w whyOthersWrong dla zastępcy przewodniczącego KNF: „organy Komisji Nadzoru Finansowego, w tym jej zastępcę przewodniczącego” – zastępca przewodniczącego nie jest organem KNF; według art. 3 ust. 4 ustawy o nadzorze nad rynkiem finansowym organami Urzędu Komisji są Komisja i Przewodniczący Komisji, a zastępcy przewodniczącego wchodzą jedynie w skład Komisji. Jedno zdanie, ale prawnie nieścisłe w dziale o instytucjach rynku.",
+      "suggestedFix": "W whyOthersWrong dla o3: „Art. 33 ustawy wskazuje jako odbiorcę sprawozdania Rzecznika Finansowego, a nie Komisję Nadzoru Finansowego ani zastępcę jej przewodniczącego.” (reszta bez zmian)."
+    },
+    {
+      "id": "q_000518",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono: art. 115 ust. 1 i 2 oraz art. 2 ust. 1 pkt 6 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) – brzmienie zgodne; nowelizacja DU/2025/1843 nie zmienia art. 115. Ustawa wymienia tylko przedstawiciela ministra właściwego do spraw instytucji finansowych i organu nadzoru, więc PBUK, Rzecznik Finansowy i UOKiK odpadają. Aktualnego statutu UFG nie otwierano (zdanie „Rzecznik […] nie zasiada w organach Funduszu” wykracza poza ustawę, ale nie wpływa na odpowiedź). Forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000540",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (KNF) poprawna, cytowane przepisy istnieją i obowiązują (art. 1 ust. 2 pkt 16, art. 18zb, art. 18zc ust. 1 ustawy o nadzorze – t.j. DU/2026/935, dodane ustawą DU/2025/1069 od 7.08.2025; zmiany DU/2026/1003 i 1206 ich nie dotyczą; art. 46 lit. k i l DORA – zgodne). Brakuje jednak przepisu, który wprost odpowiada na pytanie i którego brzmienie powtarza treść pytania: art. 3 ust. 4 pkt 1 ustawy o nadzorze nad rynkiem finansowym („Komisja Nadzoru Finansowego […] jest właściwa w sprawach nadzoru nad rynkiem finansowym”). Zdanie „art. 1 ust. 2 pkt 16 […] zalicza do nadzoru sprawowanego przez KNF” przypisuje temu punktowi treść, której w nim nie ma: art. 1 ust. 2 określa tylko, co obejmuje „nadzór nad rynkiem finansowym”, a KNF nie jest tam wymieniona.",
+      "suggestedFix": "W whyCorrect zastąpić zdanie o art. 1 ust. 2 pkt 16: „W Polsce art. 1 ust. 2 pkt 16 ustawy o nadzorze nad rynkiem finansowym włącza do nadzoru nad rynkiem finansowym »nadzór w zakresie przewidzianym przepisami rozporządzenia« 2022/2554, a zgodnie z art. 3 ust. 4 pkt 1 tej ustawy organem właściwym w sprawach nadzoru nad rynkiem finansowym jest Komisja Nadzoru Finansowego.” Dodać do sources: ustawa o nadzorze nad rynkiem finansowym, art. 3 ust. 4 pkt 1 (https://eli.gov.pl/eli/DU/2006/1119)."
+    },
+    {
+      "id": "q_000543",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (28 000) potwierdzona w pobranym PDF Sprawozdania UKNF/KNF za 2024 r. (HTTP 200; strona KNF: data aktualizacji 4.07.2025): rozdz. 11.2.2.1 – „w rejestrze wpisanych było ogółem 28 365 agentów”, tabela 45: 30 467 / 29 092 / 28 060 / 28 365, w tym agenci uzupełniający 94, OFWCA 174 512; rozdz. 11.1 podaje tę samą liczbę. Nie znaleziono konkurencyjnej liczby KNF, zaokrąglenie jest jednoznaczne – odpowiedź nie jest wątpliwa. Błąd: nieścisła definicja w nawiasie – agentów oferujących ubezpieczenia uzupełniające opisano jako „prowadzących sprzedaż ubezpieczeń jako dodatek do swojej głównej działalności”. Art. 3 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń wymaga łącznie m.in., by przedsiębiorca dystrybuował wyłącznie ubezpieczenia uzupełniające dostarczane towary lub świadczone usługi; sama uboczność sprzedaży ubezpieczeń nie wystarcza (np. bank, jako instytucja kredytowa, jest z tej definicji wyłączony, choć sprzedaje ubezpieczenia ubocznie). Definicja jest egzaminowana, więc uproszczenie może wprowadzić w błąd.",
+      "suggestedFix": "Zastąpić nawias: „(przedsiębiorców, dla których dystrybucja ubezpieczeń jest działalnością uboczną i którzy oferują wyłącznie ubezpieczenia uzupełniające dostarczane przez nich towary lub świadczone usługi – art. 3 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń)” albo usunąć nawias. Przy pozostawieniu definicji dodać do sources: ustawa o dystrybucji ubezpieczeń, art. 3 ust. 1 pkt 1 (https://eli.gov.pl/eli/DU/2017/2486)."
+    },
+    {
+      "id": "q_000549",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (30 dni) poprawna: art. 16 ust. 1 i 3 ustawy o dystrybucji ubezpieczeń (t.j. DU/2026/12) – brzmienie zgodne (30 dni, wystarczy wysłanie przed upływem terminu, maks. 60 dni); zmiana DU/2026/644 dotycząca tej ustawy wchodzi w życie 10.01.2030. Błąd w pierwszym zdaniu whyCorrect: „reklamacje (zgłoszenia zastrzeżeń do usług) firm reguluje osobny przepis”. Art. 16 dotyczy tylko osób prawnych i spółek nieposiadających osobowości prawnej; „firma” prowadzona przez osobę fizyczną (jednoosobowa działalność gospodarcza) pozostaje klientem w rozumieniu ustawy o reklamacjach (art. 2 pkt 1 lit. a wymaga tylko, by ubezpieczający/ubezpieczony/uposażony/uprawniony był osobą fizyczną). Zdanie może nauczyć błędnego podziału „konsument – firma”. Dodatkowo „chroni jako klientów tylko osoby fizyczne – tak stanowi art. 2 pkt 1 lit. a” jest nieścisłe: lit. a obejmuje też spadkobiercę mającego interes prawny, bez zastrzeżenia, że to osoba fizyczna.",
+      "suggestedFix": "Pierwsze zdanie whyCorrect: „Ustawa o rozpatrywaniu reklamacji przez podmioty rynku finansowego obejmuje w ubezpieczeniach klientów będących osobami fizycznymi (ubezpieczającego, ubezpieczonego, uposażonego lub uprawnionego z umowy – także gdy prowadzą działalność gospodarczą) oraz spadkobierców mających interes prawny (art. 2 pkt 1 lit. a), dlatego reklamacje osób prawnych i spółek nieposiadających osobowości prawnej reguluje osobny przepis.” Reszta bez zmian."
+    },
+    {
+      "id": "q_000560",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none (oceniano tekst z reconcile). Sprawdzono w źródłach pierwotnych (api.sejm.gov.pl, HTTP 200): art. 86 ustawy z 28.07.1990 w brzmieniu pierwotnym – „Ubezpieczyciele mogą się zrzeszać w Izbie Ubezpieczeń.”; ustawa z 8.06.1995 (Dz.U. nr 96 poz. 478) art. 1 pkt 79 – nowy art. 86 ust. 1–3 („Przynależność do Izby jest obowiązkowa i powstaje z chwilą podjęcia […] działalności”), art. 13 ust. 1 – przekształcenie PIU działającej na podstawie art. 86–90, art. 17 – wejście w życie po 60 dniach; art. 217 ust. 1 ustawy z 2003 r. i art. 420, 422 ust. 1 i 3 ustawy z 2015 r. (t.j. DU/2025/1526; zmiany DU/2026/176, 644, 846 ich nie dotyczą) – zgodne. Teksty rozstrzygają fakty: tylko odpowiedź „dobrowolna, zmieniona na obowiązkową” jest w całości prawdziwa; „obowiązkowa” pomija lata 1990–1995, co tekst wyjaśnia. Jedyna niepewność to brak klucza KNF, nie stan źródeł. Forma poprawna (whyCorrect 5 zdań).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000565",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Zgodne z kluczem KNF. Sprawdzono art. 11 ust. 4–8 ustawy o dystrybucji ubezpieczeń (t.j. DU/2026/12) oraz art. 7, art. 10 ust. 1 i 6, art. 11 rozporządzenia 2017/2358 (wersja 02017R2358-20220802) – brzmienie zgodne z opisem; uzasadnienia trzech pozostałych odpowiedzi poprawne. Forma poprawna.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000572",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (spadek o 7,5%) poprawna, liczby w tekście zgodne z plikiem PIU Statystyki-2024.xlsx (arkusz 4.1.3: 4 099 697 → 4 451 767; 2 880 715 → 2 005 566; ogółem 6 980 411 → 6 457 333, dynamika 0,925) i z podsumowaniem Raportu rocznego PIU 2024. Brakuje jednak źródła, które wskazuje samo pytanie: raport „Ubezpieczenia w liczbach 2.0” (PIU, Warszawa 2025) jest dostępny pod https://piu.org.pl/wp-content/uploads/2025/07/PIU_Ubezpieczenia-w-liczbach-2.0.pdf (HTTP 200, 29 stron). Tabela 1 „Podstawowe dane 2024 r.” na s. 5 podaje wynik techniczny: dział I 4,5 mld zł (8,6%), dział II 2,0 mld zł (−30,4%), razem 6,5 mld zł (−7,5%). Wyjaśnienie opiera odpowiedź na innym zestawieniu i nie powołuje raportu wymienionego w pytaniu (notatka autora błędnie stwierdza, że raportu nie da się odnaleźć). Definicja wyniku technicznego jest zgodna z art. 44 ust. 2 ustawy o rachunkowości (uproszczenie dopuszczalne).",
+      "suggestedFix": "W whyCorrect drugie zdanie zacząć od źródła z pytania: „Raport PIU »Ubezpieczenia w liczbach 2.0« (Warszawa 2025, tabela 1 »Podstawowe dane 2024 r.«, s. 5) podaje wynik techniczny całego rynku za 2024 r.: 6,5 mld zł, czyli spadek rok do roku o 7,5%; szczegółowe dane PIU (Statystyki 2024, tabela 4.1.3) to ok. 6 457 mln zł wobec ok. 6 980 mln zł w 2023 r.” Pozostałe zdania bez zmian (w raporcie: dział I 4,5 mld zł, +8,6%; dział II 2,0 mld zł, −30,4%). Dodać jako pierwsze źródło: Polska Izba Ubezpieczeń, „Ubezpieczenia w liczbach 2.0”, Warszawa 2025, tabela 1, s. 5 – https://piu.org.pl/wp-content/uploads/2025/07/PIU_Ubezpieczenia-w-liczbach-2.0.pdf; poprawić notatkę. Opcjonalnie doprecyzować definicję w pierwszym zdaniu: w ubezpieczeniach na życie w technicznym rachunku ubezpieczeń wykazuje się także przychody i koszty działalności lokacyjnej (art. 44 ust. 2 zdanie drugie ustawy o rachunkowości)."
+    },
+    {
+      "id": "q_000580",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (21 lat) poprawna: art. 136d ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) – „Biuro przechowuje otrzymane dane przez 21 lat.”; art. 120 ust. 1, art. 122 ust. 1, art. 102 ust. 5 (21 lat) i art. 105c ust. 9 (3 lata) zgodne; DU/2025/1843 ich nie zmienia. Błąd: zdanie „Przepisy art. 136a–136c określają, jakie dane (w tym o zdrowiu i o wyrokach) Biuro przetwarza” źle opisuje art. 136c – ten przepis nie dotyczy kategorii danych, lecz pozwala Biuru podejmować decyzje w indywidualnych przypadkach w oparciu o zautomatyzowane przetwarzanie danych, w tym profilowanie; kategorie danych określają tylko art. 136a (zdrowie) i 136b (wyroki skazujące, naruszenia prawa). Art. 136a–136c są powołane w tekście, a nie ma ich w sources. Nieścisłość mniejszej wagi: rejestr z art. 102 ust. 2 obejmuje umowy działu II grup 3 i 10 (autocasco i OC), a nie tylko „OC komunikacyjne”.",
+      "suggestedFix": "Zastąpić zdanie: „Art. 136a i 136b określają, kiedy Biuro może przetwarzać dane o zdrowiu oraz o wyrokach skazujących i naruszeniach prawa, art. 136c pozwala mu przy niektórych zadaniach podejmować decyzje w oparciu o zautomatyzowane przetwarzanie danych (w tym profilowanie), a art. 136d ustala dla danych otrzymanych przez Biuro jeden okres przechowywania.” Ostatnie zdanie: „Taki sam 21-letni okres obowiązuje np. UFG dla danych z rejestru umów ubezpieczenia autocasco i OC komunikacyjnego (art. 102 ust. 2 i 5).” Dodać do sources art. 136a–136c."
+    },
+    {
+      "id": "q_000584",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono art. 99 ust. 1, 2 i 4 pkt 2, art. 100 ust. 1 i 2 oraz art. 4 pkt 1 i 2 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) – cytat z art. 100 ust. 1 dosłowny, opis pozostałych przepisów zgodny; DU/2025/1843 ich nie zmienia. Uzasadnienia dla PIU, PBUK i KNF poprawne. Forma poprawna.",
+      "suggestedFix": ""
+    }
+  ]
+}

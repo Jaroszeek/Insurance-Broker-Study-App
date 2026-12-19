@@ -1,0 +1,359 @@
+{
+  "batch": 90,
+  "questions": [
+    {
+      "id": "q_000838",
+      "answerOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Ubezpieczenie CAR/EAR (od wszystkich ryzyk budowy i montażu) może jedną wspólną polisą chronić wszystkich uczestników inwestycji: inwestora, generalnego wykonawcę i podwykonawców.",
+        "whyCorrect": "CAR (Contractors' All Risks) i EAR (Erection All Risks) to ubezpieczenia robót budowlanych i montażowych, w których interes majątkowy ma kilka podmiotów naraz, dlatego polisa jest zwykle zawierana na rzecz wszystkich uczestników budowy. Prawną podstawą jest umowa ubezpieczenia na cudzy rachunek (art. 808 § 1 Kodeksu cywilnego): jeden podmiot zawiera umowę i płaci składkę, a chronieni są także inni (ubezpieczeni). W OWU Chubb (I/2026) § 2 pkt 2 ubezpieczonym jest „każdy uczestnik realizacji procesu budowlanego lub montażowego”, na rzecz którego zawarto umowę. OWU Warty C8392 (od 17.05.2026) w § 2 pkt 55 wymieniają wprost jako ubezpieczonych inwestora (zamawiającego), wykonawcę i podwykonawcę. Jedna wspólna polisa zapobiega lukom w ochronie i sporom między uczestnikami, a klauzula odpowiedzialności wzajemnej (np. Chubb, Klauzula 002) obejmuje nawet roszczenia między samymi ubezpieczonymi.",
+        "whyOthersWrong": {
+          "o2": "Twierdzenie, że ubezpieczony może być wyłącznie inwestor, jest błędne: interes majątkowy w robotach mają też wykonawcy, którzy do odbioru ponoszą ryzyko ich utraty. OWU wprost dopuszczają objęcie ochroną wykonawcy i podwykonawców (Warta C8392 § 2 pkt 55; Chubb § 2 pkt 2); tylko dodatkowa sekcja utraty zysku inwestora w OWU Warty dotyczy wyłącznie inwestora.",
+          "o3": "Ograniczenie ochrony do generalnego wykonawcy i głównego projektanta pomija inwestora i podwykonawców, których OWU wymieniają jako typowych ubezpieczonych. Projektant jest przy tym obejmowany ochroną co najwyżej wąsko – w OWU Warty projektanci, producenci i dostawcy są chronieni tylko w zakresie czynności wykonywanych na terenie budowy (§ 2 pkt 55).",
+          "o4": "Ograniczenie ochrony do wykonawcy i podwykonawców pomija inwestora, który często sam zawiera umowę i w którego interesie powstaje obiekt. OWU Warty C8392 (§ 2 pkt 55) wymieniają inwestora (zamawiającego) na pierwszym miejscu wśród ubezpieczonych."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce – dla umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 2 pkt 1 i 2; Klauzula 002",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392, TUiR WARTA S.A. – obowiązują od 17.05.2026",
+            "slug": null,
+            "provision": "§ 2 pkt 55",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 808 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pytanie z praktyki ubezpieczeniowej, brak przepisu wprost; potwierdzone w dwóch aktualnych OWU (Chubb I/2026, Warta C8392)."
+    },
+    {
+      "id": "q_000841",
+      "answerOptionId": "o1",
+      "confidence": "high",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Typowe wyłączenie w części majątkowej CAR/EAR dotyczy szkód z błędów projektowych oraz kosztów naprawy wadliwych materiałów i wadliwego wykonania, chyba że do umowy włączono klauzulę rozszerzającą ochronę.",
+        "whyCorrect": "CAR/EAR to ubezpieczenie „od wszystkich ryzyk”: chroni przed każdym nagłym zdarzeniem, które nie zostało wyłączone, ale nie przejmuje ryzyka jakości projektu i wykonawstwa. W OWU Chubb (I/2026) § 8 ust. 2 pkt 1 i 3 ubezpieczyciel nie odpowiada za koszty naprawy lub wymiany wadliwego materiału i złego wykonawstwa ani za szkody spowodowane błędami projektowymi. Klauzula 115 „Pokrycie ryzyka projektanta” skreśla wyłączenie błędów projektowych i obejmuje ochroną szkody w mieniu wykonanym prawidłowo, ale sama wadliwa część nadal nie jest naprawiana na koszt ubezpieczyciela. Podobnie OWU Warty C8392 w § 6 ust. 2 pkt 3–6 wyłączają szkody z błędów projektowych (o ile wyłączono klauzule 115 lub 200) oraz koszty naprawy mienia z wadą materiałową lub źle wykonanego. Stąd zastrzeżenie w treści tej odpowiedzi: wyłączenie działa, jeśli nie włączono klauzuli, która je znosi.",
+        "whyOthersWrong": {
+          "o2": "Szkody od klęsk żywiołowych, takich jak powódź czy trzęsienie ziemi, nie należą do standardowych wyłączeń: formuła „od wszystkich ryzyk” obejmuje każde nagłe zdarzenie niewyłączone w OWU (Chubb § 7 ust. 1 i § 8). W OWU Warty C8392 szkody te wyłącza się dopiero wtedy, gdy do umowy włączy się dodatkowe klauzule 009 (trzęsienie ziemi) lub 010 (powódź lub zalanie).",
+          "o3": "Pożar na placu budowy, wywołany siłami natury albo błędem człowieka, to klasyczne zdarzenie objęte ochroną CAR/EAR, a nie wyłączenie (Warta C8392 § 5 ust. 1 i § 2 pkt 32 – definicja pożaru; Chubb § 7 ust. 1). Wyłączona jest tylko szkoda wyrządzona umyślnie lub przez rażące niedbalstwo (Chubb § 8 ust. 1 pkt 2).",
+          "o4": "Błędy operatorów maszyn budowlanych (zwykła nieostrożność, brak wprawy) to typowa przyczyna szkód objętych ochroną w formule „od wszystkich ryzyk”. OWU wyłączają tylko winę umyślną i rażące niedbalstwo (Chubb § 8 ust. 1 pkt 2; Warta § 6 ust. 2 pkt 1 – w odniesieniu do reprezentantów ubezpieczonego)."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce – dla umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 7 ust. 1; § 8 ust. 1 pkt 2; § 8 ust. 2 pkt 1–3; Klauzula 115; Klauzula 200",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392, TUiR WARTA S.A. – obowiązują od 17.05.2026",
+            "slug": null,
+            "provision": "§ 2 pkt 32 i 75; § 5 ust. 1 i ust. 4 pkt 10–11; § 6 ust. 2 pkt 1 i 3–6; Klauzule 009 i 010",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "W OWU Warty C8392 klauzule 115 (ryzyko projektanta) i 200 (ryzyko producenta) są domyślnie w zakresie (§ 5 ust. 4 pkt 10–11), a wyłączenie błędów projektowych działa dopiero po ich wyłączeniu z umowy; w OWU Chubb wyłączenie jest domyślne, a klauzula 115 je znosi. Obie wersje są zgodne z treścią poprawnej odpowiedzi (zastrzeżenie w nawiasie)."
+    },
+    {
+      "id": "q_000843",
+      "answerOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Rozporządzenie w sprawie OC detektywa określa zakres ubezpieczenia (z wyłączeniami), termin powstania obowiązku i minimalną sumę gwarancyjną, ale nie reguluje skutków niezawarcia umowy.",
+        "whyCorrect": "Zgodnie z § 1 rozporządzenia Ministra Finansów z 19 grudnia 2003 r. akt ten określa wyłącznie szczegółowy zakres ubezpieczenia OC przedsiębiorcy za szkody wyrządzone przy czynnościach detektywa, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną (najniższą kwotę, do której ubezpieczyciel musi odpowiadać). Rozporządzenie nie zawiera żadnego przepisu o sankcjach za brak polisy. Wynika to z ustawy o ubezpieczeniach obowiązkowych: art. 22 ust. 2 przekazuje „odrębnym przepisom” określenie zakresu, terminu i minimalnej sumy gwarancyjnej, a art. 22 ust. 3 stanowi, że zasady kontroli spełnienia obowiązku i konsekwencje jego niespełnienia określają odrębne ustawy lub umowy międzynarodowe wprowadzające obowiązek ubezpieczenia. Skutki braku ubezpieczenia trzeba więc szukać w ustawie, a nie w rozporządzeniu.",
+        "whyOthersWrong": {
+          "o1": "Termin powstania obowiązku ubezpieczenia jest w rozporządzeniu uregulowany: według § 3 obowiązek powstaje w ciągu 6 miesięcy od wydania zezwolenia, nie później niż w dniu poprzedzającym rozpoczęcie działalności detektywistycznej.",
+          "o3": "Minimalna suma gwarancyjna jest w rozporządzeniu określona: § 4 ust. 1 ustala ją na równowartość w złotych 15 000 euro na jedno zdarzenie, a § 4 ust. 2 wskazuje kurs euro do przeliczenia.",
+          "o4": "Katalog szkód wyłączonych z ochrony jest w rozporządzeniu: § 2 ust. 2 wyłącza m.in. szkody w mieniu osób bliskich detektywa, szkody wyrządzone po cofnięciu licencji, kary umowne oraz szkody powstałe wskutek działań wojennych, rozruchów i aktów terroru."
+        },
+        "sources": [
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 19 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy za szkody wyrządzone podczas wykonywania czynności detektywa (Dz.U. 2003 nr 229 poz. 2283)",
+            "slug": "rozp_2003_2283",
+            "provision": "§ 1, § 2 ust. 2, § 3, § 4",
+            "url": "https://eli.gov.pl/eli/DU/2003/2283",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 22 ust. 2 i 3",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Rozporządzenie (status: obowiązujące) odsyła do zezwolenia z art. 15 i licencji z art. 4 ustawy o usługach detektywistycznych w pierwotnym brzmieniu; terminologia mogła zdezaktualizować się po późniejszych zmianach tej ustawy (brak jej w bibliotece), ale nie wpływa to na odpowiedź."
+    },
+    {
+      "id": "q_000844",
+      "answerOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Taryfy i wysokość składek za każde ubezpieczenie obowiązkowe, w tym za OC podmiotu przeprowadzającego eksperyment medyczny, ustala zakład ubezpieczeń.",
+        "whyCorrect": "Art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi: „Taryfy oraz wysokość składek ubezpieczeniowych za ubezpieczenia obowiązkowe ustala zakład ubezpieczeń”. Taryfa to cennik ubezpieczyciela, czyli zasady wyliczania składki zależnie od ryzyka. Przepis dotyczy wszystkich ubezpieczeń obowiązkowych, także tych wprowadzonych odrębnymi ustawami (art. 4 pkt 4), a do nich należy OC podmiotu przeprowadzającego eksperyment medyczny. Rozporządzenie z 23 grudnia 2020 r. (Dz.U. 2020 poz. 2412) określa tylko szczegółowy zakres tego ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (§ 1); o składce nie mówi.",
+        "whyOthersWrong": {
+          "o1": "Narodowy Fundusz Zdrowia finansuje świadczenia opieki zdrowotnej i nie ma żadnych kompetencji do ustalania taryf czy składek ubezpieczeń majątkowych; art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych powierza to zakładowi ubezpieczeń.",
+          "o2": "Komisja Nadzoru Finansowego (z pomocą swojego Urzędu) nadzoruje zakłady ubezpieczeń, ale nie ustala za nie taryf ani składek; zgodnie z art. 8 ust. 1 ustawy robi to sam zakład ubezpieczeń.",
+          "o3": "Minister właściwy do spraw instytucji finansowych w drodze rozporządzenia określa jedynie zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (§ 1 rozporządzenia z 23 grudnia 2020 r.), a nie taryfy i składki – te należą do zakładu ubezpieczeń (art. 8 ust. 1 ustawy)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 8 ust. 1; art. 4 pkt 4",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu przeprowadzającego eksperyment medyczny (Dz.U. 2020 poz. 2412)",
+            "slug": "rozp_2020_2412",
+            "provision": "§ 1",
+            "url": "https://eli.gov.pl/eli/DU/2020/2412",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": ""
+    },
+    {
+      "id": "q_000852",
+      "answerOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Zgodnie z art. 55 Konwencji montrealskiej ma ona pierwszeństwo przed wszelkimi przepisami stosowanymi do międzynarodowego przewozu lotniczego, w tym przed konwencją warszawską i wszystkimi protokołami, które ją zmieniały.",
+        "whyCorrect": "Art. 55 Konwencji montrealskiej z 28 maja 1999 r. („Stosunek do innych dokumentów konwencji warszawskiej”) stanowi, że konwencja ma pierwszeństwo przed wszelkimi przepisami stosowanymi do międzynarodowego przewozu lotniczego. Dotyczy to stosunków między jej państwami-stronami, które są też stronami kolejno wymienionych w art. 55 pkt 1: konwencji warszawskiej z 1929 r., protokołu haskiego z 1955 r., konwencji z Guadalajary z 1961 r., protokołu z Gwatemali z 1971 r. oraz protokołów montrealskich z 1975 r. Pierwszeństwo obowiązuje też na terytorium każdego państwa-strony, które jest stroną któregokolwiek z tych dokumentów (pkt 2). Te dokumenty (tzw. system warszawski) są więc wymienione jako ustępujące Konwencji montrealskiej, a nie jako wyjątki od jej pierwszeństwa.",
+        "whyOthersWrong": {
+          "o1": "Protokół z Gwatemali nie jest wyjątkiem: art. 55 pkt 1 lit. d wymienia go wśród dokumentów, przed którymi Konwencja montrealska ma pierwszeństwo.",
+          "o3": "Konwencja warszawska nie jest wyjątkiem: art. 55 pkt 1 lit. a wymienia ją na pierwszym miejscu wśród aktów, które ustępują Konwencji montrealskiej.",
+          "o4": "Konwencja warszawska zmieniona protokołem haskim też nie jest wyjątkiem: art. 55 pkt 1 lit. a i b wymienia oba te dokumenty jako ustępujące Konwencji montrealskiej."
+        },
+        "sources": [
+          {
+            "act": "Konwencja o ujednoliceniu niektórych prawideł dotyczących międzynarodowego przewozu lotniczego, sporządzona w Montrealu dnia 28 maja 1999 r. (Dz.U. 2007 nr 37 poz. 235)",
+            "slug": "konwencja_montrealska",
+            "provision": "art. 55",
+            "url": "https://eli.gov.pl/eli/DU/2007/235",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Polski tekst urzędowy mówi o pierwszeństwie „przed wszelkimi przepisami stosowanymi do międzynarodowego przewozu lotniczego” w relacjach między państwami-stronami; poprawna odpowiedź jest skrótem tej formuły."
+    },
+    {
+      "id": "q_000853",
+      "answerOptionId": "o1",
+      "confidence": "medium",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Standardowe ubezpieczenie mienia od ognia i innych zdarzeń losowych nie obejmuje samoistnego zawalenia się budynku z powodu wad projektowych, konstrukcyjnych czy ukrytych, jeśli nie zadziałała dodatkowo przyczyna losowa.",
+        "whyCorrect": "Ubezpieczenie od ognia i innych zdarzeń losowych chroni przed szkodami wywołanymi przez zdarzenia wymienione w umowie, np. pożar, uderzenie pioruna, wybuch, huragan czy napór śniegu. Samoistne zawalenie się budynku z powodu jego wady nie jest takim zdarzeniem, a OWU wprost je wyłączają. W OWU Chubb (I/2026) § 6 ust. 7 pkt 18 ubezpieczyciel nie odpowiada za szkody „powstałe wskutek wad projektowych, materiałowych, konstrukcyjnych, złego wykonania lub błędów w produkcji w tym wad ukrytych”. W OWU PZU mienia od ognia i innych żywiołów (wariant od wszystkich ryzyk) § 6 ust. 3 pkt 3 lit. d wyłącza zawalenie się budynków, chyba że spowodowała je przyczyna niewyłączona w OWU, a pkt 4 wyłącza szkody z wad projektowych, konstrukcyjnych i ukrytych w mieniu dotkniętym tymi wadami. Ochrona pojawi się więc tylko wtedy, gdy zawalenie wywoła zdarzenie losowe objęte umową (np. huragan albo ciężar śniegu), a nie sama wada budynku.",
+        "whyOthersWrong": {
+          "o2": "Nagłość zawalenia nie wystarcza do ochrony. Przyczyna ma znaczenie: OWU wyłączają szkody z wad konstrukcyjnych i ukrytych niezależnie od tego, jak gwałtownie nastąpiły (Chubb § 6 ust. 7 pkt 18; PZU § 6 ust. 3 pkt 3 lit. d i pkt 4). W wariancie ryzyk nazwanych samoistne zawalenie się w ogóle nie jest na liście zdarzeń losowych (Chubb § 6 ust. 2–3).",
+          "o3": "Zakres podstawowy obejmuje tylko pożar, uderzenie pioruna, wybuch i upadek statku powietrznego (Chubb § 6 ust. 2). Pożar to ogień, który wydostał się poza palenisko i rozprzestrzenia się samoistnie (§ 6 ust. 6 pkt 1), więc nie obejmuje automatycznie zawalenia się z innych przyczyn. Zawalenie byłoby objęte tylko jako skutek jednego z tych zdarzeń, np. pożaru lub wybuchu.",
+          "o4": "Pytanie dotyczy standardowej polisy, która takiej szkody nie obejmuje, a rozszerzenie to dodatkowa, odpłatna klauzula, która też nie gwarantuje ochrony. Przykładowo klauzula katastrofy budowlanej PZU (§ 4 ust. 4 pkt 11 OWU) obejmuje wprawdzie zawalenie „niezależnie od przyczyny pierwotnej”, ale nie dotyczy m.in. obiektów starszych niż 50 lat, obiektów bez odbioru końcowego, obiektów tymczasowych i używanych niezgodnie z przeznaczeniem, a do tego działa w ustalonym limicie. Sformułowanie, że szkoda „będzie objęta” po wykupieniu rozszerzenia, jest zatem zbyt kategoryczne."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce – dla umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 6 ust. 2, ust. 3, ust. 6 pkt 1, ust. 7 pkt 18",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023)",
+            "slug": null,
+            "provision": "§ 4 ust. 4 pkt 11; § 6 ust. 3 pkt 3 lit. d i pkt 4; Załącznik nr 1 – Klauzula katastrofy budowlanej",
+            "url": "https://pzu.pl/_fileserver/item/1549138",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pytanie słabo zredagowane: treść odpowiedzi o rozszerzeniu (wady konstrukcyjne / katastrofa budowlana) jest częściowo prawdziwa, bo np. PZU oferuje klauzulę katastrofy budowlanej obejmującą zawalenie „niezależnie od przyczyny pierwotnej” (z wyłączeniami i limitem). Wybrano odpowiedź wprost dotyczącą standardowej polisy. Nie udało się potwierdzić, czy wersja OWU PZU (UZ/333/2020 ze zm. 2023) jest najnowsza; OWU Chubb I/2026 są aktualne. Do weryfikacji przez recenzenta."
+    },
+    {
+      "id": "q_000854",
+      "answerOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Autocasco jest ubezpieczeniem dobrowolnym, a OC posiadaczy pojazdów, OC rolników i ubezpieczenie budynków rolniczych są ubezpieczeniami obowiązkowymi z mocy ustawy.",
+        "whyCorrect": "Według art. 3 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK ubezpieczenie jest obowiązkowe tylko wtedy, gdy obowiązek jego zawarcia nakłada ustawa albo ratyfikowana umowa międzynarodowa. Art. 4 wymienia jako obowiązkowe: OC posiadaczy pojazdów mechanicznych (pkt 1), OC rolników (pkt 2), ubezpieczenie budynków wchodzących w skład gospodarstwa rolnego od ognia i innych zdarzeń losowych (pkt 3) oraz ubezpieczenia nałożone odrębnymi ustawami lub umowami międzynarodowymi (pkt 4). Autocasco, czyli ubezpieczenie własnego pojazdu od uszkodzenia, zniszczenia czy kradzieży, nie jest wymienione w tym katalogu. Właściciel pojazdu zawiera je z własnego wyboru, jest to więc ubezpieczenie dobrowolne.",
+        "whyOthersWrong": {
+          "o1": "OC posiadaczy pojazdów mechanicznych jest ubezpieczeniem obowiązkowym – wymienia je art. 4 pkt 1 ustawy o ubezpieczeniach obowiązkowych.",
+          "o2": "OC rolników z tytułu posiadania gospodarstwa rolnego jest ubezpieczeniem obowiązkowym – wymienia je art. 4 pkt 2 ustawy o ubezpieczeniach obowiązkowych.",
+          "o3": "Ubezpieczenie budynków wchodzących w skład gospodarstwa rolnego od ognia i innych zdarzeń losowych jest obowiązkowe – wymienia je art. 4 pkt 3 ustawy o ubezpieczeniach obowiązkowych."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 3 ust. 1; art. 4 pkt 1–4",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": ""
+    },
+    {
+      "id": "q_000855",
+      "answerOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Zasady kontroli i skutki niespełnienia obowiązku zawarcia obowiązkowego OC zawodowego określają odrębne ustawy lub umowy międzynarodowe, które ten obowiązek wprowadzają.",
+        "whyCorrect": "Ubezpieczenia OC zawodów takich jak adwokat czy księgowy to ubezpieczenia obowiązkowe z art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, czyli wynikające z odrębnych ustaw lub umów międzynarodowych. Art. 22 ust. 3 tej ustawy stanowi, że zasady kontroli spełnienia obowiązku zawarcia takiej umowy oraz konsekwencje jego niespełnienia „określają odrębne ustawy lub umowy międzynarodowe wprowadzające obowiązek ubezpieczenia”. Sama ustawa o ubezpieczeniach obowiązkowych reguluje kontrolę i sankcje tylko dla OC posiadaczy pojazdów, OC rolników i ubezpieczenia budynków rolniczych (art. 1 pkt 2). Przykład: u radców prawnych kontrolę prowadzi rada okręgowej izby radców prawnych na podstawie ustawy o radcach prawnych (art. 22⁷ ust. 10 w brzmieniu obowiązującym od 18.06.2026, wcześniej ust. 4).",
+        "whyOthersWrong": {
+          "o1": "Ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK określa sposób kontroli i konsekwencje niespełnienia obowiązku tylko dla trzech ubezpieczeń: OC posiadaczy pojazdów, OC rolników i ubezpieczenia budynków rolniczych (art. 1 pkt 2). Dla OC zawodowego sama odsyła do odrębnych ustaw i umów międzynarodowych (art. 22 ust. 3).",
+          "o3": "Kodeks cywilny stosuje się do umów ubezpieczenia obowiązkowego tylko w sprawach nieuregulowanych w ustawie (art. 22 ust. 1 ustawy o ubezpieczeniach obowiązkowych) i nie zawiera zasad kontroli ani sankcji za brak polisy. Kodeks postępowania cywilnego reguluje zaś postępowanie przed sądami, a nie nadzór nad spełnieniem obowiązku ubezpieczenia.",
+          "o4": "Wytyczne Komisji Nadzoru Finansowego nie są źródłem przepisów o kontroli i sankcjach za niezawarcie obowiązkowego OC zawodowego. Art. 22 ust. 3 ustawy o ubezpieczeniach obowiązkowych przekazuje te kwestie ustawom i umowom międzynarodowym wprowadzającym obowiązek."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 1 pkt 2; art. 4 pkt 4; art. 22 ust. 1 i 3",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 6 lipca 1982 r. o radcach prawnych (w brzmieniu nadanym ustawą z dnia 15 maja 2026 r. o zmianie ustawy o radcach prawnych, Dz.U. 2026 poz. 731)",
+            "slug": "ustawa_radcy_prawni",
+            "provision": "art. 22⁷ ust. 10",
+            "url": "https://eli.gov.pl/eli/DU/2026/731",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": ""
+    },
+    {
+      "id": "q_000862",
+      "answerOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Minimalną sumę gwarancyjną obowiązkowego OC radców prawnych określa rozporządzenie ministra finansów w sprawie obowiązkowego ubezpieczenia OC radców prawnych, wydane na podstawie art. 22⁸ ustawy o radcach prawnych.",
+        "whyCorrect": "Art. 22⁷ ust. 1 ustawy o radcach prawnych nakłada na radcę obowiązek ubezpieczenia OC, a art. 22⁸ upoważnia ministra właściwego do spraw instytucji finansowych (w porozumieniu z Ministrem Sprawiedliwości) do określenia w rozporządzeniu szczegółowego zakresu ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej. Na tej podstawie Minister Finansów wydał rozporządzenie z 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia OC radców prawnych. Jego § 4 ust. 1 ustala minimalną sumę gwarancyjną na równowartość w złotych 50 000 euro na jedno zdarzenie. Od 19 grudnia 2026 r. zastępuje je rozporządzenie Ministra Finansów i Gospodarki z 3 grudnia 2026 r. o tym samym tytule, które w § 4 ust. 1 utrzymuje kwotę 50 000 euro. Zawsze jest to więc rozporządzenie ministra odpowiedzialnego za finanse.",
+        "whyOthersWrong": {
+          "o1": "Nie istnieje „ustawa o zawodach prawniczych”. Zawód radcy prawnego reguluje ustawa o radcach prawnych, która nie podaje kwoty sumy gwarancyjnej, tylko przekazuje jej określenie do rozporządzenia (art. 22⁸).",
+          "o3": "Prezydent RP nie wydaje rozporządzenia w sprawie sumy gwarancyjnej radców prawnych. Art. 22⁸ ustawy o radcach prawnych powierza to ministrowi właściwemu do spraw instytucji finansowych.",
+          "o4": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej reguluje działalność zakładów ubezpieczeń, a nie minimalne sumy gwarancyjne ubezpieczeń zawodowych. Według art. 22 ust. 2 ustawy o ubezpieczeniach obowiązkowych minimalną sumę dla takich ubezpieczeń określają odrębne przepisy – tu rozporządzenie wydane na podstawie ustawy o radcach prawnych."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 6 lipca 1982 r. o radcach prawnych",
+            "slug": "ustawa_radcy_prawni",
+            "provision": "art. 22⁷ ust. 1; art. 22⁸",
+            "url": "https://eli.gov.pl/eli/DU/1982/145",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej radców prawnych (Dz.U. 2003 nr 217 poz. 2135)",
+            "slug": "rozp_2003_2135",
+            "provision": "§ 1; § 4 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2003/2135",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej radców prawnych (Dz.U. 2026 poz. 1652)",
+            "slug": "rozp_2026_1652",
+            "provision": "§ 4 ust. 1; § 6",
+            "url": "https://eli.gov.pl/eli/DU/2026/1652",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 22 ust. 2",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Na dzień 2026-12-16 obowiązuje rozporządzenie MF z 2003 r. (Dz.U. 2003 nr 217 poz. 2135); 19.12.2026 zastąpi je rozporządzenie Ministra Finansów i Gospodarki (Dz.U. 2026 poz. 1652), wydane po zmianie ustawy o radcach prawnych (Dz.U. 2026 poz. 731, w mocy od 18.06.2026). Tytuł aktu i kwota 50 000 euro się nie zmieniają, zmienia się tylko nazwa ministra (Minister Finansów i Gospodarki). Odpowiedź pozostaje poprawna; po 19.12.2026 warto ewentualnie doprecyzować nazwę ministra w treści opcji."
+    },
+    {
+      "id": "q_000863",
+      "answerOptionId": "o3",
+      "confidence": "medium",
+      "nonLegal": true,
+      "lawChangeSuspected": false,
+      "lawChangeNote": null,
+      "explanation": {
+        "summary": "Specjalistyczne ubezpieczenie środowiskowe, w przeciwieństwie do klauzuli środowiskowej w zwykłym OC działalności, obejmuje także zanieczyszczenia narastające stopniowo, np. powolny wyciek paliwa ze zbiornika podziemnego do gleby.",
+        "whyCorrect": "Klauzula środowiskowa w zwykłym OC działalności chroni zwykle tylko przed skutkami emisji, której przyczyna była nagła i niespodziewana. Przykładowo OWU OC Warty C7653 (Klauzula nr 2 ust. 3 pkt 1) wymagają nagłej przyczyny emisji, więc stopniowy wyciek nie spełnia tego warunku. Specjalistyczne ubezpieczenie odpowiedzialności za szkody w środowisku, np. OWU PZU (UZ/2/2023), nie wymaga nagłości: wypadkiem ubezpieczeniowym jest pierwsze zgłoszenie roszczenia w okresie ubezpieczenia (§ 2 pkt 29). Obejmuje ono OC wobec osób trzecich oraz odpowiedzialność administracyjną, czyli koszty działań zapobiegawczych i naprawczych nakazanych przez organ ochrony środowiska, w tym oczyszczania gleby (§ 3 ust. 1–2, § 2 pkt 4). Zanieczyszczenie gleby lub ziemi jest szkodą w środowisku w rozumieniu art. 6 pkt 11 lit. c ustawy o zapobieganiu szkodom w środowisku i ich naprawie. Słowa „co do zasady” są ważne, bo zbiornik podziemny trzeba zwykle zgłosić w umowie (PZU § 5 ust. 1 pkt 9).",
+        "whyOthersWrong": {
+          "o1": "Specjalistyczne ubezpieczenie środowiskowe nie jest tym samym co OC ogólne z klauzulą środowiskową. Klauzula obejmuje tylko szkody osobowe i rzeczowe osób trzecich z nagłej emisji (Warta C7653, Klauzula nr 2 ust. 1 i 3), a OWU OC wyłączają odpowiedzialność wynikającą z przepisów o szkodach ekologicznych (§ 7 pkt 29 lit. a OWU Warty). Ubezpieczenie specjalistyczne obejmuje także zanieczyszczenia stopniowe i odpowiedzialność administracyjną za naprawę środowiska.",
+          "o2": "Ochrona nie ogranicza się do szkód w ziemi, wodzie i powietrzu. Szkoda w środowisku obejmuje też szkody w gatunkach chronionych i chronionych siedliskach przyrodniczych (art. 6 pkt 11 lit. a ustawy o zapobieganiu szkodom w środowisku; PZU § 2 pkt 22), a polisa obejmuje ponadto szkody osobowe, rzeczowe i czyste straty finansowe osób trzecich (PZU § 3 ust. 2 pkt 1).",
+          "o4": "Ubezpieczenie środowiskowe nie wyklucza z zasady gruntów własnych ubezpieczonego. PZU § 3 ust. 3 obejmuje ochroną szkodę w środowisku powstałą na gruntach własnych, jeśli zostały one wskazane w umowie. Obowiązek naprawy szkody w środowisku nie zależy od tego, czyj jest grunt."
+        },
+        "sources": [
+          {
+            "act": "Ogólne warunki ubezpieczenia odpowiedzialności za szkody w środowisku PZU SA (uchwała nr UZ/2/2023 z 10.01.2023)",
+            "slug": null,
+            "provision": "§ 2 pkt 4, 22 i 29; § 3 ust. 1–3; § 5 ust. 1 pkt 9",
+            "url": "https://www.pzu.pl/_fileserver/item/1544493",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia OC, symbol C7653, TUiR WARTA S.A. – obowiązują od 17.05.2026",
+            "slug": null,
+            "provision": "§ 2 pkt 2; § 7 pkt 29 lit. a; § 8 pkt 2; Klauzula nr 2 ust. 1 i 3",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_OC_dzialalnosci_C7653.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 13 kwietnia 2007 r. o zapobieganiu szkodom w środowisku i ich naprawie",
+            "slug": "ustawa_szkody_w_srodowisku",
+            "provision": "art. 6 pkt 11 lit. a–c",
+            "url": "https://eli.gov.pl/eli/DU/2007/493",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Odpowiedź z praktyki rynkowej (cecha odróżniająca: ochrona zanieczyszczeń stopniowych). Zastrzeżenie: w OWU PZU szkody z tytułu posiadania zbiornika podziemnego są wyłączone, o ile zbiornika nie wskazano w umowie (§ 5 ust. 1 pkt 9), stąd „co do zasady”. Porównano OWU PZU (specjalistyczne) i Warty (OC ogólne z klauzulą emisji); nie potwierdzono, czy OWU PZU UZ/2/2023 to najnowsza wersja."
+    }
+  ]
+}

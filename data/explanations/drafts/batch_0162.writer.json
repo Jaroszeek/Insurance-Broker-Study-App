@@ -1,0 +1,232 @@
+{
+ "batch": 162,
+ "questions": [
+  {
+   "id": "q_001509",
+   "answerOptionId": "o1",
+   "confidence": "medium",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Jeżeli OWU nie przewidują dodatkowych ograniczeń, ubezpieczyciel wypłaca odszkodowanie równe szkodzie pomniejszonej o udział własny: 90 000 zł minus 10%, czyli 81 000 zł.",
+    "whyCorrect": "Zgodnie z art. 805 § 1 i § 2 pkt 1 Kodeksu cywilnego w ubezpieczeniu majątkowym ubezpieczyciel płaci odszkodowanie za szkodę powstałą wskutek zdarzenia przewidzianego w umowie, tu rabunku gotówki podczas jej przenoszenia. Udział własny to umówiona część szkody, którą ubezpieczony pokrywa sam: 10% z 90 000 zł to 9 000 zł, więc do wypłaty zostaje 81 000 zł. Przenoszenie pieniędzy przez jednego pracownika nie naruszało przepisów: według § 5 rozporządzenia MSWiA z 7 września 2010 r. o ochronie wartości pieniężnych transport wartości nieprzekraczających 0,2 jednostki obliczeniowej nie wymaga ochrony fizycznej ani zabezpieczenia technicznego. Jednostka obliczeniowa to 120-krotność przeciętnego wynagrodzenia (§ 1 pkt 5), więc 0,2 jednostki to 24-krotność przeciętnej pensji; od wielu lat przeciętne wynagrodzenie przekracza 3 750 zł, więc próg ten jest wyższy niż 90 000 zł. Skoro OWU nie zawierają dodatkowych ograniczeń, nie ma podstawy do odmowy wypłaty ani do obniżenia jej o więcej niż udział własny.",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie MSWiA z 7 września 2010 r. (§ 5) wprost stanowi, że transport wartości pieniężnych do 0,2 jednostki obliczeniowej nie wymaga ochrony fizycznej ani zabezpieczenia technicznego, a 90 000 zł mieści się poniżej tego progu. Nie doszło więc do naruszenia przepisów, a OWU według treści pytania nie przewidują ograniczeń, które pozwalałyby odmówić wypłaty.",
+     "o3": "Ani przepisy, ani (według treści pytania) OWU nie ograniczają ochrony do 12-krotności miesięcznego wynagrodzenia. Górną granicą odpowiedzialności jest suma ubezpieczenia (art. 824 § 1 k.c.), a wypłatę zmniejsza tu tylko udział własny.",
+     "o4": "Bankowóz, czyli specjalny pojazd do przewozu pieniędzy, jest wymagany dopiero przy transporcie wartości powyżej 1 jednostki obliczeniowej (§ 6 ust. 1 rozporządzenia), czyli powyżej 120-krotności przeciętnego wynagrodzenia, a to kwota rzędu kilkuset tysięcy złotych. Kwota 90 000 zł jest daleko poniżej tego progu, więc bankowóz nie był potrzebny, a ochrona ubezpieczeniowa nie odpada."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 805 § 1 i § 2 pkt 1", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 824 § 1", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"},
+     {"act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 września 2010 r. w sprawie wymagań, jakim powinna odpowiadać ochrona wartości pieniężnych przechowywanych i transportowanych przez przedsiębiorców i inne jednostki organizacyjne (t.j. Dz.U. 2016 poz. 793 ze zm.)", "slug": null, "provision": "§ 1 pkt 5, § 5, § 6 ust. 1", "url": "https://eli.gov.pl/eli/DU/2010/1128/ogl", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 22 sierpnia 1997 r. o ochronie osób i mienia", "slug": "ustawa_ochrona_osob_mienia", "provision": "art. 6 ust. 2", "url": "https://eli.gov.pl/eli/DU/1997/740", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Rozporządzenie MSWiA nie jest w bibliotece; przeczytano tekst jednolity Dz.U. 2016 poz. 793 i późniejsze zmiany (Dz.U. 2021 poz. 1739, 2022 poz. 495, 2022 poz. 1970) – nie zmieniają § 1 pkt 5, § 5 ani § 6 ust. 1; ELI podaje akt jako obowiązujący. Pytanie nie podaje sumy ubezpieczenia; przyjęto, że jest co najmniej równa szkodzie. Próg 0,2 j.o. = 24 x przeciętne wynagrodzenie; 90 000 zł jest poniżej progu, gdy przeciętne wynagrodzenie > 3 750 zł (tak było w datach obu egzaminów). W praktyce OWU ubezpieczeń gotówki często uzależniają ochronę od spełnienia wymogów tego rozporządzenia, ale pytanie wyklucza dodatkowe ograniczenia."
+  },
+  {
+   "id": "q_001511",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie kosztów leczenia w podróży zagranicznej można zawrzeć indywidualnie albo zbiorowo, np. gdy pracodawca, szkoła czy organizator wyjazdu ubezpiecza grupę uczestników.",
+    "whyCorrect": "Kodeks cywilny pozwala zawrzeć umowę ubezpieczenia na cudzy rachunek, czyli na rzecz innej osoby niż ten, kto zawiera umowę i płaci składkę (art. 808 § 1 k.c.). Na tej konstrukcji opiera się ubezpieczenie grupowe, w którym jeden ubezpieczający obejmuje ochroną wiele osób; ustawa o działalności ubezpieczeniowej i reasekuracyjnej wprost wymienia je jako odmianę ubezpieczenia na cudzy rachunek (art. 18 ust. 1). W praktyce ogólne warunki ubezpieczeń podróżnych przewidują różne warianty: na przykład OWU „Beztroskie Podróże” nr 10.10.011 ERGO Reiseversicherung AG (§ 1 ust. 6) wymieniają ubezpieczenie indywidualne, rodzinne i grupowe (co najmniej 10 osób objętych tym samym zakresem). Stwierdzenie, że takie ubezpieczenie może mieć formę indywidualną bądź zbiorową, jest więc prawdziwe.",
+    "whyOthersWrong": {
+     "o1": "Nie ma prawnego obowiązku posiadania Europejskiej Karty Ubezpieczenia Zdrowotnego (EKUZ), czyli bezpłatnego dokumentu potwierdzającego prawo do leczenia w publicznej służbie zdrowia innego państwa UE. Zdanie zakłada więc obowiązek, którego nie ma; polisa i EKUZ to niezależne, uzupełniające się formy ochrony (EKUZ nie pokrywa np. akcji ratunkowych, powrotu do kraju ani prywatnego leczenia).",
+     "o2": "Ubezpieczenie nie pokrywa „wszelkich” wydatków: odpowiedzialność ubezpieczyciela ogranicza suma ubezpieczenia, czyli górna granica wypłaty wskazana w polisie (art. 824 § 1 k.c.; § 2 pkt 52 OWU ERGO), a OWU przewidują też wyłączenia i limity dla poszczególnych kosztów.",
+     "o4": "Przepisy nie zakazują zawarcia umowy po wyjeździe i ubezpieczyciele to dopuszczają, zwykle z karencją, czyli okresem oczekiwania na początek ochrony. Na przykład według § 4 ust. 3 OWU „Beztroskie Podróże” ERGO, gdy ubezpieczony jest już poza krajem zamieszkania, ochrona zaczyna się po 24 godzinach od zawarcia umowy i opłacenia składki."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 808 § 1", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 824 § 1", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej", "slug": "ustawa_dzialalnosc_ubezpieczeniowa", "provision": "art. 18 ust. 1", "url": "https://eli.gov.pl/eli/DU/2015/1844", "checkedOn": "2026-12-16"},
+     {"act": "Ogólne Warunki Ubezpieczenia „Beztroskie Podróże” Nr 10.10.011 (ERGO Reiseversicherung AG Oddział w Polsce, od 11 czerwca 2025 r.)", "slug": null, "provision": "§ 1 ust. 6, § 2 pkt 52, § 4 ust. 3", "url": "https://www.ergo-ubezpieczeniapodrozy.pl/files/216/46/144/ogolnewarunkiubezpieczenianr10_10_011.pdf", "checkedOn": "2026-12-16"},
+     {"act": "Your Europe (Komisja Europejska) – Europejska karta ubezpieczenia zdrowotnego, pobyt tymczasowy", "slug": null, "provision": "strona informacyjna o EKUZ", "url": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_pl.htm", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie dotyczy praktyki rynkowej; jako przykład OWU użyto aktualnych OWU ERGO „Beztroskie Podróże” nr 10.10.011 (strona ERGO wskazuje je jako obowiązujące od 11.06.2025). Inni ubezpieczyciele mogą mieć inne okresy karencji. Brak przepisu nakładającego obowiązek posiadania EKUZ (EKUZ wydawana bezpłatnie na wniosek; strona Your Europe)."
+  },
+  {
+   "id": "q_001513",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie z 19 grudnia 2016 r. określa szczegółowy zakres obowiązkowego OC kwalifikowanego dostawcy usług zaufania za szkody wyrządzone odbiorcom usług zaufania w okresie świadczenia tych usług oraz minimalną sumę gwarancyjną; nie reguluje terminu powstania obowiązku.",
+    "whyCorrect": "§ 1 rozporządzenia Ministra Rozwoju i Finansów z 19 grudnia 2016 r. stanowi, że rozporządzenie określa szczegółowy zakres obowiązkowego ubezpieczenia OC kwalifikowanego dostawcy usług zaufania za szkody wyrządzone odbiorcom usług zaufania powstałe w okresie świadczenia usług zaufania oraz minimalną sumę gwarancyjną tego ubezpieczenia. Kwalifikowany dostawca usług zaufania to podmiot wpisany do rejestru, który świadczy kwalifikowane usługi zaufania, np. wydaje kwalifikowane certyfikaty podpisu elektronicznego. Zakres ochrony i wyłączenia opisuje § 2, a minimalną sumę gwarancyjną (górną granicę odpowiedzialności ubezpieczyciela) § 3: równowartość 250 000 euro na jedno zdarzenie, ale nie więcej niż 1 000 000 euro na wszystkie zdarzenia. Odpowiada to upoważnieniu z art. 13 ust. 4 ustawy o usługach zaufania oraz identyfikacji elektronicznej, które obejmuje tylko szczegółowy zakres ubezpieczenia i minimalną sumę gwarancyjną.",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie nie reguluje terminu powstania obowiązku ubezpieczenia, inaczej niż wiele innych rozporządzeń o OC zawodowym (np. dla notariuszy). Termin ten wynika wprost z ustawy: art. 13 ust. 1 ustawy o usługach zaufania każe zawrzeć umowę w ciągu 30 dni od wpisu usługi do rejestru, nie później niż dzień przed rozpoczęciem jej świadczenia.",
+     "o3": "Rozporządzenie nie określa terminu powstania obowiązku ubezpieczenia (wynika on z art. 13 ust. 1 ustawy), a to zdanie pomija główną treść rozporządzenia, czyli szczegółowy zakres ubezpieczenia.",
+     "o4": "Rozporządzenie nie zawiera zasad kontroli spełnienia obowiązku ubezpieczenia. Ustawa (art. 13 ust. 2 i 3) przewiduje tylko, że dostawca przekazuje kopię umowy ubezpieczenia, a potem kolejnych umów, ministrowi właściwemu do spraw informatyzacji."
+    },
+    "sources": [
+     {"act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 19 grudnia 2016 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej kwalifikowanego dostawcy usług zaufania (Dz.U. 2017 poz. 13)", "slug": "rozp_2017_13", "provision": "§ 1, § 2, § 3 ust. 1", "url": "https://eli.gov.pl/eli/DU/2017/13", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 5 września 2016 r. o usługach zaufania oraz identyfikacji elektronicznej", "slug": "ustawa_uslugi_zaufania", "provision": "art. 13 ust. 1–4", "url": "https://eli.gov.pl/eli/DU/2016/1579", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Treść poprawnego zdania pokrywa się niemal dosłownie z § 1 rozporządzenia. Zmiana ustawy o usługach zaufania z 2026 r. (Dz.U. 2026 poz. 252) nie dotyczy art. 13."
+  },
+  {
+   "id": "q_001514",
+   "answerOptionId": "o1",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie sprzętu elektronicznego (EEI) jest zwykle ubezpieczeniem „od wszystkich ryzyk”, więc o zakresie ochrony decydują przede wszystkim wyłączenia odpowiedzialności.",
+    "whyCorrect": "W formule „od wszystkich ryzyk” (all risks) ubezpieczyciel nie podaje zamkniętej listy zdarzeń, tylko chroni przed każdą nagłą i nieprzewidzianą szkodą, chyba że została wyraźnie wyłączona. Na przykład OWU sprzętu elektronicznego od wszystkich ryzyk InterRisk TU S.A. Vienna Insurance Group (zatwierdzone uchwałą nr 01/20/01/2026 z 20 stycznia 2026 r., stosowane od lutego 2026 r.) w § 16 ust. 1 obejmują ochroną „wszelkie straty materialne (...) o ile nie są wyraźnie wyłączone”. Wyliczenie przyczyn szkód w § 16 ust. 2 jest tylko przykładowe („między innymi”) i kończy się punktem o szkodach z „innych przyczyn, wyraźnie nie wyłączonych w niniejszych owu” (pkt 8). Rzeczywiste granice ochrony wyznaczają więc wyłączenia ogólne (§ 3) i szczególne (§ 17). Dlatego to zakres wyłączeń jest głównym wyznacznikiem ochrony w EEI.",
+    "whyOthersWrong": {
+     "o2": "Zamknięty wykaz ryzyk z definicjami zdarzeń to cecha ubezpieczeń od ryzyk nazwanych (np. klasycznego ubezpieczenia od ognia i innych zdarzeń losowych), a nie EEI. W OWU sprzętu elektronicznego wyliczenie przyczyn szkód jest przykładowe i obejmuje też wszystkie przyczyny, których nie wyłączono.",
+     "o3": "Klauzule dodatkowe tylko modyfikują podstawowy zakres, rozszerzając go albo zawężając (np. § 16 ust. 3 OWU InterRisk), ale nie są jego głównym wyznacznikiem; podstawą pozostaje zasada „wszystkie ryzyka poza wyłączonymi”.",
+     "o4": "To zdanie jest błędne, bo jedna z podanych możliwości, czyli zakres wyłączeń odpowiedzialności, trafnie opisuje sposób wyznaczania ochrony w EEI."
+    },
+    "sources": [
+     {"act": "Ogólne warunki ubezpieczenia sprzętu elektronicznego od wszystkich ryzyk InterRisk TU S.A. Vienna Insurance Group (uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r., wersja od 02.2026)", "slug": null, "provision": "§ 16 ust. 1–3, § 3, § 17", "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-sprzetu-elektronicznego-od-02.2026.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie z praktyki ubezpieczeniowej, bez przepisu prawa. Sprawdzono jedne aktualne OWU EEI (InterRisk, 2026); konstrukcja „od wszystkich ryzyk” z katalogiem wyłączeń jest typowa dla EEI na rynku, ale nie porównywano OWU innych ubezpieczycieli (wyczerpany limit wyszukiwania). Jedna z odpowiedzi zawiera literówkę („zwarte” zamiast „zawarte”)."
+  },
+  {
+   "id": "q_001517",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna OC notariusza jest jedna dla wszystkich notariuszy i wszystkich czynności: równowartość 50 000 euro na jedno i na wszystkie zdarzenia w okresie ubezpieczenia.",
+    "whyCorrect": "§ 4 ust. 1 rozporządzenia Ministra Finansów z 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia OC notariuszy stanowi, że minimalna suma gwarancyjna dla jednego zdarzenia oraz dla wszystkich zdarzeń w okresie ubezpieczenia wynosi równowartość w złotych 50 000 euro. Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela w ubezpieczeniu OC. Przepis nie różnicuje tej kwoty według rodzaju czynności notarialnych ani według przychodów kancelarii: jeden poziom dotyczy wszystkich czynności z art. 1 § 1 Prawa o notariacie. Kwotę przelicza się na złote po średnim kursie euro NBP ogłoszonym po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2). Rozporządzenie wydano na podstawie art. 19b Prawa o notariacie, a sam obowiązek ubezpieczenia wynika z art. 19a.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie uzależnia minimalnej sumy od rodzaju czynności notarialnych; § 4 ust. 1 podaje jedną kwotę dla wszystkich czynności z art. 1 § 1 Prawa o notariacie.",
+     "o2": "Przepisy nie przewidują progów zależnych od przychodów kancelarii; § 4 ust. 1 ustala jeden poziom (50 000 euro), a nie sześć.",
+     "o3": "Strony nie mogą ustalić sumy gwarancyjnej dowolnie, bo rozporządzenie wyznacza minimum 50 000 euro; mogą jedynie umówić się na kwotę wyższą."
+    },
+    "sources": [
+     {"act": "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej notariuszy (Dz.U. 2003 nr 218 poz. 2148)", "slug": "rozp_2003_2148", "provision": "§ 4 ust. 1 i 2", "url": "https://eli.gov.pl/eli/DU/2003/2148", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 14 lutego 1991 r. – Prawo o notariacie", "slug": "prawo_o_notariacie", "provision": "art. 19a, art. 19b", "url": "https://eli.gov.pl/eli/DU/1991/91", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Rozporządzenie bez zmian od 2003 r. (meta: brak późniejszych zmian, w mocy). Późniejsze nowelizacje Prawa o notariacie (Dz.U. 2025 poz. 1669, 2026 poz. 26, 1099, 176) nie dotyczą art. 19a–19d."
+  },
+  {
+   "id": "q_001520",
+   "answerOptionId": "o1",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Bezpośrednia likwidacja szkód (BLS), wprowadzona porozumieniem ubezpieczycieli przygotowanym w Polskiej Izbie Ubezpieczeń, pozwala poszkodowanemu zgłosić szkodę z OC komunikacyjnego do własnego ubezpieczyciela OC i obejmuje szkody o wartości do 30 000 zł.",
+    "whyCorrect": "BLS to dobrowolny system zakładów ubezpieczeń przygotowany w Polskiej Izbie Ubezpieczeń (PIU), działający od 1 kwietnia 2015 r. Poszkodowany zgłasza szkodę i dostaje odszkodowanie od swojego ubezpieczyciela OC, a ten rozlicza się potem z ubezpieczycielem sprawcy. Według komunikatu PIU z 29 marca 2015 r. z systemu wyłączono m.in. szkody osobowe, szkody powstałe poza Polską oraz szkody o wartości powyżej 30 tys. zł. Prezentacja PIU z 30 marca 2015 r. („System BLS w Polsce”) podaje też limit kwotowy do 30 tys. zł i wyłączenie zdarzeń z udziałem więcej niż dwóch pojazdów. BLS dotyczy więc szkód z OC komunikacyjnego do 30 000 zł.",
+    "whyOthersWrong": {
+     "o2": "BLS prowadzi ubezpieczyciel, u którego poszkodowany ma polisę OC posiadacza pojazdu, a nie autocasco (AC, dobrowolne ubezpieczenie własnego pojazdu). Szkoda jest pokrywana z OC sprawcy, a ubezpieczyciel OC poszkodowanego przejmuje tylko jej obsługę i rozliczenie.",
+     "o3": "Według PIU z BLS wyłączono zdarzenia z udziałem więcej niż dwóch pojazdów, więc system nie obejmuje kolizji trzech pojazdów.",
+     "o4": "Autocasco, także w wariancie „all risk”, nie jest warunkiem BLS; system opiera się wyłącznie na polisach OC komunikacyjnego sprawcy i poszkodowanego."
+    },
+    "sources": [
+     {"act": "Polska Izba Ubezpieczeń – komunikat „Rusza system Bezpośredniej Likwidacji Szkód” (29 marca 2015 r.)", "slug": null, "provision": "warunki BLS: wyłączenia (szkody osobowe, poza Polską, powyżej 30 tys. zł)", "url": "https://piu.org.pl/rusza-system-bezposredniej-likwidacji-szkod/", "checkedOn": "2026-12-16"},
+     {"act": "Polska Izba Ubezpieczeń – prezentacja „Bezpośrednia Likwidacja Szkód” (Warszawa, 30 marca 2015 r.)", "slug": null, "provision": "slajd „System BLS w Polsce”", "url": "https://piu.org.pl/public/upload/ibrowser/BLS/Prezentacja_na_czym_polega_BLS.pdf", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Źródła PIU pochodzą z 2015 r.; nie udało się potwierdzić, czy parametry BLS (limit 30 tys. zł, dwa pojazdy) nie zmieniły się później – recenzent może to sprawdzić. BLS to porozumienie dobrowolne, nie przepis prawa. Słowo „afiliowana” w pytaniu jest nieprecyzyjne (chodzi o system przygotowany w PIU)."
+  },
+  {
+   "id": "q_001525",
+   "answerOptionId": "o3",
+   "confidence": "medium",
+   "nonLegal": false,
+   "lawChangeSuspected": true,
+   "lawChangeNote": "W dniach egzaminów (2019, 2023) obowiązywał pkt 9 załącznika nr 7 do rozporządzenia Ministra Transportu, Budownictwa i Gospodarki Morskiej z 26 marca 2013 r. (Dz.U. 2013 poz. 440) w brzmieniu nadanym rozporządzeniem Ministra Infrastruktury i Budownictwa z 8 sierpnia 2016 r. (Dz.U. 2016 poz. 1317, https://eli.gov.pl/eli/DU/2016/1317/ogl): minimum 3 000 SDR dla bezzałogowych statków powietrznych 5–20 kg. Zmiana: ustawa z dnia 24 stycznia 2025 r. o zmianie ustawy – Prawo lotnicze oraz niektórych innych ustaw (Dz.U. 2025 poz. 179, art. 1 pkt 25 – dodany art. 209 ust. 1a i ust. 8; ogłoszona 12.02.2025, przepis wszedł w życie po 9 miesiącach, tj. 13.11.2025; https://eli.gov.pl/eli/DU/2025/179/ogl) oraz rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia OC operatora systemu bezzałogowego statku powietrznego (Dz.U. 2025 poz. 1485, w mocy od 13.11.2025, https://eli.gov.pl/eli/DU/2025/1485): obowiązek dla operatorów dronów 0,25–20 kg, minimalna suma 50 000 SDR. Według obecnego prawa żadna odpowiedź nie jest w pełni poprawna.",
+   "explanation": {
+    "summary": "W czasie egzaminów minimalna suma gwarancyjna obowiązkowego OC przy dronach o masie od 5 do 20 kg wynosiła 3 000 SDR; od 13 listopada 2025 r. obowiązek dotyczy operatorów dronów od 0,25 do 20 kg, a minimum wynosi 50 000 SDR.",
+    "whyCorrect": "Pkt 9 załącznika nr 7 do rozporządzenia Ministra Transportu, Budownictwa i Gospodarki Morskiej z 26 marca 2013 r., w brzmieniu nadanym rozporządzeniem Ministra Infrastruktury i Budownictwa z 8 sierpnia 2016 r. (Dz.U. 2016 poz. 1317), ustalał minimalną sumę gwarancyjną OC osób eksploatujących bezzałogowe statki powietrzne o masie startowej od 5 do 20 kg na równowartość 3 000 SDR na jedno zdarzenie. SDR (specjalne prawa ciągnienia) to jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego, a suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela. Ta odpowiedź odpowiadała więc stanowi prawnemu z czasu egzaminów. Uwaga, przepisy się zmieniły: od 13 listopada 2025 r. art. 209 ust. 1a Prawa lotniczego nakłada obowiązek OC na operatorów dronów o masie startowej od 0,25 kg do 20 kg, a § 4 ust. 1 rozporządzenia Ministra Finansów i Gospodarki z 24 października 2025 r. ustala minimalną sumę gwarancyjną na 50 000 SDR na jedno zdarzenie. Według obecnych przepisów prawidłowa kwota to 50 000 SDR, a nie 3 000 SDR.",
+    "whyOthersWrong": {
+     "o1": "Sprawa jest uregulowana prawnie: dawniej obowiązek OC wynikał z załącznika nr 7 do rozporządzenia z 2013 r., a obecnie z art. 209 ust. 1a Prawa lotniczego i rozporządzenia z 24 października 2025 r.",
+     "o2": "Żaden z tych przepisów nie wymagał limitu 100 000 euro; minimalne sumy gwarancyjne wyrażono w SDR (dawniej 3 000 SDR, obecnie 50 000 SDR).",
+     "o4": "Przepisy wymagały i nadal wymagają obowiązkowego ubezpieczenia OC przy dronach tej masy, więc twierdzenie, że nie trzeba żadnych dodatkowych zabezpieczeń takich jak OC, jest fałszywe."
+    },
+    "sources": [
+     {"act": "Rozporządzenie Ministra Infrastruktury i Budownictwa z dnia 8 sierpnia 2016 r. zmieniające rozporządzenie w sprawie wyłączenia zastosowania niektórych przepisów ustawy – Prawo lotnicze do niektórych rodzajów statków powietrznych oraz określenia warunków i wymagań dotyczących używania tych statków (Dz.U. 2016 poz. 1317)", "slug": null, "provision": "§ 1 pkt 6 lit. b (pkt 9 załącznika nr 7 do rozporządzenia z 26 marca 2013 r.)", "url": "https://eli.gov.pl/eli/DU/2016/1317/ogl", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 3 lipca 2002 r. – Prawo lotnicze", "slug": "prawo_lotnicze", "provision": "art. 209 ust. 1a i ust. 8", "url": "https://eli.gov.pl/eli/DU/2002/1112", "checkedOn": "2026-12-16"},
+     {"act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego (Dz.U. 2025 poz. 1485)", "slug": "rozp_2025_1485", "provision": "§ 2 ust. 1, § 4 ust. 1", "url": "https://eli.gov.pl/eli/DU/2025/1485", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 24 stycznia 2025 r. o zmianie ustawy – Prawo lotnicze oraz niektórych innych ustaw (Dz.U. 2025 poz. 179)", "slug": null, "provision": "art. 1 pkt 25, art. 33 pkt 2", "url": "https://eli.gov.pl/eli/DU/2025/179/ogl", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Wybrano odpowiedź zgodną ze stanem prawnym z dat egzaminów; według prawa obowiązującego dziś żadna odpowiedź nie jest w pełni prawidłowa (minimum 50 000 SDR, obowiązek ciąży na operatorze systemu BSP, a nie na „pilocie”, i obejmuje drony 0,25–20 kg niezależnie od celu lotów). Niepewność co do 2023 r.: od 31.12.2020 stosuje się unijne rozporządzenie 2019/947 o dronach, a część źródeł branżowych (np. dlapilota.pl) twierdzi, że przed 2025 r. nie było obowiązku OC dla dronów poniżej 20 kg; ELI nadal wykazuje rozporządzenie z 2013 r. (t.j. Dz.U. 2019 poz. 1497) jako obowiązujące. Pytanie warto oznaczyć jako nieaktualne lub przeformułować."
+  },
+  {
+   "id": "q_001526",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ustawa o ubezpieczeniach obowiązkowych przewiduje zwrot składki za niewykorzystany okres ubezpieczenia we wszystkich trzech ubezpieczeniach, które szczegółowo reguluje: OC posiadaczy pojazdów mechanicznych, OC rolników i ubezpieczeniu budynków rolniczych.",
+    "whyCorrect": "Ustawa z 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych reguluje zwrot składki osobno dla każdego z tych ubezpieczeń. W OC posiadaczy pojazdów mechanicznych przewiduje go art. 41 ust. 1 (np. przy wyrejestrowaniu pojazdu, wypowiedzeniu umowy przez nabywcę pojazdu albo odstąpieniu od umowy). W OC rolników przewiduje go art. 56 ust. 1 (np. gdy gospodarstwo przestaje podlegać podatkowi rolnemu albo nowy posiadacz gospodarstwa wypowie umowę). W ubezpieczeniu budynków rolniczych przewiduje go art. 76 ust. 1 (np. gdy grunty tracą charakter gospodarstwa rolnego albo nowy posiadacz wypowie umowę). W każdym z tych ubezpieczeń zwrot następuje niezwłocznie, najpóźniej w ciągu 14 dni (art. 41 ust. 4, art. 56 ust. 3, art. 76 ust. 2).",
+    "whyOthersWrong": {
+     "o1": "Zwrot składki nie dotyczy wyłącznie OC posiadaczy pojazdów (art. 41); ustawa przewiduje go także w OC rolników (art. 56) i w ubezpieczeniu budynków rolniczych (art. 76).",
+     "o2": "Zwrot składki nie dotyczy wyłącznie OC rolników (art. 56); przewidują go także art. 41 dla OC posiadaczy pojazdów i art. 76 dla budynków rolniczych.",
+     "o3": "Zwrot składki nie dotyczy wyłącznie ubezpieczenia budynków rolniczych (art. 76); przewidują go także art. 41 dla OC posiadaczy pojazdów i art. 56 dla OC rolników."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 41 ust. 1 i 4", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 56 ust. 1 i 3", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych", "slug": "ustawa_ubezpieczenia_obowiazkowe", "provision": "art. 76 ust. 1 i 2", "url": "https://eli.gov.pl/eli/DU/2003/1152", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Prawidłowa odpowiedź odsyła do pozostałych przez litery; w wyjaśnieniu opisano je treściowo. Późniejsza zmiana (Dz.U. 2025 poz. 1843) tylko dodała pkt 9 w art. 41 ust. 1, już uwzględniony w tekście."
+  },
+  {
+   "id": "q_001527",
+   "answerOptionId": "o3",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "EXW (Ex Works, „z zakładu”) to reguła Incoterms, w której sprzedający tylko udostępnia towar w swoim zakładzie lub innym wskazanym miejscu, a wszystko dalej, w tym ryzyko transportu, bierze na siebie kupujący.",
+    "whyCorrect": "Incoterms to opracowane przez Międzynarodową Izbę Handlową (ICC) reguły, które określają, kto w handlu ponosi koszty i ryzyko związane z dostawą towaru. Według ICC przy EXW sprzedający udostępnia towar w swoim zakładzie lub innym wskazanym miejscu, a kupujący zajmuje się wszystkim pozostałym. Ryzyko przypadkowej utraty lub uszkodzenia towaru przechodzi na kupującego z chwilą wydania towaru (por. art. 548 § 1 k.c.), czyli przy EXW już w zakładzie sprzedającego, a kupujący organizuje i opłaca załadunek, transport i odprawy. To kupujący ma więc interes w ubezpieczeniu ładunku w drodze i to jemu przysługuje odszkodowanie z takiej polisy. Spośród podanych zdań tylko to oddaje istotę EXW, czyli największe obciążenie kupującego, choć słowa „zawsze przysługują mu wszelkie odszkodowania” są uproszczeniem: wypłata zależy od zawartej umowy ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Przy EXW sprzedający nie dowozi towaru do miejsca wskazanego przez kupującego; jego obowiązki kończą się na udostępnieniu towaru u siebie. Dostawa do miejsca przeznaczenia to cecha reguł grupy D (np. DAP).",
+     "o2": "Reguła EXW nie przewiduje ubezpieczenia na rzecz obu stron. Sprzedający nie ma obowiązku ubezpieczać towaru, a ryzyko w transporcie ponosi kupujący, który sam decyduje o ubezpieczeniu.",
+     "o4": "Obowiązek dostarczenia towaru do określonego miejsca przeznaczenia i ponoszenie ryzyka aż do tej chwili opisuje reguły grupy D (np. DAP, gdzie sprzedający dostarcza, gdy towar zostaje postawiony do dyspozycji kupującego na przybyłym środku transportu). Przy EXW ryzyko przechodzi na kupującego już w zakładzie sprzedającego."
+    },
+    "sources": [
+     {"act": "International Chamber of Commerce (ICC) – Incoterms® 2020 rules", "slug": null, "provision": "EXW (Ex Works); DAP (Delivered at Place)", "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny", "slug": "kodeks_cywilny", "provision": "art. 548 § 1", "url": "https://eli.gov.pl/eli/DU/1964/93", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Pytanie słabo sformułowane: wybrane zdanie jest najbliższe istocie EXW, ale „zawsze przysługują mu wszelkie odszkodowania” to uproszczenie. Strona ICC opisuje EXW krótko („seller makes the goods available at its premises or another named place; the buyer handles everything else”); zasadę przejścia ryzyka z chwilą wydania podparto art. 548 § 1 k.c. Zdanie o dostawie do określonego miejsca formalnie pasuje do każdej reguły Incoterms (przy EXW tym miejscem jest zakład sprzedającego), ale słowa „dostarczenia do określonego miejsca” wskazują na reguły grupy D; recenzent może to zweryfikować z kluczem."
+  },
+  {
+   "id": "q_001530",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Nadzór nad wykonaniem obowiązkowego ubezpieczenia OC notariuszy należy do rady izby notarialnej.",
+    "whyCorrect": "Art. 35 pkt 2a Prawa o notariacie zalicza do zakresu działania rady izby notarialnej „nadzór nad wykonaniem obowiązkowego ubezpieczenia, o którym mowa w art. 19a”, czyli ubezpieczenia OC notariusza za szkody wyrządzone przy czynnościach notarialnych. Rada izby notarialnej to organ samorządu notariuszy z danego obszaru. Uzupełnia to art. 19c: rada izby właściwa ze względu na siedzibę kancelarii musi kontrolować, czy notariusz zawarł umowę ubezpieczenia, na podstawie okazanej polisy lub innego dokumentu ubezpieczenia. Minister Sprawiedliwości nadzoruje tylko to, jak rady wykonują te kontrole (art. 19d).",
+    "whyOthersWrong": {
+     "o2": "Urząd skarbowy zajmuje się sprawami podatkowymi; Prawo o notariacie nie powierza mu żadnych zadań dotyczących ubezpieczenia OC notariuszy.",
+     "o3": "Minister właściwy do spraw instytucji finansowych (Minister Finansów) tylko określa w rozporządzeniu zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (art. 19b), ale nie nadzoruje wykonania obowiązku. Rady izb przy kontrolach nadzoruje Minister Sprawiedliwości (art. 19d).",
+     "o4": "Prawo o notariacie nie daje takiej roli żadnemu rzecznikowi dyscyplinarnemu ani sądowi rejonowemu; nadzór nad ubezpieczeniem OC przypisuje radzie izby notarialnej (art. 35 pkt 2a i art. 19c)."
+    },
+    "sources": [
+     {"act": "Ustawa z dnia 14 lutego 1991 r. – Prawo o notariacie", "slug": "prawo_o_notariacie", "provision": "art. 35 pkt 2a", "url": "https://eli.gov.pl/eli/DU/1991/91", "checkedOn": "2026-12-16"},
+     {"act": "Ustawa z dnia 14 lutego 1991 r. – Prawo o notariacie", "slug": "prawo_o_notariacie", "provision": "art. 19a, art. 19b, art. 19c, art. 19d", "url": "https://eli.gov.pl/eli/DU/1991/91", "checkedOn": "2026-12-16"}
+    ]
+   },
+   "notes": "Późniejsze nowelizacje Prawa o notariacie (Dz.U. 2025 poz. 1669, 2026 poz. 1099, 26, 176) nie zmieniają art. 19a–19d ani art. 35 pkt 2a."
+  }
+ ]
+}

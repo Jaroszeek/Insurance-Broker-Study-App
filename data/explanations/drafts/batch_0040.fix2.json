@@ -1,0 +1,53 @@
+{
+ "batch": 40,
+ "questions": [
+  {
+   "id": "q_000434",
+   "finalOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "explanation": {
+    "summary": "Wymogi nadzoru nad produktem (zatwierdzanie produktu, regularny przegląd jego funkcjonowania i przekazywanie informacji dystrybutorom) nie dotyczą twórcy produktu ubezpieczeniowego obejmującego duże ryzyka.",
+    "whyCorrect": "Art. 11 ustawy o dystrybucji ubezpieczeń reguluje tzw. nadzór nad produktem (POG, czyli zasady tworzenia, zatwierdzania i monitorowania produktów ubezpieczeniowych). Twórca produktu (zakład ubezpieczeń, broker lub agent ubezpieczeniowy) co do zasady stosuje proces zatwierdzania produktu i jego istotnych zmian przed wprowadzeniem go do obrotu (ust. 1), dokonuje regularnego przeglądu funkcjonowania produktu (ust. 4) i udostępnia dystrybutorom informacje o produkcie, procesie zatwierdzania i rynku docelowym (ust. 5). Art. 11 ust. 8 stanowi jednak, że przepisów ust. 1–7 nie stosuje się do produktu ubezpieczeniowego obejmującego duże ryzyka, więc twórca takiego produktu nie musi spełniać żadnego z tych wymogów. Duże ryzyka (art. 3 ust. 1 pkt 6 ustawy o działalności ubezpieczeniowej i reasekuracyjnej) to zawsze ryzyka z grup 4–7, 11 i 12 działu II: casco pojazdów szynowych, statków powietrznych i statków, ubezpieczenia przedmiotów w transporcie oraz OC z tytułu używania statków powietrznych i statków. Są nimi także ubezpieczenia kredytu i gwarancje ubezpieczeniowe (grupy 14 i 15), gdy ubezpieczający prowadzi działalność gospodarczą lub wykonuje wolny zawód, a ryzyko wiąże się z tą działalnością. Wreszcie obejmują one ryzyka z grup 3, 8, 9, 10, 13 i 16 (m.in. autocasco, ubezpieczenia mienia, OC komunikacyjne, OC ogólna, ryzyka finansowe), gdy ubezpieczający przekracza w roku obrotowym co najmniej dwa z trzech progów: 6,6 mln euro sumy aktywów bilansu, 13,6 mln euro przychodów netto i średnioroczne zatrudnienie 250 osób w przeliczeniu na pełne etaty.",
+    "whyOthersWrong": {
+     "o1": "Obowiązek stosowania procesu zatwierdzania produktu i jego istotnych zmian przed wprowadzeniem do obrotu wynika z art. 11 ust. 1. Zgodnie z art. 11 ust. 8 nie dotyczy on jednak produktów obejmujących duże ryzyka.",
+     "o2": "Regularny przegląd funkcjonowania produktu jest wymagany przez art. 11 ust. 4, ale art. 11 ust. 8 wyłącza ten obowiązek dla produktów obejmujących duże ryzyka.",
+     "o3": "Udostępnianie dystrybutorom informacji o produkcie, procesie jego zatwierdzania i rynku docelowym wynika z art. 11 ust. 5. Z mocy art. 11 ust. 8 nie stosuje się go do produktów obejmujących duże ryzyka."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 11 ust. 1, 4, 5 i 8",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupy 3–16",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Zmiana ustawy o dystrybucji ubezpieczeń DU/2026/644 wchodzi w życie 2030-01-10; zmiany ustawy o działalności ubezpieczeniowej i reasekuracyjnej (DU/2026/846, 176, 644) nie dotyczą art. 3 ust. 1 pkt 6.",
+   "changes": "Poprawiono trzeci próg dużych ryzyk w whyCorrect: zamiast 'średnio 250 osób zatrudnionych na pełnych etatach' jest 'średnioroczne zatrudnienie 250 osób w przeliczeniu na pełne etaty', zgodnie z brzmieniem art. 3 ust. 1 pkt 6 lit. c tiret trzecie u.d.u.r. (liczy się zatrudnienie przeliczone na etaty, a nie tylko osoby na pełnym etacie). Dodano do sources art. 3 ust. 1 pkt 6 ustawy o dystrybucji ubezpieczeń, który odsyła do definicji dużych ryzyk w u.d.u.r. Odpowiedź (o4) i reszta wyjaśnienia bez zmian; art. 11 ust. 1, 4, 5 i 8 u.d.u. oraz załącznik dział II sprawdzone w tekście."
+  }
+ ]
+}

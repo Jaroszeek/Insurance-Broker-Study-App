@@ -1,0 +1,65 @@
+{
+  "batch": 64,
+  "questions": [
+    {
+      "id": "q_000591",
+      "finalOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Zezwolenie na działalność brokerską wydaje się tylko osobie fizycznej albo osobie prawnej, więc nie może go uzyskać spółka nieposiadająca osobowości prawnej (np. spółka jawna czy komandytowa).",
+        "whyCorrect": "Art. 34 ust. 4 ustawy o dystrybucji ubezpieczeń stanowi, że zezwolenie na wykonywanie działalności brokerskiej wydaje się na wniosek osoby fizycznej (pkt 1) albo osoby prawnej (pkt 2), spełniających określone warunki. Spójne z tym są definicje z art. 3 ust. 1 pkt 4 i 5: broker reasekuracyjny i broker ubezpieczeniowy to „osoba fizyczna albo osoba prawna” posiadająca zezwolenie organu nadzoru. Osobami prawnymi są tylko te jednostki, którym przepis szczególny przyznaje osobowość prawną (art. 33 Kodeksu cywilnego); Kodeks spółek handlowych przyznaje ją spółkom kapitałowym z chwilą wpisu do rejestru (art. 12 k.s.h.), ale nie spółkom osobowym – jawnej, partnerskiej, komandytowej i komandytowo-akcyjnej (art. 4 § 1 pkt 1 k.s.h.). Spółka osobowa może wprawdzie we własnym imieniu nabywać prawa, zaciągać zobowiązania, pozywać i być pozywana (art. 8 § 1 k.s.h.), ale nie czyni jej to osobą prawną. Dlatego spółka nieposiadająca osobowości prawnej nie może uzyskać zezwolenia brokerskiego ani w zakresie ubezpieczeń, ani w zakresie reasekuracji.",
+        "whyOthersWrong": {
+          "o1": "Spółka akcyjna jest spółką kapitałową, która z chwilą wpisu do rejestru uzyskuje osobowość prawną (art. 12 k.s.h.). Jako osoba prawna może ubiegać się o zezwolenie na podstawie art. 34 ust. 4 pkt 2 ustawy o dystrybucji ubezpieczeń.",
+          "o2": "Spółki kapitałowe (spółka z o.o., prosta spółka akcyjna i spółka akcyjna – art. 4 § 1 pkt 2 k.s.h.) po wpisie do rejestru są osobami prawnymi (art. 12 k.s.h.), więc mogą ubiegać się o zezwolenie brokerskie jako osoby prawne (art. 34 ust. 4 pkt 2 ustawy o dystrybucji ubezpieczeń).",
+          "o4": "Ustawa wprost przewiduje wydanie zezwolenia na wniosek osoby fizycznej, która spełnia warunki z art. 34 ust. 4 pkt 1 – m.in. ma pełną zdolność do czynności prawnych, nie była prawomocnie skazana za wymienione w ustawie przestępstwa umyślne (np. przeciwko mieniu lub obrotowi gospodarczemu) ani umyślne przestępstwo skarbowe, zdała egzamin brokerski (albo uzyskała zwolnienie z niego), ma co najmniej dwuletnie doświadczenie zawodowe w zakresie ubezpieczeń lub reasekuracji zdobyte w ciągu 8 lat bezpośrednio przed złożeniem wniosku i zawarła umowę ubezpieczenia odpowiedzialności cywilnej z tytułu działalności brokerskiej."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+            "slug": "ustawa_dystrybucja_ubezpieczen",
+            "provision": "art. 34 ust. 4",
+            "url": "https://eli.gov.pl/eli/DU/2017/2486",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+            "slug": "ustawa_dystrybucja_ubezpieczen",
+            "provision": "art. 3 ust. 1 pkt 4 i 5",
+            "url": "https://eli.gov.pl/eli/DU/2017/2486",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 33",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 15 września 2000 r. – Kodeks spółek handlowych (t.j. Dz.U. 2024 poz. 18)",
+            "slug": "kodeks_spolek_handlowych",
+            "provision": "art. 4 § 1 pkt 1 i 2",
+            "url": "https://eli.gov.pl/eli/DU/2000/1037",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 15 września 2000 r. – Kodeks spółek handlowych (t.j. Dz.U. 2024 poz. 18)",
+            "slug": "kodeks_spolek_handlowych",
+            "provision": "art. 8 § 1",
+            "url": "https://eli.gov.pl/eli/DU/2000/1037",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 15 września 2000 r. – Kodeks spółek handlowych (t.j. Dz.U. 2024 poz. 18)",
+            "slug": "kodeks_spolek_handlowych",
+            "provision": "art. 12",
+            "url": "https://eli.gov.pl/eli/DU/2000/1037",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "W whyCorrect usunięto mylące „mogą jedynie … nabywać prawa i zaciągać zobowiązania”, które przedstawiało niepełną listę z art. 8 § 1 k.s.h. jako wyczerpującą; teraz zdanie oddaje pełne brzmienie przepisu (nabywanie praw, zaciąganie zobowiązań, pozywanie i bycie pozywaną) i wyjaśnia, że nie czyni to spółki osobowej osobą prawną. Dodano podstawę tezy, że spółki osobowe nie są osobami prawnymi: art. 33 k.c. (osobowość prawna tylko z mocy przepisu szczególnego) w zestawieniu z art. 12 k.s.h. (przyznaje ją tylko spółkom kapitałowym); art. 33 k.c. dodano do źródeł. W o4 uzupełniono warunek doświadczenia zgodnie z art. 34 ust. 4 pkt 1 lit. f (w zakresie ubezpieczeń lub reasekuracji, w ciągu 8 lat przed wnioskiem) i doprecyzowano rodzaj umowy OC (lit. g); w o2 dodano podstawę art. 34 ust. 4 pkt 2. Sprawdzono, że nowelizacje k.s.h. po t.j. (Dz.U. 2024 poz. 96, 2026 poz. 1440, 176, 187, 644) nie zmieniają art. 4, 8 i 12. Odpowiedź bez zmian."
+    }
+  ]
+}

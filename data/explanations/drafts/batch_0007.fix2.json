@@ -1,0 +1,100 @@
+{
+  "batch": 7,
+  "questions": [
+    {
+      "id": "q_000032",
+      "finalOptionId": "o2",
+      "explanation": {
+        "summary": "Klauzula automatycznego pokrycia chroni nowo nabyte mienie bez wcześniejszego zgłoszenia do ustalonego limitu, więc spalona linia o wartości 1,5 mln zł, mieszcząca się w limicie 2 mln zł (20% z 10 mln zł), daje odszkodowanie 1,5 mln zł.",
+        "whyCorrect": "Klauzula automatycznego pokrycia to postanowienie dodatkowe w ubezpieczeniu mienia firm, które zapewnia automatyczną ochronę nowo nabytego lub zmodernizowanego mienia trwałego bez konieczności zgłaszania go ubezpieczycielowi w trakcie okresu ubezpieczenia, a rozliczenie klauzuli następuje na koniec okresu (tak opisuje ją Warta). Limit klauzuli wynosi tu 20% sumy ubezpieczenia 10 mln zł, czyli 2 mln zł. Nowa linia o wartości 1,5 mln zł mieści się w tym limicie, więc w chwili pożaru była objęta ochroną, choć nie została jeszcze zgłoszona. Linia spłonęła, zatem szkoda i odszkodowanie wynoszą 1,5 mln zł (przy założeniu, że polisa nie przewiduje franszyzy redukcyjnej, czyli kwoty odejmowanej od odszkodowania, ani innych ograniczeń). Limit klauzuli jest tylko górną granicą odpowiedzialności, a według art. 824¹ § 1 Kodeksu cywilnego – o ile strony nie umówiły się inaczej – suma wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody.",
+        "whyOthersWrong": {
+          "o1": "Klauzulę automatycznego pokrycia stosuje się właśnie po to, by nowe mienie było chronione bez wcześniejszego zgłoszenia. Indywidualne zgłoszenie nowego mienia i włączenie go aneksem do polisy jest potrzebne dopiero wtedy, gdy limit klauzuli zostanie wyczerpany.",
+          "o3": "Kwota 0,5 mln zł to różnica między limitem klauzuli (2 mln zł) a wartością linii (1,5 mln zł), czyli niewykorzystana część limitu, a nie wysokość szkody. Odszkodowanie ustala się według rzeczywistej szkody w zniszczonym mieniu, która wynosi 1,5 mln zł.",
+          "o4": "Limit klauzuli (2 mln zł) wyznacza maksymalną odpowiedzialność ubezpieczyciela, a nie kwotę do wypłaty. Zgodnie z art. 824¹ § 1 Kodeksu cywilnego, o ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody, czyli od wartości spalonej linii – 1,5 mln zł."
+        },
+        "sources": [
+          {
+            "act": "TUiR WARTA S.A., artykuł „Czym jest klauzula automatycznego pokrycia?” (warta.pl/korpo, 01.02.2023)",
+            "slug": null,
+            "provision": "opis klauzuli automatycznego pokrycia: ochrona nowo nabytego mienia bez zgłaszania, limit procentowy sumy ubezpieczenia (przykład 20%), rozliczenie na koniec okresu, indywidualne zgłoszenie po wyczerpaniu limitu",
+            "url": "https://www.warta.pl/korpo/artykul/czym-jest-klauzula-automatycznego-pokrycia/",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824¹ § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "W whyCorrect (zdanie 4) zawężono dopowiedzenie do „franszyzy redukcyjnej, czyli kwoty odejmowanej od odszkodowania” – poprzednio opis redukcyjnej był podany jako definicja franszyzy w ogóle, co nie pasuje do franszyzy integralnej (progu, powyżej którego szkodę wypłaca się w całości). Ponownie sprawdzono art. 824¹ § 1 k.c. w t.j. Dz.U. 2026 poz. 795 (nowelizacja DU/2026/507 go nie dotyczy). Reszta i odpowiedź bez zmian."
+    },
+    {
+      "id": "q_000033",
+      "finalOptionId": "o1",
+      "explanation": {
+        "summary": "Ubezpieczenie maszyn od awarii (MB) obejmuje nagłe uszkodzenia z przyczyn wewnętrznych, w tym z ukrytych wad materiałowych i odlewniczych, o których ubezpieczający nie wiedział i nie mógł się dowiedzieć.",
+        "whyCorrect": "Ubezpieczenie maszyn od awarii (MB, z ang. Machinery Breakdown) chroni przede wszystkim przed nagłymi uszkodzeniami maszyn z przyczyn wewnętrznych, czyli powstałymi wewnątrz samej maszyny. Ogólne warunki ubezpieczenia (OWU) Chubb „Ubezpieczenia Maszyn i Urządzeń od Awarii” (I/2026) w § 5 ust. 1 wprost wymieniają szkody powstałe w następstwie „wady odlewniczej, materiałowej oraz wadliwego wykonania”, a OWU Maszyn i Urządzeń Warty (symbol C8042) w § 2 ust. 2 pkt 3 definiują awarię mechaniczną jako uszkodzenie z przyczyn wewnętrznych, m.in. wskutek wad materiałowych i błędów popełnionych w trakcie produkcji. Wyłączone są natomiast wady istniejące w chwili zawarcia umowy, o których ubezpieczający wiedział lub przy należytej staranności mógł się dowiedzieć (Warta § 6 ust. 1 pkt 5, Chubb § 7 ust. 1 pkt 1), oraz szkody, za które odpowiada producent, sprzedawca lub dostawca (Warta § 6 ust. 2 pkt 1, Chubb § 7 ust. 1 pkt 2). Tu wada była ukryta i niemożliwa do wykrycia podczas standardowych przeglądów, a pytanie nie wspomina o odpowiedzialności producenta, więc pęknięcie wirnika jest typową szkodą objętą ochroną MB.",
+        "whyOthersWrong": {
+          "o2": "Wady materiałowe, odlewnicze i błędy produkcyjne OWU MB wymieniają jako przyczyny szkód objętych ochroną, a nie jako wyłączenie. Wyłączenia dotyczą wad znanych ubezpieczającemu (lub możliwych do wykrycia przy należytej staranności) w chwili zawarcia umowy oraz szkód, za które odpowiada producent lub dostawca – a nie każdej wady produkcyjnej; tu wada była ukryta.",
+          "o3": "Jest odwrotnie: OWU Warty wyłączają szkody, za które na podstawie umowy lub przepisów – w tym z tytułu gwarancji (zobowiązania gwaranta, zwykle producenta, wynikającego z oświadczenia gwarancyjnego, art. 577 § 1 k.c.) lub rękojmi (ustawowej odpowiedzialności sprzedawcy za wady rzeczy, art. 556 k.c.) – odpowiada producent, sprzedawca, dostawca lub wykonawca usługi, chyba że podmiot ten pisemnie zakwestionował odpowiedzialność, jest w upadłości likwidacyjnej lub nie występuje w obrocie (§ 6 ust. 2 pkt 1), a OWU Chubb – szkody, za które na podstawie przepisów odpowiadają osoby trzecie, m.in. dostawca, producent lub sprzedawca (§ 7 ust. 1 pkt 2). Gdy za szkodę odpowiada producent (np. w okresie gwarancji), ubezpieczyciel MB co do zasady odsyła do niego. Ochrona MB nie jest więc ograniczona do okresu gwarancji: gdy producent ani sprzedawca nie odpowiadają już za szkodę (np. po upływie gwarancji i rękojmi), szkodę z ukrytej wady pokrywa ubezpieczenie MB.",
+          "o4": "Przytoczone OWU MB nie przewidują potrącenia połowy odszkodowania z tego powodu, że przyczyną szkody była wada materiałowa. Odszkodowanie pomniejsza się m.in. o franszyzę redukcyjną (kwotę lub procent odejmowany od każdego odszkodowania) ustaloną w polisie (Warta § 8 ust. 6 pkt 2), a nie o stałe 50%."
+        },
+        "sources": [
+          {
+            "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), dla umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 5 ust. 1",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), dla umów zawieranych od 13.02.2026",
+            "slug": null,
+            "provision": "§ 7 ust. 1 pkt 1 i 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042, dla umów zawieranych od 17.05.2026",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 3",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042, dla umów zawieranych od 17.05.2026",
+            "slug": null,
+            "provision": "§ 6 ust. 1 pkt 5 i § 6 ust. 2 pkt 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042, dla umów zawieranych od 17.05.2026",
+            "slug": null,
+            "provision": "§ 8 ust. 6 pkt 2",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 556",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 577 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "W o3 poprawiono objaśnienie pojęć: poprzednie dopowiedzenie „czyli odpowiedzialności sprzedawcy za wady” odnosiło się tylko do rękojmi, a czytało się je także jako definicję gwarancji. Teraz gwarancja = zobowiązanie gwaranta (zwykle producenta) z oświadczenia gwarancyjnego (art. 577 § 1 k.c.), rękojmia = ustawowa odpowiedzialność sprzedawcy za wady rzeczy (art. 556 k.c.); oba przepisy sprawdzone w t.j. Dz.U. 2026 poz. 795 (nowelizacja DU/2026/507 ich nie dotyczy) i dodane do sources. Usunięto niespójne „sama ochrona MB nie zależy od trwania gwarancji” – zastąpiono wyjaśnieniem, że ochrona MB nie jest ograniczona do okresu gwarancji, a po upływie gwarancji i rękojmi szkodę z ukrytej wady pokrywa MB. Odpowiedź bez zmian."
+    }
+  ]
+}

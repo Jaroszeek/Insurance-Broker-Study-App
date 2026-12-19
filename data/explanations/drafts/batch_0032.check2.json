@@ -1,0 +1,53 @@
+{
+ "batch": 32,
+ "results": [
+  {
+   "id": "q_000207",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Odpowiedź 19,5 mln zł jest najlepiej uzasadniona, ale źródła jej nie rozstrzygają: brak klucza KNF, pytanie nie wskazuje wzorca, a polskie OWU są rozbieżne. Sprawdzono pobrane PDF (wszystkie URL działają): wzorzec CAR IMIA (E 111.3-E) – Section 1 (koszty uprzątnięcia 'provided a separate sum therefor has been entered in the Schedule'), Memo 1, Schedule Section 1 poz. 1 'Contract works (permanent and temporary works, including all materials...)', poz. 4 'Clearance of debris', 'Total sum insured under Section 1'; PZU § 2 pkt 18; Warta C8392 § 2 ust. 2 pkt 40; InterRisk § 7 ust. 3, § 15 ust. 2 pkt 1, § 20 ust. 1 pkt 2; Chubb § 9 ust. 5 – istnieją i mówią to, co podano. Błąd: tekst przedstawia sporny krok (doliczenie 0,5 mln zł do sumy Sekcji I) jako pewną regułę ogólną – summary („to łączna suma wszystkich jej pozycji”) i wpis o 19 mln zł („a więc stanowią osobną pozycję tej samej Sekcji I i wchodzą do jej łącznej sumy”) – i przemilcza, że polskie OWU robią to inaczej: Warta C8392 § 5 ust. 5 pkt 3 i ust. 6 – limit kosztów uprzątnięcia (10% wartości szkody, maks. 500 000 zł) obowiązuje „ponad sumę ubezpieczenia” (to samo OWU tekst cytuje dla robót tymczasowych); Chubb (klauzula kosztów uprzątnięcia, ust. 2) i PZU (klauzula pokrycia kosztów usunięcia pozostałości) – „limit odpowiedzialności” z klauzuli dodatkowej, a suma ubezpieczenia odpowiada wartości kontraktu (Chubb § 9 ust. 1 pkt 1, PZU § 8 ust. 2 pkt 1); InterRisk § 18 ust. 7 mówi o „limitach sum ubezpieczenia”. Przy takim układzie suma ubezpieczenia wynosi 19 mln zł – a taka odpowiedź jest wśród opcji. Uczący się wyniesie fałszywą regułę ogólną, a status „confirmed” jest na wyrost (autor sam podaje pewność średnią). Reszta poprawna: roboty tymczasowe w pozycji robót kontraktowych, niedoubezpieczenie (Memo 1, Chubb § 9 ust. 5), wpisy o 18 i 18,5 mln zł, forma (1 zdanie / 5 zdań, brak odwołań do liter).",
+   "suggestedFix": "(1) Summary – dodać zastrzeżenie o wzorcu, np.: „W standardowym (monachijskim) wzorcu polisy CAR łączna suma ubezpieczenia Sekcji I obejmuje roboty kontraktowe – stałe i tymczasowe, z materiałami – oraz osobną sumę na objęte ochroną koszty uprzątnięcia pozostałości, czyli tutaj 18 + 1 + 0,5 = 19,5 mln zł.” (2) Do whyCorrect dopisać jedno zdanie (zmieści się w limicie 6): „Polskie OWU bywają skonstruowane inaczej – w OWU Chubb i PZU koszty uprzątnięcia mają limit odpowiedzialności z klauzuli dodatkowej, a w OWU Warty limit obowiązujący ponad sumę ubezpieczenia (§ 5 ust. 5 pkt 3 i ust. 6) – ale pytanie podaje te koszty jako objęty ochroną składnik do wyliczenia sumy, co odpowiada układowi wzorca.” (3) Wpis o 19 mln zł: „...które według zadania są objęte ochroną; we wzorcu polisy CAR mają one osobną sumę w Sekcji I, wliczaną do jej łącznej sumy.” (4) Źródła: dodać Warta C8392 § 5 ust. 5 pkt 3 i ust. 6 oraz klauzule kosztów uprzątnięcia Chubb i PZU. (5) Status: needs_review zamiast confirmed."
+  },
+  {
+   "id": "q_000217",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono: art. 10 ust. 2 ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783) – cytat dosłowny, pokrywa się z odpowiedzią; art. 10 ust. 1 streszczony wiernie; zmiana DU/2025/1843 (od 24.06.2026) nie dotyczy art. 10. Art. 1 § 1 i 2 Prawa o ustroju sądów powszechnych (spoza biblioteki, sprawdzony w t.j. Dz.U. 2024 poz. 334 z api.sejm.gov.pl): „Sądami powszechnymi są sądy rejonowe, sądy okręgowe oraz sądy apelacyjne”; § 2 oddany wiernie; żadna z późniejszych zmian (DU/2025/526, 820, 1609; DU/2026/26, 370, 1123, 1621) nie zmienia art. 1. Trzy pozostałe odpowiedzi (KNF, minister, skarga konstytucyjna) odrzucone trafnie. Forma: 1 zdanie / 4 zdania, brak odwołań do liter.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000218",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono w pobranych źródłach: wzorzec CAR IMIA, wyłączenie d w Sekcji 1 (koszt wymiany/naprawy wadliwego materiału lub wykonawstwa, ograniczone do 'items immediately affected', bez szkód w 'correctly executed items'); Chubb I/2026 § 7 ust. 1, § 8 ust. 2 pkt 1 (cytat dosłowny), klauzula kosztów uprzątnięcia („po szkodzie, za którą Chubb ponosi odpowiedzialność”); InterRisk § 17 ust. 1 pkt 4; PZU CAR/EAR § 7 ust. 1 pkt 5 (wyjątek dla części wolnych od wad), klauzula kosztów usunięcia pozostałości („po szkodzie objętej ochroną”, za dodatkową składką); PZU mienie od wszystkich ryzyk § 2 pkt 65 (udział własny – procent odszkodowania) i pkt 16; artykuł Warty z 23.05.2024 (wyłączenie podstawowe, klauzula „FP faulty part”). Wszystkie źródła są zgodne – odpowiedź rozstrzygnięta. Trzy pozostałe odpowiedzi odrzucone trafnie. Forma: 1 zdanie / 5 zdań, brak odwołań do liter.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000225",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych. Sprawdzono: art. 34a ust. 1 zd. 1 (cytat dosłowny, pokrywa się z odpowiedzią), zd. 2 i ust. 2, art. 20 ust. 1 („z zastrzeżeniem art. 34a”) ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783); DU/2025/1843 nie zmienia art. 20 ani 34a. Art. 27 § 1 i art. 30 k.p.c. (t.j. Dz.U. 2026 poz. 468) oddane wiernie; późniejsze zmiany k.p.c. ich nie dotyczą. Trzy pozostałe odpowiedzi odrzucone trafnie. Forma: 1 zdanie / 4 zdania, brak odwołań do liter. Tylko redakcyjnie: „art. 20 ust. 1, dotyczący innych ubezpieczeń obowiązkowych” – art. 20 ust. 1 jest regułą ogólną dla wszystkich ubezpieczeń obowiązkowych, a art. 34a wyjątkiem dla powództw o odszkodowanie z OC komunikacyjnego; wniosek w tekście jest poprawny.",
+   "suggestedFix": "Opcjonalnie: „Ogólna reguła z art. 20 ust. 1 (właściwość ogólna albo sąd miejsca zamieszkania lub siedziby poszkodowanego lub uprawnionego z umowy) obowiązuje »z zastrzeżeniem art. 34a«, więc dla powództw o odszkodowanie z OC komunikacyjnego pierwszeństwo ma art. 34a.”"
+  },
+  {
+   "id": "q_000227",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono w bibliotece: rozp. MFiG z 25.02.2026 (Dz.U. 2026 poz. 239, obowiązuje od 1.03.2026 – § 7, bez późniejszych zmian) – § 1 (cytat dosłowny, pokrywa się z odpowiedzią), § 2 ust. 1, § 2 ust. 2 pkt 1 (mienie m.in. rodzeństwa), pkt 3 (kary umowne), pkt 4 (akty terroru), § 2 ust. 3 – oddane wiernie; delegacja z art. 46 ustawy o doradztwie podatkowym obowiązuje (zmiany DU/2026/176 i 846 jej nie dotyczą). Art. 483 § 1 k.c. (t.j. Dz.U. 2026 poz. 795) – definicja kary umownej zgodna z przepisem. Trzy pozostałe odpowiedzi odrzucone trafnie, z właściwymi punktami § 2 ust. 2. Forma: 1 zdanie / 3 zdania, brak odwołań do liter.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000228",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych. Sprawdzono w pobranych PDF: Warta C8392 § 2 ust. 2 pkt 37, 42, 44; § 5 ust. 4 pkt 3 („maksymalnie 4 tygodnie”), § 5 ust. 8 pkt 1 (wydłużenie okresów za dodatkową składką), § 25 ust. 6 pkt 1, 3 i 4, klauzula 100 ust. 1 i 4 (okres liczony od rozpoczęcia prób); Chubb I/2026 § 2 pkt 17, § 19 ust. 10 pkt 2, klauzula 100 ust. 1 i 3; PZU § 7 ust. 1 pkt 7, klauzula 100 (dodatkowa składka; domyślnie do 4 tygodni od rozpoczęcia; mienie używane poza ochroną); Endorsement 100 IMIA (E 270.0-E, 'not beyond four weeks from the date of commencement of the test'). Odpowiedź dodatkowo potwierdza bazowy tekst polisy EAR w standardzie monachijskim (np. polisa Berjaya Sompo EER0324, 'Period of cover'): ochrona trwa do zakończenia pierwszego ruchu próbnego, 'but not beyond four weeks (unless otherwise agreed in writing) from the date of commencement of the test', a dla mienia używanego kończy się z rozpoczęciem prób – okres prób należy więc do polisy bazowej; trzy pozostałe odpowiedzi są z tym sprzeczne. Rozbieżność „od zakończenia montażu” / „od rozpoczęcia prób” wyjaśniona w tekście. Forma: 1 zdanie / 6 zdań, brak odwołań do liter. Tylko do doszlifowania: (a) Endorsement 100 z IMIA to klauzula do polisy CAR (odsyła do wyłączeń c i d Sekcji 1 polisy CAR), a tekst nie przywołuje bazowej polisy EAR, która rozstrzyga pytanie wprost; (b) „najbardziej ryzykownym etapem są próby gorące” – ocena bez źródła.",
+   "suggestedFix": "Opcjonalnie: dodać źródło pomocnicze – polisa EAR na formularzu monachijskim, 'Period of cover' (np. https://www.berjayasompo.com.my/sites/default/files/download-library/EER0324.pdf) – i jedno zdanie zamiast oceny o „najbardziej ryzykownym etapie”: „W bazowym tekście polisy EAR w standardzie monachijskim ochrona trwa do zakończenia pierwszego ruchu próbnego, nie dłużej jednak niż 4 tygodnie od rozpoczęcia prób, chyba że strony pisemnie uzgodnią inaczej.”"
+  }
+ ]
+}

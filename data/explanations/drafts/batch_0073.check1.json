@@ -1,0 +1,85 @@
+{
+ "batch": 73,
+ "results": [
+  {
+   "id": "q_000638",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa. Art. 38 ust. 1 pkt 3, art. 34 ust. 1 i ust. 2 pkt 1 oraz art. 43 pkt 1 brzmią tak, jak podano (t.j. Dz.U. 2026 poz. 783; zmiana DU/2025/1843 ich nie narusza). Tylko drobiazgi: (1) w uzasadnieniu do szkód nieumyślnych powołano art. 35, którego nie ma w sources (po zmianie DU/2025/1843 jest to art. 35 ust. 1); (2) objęcie szkód umyślnych wynika wprost z art. 9 ust. 2 ustawy, a wyjaśnienie wywodzi je tylko pośrednio z regresu (art. 43 pkt 1); (3) „jedno z czterech ustawowych wyłączeń” – precyzyjniej: jedno z czterech wyłączeń z art. 38 ust. 1 (dalsze ograniczenia zawiera np. art. 37 ust. 4).",
+   "suggestedFix": "Dodać do sources art. 35 ust. 1 oraz art. 9 ust. 2 i w uzasadnieniu do szkód nieumyślnych napisać: „Nawet szkoda umyślna jest objęta ubezpieczeniem (art. 9 ust. 2), a ubezpieczyciel może potem dochodzić od kierującego zwrotu wypłaconej kwoty (art. 43 pkt 1)”. W whyCorrect: „To jedno z czterech wyłączeń z art. 38 ust. 1…”."
+  },
+  {
+   "id": "q_000644",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź zgodna z kluczem KNF; art. 44 ust. 3 pkt 3 ustawy o rachunkowości istnieje i brzmi jak zacytowano. Błędy: (1) uzasadnienie do „wyjaśnianie niejasności związanych z interpretacją OWU”: zdanie „spory rozstrzygają postępowanie reklamacyjne, Rzecznik Finansowy lub sąd” jest nieprecyzyjne prawnie – reklamację rozpatruje sam podmiot rynku finansowego, a Rzecznik Finansowy sporu nie rozstrzyga: prowadzi pozasądowe postępowanie polubowne (art. 35–36 ustawy o rozpatrywaniu reklamacji… i o Rzeczniku Finansowym), a przy braku ugody sporządza jedynie opinię (art. 40 ust. 1); wiążąco rozstrzyga sąd. (2) Źródło zadań komisarza: powołane hasło Wikipedii wymienia tylko likwidację szkód i regresy – nie potwierdza „pomocy ubezpieczonemu”, czyli elementu wybranej odpowiedzi; opis zastosowania w OC komunikacyjnym („polski kierowca za granicą albo cudzoziemiec w Polsce”) nie ma oparcia w żadnym powołanym źródle. Lepsze, urzędowe źródło istnieje: Encyklopedia ubezpieczeń Rzecznika Finansowego (wersja archiwalna rf.gov.pl), hasło „komisarz awaryjny”: osoba fizyczna lub prawna, która na podstawie umowy zastępuje ubezpieczyciela na terenie innego państwa, załatwia sprawy związane z likwidacją szkody i wykonuje „funkcje pomocowe, informacyjne, instruktażowe wobec ubezpieczonego”. (3) Drobiazg: „likwidacja szkody, czyli postępowanie wyjaśniające zakończone wypłatą odszkodowania” – postępowanie może się też zakończyć odmową.",
+   "suggestedFix": "(1) Zmienić zdanie na: „Wątpliwości co do interpretacji ogólnych warunków ubezpieczenia (OWU) wyjaśnia sam ubezpieczyciel, także w odpowiedzi na reklamację; Rzecznik Finansowy może pomóc w polubownym rozwiązaniu sporu, a wiążąco rozstrzyga go sąd.” (2) Zastąpić lub uzupełnić Wikipedię źródłem: Rzecznik Finansowy, Encyklopedia ubezpieczeń, hasło „komisarz awaryjny”, http://web.archive.org/web/20181018002950/https://rf.gov.pl/vademecum-ubezpieczonego/encyklopedia-ubezpieczen (adres działa, treść sprawdzona) i oprzeć na nim opis: zastępuje ubezpieczyciela na terenie innego państwa, prowadzi sprawy likwidacji szkody, pomaga ubezpieczonemu i udziela mu informacji; przykład z OC komunikacyjnym podać jako ilustrację („np. gdy pojazd ubezpieczony w polskim zakładzie uczestniczy w wypadku za granicą”). (3) „…likwidację szkody, czyli ustalenie przyczyn i rozmiaru szkody oraz wysokości należnego odszkodowania”."
+  },
+  {
+   "id": "q_000647",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa. Endorsement 115 oraz wyłączenia c) i d) sekcji 1 polisy CAR Munich Re sprawdzone w obu plikach IMIA (adresy działają) – brzmią tak, jak opisano. Tylko sugestia: „szkody następcze” w ostatnim zdaniu whyCorrect i w uzasadnieniu do „pokryte są zarówno wadliwe części, jak i wszystkie szkody następcze” warto doprecyzować jako szkody rzeczowe w prawidłowo wykonanych elementach, bo następcze straty finansowe (kary, straty z opóźnienia) pozostają wyłączone (wyłączenie b sekcji 1).",
+   "suggestedFix": "Dopisać w uzasadnieniu do opcji o pełnej ochronie: „…a pokryte są tylko szkody rzeczowe w prawidłowo wykonanych elementach; następcze straty finansowe, np. kary i straty z opóźnienia, pozostają wyłączone”."
+  },
+  {
+   "id": "q_000649",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Wynik 2,7 mln zł prawidłowy; Memo 1 (zasada proporcji), wyłączenie „deductible” w sekcji 1 i art. 824 § 1 k.c. zgodne ze źródłami. Uchybienia formalne: (1) whyCorrect ma 7 zdań (limit 3–6); (2) art. 824[1] § 1 k.c. jest w sources, ale wyjaśnienie go nie używa; (3) Memo 1 mówi o pełnej wartości robót kontraktowych po zakończeniu budowy (z materiałami dostarczonymi przez inwestora), a nie o „wartości kontraktu” – skrót bez wpływu na wynik.",
+   "suggestedFix": "Połączyć zdania o udziale własnym: „Udział własny to 10% szkody, czyli 300 000 zł, a ponieważ ta kwota przewyższa minimum 50 000 zł, stosuje się ją, a nie minimum.” Usunąć z sources art. 824[1] § 1 albo dopisać, że odszkodowanie nie może przewyższać szkody. Ewentualnie: „suma ubezpieczenia robót powinna odpowiadać pełnej wartości robót kontraktowych po zakończeniu budowy”."
+  },
+  {
+   "id": "q_000654",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (art. 68 ust. 4 ustawy o ubezpieczeniach obowiązkowych: 100 euro, kurs średni NBP z dnia ustalania odszkodowania – zgodne z tekstem obowiązującym)",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000655",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa; pozostałe opcje odpadają przez własne brzmienie („niezależnie od specyfiki”, „tylko”). Nieścisłość w przypisaniu źródła: zdanie „Tak definiują go… Swiss Re (pkt 3.1) i Munich Re (sekcja 3 polisy CAR)” przypisuje obu wzorcom definicję „okres, w którym wyniki działalności są pogorszone wskutek szkody”. Swiss Re pkt 3.1 rzeczywiście tak stanowi („in consequence of the accident”, od dnia awarii). Sekcja 3 Munich Re to jednak ALOP, a nie BI po szkodzie w działającym zakładzie: okres odszkodowawczy to tam okres, w którym wyniki są pogorszone „in consequence of the delay”, liczony od planowanej daty rozpoczęcia działalności – wskutek opóźnienia, nie wskutek szkody. Poza tym tekst jest poprawny.",
+   "suggestedFix": "Zmienić drugie zdanie whyCorrect na: „Tak definiują go wzorcowe warunki Swiss Re dla utraty zysku po awarii maszyn (pkt 3.1); podobnie w ubezpieczeniu utraty zysku inwestora (ALOP) w sekcji 3 polisy CAR Munich Re okres odszkodowawczy to czas, w którym wyniki są pogorszone wskutek opóźnienia, nie dłuższy niż maksymalny okres wskazany w polisie.” Albo usunąć odwołanie do Munich Re z tego zdania i ze sources."
+  },
+  {
+   "id": "q_000657",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź zgodna z kluczem KNF; OWU KUKE Europolisa § 3 ust. 2 pkt 3 i rozporządzenie Dz.U. 2024 poz. 1174 § 2 pkt 2 brzmią jak podano (adresy działają; rozporządzenie obowiązuje, zmiana ustawy DU/2026/1668 od 26.12.2026 r. nie dotyka art. 2 ust. 9). Błędy: (1) uzasadnienie do „do ryzyka handlowego jak i niehandlowego”: „Tylko to drugie [opóźnienie zapłaty przez dłużnika publicznego]… zalicza się do ryzyka politycznego (§ 3 pkt 1–2)” – niezgodne z powołanym przepisem: § 3 pkt 1 dotyczy opóźnienia dłużnika PRYWATNEGO, którego poręczycielem albo gwarantem jest podmiot publiczny, dopiero pkt 2 – dłużnika publicznego. (2) whyCorrect: „Ubezpieczyciel traktuje to jak niewypłacalność” nie wynika z powołanych źródeł – OWU KUKE wymieniają opóźnienie jako odrębne zdarzenie obok prawnie i faktycznie stwierdzonej niewypłacalności (tak też następne zdania i summary), a rozporządzenie odróżnia je w § 2 pkt 1 i pkt 2.",
+   "suggestedFix": "(1) „Klasyfikacja do obu rodzajów ryzyka ma oparcie tylko w ubezpieczeniach eksportowych gwarantowanych przez Skarb Państwa, gdzie do ryzyka politycznego zalicza się opóźnienie dłużnika publicznego albo dłużnika prywatnego, którego poręczycielem lub gwarantem jest podmiot publiczny (§ 3 pkt 1–2 rozporządzenia). Przewlekła zwłoka zwykłego kontrahenta handlowego jest ryzykiem handlowym.” (2) Usunąć zdanie „Ubezpieczyciel traktuje to jak niewypłacalność” (bez zastępowania go innym twierdzeniem spoza źródeł)."
+  },
+  {
+   "id": "q_000660",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (rozporządzenie Dz.U. 2017 poz. 1403 obowiązuje bez zmian, § 4 ust. 1: 460 000 euro / 750 000 euro; art. 55 ust. 1 i 3 ustawy o kredycie hipotecznym zgodne; zmiana DU/2026/1206 wchodzi w życie 11.01.2027 r. i nie dotyczy art. 55)",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000665",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (art. 41 ust. 1 i 4, art. 56 ust. 1 i 3, art. 76 ust. 1 i 2 zgodne z t.j. Dz.U. 2026 poz. 783; przykłady odpowiadają art. 41 ust. 1 pkt 1 i 3, art. 56 ust. 1 pkt 2, art. 76 ust. 1 pkt 1). Uwaga poza wyjaśnieniem: poprawna opcja odsyła do „lit. a-c”, więc przy mieszaniu odpowiedzi w aplikacji traci sens – wyjaśnienie słusznie opisuje ją treściowo.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000666",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź prawidłowa: wzorzec CAR Munich Re (IMIA, adres działa) ma sekcje 1 Material damage, 2 Third party liability, 3 Principal’s advance loss of profits, a jego treść obala wszystkie trzy pozostałe opcje; tekst słusznie zaznacza, że sekcja III jest w praktyce opcjonalna. Błąd: (1) summary przypisuje trzy sekcje „polisie CAR/EAR (Munich Re)”, a powołano i sprawdzono wyłącznie wzorzec CAR – twierdzenie o wzorcu EAR nie ma źródła (wzorca EAR Munich Re nie udało się otworzyć), więc jest niezweryfikowane. Drobiazgi: (2) wyłączenie odpowiedzialności przyjętej umową to pkt 4 lit. d wyłączeń sekcji 2, nie samo „pkt 4”; (3) „w Londynie zwane DSU” nie ma oparcia w powołanym źródle.",
+   "suggestedFix": "Summary ograniczyć do sprawdzonego wzorca: „Wzorcowa polisa CAR Munich Re ma trzy sekcje: I – szkody materialne w robotach i mieniu na placu budowy, II – OC za szkody osób trzecich, III – utrata zysku inwestora z powodu opóźnienia (ALOP/DSU).” O EAR pisać tylko po dodaniu i sprawdzeniu wzorca EAR jako źródła. W uzasadnieniu do odpowiedzialności kontraktowej: „(Section 2, wyłączenia, pkt 4 lit. d)”. Zamiast „w Londynie zwane DSU”: „nazywane też DSU – delay in start-up”."
+  }
+ ]
+}

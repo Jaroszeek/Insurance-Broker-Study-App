@@ -1,0 +1,21 @@
+{
+ "batch": 34,
+ "results": [
+  {
+   "id": "q_000259",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych. Sprawdzono w research/law/kodeks_morski/text.txt (t.j. Dz.U. 2023 poz. 1309): art. 102c § 2 – brzmienie dosłownie zgodne z odpowiedzią; art. 7, art. 102a § 1 i § 2, art. 102c § 1 i § 5, art. 102d – streszczone poprawnie (poprawka z check1 wprowadzona: polska przynależność w § 1, statki obce w § 2). Stan prawny: po tekście jednolitym jedyna zmiana to Dz.U. 2026 poz. 1004 (dodaje wyłącznie art. 37a) – potwierdzone także w API ELI Sejmu (akt IN_FORCE). Pozostałe trzy opcje omówione poprawnie; brak odwołań do liter; whyCorrect ma 5 zdań. URL eli.gov.pl/eli/DU/2001/1545 działa (serwer ELI chwilami zwraca 500, przy ponowieniu 200). Drobiazg redakcyjny: dopowiedzenie „o polskiej przynależności, czyli pływającego pod polską banderą” to skrót potoczny – przynależność definiuje art. 10 § 1, a bandera jest jej następstwem (art. 9 § 1, art. 11 § 1; możliwe zwolnienie z obowiązku podnoszenia bandery – art. 11 § 2). Sam Kodeks utożsamia oba pojęcia (art. 20 § 3: „świadectwo polskiej przynależności statku (świadectwo o banderze)”), więc nie wpływa to na poprawność.",
+   "suggestedFix": "Opcjonalnie: zamiast „czyli pływającego pod polską banderą” napisać „(taki statek podnosi polską banderę – art. 11 § 1)”."
+  },
+  {
+   "id": "q_000261",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono w research/law/ustawa_ubezpieczenia_obowiazkowe/text.txt (t.j. Dz.U. 2026 poz. 783): art. 67 ust. 1 (katalog zdarzeń losowych, w tym powódź, podtopienie, deszcz nawalny) oraz art. 67 ust. 2 pkt 3 (powódź – brzmienie dosłownie zgodne z odpowiedzią), pkt 4 (podtopienie) i pkt 5 (deszcz nawalny, współczynnik wydajności co najmniej 4) – wszystkie cytaty zgodne. Nieścisłe zdanie o rzekach/jeziorach/stawach z poprzedniej wersji usunięto. Stan prawny: jedyna zmiana po tekście jednolitym to Dz.U. 2025 poz. 1843 (w życiu od 2026-06-24) – jej art. 3 zmienia art. 2, 23, 27, 29, 32, 33, 33a, 35 i 41, nie art. 67; potwierdzone w API ELI Sejmu (akt IN_FORCE). Trzy pozostałe opcje omówione poprawnie; brak odwołań do liter; whyCorrect ma 4 zdania; URL eli.gov.pl/eli/DU/2003/1152 działa.",
+   "suggestedFix": ""
+  }
+ ]
+}

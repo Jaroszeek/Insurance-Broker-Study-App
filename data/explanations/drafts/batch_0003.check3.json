@@ -1,0 +1,13 @@
+{
+  "batch": 3,
+  "results": [
+    {
+      "id": "q_000140",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Verified in research/law/ustawa_dystrybucja_ubezpieczen/text.txt (t.j. Dz.U. 2026 poz. 12): art. 8 ust. 1 ends verbatim 'w celu umożliwienia klientowi podjęcia świadomej decyzji' (the stem is this provision minus 'lub umowy gwarancji ubezpieczeniowej'), so o2 is settled by the statute itself despite no KNF key; IDD art. 20 ust. 1 says the same. Art. 8 ust. 2 (złożoność produktu, rodzaj klienta), art. 8 ust. 3 (zgodność z wymaganiami i potrzebami), art. 7 ust. 1 (uczciwie, rzetelnie i profesjonalnie, najlepiej pojęty interes klientów) and the list in art. 3 ust. 1 pkt 8 are all rendered correctly. In force today: the only amendment after the consolidated text is Dz.U. 2026 poz. 644 art. 17 (adds art. 3 ust. 1 pkt 18a and art. 87 ust. 5a-5b, effective 2030-01-10) - confirmed against the Sejm ELI API list of amending acts; it does not touch art. 3 ust. 1 pkt 8, art. 7 or art. 8. No other option can be correct: o1 mixes art. 8 ust. 3 / art. 7 ust. 1 into the purpose clause, o3 contradicts art. 7 ust. 1, o4 is not the statutory purpose. All three whyOthersWrong entries present and correct. Form OK: summary 1 sentence, whyCorrect 4 sentences, no option letters/positions, every cited provision listed in sources, URL https://eli.gov.pl/eli/DU/2017/2486 returns HTTP 200. The fix2 change (removal of the incomplete gloss on agent oferujący ubezpieczenia uzupełniające) is applied.",
+      "suggestedFix": "No change required. Optional, style only: in the entry for o4 the words '– także decyzję o niezawieraniu umowy' are an interpretive gloss, not statutory wording (natural reading, not misleading); the list from art. 3 ust. 1 pkt 8 uses 'albo' where the statute has 'lub' (harmless, the categories are mutually exclusive)."
+    }
+  ]
+}

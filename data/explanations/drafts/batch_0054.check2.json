@@ -1,0 +1,37 @@
+{
+ "batch": 54,
+ "results": [
+  {
+   "id": "q_000490",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono w bibliotece: art. 23 ust. 1 i 1a, art. 2 ust. 1 pkt 10 lit. a, art. 37 ust. 1 i 2 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783; DU/2025/1843 dodaje tylko art. 2 ust. 1 pkt 10b–10c i art. 23 ust. 2a – już ujęte w tekście) oraz art. 2 pkt 42 i 50 Prawa o ruchu drogowym (t.j. DU/2024/1251; żadna z późniejszych zmian w bibliotece nie dotyka pkt 42 ani 50) – wszystkie brzmią tak, jak podano. Wyjątki z art. 23 ust. 1a (pojazdy historyczne, pojazd z ryzykiem umiejscowionym w innym państwie UE) oddane przez „co do zasady” i „m.in.”. Próba obalenia: art. 37 rozdziela zakres OC pojazdu ciągnącego i OC przyczepy, więc żadna z odpowiedzi „wyłącznie na…” nie da się obronić. Trzy pozostałe odpowiedzi omówione poprawnie; forma poprawna (summary 1 zdanie, whyCorrect 4 zdania, brak liter odpowiedzi). Adresy ISAP zgodne z meta.json (ISAP zwraca automatom 302/403 – ochrona antybotowa, nie błąd adresu).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000497",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź potwierdzona. Pobrano i przeczytano PDF-y (wszystkie HTTP 200): OWU utraty zysku PZU (uchwała UZ/137/2026 z 7.07.2026, na stronie produktu jako aktualne „od 28.07.2026”) – § 2 ust. 1 pkt 3, 4 i 18, § 3 ust. 1 i 4, § 6 ust. 2 (cytat „powinna odpowiadać przewidywanemu zyskowi brutto” dosłowny; długość okresu uwzględniana, „jeżeli przekracza on 12 miesięcy”), § 14 ust. 2, ust. 3 pkt 1 (zasada proporcji nie działa, gdy proporcja „jest wyższa niż 80%” – więc „nie przekracza 80%” jest poprawne) i ust. 4 – zgodne. Warta C8182 § 19 ust. 5 i 6 (dane z zakończonego roku obrotowego, „proporcjonalnie do długości Maksymalnego okresu odszkodowawczego względem długości zakończonego roku obrotowego”) – zgodne. Generali, Załącznik nr 2 ust. 3.1 – zgodne co do treści. Materiał PZU „pytania i odpowiedzi”, pytanie 6 – zgodne. Pozostałe trzy odpowiedzi omówione poprawnie; forma poprawna (5 zdań, brak liter). Drobiazgi: (1) dla wartości księgowej jako podstawy sumy ubezpieczenia mienia powołano § 13 ust. 1 pkt 1 OWU mienia od wszystkich ryzyk PZU – to przepis o obowiązku prowadzenia ewidencji (wspomina „ubezpieczenie środków trwałych według wartości księgowej brutto”, więc nie jest błędny), ale sumę ubezpieczenia reguluje § 7 ust. 3; (2) klauzula Generali posługuje się pojęciem „Zysk” (zdefiniowanym w ust. 8.10 tak jak zysk brutto) i nie używa słowa „proporcjonalnie” – mówi o „szacowanym Zysku w okresie równym Maksymalnemu Okresowi Odszkodowawczemu”; sens zgodny z tekstem wyjaśnienia.",
+   "suggestedFix": "Opcjonalnie: w uzasadnieniu odrzucenia odpowiedzi o wartości księgowej majątku trwałego i w źródłach zamienić „§ 13 ust. 1 pkt 1” na „§ 7 ust. 3” („…może być określona według wartości odtworzeniowej, rzeczywistej albo zgodnie z ewidencją księgową według wartości księgowej brutto”). Opcjonalnie w whyCorrect: „…więc przy okresie 12-miesięcznym suma również odpowiada prognozowanemu rocznemu zyskowi brutto”."
+  },
+  {
+   "id": "q_000506",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "Brak błędów; odpowiedź najlepiej poparta i niesprzeczna z żadnym źródłem. Pobrano i przeczytano oba referaty IMIA (HTTP 200). IMIA 6-48 (93) E, V. K. Tavakka, cz. „Deductible”: franszyza zależy od okresu budowy, złożoności ryzyka, lokalizacji, rozszerzeń ochrony i technologii; działa od początku okresu odszkodowawczego; zalecane min. 1 tydzień na każde 6 miesięcy kontraktu; cz. „Claims Handling and Loss Settlement”: okres odszkodowawczy zaczyna się w przewidywanej dacie ukończenia projektu – zgodne. IMIA 6-53 (96) E, D. Göbel, R. Glückler, „Conditions”, pkt 1 „Time Excess”: zalecana jedna franszyza na projekt, nie mniej niż 4 tygodnie na 12 miesięcy budowy lub montażu, 4 tygodnie bywają minimum także dla projektów krótszych; „proporcjonalna” franszyza (średnia dzienna strata × umówiona liczba dni) powinna być zawsze zapisana w polisie – zgodne. Poprawki po check1 wprowadzone (odpowiedzi „7 dni…” i „1 dzień…” uzasadnione bez zawyżania minimów). Trzy pozostałe odpowiedzi omówione poprawnie; forma poprawna (5 zdań, brak liter). Uwaga (bez wpływu na ocenę tekstu): źródła mają ok. 30 lat, co tekst ujawnia, podając ich daty; aktualnego polskiego źródła nie udało się dołożyć – OWU CAR/EAR PZU (od 15.09.2018) nie zawierają sekcji ALOP, a limit wyszukiwań w sesji jest wyczerpany.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000511",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych; odpowiedź potwierdzona. Pobrano i przeczytano PDF-y (HTTP 200): Generali, OWU kompleksowego ubezpieczenia mienia od 13.02.2026 (najnowsza wersja na stronie produktu) – ust. 5.2.3 i ust. 7.2.3 pkt 1: „2.500.000 PLN, ale nie więcej niż 10% łącznej sumy ubezpieczenia wszelkich kategorii mienia…”, limit ponad sumę ubezpieczenia, łączny dla kosztów z ust. 5.2.1–5.2.6 – zgodne. PZU, OWU mienia od wszystkich ryzyk (UZ/333/2020 ze zm. UZ/296/2023; na stronie produktu w sekcji „Aktualne”, „do ofert od 18.11.2023 r.”) – § 5 ust. 4 pkt 1 (10% wartości szkody, maks. 1.000.000 PLN na wszystkie szkody w okresie ubezpieczenia, nie więcej niż suma ubezpieczenia) i klauzula z Załącznika nr 1 (do limitu z umowy, ponad sumę ubezpieczenia) – zgodne. Warta C8182 § 6 ust. 6 i ust. 7 pkt 2 (ponad sumę ubezpieczenia, łączny limit 1 000 000 PLN na jedno i wszystkie zdarzenia) – zgodne. Art. 69 pkt 2 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) oraz art. 824 § 1 i art. 826 § 4 k.c. (t.j. DU/2026/795) – zgodne z biblioteką i obowiązują. Sprzeczność wskazana w check1 usunięta. Trzy pozostałe odpowiedzi omówione poprawnie; forma poprawna (5 zdań, brak liter). Drobiazg: „zawsze z limitem” w pierwszym zdaniu whyCorrect to uogólnienie z trzech OWU; bezpieczniej „z reguły z limitem” (w braku odrębnego limitu granicą i tak jest suma ubezpieczenia – art. 824 § 1 k.c.).",
+   "suggestedFix": "Opcjonalnie w pierwszym zdaniu whyCorrect: „…ogólne warunki ubezpieczenia (OWU) mienia zwykle je obejmują, ale z reguły tylko do określonego limitu.”"
+  }
+ ]
+}

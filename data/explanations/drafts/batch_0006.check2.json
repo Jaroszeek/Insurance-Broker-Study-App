@@ -1,0 +1,53 @@
+{
+ "batch": 6,
+ "results": [
+  {
+   "id": "q_000007",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych. Odpowiedź pewna (mienie istniejące nie wchodzi do sumy robót w żadnych z badanych OWU, sekcje OC je wyłączają, klauzula 72 godzin dotyczy liczenia zdarzeń). Wszystkie przywołane postanowienia sprawdzone w pobranych na nowo OWU – Warta C8392 (obowiązują od 17 maja 2026 r.): § 3 ust. 4, § 6 ust. 3 pkt 4, § 12 ust. 2 pkt 3, § 2 pkt 10 lit. a i pkt 75, Klauzula 119 ust. 1, 2, 4, 6, Klauzula 119/1 ust. 1–2; PZU CAR/EAR (UZ/415/2008 ze zm., ostatnia UZ/215/2018): § 3 ust. 1 pkt 4, § 8 ust. 1 i ust. 2 pkt 1 i 4, § 14 ust. 1 pkt 5–6, Klauzula nr 119 – oraz art. 822 § 1 KC; treść zgodna, adresy działają (HTTP 200). Forma poprawna (summary 1 zdanie, whyCorrect 6 zdań, brak odwołań do liter). Tylko redakcyjne: (1) cudzysłów „inne mienie określone w umowie” nie jest dosłowny – PZU § 3 ust. 1 pkt 4 brzmi „inne niż wyżej wymienione mienie określone w umowie ubezpieczenia”; (2) przy sumie ubezpieczenia robót PZU (§ 8 ust. 2 pkt 1) pominięto, że doliczane są materiały i urządzenia dostarczone przez zleceniodawcę/inwestora; (3) przy klauzuli 72 godzin powołano tylko definicję Warty, choć OWU PZU zawierają klauzulę o tej właśnie nazwie („Klauzula 72 godzin”: szkody powstałe w ciągu 72 godzin wskutek jednego zdarzenia to jeden wypadek ubezpieczeniowy).",
+   "suggestedFix": "Nieobowiązkowe: (1) usunąć cudzysłów albo zacytować dosłownie: „inne niż wyżej wymienione mienie określone w umowie ubezpieczenia”; (2) „…powiększona o materiały i urządzenia dostarczone przez inwestora do wbudowania (§ 8 ust. 2 pkt 1)”; (3) dopisać w nawiasie „podobnie Klauzula 72 godzin w OWU PZU” i dodać ją do sources."
+  },
+  {
+   "id": "q_000008",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono w bibliotece: § 3 ust. 1 pkt 1–10 i ust. 3 rozporządzenia o OC podmiotu wykonującego działalność leczniczą (t.j. Dz.U. 2025 poz. 272) – kwoty 100 000/500 000 euro (pkt 1, art. 8 pkt 1 lit. a ustawy o działalności leczniczej), 75 000/350 000 euro (pkt 2–4), 30 000/150 000 euro (pkt 5–10), kurs euro NBP; § 4–8 rozporządzenia Dz.U. 2013 poz. 67 – wszystkie sumy w SDR, 4694 SDR w § 4 pkt 1, kurs SDR w § 8; § 4 ust. 1 rozporządzenia Dz.U. 2025 poz. 1485 – 50 000 SDR. Wszystkie trzy akty obowiązują i nie mają późniejszych zmian (potwierdzone także w api.sejm.gov.pl); zmiany ustawy o działalności leczniczej (DU/2026/972, DU/2026/1607) nie dotyczą art. 8. Odpowiedź pewna, trzy pozostałe opcje wyjaśnione poprawnie, forma poprawna, adresy ELI działają.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000009",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 21 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (t.j. Dz.U. 2026 poz. 783) przytoczony wiernie i w pełni rozstrzyga pytanie; art. 4 pkt 1 i 2 oraz art. 446 § 1–4 KC opisane poprawnie; jedyna późniejsza zmiana (DU/2025/1843) nie dotyczy art. 21. Wyjaśnienie konsekwentnie mówi o braku skutków wobec ubezpieczyciela (nie o nieważności uznania w ogóle). Trzy pozostałe opcje wyjaśnione poprawnie, forma poprawna, adresy ELI działają.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000013",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź pewna: art. 260 § 1 Kodeksu morskiego przytoczony dosłownie; art. 258 § 1, art. 259 § 1, art. 260 § 2, art. 250 § 1, art. 252 § 1 i art. 323 zgodne z tekstem (t.j. Dz.U. 2023 poz. 1309; zmiana DU/2026/1004 dodaje tylko art. 37a); trzy pozostałe opcje wyjaśnione poprawnie; forma i adres ELI poprawne. Jedyny błąd to nieścisłe objaśnienia terminów dopisane w poprawce: (1) summary: „siły wyższej (zewnętrznego zdarzenia, któremu nie można było zapobiec)” – definicja niepełna. W orzecznictwie i doktrynie siła wyższa to zdarzenie zewnętrzne, niemożliwe do przewidzenia i niemożliwe do zapobieżenia; pominięto nieprzewidywalność, przez co objaśnienie obejmuje także zdarzenia dające się przewidzieć. Trzy cechy siły wyższej to typowy materiał egzaminacyjny, więc uczący się zapamięta niepełną definicję. (2) Przy opcji o podziale proporcjonalnym awarię wspólną objaśniono jako „nadzwyczajne poświęcenia lub wydatki poniesione dla ratowania statku i ładunku ze wspólnego niebezpieczeństwa” – pominięto ustawowe „rozmyślnie i rozsądnie” oraz fracht (art. 250 § 1), czyli cechy odróżniające awarię wspólną od zwykłej szkody.",
+   "suggestedFix": "Zmienić tylko dwa objaśnienia, reszty nie ruszać (jest zweryfikowana). (1) Summary: „…wskutek siły wyższej (zdarzenia zewnętrznego, którego nie można było przewidzieć i któremu nie można było zapobiec) albo z przyczyny…”. Uwaga: to definicja z orzecznictwa i doktryny – Kodeks morski ani Kodeks cywilny nie definiują siły wyższej, więc nie dopisywać do niej przepisu ani nowego źródła; alternatywnie można nawias po prostu usunąć. (2) Opcja o podziale proporcjonalnym: „…to z kolei zasada awarii wspólnej, czyli nadzwyczajnych poświęceń lub wydatków poniesionych rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa (art. 250 § 1 i art. 252 § 1), a nie zderzenia statków.”"
+  },
+  {
+   "id": "q_000026",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono w pobranych na nowo OWU PZU Doradca (UZ/333/2020 ze zm., ostatnia UZ/77/2026): § 2 pkt 81 (limit = górna granica odpowiedzialności za dane szkody) i pkt 105 (wartości pieniężne obejmują gotówkę), § 12 ust. 8 (limity zależne od sposobu zabezpieczenia, wysokość w Załączniku nr 9), Załącznik nr 9 § 5 ust. 3 pkt 1 (10 000 PLN, nie więcej niż 2 500 PLN w jednej kasecie albo kasie fiskalnej; 30 000 PLN w szafach bez udokumentowanej klasy), ust. 4 Tabela nr 1 (300 000 PLN dla klas 0–IV, 500 000 PLN dla klasy V lub wyższej), ust. 5 pkt 3 (definicja klasy odporności); art. 824 § 1 KC zgodny. OWU nie przewidują podwojenia składki ani nieważności umowy. Odpowiedź pewna (wynika z samej treści pytania i definicji limitu), trzy pozostałe opcje wyjaśnione poprawnie, forma poprawna, adresy działają.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000028",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Odpowiedź najlepiej uzasadniona (pozostałe opcje są błędne w obu OWU), ale źródła jej nie przesądzają: brak klucza KNF, a OWU Warty C8392 zaliczają Klauzulę 220 – Transport do klauzul podstawowych (§ 5 ust. 4 pkt 12; limit 5% sumy ubezpieczenia, maks. 500 000 PLN) – status powinien być needs_review, nie confirmed; tekst po poprawce nie zawyża już pewności. Cytaty zgodne z OWU: PZU § 4 ust. 1, § 18 ust. 2, Klauzula nr 220, Klauzula 50/50 (120 dni, warunek wypłaty drugiej połowy przez ubezpieczyciela cargo); Warta § 5 ust. 4 pkt 12 i ust. 9, § 25 ust. 3, Klauzula 220 ust. 1; art. 822 § 1 KC. Błąd (major) – wadliwe uzasadnienie w summary i w drugim zdaniu whyCorrect: brak ochrony w transporcie wyprowadzono z początku odpowiedzialności („ochrona zaczyna się dopiero od rozpoczęcia prac albo wyładunku…, więc szkoda w transporcie…”; „Odpowiedzialność PZU zaczyna się najwcześniej z chwilą rozpoczęcia prac albo zakończenia wyładunku…, więc turbina… nie była jeszcze objęta”). PZU § 18 ust. 2 i Warta § 25 ust. 3 wiążą początek odpowiedzialności z tym z dwóch zdarzeń, które nastąpi wcześniej; gdy turbina jedzie na plac, prace montażowe zwykle już trwają, więc odpowiedzialność ubezpieczyciela już się rozpoczęła – a szkoda transportowa i tak nie jest objęta. Rzeczywistą przyczyną jest ograniczenie ochrony do szkód powstałych w miejscu ubezpieczenia, czyli na terenie budowy (PZU § 4 ust. 1 i § 5 ust. 1: szkody powstałe „w okresie i miejscu ubezpieczenia”; Warta § 4 ust. 1 i § 5 ust. 1). Z obecnego tekstu uczący się może wywnioskować, że po rozpoczęciu prac transport na plac jest już chroniony. PZU § 5 ust. 1 oraz Warta § 4 ust. 1 i § 5 ust. 1 nie ma w sources. Drobne: (a) „Wybrana odpowiedź opisuje więc…” – nie wiadomo, czy chodzi o odpowiedź poprawną, czy zaznaczoną przez użytkownika; lepiej odwołać się do treści odpowiedzi; (b) przy opcji o OC przewoźnika: „wobec właściciela ładunku” – uprawnionym z umowy przewozu jest nadawca lub odbiorca przesyłki, nie zawsze właściciel ładunku.",
+   "suggestedFix": "Status needs_review (answerUncertain). Summary: „W typowej konstrukcji polisy EAR (ubezpieczenia montażu od wszystkich ryzyk) chronione są tylko szkody powstałe w miejscu ubezpieczenia, czyli na placu montażu, więc szkoda w transporcie z fabryki wymaga odrębnego ubezpieczenia cargo (mienia w transporcie) albo klauzuli transportowej – choć część OWU włącza ograniczoną ochronę transportu do zakresu podstawowego.” whyCorrect, zdanie 1: „Ubezpieczenie EAR obejmuje szkody powstałe w miejscu ubezpieczenia, czyli na terenie budowy lub montażu wskazanym w umowie (OWU PZU CAR/EAR, § 4 ust. 1 i § 5 ust. 1; OWU Warty C8392, § 4 ust. 1 i § 5 ust. 1), dlatego turbina uszkodzona w drodze z fabryki, poza tym terenem, bez klauzuli transportowej nie jest objęta ochroną.” Zdanie 2 (bez „więc” i bez wnioskowania z początku odpowiedzialności, z osobnym przypisaniem brzmienia obu OWU): „Także początek odpowiedzialności odniesiono do terenu budowy: w OWU PZU zaczyna się ona nie wcześniej niż z chwilą rozpoczęcia prac albo zakończenia wyładunku mienia na terenie budowy, zależnie od tego, co nastąpi wcześniej (§ 18 ust. 2), a w OWU Warty – nie wcześniej niż w dniu rozpoczęcia robót lub rozładunku mienia w miejscu ubezpieczenia (§ 25 ust. 3).” Ostatnie zdanie whyCorrect: „Odpowiedź, że polisa bez rozszerzeń nie obejmie szkody i potrzebne jest ubezpieczenie cargo, opisuje więc standardową konstrukcję polisy EAR, a przy OWU takich jak Warty część szkody mogłaby zostać pokryta do tego limitu.” Opcja o pełnym pokryciu, pierwsze zdanie (dla spójności): „W typowych OWU (np. PZU, § 4 ust. 1 i § 5 ust. 1) polisa EAR bez rozszerzeń nie obejmuje transportu, bo chroni tylko przed szkodami powstałymi w miejscu ubezpieczenia, czyli na terenie budowy.” Opcja o OC przewoźnika: „OC przewoźnika chroni jego odpowiedzialność wobec osoby uprawnionej z umowy przewozu i płaci tylko za szkody, za które przewoźnik odpowiada (art. 822 § 1 Kodeksu cywilnego).” – bez dopisywania nowego przepisu. Do sources dodać PZU § 5 ust. 1 oraz Warta § 4 ust. 1 i § 5 ust. 1 (te same dokumenty i adresy co pozostałe). Pozostałych zdań (klauzula 220 PZU i Warty, klauzula 50/50, opcja o połowie szkody) nie zmieniać – są zweryfikowane."
+  }
+ ]
+}

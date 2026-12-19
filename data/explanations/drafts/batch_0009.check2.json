@@ -1,0 +1,53 @@
+{
+ "batch": 9,
+ "results": [
+  {
+   "id": "q_000064",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono w t.j. Dz.U. 2026 poz. 783: art. 63 ust. 2 (brzmienie identyczne z odpowiedzią: „najpóźniej w dniu objęcia gospodarstwa rolnego w posiadanie”), art. 4 pkt 3, art. 63 ust. 1 (przejście praw i obowiązków, rozwiązanie z upływem 12 miesięcy, chyba że obejmujący wypowie umowę na piśmie – po fix1 opisane zgodnie z przepisem), art. 64 ust. 1 (14 dni na zawiadomienie, co do zasady dotychczasowy rolnik). DU/2025/1843 (art. 3) zmienia tylko art. 2, 23, 27, 29, 32, 33, 33a, 35 i 41. Żadna inna opcja nie da się obronić: ustawa nie zna terminu 7 ani 30 dni na zawarcie umowy, a obowiązek wynika z art. 4 pkt 3 i art. 59. Zdanie „ochrona ma istnieć od pierwszego dnia posiadania” jest dopowiedzeniem celu przepisu, zgodnym z art. 74 ust. 1 (odpowiedzialność od zawarcia umowy i zapłaty składki). Forma poprawna (1 zdanie summary, 4 zdania whyCorrect, brak liter, trzy błędne opcje omówione, URL działa).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000067",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono w t.j. Dz.U. 2026 poz. 783: art. 46 ust. 1b (14 dni przed upływem 12 miesięcy), art. 45 ust. 1, art. 46 ust. 1 (pisemne wypowiedzenie najpóźniej na jeden dzień przed upływem okresu, „z zastrzeżeniem ust. 2”), ust. 1c (treść informacji), ust. 1f (wyłączenie dla umów negocjowanych z przedsiębiorcą), ust. 2 (nieopłacona składka, cofnięcie zezwolenia, upadłość, likwidacja – w tekście z „m.in.”), art. 28 ust. 1b i art. 62 ust. 1b (ten sam termin 14 dni). DU/2025/1843 nie zmienia żadnego z tych przepisów. Terminy 3, 30 i 90 dni nie występują w ustawie dla tego obowiązku. Forma poprawna (5 zdań whyCorrect, brak liter, źródła kompletne, URL działa).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000068",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (o2) poprawna i pewna; oba PDF pobrano z podanych URL (HTTP 200) i sprawdzono: OWU WARTA C8042 (§ 27 ust. 5: umowy zawierane od 17 maja 2026 r.) – § 6 ust. 2 pkt 1 (cytat i trzy wyjątki zgodne), § 2 ust. 2 pkt 3 (niewłaściwa obsługa w definicji awarii mechanicznej), § 25 ust. 1; OWU Chubb MB I/2026 (umowy od 13 lutego 2026 r.) – § 7 ust. 1 pkt 2; art. 828 § 1 k.c. zgodny. W żadnym z OWU nie ma mechanizmu cesji ani ograniczenia do pierwszego roku. Błędy: (1) sources – nazwa ubezpieczyciela „Chubb European Group SE Sp. z o.o. Oddział w Polsce” jest nieprawdziwa; w OWU: „Chubb European Group SE Spółka Europejska Oddział w Polsce”. Aplikacja wyświetla pole act, a „SE Sp. z o.o.” to forma nieistniejąca i sprzeczna z art. 6 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (zakład ubezpieczeń tylko jako S.A., TUW albo SE) – temat egzaminacyjny. (2) o1 przypisuje obu OWU elementy występujące tylko w OWU WARTA: nawias „w tym z gwarancji lub rękojmi” powołuje też § 7 ust. 1 pkt 2 OWU Chubb, który mówi wyłącznie o odpowiedzialności „na podstawie obowiązujących przepisów” i nie wspomina gwarancji, a wyjątki (pisemne zakwestionowanie odpowiedzialności, upadłość likwidacyjna) podano ogólnie, choć OWU Chubb ich w ogóle nie przewidują. Drobne: „gwarant” zamiast podmiotu z § 6 ust. 2 pkt 1 (producent, sprzedawca, dostawca lub wykonawca usługi).",
+   "suggestedFix": "sources, wpis Chubb – act: „Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13 lutego 2026 r.)”. o1: „Ochrona nie działa równolegle do gwarancji. Szkody, za które odpowiada producent, sprzedawca lub dostawca, są wyłączone (§ 6 ust. 2 pkt 1 OWU WARTA C8042 – wprost także z tytułu gwarancji lub rękojmi; § 7 ust. 1 pkt 2 OWU Chubb), a OWU WARTA przewidują ochronę tylko wyjątkowo, np. gdy podmiot ten na piśmie zakwestionuje swoją odpowiedzialność lub jest w upadłości likwidacyjnej.” W ostatnim zdaniu whyCorrect zamiast „gwarant” – „odpowiedzialny podmiot”."
+  },
+  {
+   "id": "q_000070",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (o4) poprawna i pewna; po fix1 opis OWU jest zgodny z PDF pobranymi z podanych URL (HTTP 200): OWU Chubb Utraty Zysku I/2026 – § 2 ust. 1 pkt 3 (nadwyżka ponad limit), § 3 ust. 3, § 5 ust. 1 i ust. 2 pkt 3, § 16 ust. 1, ust. 2 pkt 2 i ust. 5; OWU WARTA C8042 – § 9 ust. 2 pkt 13, § 11 ust. 4, § 14 ust. 1 pkt 1 lit. b, § 2 ust. 2 pkt 10, § 6 ust. 3 pkt 9 i klauzule dodatkowe (koszty wynajmu zastępczych maszyn, zwiększone koszty działalności, w tym wynajem lokalizacji zastępczej). Błędy: (1) sources – nazwa ubezpieczyciela „Chubb European Group SE Sp. z o.o. Oddział w Polsce” jest nieprawdziwa; w OWU: „Chubb European Group SE Spółka Europejska Oddział w Polsce”. Pole act jest wyświetlane w aplikacji, a „SE Sp. z o.o.” to forma nieistniejąca i sprzeczna z art. 6 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. (2) o1: art. 826 § 1 k.c. oddano jako ogólny „obowiązek zapobiegania szkodzie i zmniejszania jej rozmiarów”; przepis działa dopiero „w razie zajścia wypadku” i wymaga użycia dostępnych środków w celu ratowania przedmiotu ubezpieczenia oraz zapobieżenia szkodzie lub zmniejszenia jej rozmiarów – bez tego warunku zdanie sugeruje stały obowiązek prewencji. Drobne: wpis WARTA w sources ma w nazwie „Sekcja II”, a obejmuje też § 2 ust. 2 pkt 10 (definicje ogólne, klauzule Sekcji I).",
+   "suggestedFix": "sources, wpis Chubb – act: „Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13 lutego 2026 r.)”. o1, ostatnie zdanie: „Także Kodeks cywilny wymaga, by w razie zajścia wypadku ubezpieczający, a przy ubezpieczeniu na cudzy rachunek również ubezpieczony, użył dostępnych mu środków w celu zapobieżenia szkodzie lub zmniejszenia jej rozmiarów (art. 826 § 1 i § 5 k.c.).” Opcjonalnie: z nazwy wpisu WARTA usunąć „Sekcja II – …” albo wydzielić § 2 ust. 2 pkt 10 do osobnego wpisu."
+  },
+  {
+   "id": "q_000074",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (o2) poprawna i pewna: rozporządzenie Dz.U. 2011 nr 293 poz. 1728 (obowiązuje bez zmian) – § 1, § 3, § 4; art. 136b ust. 2 i art. 5 pkt 41 lit. b i d ustawy o świadczeniach (t.j. Dz.U. 2025 poz. 1461; żadna z późniejszych nowelizacji ich nie zmienia), art. 2 ust. 1 pkt 5 ustawy o działalności leczniczej (DU/2026/972 i DU/2026/1607 zmieniają tylko art. 26 i 27a), art. 8 ust. 1 i art. 22 ust. 1–2 ustawy o ubezpieczeniach obowiązkowych, art. 813 § 1 k.c. – wszystko zgodne; summary po fix1 poprawne. Błąd dodany w fix1 (o3): „wypowiedzenie umowy przez ubezpieczyciela tylko w przypadkach wskazanych w ustawie lub z ważnych powodów określonych w umowie albo OWU (art. 812 § 5 k.c.)” pomija ustawowy warunek – przepis dotyczy wyłącznie umowy zawartej na czas określony. Bez niego zdanie podaje regułę jako obowiązującą dla każdej umowy ubezpieczenia, a art. 812 § 5 jest typowym materiałem egzaminacyjnym. Drobne w tym samym zdaniu: art. 814 § 2 k.c. streszczono jako „wypowiedzenie przy niezapłaconej w terminie składce”, bez przesłanki, że ubezpieczyciel ponosi odpowiedzialność przed zapłatą składki lub pierwszej raty.",
+   "suggestedFix": "o3, drugie zdanie: „W sprawach nieuregulowanych w ustawie do umów ubezpieczenia obowiązkowego stosuje się Kodeks cywilny (art. 22 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK), który reguluje m.in. odstąpienie od umowy (art. 812 § 4 k.c.), wypowiedzenie przez ubezpieczyciela umowy zawartej na czas określony – jedynie w przypadkach wskazanych w ustawie lub z ważnych powodów określonych w umowie albo OWU (art. 812 § 5 k.c.) – oraz wypowiedzenie ze skutkiem natychmiastowym, gdy ubezpieczyciel ponosi odpowiedzialność przed zapłatą składki, a składki lub jej pierwszej raty nie zapłacono w terminie (art. 814 § 2 k.c.).” Reszta bez zmian."
+  },
+  {
+   "id": "q_000081",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono w Kodeksie morskim (t.j. Dz.U. 2023 poz. 1309): art. 254 zacytowany dosłownie i zgodny z odpowiedzią; art. 250 § 1 (nadzwyczajne poświęcenia lub wydatki, rozmyślnie i rozsądnie, ratowanie statku, ładunku i frachtu ze wspólnego niebezpieczeństwa) i art. 252 § 1 (rozdział strat w stosunku do rzeczywistej wartości w miejscu i czasie zakończenia podróży) – po fix1 oddane zgodnie z przepisami. DU/2026/1004 (art. 4) dodaje tylko art. 37a. Pozostałe opcje pomijają statek, ograniczają definicję do statku albo dodają szkody OC, których art. 254 nie wymienia. Forma poprawna (4 zdania whyCorrect, brak liter, źródła kompletne, URL działa).",
+   "suggestedFix": ""
+  }
+ ]
+}

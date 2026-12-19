@@ -1,0 +1,450 @@
+{
+ "batch": 130,
+ "questions": [
+  {
+   "id": "q_001228",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna w OC posiadaczy pojazdów mechanicznych za szkody na osobie jest ustalona na jedno zdarzenie „bez względu na liczbę poszkodowanych”.",
+    "whyCorrect": "Suma gwarancyjna to górna granica odpowiedzialności zakładu ubezpieczeń w ubezpieczeniu OC. Zgodnie z art. 36 ust. 1 pkt 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK suma gwarancyjna nie może być niższa niż 29 876 400 zł w odniesieniu do jednego zdarzenia, którego skutki są objęte ubezpieczeniem, bez względu na liczbę poszkodowanych – w przypadku szkód na osobie. Ustawowe minimum jest więc jedną kwotą na całe zdarzenie: nie rośnie, gdy poszkodowanych jest więcej, i nie jest liczone osobno na każdą osobę. Tak samo zbudowane jest minimum dla szkód w mieniu (art. 36 ust. 1 pkt 2), tylko z inną kwotą. W dniu egzaminu przepis podawał kwotę w euro (5 210 000 euro za szkody na osobie), ale zasada „bez względu na liczbę poszkodowanych” była taka sama.",
+    "whyOthersWrong": {
+     "o1": "Polskie prawo nie przewiduje nielimitowanej sumy gwarancyjnej w OC komunikacyjnym. Art. 36 ust. 1 mówi o wypłacie odszkodowania do wysokości sumy gwarancyjnej ustalonej w umowie i określa tylko jej minimalną kwotę (obecnie 29 876 400 zł za szkody na osobie na jedno zdarzenie).",
+     "o2": "Przepis stanowi wprost odwrotnie: minimalna suma gwarancyjna dotyczy jednego zdarzenia „bez względu na liczbę poszkodowanych” (art. 36 ust. 1 pkt 1). Nie mnoży się jej przez liczbę poszkodowanych osób.",
+     "o4": "Ustawa przewiduje dwie różne kwoty minimalne: 29 876 400 zł za szkody na osobie i 6 021 600 zł za szkody w mieniu (art. 36 ust. 1 pkt 1 i 2). Minimum dla szkód na osobie jest więc kilkakrotnie wyższe niż dla szkód w mieniu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 36 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 36 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "W aktualnym tekście jednolitym (Dz.U. 2026 poz. 783) kwoty minimalne są podane w złotych (29 876 400 zł – osoby, 6 021 600 zł – mienie). W tekście jednolitym obowiązującym w dniu egzaminu (Dz.U. 2023 poz. 2500, sprawdzony: https://api.sejm.gov.pl/eli/acts/DU/2023/2500/text.pdf) były to równowartości 5 210 000 euro i 1 050 000 euro. Zasada „bez względu na liczbę poszkodowanych” bez zmian, więc odpowiedź jest ta sama. Nie ustalano, który akt zamienił kwoty euro na złote. Zmiana DU/2025/1843 nie dotyczy art. 36."
+  },
+  {
+   "id": "q_001229",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Atak DDoS (rozproszona odmowa usługi) polega na przeciążeniu systemu lub serwisu tak, aby czasowo przestał być dostępny dla użytkowników.",
+    "whyCorrect": "W opracowaniu „Dobre praktyki w zakresie przeciwdziałania atakom DDoS” (luty 2022), opublikowanym przez Centrum Edukacji dla Bezpieczeństwa Rynku Finansowego utworzone przy UKNF, ataki DDoS scharakteryzowano jako „ataki powodujące czasową niedostępność systemów teleinformatycznych i usług Organizacji świadczonych drogą elektroniczną” – to niemal dosłownie treść pytania. DDoS (ang. Distributed Denial of Service, rozproszona odmowa usługi) to atak, w którym ruch wysyłany jednocześnie z wielu wcześniej przejętych urządzeń (tzw. botnetu) zalewa serwer, łącze lub serwis internetowy. Encyklopedia cyberbezpieczeństwa tego samego centrum opisuje go jako czasowe albo całkowite zablokowanie dostępu do zasobów, łącza, urządzenia lub serwisów internetowych. Celem ataku jest więc dostępność usługi, a nie kradzież danych czy oszukanie człowieka.",
+    "whyOthersWrong": {
+     "o2": "Malware (złośliwe oprogramowanie) to zbiorcza nazwa programów lub plików, które szkodzą komputerowi lub jego użytkownikowi, np. wirusów czy programów szpiegujących. To szeroka kategoria narzędzi, a nie nazwa ataku, którego istotą jest czasowe zablokowanie dostępności systemów i usług.",
+     "o3": "Phishing to oszustwo, w którym przestępca podszywa się pod inną osobę lub instytucję, aby wyłudzić poufne dane albo nakłonić ofiarę do określonego działania. Jego celem jest oszukanie człowieka, a nie zablokowanie działania systemu.",
+     "o4": "Koń trojański (trojan) to szkodliwy program, który udaje przydatną aplikację, aby użytkownik sam go uruchomił, a potem np. daje przestępcy zdalny dostęp do urządzenia. Zainfekowane w ten sposób urządzenia mogą później posłużyć do ataku DDoS, ale sam trojan nie jest nazwą ataku powodującego niedostępność usług."
+    },
+    "sources": [
+     {
+      "act": "Centrum Edukacji dla Bezpieczeństwa Rynku Finansowego (UKNF), „Dobre praktyki w zakresie przeciwdziałania atakom DDoS”, Warszawa, luty 2022",
+      "slug": null,
+      "provision": "rozdz. I „Wstęp”, s. 3",
+      "url": "https://cebrf.knf.gov.pl/images/Raporty/Dobre_praktyki_w_zakresie_przeciwdziaania_atakom_DDoS_77247.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "CEBRF (UKNF), Encyklopedia cyberbezpieczeństwa – hasło „DDoS”",
+      "slug": null,
+      "provision": "hasło „DDoS”",
+      "url": "https://cebrf.knf.gov.pl/component/content/article/ddos?catid=12&Itemid=101",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "CEBRF (UKNF), Encyklopedia cyberbezpieczeństwa – hasło „Malware/ szkodliwe, złośliwe oprogramowanie”",
+      "slug": null,
+      "provision": "hasło „Malware”",
+      "url": "https://cebrf.knf.gov.pl/component/content/article/malware-szkodliwe-zlosliwe-oprogramowanie?catid=21&Itemid=101",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "CEBRF (UKNF), Encyklopedia cyberbezpieczeństwa – hasło „Phishing”",
+      "slug": null,
+      "provision": "hasło „Phishing”",
+      "url": "https://cebrf.knf.gov.pl/component/content/article/phishing?catid=24&Itemid=101",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "CEBRF (UKNF), Encyklopedia cyberbezpieczeństwa – hasło „Trojan”",
+      "slug": null,
+      "provision": "hasło „Trojan”",
+      "url": "https://cebrf.knf.gov.pl/component/content/article/trojan?catid=27&Itemid=101",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Treść pytania pokrywa się niemal dosłownie z opisem DDoS w opracowaniu CEBRF/UKNF z lutego 2022 r. Hasła encyklopedii CEBRF odczytano przez narzędzie z ograniczeniem cytatów – w wyjaśnieniu są parafrazowane, cytat dosłowny pochodzi tylko z PDF."
+  },
+  {
+   "id": "q_001230",
+   "answerOptionId": "o1",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn budowlanych (CPM) udział ubezpieczonego w szkodzie ustala się zwykle jako franszyzę redukcyjną, czyli kwotę lub procent odejmowany od odszkodowania za każde zdarzenie.",
+    "whyCorrect": "CPM (ang. Contractors' Plant and Machinery) to ubezpieczenie od wszystkich ryzyk maszyn i urządzeń budowlanych, np. koparek czy dźwigów, od ich utraty, zniszczenia lub uszkodzenia. Przykładowo w Ogólnych warunkach ubezpieczenia maszyn i urządzeń budowlanych InterRisk TU S.A. Vienna Insurance Group (OWU CPM, zatwierdzone uchwałą Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.) franszyzę redukcyjną zdefiniowano jako ustaloną w umowie wartość, wyrażoną procentowo lub kwotowo, pomniejszającą łączne odszkodowanie za wszystkie szkody wynikłe z jednego zdarzenia (§ 2 pkt 7). Zgodnie z § 18 ust. 6 tych OWU odszkodowanie pomniejsza się o franszyzę redukcyjną ustaloną w umowie, a według § 6 ust. 3 pkt 1 szkody o wartości niższej od tej franszyzy nie są w ogóle pokrywane. Dzięki temu ubezpieczony sam pokrywa drobne szkody, a składka jest niższa – to standardowe rozwiązanie w ubezpieczeniach mienia, w tym sprzętu budowlanego.",
+    "whyOthersWrong": {
+     "o2": "Franszyza czasowa jest wyrażona w czasie, np. ubezpieczyciel nie płaci za pierwsze dni przestoju, i spotyka się ją raczej w ubezpieczeniach utraty zysku z powodu przerwy w działalności. W ubezpieczeniu samego sprzętu liczy się wartość szkody, a nie czas jej trwania; w OWU CPM InterRisk takie pojęcie w ogóle nie występuje.",
+     "o3": "Okres wyczekiwania to czas od początku umowy, w którym ubezpieczyciel jeszcze nie odpowiada za określone zdarzenia; typowo występuje w ubezpieczeniach osobowych, np. zdrowotnych lub na życie. OWU CPM InterRisk nie przewidują takiego okresu.",
+     "o4": "Karencja to okres na początku umowy, w którym ochrona dla niektórych zdarzeń jeszcze nie działa – rozwiązanie typowe dla ubezpieczeń na życie i zdrowotnych, a nie dla ubezpieczenia maszyn od utraty lub uszkodzenia. OWU CPM InterRisk nie przewidują karencji."
+    },
+    "sources": [
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia maszyn i urządzeń budowlanych od wszystkich ryzyk (OWU CPM/Contractors' Plant & Machinery), zatwierdzone uchwałą Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r. (wersja od 02.2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 7",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-maszyn-i-urzadzen-budowlanych-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia maszyn i urządzeń budowlanych od wszystkich ryzyk (OWU CPM), uchwała nr 01/20/01/2026 z 20 stycznia 2026 r.",
+      "slug": null,
+      "provision": "§ 6 ust. 3 pkt 1",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-maszyn-i-urzadzen-budowlanych-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia maszyn i urządzeń budowlanych od wszystkich ryzyk (OWU CPM), uchwała nr 01/20/01/2026 z 20 stycznia 2026 r.",
+      "slug": null,
+      "provision": "§ 18 ust. 6",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-maszyn-i-urzadzen-budowlanych-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie nie jest regulowane przepisem prawa. Teza o „typowym” CPM oparta na jednym aktualnym OWU (InterRisk, wersja od 02.2026); nie porównano z OWU innych ubezpieczycieli (wyczerpany limit wyszukiwania). W tekście tych OWU nie występują pojęcia „franszyza czasowa”, „okres wyczekiwania” ani „karencja”. Uwagi o franszyzie czasowej (ubezpieczenia utraty zysku) i karencji/okresie wyczekiwania (ubezpieczenia osobowe) to wiedza ogólna bez osobnego źródła."
+  },
+  {
+   "id": "q_001235",
+   "answerOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Phishing to oszustwo polegające na podszywaniu się pod inną osobę lub instytucję, aby wyłudzić dane albo nakłonić ofiarę do szkodliwego działania.",
+    "whyCorrect": "Encyklopedia cyberbezpieczeństwa Centrum Edukacji dla Bezpieczeństwa Rynku Finansowego (działającego przy UKNF) określa phishing jako „metodę oszustwa, w której przestępca podszywa się pod inną osobę lub instytucję”. Według tego hasła celem jest wyłudzenie poufnych danych, zainfekowanie urządzenia złośliwym oprogramowaniem albo nakłonienie ofiary do określonych działań – dokładnie tak, jak opisano w pytaniu. Jest to atak socjotechniczny, czyli wykorzystujący błąd i zaufanie człowieka, a nie lukę techniczną w systemie. Typowym przykładem jest fałszywa wiadomość e-mail lub SMS udająca np. bank, z linkiem do podrobionej strony logowania.",
+    "whyOthersWrong": {
+     "o2": "Data breach to naruszenie ochrony danych, czyli incydent, w którym dane zostają przypadkowo lub bezprawnie zniszczone, utracone, zmienione, ujawnione albo udostępnione osobom nieuprawnionym (por. definicję naruszenia ochrony danych osobowych w art. 4 pkt 12 RODO). Opisuje skutek dla danych, a nie metodę podszywania się pod inny podmiot.",
+     "o3": "Malware to ogólna nazwa złośliwego oprogramowania, które szkodzi komputerowi lub jego użytkownikowi. Phishing może służyć do zainstalowania malware, ale samo malware nie oznacza podszywania się pod inny podmiot.",
+     "o4": "Ransomware to rodzaj złośliwego oprogramowania, które blokuje dostęp do systemu lub uniemożliwia odczyt danych (np. je szyfruje) i żąda okupu za ich odblokowanie. Nie jest to technika podszywania się pod inny podmiot, choć ransomware bywa dostarczane właśnie przez phishing."
+    },
+    "sources": [
+     {
+      "act": "CEBRF (UKNF), Encyklopedia cyberbezpieczeństwa – hasło „Phishing”",
+      "slug": null,
+      "provision": "hasło „Phishing”",
+      "url": "https://cebrf.knf.gov.pl/component/content/article/phishing?catid=24&Itemid=101",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO)",
+      "slug": "rodo",
+      "provision": "art. 4 pkt 12",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "CEBRF (UKNF), Encyklopedia cyberbezpieczeństwa – hasło „Malware/ szkodliwe, złośliwe oprogramowanie”",
+      "slug": null,
+      "provision": "hasło „Malware”",
+      "url": "https://cebrf.knf.gov.pl/component/content/article/malware-szkodliwe-zlosliwe-oprogramowanie?catid=21&Itemid=101",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "CEBRF (UKNF), Encyklopedia cyberbezpieczeństwa – hasło „Ransomware”",
+      "slug": null,
+      "provision": "hasło „Ransomware”",
+      "url": "https://cebrf.knf.gov.pl/component/content/article/ransomware?catid=25&Itemid=101",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Cytat „metoda oszustwa, w której przestępca podszywa się pod inną osobę lub instytucję” jest dosłowny (odmieniony); reszta hasła parafrazowana (narzędzie ograniczało długość cytatów). Przykład z fałszywym e-mailem/SMS to ilustracja z wiedzy ogólnej."
+  },
+  {
+   "id": "q_001238",
+   "answerOptionId": "o3",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W obowiązkowym OC zawodowym ubezpieczyciel wypłaca odszkodowanie także za szkody wyrządzone przez rażące niedbalstwo ubezpieczonego, ale może potem żądać od niego zwrotu tej kwoty (regres).",
+    "whyCorrect": "OC „zawodowe” to ubezpieczenia obowiązkowe wynikające z odrębnych ustaw, o których mowa w art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (np. OC adwokatów, komorników czy brokerów). Art. 11 ust. 2 tej ustawy stanowi, że takie ubezpieczenie obejmuje również szkody wyrządzone w wyniku rażącego niedbalstwa ubezpieczonego lub osób, za które ponosi on odpowiedzialność – rażące niedbalstwo to skrajne lekceważenie podstawowych zasad ostrożności. Poszkodowany dostaje więc odszkodowanie od zakładu ubezpieczeń. Jednocześnie art. 11 ust. 3 przyznaje zakładowi ubezpieczeń prawo dochodzenia od ubezpieczonego zwrotu odszkodowania wypłaconego za szkody określone w ust. 2, czyli właśnie za szkody z rażącego niedbalstwa (a także za szkody wyrządzone po użyciu alkoholu lub środków odurzających). Takie roszczenie zwrotne nazywa się regresem.",
+    "whyOthersWrong": {
+     "o1": "Ustawa rozszerza ochronę na szkody wyrządzone umyślnie tylko w OC posiadaczy pojazdów i OC rolników (art. 9 ust. 2), a dla OC zawodowego art. 11 ust. 2 wymienia wyłącznie rażące niedbalstwo. Przy szkodzie umyślnej działa więc ogólna zasada art. 827 § 1 i § 4 Kodeksu cywilnego: ubezpieczyciel jest wolny od odpowiedzialności, czyli co do zasady w ogóle nie wypłaca odszkodowania – nie ma więc czego odzyskiwać w drodze regresu.",
+     "o2": "Ubezpieczenie OC obejmuje odpowiedzialność cywilną ubezpieczonego, w tym za osoby, za które on odpowiada (art. 11 ust. 1 i 2). Jeżeli szkodę wyrządziła osoba, za którą ubezpieczony nie odpowiada, z jego polisy nie ma podstawy do wypłaty, a regres z art. 11 ust. 3 dotyczy ubezpieczonego lub osób, za które ponosi on odpowiedzialność.",
+     "o4": "Nie jest prawdą, że regres przysługuje jednocześnie przy szkodzie umyślnej, przy szkodzie wyrządzonej przez osobę, za którą ubezpieczony nie odpowiada, i przy rażącym niedbalstwie. Art. 11 ust. 3 dotyczy rażącego niedbalstwa (oraz stanu po alkoholu lub środkach odurzających), a w dwóch pozostałych sytuacjach ubezpieczyciel co do zasady w ogóle nie wypłaca odszkodowania z tej polisy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 11 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 11 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 9 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Tekst czwartej opcji jest zniekształcony w źródle („wszystkie odpowiedza-c są prawidłowe”) – chodzi o stwierdzenie, że wszystkie trzy pozostałe odpowiedzi są prawidłowe; w wyjaśnieniu opisano ją przez treść. Art. 11 ust. 3 wspomina też UFG „w przypadkach określonych w art. 98 ust. 2 pkt 1” – tego przepisu nie analizowano. Art. 827 § 2 KC pozwala w OC ustalić inne zasady, stąd sformułowanie „co do zasady”. Zmiana DU/2025/1843 nie dotyczy art. 9 ani 11."
+  },
+  {
+   "id": "q_001239",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Ustalenia, czy obowiązek ubezpieczenia (także OC komornika sądowego) został spełniony albo czy w ogóle nie istnieje, można dochodzić przed sądem powszechnym.",
+    "whyCorrect": "Komornik sądowy ma ustawowy obowiązek zawarcia umowy ubezpieczenia OC za szkody, które mogą zostać wyrządzone w związku z wykonywaniem jego czynności (art. 37 ust. 1 ustawy o komornikach sądowych). Jest to więc ubezpieczenie obowiązkowe wynikające z odrębnej ustawy, o którym mowa w art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK. Do ubezpieczeń obowiązkowych stosuje się art. 10 ust. 2 tej ustawy: „Ustalenia spełnienia lub nieistnienia obowiązku ubezpieczenia można dochodzić przed sądem powszechnym”. Sąd powszechny to zwykły sąd (rejonowy, okręgowy, apelacyjny) rozpatrujący m.in. sprawy cywilne. Przepis wskazuje tylko sąd powszechny i nie przewiduje dla komorników żadnego odrębnego organu do rozstrzygania takich spraw.",
+    "whyOthersWrong": {
+     "o1": "Art. 10 ust. 2 ustawy o ubezpieczeniach obowiązkowych wskazuje jako właściwy sąd powszechny. Ustawa nie przyznaje stowarzyszeniu ani organowi samorządu komorników kompetencji do ustalania, czy obowiązek ubezpieczenia został spełniony – a tym bardziej kompetencji wyłącznej, jak sugeruje słowo „jedynie”.",
+     "o3": "Przepis o ustalaniu spełnienia lub nieistnienia obowiązku ubezpieczenia (art. 10 ust. 2) wskazuje sąd powszechny, a nie izbę zajmującą się ubezpieczeniami zawodowymi. Podmiot wymieniony w tej odpowiedzi nie ma w ustawie takiej kompetencji.",
+     "o4": "KNF nadzoruje m.in. zakłady ubezpieczeń, ale ustawa nie powierza jej rozstrzygania, czy konkretna osoba spełniła obowiązek ubezpieczenia. Właściwy jest sąd powszechny (art. 10 ust. 2), a słowo „wyłącznie” czyni tę odpowiedź tym bardziej błędną."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 10 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 marca 2018 r. o komornikach sądowych (t.j. Dz.U. 2026 poz. 881)",
+      "slug": "ustawa_komornicy_sadowi",
+      "provision": "art. 37 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2018/771",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Nie weryfikowano, czy podmioty wymienione w błędnych odpowiedziach w ogóle istnieją – wyjaśnienie opiera się wyłącznie na tym, że art. 10 ust. 2 wskazuje sąd powszechny. Zmiana DU/2025/1843 nie dotyczy art. 10; zmiana ustawy o komornikach DU/2026/26 wchodzi w życie 2027-01-01 i nie dotyczy art. 37."
+  },
+  {
+   "id": "q_001241",
+   "answerOptionId": "o2",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Osoba obejmująca gospodarstwo rolne w posiadanie odpowiada wobec zakładu ubezpieczeń za składkę należną za okres od dnia, w którym objęła gospodarstwo.",
+    "whyCorrect": "Gdy posiadanie gospodarstwa rolnego przechodzi na inną osobę, prawa i obowiązki z umowy obowiązkowego ubezpieczenia OC rolników przechodzą na tę osobę (art. 47 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK); tak samo jest w ubezpieczeniu budynków rolniczych (art. 63 ust. 1). Art. 48 ust. 3 (OC rolników) i art. 64 ust. 3 (budynki rolnicze) stanowią, że osoba obejmująca gospodarstwo rolne w posiadanie ponosi odpowiedzialność wobec zakładu ubezpieczeń za zapłatę składki należnej za okres od dnia, w którym nastąpiło objęcie gospodarstwa w posiadanie. Dotychczasowy rolnik odpowiada razem z nią solidarnie – czyli zakład może żądać całej kwoty od każdego z nich – za składkę od dnia objęcia gospodarstwa do dnia powiadomienia zakładu ubezpieczeń o zmianie posiadacza. Przepisy nie obciążają nowego posiadacza składką za czas sprzed objęcia gospodarstwa.",
+    "whyOthersWrong": {
+     "o1": "Przepis ogranicza odpowiedzialność nowego posiadacza do składki za okres od dnia objęcia gospodarstwa w posiadanie (art. 48 ust. 3, art. 64 ust. 3). Nie odpowiada on za składkę za cały okres ubezpieczenia, w tym za czas, gdy gospodarstwo posiadał jeszcze poprzedni rolnik.",
+     "o3": "To odwrócenie reguły: nowy posiadacz odpowiada za składkę od dnia objęcia gospodarstwa, a nie za okres sprzed tego dnia. Dotychczasowy rolnik odpowiada z nim solidarnie tylko za czas od objęcia gospodarstwa do powiadomienia zakładu ubezpieczeń o zmianie (art. 48 ust. 3).",
+     "o4": "Ustawa wprost nakłada na osobę obejmującą gospodarstwo odpowiedzialność za składkę (art. 48 ust. 3 i art. 64 ust. 3), bo to na nią przechodzą prawa i obowiązki z umowy ubezpieczenia (art. 47 ust. 2, art. 63 ust. 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 48 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 64 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 47 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 63 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie nie precyzuje, o które ubezpieczenie rolne chodzi; brzmienie art. 48 ust. 3 (OC rolników) i art. 64 ust. 3 (budynki rolnicze) jest identyczne. Zmiana DU/2025/1843 nie dotyczy tych przepisów."
+  },
+  {
+   "id": "q_001247",
+   "answerOptionId": "o3",
+   "confidence": "medium",
+   "nonLegal": true,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "W typowym ubezpieczeniu podróżnym leczenie stomatologiczne jest pokrywane tylko w nagłych przypadkach, np. przy ostrym stanie bólowym, i do osobnego limitu w ramach sumy ubezpieczenia kosztów leczenia.",
+    "whyCorrect": "Ubezpieczenie kosztów leczenia w podróży ma pokryć nagłą pomoc medyczną, a nie planowe leczenie, dlatego stomatologia jest objęta wąsko. Przykładowo Ogólne warunki ubezpieczenia PZU Wojażer (ustalone uchwałą nr UZ/265/2025 Zarządu PZU SA z 28 października 2025 r., stosowane od 1 grudnia 2025 r.) w § 25 ust. 1 pkt 4 obejmują leczenie stomatologiczne w przypadku nagłego zachorowania w postaci ostrych stanów zapalnych i bólowych oraz po nieszczęśliwym wypadku, zaistniałych poza granicami RP. Według § 28 ust. 1 koszty leczenia pokrywa się do sumy ubezpieczenia z zastrzeżeniem limitów ustalonych w jej ramach, a § 28 ust. 2 ustala limit na leczenie stomatologiczne ostrych stanów zapalnych i bólowych na maksymalnie 2 000 zł za cały okres ubezpieczenia (z wyjątkiem leczenia wymagającego hospitalizacji). Limit odpowiedzialności to kwota, powyżej której ubezpieczyciel nie płaci za dany rodzaj kosztów, nawet jeśli suma ubezpieczenia jest wyższa.",
+    "whyOthersWrong": {
+     "o1": "Leczenie stomatologiczne ma w OWU osobny, niski limit ustalony w ramach sumy ubezpieczenia (w PZU Wojażer maksymalnie 2 000 zł – § 28 ust. 2). Nie jest więc pokrywane do pełnej sumy ubezpieczenia kosztów leczenia.",
+     "o2": "Leczenie stomatologiczne nie jest całkowicie wyłączone: OWU obejmują je w nagłych przypadkach, np. przy ostrym stanie zapalnym lub bólowym albo po wypadku (PZU Wojażer, § 25 ust. 1 pkt 4). Poza ochroną pozostaje leczenie, które nie wynika z nagłego zachorowania ani wypadku.",
+     "o4": "Pokrycie nie jest „zawsze” – dotyczy tylko nagłych stanów i działa do limitu. Nie jest też ograniczone do Unii Europejskiej: obszar ochrony wybiera się w umowie (w PZU Wojażer np. strefa „Wojażer Europa” albo „Wojażer Świat” – § 13 ust. 1 i 5), a stomatologia jest objęta przy zdarzeniach poza granicami RP."
+    },
+    "sources": [
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia PZU Wojażer, ustalone uchwałą nr UZ/265/2025 Zarządu PZU SA z dnia 28 października 2025 r. (wersja od 01.12.2025)",
+      "slug": null,
+      "provision": "§ 25 ust. 1 pkt 4",
+      "url": "https://www.pzu.pl/_fileserver/item/1565294",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia PZU Wojażer, ustalone uchwałą nr UZ/265/2025 Zarządu PZU SA z dnia 28 października 2025 r. (wersja od 01.12.2025)",
+      "slug": null,
+      "provision": "§ 28 ust. 1 i 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1565294",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia PZU Wojażer, ustalone uchwałą nr UZ/265/2025 Zarządu PZU SA z dnia 28 października 2025 r. (wersja od 01.12.2025)",
+      "slug": null,
+      "provision": "§ 13 ust. 1 i 5",
+      "url": "https://www.pzu.pl/_fileserver/item/1565294",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, strona produktu „Ubezpieczenie wyjazdu turystycznego” (PZU Wojażer) z dokumentami OWU",
+      "slug": null,
+      "provision": "dokumenty do pobrania – OWU od 01.12.2025",
+      "url": "https://www.pzu.pl/dla-ciebie-i-rodziny/majatek-podroze-oc/podroze/ubezpieczenie-wyjazdu-turystycznego",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Pytanie nie jest regulowane przepisem prawa. Teza o „typowym” ubezpieczeniu oparta na jednym aktualnym OWU (PZU Wojażer, od 01.12.2025); nie porównano z OWU innych ubezpieczycieli (wyczerpany limit wyszukiwania). Data stosowania „od 01.12.2025” pochodzi ze strony produktu PZU – sam dokument OWU podaje tylko datę uchwały. Absolutne sformułowania błędnych opcji („zawsze”) są i tak sprzeczne z OWU."
+  },
+  {
+   "id": "q_001250",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe OC ciąży na doradcach podatkowych wykonujących zawód we własnym imieniu i na własny rachunek oraz w formie spółek niemających osobowości prawnej, a w określonych przypadkach także na podmiotach zatrudniających doradców.",
+    "whyCorrect": "Art. 44 ust. 1 ustawy o doradztwie podatkowym stanowi, że doradca podatkowy podlega obowiązkowemu ubezpieczeniu OC za szkody wyrządzone przy wykonywaniu czynności doradztwa podatkowego. Zgodnie z art. 44 ust. 3 pkt 1 obowiązek ten ciąży na doradcach podatkowych „wykonujących zawód we własnym imieniu i na własny rachunek oraz w formie spółek niemających osobowości prawnej” – to dokładnie treść tej odpowiedzi. Spółki niemające osobowości prawnej to spółki osobowe, np. jawna, partnerska czy komandytowa. Obecny art. 44 ust. 3 w pkt 2 i 3 wymienia ponadto – w przypadkach z art. 27 ust. 1 pkt 2 lit. a – podmioty zatrudniające doradców lub zawierające z nimi umowy cywilnoprawne, a w przypadkach z art. 27 ust. 1 pkt 2 lit. b – samych doradców, zaś minimalne sumy gwarancyjne dla tych grup określa § 4 ust. 1 rozporządzenia z 25 lutego 2026 r. Każda z pozostałych odpowiedzi ogranicza obowiązek („wyłącznie”) do jednego wycinka przepisu, więc tylko ta oddaje jego treść.",
+    "whyOthersWrong": {
+     "o1": "Przepis nie ogranicza obowiązku do doradców działających we własnym imieniu: art. 44 ust. 3 pkt 1 wymienia łącznie wykonywanie zawodu we własnym imieniu i na własny rachunek oraz w formie spółek niemających osobowości prawnej, a pkt 2 i 3 dodają kolejne przypadki. Słowo „wyłącznie” czyni tę odpowiedź błędną.",
+     "o2": "Działanie „we własnym imieniu i na własny rachunek” to w ustawie jedna forma wykonywania zawodu, a obok niej obowiązek obejmuje też wykonywanie zawodu w formie spółek niemających osobowości prawnej (art. 44 ust. 3 pkt 1). Ograniczenie obowiązku „wyłącznie” do działania na własny rachunek jest niezgodne z przepisem.",
+     "o3": "Spółki niemające osobowości prawnej to tylko jedna z form wymienionych w art. 44 ust. 3 pkt 1. Obowiązek ciąży także na doradcach wykonujących zawód we własnym imieniu i na własny rachunek, więc słowo „wyłącznie” jest błędne."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 lipca 1996 r. o doradztwie podatkowym (t.j. Dz.U. 2026 poz. 1274)",
+      "slug": "ustawa_doradztwo_podatkowe",
+      "provision": "art. 44 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1996/475",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 lipca 1996 r. o doradztwie podatkowym (t.j. Dz.U. 2026 poz. 1274)",
+      "slug": "ustawa_doradztwo_podatkowe",
+      "provision": "art. 44 ust. 3 pkt 1–3",
+      "url": "https://eli.gov.pl/eli/DU/1996/475",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 lutego 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotów wykonujących doradztwo podatkowe (Dz.U. 2026 poz. 239)",
+      "slug": "rozp_2026_239",
+      "provision": "§ 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2026/239",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "Art. 44 ust. 3 otrzymał nowe brzmienie ustawą z 4 grudnia 2025 r. o zmianie ustawy o doradztwie podatkowym oraz ustawy – Prawo o postępowaniu przed sądami administracyjnymi (Dz.U. 2025 poz. 1882), w życie 1 marca 2026 r. W dniu egzaminu (t.j. Dz.U. 2021 poz. 2117, sprawdzony: https://api.sejm.gov.pl/eli/acts/DU/2021/2117/text.pdf) ust. 3 brzmiał: „Obowiązek, o którym mowa w ust. 1, ciąży na doradcach podatkowych wykonujących zawód we własnym imieniu i na własny rachunek oraz w formie spółek niemających osobowości prawnej. W przypadkach określonych w art. 27 ust. 1 pkt 2 lit. a obowiązek ten ciąży na podmiotach zatrudniających doradców podatkowych.” Odpowiedź bez zmian. Poprzednie rozporządzenie MF z 4 grudnia 2003 r. (Dz.U. 2003 nr 211 poz. 2065) utraciło moc 1 marca 2026 r. i nie określało kręgu zobowiązanych. Późniejsze zmiany ustawy (DU/2026/846, DU/2026/176) nie dotyczą art. 44."
+  },
+  {
+   "id": "q_001259",
+   "answerOptionId": "o4",
+   "confidence": "high",
+   "nonLegal": false,
+   "lawChangeSuspected": false,
+   "lawChangeNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe OC rzeczników patentowych nie obejmuje m.in. szkód polegających na zapłacie kar umownych, szkód wskutek działań wojennych ani szkód w rzeczach wyrządzonych osobie, z którą ubezpieczony pozostaje we wspólnym pożyciu.",
+    "whyCorrect": "Zakres tego ubezpieczenia określa rozporządzenie Ministra Finansów z 20 lipca 2011 r. w sprawie obowiązkowego ubezpieczenia OC rzeczników patentowych oraz osób świadczących na terytorium RP usługi transgraniczne. Jego § 2 ust. 2 wymienia szkody, których ubezpieczenie nie obejmuje, w tym: szkody polegające na uszkodzeniu, zniszczeniu lub utracie rzeczy wyrządzone m.in. osobie, z którą ubezpieczony pozostaje we wspólnym pożyciu (pkt 1), szkody polegające na zapłacie kar umownych (pkt 3) oraz szkody powstałe wskutek działań wojennych, rozruchów i zamieszek, a także aktów terroru (pkt 4). Kara umowna to z góry ustalona w umowie kwota, którą płaci się za niewykonanie lub nienależyte wykonanie zobowiązania. Wszystkie trzy rodzaje szkód opisane w pozostałych odpowiedziach są więc wyłączone jednocześnie. Poza tymi wyłączeniami ubezpieczenie obejmuje wszystkie szkody, bez możliwości umownego ograniczenia odpowiedzialności ubezpieczyciela (§ 2 ust. 3).",
+    "whyOthersWrong": {
+     "o1": "Szkody polegające na zapłacie kar umownych rzeczywiście są wyłączone (§ 2 ust. 2 pkt 3), ale nie „jedynie” one. Rozporządzenie wyłącza także m.in. szkody wskutek działań wojennych (pkt 4) i szkody w rzeczach wyrządzone osobom bliskim lub osobie we wspólnym pożyciu (pkt 1).",
+     "o2": "Szkody powstałe wskutek działań wojennych są wyłączone (§ 2 ust. 2 pkt 4), ale nie są jedynym wyłączeniem. Ubezpieczenie nie obejmuje również szkód polegających na zapłacie kar umownych (pkt 3) ani szkód w rzeczach wyrządzonych osobie, z którą ubezpieczony pozostaje we wspólnym pożyciu (pkt 1).",
+     "o3": "Szkody polegające na zniszczeniu lub utracie rzeczy wyrządzone osobie, z którą ubezpieczony pozostaje we wspólnym pożyciu, są wyłączone (§ 2 ust. 2 pkt 1), ale słowo „jedynie” jest błędne. Wyłączone są także szkody polegające na zapłacie kar umownych (pkt 3) i szkody wskutek działań wojennych (pkt 4)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 20 lipca 2011 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej rzeczników patentowych oraz osób świadczących na terytorium Rzeczypospolitej Polskiej usługi transgraniczne (Dz.U. 2011 nr 165 poz. 986)",
+      "slug": "rozp_2011_986",
+      "provision": "§ 2 ust. 2 pkt 1, 3 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2011/986",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 20 lipca 2011 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej rzeczników patentowych oraz osób świadczących na terytorium Rzeczypospolitej Polskiej usługi transgraniczne (Dz.U. 2011 nr 165 poz. 986)",
+      "slug": "rozp_2011_986",
+      "provision": "§ 2 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2011/986",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "§ 2 ust. 2 pkt 2 wyłącza dodatkowo szkody wyrządzone po skreśleniu z listy rzeczników patentowych lub w okresie zawieszenia prawa do wykonywania zawodu. Rozporządzenie bez późniejszych zmian według biblioteki."
+  }
+ ]
+}

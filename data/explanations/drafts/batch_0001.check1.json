@@ -1,0 +1,85 @@
+{
+  "batch": 1,
+  "results": [
+    {
+      "id": "q_000001",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Answer 1,9 mln zł correct (the question itself fixes one event and one deductible). Verified in the downloaded PDFs: Warta OWU ryzyk budowy-montażu C8392 (I/I-CAREAR/0526, umowy od 17.05.2026) § 2 ust. 2 pkt 75 („Wszystkie Szkody powstałe wskutek wystąpienia Zdarzenia spowodowanego działaniem sił natury, w czasie następujących po sobie 72 godzin, są traktowane jako Szkody powstałe wskutek jednego Zdarzenia”) and pkt 10 lit. a (franszyza pomniejsza odszkodowanie „za wszystkie Szkody powstałe wskutek jednego Zdarzenia”); Chubb OWU ogień I/2026 § 2 ust. 20 and § 20 ust. 4. All URLs return 200. Arithmetic and all three other options are right; summary 1 sentence, whyCorrect 4 sentences, no letter references. Minor (labelling only, every statement is accurate and the answer is unaffected): the body cites „OWU Warty C8392” without saying that these are OWU for construction/erection risks (CAR/EAR), while the question concerns a property policy.",
+      "suggestedFix": "Optional. whyCorrect, last sentence: replace „np. w OWU Warty C8392” with „np. w OWU ryzyk budowy-montażu Warty (C8392)”."
+    },
+    {
+      "id": "q_000012",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Answer correct and settled by three OWU in current use. Verified: Chubb OWU ogień I/2026 § 6 ust. 6 pkt 1 – the quotation „który przedostał się poza palenisko lub powstał bez paleniska i jest w stanie rozprzestrzeniać się samoistnie” is verbatim; Warta C8392 § 2 ust. 2 pkt 32 („ogień, który przedostał się poza palenisko lub powstał bez paleniska i rozprzestrzenił się samorzutnie”); PZU OWU mienia od ognia i innych żywiołów (UZ/333/2020 ze zm. UZ/296/2023; the pzu.pl product page still links file 1549138) § 2 pkt 36 („ogień … rozszerzył się o własnej sile”), pkt 37 (osmalenie) and § 4 ust. 2 pkt 1 and 2 (ogień and osmalenie as separate named perils). URLs work. Other three options explained correctly; form OK (5 sentences). Minor (labelling only, no effect on correctness): „Warta w OWU C8392” is not identified as OWU ryzyk budowy-montażu, although the question speaks about OWU mienia od ognia.",
+      "suggestedFix": "Optional. whyCorrect: „Prawie identycznie definiuje pożar Warta w OWU ryzyk budowy-montażu C8392 (§ 2 ust. 2 pkt 32), a PZU w ten sam sposób definiuje „ogień” (§ 2 pkt 36).”"
+    },
+    {
+      "id": "q_000022",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Verified: RF „Ubezpieczenia w czasie inflacji” (wrzesień 2023) pkt 2 exists, pkt 10 contains „Niedoubezpieczenie może być także skutkiem inflacji – w trakcie jej trwania dochodzi do wzrostu wartości ubezpieczonego mienia przy jednoczesnym utrzymaniu poziomu sumy ubezpieczenia” (checked on the rendered page 13 – the sentence sits under heading 10); Warta article of 25.04.2024 („Klauzula inflacyjna … Pozwala na automatyczne dostosowywanie sumy ubezpieczenia do wzrostu cen w gospodarce”, indexation by the GUS inflation index); Chubb OWU ogień I/2026 § 12 ust. 4 (duty to change the sum insured on material price changes, e.g. inflation). All URLs return 200 (rf.gov.pl answered 503 to the first automated request, 200 on retry; file identical with the archived copy). Three other options explained correctly; summary 1 sentence, whyCorrect 5 sentences, no letter references.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000108",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Answer correct (art. 824 § 1 KC, t.j. Dz.U. 2026 poz. 795, quoted faithfully with „jeżeli nie umówiono się inaczej”; amendment Dz.U. 2026 poz. 507 does not touch art. 824/824¹; PZU § 2 pkt 51 and Chubb § 12 ust. 2 verified). Legal imprecision in two places: (1) whyCorrect: „odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 k.c.)” – the provision is dispositive and opens with „O ile nie umówiono się inaczej”; the reservation is dropped, so the rule is presented as absolute. (2) whyOthersWrong.o4: „Ubezpieczyciel wypłaca odszkodowanie w wysokości faktycznej szkody (art. 824¹ § 1 k.c.)” – art. 824¹ § 1 only sets a ceiling (the sum paid may not exceed the loss, unless agreed otherwise); it does not say that the indemnity equals the actual loss (franchise, underinsurance and limits may reduce it). The summary restates the correct option without the reservation – acceptable because whyCorrect gives the full wording, but it is safer to add it. Other options and form OK.",
+      "suggestedFix": "summary: „Suma ubezpieczenia to ustalona w umowie kwota, która – jeżeli nie umówiono się inaczej – stanowi górną granicę odpowiedzialności ubezpieczyciela.” whyCorrect, sentence 3: „Jednocześnie – o ile nie umówiono się inaczej – suma wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.), więc suma ubezpieczenia jest limitem, a nie kwotą wypłacaną automatycznie.” whyOthersWrong.o4: „To odwrócenie pojęcia: suma ubezpieczenia jest kwotą maksymalną, a nie minimalną. Odszkodowanie zależy od rozmiaru szkody i – o ile nie umówiono się inaczej – nie może być od niej wyższe (art. 824¹ § 1 k.c.), więc bywa znacznie niższe od sumy ubezpieczenia.”"
+    },
+    {
+      "id": "q_000134",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Answer correct. Verified: Chubb OWU ogień I/2026 § 2 ust. 18 („Może być stosowany jedynie do ubezpieczania środków obrotowych i mienia osób trzecich”) and § 13 ust. 3; PZU § 2 pkt 59 and Załącznik nr 1, Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pkt 2. Imprecise statement in whyOthersWrong.o4: „pojazdy nie są środkami obrotowymi” is false as a general rule – vehicles can be środki obrotowe (e.g. goods for resale at a dealer or finished products of a manufacturer); the cited Chubb OWU itself says so in § 3 ust. 4 pkt 3 („wyłączenie … nie dotyczy sytuacji, kiedy wymienione mienie stanowi środki obrotowe Ubezpieczającego”). Secondary: the description of the premium settlement on monthly stock levels comes from pkt 3 and pkt 4 of the PZU clause, which are not listed in sources (only pkt 2 is). Other options and form OK (4 sentences, no letter references).",
+      "suggestedFix": "whyOthersWrong.o4: „Utrata wartości pojazdu to stopniowe zużycie, a nie zmienny stan zapasów. Pojazdy używane w działalności są co do zasady środkami trwałymi, a nie obrotowymi (środkami obrotowymi bywają np. pojazdy przeznaczone na sprzedaż u dealera), a OWU ograniczają system sum zmiennych do środków obrotowych i mienia osób trzecich.” sources (PZU): change provision to „§ 2 pkt 59 oraz Załącznik nr 1 – Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pkt 2–4”."
+    },
+    {
+      "id": "q_000144",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Answer correct. Verified: Chubb OWU ogień I/2026 § 2 ust. 21 pkt 1 („Wartość mienia, która zgodnie z ustawą o rachunkowości odpowiada wartości początkowej mienia, z uwzględnieniem kolejnych przeszacowań”) and pkt 2; PZU § 2 pkt 68; ustawa o rachunkowości (t.j. Dz.U. 2026 poz. 522; amendments poz. 640 and 644 do not change art. 28 ust. 1 or art. 32 ust. 1) art. 28 ust. 1 pkt 1 – it supports the statement that fixed assets are carried at purchase price or production cost less depreciation; art. 32 ust. 1 exists and is a harmless additional source. Three other options explained correctly; summary 1 sentence, whyCorrect 4 sentences, no letter references. Wording only, no effect on correctness: the paraphrase of art. 28 ust. 1 pkt 1 is shortened (it also mentions revalued amount and impairment write-downs). Notes (not shown to learners) wrongly say the act does not use the term „wartość księgowa netto” – art. 31 ust. 3 does.",
+      "suggestedFix": "Optional: correct the notes sentence about terminology (art. 31 ust. 3 uses „wartość księgowa netto”)."
+    },
+    {
+      "id": "q_000155",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Verified: Chubb OWU Utraty Zysku I/2026 (umowy od 13.02.2026) § 2 ust. 1 pkt 11, 12 and 13 (okres wyczekiwania: „Okres rozpoczynający się w dniu powstania szkody w mieniu, po którego upływie rozpoczyna się odpowiedzialność Chubb …”) and § 19 ust. 4 (odszkodowanie pomniejsza się o „średnią dzienną wartość utraty zysku brutto lub zwiększonych kosztów działalności w okresie odszkodowawczym” razy liczba dni); Warta C8392 § 2 ust. 2 pkt 10 lit. c (Sekcja III: franszyza „kwotowa, procentowa lub czasowa (w dniach)”, czasowa = średnia dzienna Utrata zysku brutto × liczba dni); Warta glossary („Franszyza integralna to ustalony w umowie ubezpieczenia próg kwotowy, poniżej którego ubezpieczyciel nie wypłaca odszkodowania … Gdy szkoda jest wyższa, odszkodowanie może być wypłacone w pełnej wysokości”). URLs work. All three other options explained correctly; summary 1 sentence, whyCorrect 4 sentences; „lit. c” is a provision unit, not an option letter.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000172",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": true,
+      "problems": "Final answer (szkoda częściowa) is the best-supported one, but the sources do not settle it: there is no KNF key for this question and current property OWU conflict. Verified support: KNF 13.10.2020 zestaw I pyt. 33 (checked on the scan: options szkoda całkowita / szkoda częściowa / podwójne ubezpieczenie / obie; key = szkoda częściowa) and KNF 26.09.2023 zestaw I pyt. 45 (checked on the scan; key = szkoda częściowa w ubezpieczeniach majątkowych); RF oświadczenie (wzór istotnego poglądu); RF brochure pkt 12 (example 1 mln / 2 mln / 500 000 → 250 000 zł); Warta C8392 § 8 ust. 10 and ust. 11 pkt 2; art. 824 § 1 and art. 813 § 1 KC. Problems – the text presents a debatable answer as certain: (1) it omits that current fire OWU word the rule without distinguishing partial and total loss: PZU § 19 ust. 11 („odszkodowanie wypłaca się w takim stosunku (proporcji) do wysokości powstałej szkody … jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia”) and Chubb I/2026 § 20 ust. 2 – the same batch (q_000183) cites exactly these provisions for a total loss; literally they fit the option about „każdą szkodę”. (2) whyOthersWrong.o4: „OWU, np. Warty C8392 (§ 8 ust. 11 pkt 2), wprost wyłączają wtedy zasadę proporcji” generalises from a single construction-risks OWU. (3) „Rzecznik Finansowy opisuje ten typowy model” – RF does not call it typical: RF first defines the proportional system generally (indemnity in the ratio of sum insured to value), says the rule „ulega dalszym modyfikacjom” depending on the OWU (total loss – up to the sum insured, partial loss – proportionally) and adds: „Na rynku ubezpieczeń można również spotkać się z przypadkami, gdzie stosowana jest proporcjonalna metoda obliczania odszkodowania dla obu rodzajów szkód, tj. częściowej i całkowitej” – this is left out; the RF brochure pkt 12 also defines the rule without that distinction. (4) art. 824 § 1 KC is cited in o1 and o4 without „jeżeli nie umówiono się inaczej” (present only in whyCorrect). Form OK (summary 1 sentence, whyCorrect 5 sentences, no letter references); o3 (art. 813 § 1 KC) correct.",
+      "suggestedFix": "whyCorrect: replace „Rzecznik Finansowy opisuje ten typowy model tak:” with „Rzecznik Finansowy opisuje taki model:” and add as the last (6th) sentence: „Nie wszystkie OWU robią jednak to rozróżnienie – np. PZU (§ 19 ust. 11 OWU mienia od ognia i innych żywiołów) i Chubb (§ 20 ust. 2 OWU mienia od ognia i innych zdarzeń losowych) formułują zasadę proporcji bez podziału na szkodę częściową i całkowitą, a Rzecznik Finansowy odnotowuje, że na rynku spotyka się proporcję także przy szkodzie całkowitej; do tego pytania KNF nie opublikowała klucza, dlatego odpowiedź opiera się na jej wcześniejszych kluczach i wymaga potwierdzenia.” whyOthersWrong.o1: „To ujęcie jest szersze niż stanowisko KNF: w kluczu do egzaminu z 13.10.2020 r. KNF odrzuciła odpowiedź, że zasada proporcji dotyczy zarówno szkody całkowitej, jak i częściowej, i wskazała tylko szkodę częściową. Część OWU (np. PZU, Chubb) formułuje wprawdzie zasadę proporcji bez rozróżnienia rodzaju szkody, ale przy szkodzie całkowitej proporcja daje kwotę równą sumie ubezpieczenia, czyli to samo co limit z art. 824 § 1 k.c. (jeżeli nie umówiono się inaczej, suma ubezpieczenia jest górną granicą odpowiedzialności).” whyOthersWrong.o4: „Przy szkodzie całkowitej niedoubezpieczonego mienia ubezpieczyciel wypłaca co do zasady sumę ubezpieczenia, bo – jeżeli nie umówiono się inaczej – jest ona górną granicą jego odpowiedzialności (art. 824 § 1 k.c.). Niektóre OWU, np. ryzyk budowy-montażu Warty C8392 (§ 8 ust. 11 pkt 2), wprost wyłączają wtedy zasadę proporcji, a tam, gdzie OWU nie rozróżniają rodzaju szkody, proporcja przy szkodzie całkowitej i tak daje kwotę równą sumie ubezpieczenia; realne obniżenie odszkodowania następuje więc przy szkodach częściowych.” sources: add PZU § 19 ust. 11 (https://pzu.pl/_fileserver/item/1549138) and Chubb § 20 ust. 2 (https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf). Keep status needs_review."
+    },
+    {
+      "id": "q_000183",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Answer 2 mln zł correct under every model (limit of the sum insured; proportion 3,5 × 2/3,5 = 2). Verified: art. 824 § 1 KC; PZU § 19 ust. 1 and ust. 11; Chubb I/2026 § 12 ust. 2 and § 20 ust. 2; arithmetic of the 1,14 mln option (2 × 2/3,5 ≈ 1,143). Legal imprecision: art. 824 § 1 KC is a default rule („Jeżeli nie umówiono się inaczej …”) but is presented as mandatory – the summary and whyCorrect state it without the reservation; whyOthersWrong.o2: „wypłata ponad sumę ubezpieczenia byłaby sprzeczna z art. 824 § 1 k.c.”; whyOthersWrong.o3: „ubezpieczyciel nie może jej wypłacić (art. 824 § 1 k.c.)”. Parties may agree on liability above the sum insured, so a higher payment is not „sprzeczna” with the provision – it is simply not owed here because nothing else was agreed. Form OK (summary 1 sentence, whyCorrect 5 sentences, no letter references).",
+      "suggestedFix": "summary: „Przy szkodzie całkowitej niedoubezpieczonego mienia ubezpieczyciel wypłaci najwyżej sumę ubezpieczenia, bo – jeżeli nie umówiono się inaczej – stanowi ona górną granicę jego odpowiedzialności.” whyCorrect, sentence 2: „Szkoda całkowita wynosi 3,5 mln zł, ale zgodnie z art. 824 § 1 k.c. – jeżeli nie umówiono się inaczej – suma ubezpieczenia ustalona w umowie (2 mln zł) stanowi górną granicę odpowiedzialności ubezpieczyciela.” whyOthersWrong.o2: „To pełny koszt nowej linii, ale ubezpieczyciel odpowiada tylko do sumy ubezpieczenia (art. 824 § 1 k.c.), a z pytania nie wynika, by strony umówiły się inaczej. Ubezpieczenie w wartości odtworzeniowej określa sposób liczenia szkody, a nie podnosi limitu odpowiedzialności ponad sumę ubezpieczenia.” whyOthersWrong.o3: „Ta kwota przekracza sumę ubezpieczenia 2 mln zł, która – jeżeli nie umówiono się inaczej – jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Nie wynika ona też ani z zasady proporcji, ani z limitu sumy, które dają 2 mln zł.”"
+    },
+    {
+      "id": "q_000190",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Answer 1,9 mln zł correct (5% × 2 mln = 100 000 zł = minimum). Verified: Warta C8392 § 2 ust. 2 pkt 10 lit. a and § 8 ust. 9 pkt 2 („od wysokości ostatecznie ustalonego odszkodowania potrąca się Franszyzę redukcyjną”); PZU § 2 pkt 16 („wartość kwotową, procentowo-kwotową albo procentową”). Other options and arithmetic right; summary 1 sentence, whyCorrect 4 sentences. Two inexact statements: (1) whyOthersWrong.o1: „Ubezpieczony zawsze ponosi tu co najmniej 100 000 zł szkody” is untrue for losses below 100 000 zł (he then bears the whole, smaller loss) – a learner could read it as a fixed 100 000 zł burden. (2) whyCorrect renders Warta § 2 ust. 2 pkt 10 lit. a incompletely: lit. a (Sekcja I – roboty) says „wartość kwotowa, procentowa lub czasowa w dniach”; „kwotowa lub procentowa” is the wording of lit. b (Sekcja II – OC).",
+      "suggestedFix": "whyOthersWrong.o1: „Ta kwota pomija udział własny, który umowa wyraźnie przewiduje. Przy szkodzie 2 mln zł ubezpieczony ponosi 100 000 zł.” whyCorrect, sentence 3: „Warta w OWU ryzyk budowy-montażu C8392 określa franszyzę redukcyjną w ubezpieczeniu robót jako wartość kwotową, procentową lub czasową (w dniach), o którą pomniejsza się odszkodowanie (§ 2 ust. 2 pkt 10 lit. a tych OWU), i potrąca ją od ostatecznie ustalonego odszkodowania (§ 8 ust. 9 pkt 2).”"
+    }
+  ]
+}

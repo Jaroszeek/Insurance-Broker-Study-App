@@ -1,0 +1,37 @@
+{
+ "batch": 22,
+ "results": [
+  {
+   "id": "q_000170",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Odpowiedź pewna: art. 808 § 2 zd. 1 k.c. brzmi dosłownie „Roszczenie o zapłatę składki przysługuje ubezpieczycielowi wyłącznie przeciwko ubezpieczającemu” (research/law/kodeks_cywilny/text.txt, t.j. Dz.U. 2026 poz. 795; jedyna późniejsza zmiana, Dz.U. 2026 poz. 507, nie dotyczy art. 805–834 i wchodzi w życie 2028-11-01). Parafrazy art. 808 § 1 zd. 1–2 i § 2 zd. 2 wierne; poprawka z check1 (imienne wskazanie ubezpieczonego) wprowadzona prawidłowo. Uzasadnienie wariantu o finansowaniu składki spójne z art. 18 ust. 1 zd. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (zobowiązanie ubezpieczonego „wobec ubezpieczającego”, a nie wobec ubezpieczyciela). Żaden z pozostałych wariantów nie ma oparcia w przepisach. Forma poprawna: summary 1 zdanie, whyCorrect 4 zdania, trzy pozostałe opcje omówione, brak odwołań do liter; adres ELI działa (HTTP 200, raz chwilowe 500).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000185",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Odpowiedź pewna: art. 816 zd. 3 k.c. – „Przepisu tego nie stosuje się do ubezpieczeń na życie”; treść art. 816 zd. 1–2 (żądanie zmiany składki, wypowiedzenie przez drugą stronę w terminie 14 dni ze skutkiem natychmiastowym) oddana wiernie. Pozostałe możliwości sprawdzone w tekście: umowa na cudzy rachunek – art. 808 § 1, art. 829 § 2 („W umowie ubezpieczenia na życie zawartej na cudzy rachunek…”), art. 831 § 1¹; wypowiedzenie z art. 814 § 2 – brak wyłączenia dla ubezpieczeń na życie, mieści się w art. 830 § 3; umowa na okaziciela – art. 831 § 1. Wszystkie przepisy obowiązują (t.j. Dz.U. 2026 poz. 795; zmiana Dz.U. 2026 poz. 507 ich nie dotyczy). Poprawki z check1 (definicja umowy na cudzy rachunek, parafraza wariantu o wypowiedzeniu) wprowadzone. Forma poprawna: summary 1 zdanie, whyCorrect 4 zdania, brak liter, adres ELI działa.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000226",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Odpowiedź pewna: art. 807 § 1 k.c. brzmi dosłownie „…sprzeczne z przepisami niniejszego tytułu są nieważne, chyba że dalsze przepisy przewidują wyjątki”. Przykłady wyjątków zgodne z tekstem: art. 817 § 3 (postanowienia korzystniejsze dla uprawnionego), art. 826 § 4 zd. 2 (korzystniejsze dla ubezpieczającego), art. 814 § 1 i art. 824 § 1 („Jeżeli nie umówiono się inaczej”). Art. 806 § 2 przytoczony teraz z pełną przesłanką (wiedza lub możliwość dowiedzenia się którejkolwiek ze stron) – poprawka z check1 wprowadzona. Przepisy obowiązują (t.j. Dz.U. 2026 poz. 795; zmiana Dz.U. 2026 poz. 507 ich nie dotyczy). Forma poprawna: summary 1 zdanie, whyCorrect 4 zdania, trzy pozostałe opcje omówione trafnie, brak liter, adres ELI działa.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000241",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych. Odpowiedź pewna: art. 823 § 3 k.c. – jeżeli praw z umowy nie przeniesiono, „stosunek ubezpieczenia wygasa z chwilą przejścia przedmiotu ubezpieczenia na nabywcę”; art. 823 § 1 (zgoda ubezpieczyciela, chyba że umowa lub OWU stanowią inaczej) i art. 813 § 1 zd. 2 (zwrot składki ubezpieczającemu za okres niewykorzystanej ochrony) oddane wiernie; przepisy obowiązują (t.j. Dz.U. 2026 poz. 795). Poprawka z check1 wprowadzona – zwrot składki jest jednoznacznie powiązany z wygaśnięciem stosunku ubezpieczenia. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, brak liter, adres ELI działa). Uwaga opcjonalna (minor, nie blokuje): zdanie „Ochrona nie przechodzi na nabywcę automatycznie” jest prawdziwe dla reguły k.c., której dotyczy pytanie, ale wariant o trwaniu ochrony na rzecz nabywcy do końca okresu ubezpieczenia opisuje skutek znany z przepisu szczególnego – art. 63 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (t.j. Dz.U. 2026 poz. 783; sprawdzony w bibliotece): przy przejściu posiadania gospodarstwa rolnego prawa i obowiązki z umowy obowiązkowego ubezpieczenia budynków rolniczych przechodzą na nowego posiadacza z mocy prawa. Informacja ta jest tylko w polu notes; jedno zdanie w wyjaśnieniu pomogłoby odróżnić oba reżimy.",
+   "suggestedFix": "Opcjonalnie dopisać na końcu whyOthersWrong.o1: „Inaczej jest tylko na podstawie przepisu szczególnego: w obowiązkowym ubezpieczeniu budynków rolniczych prawa i obowiązki z umowy przechodzą z mocy prawa na osobę, która objęła gospodarstwo rolne w posiadanie (art. 63 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).” – i dodać ten przepis do sources (slug ustawa_ubezpieczenia_obowiazkowe, https://eli.gov.pl/eli/DU/2003/1152)."
+  }
+ ]
+}

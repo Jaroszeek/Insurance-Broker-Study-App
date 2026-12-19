@@ -1,0 +1,92 @@
+{
+  "batch": 71,
+  "questions": [
+    {
+      "id": "q_000592",
+      "finalOptionId": "o4",
+      "confidence": "medium",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "W ubezpieczeniu maszyn od awarii sumę ubezpieczenia ustala się zwykle według wartości odtworzeniowej (nowej), czyli kosztu kupna nowej maszyny tego samego rodzaju i o zbliżonych parametrach.",
+        "whyCorrect": "Suma ubezpieczenia jest co do zasady górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego), więc suma niższa od ceny nowej maszyny z góry wykluczałaby odkupienie jej z odszkodowania. OWU Ubezpieczenia Maszyn i Urządzeń od Awarii Chubb (I/2026) stanowią w § 8 ust. 2, że suma ubezpieczenia „jest określona wg wartości odtworzeniowej (nowej)”, a § 2 pkt 7 ppkt 1 definiuje tę wartość jako koszt zakupu lub wytworzenia nowego przedmiotu tego samego rodzaju, typu i o tych samych lub możliwie najbardziej zbliżonych parametrach, powiększony o koszty transportu i montażu. Te same OWU każą niezwłocznie zmienić (dostosować) sumę przy istotnych zmianach poziomu kosztów lub cen, np. wskutek inflacji (§ 8 ust. 3), a gdy suma jest niższa od wartości odtworzeniowej o więcej niż 10% (niedoubezpieczenie), odszkodowanie zmniejsza się proporcjonalnie (§ 16 ust. 2). OWU Maszyn i Urządzeń Warty C8042 także wymieniają wartość odtworzeniową jako podstawę sumy (§ 7 ust. 3 pkt 1), ale na równi z wartością księgową brutto (§ 7 ust. 3 pkt 2), więc nie jest to jedyna dopuszczalna podstawa. Sama suma nie przesądza jednak o wysokości wypłaty: przy szkodzie całkowitej Chubb przyjmuje wartość rzeczywistą, czyli uwzględniającą faktyczne zużycie maszyny (§ 15 ust. 2), a Warta – gdy maszyna ma więcej niż 5 lat (za młodszą płaci sumę ubezpieczenia bez potrącania zużycia, § 8 ust. 3 pkt 1 OWU C8042), więc odszkodowanie za zniszczoną maszynę może być niższe od ceny nowej. Za wartością odtworzeniową przemawiają słowo „zwyczajowo” w pytaniu i to, że przewidują ją wszystkie sprawdzone OWU (Chubb jako jedyną podstawę); KNF nie opublikowała klucza do tego pytania.",
+        "whyOthersWrong": {
+          "o1": "Wartość księgowa brutto to księgowa wartość początkowa maszyny (z ewentualnymi przeszacowaniami), czyli z definicji bez potrącania amortyzacji (tak definiują ją np. OWU Warty C8042, § 2 ust. 2 pkt 32); wartość pomniejszona o odpisy amortyzacyjne to wartość księgowa netto, według której środki trwałe wykazuje się w bilansie (art. 28 ust. 1 pkt 1 ustawy o rachunkowości). Opcja łączy więc dwa wykluczające się pojęcia, a kwota pomniejszona o amortyzację tym bardziej nie wystarczyłaby na kupno nowej maszyny.",
+          "o2": "Żadne ze sprawdzonych OWU (Chubb I/2026, Warta C8042) nie przewiduje wartości rynkowej jako podstawy sumy ubezpieczenia maszyn. Zużycie maszyny OWU uwzględniają dopiero przy ustalaniu wysokości szkody: Chubb – wartość rzeczywistą (odtworzeniową pomniejszoną o faktyczne zużycie) przy każdej szkodzie całkowitej (§ 15 ust. 2) oraz stopień zużycia przy zaniechaniu odtworzenia lub naprawy (§ 15 ust. 3), a Warta – wartość rzeczywistą przy szkodzie całkowitej maszyny starszej niż 5 lat (§ 8 ust. 3 pkt 1 lit. b tych OWU). Suma ustalona według wartości pomniejszonej o zużycie byłaby niższa od wartości odtworzeniowej, więc np. według OWU Chubb odszkodowanie zostałoby proporcjonalnie zmniejszone, jeżeli różnica przekracza 10% (§ 16 ust. 2).",
+          "o3": "Część OWU dopuszcza tę podstawę – Warta C8042 na równi z wartością odtworzeniową (§ 7 ust. 3 pkt 2) – ale inne, np. Chubb (§ 8 ust. 2), przewidują wyłącznie wartość odtworzeniową. Wartość księgowa brutto to księgowa wartość początkowa – cena nabycia lub koszt wytworzenia maszyny, powiększane o koszty jej ulepszenia (art. 31 ust. 1 ustawy o rachunkowości) – z ewentualnymi przeszacowaniami, a nie aktualna cena nowej maszyny; ponieważ suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela (Warta C8042, § 7 ust. 5), po wzroście cen odszkodowanie może nie wystarczyć na nową maszynę o podobnych parametrach. Dlatego lepszą odpowiedzią jest wartość odtworzeniowa, którą przewidują wszystkie sprawdzone OWU."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 2 pkt 7, § 8 ust. 2 i 3, § 15 ust. 2 i 3, § 16 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR „WARTA” S.A., symbol C8042 (obowiązują od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 32–34, § 7 ust. 3 i 5, § 8 ust. 3 pkt 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości",
+            "slug": "ustawa_rachunkowosc",
+            "provision": "art. 28 ust. 1 pkt 1, art. 31 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/1994/591",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "needs_review. Pytanie z praktyki (OWU), brak klucza KNF. Sprawdzone aktualne OWU: Chubb I/2026 (§ 8 ust. 2 – wyłącznie wartość odtworzeniowa) i Warta C8042 od 17.05.2026 (§ 7 ust. 3 – wartość odtworzeniowa albo wartość księgowa brutto na równi; dla KB zasada proporcji nie działa, gdy suma odpowiada ewidencji środków trwałych – § 7 ust. 10 pkt 1; przy szkodzie całkowitej maszyny do 5 lat wypłata = suma bez potrącania zużycia, powyżej 5 lat – wartość rzeczywista, § 8 ust. 3 pkt 1). Pomocniczo, bez potwierdzenia, że to wersje obecnie stosowane: Warunki ubezpieczenia maszyn od awarii UNIQA, indeks UK054/20/12/22 (https://www.uniqa.pl/dokumenty/WU_maszyn_od_awarii.pdf) – § 3 ust. 2: „jeżeli nie umówiono się inaczej” suma wg wartości nowej odtworzeniowej; OWU Maszyn Allianz PRMA-O03 (https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/duzy-biznes/maszynowe/PRMA-O03__01-19.pdf) – § 9 ust. 1 i § 10 ust. 1: suma i niedoubezpieczenie odnoszone do wartości odtworzeniowej (nowej). Żadne z tych OWU nie przewiduje wartości rynkowej. Zbieżne z kluczami KNF w q_001445 i q_002032 (suma wg wartości odtworzeniowej; przy szkodzie całkowitej wypłata wg wartości rzeczywistej – stąd zdanie godzące sumę z wysokością wypłaty). Wartość odtworzeniowa jest najlepiej uzasadniona, ale źródła nie wykluczają wartości księgowej brutto (opcja z wartością księgową brutto bez amortyzacji) – dlatego confidence medium i status needs_review.",
+      "changes": "Odpowiedź bez zmian (o4), status needs_review. Zgodnie z uwagami recenzenta: (1) z summary usunięto zdanie celu („tak by po zniszczeniu wystarczyła na jej odtworzenie”), a pierwsze zdanie whyCorrect przeformułowano (suma niższa od ceny nowej maszyny z góry wyklucza jej odkupienie z odszkodowania); dodano zdanie godzące sumę z wypłatą: przy szkodzie całkowitej Chubb przyjmuje wartość rzeczywistą (§ 15 ust. 2), Warta – dla maszyn powyżej 5 lat, młodszych płaci sumę bez potrącania zużycia (§ 8 ust. 3 pkt 1 lit. a i b C8042); ostatnie zdanie nie powołuje się już na cel z treści odpowiedzi, tylko na „zwyczajowo” i zgodność sprawdzonych OWU; (2) w opcji o wartości rynkowej proporcję z Chubb § 16 ust. 2 uzależniono od przekroczenia progu 10%; (3) w opcji o wartości księgowej brutto bez amortyzacji zamiast „historyczny koszt nabycia” – „księgowa wartość początkowa – cena nabycia lub koszt wytworzenia, powiększane o koszty ulepszenia (art. 31 ust. 1 ustawy o rachunkowości) – z ewentualnymi przeszacowaniami, a nie aktualna cena nowej maszyny”, zgodnie z definicją Warty § 2 ust. 2 pkt 32; (4) „każą podwyższyć sumę” → „każą niezwłocznie zmienić (dostosować) sumę” (dosłownie Chubb § 8 ust. 3). Dodatkowo pojęcie wartości księgowej netto w opcji o wartości księgowej brutto z amortyzacją oparto na art. 28 ust. 1 pkt 1 ustawy o rachunkowości (dodane źródło; późniejsze zmiany ustawy nie dotyczą art. 28 ust. 1 pkt 1 ani art. 31 ust. 1). Wszystkie postanowienia OWU ponownie przeczytane w pobranych PDF-ach (Chubb I/2026, Warta C8042), art. 824 § 1 k.c. i art. 28, 31 ustawy o rachunkowości – w bibliotece."
+    },
+    {
+      "id": "q_000605",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Okres odszkodowawczy w ubezpieczeniu utraty zysku to liczony od dnia szkody w mieniu czas, za który ubezpieczyciel pokrywa skutki przerwy lub zakłóceń w działalności, ograniczony maksymalnym okresem wskazanym w umowie.",
+        "whyCorrect": "Ubezpieczenie utraty zysku pokrywa finansowe skutki przerwy lub zakłóceń w działalności spowodowanych szkodą w mieniu; np. Sekcja II OWU Warty C8042 – ubezpieczenie utraty zysku brutto wskutek szkody w maszynach i urządzeniach – obejmuje utratę zysku brutto, czyli zysku razem z kosztami stałymi, które firma ponosi mimo przestoju, oraz zwiększone koszty działalności (§ 9 ust. 2 pkt 11, 13 i 14, § 10). Czas, za który płaci się takie odszkodowanie, wyznaczają OWU i umowa. OWU Warty C8042 definiują maksymalny okres odszkodowawczy jako okres rozpoczynający się w dniu powstania szkody w mieniu, w którym Warta odpowiada za utratę zysku brutto; powinien on obejmować czas potrzebny – przy całkowitym zniszczeniu mienia – na jego odtworzenie, wznowienie działalności i osiągnięcie obrotu, jaki firma miałaby, gdyby szkody nie było (§ 9 ust. 2 pkt 5). Sam okres odszkodowawczy to rzeczywisty czas przerwy lub zakłóceń, który zaczyna się w dniu powstania szkody i trwa, dopóki szkoda obniża obrót, nie dłużej jednak niż maksymalny okres odszkodowawczy (§ 9 ust. 2 pkt 9), i tylko za ten czas Warta pokrywa utratę zysku brutto (§ 11 ust. 1). Opis z pytania – najdłuższy czas wypłaty liczony od dnia szkody – to ściśle maksymalny okres odszkodowawczy, czyli górna granica okresu odszkodowawczego w ubezpieczeniu utraty zysku.",
+        "whyOthersWrong": {
+          "o1": "Okres prób i testów w ubezpieczeniu EAR (ubezpieczeniu ryzyk montażowych) to końcowa faza montażu, w której maszyny i instalacje uruchamia się i sprawdza – w OWU Warty C8392 tzw. próby gorące, czyli rozruch gorący i ruch próbny (§ 2 ust. 2 pkt 37, 42 i 44). Ochrona w tym czasie dotyczy szkód w montowanym mieniu i w tych OWU trwa najwyżej 4 tygodnie liczone od rozpoczęcia prób (§ 5 ust. 4 pkt 3, Klauzula 100 ust. 1), a nie od dnia szkody, i nie wyznacza czasu wypłaty odszkodowania za przerwę w działalności.",
+          "o3": "Okres ubezpieczenia – w ubezpieczeniu od ognia tak samo jak w innych ubezpieczeniach mienia – to wskazany w umowie czas, w którym ubezpieczyciel udziela ochrony, zwykle 12 miesięcy (np. OWU Warty C8042, § 16 ust. 1 i 2); w tym czasie musi zajść szkoda, ale nie liczy się go od dnia szkody. We wniosku o ubezpieczenie podaje się go jako odrębną pozycję obok maksymalnego okresu odszkodowawczego (§ 17 ust. 2 pkt 5 tych OWU), więc nie wyznacza on, jak długo pokrywa się skutki przerwy w działalności.",
+          "o4": "Przedawnienie to termin na dochodzenie roszczeń – roszczenia z umowy ubezpieczenia przedawniają się co do zasady z upływem trzech lat (art. 819 § 1 Kodeksu cywilnego). Nie jest to okres, za który wypłaca się odszkodowanie."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR „WARTA” S.A., symbol C8042 (obowiązują od 17 maja 2026 r.), Sekcja II – Ubezpieczenie Utraty zysku brutto wskutek Szkody w Maszynach i Urządzeniach, oraz postanowienia wspólne",
+            "slug": null,
+            "provision": "§ 9 ust. 2 pkt 5, 9, 11, 13 i 14, § 10, § 11 ust. 1, § 16 ust. 1 i 2, § 17 ust. 2 pkt 5",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR „WARTA” S.A., symbol C8392 (obowiązują od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 2 ust. 2 pkt 37, 42 i 44, § 5 ust. 4 pkt 3, Klauzula 100 ust. 1",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 819 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pojęcie z praktyki (OWU), brak definicji ustawowej. Pytanie opisuje ściśle „maksymalny okres odszkodowawczy”; odpowiedź używa nazwy ogólnej „okres odszkodowawczy”, co jest zgodne z praktyką rynkową (w OWU Warty okres odszkodowawczy jest z definicji ograniczony maksymalnym okresem odszkodowawczym). Uwaga: w pytaniu q_001436 (klucz KNF o3, sprawdzone w questions.json) okres odszkodowawczy w ubezpieczeniu przerw w działalności rozpoczyna się „od dnia następnego po wystąpieniu szkody”, a Warta C8042 – „w dniu powstania Szkody”; tu idziemy za treścią pytania i OWU Warty, różnica nie wpływa na wybór odpowiedzi.",
+      "changes": "Odpowiedź bez zmian (o2). Zgodnie z uwagą recenzenta (wymagana poprawka) w zdaniu 3 whyCorrect zamiast „powrót do dawnego poziomu obrotu” – „osiągnięcie obrotu, jaki firma miałaby, gdyby szkody nie było” (dosłownie § 9 ust. 2 pkt 5 C8042: „uzyskania Obrotu, jaki Ubezpieczający osiągnąłby, gdyby Szkoda w mieniu nie powstała”); dodano też „przy całkowitym zniszczeniu mienia”, jak w definicji. Poprawki opcjonalne: zdanie 1 nie nazywa już cytowanych OWU ogólnie „business interruption”, tylko wprost Sekcją II OWU C8042 – ubezpieczeniem utraty zysku brutto wskutek szkody w maszynach i urządzeniach; ostatnie zdanie mówi, że opis z pytania to ściśle maksymalny okres odszkodowawczy. whyOthersWrong i źródła bez zmian (ponownie sprawdzone w pobranych PDF-ach C8042 i C8392 oraz art. 819 § 1 k.c. w bibliotece). W notes dodano informację o różnicy co do początku okresu (q_001436)."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "batch": 30,
+  "questions": [
+    {
+      "id": "q_000546",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Zabezpieczenia pasywne (bierne) to rozwiązania budowlane, które ograniczają pożar samą swoją konstrukcją i odpornością ogniową, jak ściana oddzielenia przeciwpożarowego, a nie urządzenia, które muszą się uruchomić.",
+        "whyCorrect": "Zabezpieczenia pasywne nie wymagają uruchomienia, zasilania ani obsługi – działają dzięki temu, jak zbudowano obiekt. Ściana oddzielenia przeciwpożarowego jest elementem budynku, który zgodnie z § 243 ust. 1 rozporządzenia w sprawie warunków technicznych ogranicza rozprzestrzenianie się pożaru do sąsiednich stref pożarowych (strefą pożarową jest budynek albo jego część oddzielona elementami oddzielenia przeciwpożarowego lub pasem wolnego terenu) przez czas wynikający z wymaganej klasy odporności ogniowej. Klasa odporności ogniowej, np. REI 120, oznacza czas w minutach, przez jaki element zachowuje nośność (R), szczelność (E) i izolacyjność ogniową (I) – tak objaśnia te symbole tabela w § 227 ust. 1, a od ścian oddzielenia przeciwpożarowego wymaga się, zależnie od klasy odporności pożarowej budynku, od REI 60 (klasy „D” i „E”) do REI 240 (klasa „A”), co wynika z tabeli w § 243 ust. 3. Takie ściany wyznaczają strefy pożarowe (§ 238 ust. 1), a konstrukcyjnie samodzielne części budynku oddzielone taką ścianą od fundamentu do przekrycia dachu mogą być traktowane jako odrębne budynki (§ 221 ust. 1). Ponieważ ściana chroni bez udziału automatyki i ludzi, jest typowym przykładem ochrony biernej, którą ubezpieczyciele zwykle uwzględniają także w najgorszych scenariuszach szkody, w których pożar zatrzymuje dopiero ściana oddzielenia lub odstęp między budynkami.",
+        "whyOthersWrong": {
+          "o1": "Automatyczna instalacja tryskaczowa to stałe urządzenie gaśnicze, które musi samoczynnie zadziałać i podać wodę, więc jest zabezpieczeniem aktywnym; przepisy zaliczają stałe urządzenia gaśnicze do urządzeń przeciwpożarowych (§ 2 ust. 1 pkt 9 rozporządzenia MSWiA z 7 czerwca 2010 r.).",
+          "o2": "System sygnalizacji pożarowej z czujkami musi wykryć pożar i uruchomić alarm, czyli działa aktywnie; rozporządzenie MSWiA zalicza urządzenia systemu sygnalizacji pożarowej do urządzeń przeciwpożarowych (§ 2 ust. 1 pkt 9).",
+          "o3": "Hydranty wewnętrzne trzeba uruchomić i użyć do gaszenia, więc są zabezpieczeniem aktywnym; również należą do urządzeń przeciwpożarowych wymienionych w § 2 ust. 1 pkt 9 rozporządzenia MSWiA."
+        },
+        "sources": [
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 243 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 243 ust. 3 (tabela)",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 227 ust. 1 (oznaczenia R, E, I w tabeli)",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 238 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+            "slug": null,
+            "provision": "§ 221 ust. 1",
+            "url": "https://eli.gov.pl/eli/DU/2026/1579",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 czerwca 2010 r. w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów (t.j. Dz.U. 2023 poz. 822 ze zm.)",
+            "slug": null,
+            "provision": "§ 2 ust. 1 pkt 9",
+            "url": "https://eli.gov.pl/eli/DU/2010/719",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+            "slug": null,
+            "provision": "definicja MFL (ogień zatrzymuje tylko ściana ogniowa lub odstęp)",
+            "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Podział na zabezpieczenia czynne i bierne pochodzi z praktyki inżynierii pożarowej i oceny ryzyka; przepisy nie używają tych nazw, ale rozróżniają urządzenia przeciwpożarowe (§ 2 ust. 1 pkt 9 rozporządzenia MSWiA – „uruchamiane ręcznie lub samoczynnie”; nie zmieniony nowelizacjami Dz.U. 2024 poz. 1716 i 2026 poz. 1276) oraz budowlane elementy oddzielenia przeciwpożarowego (warunki techniczne, Dz.U. 2026 poz. 1579, obowiązujące od 1.12.2026). W dniu egzaminu (18.11.2025) obowiązywały stare warunki techniczne (t.j. Dz.U. 2022 poz. 1225) – bez wpływu na odpowiedź. Część źródeł (np. komentarze dr. P. Sikory) zakłada w MPL także zawiedzenie zabezpieczeń biernych – stąd „zwykle”.",
+      "changes": "Zgodnie z check2: (1) zastąpiono zawężoną definicję strefy pożarowej „(wydzielonej części budynku)” definicją z § 238 ust. 1 – strefą pożarową jest budynek albo jego część oddzielona elementami oddzielenia przeciwpożarowego lub pasem wolnego terenu (zmieniono też na „sąsiednich stref pożarowych”, jak w § 243 ust. 1); (2) „zależnie od rodzaju budynku” zmieniono na „zależnie od klasy odporności pożarowej budynku” i dopisano, że REI 60 dotyczy klas „D” i „E”, a REI 240 klasy „A” – tak jest zbudowana tabela w § 243 ust. 3 (sprawdzone w tekście Dz.U. 2026 poz. 1579). Pozostała treść, źródła i odpowiedź bez zmian."
+    }
+  ]
+}
