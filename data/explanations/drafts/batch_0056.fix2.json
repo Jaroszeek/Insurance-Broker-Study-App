@@ -1,0 +1,99 @@
+{
+  "batch": 56,
+  "questions": [
+    {
+      "id": "q_000633",
+      "finalOptionId": "o3",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Przy szkodzie całkowitej niedoubezpieczonego budynku ubezpieczonego w wartości odtworzeniowej ubezpieczyciel wypłaca – jeżeli nie umówiono się inaczej – najwyżej sumę ubezpieczenia, tu 5 mln zł, bo szkoda liczona według kosztu odbudowy (8 mln zł) ją przekracza.",
+        "whyCorrect": "Budynek ubezpieczono w wartości odtworzeniowej, czyli według kosztu odbudowy nowego obiektu, więc szkodę liczy się bez potrącania zużycia (§ 18 ust. 1 pkt 1 OWU PZU; § 15 ust. 2 OWU Chubb) – przy szkodzie całkowitej wynosi ona 8 mln zł, a zużycie 20% nie wyklucza takiego ubezpieczenia (np. OWU Generali dopuszczają wartość odtworzeniową przy zużyciu do 50%, § 9 ust. 1 pkt 3). Jeżeli nie umówiono się inaczej, suma ubezpieczenia stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego; podobnie § 19 ust. 1 OWU PZU i § 27 ust. 2 OWU Generali), więc z 8 mln zł szkody ubezpieczyciel wypłaci najwyżej 5 mln zł. Budynek jest przy tym niedoubezpieczony (suma ubezpieczenia jest niższa od jego wartości), a OWU co do zasady przewidują wtedy zasadę proporcji, czyli obniżenie odszkodowania w stosunku sumy ubezpieczenia do wartości mienia (§ 19 ust. 11 OWU PZU; § 16 ust. 2 OWU Chubb; § 28 OWU Generali) – przy tej szkodzie całkowitej daje ona ten sam wynik: 8 mln × 5/8 = 5 mln zł. Proporcja realnie obniża odszkodowanie poniżej sumy ubezpieczenia przy szkodzie częściowej (np. szkoda 2 mln zł × 5/8 = 1,25 mln zł) i dlatego KNF w kluczu do pytania egzaminacyjnego z 13.10.2020 r. wiąże zasadę proporcji ze szkodą częściową. Rachunek zakłada odbudowę budynku; przy rezygnacji z odbudowy niektóre OWU każą liczyć szkodę z potrąceniem zużycia, czyli według wartości rzeczywistej (§ 19 ust. 4 i 5 OWU PZU; § 15 ust. 2 OWU Chubb), ale pytanie tego nie zakłada.",
+        "whyOthersWrong": {
+          "o1": "4 mln zł wychodzi, gdy od wartości odtworzeniowej odejmie się zużycie (8 mln × 80% = 6,4 mln zł) i dopiero potem zastosuje proporcję 5/8. Przy ubezpieczeniu w wartości odtworzeniowej i odbudowie zużycia się nie potrąca, więc szkoda wynosi 8 mln zł, a skoro przekracza ona sumę ubezpieczenia, odszkodowanie to 5 mln zł.",
+          "o2": "6,4 mln zł to wartość rzeczywista budynku (8 mln × 80%), a tu ubezpieczono go w wartości odtworzeniowej. Kwota ta przekracza też sumę ubezpieczenia 5 mln zł, która – jeżeli nie umówiono się inaczej – jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 KC).",
+          "o4": "8 mln zł to pełna wartość odtworzeniowa budynku. Jeżeli nie umówiono się inaczej, ubezpieczyciel odpowiada najwyżej do sumy ubezpieczenia, czyli 5 mln zł (art. 824 § 1 KC), a budynek był niedoubezpieczony."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+            "slug": null,
+            "provision": "§ 18 ust. 1 pkt 1; § 19 ust. 1, 4, 5 i 11",
+            "url": "https://pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 15 ust. 2; § 16 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)",
+            "slug": null,
+            "provision": "§ 9 ust. 1 pkt 3; § 27 ust. 2; § 28",
+            "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z kluczami odpowiedzi z zakresu ubezpieczenia, egzamin brokerski 13.10.2020 r., zestaw I",
+            "slug": null,
+            "provision": "pyt. 33 „Zasada proporcji ma zastosowanie w przypadku:” (odpowiedź wzorcowa: szkoda częściowa)",
+            "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Pytania%20egzaminacyjne%20z%20kluczami%20odpowiedzi%20z%20zakresu%20ubezpieczenia%20zestaw%20I_71293.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zgodnie z uwagą sprawdzającego odwrócono kolejność argumentów: summary i zdanie 2 whyCorrect opierają wynik na górnej granicy sumy ubezpieczenia (art. 824 § 1 KC z zastrzeżeniem „jeżeli nie umówiono się inaczej”; dodano zgodne z nim § 19 ust. 1 OWU PZU i § 27 ust. 2 OWU Generali), a zasada proporcji jest podana dalej, „co do zasady”, jako rachunek dający przy tej szkodzie całkowitej ten sam wynik. Dodano zdanie, że proporcja realnie obniża odszkodowanie przy szkodzie częściowej i że KNF w kluczu z 13.10.2020 r. (zestaw I pyt. 33, zestaw II pyt. 52; odpowiedź wzorcowa: szkoda częściowa) wiąże ją ze szkodą częściową – źródło KNF dopisane do sources. W wyjaśnieniu dla 4 mln zł dopisano, że szkoda 8 mln zł przekracza sumę ubezpieczenia; z wyjaśnienia dla 6,4 mln zł usunięto zbędne „pomija niedoubezpieczenie”. Wszystkie postanowienia OWU ponownie sprawdzone w tekstach pobranych PDF (PZU § 18, § 19; Chubb § 15, § 16; Generali § 9, § 27, § 28), art. 824 § 1 KC w research/law/kodeks_cywilny/text.txt; klucz KNF w data/questions.json (q_001910).",
+      "notes": "Zadanie rachunkowe bez klucza KNF. Wynik 5 mln zł jest odporny na metodę: górna granica sumy ubezpieczenia daje 5 mln zł; proporcja przy szkodzie liczonej w wartości odtworzeniowej też 5 mln zł. Dopiero łączne założenie rezygnacji z odbudowy (szkoda 6,4 mln zł wg § 19 ust. 5 OWU PZU) i proporcji daje 4 mln zł – pytanie tego nie sugeruje, a KNF w q_001406/q_001899 potrąca zużycie tylko przy wyraźnym „nie poddano odbudowie”. Wyjątki od proporcji: PZU § 19 ust. 13 (m.in. wartość do 120% sumy), Chubb § 16 ust. 2 (niedoubezpieczenie do 10%) – tu wartość to 160% sumy. Wyszukiwanie na generali.pl (19.12.2026) nie wykazało nowszych OWU mienia od wszystkich ryzyk niż wersja od 20.01.2022 r. (poprzednia obowiązywała do 19.01.2022 r.)."
+    },
+    {
+      "id": "q_000639",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": false,
+      "explanation": {
+        "summary": "Przy ubezpieczeniu w wartości rzeczywistej szkoda całkowita to wartość odtworzeniowa minus zużycie (8 mln × 60% = 4,8 mln zł), a wyższa suma ubezpieczenia (5 mln zł) nie zwiększa odszkodowania.",
+        "whyCorrect": "Wartość rzeczywista to wartość odtworzeniowa (koszt odbudowy nowego obiektu) pomniejszona o stopień zużycia technicznego (§ 2 pkt 74 OWU PZU; podobnie § 2 ust. 19 pkt 3 OWU Chubb), a przy ubezpieczeniu w tej wartości według niej ustala się szkodę (§ 18 ust. 1 pkt 3 OWU PZU; § 15 ust. 4 OWU Chubb): 8 mln zł × (100% − 40%) = 4,8 mln zł. Suma ubezpieczenia 5 mln zł jest wyższa od tej wartości, czyli występuje nadubezpieczenie, a wtedy ubezpieczyciel odpowiada tylko do faktycznej wartości mienia – tej, według której ustalono sumę ubezpieczenia, tu rzeczywistej, czyli 4,8 mln zł (§ 19 ust. 10 OWU PZU) – czyli do wysokości faktycznej szkody (§ 16 ust. 3 OWU Chubb). Wynika to z zasady odszkodowawczej: o ile nie umówiono się inaczej, suma pieniężna wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody (art. 824[1] § 1 Kodeksu cywilnego). Odszkodowanie wynosi więc 4,8 mln zł.",
+        "whyOthersWrong": {
+          "o1": "Suma ubezpieczenia to – jeżeli nie umówiono się inaczej – górna granica odpowiedzialności ubezpieczyciela (art. 824 § 1 KC), a nie kwota należna automatycznie. Skoro szkoda wynosi 4,8 mln zł, a strony nie umówiły się inaczej, wypłata 5 mln zł przekraczałaby szkodę (art. 824[1] § 1 KC).",
+          "o3": "8 mln zł to wartość odtworzeniowa (nowa), właściwa dla ubezpieczenia w wartości odtworzeniowej. Tu budynek ubezpieczono w wartości rzeczywistej, więc trzeba odjąć 40% zużycia; ponadto kwota ta przekracza sumę ubezpieczenia.",
+          "o4": "3 mln zł wychodzi przez błędne odjęcie 40% zużycia od sumy ubezpieczenia (5 mln × 60%) albo przez błędne zastosowanie proporcji 5/8 do szkody 4,8 mln zł. Zużycie odejmuje się od wartości odtworzeniowej, a niedoubezpieczenia tu nie ma, bo sumę ubezpieczenia porównuje się z wartością rzeczywistą (4,8 mln zł), a nie odtworzeniową – suma nawet ją przewyższa."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 824 § 1; art. 824[1] § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+            "slug": null,
+            "provision": "§ 2 pkt 74; § 18 ust. 1 pkt 3; § 19 ust. 10",
+            "url": "https://pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 2 ust. 19 pkt 3; § 15 ust. 4; § 16 ust. 3",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zgodnie z uwagą sprawdzającego w wyjaśnieniu dla 5 mln zł dodano zastrzeżenie „jeżeli nie umówiono się inaczej” i powołanie art. 824 § 1 KC (dopisany też do sources; brzmienie sprawdzone w research/law/kodeks_cywilny/text.txt). W whyCorrect doprecyzowano dwuznaczny zwrot o nadubezpieczeniu: chodzi o wartość, według której ustalono sumę ubezpieczenia (tu rzeczywistą) – zgodnie z § 19 ust. 10 OWU PZU; przy definicji z OWU Chubb dodano „podobnie”, bo § 2 ust. 19 pkt 3 opisuje wartość rzeczywistą jako koszt przywrócenia do stanu sprzed szkody z uwzględnieniem zużycia. W wyjaśnieniu dla 3 mln zł dopisano drugą pułapkę (proporcja 5/8 zastosowana do 4,8 mln zł) i dlaczego niedoubezpieczenia tu nie ma. Postanowienia OWU ponownie sprawdzone w tekstach pobranych PDF.",
+      "notes": "Zadanie rachunkowe bez klucza KNF; definicja wartości rzeczywistej z OWU i zasada odszkodowawcza (art. 824[1] § 1 KC, dyspozytywna) dają jednoznaczny wynik 4,8 mln zł."
+    }
+  ]
+}

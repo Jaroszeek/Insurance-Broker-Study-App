@@ -1,0 +1,21 @@
+{
+ "batch": 6,
+ "results": [
+  {
+   "id": "q_000013",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano w bibliotece (kodeks_morski, t.j. Dz.U. 2023 poz. 1309): art. 260 § 1 przytoczony dosłownie i przesądza odpowiedź („szkodę ponosi ten, kto jej doznał”); art. 258 § 1, art. 259 § 1, art. 260 § 2, art. 250 § 1, art. 252 § 1 i art. 323 mówią to, co im przypisano. Jedyna zmiana po tekście jednolitym (DU/2026/1004, w życiu od 2026-08-27) dodaje tylko art. 37a – potwierdzone też w wykazie aktów zmieniających w API ELI. Trzy pozostałe opcje wyjaśnione poprawnie (tonaż – brak takiej reguły; wyższa szkoda – brak takiej reguły; podział proporcjonalny – tylko przy winie kilku statków według stopnia winy albo w awarii wspólnej według wartości statku, ładunku i frachtu). Poprawki z poprzedniej rundy wprowadzone: siła wyższa opisana trzema cechami (bez przypisywania przepisu), awaria wspólna zgodnie z art. 250 § 1. Forma poprawna: summary jedno zdanie, whyCorrect 4 zdania, brak odwołań do liter, adres ELI działa (HTTP 200).",
+   "suggestedFix": "Bez zmian. Status confirmed."
+  },
+  {
+   "id": "q_000028",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": true,
+   "problems": "Tekst po poprawce jest zgodny ze źródłami i nie zawyża pewności; odpowiedź wymaga statusu needs_review (nie confirmed). Zweryfikowano w pobranych na nowo OWU (oba adresy HTTP 200): PZU CAR/EAR – § 4 ust. 1 (ochrona na terenie budowy określonym w umowie), § 5 ust. 1 (szkody powstałe „w okresie i miejscu ubezpieczenia”), § 18 ust. 2 (nie wcześniej niż rozpoczęcie prac lub zakończenie wyładunku na terenie budowy, „które z tych zdarzeń nastąpiło wcześniej”), Klauzula nr 220 „Transport lądowy” („za opłatą dodatkowej składki”), Klauzula 50/50 (polisa cargo, 120 dni, warunek wypłaty pozostałych 50% przez ubezpieczyciela cargo); wersję OWU potwierdza karta produktu PZU (item/1568778). Warta C8392 – § 4 ust. 1, § 5 ust. 1, § 5 ust. 4 pkt 12 (transport według Klauzuli 220 do 5% sumy ubezpieczenia, nie więcej niż 500 000 PLN), § 5 ust. 9 (klauzula niewymieniona w dokumencie ubezpieczenia nie ma zastosowania), § 25 ust. 3 (dopisane „zależnie od tego, co nastąpi wcześniej” jest zgodne z brzmieniem), Klauzula 220 ust. 1 (transport w RP od producenta na teren budowy), § 34 ust. 5 (umowy zawierane od 17 maja 2026 r.). Art. 822 § 1 KC zgodny (t.j. Dz.U. 2026 poz. 795). Uwagi check2 wprowadzone (uzasadnienie z miejsca ubezpieczenia, nie z początku odpowiedzialności; osoba uprawniona z umowy przewozu; nowe źródła). Dlaczego answerUncertain: brak klucza KNF, a OWU się różnią – w Warcie Klauzula 220 należy do klauzul podstawowych („ujęte w podstawowym zakresie ochrony”), więc typowa polisa Warty pokryłaby część szkody do limitu, wbrew dosłownej treści odpowiedzi. Odpowiedź pozostaje najlepiej uzasadniona: pozostałe trzy opcje są błędne w każdym OWU, a dodatkowo sprawdzone OWU InterRisk (Klauzula nr 220, za dodatkową składką), Chubb (Klauzula 220 Transport) i Wiener (Klauzula nr 113) także traktują transport jako rozszerzenie – określenie „typowa konstrukcja” jest uzasadnione. Drobne (styl, bez wpływu na poprawność): przy opcji o połowie szkody „tylko w klauzuli 50/50 (OWU PZU)” można odczytać tak, jakby klauzulę 50/50 miało wyłącznie PZU, a występuje ona też w innych OWU (np. Chubb).",
+   "suggestedFix": "Status needs_review (answerUncertain). Tekstu merytorycznie nie zmieniać. Opcjonalnie przy opcji o połowie szkody: „Podział po połowie występuje tylko w klauzuli 50/50 (np. w OWU PZU), która dotyczy sytuacji, gdy istnieje także polisa cargo…” – reszta zdania bez zmian."
+  }
+ ]
+}

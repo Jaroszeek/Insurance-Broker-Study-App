@@ -1,0 +1,21 @@
+{
+  "batch": 31,
+  "results": [
+    {
+      "id": "q_000282",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (funkcja aktuarialna) poprawna i pewna: pytanie to niemal dosłowne połączenie art. 66 ust. 2 pkt 1 i pkt 10 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (t.j. DU/2025/1526). Sprawdzono art. 3 ust. 1 pkt 23, 26 lit. a i 46, art. 56 ust. 1, 57 ust. 2 pkt 1, 60, 64 ust. 1–2, 65 ust. 1–3, 66 ust. 2 pkt 1, 9 i 10, 67 ust. 1, 68 ust. 1–2, 224 ust. 1 i 277 ust. 1: istnieją i mają podaną treść. Zmiany DU/2026/846 (tylko art. 35 ust. 6b), DU/2026/176 (art. 81, od 2027 r.) i DU/2026/644 (od 2030 r.) ich nie dotyczą. Uzasadnienia pozostałych trzech odpowiedzi poprawne. Link ELI działa. Błąd: ostatnie zdanie whyCorrect mówi, że funkcja aktuarialna jest „jedną z czterech funkcji, z których składa się system zarządzania zakładem”. To nieścisłe. Art. 3 ust. 1 pkt 46 mówi o systemie „obejmującym” te cztery funkcje, a art. 45 ust. 3 wymienia dalsze obowiązkowe elementy systemu zarządzania: strukturę organizacyjną z jasno podzielonymi zakresami odpowiedzialności, skuteczny system przekazywania informacji i zgodność z pozostałymi wymaganiami rozdziału. Zdanie sugeruje, że system zarządzania to wyłącznie cztery funkcje. Przeczy też uzasadnieniu dla funkcji audytu wewnętrznego w tym samym wyjaśnieniu, które za art. 65 ust. 1 mówi o „innych elementach systemu zarządzania”.",
+      "suggestedFix": "W ostatnim zdaniu whyCorrect zamienić „jedną z czterech funkcji, z których składa się system zarządzania zakładem (system zapewniający jego prawidłowe i ostrożne zarządzanie)” na „jedną z czterech funkcji należących do systemu zarządzania zakładem (systemu, który zapewnia jego prawidłowe i ostrożne zarządzanie)”. Reszta zdania bez zmian: „…obok funkcji zarządzania ryzykiem, zgodności z przepisami i audytu wewnętrznego (art. 3 ust. 1 pkt 46); osoby nadzorujące te funkcje ustawa zalicza do osób pełniących kluczowe funkcje (art. 3 ust. 1 pkt 26 lit. a ustawy).”"
+    },
+    {
+      "id": "q_000349",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (tak, z wyjątkiem działu I grupy 3) jest jedyną możliwą do obrony. Art. 276 ust. 7 i 8 oraz art. 277 ust. 3 pkt 6 ustawy o działalności ubezpieczeniowej i reasekuracyjnej przewidują umowy na życie, w których ryzyko lokaty ponosi ubezpieczający. Art. 3 ust. 1 pkt 50 i art. 276 ust. 9 wiążą UFK z działem I grupą 3. Żadna inna odpowiedź nie da się pogodzić z tymi przepisami, więc answerUncertain=false. Zastrzeżenie „co do zasady” i opis świadczenia gwarantowanego (art. 276 ust. 8 w zw. z ust. 4 pkt 3–6) oddają przepisy wiernie. Cytaty z załącznika (dział I grupa 3), art. 276 ust. 7 i art. 277 ust. 3 pkt 6 są zgodne z tekstem. Uzasadnienia pozostałych trzech odpowiedzi są poprawne i kompletne. Zmiany po t.j. DU/2025/1526 (DU/2026/846, DU/2026/176, DU/2026/644) nie dotyczą art. 3 ust. 1 pkt 50, art. 276, art. 277 ani załącznika. Link ELI działa. Drobne uwagi bez wpływu na poprawność: (1) w summary i w dwóch uzasadnieniach błędnych odpowiedzi grupa 3 jest skrócona do umów „opartych na indeksach”, bez „lub inne wartości bazowe”; pełny cytat załącznika jest jednak w whyCorrect, a art. 276 ust. 7 używa tego samego skrótu; (2) parafraza definicji UFK pomija, że fundusz „stanowi rezerwę” tworzoną ze składek; (3) zasadę ostrożnego inwestora powołano jako art. 276 ust. 1–4, choć ust. 1 definiuje ją przez ust. 2–5, 7 i 8; (4) twierdzenie, że świadczenia należą się niezależnie od wyników lokat, nie ma przepisu (można dodać art. 805 § 1 k.c.); (5) whyCorrect ma 6 zdań, czyli górną granicę, a zdania 4 i 6 są bardzo długie.",
+      "suggestedFix": "Opcjonalnie: w summary „(na życie z ubezpieczeniowym funduszem kapitałowym lub opartych na indeksach)” zamienić na „(na życie z ubezpieczeniowym funduszem kapitałowym lub opartych na indeksach albo innych wartościach bazowych)”. W zdaniu o UFK: „wydzielony fundusz aktywów, stanowiący rezerwę tworzoną ze składek i inwestowany w sposób określony w umowie (art. 3 ust. 1 pkt 50)”."
+    }
+  ]
+}

@@ -14,7 +14,7 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 | 5 | Biblioteka prawa | GOTOWY | każdy akt: źródło, data, status |
 | 6 | Próbka wyjaśnień | GOTOWY 2026-12-16 (2 iteracje, docs/RAPORT_ETAP6.md) | 30 pytań bez błędów merytorycznych |
 | 7 | Aplikacja | GOTOWY | testy+lint, emulator API 35, zrzuty obu motywów |
-| 8 | Wyjaśnienia (30 agentów) | W TOKU: seria 1 dokończenie (run wf_015beaf4-630) + seria 2 (run wf_c76487af-bad) równolegle | 100% pytań, audyt 150 < 2% błędów |
+| 8 | Wyjaśnienia (30 agentów) | W TOKU: serie 1–3 równolegle (runy wf_cda9390c-df6, wf_b43ae9b1-7a2, wf_b1400acb-00b) | 100% pytań, audyt 150 < 2% błędów |
 | 9 | Wydanie | przygotowane: keystore poza repo, APK release (R8) działa | podpisany APK, release v1.0.0, docs/REVIEW.md |
 
 ## Decyzje
@@ -166,4 +166,8 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
   Wznowienie serii 1: `data/tasks/expl_args_series1_resume.json` (67 paczek po check1, 7 częściowych).
 - Kontroler: najpierw najmocniejszy model (`fable`), a gdy agent nie odpowie (np. limit) – model sesji (Opus 5.5); etykieta
   agenta dostaje wtedy dopisek „(fallback)”. Opisane w raporcie końcowym.
+- 2026-12-19 ok. 01:03 sesja Claude Code została przerwana; serie wznowiono przez `resumeFromRunId`. O 12:54 ponownie
+  wyczerpał się limit Fable (reset 2026-12-25); agenci Fable nie zwracali wyniku (wisieli), więc runy zatrzymano i wznowiono
+  przez `resume_state.py ... --session-checker`: pozostałe kontrole i kontrole prawne idą na Opus 5.5 (najmocniejszy dostępny
+  model). Skrypty z wbudowanymi argumentami: `data/tasks/explain_s{1,2,3}_resume.js` (args za duże do wklejenia).
 - Klucz podpisu: `C:\Users\jasio\Desktop\Claude Projects\BrokerStudyKeystore\` (poza repo).

@@ -1,0 +1,30 @@
+{
+  "batch": 178,
+  "questions": [
+    {
+      "id": "q_001696",
+      "finalOptionId": "o1",
+      "verdict": "key_correct",
+      "lawChange": null,
+      "explanation": {
+        "summary": "Prawo żądania zmiany składki z powodu ujawnienia okoliczności, która istotnie zmienia prawdopodobieństwo wypadku (art. 816 k.c.), nie dotyczy ubezpieczeń na życie.",
+        "whyCorrect": "Art. 816 Kodeksu cywilnego pozwala każdej ze stron umowy ubezpieczenia (ubezpieczycielowi i ubezpieczającemu, czyli temu, kto zawiera umowę i płaci składkę) żądać odpowiedniej zmiany wysokości składki, gdy ujawni się okoliczność istotnie zmieniająca prawdopodobieństwo wypadku, czyli szansę, że zajdzie zdarzenie objęte ubezpieczeniem. Ostatnie zdanie tego przepisu stanowi wprost: „Przepisu tego nie stosuje się do ubezpieczeń na życie”. Stwierdzenie, że takie żądanie nie ma zastosowania do ubezpieczeń na życie, powtarza więc to ustawowe wyłączenie i jest odpowiedzią wskazaną w kluczu KNF. W praktyce oznacza to, że w umowie na życie ubezpieczyciel nie może na podstawie art. 816 podnieść składki np. dlatego, że ujawniło się pogorszenie stanu zdrowia ubezpieczonego. Przepis ma dziś to samo brzmienie co w dniu egzaminu.",
+        "whyOthersWrong": {
+          "o2": "To zdanie prawie dosłownie powtarza pierwsze zdanie art. 816 k.c., więc pytanie jest nieprecyzyjne, ale według klucza KNF nie jest to właściwa odpowiedź. Przepis nie mówi, że samo prawo żądania przysługuje od chwili zajścia okoliczności, tylko że od tej chwili (nie wcześniej niż od początku bieżącego okresu ubezpieczenia) może obowiązywać zmieniona składka; zdanie to pomija też, że w ubezpieczeniach na życie tego prawa w ogóle nie ma.",
+          "o3": "Art. 816 k.c. przyznaje prawo żądania zmiany składki „każdej ze stron”, a nie tylko ubezpieczycielowi. Ubezpieczający może żądać obniżenia składki, gdy ujawniona okoliczność istotnie zmniejsza prawdopodobieństwo wypadku.",
+          "o4": "Prawo to nie przysługuje wyłącznie ubezpieczającemu, bo art. 816 k.c. mówi o „każdej ze stron”. Ubezpieczyciel może żądać podwyższenia składki, gdy ujawniona okoliczność istotnie zwiększa prawdopodobieństwo wypadku."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 816",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Prawo się nie zmieniło: art. 816 k.c. ma to samo brzmienie w t.j. Dz.U. 2026 poz. 795 (stan prawny 2026-05-19); jedyna późniejsza nowelizacja k.c. w bibliotece (Dz.U. 2026 poz. 507, wejście w życie 2028-11-01) nie dotyczy art. 816. Klucz A potwierdzony w obu arkuszach z 2023-02-07 (zestaw I nr 48, zestaw II nr 88); treść opcji zgodna z odczytem arkusza (data/questions_raw/2023-02-07_I.json). PYTANIE NIEJEDNOZNACZNE: opcja o2 niemal dosłownie odtwarza zdanie pierwsze art. 816 i merytorycznie też jest prawdziwa (dlatego wybrał ją writer). Klucz KNF wskazuje wyłączenie ze zdania trzeciego, które jest literalnie prawdziwe, więc klucz nie jest błędny i zostaje (o1). Jedyne różnice przemawiające przeciw o2 są subtelne: o2 wiąże „poczynając od chwili…” z samym prawem żądania zamiast z okresem, od którego zmienia się składka, oraz pomija wyjątek dla ubezpieczeń na życie. Sugestia: w statusNote zaznaczyć, że druga z tych opcji również oddaje treść przepisu."
+    }
+  ]
+}

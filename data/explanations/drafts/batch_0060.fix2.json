@@ -1,0 +1,52 @@
+{
+  "batch": 60,
+  "questions": [
+    {
+      "id": "q_000534",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Gwarancja warunkowa to gwarancja, z której gwarant płaci dopiero wtedy, gdy beneficjent spełni i udokumentuje warunki określone w jej treści, a ta nazwa nie jest synonimem gwarancji pośredniej, odwołalnej ani nieodwołalnej.",
+        "whyCorrect": "Gwarancje dzieli się według kilku niezależnych kryteriów i każda z tych nazw opisuje inną cechę gwarancji. W ogólnych warunkach umów o udzielanie gwarancji ubezpieczeniowych Warty (C7164) ze względu na charakter zobowiązania gwaranta gwarancje są warunkowe albo bezwarunkowe (§ 5 ust. 1): warunkowa to zobowiązanie do zapłaty zależne od spełnienia warunków określonych w gwarancji, np. przedstawienia orzeczenia sądu albo protokołów odbioru prac (§ 6 ust. 1 i 3), a bezwarunkowa jest płatna na samo pisemne wezwanie do zapłaty spełniające wymogi formalne (§ 6 ust. 4). Te same OWU osobno dzielą gwarancje na odwołalne i nieodwołalne (§ 7), czyli według tego, czy gwarant może cofnąć zobowiązanie bez zgody beneficjenta (podmiotu uprawnionego do otrzymania zapłaty z gwarancji). Jeszcze inny, ustawowy podział gwarancji ubezpieczeniowych na bezpośrednie i pośrednie zawiera załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej (dział II, grupa 15); dotyczy on tego, komu gwarant płaci – w gwarancji pośredniej beneficjentem jest inny gwarant, który sam wcześniej zapłacił z gwarancji pierwotnej. Gwarancja warunkowa może więc być jednocześnie np. nieodwołalna i bezpośrednia, dlatego żadna z tych nazw nie jest jej synonimem; w literaturze o gwarancjach bankowych gwarancję warunkową nazywa się natomiast także dokumentową.",
+        "whyOthersWrong": {
+          "o1": "Gwarancja pośrednia to – obok bezpośredniej – rodzaj gwarancji ubezpieczeniowej wymieniony w załączniku do ustawy o działalności ubezpieczeniowej i reasekuracyjnej (dział II, grupa 15): gwarant płaci w niej innemu gwarantowi, który wcześniej sam zapłacił beneficjentowi z gwarancji pierwotnej. Ta nazwa opisuje układ podmiotów, a nie warunki wypłaty, więc gwarancja pośrednia może być zarówno warunkowa, jak i bezwarunkowa.",
+          "o3": "Odwołalność oznacza, że gwarant może cofnąć zobowiązanie w sytuacjach opisanych w treści gwarancji (§ 7 ust. 2 OWU Warty C7164), a to inne kryterium niż warunki wypłaty. Gwarancja warunkowa może być odwołalna albo nieodwołalna.",
+          "o4": "Gwarancji nieodwołalnej nie można bez zgody beneficjenta odwołać ani zmienić tak, by ograniczyć zobowiązanie gwaranta (§ 7 ust. 3 OWU Warty C7164); nie mówi to nic o warunkach wypłaty. Gwarancja nieodwołalna może być zarówno warunkowa, jak i bezwarunkowa."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Umów o udzielanie gwarancji ubezpieczeniowych TUiR „WARTA” S.A., symbol C7164 (umowy zawierane od 17 maja 2026 r.)",
+            "slug": null,
+            "provision": "§ 5 ust. 1; § 6 ust. 1–4; § 7 ust. 1–3",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Gwarancji_Ubezpieczeniowych_C7164.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "załącznik, dział II, grupa 15",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Różycki, „Gwarancje ubezpieczeniowe jako instrument ochrony interesów jednostek samorządu terytorialnego”, Prace Naukowe Akademii Ekonomicznej we Wrocławiu nr 1083, 2005",
+            "slug": null,
+            "provision": "pkt 3 „Rodzaje gwarancji”, s. 579–580",
+            "url": "https://dbc.wroc.pl/Content/131186/Rozycki_Gwarancje_ubezpieczeniowe_jako_instrument.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "E. Gubernat, „Gwarancje bankowe w obrocie gospodarczym”, Prace Naukowe Uniwersytetu Ekonomicznego we Wrocławiu nr 12, 2008",
+            "slug": null,
+            "provision": "tabela 1, s. 86",
+            "url": "https://www.dbc.wroc.pl/Content/124772/Gubernat_Gwarancje_bankowe_w_obrocie.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "OWU Warty C7164 (wersja dla umów od 17.05.2026, § 26) pobrano ponownie i odczytano § 5 ust. 1, § 6 ust. 1–4, § 7 ust. 1–3 – zgodne z tekstem. Podział gwarancji ubezpieczeniowej na bezpośrednią i pośrednią odczytano w bibliotece (ustawa_dzialalnosc_ubezpieczeniowa, t.j. Dz.U. 2025 poz. 1526, załącznik, dział II, grupa 15); późniejsze zmiany (Dz.U. 2026 poz. 176, 644, 846) nie dotyczą załącznika. Sam załącznik tylko wymienia oba rodzaje; znaczenie gwarancji pośredniej (beneficjentem jest inny gwarant, który zapłacił z gwarancji pierwotnej) pochodzi z P. Różyckiego, s. 580, który powołuje się na analogiczny załącznik do uchylonej ustawy z 2003 r. Synonim „dokumentowa” – E. Gubernat, s. 86 (o gwarancjach bankowych). Adres ELI ustawy odpowiadał niestabilnie (HTTP 500) – jest zgodny z INDEX.md.",
+      "changes": "Usunięto art. 81 ust. 1 Prawa bankowego i wywód, że gwarancja pośrednia to kwestia, czy gwarant płaci sam, czy przez inny bank (to mylące – zwrot z art. 81 dotyczy sposobu spełnienia świadczenia z gwarancji bankowej). W czwartym zdaniu whyCorrect i w o1 opisano gwarancję pośrednią zgodnie z ustawowym podziałem (załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, dział II, grupa 15) i literaturą (Różycki: gwarant płaci innemu gwarantowi, który zapłacił z gwarancji pierwotnej); dodano te źródła. Piąte zdanie: „nieodwołalna i bezpośrednia” zamiast „wykonywana bezpośrednio”, plus właściwy synonim gwarancji warunkowej – „dokumentowa” (Gubernat, s. 86). Beneficjent: „podmiot uprawniony do otrzymania zapłaty z gwarancji”. Odpowiedź o2 bez zmian."
+    }
+  ]
+}

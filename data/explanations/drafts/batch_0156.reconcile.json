@@ -1,0 +1,46 @@
+{
+  "batch": 156,
+  "questions": [
+    {
+      "id": "q_001472",
+      "finalOptionId": "o4",
+      "verdict": "key_correct",
+      "nonLegal": true,
+      "confidence": "medium",
+      "lawChange": null,
+      "explanation": {
+        "summary": "Ubezpieczenie utraty zysku pokrywa utracony zysk brutto i dodatkowe wydatki ponoszone po szkodzie po to, żeby utrzymać działalność, ale nie obejmuje zwiększenia straty wywołanego decyzjami organów władzy, które opóźniają lub ograniczają odbudowę mienia, np. kosztów wynikających z decyzji środowiskowej wydanej w trakcie odbudowy.",
+        "whyCorrect": "Ubezpieczenie utraty zysku (ang. business interruption, BI) wyrównuje stratę finansową z przerwy w działalności, której bezpośrednią przyczyną jest szkoda w mieniu, ale ogólne warunki ubezpieczenia (OWU) wyłączają z ochrony tę część straty, którą powiększają decyzje organów władzy. OWU utraty zysku PZU (uchwała nr UZ/137/2026) w § 5 ust. 1 pkt 6 wyłączają utracony zysk powstały wskutek działań lub zaniechań, w tym decyzji, właściwych władz lub organów, które opóźniają lub uniemożliwiają odbudowę zniszczonego mienia albo dalsze prowadzenie działalności. Podobnie OWU Utraty Zysku Chubb (I/2026) w § 8 ust. 2 pkt 6 lit. a wyłączają stratę powiększoną w okresie odszkodowawczym na skutek decyzji władz, która uniemożliwia lub opóźnia odbudowę, a OWU mienia i utraty zysku brutto Warty (C8182) w § 18 ust. 2 pkt 4 wyłączają stratę wynikłą z decyzji organów, które uniemożliwiają lub ograniczają odtworzenie mienia (Warta pokrywa tylko stratę powstałą do dnia wydania takiej decyzji). Decyzja środowiskowa (decyzja organu administracji określająca wymagania ochrony środowiska, które musi spełnić inwestycja) wydana przed odbiorem odbudowanego mienia, czyli jeszcze w trakcie odbudowy, jest właśnie taką decyzją: nakłada nowe wymagania i wydłuża przestój. Koszty dodatkowe, które z niej wynikają, mają więc źródło w działaniu organu, a nie w samej szkodzie, i odszkodowanie za przerwę w działalności ich nie obejmuje.",
+        "whyOthersWrong": {
+          "o1": "Wzrost kosztów działalności w okresie odszkodowawczym (czyli w czasie, w którym szkoda wpływa na wyniki firmy) to tzw. zwiększone koszty działalności: niezbędne wydatki poniesione po szkodzie po to, żeby utrzymać obrót. Są one standardowym elementem ochrony: obejmują je § 3 ust. 6 OWU utraty zysku PZU, § 5 ust. 1 OWU Utraty Zysku Chubb i § 16 ust. 2 OWU Warty C8182.",
+          "o2": "Praca w nadgodzinach to typowy wydatek dodatkowy, który pozwala szybciej usunąć skutki szkody i wznowić produkcję, a więc ogranicza spadek obrotu; mieści się w zwiększonych kosztach działalności, które OWU Warty C8182 (§ 15 ust. 2 pkt 13) opisują jako dodatkowe, niestandardowe koszty poniesione w okresie odszkodowawczym w celu ograniczenia spadku obrotu. Warta wymienia też wprost koszty pracy w godzinach nadliczbowych wśród zwracanych kosztów dodatkowych w części dotyczącej ubezpieczenia mienia (§ 6 ust. 7 pkt 5).",
+          "o3": "Ubezpieczenie nie pokrywa zwykłych kosztów zmiennych, które maleją razem z obrotem, np. energii zużywanej w normalnej produkcji, bo w czasie przestoju się ich nie ponosi (§ 2 ust. 1 pkt 4 OWU utraty zysku PZU, § 18 ust. 3 pkt 1 OWU Warty C8182). Ta odpowiedź mówi jednak o kosztach energii i innych kosztach niezbędnych do utrzymania działalności mimo szkody, a takie koszty nie znikają. Należą one do kosztów stałych objętych zyskiem brutto (OWU Chubb w § 2 ust. 1 pkt 5 określają koszty stałe jako „koszty niezbędne do kontynuowania działalności gospodarczej”, a PZU w § 3 ust. 4 obejmuje ochroną wszystkie koszty stałe) albo, jeśli są ponoszone dodatkowo, do zwiększonych kosztów działalności, które Warta w § 15 ust. 2 pkt 13 odnosi także do niestandardowych kosztów zmiennych."
+        },
+        "sources": [
+          {
+            "act": "PZU SA – Ogólne warunki ubezpieczenia utraty zysku, ustalone uchwałą nr UZ/137/2026 Zarządu PZU SA z dnia 7 lipca 2026 r.",
+            "slug": null,
+            "provision": "§ 5 ust. 1 pkt 6; § 2 ust. 1 pkt 2, 4 i 17; § 3 ust. 4 i 6",
+            "url": "https://www.pzu.pl/_fileserver/item/1573076",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+            "slug": null,
+            "provision": "§ 8 ust. 2 pkt 6 lit. a; § 2 ust. 1 pkt 3–5; § 5 ust. 1",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Mienia i utraty zysku brutto, symbol C8182, obowiązujące od 17 maja 2026 r.",
+            "slug": null,
+            "provision": "§ 18 ust. 2 pkt 4; § 18 ust. 3 pkt 1; § 15 ust. 2 pkt 4 i 13; § 16 ust. 2; § 6 ust. 7 pkt 4–5",
+            "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pytanie z praktyki ubezpieczeniowej (OWU), nie z przepisu prawa; zmiana prawa nie wchodzi w grę. Klucz KNF (decyzja środowiskowa) jest zgodny z typowym wyłączeniem BI obecnym we wszystkich trzech sprawdzonych, aktualnych OWU: PZU § 5 ust. 1 pkt 6, Chubb § 8 ust. 2 pkt 6 lit. a, Warta § 18 ust. 2 pkt 4. Uwaga: te OWU wyłączają stratę spowodowaną lub powiększoną przez decyzję władz, a nie wprost 'koszty'; Warta zostawia ochronę za stratę do dnia wydania decyzji. Writer wybrał odpowiedź o energii i kosztach zmiennych, opierając się na Warcie § 18 ust. 3 pkt 1, ale to wyłączenie dotyczy kosztów zmiennych ponoszonych standardowo w niezakłóconym procesie produkcji (oszczędzanych w czasie przestoju), a odpowiedź mówi o kosztach 'niezbędnych do utrzymania działalności', które odpowiadają definicji kosztów stałych w OWU Chubb (§ 2 ust. 1 pkt 5) i PZU (§ 2 ust. 1 pkt 2) albo zwiększonym kosztom działalności (Warta § 15 ust. 2 pkt 13: niestandardowe stałe i zmienne koszty). Sformułowanie tej odpowiedzi jest wewnętrznie niespójne (nazywa je kosztami zmiennymi), co tłumaczy błąd writera; wyjaśnienie jest spójne z q_001541, gdzie zwykłe koszty zmienne są kategorią nieubezpieczoną. Kontrargument: Warta w Sekcji I (ubezpieczenie mienia) zwraca w limicie 1 000 000 PLN 'koszty dostosowania do obowiązujących przepisów', także wynikające z decyzji organów (§ 6 ust. 7 pkt 4) – to jednak świadczenie z ubezpieczenia mienia jednego ubezpieczyciela, a nie odszkodowanie za przerwę w działalności. Generali (OWU od ognia z 2022 r., klauzula nr 15 ust. 3 pkt 1) wprost wyłącza koszty dodatkowe wynikające z decyzji organów, które uniemożliwiają lub opóźniają odtworzenie mienia, ale nie potwierdzono, że ta wersja nadal obowiązuje, więc nie jest cytowana. Pewność średnia ze względu na niezręczne brzmienie odpowiedzi o energii i różnice między OWU."
+    }
+  ]
+}

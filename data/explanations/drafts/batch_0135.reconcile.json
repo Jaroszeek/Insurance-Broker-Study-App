@@ -1,0 +1,46 @@
+{
+  "batch": 135,
+  "questions": [
+    {
+      "id": "q_001319",
+      "finalOptionId": "o3",
+      "verdict": "key_correct",
+      "nonLegal": true,
+      "confidence": "high",
+      "lawChange": null,
+      "explanation": {
+        "summary": "Według raportu Urzędu KNF na dzień 31 grudnia 2022 r. działalność brokerską w zakresie ubezpieczeń wykonywało 1 420 brokerów, czyli o 6 mniej niż na koniec 2021 r. (1 426).",
+        "whyCorrect": "To pytanie o statystykę rynku, a nie o przepis prawa: dane podaje Urząd Komisji Nadzoru Finansowego, który prowadzi rejestr brokerów (publiczny wykaz osób i spółek z zezwoleniem KNF na działalność brokerską) i co roku publikuje „Raport o stanie rynku brokerskiego”. W raporcie za 2022 r. (rozdział „Liczba brokerów w Polsce”) podano, że na dzień 31 grudnia 2022 r. zarejestrowanych było 1 478 brokerów, z czego 1 420 wykonywało działalność w zakresie ubezpieczeń, a 58 w zakresie reasekuracji. Raport za 2021 r. podaje dla 31 grudnia 2021 r. 1 483 brokerów, w tym 1 426 brokerów ubezpieczeniowych i 57 reasekuracyjnych. Liczba brokerów ubezpieczeniowych spadła więc z 1 426 do 1 420, a ogólna liczba zarejestrowanych brokerów zmalała o 5 (o 0,34%), co raport za 2022 r. wprost odnotowuje. Prawidłowe jest zatem stwierdzenie, że brokerów było 1 420 i było ich mniej niż na koniec 2021 r.",
+        "whyOthersWrong": {
+          "o1": "Liczba 1 320 jest błędna: na koniec 2022 r. brokerów ubezpieczeniowych było 1 420. Błędny jest też kierunek zmiany, bo w 2022 r. ich liczba spadła (z 1 426 do 1 420), a nie wzrosła.",
+          "o2": "Kierunek zmiany (spadek) się zgadza, ale liczba 1 320 jest o 100 za niska: według raportu Urzędu KNF za 2022 r. działalność w zakresie ubezpieczeń wykonywało 1 420 brokerów.",
+          "o4": "Liczba 1 420 jest właściwa, ale nie była to wartość większa niż rok wcześniej: na koniec 2021 r. brokerów ubezpieczeniowych było 1 426, więc w 2022 r. ich liczba się zmniejszyła."
+        },
+        "sources": [
+          {
+            "act": "Urząd Komisji Nadzoru Finansowego, „Raport o stanie rynku brokerskiego w 2022 roku” (opublikowany 8 grudnia 2023 r.)",
+            "slug": null,
+            "provision": "rozdział 1, podrozdział „Liczba brokerów w Polsce”, s. 6, oraz podsumowanie, s. 2",
+            "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_z_dzialalnosci_%20brokerskiej_2022_87143.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Urząd Komisji Nadzoru Finansowego, „Raport o stanie rynku brokerskiego w 2021 roku” (opublikowany 30 grudnia 2022 r.)",
+            "slug": null,
+            "provision": "rozdział 1, podrozdział „Liczba brokerów w Polsce”, s. 6",
+            "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_z_dzialalnosci_%20brokerskiej_2021.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Komisja Nadzoru Finansowego, strona publikacji „Raport o stanie rynku brokerskiego w 2022 roku”",
+            "slug": null,
+            "provision": "strona publikacji",
+            "url": "https://www.knf.gov.pl/dane_i_opracowania/raporty_i_opracowania?articleId=87144&p_id=18",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Klucz KNF potwierdzony w źródle pierwotnym; pisarz nie miał dostępu do raportu za 2022 r. i zgadywał kierunek zmiany na podstawie trendu. Odczytano tekst obu raportów UKNF (PDF przez pdftotext). Raport za 2022 r., „Liczba brokerów w Polsce”: „Ogólna liczba zarejestrowanych brokerów na dzień 31 grudnia 2022 roku wyniosła 1478, z czego 1420 podmioty wykonywały działalność w zakresie ubezpieczeń, a jedynie 58 w zakresie reasekuracji. Liczba zarejestrowanych brokerów zmalała o 0,34% w stosunku do 2021 roku.” Raport za 2021 r.: 1483 ogółem, 1426 w zakresie ubezpieczeń, 57 w zakresie reasekuracji. Spadek dotyczy zarówno brokerów ubezpieczeniowych (1426 → 1420), jak i ogółu brokerów (1483 → 1478). Pytanie statystyczne o stan na konkretną datę – zmiany prawa go nie dotyczą."
+    }
+  ]
+}

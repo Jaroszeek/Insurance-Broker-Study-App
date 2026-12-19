@@ -1,0 +1,52 @@
+{
+  "batch": 49,
+  "questions": [
+    {
+      "id": "q_000437",
+      "finalOptionId": "o2",
+      "confidence": "high",
+      "nonLegal": true,
+      "explanation": {
+        "summary": "Gdy mienie ubezpieczono na sumę niższą od jego faktycznej wartości, typowa polisa all risks (od wszystkich ryzyk) stosuje zasadę proporcji: odszkodowanie = szkoda × (suma ubezpieczenia / faktyczna wartość), czyli tu 0,5 mln zł × 10/20 = 0,25 mln zł.",
+        "whyCorrect": "Budynek, którego wartość odtworzeniowa (koszt odbudowy w nowym stanie) wynosi 20 mln zł, ubezpieczono tylko na 10 mln zł, więc występuje niedoubezpieczenie o połowę. Typowe OWU mienia, np. OWU PZU od wszystkich ryzyk (§ 19 ust. 11), stanowią, że odszkodowanie wypłaca się w takim stosunku do wysokości szkody, w jakim przyjęta suma ubezpieczenia pozostaje do faktycznej wartości mienia. Stosunek 10 do 20 to 1/2, więc ze szkody 0,5 mln zł należy się 0,25 mln zł (w treści odpowiedzi zapisano to z literówką „0,25 ml zł”). Wyjątki z § 19 ust. 13 tych OWU tu nie zachodzą: szkoda wynosi 0,5 mln zł (a nie najwyżej 10 000 zł), a wartość budynku to 200% sumy (a nie najwyżej 120%). Nie jest to też ubezpieczenie na pierwsze ryzyko (suma ustalana niezależnie od wartości mienia, według szacowanej maksymalnej szkody), bo według tych OWU budynki ubezpiecza się na sumy stałe, czyli według ich całkowitej wartości (§ 7 ust. 1 pkt 1 lit. a, § 2 pkt 60 i 61). Podobną regułę mają OWU Chubb (§ 16 ust. 2): proporcji nie stosuje się tam do mienia ubezpieczonego w wartości odtworzeniowej, jeżeli suma jest zaniżona o nie więcej niż 10%, ani do mienia lub zdarzeń objętych ubezpieczeniem albo limitem na pierwsze ryzyko – tu zaniżenie wynosi 50%, a zadanie nie wspomina o pierwszym ryzyku.",
+        "whyOthersWrong": {
+          "o1": "Pełne pokrycie szkody częściowej należałoby się przy prawidłowej sumie ubezpieczenia, w ubezpieczeniu na pierwsze ryzyko albo wtedy, gdy umowa wyłącza zasadę proporcji – w całości (klauzula znosząca proporcję) lub w określonych przypadkach (np. w OWU PZU przy szkodzie do 10 000 zł albo gdy wartość mienia nie przekracza 120% sumy ubezpieczenia). Żaden z tych przypadków tu nie zachodzi: suma stanowi połowę faktycznej wartości budynku, więc wypłata zostaje proporcjonalnie zmniejszona.",
+          "o3": "Kwota 0,20 mln zł nie wynika z zasady proporcji: stosunek sumy do wartości 10/20 zastosowany do szkody 0,5 mln zł daje 0,25 mln zł. Zadanie nie wspomina też o franszyzie redukcyjnej (kwocie potrącanej z odszkodowania), która mogłaby dodatkowo obniżyć wypłatę.",
+          "o4": "Stwierdzenie, że żadna z podanych kwot nie jest właściwa, jest błędne, bo prawidłowy wynik 0,25 mln zł znajduje się wśród odpowiedzi (choć zapisany z literówką „ml zł”)."
+        },
+        "sources": [
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 19 ust. 11",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+            "slug": null,
+            "provision": "§ 19 ust. 13; § 7 ust. 1 pkt 1 lit. a; § 2 pkt 60 i 61",
+            "url": "https://www.pzu.pl/_fileserver/item/1549134",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 16 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "TUiR Warta SA, Serwis dla Brokera, artykuł „Aktualizacja sum ubezpieczenia w dobie inflacji” (25.04.2024)",
+            "slug": null,
+            "provision": "fragment o klauzulach znoszących zasadę proporcji",
+            "url": "https://www.warta.pl/korpo/artykul/aktualizacja-sum-ubezpieczenia-w-dobie-inflacji/",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "whyCorrect, ostatnie zdanie (uwaga recenzenta, major): usunięto zamknięte „tylko” przy OWU Chubb – teraz podano oba wyjątki z § 16 ust. 2 (wartość odtworzeniowa przy zaniżeniu do 10% oraz mienie/zdarzenia na pierwsze ryzyko lub z limitem na pierwsze ryzyko) i wyjaśniono, dlaczego żaden nie zachodzi. whyCorrect, zdanie o § 19 ust. 13 OWU PZU (uwaga drobna): rozdzielono na dwa zdania i dopisano, dlaczego nie zachodzi wyjątek pierwszego ryzyka – według § 7 ust. 1 pkt 1 lit. a budynki ubezpiecza się na sumy stałe (sformułowanie pozytywne, bez zamkniętego wyliczenia); dodano definicję sum stałych (§ 2 pkt 61) i uzupełniono źródło. whyCorrect ma teraz 6 zdań. Brzmienie § 19 ust. 11 i 13, § 7 ust. 1 i 8, § 2 pkt 60–61, § 4 ust. 8 OWU PZU (numery paragrafów potwierdzone nagłówkami w PDF) oraz § 16 ust. 2 OWU Chubb I/2026 sprawdzono w pobranych plikach PDF; artykuł Warty dostępny (HTTP 200). Odpowiedź bez zmian.",
+      "notes": "Treść odpowiedzi zawiera literówkę „0,25 ml zł” – chodzi o 0,25 mln zł. Zasada proporcji nie wynika z kodeksu cywilnego, tylko z OWU; wynik zakłada brak franszyzy i brak klauzuli znoszącej proporcję. Cytowane OWU PZU mają domyślną franszyzę redukcyjną 300 PLN (§ 4 ust. 8, „o ile nie umówiono się inaczej”), której zadanie nie uwzględnia – pytanie dotyczy samej zasady proporcji."
+    }
+  ]
+}

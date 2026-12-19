@@ -1,0 +1,94 @@
+{
+  "batch": 134,
+  "questions": [
+    {
+      "id": "q_001278",
+      "finalOptionId": "o4",
+      "verdict": "key_correct",
+      "nonLegal": true,
+      "confidence": "medium",
+      "lawChange": null,
+      "explanation": {
+        "summary": "Środki obrotowe, czyli zapasy towarów, surowców i wyrobów, których wartość zmienia się w ciągu roku, ubezpiecza się od ognia typowo w systemie sum zmiennych, który ogólne warunki ubezpieczenia (OWU) przewidują właśnie dla tej kategorii mienia.",
+        "whyCorrect": "Środki obrotowe to rzeczowe aktywa obrotowe firmy, np. towary, surowce, materiały, półprodukty i wyroby gotowe, których stan zmienia się z dnia na dzień wraz z dostawami, produkcją i sprzedażą (§ 2 pkt 13 OWU Chubb mienia od ognia i innych zdarzeń losowych). W systemie sum zmiennych suma ubezpieczenia odpowiada przewidywanej w okresie ubezpieczenia najwyższej dziennej wartości mienia, a według OWU Chubb system ten może być stosowany jedynie do środków obrotowych i mienia osób trzecich (§ 2 pkt 18 i § 13 ust. 3). Na początku płaci się składkę zaliczkową, a po zakończeniu okresu ubezpieczenia rozlicza się ją według średnich stanów zapasów z poszczególnych miesięcy (§ 15 ust. 2 OWU Chubb; pkt 3 i 4 klauzuli ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne w OWU PZU mienia od ognia i innych żywiołów). Dzięki temu firma ma ochronę do najwyższego stanu magazynu, np. przed sezonem, a składkę płaci od przeciętnej, a nie od szczytowej wartości zapasów. PZU również udostępnia ten system tylko dla środków obrotowych i mienia osób trzecich, których wartość w okresie ubezpieczenia podlega zmianom (pkt 2 tej klauzuli), dlatego jest to system typowy dla tej kategorii mienia.",
+        "whyOthersWrong": {
+          "o1": "W systemie pierwszego ryzyka sumę ubezpieczenia ustala się niezależnie od całkowitej wartości mienia, na poziomie szacowanej największej możliwej szkody (§ 2 pkt 16 OWU Chubb). W ubezpieczeniu od ognia OWU dopuszczają go tylko dla wybranych kategorii, takich jak gotówka, niskocenne składniki majątku, nakłady adaptacyjne czy rzeczy prywatne pracowników, a nie dla środków obrotowych (§ 13 ust. 4 OWU Chubb; § 7 ust. 1 pkt 2 OWU PZU).",
+          "o2": "System sum stałych, w którym suma ubezpieczenia odpowiada całkowitej wartości mienia (§ 2 pkt 17 OWU Chubb), jest podstawowy dla środków trwałych, takich jak budynki i maszyny, których wartość w ciągu roku jest stabilna. Środki obrotowe też można tak ubezpieczyć (§ 7 ust. 1 pkt 1 lit. b OWU PZU), ale wtedy suma musi odpowiadać najwyższej przewidywanej wartości zapasów (§ 7 ust. 6 pkt 1 OWU PZU), więc składkę płaci się przez cały rok od szczytowego stanu magazynu. Dlatego dla mienia o wahającej się wartości typowym rozwiązaniem jest system sum zmiennych.",
+          "o3": "Takiego systemu nie ma: OWU znają trzy systemy ubezpieczenia – sumy stałe, sumy zmienne i pierwsze ryzyko (§ 13 ust. 1 OWU Chubb). Solidarność to pojęcie z prawa zobowiązań, oznaczające, że wierzyciel może żądać całego świadczenia od każdego z kilku dłużników (art. 366 § 1 Kodeksu cywilnego), a nie sposób ustalania sumy ubezpieczenia."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 2 pkt 13, 16, 17 i 18; § 13 ust. 1, 3 i 4; § 15 ust. 2",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów, ustalone uchwałą nr UZ/333/2020 Zarządu PZU SA z dnia 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z dnia 24 października 2023 r.",
+            "slug": null,
+            "provision": "§ 7 ust. 1 i ust. 6 pkt 1; Załącznik nr 1 – Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pkt 1–4",
+            "url": "https://pzu.pl/_fileserver/item/1549138",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 366 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pytanie nie dotyczy przepisu prawa, lecz praktyki ubezpieczeniowej; prawo się nie zmieniło. Klucz KNF (sumy zmienne) przyjęto, bo odpowiada ujęciu, w którym system sum zmiennych jest systemem właściwym dla środków obrotowych: OWU Chubb I/2026 dopuszczają go wyłącznie dla środków obrotowych i mienia osób trzecich (§ 2 pkt 18, § 13 ust. 3), a PZU – w osobnej klauzuli właśnie dla tych kategorii o zmiennej wartości. Zastrzeżenie (stąd confidence medium): w OWU PZU UZ/333/2020 ze zm. UZ/296/2023 środki obrotowe co do zasady ubezpiecza się na sumy stałe (§ 7 ust. 1 pkt 1 lit. b), a sumy zmienne wymagają klauzuli dodatkowej i średnich zapasów co najmniej 300 000 zł (pkt 2 lit. b klauzuli); w Compensa Firma i Generali (wg wersji roboczej autora) sumy zmienne są opcją lub ich brak. Nie znaleziono źródła statystycznego ani podręcznika dostępnego online, które rozstrzygałoby, który system jest stosowany „zazwyczaj”. Słowo „zazwyczaj” w pytaniu odczytano jako „typowo dla tej kategorii mienia”. Nie potwierdzono, czy OWU PZU mienia od ognia nie zmieniono później (inne OWU PZU oparte na uchwale UZ/333/2020, np. PZU Doradca, mają zmiany z 2025 i 2026 r.); OWU Chubb są w wersji I/2026. Zbliżone pytania z 2026 r. (q_000134, q_000380) także łączą system sum zmiennych ze środkami obrotowymi."
+    },
+    {
+      "id": "q_001386",
+      "finalOptionId": "o1",
+      "verdict": "key_correct",
+      "nonLegal": true,
+      "confidence": "medium",
+      "lawChange": null,
+      "explanation": {
+        "summary": "Gdy maszynę ubezpieczono według wartości odtworzeniowej (nowej), odszkodowanie za jej częściowe uszkodzenie pokrywa udokumentowany koszt naprawy bez potrącania zużycia technicznego, więc należy się 800 000 zł.",
+        "whyCorrect": "Wartość odtworzeniowa to koszt zakupu lub wytworzenia nowej maszyny tego samego rodzaju i typu (§ 2 pkt 21 OWU Chubb mienia od ognia i innych zdarzeń losowych; § 2 pkt 69 OWU PZU mienia od ognia i innych żywiołów), a zadanie podaje ją jako podstawę wyceny maszyny: 1,2 mln zł. Przy ubezpieczeniu w tej wartości wysokość szkody w maszynie ustala się jako niezbędne koszty jej naprawy albo zakupu nowej, bez potrącania zużycia, jeżeli maszynę rzeczywiście naprawiono lub odtworzono (§ 19 ust. 2 pkt 2 OWU Chubb; § 18 ust. 1 pkt 1 i § 19 ust. 4 OWU PZU). Faktura na 0,8 mln zł potwierdza, że naprawę przeprowadzono, a jej koszt jest niższy niż wartość nowej maszyny, więc mieści się w sumie ubezpieczenia. Zużycie techniczne (10 lat po 10%, czyli 100%) uwzględnia się dopiero przy ubezpieczeniu w wartości rzeczywistej, czyli wartości nowej rzeczy pomniejszonej o zużycie, albo gdy ubezpieczony zrezygnuje z naprawy (§ 19 ust. 2 pkt 2 i ust. 4 OWU Chubb; § 19 ust. 5 i 6 OWU PZU), więc w tym zadaniu jest tylko pułapką. Pożar jest podstawowym ryzykiem w ubezpieczeniu mienia od ognia (§ 6 ust. 2 pkt 1 OWU Chubb), zatem ubezpieczyciel wypłaci 800 000 zł.",
+        "whyOthersWrong": {
+          "o2": "Kwota 720 000 zł to 800 000 zł pomniejszone o 10%, czyli o zużycie za jeden rok. Przy ubezpieczeniu w wartości odtworzeniowej zużycia w ogóle się nie potrąca, a gdyby je uwzględniać, trzeba by odjąć zużycie za całe 10 lat, a nie za jeden rok, więc w żadnym wariancie nie wychodzi 720 000 zł.",
+          "o3": "Pożar wywołany pomyłką osoby obsługującej maszynę jest objęty ochroną. Ubezpieczyciel jest wolny od odpowiedzialności, gdy ubezpieczający wyrządził szkodę umyślnie, a przy rażącym niedbalstwie, czyli skrajnym lekceważeniu podstawowych zasad ostrożności, odszkodowanie co do zasady się nie należy (art. 827 § 1 Kodeksu cywilnego; § 9 ust. 1 pkt 6 OWU Chubb; § 6 ust. 1 pkt 1 OWU PZU). Zwykły błąd w obsłudze nie jest ani winą umyślną, ani rażącym niedbalstwem ubezpieczającego.",
+          "o4": "Prawidłowa jest kwota 800 000 zł, czyli pełny koszt naprawy maszyny ubezpieczonej w wartości odtworzeniowej. Niektóre OWU pozwalają ubezpieczyć maszynę w wartości odtworzeniowej tylko przy zużyciu technicznym do 50% (np. § 7 ust. 1 pkt 1 lit. a OWU Compensa Firma), ale pytanie takiego ograniczenia nie zakłada, a OWU mienia od ognia Chubb i PZU go nie przewidują."
+        },
+        "sources": [
+          {
+            "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce",
+            "slug": null,
+            "provision": "§ 2 pkt 21; § 6 ust. 2 pkt 1; § 9 ust. 1 pkt 6; § 12 ust. 3 pkt 1; § 19 ust. 2 pkt 2 i ust. 4",
+            "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów, ustalone uchwałą nr UZ/333/2020 Zarządu PZU SA z dnia 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z dnia 24 października 2023 r.",
+            "slug": null,
+            "provision": "§ 2 pkt 69 i 70; § 6 ust. 1 pkt 1; § 7 ust. 3; § 18 ust. 1 pkt 1; § 19 ust. 4–6",
+            "url": "https://pzu.pl/_fileserver/item/1549138",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ogólne warunki ubezpieczenia Compensa Firma, Compensa TU S.A. Vienna Insurance Group (z Aneksem nr 1 stosowanym od 13.02.2026)",
+            "slug": null,
+            "provision": "§ 7 ust. 1 pkt 1 lit. a",
+            "url": "https://www.compensa.pl/app/uploads/2026/02/owu_compensa_firma_aneks_12022026.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 827 § 1",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Pytanie nie dotyczy przepisu prawa, lecz zasad likwidacji szkód z OWU; prawo się nie zmieniło. Klucz KNF (800 000 zł) jest stały w czterech sesjach (2021–2024) i zgodny z bliźniaczym pytaniem q_002089 z 2019 r. (zużycie 8% rocznie; opcje bez kwoty 800 000 zł; klucz „żadna odpowiedź nie jest prawidłowa”), co potwierdza, że KNF przyjmuje pełny koszt naprawy bez potrącenia zużycia. Wersja robocza autora wybrała „żadna odpowiedź”, opierając się na progu 50% zużycia z OWU Compensa Firma i Generali; potwierdzono ten próg w Compensa Firma (§ 7 ust. 1 pkt 1 lit. a), ale w OWU mienia od ognia Chubb I/2026 i PZU UZ/333/2020 ze zm. UZ/296/2023 takiego progu nie ma (sprawdzono § 12 ust. 3 pkt 1 i § 19 Chubb oraz § 7 ust. 3 i § 19 PZU), a pytanie podaje wartość odtworzeniową jako podstawę i fakturę za naprawę. Zastrzeżenie (stąd confidence medium): pytanie nie podaje wprost sumy ubezpieczenia ani wartości, według której maszynę ubezpieczono, więc odpowiedź zależy od przyjętych OWU. Nie potwierdzono, czy OWU PZU mienia od ognia nie zmieniono po 2023 r."
+    }
+  ]
+}

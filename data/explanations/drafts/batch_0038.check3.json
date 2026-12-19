@@ -1,0 +1,13 @@
+{
+  "batch": 38,
+  "results": [
+    {
+      "id": "q_000399",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (zabór mienia z przemocą fizyczną lub groźbą jej natychmiastowego użycia wobec osoby) poprawna i pewna; brak klucza KNF, ale definicje w OWU są jednolite. Sprawdzone w pobranych PDF-ach: OWU PZU (UZ/9/2016 ze zm. UZ/215/2018; na stronie produktu PZU nadal pod 'Aktualne', 'do ofert od 15.09.2018') § 2 pkt 13 lit. a i b, § 2 pkt 24 lit. a i b, § 6 ust. 3 pkt 6 – zgodne; OWU Generali od 13.02.2026 ust. 17.3.1–17.3.2, 17.7, 10.2.1 pkt 8, Zał. nr 1 Klauzula nr 6 ust. 1 – zgodne; k.k. art. 278 § 1, 280 § 1, 286 § 1 (t.j. DU/2026/1342; zmiana DU/2026/1466 ich nie dotyczy) – obowiązują. Wszystkie trzy błędne opcje omówione, brak odwołań do liter, streszczenie 1 zdanie, uzasadnienie 5 zdań; PDF-y PZU i Generali działają (200); adres ISAP zgodny z isapUrl w meta.json (curl/WebFetch dostają 403/pętlę przekierowań – blokada botów). MAJOR (nieścisłości prawne): (1) o3 – 'Oszustwo polega na doprowadzeniu kogoś do niekorzystnego rozporządzenia mieniem przez wprowadzenie go w błąd (art. 286 § 1 k.k.)' podane jako definicja z przepisem, a art. 286 § 1 obejmuje też wyzyskanie błędu lub niezdolności do należytego pojmowania działania i wymaga celu osiągnięcia korzyści majątkowej; (2) o2 – zdanie 'Siła jest tu użyta wobec zabezpieczeń, a nie wobec osoby' stoi zaraz po wariantach z kluczem i z ukryciem się w lokalu, w których siły nie ma – nieprawdziwe uogólnienie; (3) o2 – wariant ukrycia się przypisano także ust. 17.3 OWU Generali bez jego warunku: ubezpieczający przy należytej staranności nie mógł wykryć ukrycia się, a ślady mogą służyć jako dowód (ust. 17.3.2).",
+      "suggestedFix": "1) whyOthersWrong.o3, pierwsze zdanie: 'Oszustwo polega na doprowadzeniu kogoś, w celu osiągnięcia korzyści majątkowej, do niekorzystnego rozporządzenia mieniem przez wprowadzenie go w błąd albo wyzyskanie jego błędu lub niezdolności do należytego pojmowania działania (art. 286 § 1 k.k.), więc ofiara sama oddaje mienie, a sprawca nie używa przemocy ani groźby.' 2) whyOthersWrong.o2, ostatnie zdanie: 'Jeśli sprawca używa tu siły, to wobec zabezpieczeń, a nie wobec osoby.' 3) whyOthersWrong.o2, zdanie o ukryciu się: 'Kradzieżą z włamaniem jest również zabór dokonany przez sprawcę, który ukrył się w lokalu przed jego zamknięciem i zostawił ślady (w OWU Generali dodatkowo pod warunkiem, że ubezpieczający przy należytej staranności nie mógł tego wykryć) (§ 2 pkt 13 OWU PZU, ust. 17.3 OWU Generali).' Odpowiedź, źródła i status confirmed bez zmian."
+    }
+  ]
+}

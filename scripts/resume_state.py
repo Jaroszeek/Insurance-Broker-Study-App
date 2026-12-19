@@ -1,6 +1,6 @@
 """Build resume args for scripts/workflows/explain.js from the journal(s) of stopped run(s).
 
-Usage: resume_state.py <series_args.json> <out.json> <runId> [runId ...]
+Usage: resume_state.py <series_args.json> <out.json> <runId> [runId ...] [--session-checker]
 For every batch, the recorded structured results of finished steps (write, solve2, reconcile, checkN, fixN, lawcheck)
 are encoded compactly in bt.r and replayed by the workflow; missing steps run live. Draft files of steps that have no
 recorded result (stale output of killed/limited agents) are deleted, so the assembler never mixes them in.
@@ -22,7 +22,7 @@ def journal(run):
         e = json.loads(line)
         if e["type"] == "started":
             label[e["agentId"]] = e.get("label")
-        elif e["type"] == "result" and e.get("result") is not None:
+        elif e["type"] == "result" and isinstance(e.get("result"), dict):
             res[e["agentId"]] = e["result"]
     out = {}
     for a, r in res.items():
@@ -45,7 +45,8 @@ def enc_checks(r, ids):
 
 
 def main():
-    series, out_path, runs = sys.argv[1], sys.argv[2], sys.argv[3:]
+    session_checker = "--session-checker" in sys.argv
+    series, out_path, *runs = [a for a in sys.argv[1:] if a != "--session-checker"]
     rec = {}
     for run in runs:
         rec.update(journal(run))
@@ -81,8 +82,9 @@ def main():
             if kind not in r:
                 os.remove(f)
                 removed += 1
-    if "checkerModel" in args:
-        del args["checkerModel"]
+    args.pop("checkerModel", None)
+    if session_checker:
+        args["checkerModel"] = ""  # strongest model unavailable (usage limit): checks run on the session model
     json.dump(args, open(out_path, "w"), separators=(",", ":"))
     print(stats, "usunięte nieaktualne szkice:", removed, "rozmiar args:", os.path.getsize(out_path))
 

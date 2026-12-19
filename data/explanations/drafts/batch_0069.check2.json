@@ -1,0 +1,53 @@
+{
+ "batch": 69,
+ "results": [
+  {
+   "id": "q_000641",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Odpowiedź (pokusa nadużycia) jedyna pasująca; pozostałe trzy opisy to hazard fizyczny, niebezpieczeństwo (peril) i naruszenie obowiązków AML. Sprawdzono w oryginale: Romanowski, WU 1/2025 (PDF, HTTP 200), s. 14–16 – cytat „zwane w Polsce zwodniczo pokusą nadużycia” dosłowny; „podejmuje większe ryzyko, ponieważ inna osoba ponosi koszty”; „tendencję do mniejszej dbałości”; spalenie domu; defraudacja „w późnych latach XIX wieku”. Encyklopedia Zarządzania (HTTP 200): sekcja „Czynniki ryzyka ubezpieczeniowego”, trzy kategorie hazardu, „Niebezpieczeństwo (peril) – przyczyna lub źródło straty”, autorzy i bibliografia zgodne. Art. 2 ust. 1 pkt 8 i 9 ustawy AML (research/law/ustawa_aml/text.txt, t.j. DU/2025/644) brzmi jak opisano (zakłady ubezpieczeń działu I; pośrednicy w zakresie działu I z wyłączeniem agenta jednego zakładu niepobierającego składek ani kwot należnych klientowi); zmiany DU/2025/1669 (art. 72), DU/2026/875 (art. 129f, od 1.01.2027) i DU/2026/1206 (art. 2 ust. 1 pkt 1 i art. 89, od 11.01.2027) nie dotyczą pkt 8 i 9. Załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej (t.j. DU/2025/1526): „DZIAŁ I Ubezpieczenia na życie” – zgodne. Rozróżnienie hazard moralny / motywacyjny spójne z kluczem KNF do q_001003. Forma: summary 1 zdanie, whyCorrect 6 zdań, brak odwołań do liter.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000686",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Brak błędów merytorycznych. Słownik PIU (HTTP 200) – definicja dosłownie jak w tekście („najwyższa prawdopodobna szkoda, która może zaistnieć, uwzględniając normalne funkcjonowanie zainstalowanych zabezpieczeń (ścian ogniowych, tryskaczy, czasu reakcji straży pożarnej)”). VersicherungsWiki PML (niekorzystne, ale nie skrajne okoliczności; przykład awarii instalacji tryskaczowej) i EML (działające środki, „Normalschaden”), Korn (NLE – wszystkie zabezpieczenia działają; PML – niesprawność zwykle jednej instalacji tryskaczowej, „not total shutdown of all protection systems”; AS), wpis dr. P. Sikory z 23.09.2025, część „PML – po raz drugi” (pyt. 35: wcześniejsze pytania zakładały w PML awarię zabezpieczeń czynnych; opis z działaniem wszystkich wskazywałby na EML; podobna definicja w słowniku PIU) – wszystko zgodne z tekstem. Spór o definicję ujawniony, tekst nie przesadza z pewnością. Odpowiedź utrzymuje się przez eliminację: pozostałe trzy opisy (wartość całego mienia; „maksymalna możliwa szkoda” przy awarii wszystkich zabezpieczeń; brak szkody) nie opisują Probable Maximum Loss w żadnym z cytowanych ujęć, a sam dr Sikora wiąże treść wybranej odpowiedzi z definicją PIU – dlatego answerUncertain=false. Drobne (bez wpływu na poprawność): u Korna Amount Subject to wartość narażona „in a given fire area” (w danej strefie pożarowej), a nie wartość całego mienia – tekst pomija to dookreślenie. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, brak liter).",
+   "suggestedFix": "Opcjonalnie w uzasadnieniu dla całkowitej wartości mienia: „…to ekspozycja (M. Korn nazywa wartość narażoną w danej strefie pożarowej sumą narażoną – Amount Subject), a nie szacunek szkody.”"
+  },
+  {
+   "id": "q_000731",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": true,
+   "problems": "Brak błędów merytorycznych; odpowiedź Maximum Possible Loss jest najlepiej uzasadniona, ale źródła jej nie rozstrzygają (brak klucza KNF, relacja z drugiej ręki, sprzeczne definicje) – status needs_review właściwy, a tekst uczciwie to ujawnia. Sprawdzono w oryginale: wpis TestyNaBrokera z 1.05.2026 (HTTP 200) – wymienia 2025_7_id13 i 2026_02_id46, „Z odpowiedzi KNF na odwołanie wynika jednak bezpośrednio…”, zastrzeżenie o lipcu 2025 r. („mogła być uznawana również odpowiedź B) Probably Maximus Loss”), tabela (obraz): PML – aktywne „większość działa, część zawodzi”, MPL – „żadne nie działają”, pasywne „działają w ograniczony sposób”; Korn (PML – niesprawność zwykle jednej instalacji tryskaczowej; Maximum Possible Loss „more akin to the MFL”; MFL – tryskacze nie działają, pożar zatrzymuje ściana ogniowa lub odległość); dr P. Sikora 16.03.2026 (pyt. 46 – awaria tryskaczy to PML, postulat przyznania punktu za PML); VersicherungsWiki PML/EML; WTW (kopia w Internet Archive, HTTP 200): PML – nieskuteczne tryskacze i sygnalizacja pożaru, EML wg ROA – awaria tryskaczy. Wszystko zgodne. Za MPL dodatkowo przemawiają późniejsze pytania z puli (q_000220: „jedyne zabezpieczenie aktywne … w ogóle nie zadziała”; q_000562: częściowe zadziałanie tryskaczy = PML; q_000583). Drobne: drugie zdanie whyCorrect podaje w trybie oznajmującym, że w obiekcie nie ma „jakiejkolwiek ochrony aktywnej” – pytanie tego nie mówi (to interpretacja przypisana niżej Komisji); zastrzeżenie „w przyjętym tu ujęciu” jest tylko w summary. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, brak liter).",
+   "suggestedFix": "Opcjonalnie drugie zdanie whyCorrect: „W pytaniu instalacja tryskaczowa jest jedynym opisanym zabezpieczeniem aktywnym i nie zadziała; w przyjętym tu ujęciu to, że obejmuje tylko połowę powierzchni, nie oznacza częściowej awarii, lecz brak działającej ochrony aktywnej w obiekcie.”"
+  },
+  {
+   "id": "q_000767",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": true,
+   "problems": "none co do treści; odpowiedź („najbardziej prawdopodobny scenariusz, zadziałają aktywne i wszystkie pasywne”) najlepiej uzasadniona, lecz bez klucza KNF i przy sprzecznych definicjach rynkowych – needs_review właściwe, tekst nie przesadza z pewnością. Sprawdzono w oryginale: VersicherungsWiki EML („mit normalen Risikoumständen und unter Berücksichtigung von funktionierenden Schadenminderungsmaßnahmen”, tryskacze „ihren Dienst verrichten”, „Normalschaden”); AGCS / IChemE Hazards 29, s. 1 („The EML is defined as the largest loss to occur under normal conditions where limiting factors, such as safety devices, physical protection systems and human factors, are taken into account”; MFL – „most unfavourable circumstances”; NLE – wszystkie systemy działają prawidłowo); dr P. Sikora 6.05.2025 (pyt. 31: EML – zadziałanie wszystkich zabezpieczeń, czynnych i biernych); tabela TnB (EML: aktywne wszystkie działają, pasywne działają); WTW Appendix 1 (EML wg ROA: tryskacze zawodzą, szczelne ściany ogniowe wytrzymują, wyłączone katastrofy i rzadkie zbiegi okoliczności; NLE – wszystkie środki działają; Possible Maximum Loss – splot najbardziej niekorzystnych okoliczności); Korn (EML „similar to the MFL”). Wszystkie przypisania zgodne; kontrargumenty (ROA, Korn, NLE) ujawnione. Spójne z q_000826 z tego samego egzaminu, z kluczem KNF do q_001414 i z późniejszym q_000242. Forma: summary 1 zdanie, whyCorrect 6 zdań (długich, ale poprawnych), brak liter.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000826",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": true,
+   "problems": "none co do treści; odpowiedź („maksymalnie najmniej korzystny scenariusz, żadne aktywne nie działają, działają jedynie pasywne”) najlepiej uzasadniona, ale wybór między dwoma najgorszymi opisami nie jest rozstrzygnięty (brak klucza; dr P. Sikora wskazał wariant „nic nie działa”; relacja zdającego niezweryfikowana) – needs_review właściwe, spór ujawniony w tekście. Sprawdzono: VersicherungsWiki PML (uwaga, że pod „PML” rozumie się też Possible Maximum Loss – największą możliwą szkodę); klucz KNF do pytania „PML – możliwa maksymalna szkoda to:” (q_001414 w questions.json: egzaminy 2019, 2022, 2023, 2024; plik KNF z 13.02.2024 zestaw II, pyt. 12, HTTP 200, klucz na końcu pliku) – „na skutek splotu najbardziej niekorzystnych okoliczności”; de.wikipedia (Versicherungsalphabet 2001, s. 430: „nur durch unüberwindbare Hindernisse oder fehlende brennbare Substanz angehalten”); WTW (Possible Maximum Loss / MPL: pożar trwa do wyczerpania materiału palnego lub zatrzymania przez „impassable obstacles”); Korn (Maximum Possible Loss „more akin to the MFL”; „Possible assumes no protection”); tabela TnB (MPL: aktywne żadne nie działają, pasywne działają w ograniczony sposób); wpis dr. Sikory z 6.05.2025 (pyt. 85 – wskazuje wariant bez żadnych zabezpieczeń) i komentarz zdającego z 7.05.2025 (0 punktów za ten wariant). Wszystko zgodne z tekstem. Za wybraną treścią przemawiają też późniejsze pytania puli (q_000583, q_000003). Forma: summary 1 zdanie, whyCorrect 6 zdań (długich), brak liter.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000851",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": true,
+   "problems": "Brak błędów merytorycznych; 150 mln zł to odpowiedź najlepiej uzasadniona (konstrukcja zadania, reguła odstęp–wysokość, relacja zdającego, spójność z późniejszymi zadaniami q_000201, q_000368, q_000554), ale wynik zależy od definicji PML i klucza brak – needs_review właściwe, zastrzeżenia są w summary i whyCorrect. Sprawdzono w oryginale: VdS 2234:2012-07 (06) z uzupełnieniem S1:2018-01 (PDF, HTTP 200), pkt 3.3 („Der Komplex ist Grundlage zur Beurteilung des wahrscheinlichen Höchstschadens”; räumliche Komplextrennung: „zwischen Gebäuden mit einer Gebäudehöhe von 5 m bis 20 m gleich der Höhe des höheren Gebäudes”) i pkt 3.4; VersicherungsWiki PML (awaria tryskaczy; uwaga o Possible Maximum Loss); WTW (PML – nieskuteczne tryskacze i sygnalizacja; pożar ogranicza oddzielenie konstrukcyjne); dr P. Sikora 6.05.2025 (cztery możliwe kwoty, „sakramentalne 10 m”, osobiście 100 mln zł) i 16.03.2026; komentarz zdającego z 7.05.2025 (150 mln zł); słownik PIU. Rachunek poprawny: A–B 15 m < 18 m → 100 + 50 = 150; C: 25 m > 18 m i 35 m > 10 m → osobny kompleks. Drobne: stwierdzenie, że odstęp 15 m „według VdS 2234 nie stanowi oddzielenia”, to uproszczenie – pkt 3.4 dopuszcza przy mniejszym odstępie ocenę wykonania ścian zewnętrznych (przy „uproszczonym PML” bez znaczenia dla wyniku). Forma poprawna (summary 1 zdanie, whyCorrect 6 zdań; litery A/B/C to nazwy budynków z treści pytania, nie odpowiedzi).",
+   "suggestedFix": "Opcjonalnie w uzasadnieniu dla 100 mln zł: „…jest jednak mniejszy niż wysokość budynku A, więc według reguły z pkt 3.3 VdS 2234 nie tworzy oddzielenia przestrzennego i oba budynki trzeba liczyć razem.”"
+  }
+ ]
+}

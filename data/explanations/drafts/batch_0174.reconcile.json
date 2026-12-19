@@ -1,0 +1,42 @@
+{"batch": 174, "questions": [
+  {
+    "id": "q_001677",
+    "finalOptionId": "o2",
+    "verdict": "key_disputed",
+    "nonLegal": true,
+    "lawChange": null,
+    "explanation": {
+      "summary": "Według opublikowanych danych KNF na 31 grudnia 2021 r. w formie spółki akcyjnej działały 23 krajowe zakłady ubezpieczeń na życie (na 25 wszystkich), więc żadna z podanych liczb nie zgadza się z tymi danymi, choć klucz KNF wskazuje 28.",
+      "whyCorrect": "Klucz KNF do egzaminu z 9 maja 2023 r. wskazuje liczbę 28 i tę odpowiedź aplikacja zalicza, ale opublikowane dane KNF jej nie potwierdzają. W Biuletynie Kwartalnym KNF „Rynek ubezpieczeń 4/2021” (tablica A.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2021) wykazano 25 zakładów ubezpieczeń na życie, czyli zakładów działu I, z czego 23 to spółki akcyjne, a 2 to towarzystwa ubezpieczeń wzajemnych (TUW – zakład, którego właścicielami są jego członkowie, a nie akcjonariusze): Polski Gaz TUW na Życie i TUW Rejent-Life. Biuletyn roczny KNF za 2021 r. (tablica II.1) podaje dla zakładów prowadzących działalność te same liczby: 25 zakładów, w tym 23 spółki akcyjne. Liczby 28 nie ma w żadnej z tych tablic; nie jest to też liczba spółek akcyjnych w dziale II (ubezpieczenia majątkowe i pozostałe osobowe), bo tam również było ich 23 (tablica A.12). Jeśli pytanie pojawi się na egzaminie w tym brzmieniu, klucz KNF uznaje 28, ale faktyczny stan rynku to 23 spółki akcyjne wśród 25 zakładów na życie.",
+      "whyOthersWrong": {
+        "o1": "Liczba 32 przekracza nawet łączną liczbę wszystkich zakładów ubezpieczeń na życie na koniec 2021 r. (25 według tablicy A.1 KNF), więc spółek akcyjnych nie mogło być tyle. To odwrócone cyfry faktycznej liczby 23 – łatwo o taką pomyłkę.",
+        "o3": "Liczba 27 jest większa niż łączna liczba 25 zakładów na życie na koniec 2021 r., a według KNF spółek akcyjnych było wśród nich 23. Tej liczby nie wskazuje też klucz KNF.",
+        "o4": "Liczba 26 również przekracza liczbę wszystkich zakładów działu I na koniec 2021 r. (25) i nie zgadza się z danymi KNF (23 spółki akcyjne). Jest najbliżej faktycznych danych, ale klucz KNF jej nie uznaje."
+      },
+      "sources": [
+        {
+          "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, część A – Informacje o zakładach ubezpieczeń (plik A_informacje_IVQ2021.xlsx)",
+          "slug": null,
+          "provision": "tablica A.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2021, wiersze „Zakłady prowadzące działalność” i „Zakłady posiadające zezwolenie”, kolumny „Spółka akcyjna” (23) i „TUW” (2)",
+          "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, część A – Informacje o zakładach ubezpieczeń (plik A_informacje_IVQ2021.xlsx)",
+          "slug": null,
+          "provision": "tablica A.12 „Zakłady ubezpieczeń pozostałych osobowych i majątkowych według kryteriów agregacji”, stan na 31.12.2021, wiersz „Zakłady prowadzące działalność”, kolumny „Spółka akcyjna” (23) i „TUW” (7)",
+          "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
+          "checkedOn": "2026-12-16"
+        },
+        {
+          "act": "KNF, Biuletyn roczny. Rynek ubezpieczeń 2021, część II – Informacje o krajowych zakładach ubezpieczeń (plik II_informacje_ZU_2021_79445.xlsx)",
+          "slug": null,
+          "provision": "tablica II.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2021, wiersz „Zakłady prowadzące działalność”, kolumna „Spółka akcyjna” (23)",
+          "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/II_informacje_ZU_2021_79445.xlsx",
+          "checkedOn": "2026-12-16"
+        }
+      ]
+    },
+    "notes": "Pytanie statystyczne, nie prawne – prawo się nie zmieniło. Odczyt KNF (pobrane xlsx, 2026-12-19): tabl. A.1 (4/2021) – prowadzące działalność 25, SA 23, TUW 2 (tak samo „posiadające zezwolenie”); rocznik 2021 tabl. II.1 – prowadzące działalność SA 23, TUW 2; „posiadające zezwolenie” SA 24 + TUW 2 przy sumie 25 (wewnętrzna niespójność tablicy KNF), ale nadal nie 28. Dział II (tabl. A.12): 30 zakładów, SA 23, TUW 7. Żadna opcja (32/28/27/26) nie odpowiada danym KNF, więc klucz (28) wygląda na błędny. Skan/OCR: oba wystąpienia (2023-05-09 zestaw I nr 44, zestaw II nr 27) mają opcje 32/28/27/26 i klucz B – to nie błąd odczytu. finalOptionId pozostawiono przy kluczu KNF (o2), bo żadna opcja nie jest poprawna, a wybór 26 przez piszącego to tylko „wartość najbliższa”, bez źródła; aplikacja i tak zalicza klucz KNF przy statusie key_disputed, a wyjaśnienie podaje faktyczne dane (23). Możliwe źródło klucza (przypuszczenie): klucz q_001629 przyjmuje 30 zakładów na życie na koniec 2021 r. (faktycznie 30 to liczba zakładów działu II); 30 − 2 TUW = 28. Do decyzji użytkownika: rozważyć wyłączenie pytania z egzaminu losowego."
+  }
+]}
