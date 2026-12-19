@@ -1,0 +1,85 @@
+{
+  "batch": 193,
+  "results": [
+    {
+      "id": "q_001862",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź o2 poprawna (art. 120 ust. 1 i 2 u.u.o. – sprawdzone; art. 121 ust. 1 i 4, art. 122 ust. 1, art. 83 ust. 3, art. 420/422 u.d.u.r. – zgodne; zmiana DU/2025/1843 nie dotyczy tych przepisów). Problem: whyOthersWrong o3 podaje, że członkami Biura są zakłady ubezpieczeń „z mocy prawa”. Ustawa tego nie mówi, a dla zakładów z innych państw UE jest to nieścisłe. Według art. 121 ust. 3 stają się one członkami z dniem złożenia deklaracji członkowskiej, a nie automatycznie. Krajowe zakłady stają się członkami z dniem uzyskania zezwolenia (ust. 2). Ustawa mówi o obowiązkowej przynależności (ust. 4). Uczący się może przez to błędnie odpowiedzieć na pytanie o moment powstania członkostwa w PBUK. Drobne: art. 121 ust. 1 mówi o zakładach wykonujących działalność „w grupie obejmującej” OC posiadaczy pojazdów, a tekst upraszcza to do „prowadzących OC komunikacyjne”. To uproszczenie jest akceptowalne.",
+      "suggestedFix": "whyOthersWrong.o3: „Biuro ma osobowość prawną, ale nie jest państwową osobą prawną. Jego członkami – obowiązkowo – są zakłady ubezpieczeń wykonujące w Polsce działalność w grupie obejmującej OC posiadaczy pojazdów mechanicznych (art. 120 ust. 2, art. 121 ust. 1 i 4), więc jest to zrzeszenie ubezpieczycieli, a nie jednostka państwowa.”"
+    },
+    {
+      "id": "q_001870",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Treść merytorycznie poprawna. Sprawdzono art. 32 ust. 1 w t.j. Dz.U. 2019 poz. 2279: „art. 4 ust. 1, art. 6–10, art. 30 i art. 31 … do wysokości 100 000 zł”. Sprawdzono też DU/2022/2640 art. 1 pkt 16: nowy ust. 1 z kwotą 1 000 000 zł, ust. 1a i 1b (100 000 zł za naruszenie art. 37), uchylenie ust. 3, dodanie ust. 4–7; zmiana weszła w życie 1.01.2023 (art. 40). Obecny tekst art. 32 i art. 37 zgadza się z wyjaśnieniem. Zmiany DU/2026/1098 i DU/2026/1206 wchodzą w życie w 2027 r., a DU/2026/1206 zmienia tylko art. 32 ust. 2a. Ustawa nie przewiduje kar na członków zarządu ani ich zawieszania. Wybrana odpowiedź nadal jest jedyną prawdziwą. Drobny błąd językowy w summary: „kara do 100 000 zł została za uchylanie się…” – powinno być „pozostała”.",
+      "suggestedFix": "summary: zamienić „kara do 100 000 zł została za uchylanie się od udziału…” na „kara do 100 000 zł pozostała za uchylanie się od udziału…”."
+    },
+    {
+      "id": "q_001871",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Treść art. 420 ust. 1 i 2 oraz art. 422 ust. 1 i 3 u.d.u.r. zgadza się z wyjaśnieniem. Późniejsze zmiany ustawy (DU/2026/846, DU/2026/176, DU/2026/644) nie dotyczą rozdziału 16.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001883",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź o4 jest poprawna i da się ją potwierdzić wprost, ale wyjaśnienie opiera się tylko na szacunku: ekstrapoluje dane za III kwartał (637,9 mln zł) do „850–900 mln zł”. Nie powołuje źródła, które podaje tę kwotę bezpośrednio. Takie źródło istnieje: raport PIU „Ubezpieczenia w liczbach 2019. Rynek ubezpieczeń w Polsce” (piu.org.pl, IV 2020), rozdz. X „Ubezpieczenia zdrowotne”: „893,6 mln zł składka przypisana brutto z prywatnych ubezpieczeń zdrowotnych” oraz „3 021,6 tys. liczba osób posiadających prywatne ubezpieczenie zdrowotne”. Sprawdzono też pozostałe źródła i ich liczby są prawidłowe: komunikat z 3.12.2019 (637,9 mln zł, 2,834 mln osób), komunikat z 10.02.2021 (ponad 665 mln zł, +4,3%), komunikat z 27.04.2022 (ponad 1 mld zł, blisko +15%). Uzasadnienie należy oprzeć na danych z raportu za 2019 r. Wtedy odpowiedź nie jest niepewna.",
+      "suggestedFix": "summary: „Według raportu PIU „Ubezpieczenia w liczbach 2019” składka przypisana brutto z prywatnych ubezpieczeń zdrowotnych wyniosła w 2019 r. 893,6 mln zł.” whyCorrect: „Polska Izba Ubezpieczeń (PIU) co roku publikuje raport „Ubezpieczenia w liczbach”. W raporcie za 2019 r. podała, że składka przypisana brutto z prywatnych ubezpieczeń zdrowotnych wyniosła 893,6 mln zł, a prywatne ubezpieczenie zdrowotne miało ok. 3,02 mln osób. Składka przypisana brutto to łączna składka z umów przypisana w danym okresie, przed odliczeniem części przekazanej reasekuratorom. Kwota zgadza się z danymi kwartalnymi PIU: po trzech kwartałach 2019 r. składka wynosiła 637,9 mln zł, a próg 1 mld zł rocznie rynek przekroczył dopiero w 2021 r.” Dodać źródło na pierwszym miejscu: {\"act\": \"Polska Izba Ubezpieczeń – „Ubezpieczenia w liczbach 2019. Rynek ubezpieczeń w Polsce”, rozdz. X Ubezpieczenia zdrowotne\", \"slug\": null, \"provision\": \"składka przypisana brutto z prywatnych ubezpieczeń zdrowotnych: 893,6 mln zł; 3 021,6 tys. osób\", \"url\": \"https://piu.org.pl/wp-content/uploads/2020/04/ubezpieczenia-w-liczbach-2019.pdf\"}. W whyOthersWrong można dopisać do każdej z trzech opcji porównanie z kwotą 893,6 mln zł. Notatkę writera o braku źródła należy usunąć."
+    },
+    {
+      "id": "q_001884",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono: art. 1 ust. 1 IDD jest dosłownie zgodny z treścią pytania, art. 1 ust. 2 też się zgadza. Art. 44 IDD: dyrektywa 2002/92/WE traci moc od 1.10.2018 (brzmienie po zmianie M1), a odesłania do niej odczytuje się jako odesłania do IDD. Art. 1 dyrektywy Wypłacalność II zgadza się z opisem. Odnośnik 1 do ustawy o dystrybucji ubezpieczeń wskazuje, że ustawa wdraża dyrektywę 2016/97.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001897",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 7 ust. 1 i 2 u.d.u. wprost obejmuje wynagradzanie dystrybutorów, osób wykonujących czynności agencyjne i brokerskie oraz osób wykonujących czynności dystrybucyjne zakładu ubezpieczeń. Definicje w art. 3 ust. 1 pkt 8 i art. 4 ust. 5 są zgodne z wyjaśnieniem.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001904",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 6b ust. 1, 2, 4, 5 i 6 u.n.r.f. (t.j. 2026/935) wymienia art. 89 i 90 u.d.u. i nazwę „Lista ostrzeżeń publicznych Komisji Nadzoru Finansowego”. Art. 6a dotyczy rozporządzenia Ministra Sprawiedliwości o właściwości prokuratury. Opis przestępstw z art. 89 i 90 jest trafny. Nowy ust. 6a (DU/2026/1206) i zmiana DU/2026/1098 nie wpływają na odpowiedź.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001906",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 14 ust. 1 i 2 u.d.u. zgadza się z wyjaśnieniem. Przepis nie rozróżnia ubezpieczeń obowiązkowych i dobrowolnych.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001911",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 13 ust. 2 i 3 u.d.u.r. przewiduje termin 30 dni od ustanowienia reprezentanta i wymienia zakres danych. Definicja w art. 3 ust. 1 pkt 36 oraz art. 103 i 104 ust. 1 u.u.o. zgadzają się z wyjaśnieniem. Późniejsze zmiany nie dotyczą art. 13.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001915",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Treść art. 6 pkt 2 u.d.u. zgadza się z wyjaśnieniem. Sprawdzono też art. 1 i art. 4 ust. 1 pkt 3. Opis art. 2 ust. 1–3 jest poprawny: 600 euro w wymiarze rocznym, a przy usłudze do 3 miesięcy 200 euro na ubezpieczonego, z obowiązkami zakładu z ust. 3. Ustawa nie zawiera wyłączeń dla bancassurance, ubezpieczeń typu P ani ubezpieczeń turystycznych i assistance jako takich.",
+      "suggestedFix": ""
+    }
+  ]
+}

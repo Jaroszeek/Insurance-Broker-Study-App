@@ -1,0 +1,573 @@
+{
+ "batch": 52,
+ "questions": [
+  {
+   "id": "q_000439",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sumę gwarancyjną w OC posiadaczy pojazdów mechanicznych ustala się w umowie ubezpieczenia, a ustawa określa tylko jej minimum, czyli kwotę, poniżej której nie można zejść.",
+    "whyCorrect": "Zgodnie z art. 36 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK odszkodowanie ustala się i wypłaca w granicach odpowiedzialności cywilnej posiadacza lub kierującego pojazdem, „do ustalonej w umowie ubezpieczenia wysokości sumy gwarancyjnej”. Suma gwarancyjna to najwyższa kwota, do której zakład ubezpieczeń odpowiada w ubezpieczeniu odpowiedzialności cywilnej (OC). Tę samą zasadę dla wszystkich obowiązkowych ubezpieczeń OC wyraża art. 13 ust. 2 ustawy: odszkodowanie wypłaca się nie wyżej niż do sumy gwarancyjnej ustalonej w umowie. Drugie zdanie art. 36 ust. 1 mówi jedynie, że suma ta nie może być niższa niż 29 876 400 zł przy szkodach na osobie i 6 021 600 zł przy szkodach w mieniu na jedno zdarzenie. Strony mogą więc ustalić w umowie sumę wyższą od ustawowej, ale nie niższą.",
+    "whyOthersWrong": {
+     "o2": "Ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK nie ustala sumy gwarancyjnej konkretnej umowy. W art. 36 ust. 1 określa tylko minimalną wysokość, której suma ustalona w umowie nie może być niższa. Górną granicą odpowiedzialności jest kwota z umowy, która może przewyższać ustawowe minimum.",
+     "o3": "Minimalne sumy gwarancyjne w OC posiadaczy pojazdów mechanicznych zapisano bezpośrednio w ustawie (art. 36 ust. 1), a nie w rozporządzeniu. Rozporządzenia ministra właściwego do spraw instytucji finansowych określają minimalne sumy gwarancyjne innych ubezpieczeń obowiązkowych, np. OC operatora drona (§ 4 rozporządzenia z 24 października 2025 r.). Nawet tam konkretna suma jest ustalana w umowie.",
+     "o4": "W ubezpieczeniach OC górną granicą odpowiedzialności jest suma gwarancyjna, a suma ubezpieczenia to pojęcie z ubezpieczeń mienia (art. 13 ust. 3 ustawy). Suma gwarancyjna wyznacza też górną, a nie minimalną granicę odpowiedzialności. Minimum dotyczy tylko tego, jak nisko wolno ją ustalić w umowie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 36 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 13 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego (Dz.U. 2025 poz. 1485)",
+      "slug": "rozp_2025_1485",
+      "provision": "§ 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2025/1485",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; odpowiedź (w umowie) jest rozstrzygnięta przepisem, nie jest sporna. Sprawdzono w t.j. DU/2026/783: art. 36 ust. 1 („do ustalonej w umowie ubezpieczenia wysokości sumy gwarancyjnej”; minimum 29 876 400 zł i 6 021 600 zł – kwoty zgodne), art. 13 ust. 2 i 3 – brzmienie zgodne; § 4 ust. 1 rozp. DU/2025/1485 (minimalna suma 50 000 SDR) – zgodne; zmiana DU/2025/1843 nie dotyczy art. 7, 13 ani 36. Uwagi drobne: (1) wyjaśnienie nie przytacza art. 7 ustawy („Umowa ubezpieczenia obowiązkowego określa sumę gwarancyjną lub sumę ubezpieczenia stanowiącą górną granicę odpowiedzialności zakładu ubezpieczeń”) – to przepis, który pytanie niemal dosłownie parafrazuje i który przesądza odpowiedź; notatka pisarza o możliwej poprawności odpowiedzi „w ustawie” i confidence „medium” są przez to zbędne. (2) W whyOthersWrong.o4 zdanie „suma ubezpieczenia to pojęcie z ubezpieczeń mienia” jest prawdziwe tylko na gruncie tej ustawy (art. 7, art. 13 ust. 3); ogólnie pojęcie to występuje też w k.c. (art. 824 § 1) i w ubezpieczeniach osobowych. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter, adresy ELI działają)."
+    }
+   }
+  },
+  {
+   "id": "q_000444",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W obowiązkowym ubezpieczeniu budynków rolniczych zakład ubezpieczeń musi co roku aktualizować cenniki, według których ustala wysokość szkody.",
+    "whyCorrect": "Według art. 68 ust. 1 pkt 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK wysokość szkody w budynku rolniczym ustala się m.in. na podstawie cenników stosowanych przez zakład ubezpieczeń. Robi się tak zawsze, gdy rolnik nie podejmuje odbudowy, naprawy ani remontu budynku. Art. 68 ust. 2 stanowi: „Zakład ubezpieczeń jest obowiązany do corocznego aktualizowania cenników, o których mowa w ust. 1 pkt 1”. Coroczna aktualizacja oznacza aktualizację w odstępach rocznych. Ma to zapewnić, że odszkodowanie wyliczone z cennika odpowiada bieżącym cenom.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie wymaga aktualizowania cenników co tydzień. Art. 68 ust. 2 przewiduje aktualizację coroczną.",
+     "o3": "Odstęp pięcioletni jest dużo dłuższy niż ustawowy. Art. 68 ust. 2 nakazuje aktualizować cenniki co roku.",
+     "o4": "Ustawa nie zna dwudziestoletniego terminu aktualizacji cenników, bo art. 68 ust. 2 wymaga aktualizacji corocznej. Liczba 20 pojawia się w art. 71 ust. 1, ale dotyczy czegoś innego: zakład aktualizuje wartość budynków przyjętych do ubezpieczenia (nie częściej niż raz w roku), gdy zmiany cen materiałów budowlanych i kosztów robocizny podwyższyły lub obniżyły wartość budynków o co najmniej 20%."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 68 ust. 1 pkt 1 i ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 71 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w t.j. DU/2026/783: art. 68 ust. 1 pkt 1 i ust. 2 (cytat dosłowny) oraz art. 71 ust. 1 (aktualizacja wartości budynków nie częściej niż w okresach rocznych, próg 20% odnosi się do zmiany wartości budynków) – zgodne; zmiana DU/2025/1843 nie dotyczy art. 68–71. Odpowiedź zgodna z kluczem KNF bliźniaczego q_001372. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter). Adres eli.gov.pl/eli/DU/2003/1152 odpowiadał niestabilnie (na przemian HTTP 200 i 500 w kolejnych próbach) – usterka serwera, nie błąd adresu."
+    }
+   }
+  },
+  {
+   "id": "q_000445",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Polisa budowlano-montażowa CAR/EAR może chronić wszystkich uczestników inwestycji (inwestora, generalnego wykonawcę i podwykonawców), jeśli umowa wskazuje ich jako ubezpieczonych.",
+    "whyCorrect": "CAR/EAR (Contractors’ All Risks / Erection All Risks) to ubezpieczenie wszystkich ryzyk budowy i montażu. Zwykle zawiera się je na rachunek wszystkich uczestników inwestycji, bo każdy z nich ma interes w tym, by budowa nie uległa zniszczeniu. Na przykład w Ogólnych warunkach ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (§ 2 pkt 28) ubezpieczony to podmiot, na którego rachunek zawarto umowę, „a w szczególności zleceniodawca/inwestor, generalny wykonawca i podwykonawcy”. Prawną podstawą jest art. 808 § 1 Kodeksu cywilnego: umowę można zawrzeć na cudzy rachunek. Wtedy ubezpieczający (np. inwestor albo generalny wykonawca) płaci składkę, a ochroną objęte są również inne podmioty. Krąg ubezpieczonych określa umowa, więc chronione są te strony, które w niej wskazano, imiennie albo przez kategorię, np. „wszyscy podwykonawcy”.",
+    "whyOthersWrong": {
+     "o1": "Inwestor jest typowym, ale nie jedynym ubezpieczonym. OWU CAR/EAR wprost wymieniają jako ubezpieczonych także generalnego wykonawcę i podwykonawców.",
+     "o2": "Polisę może kupić generalny wykonawca, ale może nią objąć także inwestora i podwykonawców jako ubezpieczonych. Ochrona nie ogranicza się do strony, która zawarła umowę i zapłaciła składkę.",
+     "o4": "W polisie CAR/EAR ubezpieczonymi są podmioty uczestniczące w procesie budowlanym (inwestor, generalny wykonawca, podwykonawcy), a nie poszczególni pracownicy jako odrębni ubezpieczeni. Zakres podmiotowy polisy nie jest też ograniczony do generalnego wykonawcy."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA, ustalone uchwałą nr UZ/415/2008 z 21.08.2008 r., ostatnio zmienione uchwałą nr UZ/215/2018 z 6.07.2018 r. (do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 2 pkt 28",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w pobranym PDF OWU CAR/EAR PZU (HTTP 200; uchwała UZ/415/2008 ze zmianami do UZ/215/2018): § 2 pkt 28 – „Ubezpieczony – podmiot, na rachunek którego została zawarta umowa ubezpieczenia, a w szczególności zleceniodawca/inwestor, generalny wykonawca i podwykonawcy” – cytat wierny. Art. 808 § 1 k.c. (t.j. DU/2026/795) – umowa na cudzy rachunek, ubezpieczony może nie być imiennie wskazany – zgodne. Pozostałe odpowiedzi (tylko inwestor / wyłącznie generalny wykonawca / pracownicy osobno) słusznie odrzucone. Forma poprawna (whyCorrect 6 zdań, brak odwołań do liter)."
+    }
+   }
+  },
+  {
+   "id": "q_000446",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe OC operatora drona obejmuje szkody powstałe w związku z operacjami z użyciem bezzałogowego statku powietrznego wykonywanymi w okresie ubezpieczenia.",
+    "whyCorrect": "§ 2 ust. 1 rozporządzenia Ministra Finansów i Gospodarki z 24 października 2025 r. (Dz.U. poz. 1485) stanowi, że ubezpieczenie obejmuje odpowiedzialność cywilną operatora drona o masie startowej od 0,25 kg do 20 kg „za szkody powstałe w związku z wykonywanymi w okresie ubezpieczenia operacjami z użyciem bezzałogowego statku powietrznego”. Operator systemu bezzałogowego statku powietrznego to podmiot, który użytkuje drona i odpowiada za jego loty. Obowiązek zawarcia tej umowy wynika z art. 209 ust. 1a Prawa lotniczego. Według § 2 ust. 2 rozporządzenia ochrona obejmuje wszystkie szkody w tym zakresie i umowa nie może ograniczyć odpowiedzialności zakładu ubezpieczeń. Rozporządzenie obowiązuje od 13 listopada 2025 r.",
+    "whyOthersWrong": {
+     "o1": "Szkody polegające na zanieczyszczeniu lub skażeniu środowiska są wprost wyłączone z ochrony przez § 2 ust. 3 pkt 6 rozporządzenia.",
+     "o3": "Szkody jądrowe lub z nimi związane są wprost wyłączone z ochrony przez § 2 ust. 3 pkt 5 rozporządzenia.",
+     "o4": "Szkody powstałe wskutek działań wojennych, stanu wojennego, rozruchów i zamieszek oraz aktów terroru są wprost wyłączone z ochrony przez § 2 ust. 3 pkt 3 rozporządzenia."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego (Dz.U. 2025 poz. 1485)",
+      "slug": "rozp_2025_1485",
+      "provision": "§ 2 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2025/1485",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego (Dz.U. 2025 poz. 1485)",
+      "slug": "rozp_2025_1485",
+      "provision": "§ 2 ust. 3 pkt 3, 5 i 6",
+      "url": "https://eli.gov.pl/eli/DU/2025/1485",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 3 lipca 2002 r. – Prawo lotnicze (t.j. Dz.U. 2026 poz. 1407)",
+      "slug": "prawo_lotnicze",
+      "provision": "art. 209 ust. 1a",
+      "url": "https://eli.gov.pl/eli/DU/2002/1112",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono rozp. DU/2025/1485 (obowiązuje od 13.11.2025, bez zmian): § 2 ust. 1 – cytat dosłowny; § 2 ust. 2 – zgodne; § 2 ust. 3 pkt 3 (wojna, rozruchy, terror), pkt 5 (jądrowe), pkt 6 (skażenie środowiska) – numeracja i treść zgodne z trzema odrzuconymi odpowiedziami. Art. 209 ust. 1a Prawa lotniczego (t.j. DU/2026/1407) – zgodne; zmiany DU/2026/864 i DU/2026/176 nie dotyczą art. 209. Forma poprawna."
+    }
+   }
+  },
+  {
+   "id": "q_000450",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Umowa obowiązkowego OC rolników rozwiązuje się między innymi z chwilą, gdy użytki i grunty rolne tracą charakter gospodarstwa rolnego.",
+    "whyCorrect": "Art. 49 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK wylicza przypadki, w których umowa ubezpieczenia OC rolników ulega rozwiązaniu. Według art. 49 pkt 2 następuje to „z chwilą, kiedy użytki i grunty określone w art. 2 pkt 4 tracą charakter gospodarstwa rolnego”. Gospodarstwo rolne to w rozumieniu ustawy m.in. obszar użytków rolnych powyżej 1 ha podlegający podatkowi rolnemu (art. 2 ust. 1 pkt 4). Obowiązek OC rolników wynika z posiadania gospodarstwa rolnego (art. 44), więc gdy grunty przestają nim być, umowa się rozwiązuje, a rolnikowi przysługuje zwrot składki za niewykorzystany okres (art. 56 ust. 1 pkt 2). Inne przypadki z art. 49 to m.in. upływ 12 miesięcy, na które umowę zawarto, zmiana, po której gospodarstwo przestaje podlegać podatkowi rolnemu, wypowiedzenie umowy na piśmie przez osobę, która objęła gospodarstwo w posiadanie (art. 47 ust. 2), oraz upływ 3 miesięcy od ogłoszenia upadłości zakładu ubezpieczeń.",
+    "whyOthersWrong": {
+     "o1": "Art. 49 ustawy nie wymienia wymeldowania rolnika z pobytu stałego. Obowiązek ubezpieczenia OC rolników zależy od posiadania gospodarstwa rolnego (art. 44), a nie od zameldowania.",
+     "o3": "Art. 49 ustawy nie przewiduje rozwiązania umowy OC rolników z powodu rozbiórki budynków. Gospodarstwo rolne w rozumieniu ustawy tworzą przede wszystkim użytki i grunty rolne, więc może ono istnieć także bez budynków, a budynki są przedmiotem odrębnego obowiązkowego ubezpieczenia budynków rolniczych.",
+     "o4": "Przejście rolnika na emeryturę nie jest przyczyną rozwiązania umowy według art. 49 ustawy, jeśli rolnik nadal posiada gospodarstwo. Jeśli przekaże gospodarstwo innej osobie, prawa i obowiązki z umowy przechodzą na tę osobę, a umowa trwa do końca 12 miesięcy, chyba że nowy posiadacz wypowie ją na piśmie (art. 47 ust. 2)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 49 pkt 1–5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 44",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 47 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 56 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w t.j. DU/2026/783: art. 49 pkt 1–5 (pkt 2 – cytat dosłowny; pkt 5 – upływ 3 miesięcy od ogłoszenia upadłości), art. 2 ust. 1 pkt 4, art. 44, art. 47 ust. 2 (brzmienie obowiązujące od 10.09.2025: prawa i obowiązki przechodzą na obejmującego, umowa rozwiązuje się z upływem 12 miesięcy, chyba że obejmujący wypowie ją na piśmie), art. 56 ust. 1 pkt 2 – wszystko zgodne; zmiana DU/2025/1843 nie dotyczy tych przepisów. Poprawki z fix1 (przejście posiadania, upadłość) wprowadzone prawidłowo. Forma poprawna (whyCorrect 5 zdań, brak odwołań do liter)."
+    }
+   }
+  },
+  {
+   "id": "q_000457",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W polisie CAR/EAR ochrona w okresie konserwacji (gwarancyjnym) obejmuje tylko szkody z przyczyn powstałych w czasie budowy, a ujawnione po odbiorze, oraz szkody wyrządzone przez wykonawcę przy pracach w tym okresie.",
+    "whyCorrect": "Podstawowa ochrona CAR/EAR kończy się z upływem okresu ubezpieczenia wskazanego w umowie, najpóźniej jednak z chwilą ostatecznego odbioru robót albo rozpoczęcia eksploatacji, zależnie od tego, co nastąpi wcześniej (np. § 18 ust. 2 pkt 1 OWU CAR/EAR PZU SA). Okres konserwacji to wskazany w umowie czas po odbiorze (lub rozpoczęciu eksploatacji), w którym wykonawca wykonuje obowiązki konserwacyjne i gwarancyjne z kontraktu, np. usuwa usterki. Ochronę na ten okres dokupuje się za dodatkową składką klauzulą dodatkową. Klauzula nr 004 „Konserwacja rozszerzona” w OWU PZU obejmuje szkody spowodowane przez ubezpieczonego podczas czynności konserwacyjnych lub gwarancyjnych wynikających z kontraktu. Obejmuje też szkody, które ujawniły się w okresie konserwacji, ale powstały wskutek wypadku, który zaszedł w okresie ubezpieczenia budowy. Węższa klauzula nr 003 „Konserwacja prosta” obejmuje tylko szkody wyrządzone przez ubezpieczonego przy pracach konserwacyjnych lub gwarancyjnych.",
+    "whyOthersWrong": {
+     "o1": "W okresie konserwacji ochrona nie jest tak szeroka jak w czasie budowy. Obejmuje tylko szkody wynikłe z przyczyny z okresu budowy albo spowodowane przez wykonawcę przy pracach konserwacyjnych, a nie szkody z dowolnej przyczyny.",
+     "o2": "Okres konserwacji można objąć ochroną za dodatkową składką, np. klauzulami „Konserwacja prosta” i „Konserwacja rozszerzona” z OWU CAR/EAR PZU. Prawdą jest tylko to, że bez takiej klauzuli ochrona kończy się najpóźniej z chwilą odbioru robót lub rozpoczęcia eksploatacji.",
+     "o4": "Ochrona w okresie konserwacji dotyczy szkód rzeczowych w ubezpieczonych pracach budowlano-montażowych, a nie odpowiedzialności cywilnej (OC). Klauzule konserwacyjne PZU wprost wyłączają szkody z tytułu odpowiedzialności cywilnej, a część OC tych OWU wyłącza szkody powstałe w okresie konserwacji i gwarancji (§ 14 ust. 1 pkt 4)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA, ustalone uchwałą nr UZ/415/2008 z 21.08.2008 r., ostatnio zmienione uchwałą nr UZ/215/2018 z 6.07.2018 r. (do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "Załącznik do OWU – Klauzula nr 004 „Konserwacja rozszerzona” ust. 1 pkt 1 i 2 oraz ust. 2 pkt 3",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA, ustalone uchwałą nr UZ/415/2008 z 21.08.2008 r., ostatnio zmienione uchwałą nr UZ/215/2018 z 6.07.2018 r. (do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "Załącznik do OWU – Klauzula nr 003 „Konserwacja prosta”",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA, ustalone uchwałą nr UZ/415/2008 z 21.08.2008 r., ostatnio zmienione uchwałą nr UZ/215/2018 z 6.07.2018 r. (do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 18 ust. 2 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA, ustalone uchwałą nr UZ/415/2008 z 21.08.2008 r., ostatnio zmienione uchwałą nr UZ/215/2018 z 6.07.2018 r. (do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 14 ust. 1 pkt 4",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w PDF OWU CAR/EAR PZU (HTTP 200; UZ/415/2008 ze zm. do UZ/215/2018): § 18 ust. 2 pkt 1 (koniec odpowiedzialności z upływem okresu ubezpieczenia, nie później niż z chwilą ostatecznego odbioru lub rozpoczęcia eksploatacji), klauzula nr 003 (tylko szkody spowodowane przez ubezpieczonego przy czynnościach konserwacyjnych lub gwarancyjnych), klauzula nr 004 ust. 1 pkt 1 i 2 oraz ust. 2 pkt 3 (wyłączenie OC), § 14 ust. 1 pkt 4 (Rozdział II – OC: szkody powstałe w okresie konserwacji i gwarancji) – zgodne. Odpowiedź zgodna z kluczem KNF bliźniaczego q_001981 (klauzula 004 = oba człony). Forma poprawna (whyCorrect 6 zdań, brak odwołań do liter)."
+    }
+   }
+  },
+  {
+   "id": "q_000461",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Polisa all risks obejmuje wszystkie szkody z nagłych i nieprzewidzianych zdarzeń z wyjątkiem tych, które umowa wyraźnie wyłącza, a klasyczna polisa od ognia i innych zdarzeń losowych chroni tylko przed zdarzeniami wymienionymi w umowie.",
+    "whyCorrect": "Klasyczne ubezpieczenie od ognia i innych zdarzeń losowych działa w systemie ryzyk nazwanych: chroni tylko przed zdarzeniami wymienionymi w OWU. Na przykład OWU mienia od ognia i innych żywiołów PZU w wariancie od ryzyk nazwanych (§ 4 ust. 1 pkt 1 i ust. 2) zawierają zamkniętą listę 20 zdarzeń, takich jak ogień, uderzenie pioruna, eksplozja, powódź czy zalanie, choć te same OWU pozwalają też wybrać wariant od wszystkich ryzyk (§ 4 ust. 3). W ubezpieczeniu od wszystkich ryzyk (all risks) zasada jest odwrotna: chronione jest każde zdarzenie, którego OWU nie wyłączają. OWU mienia od wszystkich ryzyk PZU (§ 4 ust. 1) stanowią, że PZU odpowiada za szkody powstałe na skutek wypadku ubezpieczeniowego, które „nie zostały wyłączone w OWU”. Wypadek ubezpieczeniowy to tam niezależne od woli ubezpieczonego zdarzenie przyszłe i niepewne o charakterze nagłym (§ 2 pkt 78). O zakresie ochrony decyduje więc lista wyłączeń, a nie lista zdarzeń objętych ochroną.",
+    "whyOthersWrong": {
+     "o1": "Jest odwrotnie: ochrona all risks jest szersza, bo obejmuje też zdarzenia niewymienione w umowie, jeśli ich nie wyłączono. Zdarzenia typowe dla polisy od ognia, np. ogień, piorun czy eksplozja, są w niej co do zasady objęte ochroną, a OWU wyłączają je tylko w szczególnych sytuacjach. Na przykład OWU mienia od wszystkich ryzyk PZU nie obejmują eksplozji wywołanej przez ubezpieczonego w celach produkcyjnych lub technologicznych (§ 6 ust. 1 pkt 4), a bez klauzuli dodatkowej – ognia i eksplozji przy niektórych rodzajach działalności, np. produkcji peletu czy fermach drobiu (§ 6 ust. 5).",
+     "o3": "W ubezpieczeniu all risks też ustala się sumę ubezpieczenia; np. według § 7 ust. 2 OWU mienia od wszystkich ryzyk PZU ustala ją ubezpieczający. Zgodnie z art. 824 § 1 k.c. suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela, chyba że umówiono się inaczej.",
+     "o4": "Ubezpieczenie all risks nie jest zarezerwowane dla dużych przedsiębiorstw. Na przykład OWU mienia od wszystkich ryzyk PZU (§ 1 ust. 1) stosuje się do umów z osobami prawnymi, jednostkami organizacyjnymi i osobami fizycznymi, także prowadzącymi działalność gospodarczą, bez żadnego progu wielkości firmy."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.",
+      "slug": null,
+      "provision": "§ 4 ust. 1; § 2 pkt 78; § 6 ust. 1 pkt 4 i ust. 5; § 7 ust. 2; § 1 ust. 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.",
+      "slug": null,
+      "provision": "§ 4 ust. 1–3",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono PDF-y z pzu.pl (HTTP 200). OWU mienia od wszystkich ryzyk PZU (UZ/333/2020, zmiany UZ/296/2023): § 1 ust. 1, § 2 pkt 78, § 4 ust. 1 („które nie zostały wyłączone w OWU”), § 6 ust. 1 pkt 4 i ust. 5 (pelet, fermy drobiu itd.), § 7 ust. 2 – zgodne z tekstem wyjaśnienia. OWU mienia od ognia i innych żywiołów PZU: § 4 ust. 1 (dwa warianty), ust. 2 (zamknięta lista 20 zdarzeń), ust. 3 (wariant all risks) – zgodne. Art. 824 § 1 k.c. (t.j. DU/2026/795) – zgodny; zmiana DU/2026/507 wchodzi w życie dopiero 2028-11-01. Żadna inna opcja nie jest poprawna. Forma: summary 1 zdanie, whyCorrect 6 zdań, brak odwołań do liter, URL-e działają."
+    }
+   }
+  },
+  {
+   "id": "q_000463",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe ubezpieczenie budynków rolniczych zawiera się zawsze na 12 miesięcy, bo ustawa nie przewiduje dla niego umów krótkoterminowych.",
+    "whyCorrect": "Art. 61 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi: „Umowę ubezpieczenia budynków rolniczych zawiera się na okres 12 miesięcy”. Ustawa nie przewiduje wyjątku, który pozwalałby zawrzeć tę umowę na krótszy okres. W tej ustawie umowa krótkoterminowa, czyli zawarta na mniej niż 12 miesięcy, występuje tylko w OC posiadaczy pojazdów mechanicznych, w przypadkach wymienionych w art. 27. Z 12-miesięcznym okresem wiążą się też inne przepisy o budynkach rolniczych. Według art. 62 ust. 1, jeśli rolnik nie wypowie umowy, zawiera się następną na kolejne 12 miesięcy. Według art. 65 pkt 1 umowa rozwiązuje się z upływem 12 miesięcy, na które ją zawarto.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie pozwala zawrzeć umowy ubezpieczenia budynków rolniczych na 1 miesiąc. Art. 61 ust. 1 wymaga okresu 12 miesięcy.",
+     "o2": "Umowy na 3 miesiące nie można zawrzeć, bo art. 61 ust. 1 przewiduje okres 12 miesięcy. Okres 3 miesięcy pojawia się w ustawie przy krótkoterminowym OC niektórych pojazdów wolnobieżnych (art. 27 ust. 4), a nie przy ubezpieczeniu budynków rolniczych.",
+     "o3": "Ustawa nie przewiduje umowy ubezpieczenia budynków rolniczych na 6 miesięcy. Art. 61 ust. 1 wymaga zawarcia jej na 12 miesięcy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 61 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 62 ust. 1; art. 65 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 1 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Art. 61 ust. 1 – cytat dosłowny; art. 65 pkt 1 – zgodny; art. 27 ust. 4 (pojazdy wolnobieżne, min. 3 miesiące) – zgodny. Pojęcie „umowa ubezpieczenia krótkoterminowego” występuje w całej ustawie tylko w art. 27 i art. 29 ust. 1 pkt 11 (OC posiadaczy pojazdów) – twierdzenie „tylko w OC posiadaczy pojazdów mechanicznych” potwierdzone; zmiana DU/2025/1843 dodała jedynie kolejne przypadki w art. 27 (pojazdy zautomatyzowane). Uwaga drobna: zdanie „Według art. 62 ust. 1, jeśli rolnik nie wypowie umowy, zawiera się następną na kolejne 12 miesięcy” pomija zastrzeżenie art. 62 ust. 2 (następna umowa nie powstaje m.in. przy nieopłaconej w całości składce, cofnięciu zezwolenia lub upadłości zakładu). Treść opcji z odwołaniem „a-c” pochodzi z pytania KNF; wyjaśnienie liter nie używa, a pytanie ma shuffleOptions=false. Forma poprawna (6 zdań)."
+    }
+   }
+  },
+  {
+   "id": "q_000465",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie graniczne w państwach Systemu Zielonej Karty ma minimalny okres ważności 15 dni, a polskie ubezpieczenie graniczne zawiera się na co najmniej 30 dni.",
+    "whyCorrect": "Ubezpieczenie graniczne to ubezpieczenie OC posiadaczy pojazdów mechanicznych zawierane, gdy posiadacz pojazdu zarejestrowanego za granicą nie ma ważnej Zielonej Karty, czyli międzynarodowego certyfikatu ubezpieczenia OC pojazdu (art. 2 ust. 1 pkt 14 i 17 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK). Nie dotyczy ono pojazdów zarejestrowanych w państwach, których biura narodowe (organizacje zakładów ubezpieczeń prowadzących OC komunikacyjne w danym państwie, art. 2 ust. 1 pkt 1) są sygnatariuszami Porozumienia Wielostronnego, czyli państw UE, EFTA i państw stowarzyszonych (art. 2 ust. 1 pkt 14 i 15). Według art. 27 ust. 6 ustawy umowę ubezpieczenia granicznego zawiera się przed przekroczeniem granicy, gdy posiadacz lub kierujący pojazdem zarejestrowanym za granicą w państwie spoza Porozumienia Wielostronnego nie ma ważnej Zielonej Karty ani ubezpieczenia granicznego (art. 29 ust. 1 pkt 3), a także gdy ta umowa lub ważność Zielonej Karty skończy się w czasie pobytu w Polsce, „na okres co najmniej 30 dni”. Polskie Biuro Ubezpieczycieli Komunikacyjnych (PBUK) podaje, że minimalny okres ważności ubezpieczenia granicznego przyjęty w państwach Systemu Zielonej Karty wynosi 15 dni, a polskie ubezpieczenie graniczne zawiera się na co najmniej 30 dni. System Zielonej Karty to porozumienie biur narodowych różnych państw, w którym Zielona Karta wystawiona w jednym państwie jest uznawana w pozostałych jako dowód wymaganego tam ubezpieczenia OC pojazdu (por. art. 122 ust. 1 pkt 2 ustawy). Samo polskie OC bez Zielonej Karty obejmuje zdarzenia tylko w Polsce i w państwach Porozumienia Wielostronnego (art. 25 ust. 1 i 2).",
+    "whyOthersWrong": {
+     "o2": "To zestawienie odwraca wartości. Co najmniej 30 dni dotyczy polskiego ubezpieczenia granicznego (art. 27 ust. 6 ustawy), a 15 dni to minimum przyjęte w państwach Systemu Zielonej Karty.",
+     "o3": "Polskiego ubezpieczenia granicznego nie można zawrzeć na 15 dni. Art. 27 ust. 6 ustawy wymaga co najmniej 30 dni.",
+     "o4": "Minimum 30 dni dotyczy tylko polskiego ubezpieczenia granicznego. W państwach Systemu Zielonej Karty przyjęte minimum wynosi 15 dni."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 6",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 1, 14, 15 i 17",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 29 ust. 1 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 25 ust. 1 i 2; art. 122 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polskie Biuro Ubezpieczycieli Komunikacyjnych – strona „Ubezpieczenie graniczne”",
+      "slug": null,
+      "provision": "informacja o minimalnym okresie ważności ubezpieczenia granicznego",
+      "url": "https://pbuk.pl/oc-komunikacyjne/ubezpieczenie-graniczne/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polskie Biuro Ubezpieczycieli Komunikacyjnych – strona „System Zielonej Karty – O Systemie”",
+      "slug": null,
+      "provision": "opis Systemu Zielonej Karty (uznawanie Zielonej Karty jako dowodu ubezpieczenia OC)",
+      "url": "https://pbuk.pl/system-zielonej-karty/o-systemie/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź poprawna. Art. 27 ust. 6 („na okres co najmniej 30 dni”), art. 2 ust. 1 pkt 1, 14, 15, 17, art. 25 ust. 1–2, art. 29 ust. 1 pkt 3, art. 122 ust. 1 pkt 2 (t.j. DU/2026/783) – istnieją i są oddane wiernie. Zmiana DU/2025/1843 (w mocy od 24.06.2026) zmienia w art. 27 tylko ust. 1 pkt 7 oraz ust. 7–8, a w art. 29 tylko ust. 1 pkt 1a, więc przepisy, na które powołuje się wyjaśnienie, są bez zmian. Strona PBUK „Ubezpieczenie graniczne” (HTTP 200) zawiera dosłownie zdanie o 15 dniach w Systemie Zielonej Karty i co najmniej 30 dniach w Polsce. Strona „O Systemie” potwierdza zdanie o uznawaniu Zielonej Karty. Forma: 6 zdań, bez liter. Tylko drobna uwaga stylistyczna: Polska też należy do Systemu, więc warto byłoby dodać, że 15 dni to ogólne minimum przyjęte w Systemie, a Polska ustawowo wymaga dłuższego okresu. Bez tego uczący się może się zdziwić, ale nie wyciągnie błędnego wniosku."
+    }
+   }
+  },
+  {
+   "id": "q_000470",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rabunek gotówki w transporcie jest objęty ochroną, jeśli transport spełnia wymogi OWU, które od wysokości kwoty uzależniają m.in. to, jak transport musi być chroniony (np. przez dodatkową osobę).",
+    "whyCorrect": "Ubezpieczenie od kradzieży z włamaniem i rabunku (rabunek to, w uproszczeniu, zabór mienia lub jego usiłowanie z użyciem przemocy fizycznej, groźby jej natychmiastowego użycia albo po doprowadzeniu osoby do nieprzytomności lub bezbronności – § 2 pkt 24 OWU PZU) może obejmować rabunek wartości pieniężnych podczas ich przenoszenia lub przewożenia poza lokalem; tak stanowi np. § 4 ust. 1 pkt 3 OWU ubezpieczenia mienia od kradzieży z włamaniem i rabunku PZU SA. Według § 14 ust. 1 pkt 1 i 4 tych OWU ubezpieczony musi przestrzegać wymogów zabezpieczeń z Załącznika nr 2 oraz przepisów o transporcie wartości pieniężnych. Załącznik nr 2 (§ 7 ust. 1, Tabela nr 2) uzależnia limit odpowiedzialności od sposobu ochrony transportu: gdy chroni go tylko osoba, która przenosi gotówkę, limit wynosi do 20 000 zł, z dodatkową nieuzbrojoną osobą – do 50 000 zł, z pracownikiem ochrony – do 100 000 zł (z uzbrojonym – do 150 000 zł), a jeszcze wyższe limity wymagają zabezpieczeń technicznych albo samochodów specjalnych lub bankowozów. Ponadto według Załącznika nr 2 § 7 ust. 4 wartości pieniężne powyżej 20 000 zł transportuje się w specjalistycznych pojemnikach. Przy ochronie wyłącznie przez osobę transportującą limit wynosi więc tylko 20 000 zł, a przy wyższej kwocie potrzebne jest dodatkowe zabezpieczenie, np. druga osoba – właśnie taki wymóg ilustruje przykład konwoju co najmniej dwóch upoważnionych osób.",
+    "whyOthersWrong": {
+     "o1": "OWU nie wymagają bankowozu niezależnie od kwoty. Gotówkę można przenosić pieszo albo przewozić samochodem osobowym (§ 4 ust. 3 OWU PZU), a samochody specjalne i bankowozy przewidziano dla najwyższych limitów (Załącznik nr 2 § 7 Tabela nr 2).",
+     "o2": "OWU nie uzależniają ochrony transportu od godzin otwarcia banku. Wymóg dotyczący trasy dotyczy tylko transportu pieszego: najkrótsza droga, bez komunikacji zbiorowej i bez miejsc odosobnionych (Załącznik nr 2 § 7 ust. 3), więc nie jest ogólnym warunkiem ochrony.",
+     "o4": "OWU (np. PZU) nie wymagają zgłaszania Policji każdego transportu gotówki. Policję zawiadamia się dopiero po zajściu szkody wskutek przestępstwa (§ 17 pkt 1 i § 16 ust. 1 pkt 1 OWU PZU), a warunkiem ochrony jest zabezpieczenie transportu w sposób opisany w OWU."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od kradzieży z włamaniem i rabunku PZU SA, ustalone uchwałą nr UZ/9/2016 z 15.01.2016 r. ze zmianami z uchwały nr UZ/215/2018 z 6.07.2018 r. (do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 4 ust. 1 pkt 3 i ust. 3; § 2 pkt 24",
+      "url": "https://www.pzu.pl/_fileserver/item/1513505",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od kradzieży z włamaniem i rabunku PZU SA, ustalone uchwałą nr UZ/9/2016 z 15.01.2016 r. ze zmianami z uchwały nr UZ/215/2018 z 6.07.2018 r. (do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 14 ust. 1 pkt 1 i 4; § 16 ust. 1 pkt 1; § 17 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1513505",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od kradzieży z włamaniem i rabunku PZU SA, ustalone uchwałą nr UZ/9/2016 z 15.01.2016 r. ze zmianami z uchwały nr UZ/215/2018 z 6.07.2018 r. (do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "Załącznik nr 2 § 7 ust. 1 (Tabela nr 2), ust. 3 i ust. 4",
+      "url": "https://www.pzu.pl/_fileserver/item/1513505",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź poprawna; pozostałe opcje stawiają bezwzględne warunki, których OWU nie zawierają. Sprawdzono PDF OWU kradzieży z włamaniem i rabunku PZU (HTTP 200; UZ/9/2016, zmiany UZ/215/2018): § 2 pkt 24 (definicja rabunku, oznaczona jako uproszczenie – w porządku), § 4 ust. 1 pkt 3 i ust. 3, § 14 ust. 1 pkt 1 i 4, § 16 ust. 1 pkt 1, § 17 pkt 1, Załącznik nr 2 § 7 ust. 1 (Tabela nr 2: 20 000 / 50 000 / 100 000 / 150 000 / 500 000 zł; 5 i 10 mln zł dla samochodów specjalnych i bankowozów), ust. 3 i ust. 4 – zgodne. OWU nie mówią nic o godzinach otwarcia banku ani o zgłaszaniu transportu Policji. Dodatkowo sprawdzono rozporządzenie MSWiA z 7.09.2010 (Dz.U. 2010 nr 166 poz. 1128, t.j. DU/2016/793), do którego odsyła § 14 ust. 1 pkt 4: nie ma w nim wymogu trasy, godzin ani zawiadamiania Policji o każdym transporcie, co potwierdza wyjaśnienia przy opcjach o godzinach banku i o Policji. Drobna uwaga: w zdaniu 3 whyCorrect „gdy chroni go tylko osoba, która przenosi gotówkę” – w OWU ten wiersz Tabeli nr 2 to „osoba transportująca” i dotyczy transportu pieszo i samochodem osobowym, a „przenoszenie” to w OWU tylko transport pieszy. Na odpowiedź to nie wpływa, bo w ostatnim zdaniu jest już „osoba transportująca”. Forma: summary 1 zdanie, whyCorrect 5 zdań, bez liter."
+    }
+   }
+  }
+ ]
+}

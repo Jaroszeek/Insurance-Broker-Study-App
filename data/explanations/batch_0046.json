@@ -1,0 +1,629 @@
+{
+ "batch": 46,
+ "questions": [
+  {
+   "id": "q_000331",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Jeżeli zakład ubezpieczeń, który zawiera umowy ubezpieczeń obowiązkowych, nie odpowie na ofertę zawarcia takiej umowy w ciągu 14 dni, uważa się, że ofertę przyjął.",
+    "whyCorrect": "Zgodnie z art. 5a ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, jeżeli zakład ubezpieczeń, o którym mowa w art. 5 ust. 2, otrzymał ofertę zawarcia umowy ubezpieczenia obowiązkowego, brak odpowiedzi w terminie 14 dni poczytuje się za jej przyjęcie. Chodzi o zakład, który ma zezwolenie na działalność w grupach obejmujących ubezpieczenia obowiązkowe i w ramach swojej działalności zawiera takie umowy – zgodnie z art. 5 ust. 2 nie może on odmówić ich zawarcia. Milczenie ubezpieczyciela przez 14 dni działa więc jak zgoda: umowa dochodzi do skutku bez wyraźnego oświadczenia o przyjęciu oferty. Przepis chroni osoby, które muszą mieć ubezpieczenie obowiązkowe (np. OC posiadacza pojazdu), przed przeciąganiem sprawy przez ubezpieczyciela.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie przewiduje terminu 3-dniowego. Art. 5a wyraźnie mówi o 14 dniach, więc po 3 dniach milczenia ubezpieczyciela oferta nie jest jeszcze uważana za przyjętą.",
+     "o3": "Termin 90 dni nie wynika z art. 5a ustawy o ubezpieczeniach obowiązkowych. Ustawowy termin, po którym milczenie oznacza przyjęcie oferty, to 14 dni.",
+     "o4": "Termin 12 miesięcy nie ma związku z przyjęciem oferty zawarcia umowy ubezpieczenia obowiązkowego. Art. 5a przewiduje, że brak odpowiedzi oznacza przyjęcie oferty już po 14 dniach."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 5a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 5 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Art. 5a i art. 5 ust. 2 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) brzmią tak, jak podano; zmiana DU/2025/1843 (od 2026-06-24) ich nie dotyczy; adres ELI działa (HTTP 200). Drobiazg: wyjaśnienie nie wspomina wyjątku z art. 5 ust. 2a (przy OC posiadaczy pojazdów zakazu odmowy z ust. 2 nie stosuje się, gdy numer PESEL jest zastrzeżony)."
+    }
+   }
+  },
+  {
+   "id": "q_000341",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Umowę ubezpieczenia na życie, także zawartą na cudzy rachunek, może wypowiedzieć ubezpieczający, czyli strona umowy, i nie potrzebuje do tego zgody ubezpieczonego.",
+    "whyCorrect": "Zgodnie z art. 830 § 1 Kodeksu cywilnego przy ubezpieczeniu osobowym (a ubezpieczenie na życie jest ubezpieczeniem osobowym) ubezpieczający może wypowiedzieć umowę w każdym czasie z zachowaniem terminu określonego w umowie lub ogólnych warunkach ubezpieczenia, a w razie jego braku – ze skutkiem natychmiastowym. Ubezpieczający to strona umowy, która zawiera ją z ubezpieczycielem i zobowiązuje się zapłacić składkę (art. 805 § 1 k.c.); przy umowie na cudzy rachunek ochroną objęta jest inna osoba – ubezpieczony (art. 808 § 1 k.c.). Przepis jako uprawnionego do wypowiedzenia wskazuje tylko ubezpieczającego (ubezpieczyciel może wypowiedzieć umowę na życie jedynie w wypadkach wskazanych w ustawie – art. 830 § 3 k.c.) i nie uzależnia wypowiedzenia od zgody ubezpieczonego. Ubezpieczony nie jest stroną umowy, więc nie może jej wypowiedzieć; ustawa daje mu inne uprawnienia, np. prawo żądania od ubezpieczyciela informacji o postanowieniach umowy i ogólnych warunków ubezpieczenia w zakresie, w jakim dotyczą jego praw i obowiązków (art. 808 § 4 k.c.).",
+    "whyOthersWrong": {
+     "o2": "Ubezpieczony nie jest stroną umowy, a art. 830 § 1 k.c. przyznaje prawo wypowiedzenia ubezpieczającemu, nie ubezpieczonemu. Ustawa o działalności ubezpieczeniowej i reasekuracyjnej daje ubezpieczonemu w części umów na życie zawartych na cudzy rachunek – związanych z ubezpieczeniowym funduszem kapitałowym (UFK, czyli wydzielonym funduszem aktywów tworzonym ze składek i inwestowanym w sposób określony w umowie), ze świadczeniem ustalanym w oparciu o indeksy lub inne wartości bazowe, a także w umowach na życie lub dożycie, w których świadczenie z tytułu dożycia równa się składce powiększonej o określony w umowie wskaźnik – prawo wystąpienia z umowy ze skutkiem odstąpienia w terminie 60 dni od otrzymania pierwszej rocznej informacji (art. 26 ust. 2). Jest to szczególne uprawnienie, inne niż wypowiedzenie umowy.",
+     "o3": "To, że ubezpieczony jest konsumentem, nie daje mu prawa wypowiedzenia umowy – art. 830 § 1 k.c. przyznaje je ubezpieczającemu. Gdy umowa nie wiąże się bezpośrednio z działalnością gospodarczą lub zawodową ubezpieczonej osoby fizycznej, przepisy o niedozwolonych postanowieniach umownych (czyli nieuzgodnionych indywidualnie postanowieniach, które nie wiążą konsumenta, jeśli kształtują jego prawa i obowiązki sprzecznie z dobrymi obyczajami, rażąco naruszając jego interesy – art. 385¹ § 1 k.c.) stosuje się odpowiednio w zakresie, w jakim umowa dotyczy jego praw i obowiązków (art. 808 § 5 k.c.). Nie daje mu to jednak prawa wypowiedzenia umowy.",
+     "o4": "Kodeks nie wymaga zgody ubezpieczonego na wypowiedzenie umowy przez ubezpieczającego, niezależnie od tego, czy ubezpieczony jest konsumentem. Zgoda ubezpieczonego jest potrzebna np. do zmiany umowy na życie na jego niekorzyść (art. 829 § 2 k.c.) i – co do zasady – do wskazania lub zmiany osoby uprawnionej do sumy ubezpieczenia (art. 831 § 1¹ k.c.), ale nie do wypowiedzenia umowy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 830 § 1 i § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1, § 4 i § 5",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 385¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 829 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 831 § 1¹",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 26 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 50; załącznik, dział I, grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź poprawna: art. 830 § 1 k.c. daje prawo wypowiedzenia ubezpieczającemu i nie wymaga zgody ubezpieczonego. Sprawdzone w bibliotece (k.c. t.j. Dz.U. 2026 poz. 795; zmiana DU/2026/507 tych przepisów nie dotyczy): art. 805 § 1, 808 § 1, 4 i 5, 829 § 2, 830 § 1 i 3, 831 § 1¹ oraz 385¹ § 1. Wszystkie są oddane zgodnie z tekstem. W ustawie o działalności ubezpieczeniowej sprawdzone art. 26 ust. 2, art. 3 ust. 1 pkt 50 i załącznik (dział I, grupa 3); późniejsze zmiany (DU/2026/176 – art. 81, DU/2026/644 – art. 3 i inne, DU/2026/846 – art. 35) ich nie dotyczą. Próba obalenia odpowiedzi: ustawa nie zawiera przepisu, który wymagałby zgody ubezpieczonego na wypowiedzenie albo dawałby ubezpieczonemu prawo wypowiedzenia. Ma on tylko prawo wystąpienia z umowy (art. 16 pkt 10 – wystąpienie z umowy grupowej według OWU, art. 21 ust. 5c, art. 26 ust. 2), a tekst nie przedstawia art. 26 ust. 2 jako jedynego takiego przypadku. Uzasadnienia trzech pozostałych odpowiedzi są kompletne i poprawne. Forma w porządku: summary ma 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter. Adresy ELI działają (DU/2015/1844 raz zwrócił 500, po ponowieniu 200)."
+    }
+   }
+  },
+  {
+   "id": "q_000344",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na cudzy rachunek strony mogą wyłączyć prawo ubezpieczonego do żądania świadczenia bezpośrednio od ubezpieczyciela, ale nie mogą tego zrobić, gdy wypadek już zaszedł.",
+    "whyCorrect": "Art. 808 § 3 Kodeksu cywilnego stanowi, że ubezpieczony jest uprawniony do żądania należnego świadczenia bezpośrednio od ubezpieczyciela, chyba że strony uzgodniły inaczej; jednakże uzgodnienie takie nie może zostać dokonane, jeżeli wypadek już zaszedł. W ubezpieczeniu na cudzy rachunek umowę zawiera ubezpieczający, a ochroną objęta jest inna osoba – ubezpieczony. Strony umowy (ubezpieczający i ubezpieczyciel) mogą z góry ustalić, że ubezpieczony nie będzie mógł żądać świadczenia bezpośrednio od ubezpieczyciela. Gdy jednak wypadek ubezpieczeniowy już nastąpił, roszczenie ubezpieczonego już powstało i strony nie mogą go takim późniejszym uzgodnieniem pozbawić.",
+    "whyOthersWrong": {
+     "o2": "Art. 808 § 3 k.c. nie uzależnia dopuszczalności takiego uzgodnienia od tego, czy ubezpieczony jest konsumentem. Jedynym ustawowym zakazem jest zajście wypadku; status konsumenta ma znaczenie dla oceny niedozwolonych postanowień umownych (art. 808 § 5 k.c.), a nie stanowi zakazu z art. 808 § 3.",
+     "o3": "Kodeks nie zakazuje takiego uzgodnienia w umowach, które zabezpieczają roszczenia ubezpieczającego wobec ubezpieczonego. Ograniczenie z art. 808 § 3 k.c. dotyczy wyłącznie sytuacji, gdy wypadek już zaszedł.",
+     "o4": "Ubezpieczenie grupowe jest odmianą ubezpieczenia na cudzy rachunek (tak traktuje je np. art. 17 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej) i stosuje się do niego ogólna reguła art. 808 § 3 k.c. Kodeks nie wprowadza dla ubezpieczeń grupowych osobnego zakazu – decyduje wyłącznie to, czy wypadek już zaszedł."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 5",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 17 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000352",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Regres ubezpieczeniowy polega na tym, że z dniem zapłaty odszkodowania roszczenie ubezpieczającego (poszkodowanego, któremu ubezpieczyciel zapłacił) przeciwko sprawcy szkody przechodzi z mocy prawa na ubezpieczyciela do wysokości zapłaconej kwoty.",
+    "whyCorrect": "Zgodnie z art. 828 § 1 Kodeksu cywilnego, jeżeli nie umówiono się inaczej, z dniem zapłaty odszkodowania przez ubezpieczyciela roszczenie ubezpieczającego przeciwko osobie trzeciej odpowiedzialnej za szkodę przechodzi z mocy prawa na ubezpieczyciela do wysokości zapłaconego odszkodowania. To tzw. subrogacja, czyli wstąpienie w prawa: ubezpieczyciel staje się wierzycielem sprawcy w miejsce poszkodowanego, któremu zapłacił. Dzięki temu sprawca nie unika odpowiedzialności tylko dlatego, że poszkodowany był ubezpieczony, a poszkodowany nie dostaje dwa razy pieniędzy za tę samą szkodę. Zasadę stosuje się odpowiednio także przy umowie na cudzy rachunek (art. 828 § 3), ale roszczenia nie przechodzą wobec osób, z którymi ubezpieczający pozostaje we wspólnym gospodarstwie domowym, chyba że wyrządziły szkodę umyślnie (art. 828 § 2).",
+    "whyOthersWrong": {
+     "o1": "Regres nie polega na przejęciu odpowiedzialności przez Ubezpieczeniowy Fundusz Gwarancyjny (UFG) ani na zwrocie przez Fundusz odszkodowań, które zakład wypłacił z własnej umowy ubezpieczenia – roszczenie zwrotne kieruje się do sprawcy szkody (art. 828 § 1 k.c.). UFG sam zaspokaja roszczenia w szczególnych przypadkach, np. gdy nie ustalono tożsamości sprawcy szkody komunikacyjnej albo posiadacz zidentyfikowanego pojazdu nie miał obowiązkowego OC (art. 98 ust. 1 ustawy o ubezpieczeniach obowiązkowych), a gdy w takiej sprawie szkodę w mieniu pokrył już zakład z dobrowolnego ubezpieczenia poszkodowanego, ustawa wprost wyklucza roszczenie tego zakładu do Funduszu o zwrot wypłaconych kwot (art. 106 ust. 1 i 2). Zwrot od Funduszu ustawa przewiduje w szczególnym przypadku sporu o to, kto ma wypłacić odszkodowanie: wypłaca zakład, a jeśli potem ustalono odpowiedzialność Funduszu w całości lub w części, Fundusz zwraca zakładowi wypłacone odszkodowanie lub jego część i poniesione koszty (art. 14a) – to rozliczenie takiego sporu, a nie regres ubezpieczeniowy.",
+     "o2": "Regres z art. 828 § 1 k.c. kieruje się przeciwko osobie trzeciej odpowiedzialnej za szkodę, a nie przeciwko własnemu ubezpieczonemu, i nie służy uzupełnianiu sumy ubezpieczenia – wypłata odszkodowania jest wykonaniem obowiązku ubezpieczyciela z umowy (art. 805 § 1 k.c.). Zwrotu wypłaconego odszkodowania od osoby objętej ochroną ubezpieczyciel może żądać wyjątkowo, przede wszystkim w przypadkach wskazanych w ustawie dla obowiązkowych ubezpieczeń OC; to tzw. regres nietypowy, czyli roszczenie zwrotne wobec sprawcy, za którego ubezpieczyciel zapłacił, np. od kierującego, który m.in. wyrządził szkodę umyślnie lub po alkoholu, nie miał wymaganych uprawnień albo zbiegł z miejsca zdarzenia (art. 43 ustawy o ubezpieczeniach obowiązkowych), lub od ubezpieczonego w innych obowiązkowych ubezpieczeniach OC (np. zawodowych), gdy wyrządził szkodę z rażącego niedbalstwa albo po użyciu alkoholu lub środków odurzających (art. 11 ust. 2 i 3). Także taki regres jest sankcją za zachowanie sprawcy, a nie spłatą odszkodowania w ratach w celu odbudowy sumy ubezpieczenia.",
+     "o3": "Po wypłacie roszczenie wobec sprawcy przechodzi na ubezpieczyciela do wysokości zapłaconego odszkodowania, więc w tej części poszkodowany nie może już żądać zapłaty od sprawcy. Może dochodzić od sprawcy tylko tej części szkody, której ubezpieczyciel nie pokrył – z pierwszeństwem przed ubezpieczycielem (art. 828 § 1 zdanie drugie k.c.) – ale to nie jest regres ubezpieczeniowy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 828 § 1–3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 43",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 11 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 1 pkt 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 106 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 14a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź poprawna: regres to subrogacja z art. 828 § 1 k.c. Sprawdzone art. 828 § 1–3 i 805 § 1 k.c. oraz w ustawie o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783) art. 11 ust. 2–3, 14a, 43, 98 ust. 1 i 106 ust. 1–2. Wszystkie oddane zgodnie z tekstem. Zmiana DU/2025/1843 dotyczy tylko art. 2, 23, 27, 29, 32, 33, 35 i 41 tej ustawy, więc cytowanych przepisów nie zmienia. Uzasadnienia wszystkich trzech błędnych odpowiedzi są poprawne. Dwa miejsca sprawdzone i uznane za ścisłe w kontekście. (1) W uzasadnieniu odpowiedzi o dodatkowym odszkodowaniu od sprawcy zdanie o przejściu roszczenia opisuje regułę ustawową; zastrzeżenie „jeżeli nie umówiono się inaczej” podaje whyCorrect, a pytanie dotyczy właśnie tej reguły. (2) W uzasadnieniu odpowiedzi o UFG przykład nieznanego sprawcy szkody komunikacyjnej stoi po „w szczególnych przypadkach, np.” i nie twierdzi, że Fundusz pokrywa każdą szkodę (warunki są w art. 98 ust. 1 pkt 1–2). Forma w porządku: summary ma 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter, adresy ELI działają."
+    }
+   }
+  },
+  {
+   "id": "q_000356",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W grupowym ubezpieczeniu na życie zakład ubezpieczeń przekazuje coroczną informację o wysokości świadczeń ubezpieczającemu, a ten niezwłocznie przekazuje ją ubezpieczonym.",
+    "whyCorrect": "Art. 20 ust. 3 ustawy o działalności ubezpieczeniowej i reasekuracyjnej nakłada na zakład ubezpieczeń obowiązek informowania ubezpieczającego, nie rzadziej niż raz w roku, o wysokości świadczeń z umowy ubezpieczenia na życie (dział I załącznika do ustawy), jeżeli ta wysokość zmienia się w trakcie trwania umowy (a także o wartości wykupu, jeśli przysługuje). W umowie zawieranej na cudzy rachunek, w szczególności w ubezpieczeniu grupowym, informacje te ubezpieczonemu przekazuje ubezpieczający – na piśmie lub, za zgodą ubezpieczonego, na innym trwałym nośniku (art. 20 ust. 6). Zgodnie z art. 20 ust. 6 pkt 2 robi to niezwłocznie po otrzymaniu tych informacji od zakładu ubezpieczeń. Ubezpieczający (np. pracodawca w pracowniczym ubezpieczeniu grupowym) jest więc ogniwem pośredniczącym między zakładem a ubezpieczonymi.",
+    "whyOthersWrong": {
+     "o1": "Zakład ubezpieczeń przekazuje coroczną informację ubezpieczającemu (art. 20 ust. 3), a ubezpieczonemu tylko na jego żądanie (art. 20 ust. 7). Ustawowy obowiązek przekazania tej informacji ubezpieczonemu w ubezpieczeniu grupowym spoczywa na ubezpieczającym (art. 20 ust. 6).",
+     "o2": "Ustawa nie nakłada tego obowiązku na dystrybutora ubezpieczeń jako takiego – pojęcie to obejmuje zakład ubezpieczeń, agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające i brokera ubezpieczeniowego (art. 3 ust. 1 pkt 8 ustawy o dystrybucji ubezpieczeń). Art. 20 ust. 6 ustawy o działalności ubezpieczeniowej i reasekuracyjnej wskazuje wprost ubezpieczającego, a zakład ubezpieczeń przekazuje tę informację ubezpieczonemu tylko na jego żądanie (art. 20 ust. 7).",
+     "o4": "Rzecznik Finansowy nie jest stroną umowy ubezpieczenia i przepisy nie nakładają na niego obowiązku przekazywania informacji o wysokości świadczeń. Obowiązek z art. 20 ust. 6 spoczywa na ubezpieczającym."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 20 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 20 ust. 6 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 20 ust. 7",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 8",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000360",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy ubezpieczyciel chroni klienta jeszcze przed zapłatą składki, a składka nie zostaje zapłacona w terminie, może wypowiedzieć umowę ze skutkiem natychmiastowym i żądać składki za okres, w którym ponosił odpowiedzialność.",
+    "whyCorrect": "Tak stanowi art. 814 § 2 zdanie pierwsze Kodeksu cywilnego. Ochrona przed zapłatą składki to sytuacja, w której strony umówiły się, że odpowiedzialność ubezpieczyciela zaczyna się wcześniej niż zapłata składki – art. 814 § 1 dopuszcza takie odmienne ustalenie. Skoro ubezpieczyciel przez pewien czas faktycznie udzielał ochrony, należy mu się składka za ten okres, a jednocześnie może on natychmiast zakończyć umowę. Jeżeli ubezpieczyciel umowy nie wypowie, umowa wygasa z końcem okresu, za który przypadała niezapłacona składka (art. 814 § 2 zdanie drugie).",
+    "whyOthersWrong": {
+     "o1": "Kodeks nie przyznaje ubezpieczycielowi w tej sytuacji prawa odstąpienia od umowy. Właściwym środkiem jest wypowiedzenie ze skutkiem natychmiastowym połączone z żądaniem składki za okres udzielonej ochrony (art. 814 § 2 k.c.); prawo odstąpienia z art. 812 § 4 k.c. przysługuje ubezpieczającemu, a nie ubezpieczycielowi.",
+     "o3": "Rozpoczęcie odpowiedzialności dopiero po zapłacie składki to reguła domyślna z art. 814 § 1 k.c., stosowana, gdy strony nie umówiły się inaczej. W opisanej sytuacji strony umówiły się właśnie na ochronę przed zapłatą, a kodeks nie pozwala ubezpieczycielowi jednostronnie przesunąć jej początku – daje mu prawo wypowiedzenia.",
+     "o4": "Kodeks nie przewiduje, że sam brak zapłaty składki zwalnia ubezpieczyciela z odpowiedzialności przyjętej przed jej zapłatą. Art. 814 § 2 k.c. daje mu w zamian prawo wypowiedzenia umowy i żądania składki, a bez wypowiedzenia umowa trwa do końca okresu, za który przypadała niezapłacona składka."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 814 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 814 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000365",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy zbyciu ubezpieczonego mienia prawa z umowy ubezpieczenia mogą zostać przeniesione na nabywcę, ale wymaga to zgody ubezpieczyciela, chyba że umowa lub ogólne warunki ubezpieczenia stanowią inaczej.",
+    "whyCorrect": "Art. 823 § 1 Kodeksu cywilnego stanowi, że w razie zbycia przedmiotu ubezpieczenia prawa z umowy ubezpieczenia mogą być przeniesione na nabywcę, a przeniesienie tych praw wymaga zgody ubezpieczyciela, chyba że umowa ubezpieczenia lub ogólne warunki ubezpieczenia stanowią inaczej. Prawa nie przechodzą więc same – potrzebne jest ich przeniesienie i co do zasady zgoda ubezpieczyciela. Jeżeli prawa zostaną przeniesione, na nabywcę przechodzą też obowiązki zbywcy, chyba że strony za zgodą ubezpieczyciela umówiły się inaczej (art. 823 § 2). Jeżeli prawa nie zostaną przeniesione, stosunek ubezpieczenia wygasa z chwilą przejścia przedmiotu ubezpieczenia na nabywcę (art. 823 § 3).",
+    "whyOthersWrong": {
+     "o1": "Umowa nie wygasa automatycznie z samego faktu zbycia mienia. Zgodnie z art. 823 § 3 k.c. stosunek ubezpieczenia wygasa z chwilą przejścia przedmiotu na nabywcę tylko wtedy, gdy prawa z umowy nie zostały na niego przeniesione, a art. 823 § 1 przewiduje możliwość takiego przeniesienia.",
+     "o2": "Prawa z umowy ubezpieczenia mienia nie przechodzą na nabywcę automatycznie – muszą zostać przeniesione, co do zasady za zgodą ubezpieczyciela (art. 823 § 1 k.c.). Automatyczne przejście praw i obowiązków przewiduje szczególny przepis dla obowiązkowego OC posiadaczy pojazdów mechanicznych (art. 31 ust. 1 ustawy o ubezpieczeniach obowiązkowych), a nie ogólna reguła dla ubezpieczeń mienia.",
+     "o3": "Prawa nie przechodzą na nabywcę automatycznie, tylko mogą zostać przeniesione, co do zasady za zgodą ubezpieczyciela. Ponadto zbywca odpowiada solidarnie z nabywcą (czyli ubezpieczyciel może żądać zapłaty od każdego z nich) nie za każdą składkę, lecz tylko za składkę przypadającą za czas do chwili przejścia przedmiotu ubezpieczenia na nabywcę – i dotyczy to sytuacji, gdy prawa zostały przeniesione (art. 823 § 2 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 823 § 1–3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 31 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000393",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy ubezpieczeniu wielokrotnym ubezpieczający nie może żądać świadczenia przenoszącego wysokość szkody, a z brzmienia przepisu i literatury wynika, że odszkodowania do wysokości szkody może dochodzić od wybranego ubezpieczyciela, bo proporcja sum ubezpieczenia dotyczy rozliczeń między ubezpieczycielami.",
+    "whyCorrect": "Art. 824¹ § 2 zdanie pierwsze Kodeksu cywilnego stanowi, że gdy ten sam przedmiot jest w tym samym czasie ubezpieczony od tego samego ryzyka u dwóch lub więcej ubezpieczycieli na sumy łącznie przewyższające jego wartość ubezpieczeniową (kodeks jej nie definiuje; w literaturze to wartość przedmiotu ubezpieczenia określana przez strony przy zawieraniu umowy), ubezpieczający nie może żądać świadczenia przenoszącego wysokość szkody. Zdanie drugie – odpowiedzialność każdego ubezpieczyciela w takim stosunku, w jakim jego suma ubezpieczenia pozostaje do łącznych sum – dotyczy wprost relacji „między ubezpieczycielami”, czyli ich wzajemnych rozliczeń. Przepis nie mówi tego wprost, ale z jego brzmienia wynika, że proporcja nie ogranicza ubezpieczającego: może on dochodzić odszkodowania do wysokości szkody od wybranego ubezpieczyciela; przemawia za tym także § 3, według którego tylko części świadczenia przenoszącej wysokość szkody (gdy w jednej z umów na to się umówiono) można żądać wyłącznie od tego ubezpieczyciela. Tak przepis odczytuje literatura: w dawnym brzmieniu (sprzed nowelizacji ustawą z 13 kwietnia 2007 r., która weszła w życie 10 sierpnia 2007 r., nadała § 2 obecne brzmienie i dodała § 3) uprawniony mógł żądać od każdego ubezpieczyciela tylko proporcjonalnej części odszkodowania, a obecne pozwala żądać zapłaty od jednego lub kilku z nich, zaś proporcja służy tylko ich wzajemnym rozliczeniom. Każdy ubezpieczyciel odpowiada przy tym, jeżeli nie umówiono się inaczej, najwyżej do swojej sumy ubezpieczenia (art. 824 § 1), a następnie ubezpieczyciele rozliczają się między sobą proporcjonalnie do przyjętych sum.",
+    "whyOthersWrong": {
+     "o2": "Ubezpieczający nie może żądać od każdego ubezpieczyciela pełnych sum ubezpieczenia, bo art. 824¹ § 2 k.c. zakazuje żądania świadczenia przenoszącego wysokość szkody. Ubezpieczenie majątkowe ma wyrównać szkodę, a nie przynosić zysku – o ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.).",
+     "o3": "Przepis nie przewiduje dzielenia sum ubezpieczenia na pół. Granicą dla ubezpieczającego jest wysokość szkody, a proporcja między ubezpieczycielami zależy od relacji ich sum ubezpieczenia, która nie musi wynosić po 50%.",
+     "o4": "Tak wyglądała reguła w dawnym brzmieniu przepisu (sprzed nowelizacji, która weszła w życie 10 sierpnia 2007 r.), gdy uprawniony mógł żądać od każdego ubezpieczyciela tylko proporcjonalnej części odszkodowania. Obecny art. 824¹ § 2 k.c. ogranicza ubezpieczającego tylko wysokością szkody, a proporcję według sum ubezpieczenia odnosi do relacji „między ubezpieczycielami”; z tego brzmienia literatura wywodzi, że proporcja nie ogranicza roszczeń ubezpieczającego."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 13 kwietnia 2007 r. o zmianie ustawy – Kodeks cywilny oraz o zmianie niektórych innych ustaw (Dz.U. 2007 nr 82 poz. 557)",
+      "slug": null,
+      "provision": "art. 1 pkt 21, art. 7",
+      "url": "https://eli.gov.pl/eli/DU/2007/557",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Malarczyk, Podwójne ubezpieczenie tego samego przedmiotu ubezpieczenia przy ubezpieczeniu odpowiedzialności cywilnej, Roczniki Nauk Prawnych t. XXIX, nr 2 (2019), DOI 10.18290/rnp.2019.29.2-2 (literatura)",
+      "slug": null,
+      "provision": "s. 32, 34–36",
+      "url": "https://ojs.tnkul.pl/index.php/rnp/article/download/12148/12013",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź (żądanie odszkodowania do wysokości szkody od dowolnego ubezpieczyciela) jest poprawna i potwierdzona źródłem pierwotnym. (1) Przepis: art. 824¹ § 2 k.c. odnosi proporcję do relacji „między ubezpieczycielami”, a § 3 potwierdza to a contrario. (2) Akt zmieniający: według tekstu ustawy z 13 kwietnia 2007 r. (Dz.U. nr 82 poz. 557) jej art. 1 pkt 21 nadał § 2 obecne brzmienie i dodał § 3. Według API Sejmu ustawę ogłoszono 11 maja 2007 r., a weszła w życie 10 sierpnia 2007 r. (3) Orzecznictwo: uchwała SN z 13 maja 2016 r., III CZP 16/16 (pełny tekst otwarty w SAOS) przytacza uzasadnienie projektu (druk sejmowy nr 353): „uprawniony może żądać jego zapłaty (w całości lub w częściach) od jednego lub obu (względnie od większej liczby) ubezpieczycieli, natomiast zasada stosunkowego podziału odpowiedzialności między ubezpieczycielami dotyczy tylko ich wzajemnych rozliczeń”. (4) Literatura: to samo podaje M. Malarczyk (s. 36). Odpowiedź z proporcjonalnymi częściami to reguła uchylona w 2007 r., a dwie pozostałe są sprzeczne z przepisem. Dlatego answerUncertain=false, mimo że oba wcześniejsze przeglądy i notatka szkicu wskazywały needs_review (wtedy nie było dostępu do uzasadnienia projektu ani do uchwały SN); zadanie podaje status „confirmed” i ta ocena jest z nim zgodna. Tekst jest poprawny: art. 824 § 1, 824¹ § 1–3, daty i treść nowelizacji oraz opis artykułu (tytuł, tom XXIX nr 2, DOI, strony) zgadzają się ze źródłami. Ostrożne sformułowania („z brzmienia przepisu i literatury wynika”) są zgodne z prawdą i nie wprowadzają w błąd. Objaśnienie wartości ubezpieczeniowej jako „określanej przez strony przy zawieraniu umowy” jest niemal dosłownie z Malarczyk (s. 32), zostało przypisane literaturze, a tekst nie utożsamia go z sumą ubezpieczenia, więc uznano je za ścisłe. Forma w porządku: summary ma 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter, adresy (ELI, ojs.tnkul.pl) działają."
+    }
+   }
+  },
+  {
+   "id": "q_000407",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Jeżeli umyślne lub rażąco niedbałe naruszenie obowiązku zawiadomienia o wypadku w określonym terminie przyczyniło się do zwiększenia szkody lub uniemożliwiło ubezpieczycielowi ustalenie okoliczności i skutków wypadku, ubezpieczyciel może odpowiednio zmniejszyć świadczenie.",
+    "whyCorrect": "Art. 818 § 3 Kodeksu cywilnego stanowi, że w razie naruszenia z winy umyślnej lub rażącego niedbalstwa (czyli poważnego zaniedbania podstawowych zasad staranności) obowiązku powiadomienia o wypadku w określonym terminie ubezpieczyciel może odpowiednio zmniejszyć świadczenie, jeżeli naruszenie przyczyniło się do zwiększenia szkody lub uniemożliwiło mu ustalenie okoliczności i skutków wypadku. Sam obowiązek i termin zawiadomienia wynikają z umowy lub ogólnych warunków ubezpieczenia (art. 818 § 1). Słowo „odpowiednio” oznacza, że zmniejszenie powinno odpowiadać wpływowi naruszenia na szkodę lub na możliwość jej ustalenia. Skutki te nie następują, jeśli ubezpieczyciel w terminie wyznaczonym do zawiadomienia i tak otrzymał wiadomość o okolicznościach, które należało mu podać (art. 818 § 4).",
+    "whyOthersWrong": {
+     "o1": "Kodeks nie przewiduje odmowy wypłaty jako sankcji za takie naruszenie – przewiduje odpowiednie zmniejszenie świadczenia, czyli w zakresie, w jakim naruszenie wpłynęło na szkodę lub jej ustalenie (art. 818 § 3 k.c.). Postanowienie umowy lub OWU sprzeczne z tym przepisem byłoby nieważne (art. 807 § 1 k.c.).",
+     "o3": "Art. 818 § 3 k.c. nie przewiduje takiej sankcji – nie uprawnia ubezpieczyciela do obciążania ubezpieczonego zdobywaniem dokumentów, które ubezpieczyciel może uzyskać sam. Jedynym skutkiem opisanym w tym przepisie jest odpowiednie zmniejszenie świadczenia.",
+     "o4": "Kodeks nie przewiduje wydłużenia postępowania o 30 dni jako sankcji. Świadczenie należy spełnić w ciągu 30 dni od daty otrzymania zawiadomienia o wypadku; gdy wyjaśnienie w tym terminie okoliczności koniecznych do ustalenia odpowiedzialności ubezpieczyciela albo wysokości świadczenia było niemożliwe – w ciągu 14 dni od dnia, w którym przy zachowaniu należytej staranności wyjaśnienie tych okoliczności było możliwe, przy czym bezsporną część świadczenia trzeba spełnić w terminie 30 dni (art. 817 § 1 i 2 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 818 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 818 § 1 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 817 § 1 i § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 807 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź poprawna: art. 818 § 3 k.c. pozwala odpowiednio zmniejszyć świadczenie. Wyjaśnienie trafnie dodaje pominiętą w pytaniu przesłankę winy umyślnej lub rażącego niedbalstwa. Sprawdzone w bibliotece: art. 807 § 1, 817 § 1–2 oraz 818 § 1, 3 i 4 k.c. Wszystkie oddane zgodnie z tekstem, łącznie z terminem 30 dni liczonym od daty otrzymania zawiadomienia, 14 dniami i bezsporną częścią świadczenia. Zmiana DU/2026/507 ich nie dotyczy. Uzasadnienia odpowiedzi o odmowie wypłaty, żądaniu dokumentów i wydłużeniu terminu o 30 dni są kompletne i poprawne. Forma w porządku: summary ma 1 zdanie, whyCorrect 4 zdania, brak odwołań do liter, adres ELI działa."
+    }
+   }
+  },
+  {
+   "id": "q_000409",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy w chwili śmierci ubezpieczonego nie ma osoby uprawnionej, suma ubezpieczenia przypada najbliższej rodzinie ubezpieczonego w kolejności ustalonej w ogólnych warunkach ubezpieczenia, chyba że umówiono się inaczej.",
+    "whyCorrect": "Tak stanowi art. 832 § 2 Kodeksu cywilnego. Osoba uprawniona to osoba wskazana przez ubezpieczającego do otrzymania sumy ubezpieczenia na wypadek śmierci ubezpieczonego (art. 831 § 1). Może jej brakować, bo nikogo nie wskazano albo wskazanie stało się bezskuteczne – np. uprawniony zmarł przed ubezpieczonym lub umyślnie przyczynił się do jego śmierci (art. 832 § 1). Wtedy ustawa kieruje sumę do najbliższej rodziny ubezpieczonego, a ogólne warunki ubezpieczenia określają jedynie kolejność członków rodziny. Jest to reguła, od której strony mogą odstąpić, bo przepis zawiera zastrzeżenie „chyba że umówiono się inaczej”.",
+    "whyOthersWrong": {
+     "o1": "Słowo „zawsze” jest błędne, bo art. 832 § 2 k.c. kończy się zastrzeżeniem „chyba że umówiono się inaczej” – strony mogą przyjąć inne rozwiązanie.",
+     "o3": "Kodeks przesądza, że suma przypada najbliższej rodzinie ubezpieczonego, a ogólne warunki ubezpieczenia ustalają tylko kolejność – nie wskazują dowolnego kręgu osób. Ponadto błędne jest słowo „zawsze”, bo strony mogą umówić się inaczej.",
+     "o4": "Zastrzeżenie „chyba że umówiono się inaczej” jest zgodne z przepisem, ale krąg osób określono błędnie: według art. 832 § 2 k.c. suma przypada najbliższej rodzinie ubezpieczonego, a ogólne warunki ubezpieczenia ustalają jedynie kolejność, a nie wskazują dowolne osoby."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 832 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 832 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 831 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

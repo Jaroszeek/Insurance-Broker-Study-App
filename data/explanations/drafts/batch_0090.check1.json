@@ -1,0 +1,85 @@
+{
+ "batch": 90,
+ "results": [
+  {
+   "id": "q_000838",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano w aktualnych PDF: Chubb CAR/EAR I/2026 § 2 pkt 1-2 (ubezpieczony = każdy uczestnik procesu budowlanego, na rzecz którego zawarto umowę), Klauzula 002 (odpowiedzialność wzajemna); Warta C8392 (od 17.05.2026) § 2 pkt 55 (inwestor, wykonawca, podwykonawca; projektanci/producenci/dostawcy tylko w zakresie czynności na terenie budowy; Sekcja III wyłącznie inwestor); art. 808 § 1-2 KC.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000841",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i przepisy (Chubb § 7 ust. 1, § 8 ust. 1 pkt 2, § 8 ust. 2 pkt 1 i 3, Klauzule 115, 200, 009, 010; Warta § 5 ust. 4 pkt 10-11, § 6 ust. 2 pkt 3-6, Klauzule 009/010) zgodne z OWU. Błąd: whyOthersWrong o4 twierdzi, że „OWU wyłączają tylko winę umyślną i rażące niedbalstwo”, a o3, że „wyłączona jest tylko szkoda wyrządzona umyślnie lub przez rażące niedbalstwo”. To nieprawda dla cytowanych OWU Warty: § 6 ust. 2 pkt 18 wyłącza szkody wyrządzone przez osoby bez wymaganych uprawnień lub kwalifikacji do wykonywania robót (wprost dotyczy operatorów maszyn), a rażące niedbalstwo reprezentantów jest w § 6 ust. 2 pkt 1 objęte ochroną, jeśli wymagają tego względy słuszności. Słowo „tylko” wprowadza w błąd.",
+   "suggestedFix": "o4: „Błędy operatorów maszyn budowlanych (zwykła nieostrożność, pomyłka) to typowa przyczyna szkód objętych ochroną w formule „od wszystkich ryzyk”. OWU wyłączają szkody z winy umyślnej lub rażącego niedbalstwa (Chubb § 8 ust. 1 pkt 2; Warta § 6 ust. 2 pkt 1 – w odniesieniu do reprezentantów ubezpieczonego) oraz szkody wyrządzone przez osoby bez wymaganych uprawnień (Warta § 6 ust. 2 pkt 18), ale nie zwykłe błędy przy pracy.” o3: zamienić „Wyłączona jest tylko szkoda…” na „Wyłączenie dotyczy dopiero szkody wyrządzonej umyślnie lub przez rażące niedbalstwo ubezpieczonego (Chubb § 8 ust. 1 pkt 2), a nie zwykłego błędu człowieka.”"
+  },
+  {
+   "id": "q_000843",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Rozporządzenie MF z 19.12.2003 (Dz.U. nr 229 poz. 2283, obowiązujące): § 1 (zakres, termin, minimalna suma), § 2 ust. 2 pkt 1-4 (wyłączenia), § 3 (6 miesięcy od zezwolenia, nie później niż dzień przed rozpoczęciem działalności), § 4 ust. 1-2 (15 000 euro, kurs NBP); brak przepisu o skutkach niezawarcia umowy. Art. 22 ust. 2 i 3 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) zacytowane poprawnie.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000844",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych (rozdział 1, przepisy ogólne – dotyczy wszystkich ubezpieczeń obowiązkowych) zacytowany dosłownie; art. 4 pkt 4 i § 1 rozporządzenia DU/2020/2412 (obowiązujące) zgodne; późniejsza zmiana DU/2025/1843 nie dotyczy tych przepisów.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000852",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 55 Konwencji montrealskiej (Dz.U. 2007 nr 37 poz. 235) – polski tekst: „ma pierwszeństwo stosowania przed wszelkimi przepisami stosowanymi do międzynarodowego przewozu lotniczego” między państwami-stronami będącymi stronami dokumentów z lit. a-e (konwencja warszawska, protokół haski, konwencja z Guadalajary, protokół gwatemalski, protokoły montrealskie 1975) oraz na terytorium państwa-strony (pkt 2). Wszystkie trzy obalenia trafne.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000853",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Cytaty z OWU zgodne (Chubb ogień I/2026 § 6 ust. 2, 3, 6 pkt 1, ust. 7 pkt 18; PZU UZ/333/2020 ze zm. UZ/296/2023 § 4 ust. 4 pkt 11, § 6 ust. 3 pkt 3 lit. d i pkt 4, klauzula katastrofy budowlanej pkt 2-4). Problemy: (1) Obalenie o4 jest wadliwe logicznie: o4 mówi, że szkoda „będzie objęta tylko wówczas, gdy wykupiono rozszerzenie” (warunek konieczny), a tekst odrzuca ją jako „zbyt kategoryczną”, bo rozszerzenie nie gwarantuje ochrony (to zarzut wobec warunku wystarczającego). Dowód przytoczony przez autora (klauzula katastrofy budowlanej PZU obejmuje zawalenie „niezależnie od przyczyny pierwotnej”) w istocie potwierdza główną tezę o4. (2) Zdanie w whyCorrect „Ochrona pojawi się więc tylko wtedy, gdy zawalenie wywoła zdarzenie losowe objęte umową” nie mówi, że dotyczy polisy standardowej, i stoi w sprzeczności z opisaną dalej klauzulą katastrofy budowlanej. Wybór o1 jest najlepiej uzasadniony (pytanie dotyczy polisy standardowej, a o1 odpowiada na nie wprost), ale nie ma klucza KNF, a o4 jest w dużej części prawdziwa. Odpowiedź nie jest rozstrzygnięta – „do sprawdzenia”.",
+   "suggestedFix": "whyCorrect, ostatnie zdanie: „W standardowej polisie (bez dodatkowej klauzuli katastrofy budowlanej) ochrona pojawi się więc tylko wtedy, gdy zawalenie wywoła zdarzenie losowe objęte umową (np. huragan albo ciężar śniegu), a nie sama wada budynku.” o4: „Ta odpowiedź zawiera część prawdy, ale nie odpowiada na pytanie, które dotyczy standardowej polisy. Taka polisa tej szkody nie obejmuje (Chubb § 6 ust. 7 pkt 18; PZU § 6 ust. 3 pkt 3 lit. d i pkt 4). Ochronę może dać dopiero dodatkowa, odpłatna klauzula, np. klauzula katastrofy budowlanej PZU (§ 4 ust. 4 pkt 11), która obejmuje zawalenie „niezależnie od przyczyny pierwotnej”. Ma ona jednak własne wyłączenia (m.in. obiekty starsze niż 50 lat, bez odbioru końcowego, tymczasowe, użytkowane niezgodnie z przeznaczeniem) i limit, więc samo jej wykupienie nie przesądza o ochronie.” Usunąć zdanie „Sformułowanie… jest zatem zbyt kategoryczne”."
+  },
+  {
+   "id": "q_000854",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 3 ust. 1 i art. 4 pkt 1-4 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) zacytowane poprawnie; autocasco nie jest w katalogu.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000855",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i przepisy poprawne (art. 1 pkt 2, art. 4 pkt 4, art. 22 ust. 1 i 3 ustawy o ubezpieczeniach obowiązkowych). Art. 22⁷ ust. 10 ustawy o radcach prawnych w brzmieniu z DU/2026/731 (od 18.06.2026) zweryfikowany. Drobne: przykład pomija, że po zmianie z 2026 r. KIRP zawiera umowę na rachunek wszystkich radców (art. 22⁷ ust. 3), a rada okręgowej izby kontroluje tylko radców, którzy zrezygnowali z tej umowy (ust. 7 i 10).",
+   "suggestedFix": "Przykład: „…kontrolę prowadzi rada okręgowej izby radców prawnych wobec radców, którzy zrezygnowali z umowy zawieranej na ich rachunek przez Krajową Izbę Radców Prawnych (art. 22⁷ ust. 10 ustawy o radcach prawnych w brzmieniu od 18.06.2026).”"
+  },
+  {
+   "id": "q_000862",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 22⁷ ust. 1 i art. 22⁸ ustawy o radcach prawnych (także po zmianie DU/2026/731) poprawne; rozporządzenie MF z 11.12.2003 (DU/2003/2135) § 4 ust. 1 – 50 000 euro; uchylane z dniem 19.12.2026 przez rozporządzenie MFiG z 3.12.2026 (DU/2026/1652), § 4 ust. 1 – 50 000 euro, § 6 – wejście w życie 19.12.2026; art. 7 ustawy DU/2026/731 potwierdza ciągłość. Treść poprawna przed i po 19.12.2026.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000863",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o3 dobrze uzasadniona; cytaty zgodne z PDF: PZU UZ/2/2023 § 2 pkt 4, 22, 29, § 3 ust. 1-3, § 5 ust. 1 pkt 9; Warta C7653 (od 17.05.2026) § 7 pkt 29 lit. a, § 8 pkt 2, Klauzula nr 2 ust. 3 pkt 1; art. 6 pkt 11 lit. a i c ustawy o zapobieganiu szkodom w środowisku. Błąd w o1: „Klauzula obejmuje tylko szkody osobowe i rzeczowe osób trzecich z nagłej emisji (Klauzula nr 2 ust. 1 i 3)”. Pomija to Klauzulę nr 2 ust. 2, która obejmuje także koszty działań chroniących przed zagrożeniem lub je usuwających, w tym sprzątania i neutralizacji substancji niebezpiecznej. Słowo „tylko” jest nieprecyzyjne.",
+   "suggestedFix": "o1: „…Klauzula obejmuje szkody osobowe i rzeczowe osób trzecich oraz koszty usunięcia zagrożenia (np. sprzątania i neutralizacji substancji niebezpiecznej), ale tylko wtedy, gdy przyczyna emisji była nagła i niespodziewana (Warta C7653, Klauzula nr 2 ust. 1–3). OWU OC wyłączają przy tym odpowiedzialność z przepisów o szkodach ekologicznych (§ 7 pkt 29 lit. a). Ubezpieczenie specjalistyczne obejmuje także zanieczyszczenia stopniowe i odpowiedzialność administracyjną za naprawę środowiska.”"
+  }
+ ]
+}

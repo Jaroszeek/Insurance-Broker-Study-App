@@ -1,0 +1,580 @@
+{
+ "batch": 54,
+ "questions": [
+  {
+   "id": "q_000490",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązek zawarcia umowy OC posiadaczy pojazdów mechanicznych dotyczy każdego pojazdu mechanicznego osobno, a przyczepa jest w rozumieniu ustawy pojazdem mechanicznym, więc OC trzeba mieć i na samochód ciężarowy, i na przyczepę.",
+    "whyCorrect": "Art. 23 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK nakłada na posiadacza pojazdu mechanicznego obowiązek zawarcia umowy OC za szkody powstałe w związku z ruchem posiadanego przez niego pojazdu. Według art. 2 ust. 1 pkt 10 lit. a tej ustawy pojazdem mechanicznym jest m.in. pojazd samochodowy i przyczepa określone w Prawie o ruchu drogowym; samochód ciężarowy to pojazd samochodowy przeznaczony konstrukcyjnie do przewozu ładunków (art. 2 pkt 42 Prawa o ruchu drogowym), a przyczepa to pojazd bez silnika przystosowany do łączenia z innym pojazdem (art. 2 pkt 50 tej ustawy). Art. 23 ust. 1a dodaje, że posiadacz pojazdu zarejestrowanego w Polsce musi co do zasady mieć ochronę ubezpieczeniową przez cały okres, w którym pojazd jest zarejestrowany (wyjątki dotyczą m.in. zarejestrowanych pojazdów historycznych) – dotyczy to każdego z tych dwóch pojazdów z osobna. Art. 37 pokazuje, po co są dwie polisy: szkody wyrządzone przez przyczepę złączoną z samochodem (albo odłączoną, ale jeszcze toczącą się) pokrywa OC pojazdu ciągnącego, a szkody wyrządzone przez przyczepę niezłączoną lub odłączoną, która przestała się toczyć, pokrywa OC posiadacza przyczepy.",
+    "whyOthersWrong": {
+     "o1": "Przyczepa jest odrębnym pojazdem mechanicznym w rozumieniu ustawy i jako pojazd zarejestrowany musi co do zasady mieć własne OC przez cały okres rejestracji (art. 23 ust. 1a). OC samochodu obejmuje szkody wyrządzone przez przyczepę tylko wtedy, gdy jest z nim złączona albo odłączyła się i jeszcze się toczy (art. 37 ust. 1).",
+     "o2": "Samochód ciężarowy jest pojazdem samochodowym, a więc pojazdem mechanicznym, dla którego obowiązek OC wynika wprost z art. 23 ust. 1. Polisa przyczepy nie chroni posiadacza samochodu przed odpowiedzialnością za szkody wyrządzone ruchem samochodu.",
+     "o3": "Jest odwrotnie: gdy przyczepa jest złączona z samochodem, szkody przez nią spowodowane pokrywa OC pojazdu ciągnącego (art. 37 ust. 1 pkt 1). Obowiązek ubezpieczenia każdego zarejestrowanego pojazdu nie zależy od tego, czy pojazdy są ze sobą złączone."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 23 ust. 1 i ust. 1a",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 10 lit. a",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 37 ust. 1 i 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 20 czerwca 1997 r. – Prawo o ruchu drogowym (t.j. Dz.U. 2024 poz. 1251)",
+      "slug": "prawo_o_ruchu_drogowym",
+      "provision": "art. 2 pkt 42 i pkt 50",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970980602",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w bibliotece: art. 23 ust. 1 i 1a, art. 2 ust. 1 pkt 10 lit. a, art. 37 ust. 1 i 2 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783; DU/2025/1843 dodaje tylko art. 2 ust. 1 pkt 10b–10c i art. 23 ust. 2a – już ujęte w tekście) oraz art. 2 pkt 42 i 50 Prawa o ruchu drogowym (t.j. DU/2024/1251; żadna z późniejszych zmian w bibliotece nie dotyka pkt 42 ani 50) – wszystkie brzmią tak, jak podano. Wyjątki z art. 23 ust. 1a (pojazdy historyczne, pojazd z ryzykiem umiejscowionym w innym państwie UE) oddane przez „co do zasady” i „m.in.”. Próba obalenia: art. 37 rozdziela zakres OC pojazdu ciągnącego i OC przyczepy, więc żadna z odpowiedzi „wyłącznie na…” nie da się obronić. Trzy pozostałe odpowiedzi omówione poprawnie; forma poprawna (summary 1 zdanie, whyCorrect 4 zdania, brak liter odpowiedzi). Adresy ISAP zgodne z meta.json (ISAP zwraca automatom 302/403 – ochrona antybotowa, nie błąd adresu)."
+    }
+   }
+  },
+  {
+   "id": "q_000493",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna obowiązkowego ubezpieczenia sponsora i badacza w badaniach wyrobów medycznych zależy wyłącznie od liczby uczestników danego badania.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z dnia 2 grudnia 2022 r. w § 4 ust. 1 i 2 wprost stanowi, że minimalna suma gwarancyjna (najniższa kwota, do której ubezpieczyciel musi odpowiadać) „zależy od liczby uczestników danego badania”. Na jedno zdarzenie wynosi ona równowartość 50 000 euro przy badaniu do 10 osób, 100 000 euro przy 11–25 osobach, 200 000 euro przy 26–50 osobach, 400 000 euro przy 51–100 osobach i 500 000 euro przy ponad 100 uczestnikach. Na wszystkie zdarzenia w okresie ubezpieczenia (nie dłuższym niż 12 miesięcy) progi wynoszą odpowiednio 250 000, 500 000, 1 000 000, 2 000 000 i 2 500 000 euro. Suma ta jest określona łącznie dla sponsora (podmiotu, który organizuje badanie i za nie odpowiada) i badaczy (§ 4 ust. 3), a przelicza się ją na złote według średniego kursu euro NBP ogłoszonego po raz pierwszy w roku zawarcia umowy (§ 4 ust. 4).",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie różnicuje sumy gwarancyjnej według wieku uczestników ani udziału młodocianych w badaniu. Jedynym kryterium jest łączna liczba uczestników.",
+     "o2": "Stopień naukowy lekarza nadzorującego badanie nie ma żadnego wpływu na minimalną sumę gwarancyjną; § 4 rozporządzenia w ogóle go nie wymienia.",
+     "o3": "Liczba pielęgniarek i położnych, czyli personelu prowadzącego badanie, nie jest kryterium. Liczy się liczba uczestników badania, czyli osób, na których badanie jest prowadzone."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 2 grudnia 2022 r. w sprawie obowiązkowego ubezpieczenia sponsora i badacza w związku z prowadzeniem badania klinicznego wyrobu lub badania działania wyrobu medycznego do diagnostyki in vitro (Dz.U. 2022 poz. 2563)",
+      "slug": "rozp_2022_2563",
+      "provision": "§ 4 ust. 1–4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220002563",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 2 grudnia 2022 r. w sprawie obowiązkowego ubezpieczenia sponsora i badacza w związku z prowadzeniem badania klinicznego wyrobu lub badania działania wyrobu medycznego do diagnostyki in vitro (Dz.U. 2022 poz. 2563)",
+      "slug": "rozp_2022_2563",
+      "provision": "§ 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220002563",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 1 i § 4 ust. 1–4 rozporządzenia MF z 2.12.2022 r. (Dz.U. 2022 poz. 2563) sprawdzone w bibliotece: cytat, wszystkie progi (50/100/200/400/500 tys. euro na zdarzenie; 250 tys./500 tys./1 mln/2 mln/2,5 mln euro na wszystkie zdarzenia), łączna suma dla sponsora i badaczy oraz kurs NBP zgadzają się; akt obowiązuje, bez zmian. Pozostałe trzy odpowiedzi omówione poprawnie."
+    }
+   }
+  },
+  {
+   "id": "q_000496",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie w sprawie obowiązkowego OC biur rachunkowych określa minimalną sumę gwarancyjną tego ubezpieczenia, a nie sumę maksymalną czy średnią.",
+    "whyCorrect": "Zgodnie z § 1 rozporządzenia Ministra Finansów z dnia 6 listopada 2014 r. akt ten określa szczegółowy zakres obowiązkowego ubezpieczenia OC przedsiębiorców usługowo prowadzących księgi rachunkowe, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną. Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela w ubezpieczeniu OC. Według § 4 ust. 1 minimalna suma gwarancyjna wynosi równowartość w złotych 10 000 euro na jedno zdarzenie objęte umową, przeliczaną według średniego kursu euro NBP ogłoszonego po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2). Taki zakres rozporządzenia wynika z upoważnienia w art. 76h ust. 2 ustawy o rachunkowości, który każe ministrowi określić m.in. „minimalną sumę gwarancyjną”.",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie wyznacza tylko dolną granicę sumy gwarancyjnej. Strony mogą umówić się na sumę wyższą i przepisy nie ustalają żadnego maksimum.",
+     "o3": "Rozporządzenie nie posługuje się pojęciem średniej ważonej sumy gwarancyjnej; podaje jedną stałą kwotę minimalną (10 000 euro na zdarzenie).",
+     "o4": "W rozporządzeniu nie ma wzoru do wyliczania średniej sumy gwarancyjnej. Jedyne wyliczenie to przeliczenie kwoty minimalnej z euro na złote po kursie NBP, a nie ustalanie średniej."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 6 listopada 2014 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorców wykonujących działalność z zakresu usługowego prowadzenia ksiąg rachunkowych (Dz.U. 2014 poz. 1616)",
+      "slug": "rozp_2014_1616",
+      "provision": "§ 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140001616",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 6 listopada 2014 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorców wykonujących działalność z zakresu usługowego prowadzenia ksiąg rachunkowych (Dz.U. 2014 poz. 1616)",
+      "slug": "rozp_2014_1616",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140001616",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 76h ust. 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19941210591",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 1 i § 4 ust. 1–2 rozporządzenia MF z 6.11.2014 r. (Dz.U. 2014 poz. 1616) oraz art. 76h ust. 2 ustawy o rachunkowości zgadzają się z biblioteką (10 000 euro na jedno zdarzenie, kurs NBP z roku zawarcia umowy); późniejsze nowelizacje ustawy o rachunkowości (Dz.U. 2026 poz. 640, 644, 1206) nie dotykają art. 76h."
+    }
+   }
+  },
+  {
+   "id": "q_000497",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu utraty zysku (BI) sumę ubezpieczenia ustala się na poziomie przewidywanego zysku brutto, wyliczonego z danych za ostatni pełny rok obrotowy, dlatego zwykle odpowiada ona prognozowanemu zyskowi brutto za 12 miesięcy.",
+    "whyCorrect": "Przedmiotem ubezpieczenia utraty zysku jest przewidywany zysk brutto, który firma osiągnęłaby w maksymalnym okresie odszkodowawczym (najdłuższym okresie po szkodzie w mieniu, za który ubezpieczyciel płaci), gdyby jej działalność nie została przerwana – tak stanowi § 3 ust. 1 OWU utraty zysku PZU SA z 7 lipca 2026 r. Zysk brutto w BI nie jest księgowym zyskiem przed opodatkowaniem: § 2 ust. 1 pkt 18 tych OWU liczy go jako obrót (skorygowany o zmianę stanu produktów i produkcji w toku) pomniejszony o nieubezpieczone koszty działalności, czyli koszty zmienne, które maleją razem z obrotem (pkt 4), więc obejmuje on zysk oraz wszystkie koszty stałe (§ 3 ust. 4). Według § 6 ust. 2 suma ubezpieczenia „powinna odpowiadać przewidywanemu zyskowi brutto” i wylicza się ją z danych finansowych za ostatni zakończony rok obrachunkowy, skorygowanych o trendy rozwojowe firmy, inflację i warunki rynkowe, a długość maksymalnego okresu odszkodowawczego uwzględnia się dopiero wtedy, gdy przekracza on 12 miesięcy. Inne OWU także biorą za podstawę zysk brutto z ostatniego pełnego roku obrotowego i przeliczają go proporcjonalnie do długości maksymalnego okresu odszkodowawczego (§ 19 ust. 5 i 6 OWU mienia i utraty zysku brutto Warty, ust. 3.1 klauzuli utraty zysku w OWU kompleksowego ubezpieczenia mienia Generali), więc przy okresie 12-miesięcznym suma również równa się rocznemu zyskowi brutto. Punktem odniesienia jest więc prognozowany zysk brutto za pełen rok; zaniżenie sumy grozi proporcjonalnym zmniejszeniem odszkodowania z powodu niedoubezpieczenia (w OWU PZU – gdy zadeklarowana suma nie przekracza 80% właściwej kwoty, § 14 ust. 2 i ust. 3 pkt 1).",
+    "whyOthersWrong": {
+     "o1": "Wartość księgowa majątku trwałego to jedna z podstaw ustalania sumy ubezpieczenia mienia (np. środków trwałych według wartości księgowej brutto – § 2 pkt 72 i § 13 ust. 1 pkt 1 OWU mienia od wszystkich ryzyk PZU), a nie ubezpieczenia utraty zysku. BI chroni utracony wynik finansowy z powodu przerwy w działalności, a nie wartość zniszczonych rzeczy.",
+     "o3": "Łączne przychody ze sprzedaży zawierają koszty zmienne (np. surowce, towary), które maleją razem z obrotem i których firma w czasie przestoju nie ponosi, więc nie są one jej stratą – dlatego zysk brutto liczy się jako obrót pomniejszony o te nieubezpieczone koszty (§ 2 ust. 1 pkt 4 i 18 OWU utraty zysku PZU). Suma równa przychodom oznaczałaby nadubezpieczenie, a ubezpieczyciel i tak zapłaci tylko do wysokości rzeczywistej szkody (§ 14 ust. 4).",
+     "o4": "Zysk netto nie obejmuje kosztów stałych (np. wynagrodzeń, czynszu, amortyzacji), które firma ponosi także w czasie przerwy w działalności. Zysk brutto w BI obejmuje wszystkie rodzaje kosztów stałych (§ 3 ust. 4 OWU utraty zysku PZU), więc suma ustalona na poziomie zysku netto oznaczałaby niedoubezpieczenie."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 Zarządu PZU SA z dnia 7 lipca 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 3, 4 i 18, § 3 ust. 1 i 4, § 6 ust. 2, § 14 ust. 2, ust. 3 pkt 1 i ust. 4",
+      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto TUiR WARTA S.A., symbol C8182 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 5 i 6",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki kompleksowego ubezpieczenia mienia Generali T.U. S.A. (obowiązujące od 13 lutego 2026 r.), Załącznik nr 2 – Klauzula ubezpieczenia utraty zysku",
+      "slug": null,
+      "provision": "Załącznik nr 2, ust. 3.1",
+      "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, „Ubezpieczenie utraty zysku i plan ciągłości działania po szkodzie – pytania i odpowiedzi” (materiał PZU dla biznesu korporacyjnego)",
+      "slug": null,
+      "provision": "pytanie 6 (ustalanie sumy ubezpieczenia BI)",
+      "url": "https://www.pzu.pl/_fileserver/item/1572028",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 72, § 13 ust. 1 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; odpowiedź potwierdzona. Pobrano i przeczytano PDF-y (wszystkie HTTP 200): OWU utraty zysku PZU (uchwała UZ/137/2026 z 7.07.2026, na stronie produktu jako aktualne „od 28.07.2026”) – § 2 ust. 1 pkt 3, 4 i 18, § 3 ust. 1 i 4, § 6 ust. 2 (cytat „powinna odpowiadać przewidywanemu zyskowi brutto” dosłowny; długość okresu uwzględniana, „jeżeli przekracza on 12 miesięcy”), § 14 ust. 2, ust. 3 pkt 1 (zasada proporcji nie działa, gdy proporcja „jest wyższa niż 80%” – więc „nie przekracza 80%” jest poprawne) i ust. 4 – zgodne. Warta C8182 § 19 ust. 5 i 6 (dane z zakończonego roku obrotowego, „proporcjonalnie do długości Maksymalnego okresu odszkodowawczego względem długości zakończonego roku obrotowego”) – zgodne. Generali, Załącznik nr 2 ust. 3.1 – zgodne co do treści. Materiał PZU „pytania i odpowiedzi”, pytanie 6 – zgodne. Pozostałe trzy odpowiedzi omówione poprawnie; forma poprawna (5 zdań, brak liter). Drobiazgi: (1) dla wartości księgowej jako podstawy sumy ubezpieczenia mienia powołano § 13 ust. 1 pkt 1 OWU mienia od wszystkich ryzyk PZU – to przepis o obowiązku prowadzenia ewidencji (wspomina „ubezpieczenie środków trwałych według wartości księgowej brutto”, więc nie jest błędny), ale sumę ubezpieczenia reguluje § 7 ust. 3; (2) klauzula Generali posługuje się pojęciem „Zysk” (zdefiniowanym w ust. 8.10 tak jak zysk brutto) i nie używa słowa „proporcjonalnie” – mówi o „szacowanym Zysku w okresie równym Maksymalnemu Okresowi Odszkodowawczemu”; sens zgodny z tekstem wyjaśnienia."
+    }
+   }
+  },
+  {
+   "id": "q_000498",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Z obowiązkowego ubezpieczenia budynków rolniczych zakład ubezpieczeń nie odpowiada za szkody powstałe wskutek trzęsienia ziemi, bo ustawa wprost je wyłącza.",
+    "whyCorrect": "Art. 73 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że zakład ubezpieczeń nie odpowiada za zaistniałe w budynkach rolniczych szkody „powstałe wskutek trzęsienia ziemi”. Zgodnie z tym art. 67 ust. 1, który wylicza zdarzenia objęte ochroną (ogień, huragan, powódź, podtopienie, deszcz nawalny, grad, opady śniegu, uderzenie pioruna, eksplozja, obsunięcie się ziemi, tąpnięcie, lawina, upadek statku powietrznego), nie wymienia trzęsienia ziemi. Ustawa definiuje trzęsienie ziemi w art. 2 ust. 1 pkt 13 jako naturalny, krótki i gwałtowny wstrząs gruntu powstały pod powierzchnią ziemi i rozchodzący się falami sejsmicznymi. Nie należy go mylić z objętym ochroną tąpnięciem, czyli wstrząsem spowodowanym pęknięciem skał wskutek naruszenia równowagi sił w skałach (art. 67 ust. 2 pkt 11).",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie przewiduje odpowiedzialności za trzęsienie ziemi; przeciwnie, art. 73 pkt 4 wprost ją wyłącza, a art. 67 ust. 1 nie zalicza trzęsienia ziemi do zdarzeń objętych ochroną.",
+     "o3": "Zakres obowiązkowego ubezpieczenia budynków rolniczych określa ustawa, a wyłączenie w art. 73 pkt 4 jest bezwarunkowe i ustawa nie przewiduje, by strony mogły je uchylić w tej umowie. Ochrony od trzęsienia ziemi można ewentualnie szukać w odrębnym ubezpieczeniu dobrowolnym.",
+     "o4": "W przepisach nie ma żadnej reguły o promieniu 1 km od epicentrum. Definicja trzęsienia ziemi wspomina epicentrum tylko jako miejsce najsilniejszych drgań, a szkody od trzęsienia ziemi są wyłączone niezależnie od odległości."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 73 pkt 4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 67 ust. 1 i ust. 2 pkt 11",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 13",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Merytorycznie bez zastrzeżeń: art. 73 pkt 4, art. 67 ust. 1 (pełna lista zdarzeń) i ust. 2 pkt 11 oraz art. 2 ust. 1 pkt 13 zgadzają się z tekstem jednolitym Dz.U. 2026 poz. 783; w rozdziale o budynkach rolniczych (art. 59–77) nie ma przepisu pozwalającego stronom rozszerzyć ochronę o trzęsienie ziemi. Tylko styl: zdanie „Zgodnie z tym art. 67 ust. 1, który wylicza…, nie wymienia trzęsienia ziemi” jest niezgrabne i można je odczytać jako „zgodnie z tym art. 67”."
+    }
+   }
+  },
+  {
+   "id": "q_000506",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu DSU/ALOP franszyzę czasową ustala się indywidualnie dla projektu i rośnie ona z długością budowy, dlatego zwykle wynosi od kilku tygodni do kilku miesięcy.",
+    "whyCorrect": "DSU/ALOP (Delay in Start-Up / Advance Loss of Profits) to ubezpieczenie utraty zysku z powodu opóźnienia uruchomienia nowego zakładu lub inwestycji, gdy opóźnienie wynika ze szkody materialnej w czasie budowy lub montażu. Franszyza czasowa to okres opóźnienia, za który ubezpieczyciel nie płaci; działa ona od początku okresu odszkodowawczego, który w ALOP zaczyna się w planowanej dacie ukończenia projektu. Według referatu IMIA (międzynarodowego stowarzyszenia ubezpieczycieli technicznych) z 1993 r. właściwa franszyza zależy od okresu budowy, złożoności ryzyka, lokalizacji, rozszerzeń ochrony i technologii, a zaleca się co najmniej jeden tydzień na każde 6 miesięcy kontraktu. Referat IMIA z 1996 r. zaleca jedną franszyzę na cały projekt, nie krótszą niż cztery tygodnie na każde 12 miesięcy budowy lub montażu, przy czym cztery tygodnie bywają minimum nawet dla projektów krótszych niż rok. Franszyza rośnie więc z długością projektu – przy dwuletniej budowie według zalecenia z 1996 r. wynosiłaby co najmniej osiem tygodni – i dlatego typowo sięga od kilku tygodni do kilku miesięcy, różnie dla różnych projektów.",
+    "whyOthersWrong": {
+     "o2": "Franszyzy czasowej w DSU/ALOP nie liczy się od dnia szkody materialnej, lecz od początku okresu odszkodowawczego, czyli od planowanej daty uruchomienia, bo dopiero wtedy powstaje strata zysku. Jeden dzień jest też dużo krótszy od zalecanych minimów (od tygodnia na każde pół roku kontraktu do czterech tygodni na rok budowy).",
+     "o3": "Franszyza czasowa jest standardowym elementem DSU/ALOP: referaty IMIA omawiają ją jako zwykły warunek tej ochrony, a referat z 1996 r. zaleca, by w warunkach każdej polisy ALOP zawsze ją określać, w postaci iloczynu średniej dziennej straty i umówionej liczby dni franszyzy.",
+     "o4": "Punkt startowy (planowana data uruchomienia) jest właściwy, ale franszyza nie jest stałą liczbą 7 dni. Ustala się ją dla konkretnego projektu i rośnie ona z jego długością: tydzień to według starszego zalecenia IMIA (1993) najwyżej minimum dla kontraktu półrocznego, a według zalecenia z 1996 r. minimum to około cztery tygodnie na każde 12 miesięcy budowy, więc zwykle franszyza sięga kilku tygodni lub miesięcy."
+    },
+    "sources": [
+     {
+      "act": "IMIA 6-48 (93) E, V. K. Tavakka, „Advance Loss of Profits (ALOP)”, 1993 (referat konferencyjny International Machinery Insurers' Association)",
+      "slug": null,
+      "provision": "części „Deductible” i „Claims Handling and Loss Settlement”",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00093-4-Advance-Loss-of-Profits-6-48.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA 6-53 (96) E, D. Göbel, R. Glückler, „New Developments in Advance Loss of Profits (ALoP)”, 1996 (referat konferencyjny International Machinery Insurers' Association)",
+      "slug": null,
+      "provision": "rozdz. „Conditions”, pkt 1 „Time Excess”",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "Brak błędów; odpowiedź najlepiej poparta i niesprzeczna z żadnym źródłem. Pobrano i przeczytano oba referaty IMIA (HTTP 200). IMIA 6-48 (93) E, V. K. Tavakka, cz. „Deductible”: franszyza zależy od okresu budowy, złożoności ryzyka, lokalizacji, rozszerzeń ochrony i technologii; działa od początku okresu odszkodowawczego; zalecane min. 1 tydzień na każde 6 miesięcy kontraktu; cz. „Claims Handling and Loss Settlement”: okres odszkodowawczy zaczyna się w przewidywanej dacie ukończenia projektu – zgodne. IMIA 6-53 (96) E, D. Göbel, R. Glückler, „Conditions”, pkt 1 „Time Excess”: zalecana jedna franszyza na projekt, nie mniej niż 4 tygodnie na 12 miesięcy budowy lub montażu, 4 tygodnie bywają minimum także dla projektów krótszych; „proporcjonalna” franszyza (średnia dzienna strata × umówiona liczba dni) powinna być zawsze zapisana w polisie – zgodne. Poprawki po check1 wprowadzone (odpowiedzi „7 dni…” i „1 dzień…” uzasadnione bez zawyżania minimów). Trzy pozostałe odpowiedzi omówione poprawnie; forma poprawna (5 zdań, brak liter). Uwaga (bez wpływu na ocenę tekstu): źródła mają ok. 30 lat, co tekst ujawnia, podając ich daty; aktualnego polskiego źródła nie udało się dołożyć – OWU CAR/EAR PZU (od 15.09.2018) nie zawierają sekcji ALOP, a limit wyszukiwań w sesji jest wyczerpany."
+    }
+   }
+  },
+  {
+   "id": "q_000511",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Koszty uprzątnięcia pozostałości po szkodzie (gruzu, zniszczonych części mienia) ubezpieczyciel pokrywa do limitu określonego w umowie lub ogólnych warunkach ubezpieczenia, często ustalonego jako procent sumy ubezpieczenia albo szkody, np. 10%.",
+    "whyCorrect": "Koszty uprzątnięcia pozostałości po szkodzie to wydatki na rozbiórkę, demontaż, wywóz, składowanie lub utylizację zniszczonych części mienia; ogólne warunki ubezpieczenia (OWU) mienia zwykle je obejmują, ale zawsze z limitem. Na przykład w OWU kompleksowego ubezpieczenia mienia Generali (od 13 lutego 2026 r.) koszty te, razem z kilkoma innymi kosztami dodatkowymi, pokrywa się ponad sumę ubezpieczenia do 2 500 000 zł, ale nie więcej niż 10% łącznej sumy ubezpieczenia mienia (ust. 5.2.3 i ust. 7.2.3 pkt 1). W OWU mienia od wszystkich ryzyk PZU SA limit wynosi 10% wartości szkody, nie więcej niż 1 000 000 zł na wszystkie szkody w okresie ubezpieczenia i nie więcej niż suma ubezpieczenia (§ 5 ust. 4 pkt 1), a za dodatkową składką można włączyć klauzulę, która pokrywa te koszty ponad sumę ubezpieczenia – także tylko do limitu ustalonego w umowie (Załącznik nr 1). Warta w OWU mienia i utraty zysku brutto (C8182) zwraca je ponad sumę ubezpieczenia w ramach łącznego limitu kosztów dodatkowych 1 000 000 zł na jedno i wszystkie zdarzenia w okresie ubezpieczenia (§ 6 ust. 6 i ust. 7 pkt 2). Limit bywa więc wyrażony procentem sumy ubezpieczenia lub szkody albo kwotą; w ubezpieczeniach dobrowolnych wynika z umowy i OWU, a w obowiązkowym ubezpieczeniu budynków rolniczych – wprost z ustawy: wysokość szkody zwiększa się, w granicach sumy ubezpieczenia, o udokumentowane koszty uprzątnięcia miejsca szkody do 5% wartości szkody (art. 69 pkt 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).",
+    "whyOthersWrong": {
+     "o1": "Zgodnie z art. 824 § 1 Kodeksu cywilnego suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela, jeżeli nie umówiono się inaczej, a nawet koszty ratowania mienia zwraca się co do zasady w granicach sumy ubezpieczenia (art. 826 § 4 k.c.). Gdy OWU lub klauzula pozwalają pokryć koszty uprzątnięcia ponad sumę ubezpieczenia, to i tak tylko do określonego limitu (np. 10% łącznej sumy ubezpieczenia albo 1 000 000 zł), a nie w pełnej wysokości faktycznych kosztów.",
+     "o2": "Pokrycie kosztów uprzątnięcia nie ogranicza się do szkód katastroficznych. Dotyczy pozostałości po każdej szkodzie, za którą ubezpieczyciel odpowiada (np. § 5 ust. 4 pkt 1 OWU mienia od wszystkich ryzyk PZU, § 6 ust. 6 OWU Warty C8182).",
+     "o3": "Ubezpieczyciele standardowo pokrywają te koszty w ustalonym limicie (przewidują to m.in. OWU PZU, Warty i Generali), a w obowiązkowym ubezpieczeniu budynków rolniczych nakazuje to wprost art. 69 pkt 2 ustawy o ubezpieczeniach obowiązkowych. Nie jest więc tak, że zawsze ponosi je ubezpieczający."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki kompleksowego ubezpieczenia mienia Generali T.U. S.A. (obowiązujące od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "ust. 5.2.3, ust. 7.2.3 pkt 1",
+      "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z dnia 1 grudnia 2020 r. ze zmianami z uchwały nr UZ/296/2023 z dnia 24 października 2023 r.; według strony produktu pzu.pl wersja aktualna, do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 4 pkt 1; Załącznik nr 1 – klauzula kosztów uprzątnięcia pozostałości po szkodzie",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto TUiR WARTA S.A., symbol C8182 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 6 ust. 6 i ust. 7 pkt 2",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 69 pkt 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 826 § 4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; odpowiedź potwierdzona. Pobrano i przeczytano PDF-y (HTTP 200): Generali, OWU kompleksowego ubezpieczenia mienia od 13.02.2026 (najnowsza wersja na stronie produktu) – ust. 5.2.3 i ust. 7.2.3 pkt 1: „2.500.000 PLN, ale nie więcej niż 10% łącznej sumy ubezpieczenia wszelkich kategorii mienia…”, limit ponad sumę ubezpieczenia, łączny dla kosztów z ust. 5.2.1–5.2.6 – zgodne. PZU, OWU mienia od wszystkich ryzyk (UZ/333/2020 ze zm. UZ/296/2023; na stronie produktu w sekcji „Aktualne”, „do ofert od 18.11.2023 r.”) – § 5 ust. 4 pkt 1 (10% wartości szkody, maks. 1.000.000 PLN na wszystkie szkody w okresie ubezpieczenia, nie więcej niż suma ubezpieczenia) i klauzula z Załącznika nr 1 (do limitu z umowy, ponad sumę ubezpieczenia) – zgodne. Warta C8182 § 6 ust. 6 i ust. 7 pkt 2 (ponad sumę ubezpieczenia, łączny limit 1 000 000 PLN na jedno i wszystkie zdarzenia) – zgodne. Art. 69 pkt 2 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783) oraz art. 824 § 1 i art. 826 § 4 k.c. (t.j. DU/2026/795) – zgodne z biblioteką i obowiązują. Sprzeczność wskazana w check1 usunięta. Trzy pozostałe odpowiedzi omówione poprawnie; forma poprawna (5 zdań, brak liter). Drobiazg: „zawsze z limitem” w pierwszym zdaniu whyCorrect to uogólnienie z trzech OWU; bezpieczniej „z reguły z limitem” (w braku odrębnego limitu granicą i tak jest suma ubezpieczenia – art. 824 § 1 k.c.)."
+    }
+   }
+  },
+  {
+   "id": "q_000514",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Umowa obowiązkowego ubezpieczenia OC rolników określa sumę gwarancyjną, czyli górną granicę odpowiedzialności ubezpieczyciela, a jej minimalną wysokość ustala sama ustawa.",
+    "whyCorrect": "Art. 7 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że umowa ubezpieczenia obowiązkowego określa sumę gwarancyjną lub sumę ubezpieczenia, stanowiącą górną granicę odpowiedzialności zakładu ubezpieczeń. W ubezpieczeniach odpowiedzialności cywilnej (OC) tą granicą jest suma gwarancyjna: według art. 13 ust. 2 odszkodowanie wypłaca się nie wyżej niż do wysokości sumy gwarancyjnej ustalonej w umowie. Dla OC rolników art. 52 powtarza, że odszkodowanie wypłaca się do ustalonej w umowie sumy gwarancyjnej, i dodaje, że nie może być ona niższa niż 29 876 400 zł na jedno zdarzenie w szkodach na osobie oraz 6 021 600 zł w szkodach w mieniu. Umowa wskazuje więc konkretną sumę gwarancyjną, która musi być co najmniej równa minimum z ustawy.",
+    "whyOthersWrong": {
+     "o1": "Błąd podwójny: minimum wyznacza ustawa (art. 52), a nie umowa, a w ubezpieczeniu OC posługujemy się sumą gwarancyjną, nie sumą ubezpieczenia.",
+     "o2": "Minimalną sumę gwarancyjną dla OC rolników określa sama ustawa w art. 52. Umowa ustala konkretną sumę gwarancyjną, nie niższą od tego minimum.",
+     "o3": "Suma ubezpieczenia to granica odpowiedzialności w ubezpieczeniach mienia (art. 13 ust. 3), np. w obowiązkowym ubezpieczeniu budynków rolniczych (art. 70). W OC rolników właściwym pojęciem jest suma gwarancyjna."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 7",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 52",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 13 ust. 2 i 3",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Merytorycznie bez zastrzeżeń: art. 7, art. 13 ust. 2 i 3, art. 52 (29 876 400 zł – szkody na osobie, 6 021 600 zł – szkody w mieniu, na jedno zdarzenie) zgodne z tekstem jednolitym Dz.U. 2026 poz. 783. Minor: art. 70 (suma ubezpieczenia budynku rolniczego), przywołany w uzasadnieniu błędności odpowiedzi „sumę ubezpieczenia”, nie figuruje w wykazie źródeł."
+    }
+   }
+  },
+  {
+   "id": "q_000515",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązek ubezpieczenia OC pośrednika kredytu hipotecznego powstaje nie później niż w dniu poprzedzającym dzień rozpoczęcia działalności w zakresie pośrednictwa kredytu hipotecznego.",
+    "whyCorrect": "Art. 55 ust. 1 ustawy o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami nakłada na pośrednika kredytu hipotecznego obowiązek zawarcia umowy ubezpieczenia OC (albo gwarancji bankowej lub ubezpieczeniowej), a art. 55 ust. 3 każe ministrowi określić w rozporządzeniu m.in. termin powstania tego obowiązku. Zrobiono to w rozporządzeniu Ministra Rozwoju i Finansów z dnia 19 lipca 2017 r., którego § 3 stanowi: „Obowiązek ubezpieczenia OC powstaje nie później niż w dniu poprzedzającym dzień rozpoczęcia wykonywania działalności w zakresie pośrednictwa kredytu hipotecznego”. Dzięki temu pośrednik ma ochronę od pierwszego dnia działalności, a ubezpieczenie obejmuje szkody wyrządzone w okresie ubezpieczenia, także przez jego agentów (§ 2 ust. 1 i 2).",
+    "whyOthersWrong": {
+     "o1": "Powiązanie obowiązku z dniem zgłoszenia szkody oznaczałoby ubezpieczanie się dopiero po wyrządzeniu szkody. Przepis wiąże obowiązek z rozpoczęciem działalności, a ubezpieczenie obejmuje szkody wyrządzone w okresie ubezpieczenia (§ 2 ust. 1).",
+     "o3": "Obowiązek nie powstaje z dniem publikacji ustawy o kredycie hipotecznym. Każdy pośrednik musi być ubezpieczony najpóźniej w dniu poprzedzającym rozpoczęcie przez niego działalności.",
+     "o4": "Termin nie jest związany z wejściem w życie rozporządzenia. Rozporządzenie z 19 lipca 2017 r. dotyczy też tylko pośrednika kredytu hipotecznego (nie kredytodawcy) i w § 3 wiąże obowiązek z dniem rozpoczęcia działalności."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 19 lipca 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej pośrednika kredytu hipotecznego (Dz.U. 2017 poz. 1403)",
+      "slug": "rozp_2017_1403",
+      "provision": "§ 3",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170001403",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 19 lipca 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej pośrednika kredytu hipotecznego (Dz.U. 2017 poz. 1403)",
+      "slug": "rozp_2017_1403",
+      "provision": "§ 2 ust. 1 i 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170001403",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami",
+      "slug": "ustawa_kredyt_hipoteczny",
+      "provision": "art. 55 ust. 1 i 3",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170000819",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 3 rozporządzenia MRiF z 19.07.2017 r. (Dz.U. 2017 poz. 1403) zacytowany dosłownie; § 2 ust. 1–2 oraz art. 55 ust. 1 i 3 ustawy o kredycie hipotecznym zgodne z biblioteką; nowelizacja Dz.U. 2026 poz. 1206 wchodzi w życie dopiero 11.01.2027 r. Trzy pozostałe odpowiedzi omówione poprawnie (w tym błędny tytuł rozporządzenia w treści jednej z nich)."
+    }
+   }
+  },
+  {
+   "id": "q_000517",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Odpowiedzialność zakładu ubezpieczeń z umowy ubezpieczenia obowiązkowego trwa co do zasady przez okres wskazany w umowie i kończy się z upływem ostatniego dnia tego okresu.",
+    "whyCorrect": "Art. 12 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że odpowiedzialność zakładu ubezpieczeń trwa przez okres wskazany w umowie i kończy się z upływem ostatniego dnia tego okresu, z zastrzeżeniem wyjątków określonych w ustawie. Słowa „co do zasady” w pytaniu odpowiadają właśnie temu zastrzeżeniu wyjątków. Okres ten ma znaczenie praktyczne: umowa obowiązkowego ubezpieczenia OC obejmuje szkody będące następstwem zdarzeń, które miały miejsce w okresie ubezpieczenia (art. 9a). Przykładem regulacji szczególnej jest art. 12 ust. 2: niezapłacenie w terminie raty składki nie powoduje ustania odpowiedzialności zakładu ubezpieczeń przed końcem tego okresu.",
+    "whyOthersWrong": {
+     "o1": "Odpowiedzialność nie jest bezterminowa – zgodnie z art. 12 ust. 1 kończy się z upływem ostatniego dnia okresu wskazanego w umowie.",
+     "o2": "Ustawa nie przewiduje ogólnego okresu 3 lat. Okres odpowiedzialności wynika z umowy, a gdy ustawa go narzuca, bywa krótszy – np. umowę ubezpieczenia budynków rolniczych zawiera się na 12 miesięcy (art. 61 ust. 1).",
+     "o4": "Okres nie jest „dowolny”: jest to konkretny okres wskazany w umowie, a w ubezpieczeniach obowiązkowych czas trwania ochrony musi odpowiadać przepisom wprowadzającym obowiązek (art. 10 ust. 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 12 ust. 1 i 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 9a",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 10 ust. 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 61 ust. 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź zgodna z kluczem KNF i z art. 12 ust. 1; art. 9a, art. 10 ust. 1, art. 12 ust. 2 i art. 61 ust. 1 zgodne z biblioteką. Minor (układ wywodu): art. 12 ust. 2 podano jako „przykład regulacji szczególnej” tuż po zdaniu o „wyjątkach określonych w ustawie”, choć nie jest on wyjątkiem od ust. 1 (potwierdza, że odpowiedzialność trwa mimo niezapłacenia raty) – czytelnik może go wziąć za przykład wyjątku. Treść samego zdania jest prawdziwa."
+    }
+   }
+  }
+ ]
+}

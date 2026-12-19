@@ -1,0 +1,85 @@
+{
+ "batch": 87,
+ "results": [
+  {
+   "id": "q_000825",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (12 lat od rozwiązania umowy) poprawna: art. 41 ust. 1c udur (t.j. Dz.U. 2025 poz. 1526) – dane z ust. 1b pkt 1–21, w tym pkt 17 „stan zdrowia ubezpieczonego”, bez zgody, w celach z art. 33 ust. 3, nie dłużej niż 12 lat; zgodne z kluczem KNF pytania bliźniaczego q_001222; późniejsze zmiany (DU/2026/846, 176, 644) nie dotyczą art. 33 i 41. Wszystkie trzy whyOthersWrong poprawne, forma OK (summary 1 zdanie, whyCorrect 4 zdania). Jedyny problem: Wstawka w whyCorrect: „rezerw techniczno-ubezpieczeniowych (środków odkładanych na przyszłe wypłaty)” jest nieścisła: rezerwy to nie odłożone środki (aktywa), lecz rezerwy „przeznaczone na pokrycie bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia” (art. 224 ust. 1 udur); glosa pomija też zobowiązania bieżące, co może zmylić przy pytaniach o cel rezerw.",
+   "suggestedFix": "W whyCorrect zastąpić „(środków odkładanych na przyszłe wypłaty)” sformułowaniem „(rezerw przeznaczonych na pokrycie bieżących i przyszłych zobowiązań z umów ubezpieczenia)” albo usunąć wstawkę."
+  },
+  {
+   "id": "q_000859",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Dzienne świadczenie szpitalne (dział I grupa 5 załącznika, art. 9 ust. 1 – cytaty zgodne z tekstem) to najlepiej uzasadniona odpowiedź, ale źródła nie rozstrzygają jej jednoznacznie, a tekst przedstawia ją jako pewną. whyOthersWrong dla „utraty dochodów w razie wypadku albo choroby” stwierdza kategorycznie, że to ubezpieczenie ryzyk finansowych z działu II grupy 16. To dyskusyjne: (1) dyrektywa 2009/138/WE, art. 2 ust. 3 lit. a pkt iii, jako ubezpieczenia dodatkowe zakładów życiowych wymienia „ubezpieczenia od następstw nieszczęśliwych wypadków obejmujące niezdolność do podejmowania zatrudnienia”, czyli ochronę dochodu na wypadek wypadku lub choroby; (2) rozporządzenie delegowane 2015/35, art. 1 pkt 3 i 5 oraz załącznik I (linia biznesowa 2 „Ubezpieczenia na wypadek utraty dochodów”), zalicza rekompensatę finansową z tytułu choroby lub wypadku do ubezpieczeń zdrowotnych (wypadkowych i chorobowych), a nie do strat finansowych; (3) w załączniku I część A grupa 16 dyrektywy jest „niewystarczającego dochodu (ogólnego)”, a więc nie chodzi o utratę dochodu związaną z wypadkiem lub chorobą. Za odpowiedzią przemawia klucz KNF pytania q_001252 (umową dodatkową do ubezpieczenia na życie „nie może być umowa ubezpieczenia dotycząca niewystarczającego dochodu”). Wynika z niego, że egzaminatorzy traktują ubezpieczenia „dochodowe” jako grupę 16. Ostatnie zdanie whyCorrect („tylko świadczenie szpitalne mieści się w dziale I”) też przesądza zbyt mocno. Pozostałe elementy (utrata zatrudnienia – dział II gr. 16 pkt 1; OC w życiu prywatnym – dział II gr. 13) poprawne; forma OK.",
+   "suggestedFix": "1) Ostatnie zdanie whyCorrect zmienić na: „Z wymienionych możliwości najbardziej jednoznacznie w dziale I grupie 5 mieści się dzienne świadczenie szpitalne.” 2) whyOthersWrong o1 przeredagować: „Utrata dochodów to w załączniku ryzyko finansowe z działu II grupy 16 (pkt 2 „niewystarczającego dochodu”, pkt 8 „utraty stałego źródła dochodu”), którego zakład ubezpieczeń na życie nie może prowadzić (art. 9 ust. 1). Ta odpowiedź jest jednak dyskusyjna: świadczenie za niezdolność do pracy wskutek wypadku lub choroby bywa traktowane jako ubezpieczenie wypadkowe i chorobowe, które można dołączyć do ubezpieczenia na życie (por. art. 2 ust. 3 lit. a pkt iii dyrektywy 2009/138/WE). Dlatego pewniejszym przykładem jest dzienne świadczenie szpitalne.” 3) Dodać źródło: dyrektywa 2009/138/WE, art. 2 ust. 3 lit. a pkt iii (https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117). 4) Status: needs_review (brak klucza KNF)."
+  },
+  {
+   "id": "q_000875",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Sprawdzono art. 23 ust. 5–7 i art. 24 ust. 3–4 udur (zasada równomiernego rozłożenia prowizji tylko dla UFK i ubezpieczeń opartych na indeksach lub wartościach bazowych; wyjątek z art. 23 ust. 7 dotyczy tylko UFK – opisany poprawnie) oraz dział I grupa 3 załącznika i definicję UFK (art. 3 ust. 1 pkt 50). Brak późniejszych zmian tych przepisów. whyOthersWrong kompletne i poprawne. Forma OK (whyCorrect 5 zdań).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000877",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Merytorycznie poprawne: art. 76 ust. 1 udur cytowany dosłownie, art. 73 ust. 1 i 3 oraz art. 74–75 zgodne; zgodne z kluczem KNF pytania bliźniaczego q_002052. Tylko styl: zdanie „Klient kieruje więc roszczenie do zakładu ubezpieczeń, a nie musi szukać go u dostawcy usług” jest niezręczne. W whyOthersWrong o3 sformułowanie „a nie dostawca usług” można złagodzić: ustawa nie wyklucza ewentualnej odpowiedzialności deliktowej dostawcy, tylko zakazuje wyłączenia lub ograniczenia odpowiedzialności zakładu.",
+   "suggestedFix": "Opcjonalnie: „Klient może więc dochodzić roszczenia od zakładu ubezpieczeń, bez względu na to, że czynność wykonywał dostawca usług.” W o3: „Odpowiedzialność wobec ubezpieczających, ubezpieczonych i uprawnionych ponosi zakład ubezpieczeń i nie może jej wyłączyć ani ograniczyć przez przerzucenie na dostawcę (art. 76 ust. 1).”"
+  },
+  {
+   "id": "q_000883",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (pozbawienie wolności od 3 miesięcy do lat 5) poprawna: art. 298 § 1 KK (t.j. Dz.U. 2026 poz. 1342), art. 298 § 2 opisany poprawnie, art. 32 i art. 33 § 1 zgodne; zmiana DU/2026/1466 dotyczy tylko art. 42; zgodne z kluczem KNF pytań q_001138 i q_001174. Problem: whyOthersWrong o3 opisuje art. 37a niepełnie i nieściśle („Sąd może wyjątkowo orzec grzywnę zamiast krótkiej kary pozbawienia wolności”). Art. 37a § 1 pozwala, gdy orzeczona kara nie byłaby surowsza od roku, orzec zamiast niej karę ograniczenia wolności nie niższą od 4 miesięcy albo grzywnę nie niższą od 150 stawek dziennych; słowa „wyjątkowo” nie ma w przepisie. W połączeniu z o2 („jedyną karą… jest pozbawienie wolności”) uczący się może błędnie wnioskować, że za ten czyn nie da się orzec nieodpłatnej pracy na cele społeczne. Tymczasem jest to forma kary ograniczenia wolności (art. 34 § 1a pkt 1), dostępnej przez art. 37a. whyOthersWrong o2 pomija też, że „praca społecznie użyteczna” w ogóle nie jest karą z katalogu art. 32.",
+   "suggestedFix": "o2: „Praca społecznie użyteczna nie jest samodzielną karą z katalogu art. 32 Kodeksu karnego (nieodpłatna, kontrolowana praca na cele społeczne to jedna z form kary ograniczenia wolności – art. 34 § 1a pkt 1). Art. 298 § 1 przewiduje wyłącznie karę pozbawienia wolności od 3 miesięcy do lat 5.” o3, ostatnie zdanie: „Gdy orzeczona kara pozbawienia wolności nie byłaby surowsza od roku, sąd może zamiast niej orzec ograniczenie wolności albo grzywnę (art. 37a § 1), ale ustawowym zagrożeniem za to przestępstwo pozostaje pozbawienie wolności.” Dodać źródło art. 34 § 1a."
+  },
+  {
+   "id": "q_000888",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 111 ust. 1–3 udur zacytowany i opisany poprawnie (statut może przewidywać ubezpieczanie osób niebędących członkami; brak obowiązku dopłat; limit 10% składki przypisanej brutto). Ustawa nie wymaga do tego zezwolenia organu nadzoru. Zgodne z kluczem KNF pytania bliźniaczego q_001845. Forma OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000892",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Definicja z art. 3 ust. 1 pkt 46 udur zgodna dosłownie; art. 45 ust. 1 i 2 poprawnie. Opis operacyjnej odporności cyfrowej (DORA art. 3 pkt 1) to dopuszczalne uproszczenie definicji. Zmiana DU/2026/644 („w pkt 46…”) dotyczy innej ustawy. Forma OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000909",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (płeć) poprawna: art. 34 ust. 1 udur (zakaz różnicowania składek i świadczeń poszczególnych osób ze względu na płeć), art. 34 ust. 2 (ciąża i macierzyństwo) opisany poprawnie. Uwaga drugorzędna: w whyOthersWrong dla wieku i sytuacji finansowej uzasadnienie oparto na liście z art. 41 ust. 1b. Ta lista dotyczy danych do decyzji zautomatyzowanych i zawiera też płeć (pkt 6), więc sama obecność na liście nie dowodzi, że wolno różnicować składki. Rozstrzyga to, że art. 34 zakazuje tylko kryterium płci oraz ciąży i macierzyństwa.",
+   "suggestedFix": "Opcjonalnie w o2/o4 dopisać: „Zakazy z art. 34 obejmują tylko płeć oraz ciążę i macierzyństwo; lista z art. 41 ust. 1b (dane do decyzji zautomatyzowanych) obejmuje też płeć, więc sama nie przesądza o dopuszczalności różnicowania.” Albo pominąć art. 41 ust. 1b i oprzeć się na art. 34."
+  },
+  {
+   "id": "q_000912",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 33 ust. 1 i 2 udur dosłownie zgodne; ORSA (art. 63 ust. 1) opisana poprawnie jako element systemu zarządzania ryzykiem, a nie warunek ustalania składki. Zgodne z kluczem KNF pytań q_001094, q_001336 i q_001034. Forma OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000949",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (12 lat od rozwiązania umowy) poprawna: art. 41 ust. 1c w zw. z ust. 1b pkt 17 i art. 33 ust. 3 udur; zgodne z kluczem KNF q_001222. whyOthersWrong (do dnia rozwiązania, 1 rok, 3 lata) poprawne. Forma OK. Jedyny problem: Wstawka w whyCorrect: „rezerw techniczno-ubezpieczeniowych (środków odkładanych na przyszłe wypłaty)” jest nieścisła: rezerwy to nie odłożone środki (aktywa), lecz rezerwy „przeznaczone na pokrycie bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia” (art. 224 ust. 1 udur); glosa pomija też zobowiązania bieżące, co może zmylić przy pytaniach o cel rezerw.",
+   "suggestedFix": "W whyCorrect zastąpić „(środków odkładanych na przyszłe wypłaty)” sformułowaniem „(rezerw przeznaczonych na pokrycie bieżących i przyszłych zobowiązań z umów ubezpieczenia)” albo usunąć wstawkę."
+  }
+ ]
+}

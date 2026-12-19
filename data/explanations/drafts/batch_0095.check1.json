@@ -1,0 +1,85 @@
+{
+  "batch": 95,
+  "results": [
+    {
+      "id": "q_000847",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź o1 (MCR) poprawna i zgodna z kluczem KNF: art. 271 ust. 2 i 5 UDUiR (t.j. Dz.U. 2025 poz. 1526) – kalibracja VaR 85% w okresie roku; art. 249 ust. 5 – SCR 99,5%; art. 225 ust. 1, art. 271 ust. 3 pkt 1, art. 277 ust. 1 UDUiR oraz art. 101 ust. 3 i art. 129 ust. 1 lit. c dyrektywy 2009/138/WE sprawdzone, brzmienie zgodne. Późniejsze zmiany UDUiR (DU/2026/846, 176, 644) i dyrektywa 2025/2 nie dotyczą tych przepisów. Błąd w uzasadnieniu dla o4: zdanie „Nie są kalibrowane na żadnym poziomie ufności i nie służą pokryciu nieoczekiwanych strat” jest zbyt kategoryczne. Wśród rezerw dla celów rachunkowości jest rezerwa na wyrównanie szkodowości (art. 277 ust. 3 pkt 4 UDUiR), tworzona „w wartości mającej zapewnić wyrównanie przyszłych wahań współczynnika szkodowości” (§ 40 ust. 2 rozporządzenia MF z 12.04.2016, Dz.U. 2016 poz. 562), czyli właśnie na niekorzystne odchylenia szkodowości. Drobne: w o3 słowa „najlepszego oszacowania przyszłych przepływów pieniężnych” to skrót; ustawa mówi o sumie najlepszego oszacowania i marginesu ryzyka (art. 225 ust. 1), a przepływy pieniężne pojawiają się w ust. 2.",
+      "suggestedFix": "W o4 zastąpić ostatnie zdanie np.: „Nie są kalibrowane na poziomie ufności 85% i nie są wymogiem kapitałowym; w systemie wypłacalności kapitał na nieoczekiwane straty zabezpieczają SCR i MCR.” Można też usunąć słowa „i nie służą pokryciu nieoczekiwanych strat”."
+    },
+    {
+      "id": "q_000881",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Pytanie pozaprawne. Odpowiedź o3 jest jednoznaczna po eliminacji: dwie odpowiedzi mają fałszywe słowo „wyłącznie”, a próg 100% w czwartej jest odwrócony. Słowniczek PIU (piu.org.pl/slowniczek/combined-ratio/) sprawdzony: CR to stosunek świadczeń i kosztów do składki; poniżej 100% zakład zarabia, powyżej traci. Artykuł S. Wieteski sprawdzony (Folia Oeconomica 296, 2013, s. 137–146, DOI działa): CR = szkodowość + udział kosztów w składce, porównania zakładów (tab. 1–2) i CR komunikacyjny w Europie (tab. 3). § 2 ust. 1 pkt 25 rozporządzenia MF z 12.04.2016 (definicja współczynnika szkodowości) istnieje; nowela DU/2025/1894 go nie zmienia. Ustawa nie zawiera pojęcia „combined ratio”. whyCorrect ma 5 zdań, bez odwołań do liter.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000882",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Treść pytania to dosłownie art. 3 ust. 1 pkt 40 UDUiR (ryzyko operacyjne). Sprawdzone: art. 3 ust. 1 pkt 41 i 42, art. 249 ust. 6 pkt 6 i ust. 7 UDUiR oraz art. 13 pkt 33 dyrektywy Wypłacalność II. Późniejsze zmiany nie dotyczą tych przepisów. UDUiR nie zawiera pojęcia „ryzyko biznesowe” (sprawdzone wyszukiwaniem). Uzasadnienia dla pozostałych trzech odpowiedzi są poprawne.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000901",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź o2 poprawna. Sprawdzone w tekście DU/2016/562 z api.sejm.gov.pl: § 36 ust. 1 (rezerwa „powiększona o koszty likwidacji szkód”) i ust. 4 („Część rezerwy, która dotyczy kosztów likwidacji szkód…”), § 31 ust. 1 pkt 3, 6 i 7 oraz art. 277 ust. 3 UDUiR. Nowela DU/2025/1894 (Minister Finansów i Gospodarki, 30.12.2025, w życie 1.01.2026) zmienia § 2 pkt 30–30g, § 19, § 22 i § 29, nie zmienia § 31, § 36 ani § 44. Bliźniacze pytanie q_001773 (2022) ma klucz KNF wskazujący tę samą rezerwę. Treść „,” w o3 to wada druku arkusza KNF, a nie błąd OCR: oba warianty arkusza 2025-02-11 mają adnotację w data/ocr/*/merged_vision.json. Wyjaśnienie dla o3 jest więc rzetelne; nieprecyzyjna jest tylko notatka autora („prawdopodobnie błąd odczytu/OCR”). Drobne: w o1 opis „kwoty należne ubezpieczonym jako udział w zyskach lub zwroty” to parafraza. § 44 ust. 1 mówi o przewidywanych kwotach, o które zgodnie z umową zostaną powiększone przyszłe świadczenia lub pomniejszone przyszłe składki. Parafraza jest zgodna z unijnym pojęciem premii i rabatów, nie wprowadza w błąd, ale lepiej trzymać się brzmienia przepisu.",
+      "suggestedFix": "Opcjonalnie w o1: „…(§ 31 ust. 1 pkt 7 rozporządzenia) na przewidywane kwoty, o które zgodnie z umową zostaną powiększone przyszłe świadczenia lub pomniejszone przyszłe składki (§ 44 ust. 1).” Opcjonalnie w o3: „…w arkuszu egzaminacyjnym KNF nie zawiera żadnej treści…”. W notatce zmienić „błąd odczytu/OCR” na „wada druku arkusza KNF (potwierdzona w obu wariantach arkusza)”."
+    },
+    {
+      "id": "q_000934",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Treść odpowiedzi o4 to dosłownie art. 249 ust. 1 pkt 1–3 UDUiR. Sprawdzone: art. 258 ust. 1–3 (zatwierdzenie modelu decyzją organu nadzoru, zakres modelu częściowego) i art. 100 akapit drugi dyrektywy 2009/138/WE. Przepisy obowiązują; późniejsze zmiany ich nie dotyczą. Uzasadnienia dla pozostałych trzech odpowiedzi poprawne, z właściwymi punktami art. 249 ust. 1.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_000967",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Odpowiedź o3 to dosłownie art. 13 pkt 35 dyrektywy 2009/138/WE; pozostałe odpowiedzi to dosłownie pkt 30, 33 i 34. Wszystkie sprawdzone w wersji skonsolidowanej. Art. 3 ust. 1 pkt 38 UDUiR zgodny. Dyrektywa 2025/2 (art. 1 pkt 5) zmienia w art. 13 inne punkty (7, 10a, 15, 16, 18, 19, 22, 25, 27, 41 i nast.), nie pkt 30–35; stosowanie od 30.01.2027 (art. 4 ust. 1) potwierdzone.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001016",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź o1 poprawna i zgodna z kluczem KNF. Sprawdzone: art. 284 ust. 1, art. 285 ust. 1, art. 291, art. 336 ust. 1, art. 63 ust. 8 UDUiR i art. 51 ust. 1 dyrektywy. Błąd w o3: zdanie „Obecnie obowiązujące przepisy nie nakazują publikowania opisu scenariuszy zmian klimatu” nie ma zakresu i jest zbyt szerokie. Ustawa o rachunkowości obejmuje sprawozdawczością zrównoważonego rozwoju także zakłady ubezpieczeń (art. 63q ust. 1 pkt 4). Duże zakłady muszą w niej opisać m.in. odporność modelu biznesowego i strategii na ryzyka zrównoważonego rozwoju, w tym plany zgodne z celem 1,5°C (art. 63r ust. 2 pkt 1 lit. a i c, pkt 7). Pierwsze jednostki stosują te przepisy od roku obrotowego 2024. Obowiązek nie jest powszechny i nie wynika z przepisów o wypłacalności, ale stwierdzenie bez zakresu jest nieprawdziwe. Ponadto słowo „jedynie” w opisie przyszłego SFCR pomija resztę nowego art. 51 ust. 1b lit. e dyrektywy (informację, czy zakład podjął działania) oraz ust. 1a lit. b (opis profilu ryzyka z uwzględnieniem ryzyk dla zrównoważonego rozwoju). To samo uogólnienie występuje w summary: „pozostałe … nie podlegają obowiązkowi publikacji”. Drobne: (1) w o2 słowa „nie podlega publicznemu ujawnieniu” – według art. 336 ust. 2 informacje o skargach z tego sprawozdania zakład przekazuje też Rzecznikowi Finansowemu, który je ujawnia; (2) art. 291 mówi „nie później niż w ciągu 14 tygodni” po zakończeniu roku obrotowego kończącego się między 30 czerwca a 31 grudnia. Ewentualnie w o4 warto dodać, że SFCR zawiera tylko opis procesu ORSA, a nie jej wyniki (rozporządzenie delegowane 2015/35); obecne brzmienie nie jest jednak błędne.",
+      "suggestedFix": "W o3 zawęzić do przepisów o wypłacalności, np.: „Ustawa o działalności ubezpieczeniowej i reasekuracyjnej ani obecne przepisy Wypłacalność II nie nakładają na zakład obowiązku publicznego ujawniania opisu scenariuszy zmian klimatu. Dyrektywa (UE) 2025/2, stosowana od 30 stycznia 2027 r., wprowadza analizę takich scenariuszy jako element własnej oceny ryzyka i wypłacalności (nowy art. 45a), a w SFCR zakład wskaże, czy ma istotną ekspozycję na ryzyka klimatyczne i czy podjął działania. Informacje klimatyczne mogą pojawiać się w sprawozdawczości zrównoważonego rozwoju dużych jednostek (ustawa o rachunkowości), ale nie jest to obowiązek każdego zakładu ubezpieczeń, w przeciwieństwie do SFCR.” W summary zamiast „…albo nie podlegają obowiązkowi publikacji” napisać np. „…albo nie są objęte obowiązkiem publicznego ujawnienia na podstawie przepisów o działalności ubezpieczeniowej”. W o2 opcjonalnie: „…sam zakład nie ujawnia go publicznie”."
+    },
+    {
+      "id": "q_001059",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Odpowiedź o1 to dosłownie art. 13 pkt 30 dyrektywy 2009/138/WE i jest zgodna z kluczem KNF. Sprawdzone: art. 101 ust. 4 lit. a–c dyrektywy, art. 3 ust. 1 pkt 43 UDUiR (ryzyko aktuarialne) oraz pkt 33–35 dyrektywy w uzasadnieniach pozostałych odpowiedzi. Dyrektywa 2025/2 nie zmienia pkt 30–35. Drobne: w o3 dopisek „wynikające ze skupienia ekspozycji” nie należy do brzmienia art. 13 pkt 35, a jest podany jako część definicji („To definicja…: …”). Merytorycznie zgadza się z art. 3 ust. 1 pkt 38 UDUiR („ekspozycje na ryzyko…”).",
+      "suggestedFix": "Opcjonalnie w o3: „To definicja ryzyka koncentracji z art. 13 pkt 35 dyrektywy: każde ryzyko z możliwością poniesienia tak dużej straty, że zagrożona może być wypłacalność zakładu (w praktyce chodzi o skupienie ekspozycji).”"
+    },
+    {
+      "id": "q_001150",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Treść pytania to dosłownie art. 3 ust. 1 pkt 40 UDUiR, więc odpowiedź o3 (ryzyko operacyjne) jest zgodna z kluczem KNF. Sprawdzone: art. 3 ust. 1 pkt 42 i 43, art. 249 ust. 6 pkt 6 i ust. 7 UDUiR oraz art. 13 pkt 33 dyrektywy. UDUiR nie definiuje ryzyka prawnego (jedyne wystąpienie to art. 249 ust. 7). Uzasadnienia dla pozostałych trzech odpowiedzi poprawne.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001162",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Odpowiedź o1 (SCR) zgodna z kluczem KNF. Motyw 62 dyrektywy 2009/138/WE sprawdzony w Dz.Urz. UE L 335/7 (wydanie PL) – brzmienie zgodne z cytatem. Sprawdzone też: art. 101 ust. 3 dyrektywy (tylko nieoczekiwane straty, VaR 99,5%), art. 249 ust. 5, art. 239 ust. 1, art. 271 ust. 2 i 5 UDUiR. W ustawie z 2003 r. art. 146 ust. 1 (margines wypłacalności) i ust. 2 (kapitał gwarancyjny, minimalna wysokość kapitału gwarancyjnego) brzmią zgodnie z opisem; ustawa uchylona art. 503 UDUiR z dniem 1.01.2016 (art. 504). W obecnej UDUiR margines wypłacalności występuje tylko w przepisach przejściowych.",
+      "suggestedFix": ""
+    }
+  ]
+}

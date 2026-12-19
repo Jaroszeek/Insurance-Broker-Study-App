@@ -1,0 +1,587 @@
+{
+ "batch": 64,
+ "questions": [
+  {
+   "id": "q_000589",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Broker ubezpieczeniowy przed zawarciem umowy ma obowiązek udzielić klientowi porady opartej na rzetelnej analizie rynku, chyba że klient złoży oświadczenie o rezygnacji z porady w formie dokumentowej.",
+    "whyCorrect": "Zgodnie z art. 32 ust. 1 pkt 4 ustawy o dystrybucji ubezpieczeń broker ubezpieczeniowy przed zawarciem umowy ubezpieczenia lub umowy gwarancji ubezpieczeniowej udziela porady w oparciu o rzetelną analizę dostępnych na rynku produktów w liczbie wystarczającej do opracowania rekomendacji najwłaściwszej umowy i wyjaśnia, na czym ta rekomendacja się opiera. Ten sam przepis kończy się zastrzeżeniem: „chyba że klient złoży oświadczenie o rezygnacji z udzielenia porady w formie dokumentowej”. Porada jest więc co do zasady obowiązkiem brokera, ale klient może z niej świadomie zrezygnować. Forma dokumentowa oznacza oświadczenie utrwalone w dowolnym dokumencie (np. e-mail, plik PDF), z którego da się ustalić, kto je złożył (art. 77² Kodeksu cywilnego) – nie jest potrzebny własnoręczny podpis. Odrębną regułę ustawa przewiduje dla umów obejmujących duże ryzyka (np. casco statków powietrznych i morskich, ubezpieczenia przedmiotów w transporcie oraz niektóre ubezpieczenia dużych przedsiębiorców – art. 3 ust. 1 pkt 6 ustawy o działalności ubezpieczeniowej i reasekuracyjnej): według art. 9 ust. 8 w związku z art. 9 ust. 2 ustawy o dystrybucji ubezpieczeń dystrybutor nie ma wtedy obowiązku przekazania klientowi informacji z art. 32 ust. 1 pkt 4.",
+    "whyOthersWrong": {
+     "o1": "Obowiązek udzielenia porady nie jest bezwzględny. Art. 32 ust. 1 pkt 4 ustawy o dystrybucji ubezpieczeń pozwala klientowi zrezygnować z porady oświadczeniem złożonym w formie dokumentowej.",
+     "o3": "To odwrócenie ustawowej reguły: co do zasady broker musi udzielić porady z mocy prawa, a nie dopiero na życzenie klienta. To klient musi aktywnie z porady zrezygnować, a nie aktywnie o nią prosić.",
+     "o4": "Ustawa nie pozostawia tej kwestii uznaniu brokera. Art. 32 ust. 1 pkt 4 pozwala nie udzielić porady wtedy, gdy zrezygnuje z niej klient oświadczeniem w formie dokumentowej, a nie wtedy, gdy tak zdecyduje broker."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 32 ust. 1 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 9 ust. 2 i 8",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 77[2]",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified in the library: art. 32 ust. 1 pkt 4 u.d.u. (t.j. Dz.U. 2026 poz. 12) – quote of the closing proviso is verbatim and supports o2; art. 9 ust. 2 and ust. 8 u.d.u. say exactly what the last whyCorrect sentence claims (no duty to pass on the information from art. 32 ust. 1 pkt 4 for large risks); art. 3 ust. 1 pkt 6 u.d.u. refers to art. 3 ust. 1 pkt 6 u.d.u.r., whose lit. a covers groups 4–7, 11, 12 of dział II (casco of aircraft and ships, goods in transit) and lit. c the threshold-based groups, so the examples are correct; art. 77[2] k.c. matches the description of documentary form. The only later amendment of u.d.u. (Dz.U. 2026 poz. 644, in force 2030-01-10) touches only art. 3 ust. 1 pkt 18a and art. 87; Dz.U. 2026 poz. 846 adds only art. 35 ust. 6b to u.d.u.r. Round-1 overstatements („jedyny wyjątek”) are removed. All three other options rebutted correctly; form OK (1-sentence summary, 5-sentence whyCorrect, no option letters)."
+    }
+   }
+  },
+  {
+   "id": "q_000591",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Answer o3 is correct and well supported: art. 34 ust. 4 u.d.u. (t.j. Dz.U. 2026 poz. 12) allows a permit only on the application of a natural person (pkt 1) or a legal person (pkt 2); art. 3 ust. 1 pkt 4-5 define brokers as 'osoba fizyczna albo osoba prawna'; art. 4 § 1 pkt 1-2, art. 8 § 1 and art. 12 k.s.h. are quoted correctly. The only later u.d.u. amendment (DU/2026/644, from 2030-01-10) changes only art. 3 ust. 1 pkt 18a and art. 87. The k.s.h. amendments after the t.j. (DU/2024/96, DU/2026/1440, 176, 187, 644) do not change art. 4 § 1, 8 or 12. The k.c. amendment DU/2026/507 (from 2028-11-01) does not touch art. 33 k.c.; its 'art. 33' hit is in Art. 1, which amends the CEIDG act. All three whyOthersWrong entries are present, correct and free of letter references. The summary is 1 sentence and whyCorrect is 5 sentences. Problems: (1) MAJOR – whyCorrect paraphrases art. 33 k.c. wrongly: 'Osobami prawnymi są tylko te jednostki, którym przepis szczególny przyznaje osobowość prawną (art. 33 Kodeksu cywilnego)'. Art. 33 reads 'Osobami prawnymi są Skarb Państwa i jednostki organizacyjne, którym przepisy szczególne przyznają osobowość prawną'. The word 'tylko' together with the missing Skarb Państwa turns the provision into a false exclusive statement attributed to art. 33. (2) Imprecise (part of the major finding) – in o4 the experience condition drops the word 'odpowiednio' from art. 34 ust. 4 pkt 1 lit. f. Statute: 'odpowiednio w zakresie ubezpieczeń lub reasekuracji', meaning experience matching the scope of the permit. The draft says 'w zakresie ubezpieczeń lub reasekuracji', which suggests either kind of experience is enough for either permit. Lit. e (exam 'odpowiednio do zakresu działalności') and lit. g (OC 'odpowiednio w zakresie ubezpieczeń lub reasekuracji') also lose 'odpowiednio' in the draft. That is less misleading there because neither names both scopes, but fix them in the same pass.",
+   "explanation": {
+    "summary": "Zezwolenie na działalność brokerską wydaje się tylko osobie fizycznej albo osobie prawnej, więc nie może go uzyskać spółka nieposiadająca osobowości prawnej (np. spółka jawna czy komandytowa).",
+    "whyCorrect": "Art. 34 ust. 4 ustawy o dystrybucji ubezpieczeń stanowi, że zezwolenie na wykonywanie działalności brokerskiej wydaje się na wniosek osoby fizycznej (pkt 1) albo osoby prawnej (pkt 2), spełniających określone warunki. Spójne z tym są definicje z art. 3 ust. 1 pkt 4 i 5: broker reasekuracyjny i broker ubezpieczeniowy to „osoba fizyczna albo osoba prawna” posiadająca zezwolenie organu nadzoru. Osobami prawnymi są tylko te jednostki, którym przepis szczególny przyznaje osobowość prawną (art. 33 Kodeksu cywilnego); Kodeks spółek handlowych przyznaje ją spółkom kapitałowym z chwilą wpisu do rejestru (art. 12 k.s.h.), ale nie spółkom osobowym – jawnej, partnerskiej, komandytowej i komandytowo-akcyjnej (art. 4 § 1 pkt 1 k.s.h.). Spółka osobowa może wprawdzie we własnym imieniu nabywać prawa, zaciągać zobowiązania, pozywać i być pozywana (art. 8 § 1 k.s.h.), ale nie czyni jej to osobą prawną. Dlatego spółka nieposiadająca osobowości prawnej nie może uzyskać zezwolenia brokerskiego ani w zakresie ubezpieczeń, ani w zakresie reasekuracji.",
+    "whyOthersWrong": {
+     "o1": "Spółka akcyjna jest spółką kapitałową, która z chwilą wpisu do rejestru uzyskuje osobowość prawną (art. 12 k.s.h.). Jako osoba prawna może ubiegać się o zezwolenie na podstawie art. 34 ust. 4 pkt 2 ustawy o dystrybucji ubezpieczeń.",
+     "o2": "Spółki kapitałowe (spółka z o.o., prosta spółka akcyjna i spółka akcyjna – art. 4 § 1 pkt 2 k.s.h.) po wpisie do rejestru są osobami prawnymi (art. 12 k.s.h.), więc mogą ubiegać się o zezwolenie brokerskie jako osoby prawne (art. 34 ust. 4 pkt 2 ustawy o dystrybucji ubezpieczeń).",
+     "o4": "Ustawa wprost przewiduje wydanie zezwolenia na wniosek osoby fizycznej, która spełnia warunki z art. 34 ust. 4 pkt 1 – m.in. ma pełną zdolność do czynności prawnych, nie była prawomocnie skazana za wymienione w ustawie przestępstwa umyślne (np. przeciwko mieniu lub obrotowi gospodarczemu) ani umyślne przestępstwo skarbowe, zdała egzamin brokerski (albo uzyskała zwolnienie z niego), ma co najmniej dwuletnie doświadczenie zawodowe w zakresie ubezpieczeń lub reasekuracji zdobyte w ciągu 8 lat bezpośrednio przed złożeniem wniosku i zawarła umowę ubezpieczenia odpowiedzialności cywilnej z tytułu działalności brokerskiej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 34 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 4 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 33",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 września 2000 r. – Kodeks spółek handlowych (t.j. Dz.U. 2024 poz. 18)",
+      "slug": "kodeks_spolek_handlowych",
+      "provision": "art. 4 § 1 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2000/1037",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 września 2000 r. – Kodeks spółek handlowych (t.j. Dz.U. 2024 poz. 18)",
+      "slug": "kodeks_spolek_handlowych",
+      "provision": "art. 8 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2000/1037",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 września 2000 r. – Kodeks spółek handlowych (t.j. Dz.U. 2024 poz. 18)",
+      "slug": "kodeks_spolek_handlowych",
+      "provision": "art. 12",
+      "url": "https://eli.gov.pl/eli/DU/2000/1037",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Answer o3 is correct and well supported: art. 34 ust. 4 u.d.u. (t.j. Dz.U. 2026 poz. 12) allows a permit only on the application of a natural person (pkt 1) or a legal person (pkt 2); art. 3 ust. 1 pkt 4-5 define brokers as 'osoba fizyczna albo osoba prawna'; art. 4 § 1 pkt 1-2, art. 8 § 1 and art. 12 k.s.h. are quoted correctly. The only later u.d.u. amendment (DU/2026/644, from 2030-01-10) changes only art. 3 ust. 1 pkt 18a and art. 87. The k.s.h. amendments after the t.j. (DU/2024/96, DU/2026/1440, 176, 187, 644) do not change art. 4 § 1, 8 or 12. The k.c. amendment DU/2026/507 (from 2028-11-01) does not touch art. 33 k.c.; its 'art. 33' hit is in Art. 1, which amends the CEIDG act. All three whyOthersWrong entries are present, correct and free of letter references. The summary is 1 sentence and whyCorrect is 5 sentences. Problems: (1) MAJOR – whyCorrect paraphrases art. 33 k.c. wrongly: 'Osobami prawnymi są tylko te jednostki, którym przepis szczególny przyznaje osobowość prawną (art. 33 Kodeksu cywilnego)'. Art. 33 reads 'Osobami prawnymi są Skarb Państwa i jednostki organizacyjne, którym przepisy szczególne przyznają osobowość prawną'. The word 'tylko' together with the missing Skarb Państwa turns the provision into a false exclusive statement attributed to art. 33. (2) Imprecise (part of the major finding) – in o4 the experience condition drops the word 'odpowiednio' from art. 34 ust. 4 pkt 1 lit. f. Statute: 'odpowiednio w zakresie ubezpieczeń lub reasekuracji', meaning experience matching the scope of the permit. The draft says 'w zakresie ubezpieczeń lub reasekuracji', which suggests either kind of experience is enough for either permit. Lit. e (exam 'odpowiednio do zakresu działalności') and lit. g (OC 'odpowiednio w zakresie ubezpieczeń lub reasekuracji') also lose 'odpowiednio' in the draft. That is less misleading there because neither names both scopes, but fix them in the same pass."
+    }
+   }
+  },
+  {
+   "id": "q_000593",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Broker ubezpieczeniowy nie może pozostawać w stałym stosunku umownym z zakładem ubezpieczeń, ale zakaz ten nie dotyczy umowy ubezpieczenia, w której broker jest ubezpieczającym lub ubezpieczonym.",
+    "whyCorrect": "Art. 30 ust. 1 pkt 2 ustawy o dystrybucji ubezpieczeń zakazuje brokerowi ubezpieczeniowemu pozostawania w stałym stosunku umownym z zakładem ubezpieczeń (a także z zakładem reasekuracji i agentami), bo broker ma działać w interesie klienta, a nie ubezpieczyciela. Art. 30 ust. 2 pkt 1 wprowadza jednak wyjątek: zakaz nie dotyczy umowy ubezpieczenia, na podstawie której broker jest ubezpieczonym lub ubezpieczającym (ubezpieczający to strona, która zawiera umowę ubezpieczenia i płaci składkę). Broker może więc np. ubezpieczyć własne biuro albo zawrzeć obowiązkowe ubezpieczenie OC brokera i pozostawać w stałej umowie z zakładem w roli ubezpieczającego. Drugim wyjątkiem (art. 30 ust. 2 pkt 2) jest umowa z zakładem ubezpieczeń o sposobie wzajemnych rozliczeń z tytułu czynności brokerskich.",
+    "whyOthersWrong": {
+     "o1": "Art. 30 ust. 1 pkt 1 wprost zakazuje brokerowi ubezpieczeniowemu wykonywania działalności agencyjnej i czynności agencyjnych, czyli działań w imieniu lub na rzecz zakładu ubezpieczeń (art. 4 ust. 3). Broker działa w imieniu lub na rzecz klienta (art. 4 ust. 4).",
+     "o2": "Czynności dystrybucyjne zakładu ubezpieczeń to sprzedaż ubezpieczeń wykonywana bezpośrednio przez zakład przez jego uprawnionego pracownika (art. 4 ust. 5). Art. 30 ust. 1 pkt 1 zabrania brokerowi ich wykonywania.",
+     "o3": "Czynności dystrybucyjne zakładu reasekuracji to dystrybucja reasekuracji wykonywana bezpośrednio przez pracownika zakładu ubezpieczeń lub zakładu reasekuracji (art. 5 ust. 3). Także one są brokerowi ubezpieczeniowemu zakazane przez art. 30 ust. 1 pkt 1."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 30 ust. 1 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 30 ust. 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 4 ust. 3–5, art. 5 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o4 matches the KNF key and art. 30 ust. 1 pkt 1-2 and ust. 2 pkt 1 u.d.u.; all three other options correctly rebutted. Minor: (1) o2 glosses czynności dystrybucyjne zakładu ubezpieczeń as „sprzedaż ubezpieczeń”, narrower than „czynności w zakresie dystrybucji ubezpieczeń” in art. 4 ust. 5; (2) art. 30 ust. 2 pkt 2 is cited in whyCorrect but the sources list has only ust. 2 pkt 1."
+    }
+   }
+  },
+  {
+   "id": "q_000598",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Pośrednik z innego państwa UE, wpisany do rejestru pośredników w swoim państwie, może podjąć działalność brokerską w Polsce po otrzymaniu przez KNF od organu nadzoru jego państwa odpowiednich danych i informacji (tzw. notyfikacja).",
+    "whyCorrect": "Zgodnie z art. 42 ust. 1 ustawy o dystrybucji ubezpieczeń podmiot z innego państwa UE, wpisany do odpowiedniego rejestru pośredników w tym państwie, może wykonywać w Polsce działalność brokerską przez oddział albo bez oddziału, w ramach swobody świadczenia usług. Warunek podjęcia tej działalności określają art. 44 ust. 1 (przez oddział) i art. 48 ust. 1 (bez oddziału): jest nim otrzymanie przez organ nadzoru, czyli KNF, od właściwego organu państwa członkowskiego siedziby lub miejsca zamieszkania tego podmiotu odpowiednich danych i informacji (m.in. firma, adres i numer w rejestrze pośredników, rodzaj podmiotu, grupy ubezpieczeń). To tzw. procedura notyfikacji w ramach jednolitego paszportu europejskiego: pośrednik jest rejestrowany w swoim państwie, a KNF jedynie otrzymuje informacje i niezwłocznie potwierdza ich otrzymanie (art. 44 ust. 2, art. 48 ust. 2). Przy działalności przez oddział dochodzi jeszcze przekazanie informacji o zasadach dobra ogólnego obowiązujących w Polsce albo upływ miesiąca (art. 44 ust. 3 i 4), ale nie jest to zezwolenie.",
+    "whyOthersWrong": {
+     "o1": "Podmiot z innego państwa UE nie potrzebuje polskiego zezwolenia KNF – wystarczy wpis do rejestru pośredników w jego państwie (art. 42 ust. 1) i przekazanie danych do KNF przez organ tego państwa. Zezwolenie KNF z art. 34 dotyczy brokerów rejestrowanych w Polsce.",
+     "o3": "Ustawa nie przewiduje odrębnego zezwolenia organu państwa macierzystego na działalność w Polsce. Organ ten przekazuje KNF dane i informacje o pośredniku (art. 44 ust. 1, art. 48 ust. 1), więc warunkiem jest ich otrzymanie przez KNF, a nie wydanie zezwolenia.",
+     "o4": "Przepisy nie wymagają porozumienia między KNF a organem drugiego państwa w sprawie konkretnego pośrednika. Procedura polega na przekazaniu informacji przez organ państwa macierzystego i potwierdzeniu ich otrzymania przez KNF."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 42 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 44 ust. 1–4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 48 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o2 correct (art. 42 ust. 1, art. 44 ust. 1-4, art. 48 ust. 1-2 u.d.u. verified; wording of o2 is verbatim art. 44 ust. 1). Minor: o1 says „wystarczy wpis … i przekazanie danych do KNF”, which skips the extra branch-route step of art. 44 ust. 3-4 (explained correctly in whyCorrect)."
+    }
+   }
+  },
+  {
+   "id": "q_000599",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Broker udziela porady na podstawie rzetelnej analizy produktów dostępnych na rynku w liczbie wystarczającej do opracowania rekomendacji najwłaściwszej umowy – ustawa nie podaje żadnej minimalnej liczby produktów.",
+    "whyCorrect": "Art. 32 ust. 1 pkt 4 ustawy o dystrybucji ubezpieczeń stanowi, że przed zawarciem umowy ubezpieczenia lub umowy gwarancji ubezpieczeniowej broker ubezpieczeniowy udziela porady „w oparciu o rzetelną analizę dostępnych na rynku produktów ubezpieczeniowych w liczbie wystarczającej do opracowania rekomendacji najwłaściwszej umowy”. Przepis nie wskazuje sztywnej minimalnej liczby produktów – ma ich być tyle, by dało się rzetelnie wskazać najwłaściwszą umowę. Broker uwzględnia przy tym złożoność umowy i rodzaj klienta oraz wyjaśnia, na czym opiera rekomendację. Ten sam przepis pozwala nie udzielać porady, gdy klient złoży w formie dokumentowej oświadczenie o rezygnacji z niej.",
+    "whyOthersWrong": {
+     "o2": "Ustawa nie wprowadza progu co najmniej 3 produktów. Jedynym kryterium jest to, czy analiza wystarcza do wskazania najwłaściwszej umowy.",
+     "o3": "Ustawa nie wymaga analizy co najmniej 5 produktów. Liczba produktów zależy od tego, ile potrzeba do opracowania rekomendacji najwłaściwszej umowy, a nie od sztywnego minimum.",
+     "o4": "Ustawa nie uzależnia liczby analizowanych produktów od ustaleń z klientem. Wyznacza ją kryterium ustawowe: ma być wystarczająca do opracowania rekomendacji najwłaściwszej umowy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 32 ust. 1 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 32 ust. 1 pkt 4 u.d.u. quoted verbatim; the provision sets no minimum number of products (neither 3 nor 5) and does not make the number depend on arrangements with the client, so o1 is the only option consistent with the statute. The round-1 overstatement („tylko wtedy”) is removed; the remaining sentence about the client's waiver in documentary form matches the provision. All three other options rebutted correctly; form OK (1-sentence summary, 4-sentence whyCorrect, no option letters). Provision in force, untouched by Dz.U. 2026 poz. 644."
+    }
+   }
+  },
+  {
+   "id": "q_000609",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rejestr brokerów jest jawny co do aktualnych danych, ale bez numeru PESEL (paszportu, dowodu) i miejsca zamieszkania osób fizycznych – jawne pozostają m.in. imię lub imiona i nazwisko.",
+    "whyCorrect": "Art. 52 ust. 8 ustawy o dystrybucji ubezpieczeń stanowi, że rejestr brokerów jest jawny w zakresie aktualnych danych, o których mowa w art. 59 ust. 1, 2 i ust. 3 pkt 1, z wyłączeniem informacji o osobach fizycznych obejmujących numer PESEL, numer paszportu, numer dowodu osobistego lub innego dokumentu potwierdzającego tożsamość oraz miejsce zamieszkania. Art. 59 ust. 1 pkt 2 wymienia wśród danych osobowych brokera będącego osobą fizyczną imię lub imiona i nazwisko, a te dane nie są objęte wyłączeniem – są więc jawne. To samo dotyczy imion i nazwisk członków zarządu brokera będącego osobą prawną oraz osób wykonujących czynności brokerskie. Dzięki temu każdy klient może sprawdzić w rejestrze, czy dana osoba jest brokerem lub wykonuje czynności brokerskie.",
+    "whyOthersWrong": {
+     "o2": "Numer PESEL oraz numer paszportu, dowodu osobistego czy innego dokumentu tożsamości są wpisywane do rejestru, ale art. 52 ust. 8 wprost wyłącza je z jawności.",
+     "o3": "Miejsce zamieszkania osoby fizycznej jest wpisywane do rejestru, ale art. 52 ust. 8 również wyłącza je z jawności rejestru brokerów.",
+     "o4": "Jawność rejestru obejmuje tylko dane aktualne. Informacje dotyczące danych historycznych udziela się wyłącznie na wniosek brokera albo innej osoby, której te informacje dotyczą (art. 52 ust. 9)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 52 ust. 8 i 9",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 59 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o1 correct (art. 52 ust. 8 i 9, art. 59 ust. 1 pkt 2 lit. a u.d.u. verified). Minor: (1) grammar in o4: „Informacje dotyczące danych historycznych udziela się” should be „Informacji … udziela się”; (2) the sentence on board members and persons performing brokerage activities rests on art. 59 ust. 1 pkt 7 and ust. 2 pkt 2 lit. c i pkt 6, which are not cited."
+    }
+   }
+  },
+  {
+   "id": "q_000611",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Nadzór nad działalnością brokerów ubezpieczeniowych sprawuje organ nadzoru, czyli Komisja Nadzoru Finansowego.",
+    "whyCorrect": "Art. 62 ust. 2 pkt 3 ustawy o dystrybucji ubezpieczeń stanowi, że organ nadzoru sprawuje nadzór nad działalnością brokerów ubezpieczeniowych i brokerów reasekuracyjnych. Art. 3 ust. 1 pkt 12 tej ustawy definiuje organ nadzoru jako Komisję Nadzoru Finansowego. Potwierdza to art. 1 ust. 2 pkt 3 ustawy o nadzorze nad rynkiem finansowym: nadzór nad rynkiem finansowym obejmuje nadzór ubezpieczeniowy, sprawowany m.in. zgodnie z ustawą o dystrybucji ubezpieczeń. KNF jest organem kolegialnym, czyli wieloosobowym – w jej skład wchodzą Przewodniczący, trzech Zastępców Przewodniczącego i dziewięciu członków (art. 5 ust. 1 ustawy o nadzorze nad rynkiem finansowym).",
+    "whyOthersWrong": {
+     "o1": "Przewodniczący jest tylko jednym z członków składu KNF (art. 5 ust. 1 ustawy o nadzorze nad rynkiem finansowym). Ustawa o dystrybucji ubezpieczeń powierza nadzór nad brokerami organowi nadzoru, którym jest Komisja Nadzoru Finansowego jako całość (art. 3 ust. 1 pkt 12, art. 62 ust. 2 pkt 3).",
+     "o3": "Zastępca Przewodniczącego wchodzi w skład KNF, ale nie jest odrębnym organem nadzoru. Ustawa o dystrybucji ubezpieczeń powierza nadzór nad brokerami Komisji Nadzoru Finansowego.",
+     "o4": "Broker nie działa na rzecz zakładu ubezpieczeń, lecz w imieniu lub na rzecz klienta (art. 4 ust. 4). Nadzór zakładu ubezpieczeń przewiduje art. 26 tylko wobec agentów ubezpieczeniowych i agentów oferujących ubezpieczenia uzupełniające, a nie wobec brokerów."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 62 ust. 2 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 12",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 26",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (t.j. Dz.U. 2026 poz. 935)",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 1 ust. 2 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (t.j. Dz.U. 2026 poz. 935)",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 5 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o2 correct (art. 62 ust. 2 pkt 3, art. 3 ust. 1 pkt 12, art. 26, art. 4 ust. 4 u.d.u.; art. 1 ust. 2 pkt 3 and art. 5 ust. 1 ustawy o nadzorze nad rynkiem finansowym verified, composition 1+3+9 unchanged by DU/2026/1206 and DU/2026/1003). Minor: (1) o1 calls the Przewodniczący „jednym z członków składu KNF”, while art. 5 distinguishes Przewodniczący, Zastępców and członków; (2) art. 4 ust. 4 u.d.u. is used in o4 but missing from sources; (3) the provision that directly makes the Komisja competent for supervision, art. 3 ust. 4 pkt 1 ustawy o nadzorze, is not cited."
+    }
+   }
+  },
+  {
+   "id": "q_000612",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zezwolenie na działalność brokerską w zakresie reasekuracji wydaje w drodze decyzji Komisja Nadzoru Finansowego, a nie żadne ministerstwo.",
+    "whyCorrect": "Zgodnie z art. 34 ust. 1 ustawy o dystrybucji ubezpieczeń zezwolenie na wykonywanie działalności brokerskiej w zakresie ubezpieczeń albo w zakresie reasekuracji wydaje organ nadzoru w drodze decyzji. Organem nadzoru jest Komisja Nadzoru Finansowego (art. 3 ust. 1 pkt 12). Także definicja brokera reasekuracyjnego (art. 3 ust. 1 pkt 4) mówi o zezwoleniu „wydanym przez organ nadzoru”. Ponieważ zezwolenia nie wydaje żadne ministerstwo, prawdziwe jest stwierdzenie, że nie wydaje go żadna z wymienionych instytucji.",
+    "whyOthersWrong": {
+     "o1": "Minister właściwy do spraw instytucji finansowych określa w rozporządzeniu m.in. wykaz dokumentów dołączanych do wniosku o zezwolenie (art. 34 ust. 12), ale samego zezwolenia nie wydaje – robi to KNF (art. 34 ust. 1).",
+     "o2": "Ministerstwo Infrastruktury nie ma żadnych kompetencji w sprawie zezwoleń brokerskich; ustawa powierza je wyłącznie KNF jako organowi nadzoru.",
+     "o3": "Ministerstwo Przemysłu nie ma żadnych kompetencji w sprawie zezwoleń brokerskich; ustawa powierza je wyłącznie KNF jako organowi nadzoru."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 34 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 4 i 12",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 34 ust. 12",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o4 correct (art. 34 ust. 1 and ust. 12, art. 3 ust. 1 pkt 4 i 12 u.d.u. verified). Minor: „wydanym przez organ nadzoru” is put in quotation marks but is not verbatim; art. 3 ust. 1 pkt 4 reads „posiadającą wydane przez organ nadzoru zezwolenie”."
+    }
+   }
+  },
+  {
+   "id": "q_000645",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Broker ubezpieczeniowy przechowuje dokumentację działalności brokerskiej, w tym pełnomocnictwa i dokumenty o swoim wynagrodzeniu, przez 10 lat od dnia zakończenia współpracy z klientem.",
+    "whyCorrect": "Art. 32 ust. 3 pkt 4 ustawy o dystrybucji ubezpieczeń nakazuje brokerowi ubezpieczeniowemu przechowywać dokumentację dotyczącą wykonywanej działalności brokerskiej, w szczególności pełnomocnictwa do wykonywania czynności brokerskich w imieniu klienta oraz dokumenty dotyczące wynagrodzenia brokera, „przez okres 10 lat od dnia zakończenia współpracy z klientem”. Termin wynika wprost z ustawy i liczy się od zakończenia współpracy, a nie np. od zawarcia konkretnej umowy ubezpieczenia. Ten sam obowiązek stosuje się odpowiednio do brokera reasekuracyjnego (art. 32 ust. 5 pkt 1).",
+    "whyOthersWrong": {
+     "o1": "Okresu przechowywania nie ustala się z klientem – wynika on wprost z ustawy (10 lat od zakończenia współpracy) i nie zależy od umowy stron.",
+     "o2": "Ustawa nie przewiduje okresu 3 lat; art. 32 ust. 3 pkt 4 wskazuje 10 lat od dnia zakończenia współpracy z klientem.",
+     "o3": "Okres 5 lat jest zbyt krótki; ustawa o dystrybucji ubezpieczeń wymaga przechowywania tych dokumentów przez 10 lat od dnia zakończenia współpracy z klientem."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 32 ust. 3 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 32 ust. 5 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000681",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Pełnomocnictwa do wykonywania czynności brokerskich w swoim imieniu klient udziela brokerowi ubezpieczeniowemu w formie pisemnej.",
+    "whyCorrect": "Art. 27 ust. 1 ustawy o dystrybucji ubezpieczeń stanowi: „Klient udziela brokerowi ubezpieczeniowemu, w formie pisemnej, pełnomocnictwa do wykonywania czynności brokerskich w zakresie ubezpieczeń w imieniu klienta”. Forma pisemna oznacza złożenie własnoręcznego podpisu na dokumencie obejmującym treść oświadczenia (art. 78 § 1 Kodeksu cywilnego); jest jej równoważna forma elektroniczna, czyli oświadczenie opatrzone kwalifikowanym podpisem elektronicznym (art. 78¹ k.c.). Broker udostępnia dokument pełnomocnictwa zakładowi ubezpieczeń przy pierwszej czynności brokerskiej (art. 27 ust. 2). Ustawa nie zastrzega tej formy pod rygorem nieważności (czyli z sankcją nieważności czynności dokonanej bez niej), więc jej niezachowanie samo nie unieważnia pełnomocnictwa (art. 73 § 1 k.c.) – wymaganą przez ustawę formą pozostaje jednak forma pisemna.",
+    "whyOthersWrong": {
+     "o1": "Forma dokumentowa (dowolny dokument pozwalający ustalić, kto złożył oświadczenie, np. e-mail – art. 77² k.c.) jest słabsza od pisemnej i nie spełnia wymogu art. 27 ust. 1, który wprost wskazuje formę pisemną. Ustawa przewiduje formę dokumentową w innym miejscu – dla oświadczenia klienta o rezygnacji z porady brokera (art. 32 ust. 1 pkt 4).",
+     "o3": "Ustawa przewiduje szczególną formę: art. 27 ust. 1 wprost wymaga formy pisemnej, więc nie jest prawdą, że forma jest dowolna.",
+     "o4": "Ustawa nie wymaga aktu notarialnego – wystarczy forma pisemna (art. 27 ust. 1). Akt notarialny jest formą surowszą, której przepisy w tym przypadku nie przewidują."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 27 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 32 ust. 1 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 78 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 78[1] § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 77[2]",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 73 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 27 ust. 1 u.d.u. quoted verbatim and supports o2; art. 27 ust. 2, art. 78 § 1, art. 78[1] § 1–2, art. 77[2], art. 73 § 1 k.c. (t.j. Dz.U. 2026 poz. 795) verified and say what the text claims. The new sentence that non-observance of written form „samo nie unieważnia pełnomocnictwa” holds: art. 27 ust. 1 has no rygor nieważności (unlike the agent's power of attorney in the same act, which is expressly „pod rygorem nieważności”), and a power of attorney limited to czynności brokerskie is not a general one, so art. 99 § 2 k.c. is not triggered; art. 99 § 1 k.c. does not require a notarial deed here, so o4 is rebutted correctly. o1 no longer suggests invalidity. Form OK (1-sentence summary, 4-sentence whyCorrect, no option letters)."
+    }
+   }
+  }
+ ]
+}

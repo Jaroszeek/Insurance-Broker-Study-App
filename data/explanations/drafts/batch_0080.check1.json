@@ -1,0 +1,85 @@
+{
+ "batch": 80,
+ "results": [
+  {
+   "id": "q_000760",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (termin powstania obowiązku, § 3 rozp. Dz.U. 2024 poz. 1279) poprawna; § 1, § 3, § 4 i art. 8a ust. 9–10 ustawy o bezpieczeństwie morskim sprawdzone, akt w mocy. Błędy: (1) whyCorrect: „minimalna suma gwarancyjna, czyli górna granica odpowiedzialności ubezpieczyciela, wynosząca równowartość 250 000 euro” – utożsamia minimum ustawowe z górną granicą odpowiedzialności; górną granicą jest suma gwarancyjna z umowy (art. 7 ustawy o ubezp. obow.), która musi wynosić co najmniej 250 000 euro (na jedno i wszystkie zdarzenia w okresie ubezpieczenia do 12 miesięcy). Uczący się może zapamiętać, że odpowiedzialność jest ograniczona do 250 000 euro. (2) whyOthersWrong o1: art. 14 ust. 2 podany jako „nie później niż 90 dni” bez wyjątku, gdy ustalenie odpowiedzialności lub wysokości odszkodowania zależy od toczącego się postępowania karnego lub cywilnego; „14 dni od ich wyjaśnienia” zamiast „od dnia, w którym przy zachowaniu należytej staranności wyjaśnienie było możliwe”.",
+   "suggestedFix": "W whyCorrect zastąpić końcówkę: „…oraz minimalna suma gwarancyjna (§ 4): umowa musi przewidywać sumę gwarancyjną, czyli górną granicę odpowiedzialności ubezpieczyciela, nie niższą niż równowartość 250 000 euro na jedno i wszystkie zdarzenia w okresie ubezpieczenia nie dłuższym niż 12 miesięcy.” W o1: „…a jeśli wyjaśnienie okoliczności w tym czasie jest niemożliwe – 14 dni od dnia, w którym przy należytej staranności wyjaśnienie było możliwe, nie później jednak niż 90 dni od zawiadomienia, chyba że ustalenie odpowiedzialności lub wysokości odszkodowania zależy od toczącego się postępowania karnego lub cywilnego (art. 14 ust. 1 i 2).”"
+  },
+  {
+   "id": "q_000765",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź zgodna z kluczem KNF; art. 53 pkt 6 (wyłączenie szkód polegających na zanieczyszczeniu lub skażeniu środowiska), liczba 7 wyłączeń, pkt 2 i 7 – sprawdzone, przepis w mocy, zmiana DU 2025/1843 nie dotyczy OC rolników. Drobne: w o3 parafraza art. 53 pkt 1 pomija, że szkody w mieniu wyrządzone rolnikowi są wyłączone, gdy wyrządziły je osoby pracujące w gospodarstwie lub pozostające z nim we wspólnym gospodarstwie domowym; w źródłach podano art. 50 ust. 1, do którego tekst się nie odwołuje.",
+   "suggestedFix": "Opcjonalnie w o3: „…osobne wyłączenie obejmuje szkody w mieniu wyrządzone rolnikowi przez osoby pracujące w jego gospodarstwie lub pozostające z nim we wspólnym gospodarstwie domowym oraz szkody w mieniu tych osób (art. 53 pkt 1).” Usunąć art. 50 ust. 1 ze źródeł albo dodać zdanie, które go wykorzystuje."
+  },
+  {
+   "id": "q_000768",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Cytat z dokumentu „Dobre praktyki w zakresie przeciwdziałania atakom DDoS” (s. 3, cebrf.knf.gov.pl) sprawdzony dosłownie; opisy z samorzad.gov.pl (cel DDoS) i gov.pl (phishing: „przynęta”, kody PIN, numery kart; ransomware: blokada/szyfrowanie plików, ransom = okup) zgodne ze źródłami.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000769",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Odpowiedź nie jest rozstrzygnięta źródłami (brak klucza KNF, autor sam nie znalazł polskich OWU wyłączających samozapłon), a tekst przedstawia ją jako pewną: „Z wymienionych zdarzeń tylko samozapłon jest tym, którego standardowe ubezpieczenie ogniowe zazwyczaj nie obejmuje”. (1) Zdanie „Taka szkoda wynika z właściwości samego mienia, a nie z żadnego z czterech zdarzeń FLEXA” i summary („nie jest żadnym z nich”) są nieprecyzyjne: wg polskich definicji pożar to ogień, który powstał bez paleniska i może rozprzestrzeniać się samoistnie (§ 6 ust. 6 pkt 1 OWU Chubb; art. 67 ust. 2 pkt 1 ustawy o ubezp. obow.), więc ogień wywołany samozapłonem siana jest pożarem; klasyczne wyłączenie anglosaskie dotyczy szkód w mieniu wskutek jego własnej fermentacji/samonagrzewania lub samozapłonu. (2) o3: klasyczna anglosaska polisa ogniowa (Standard Fire Policy / SFSP) ogranicza ryzyko wybuchu do kotłów używanych wyłącznie w gospodarstwie domowym (wybuch innych kotłów i naczyń parowych pozostawia ubezpieczeniom technicznym) – to samo źródło tradycji, na którym oparto o4, wspiera więc częściowo o3. Uzasadnienie o3 tego nie ujawnia (autor sam o tym wspomina tylko w notes). Pozostałe weryfikacje: OWU Chubb I/2026 § 6 ust. 2, ust. 6 pkt 1–3, ust. 7 pkt 1 – zgodne; Dalby Bio-Refinery v Allianz [2019] FCAFC 85, wyłączenie 6(c) „spontaneous combustion / spontaneous fermentation or heating” – zgodne; art. 827 § 1 k.c. – zgodny, ale „Nieostrożność nie wyłącza ochrony” obok wyjątku dla rażącego niedbalstwa brzmi sprzecznie.",
+   "suggestedFix": "Zostawić o4 jako odpowiedź ze statusem needs_review, ale osłabić pewność: summary np. „Samozapłon materiałów (samonagrzewanie, fermentacja, np. siana) to ryzyko, które klasyczne anglosaskie polisy ogniowe FLEXA wyłączają, choć w polskich OWU ogień powstały w ten sposób zwykle mieści się w definicji pożaru.” W whyCorrect zastąpić zdanie o „właściwościach samego mienia” zdaniem: „Klasyczne polisy ogniowe wyłączają szkody w mieniu powstałe wskutek jego własnej fermentacji, samonagrzewania lub samozapłonu.” Ostatnie zdanie zmienić na: „Spośród wymienionych zdarzeń samozapłon najczęściej podaje się jako wyłączenie z ochrony ogniowej, ale polskie OWU nie zawsze go wyłączają, dlatego odpowiedź wymaga weryfikacji.” W o3 dodać: „W klasycznych polisach anglosaskich ochrona wybuchu bywa ograniczona do kotłów domowych, ale polskie OWU wprost zaliczają rozerwanie naczyń ciśnieniowych do wybuchu.” W o1: „Zwykła nieostrożność nie wyłącza ochrony…”."
+  },
+  {
+   "id": "q_000770",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. § 1, § 4 ust. 1 (25 000 euro na jedno zdarzenie) i § 4 ust. 2 (kurs średni NBP ogłoszony po raz pierwszy w roku zawarcia umowy) rozp. Dz.U. 2015 poz. 607 sprawdzone, akt w mocy; art. 4 ust. 1, art. 15 ust. 1, art. 20 ust. 2 ustawy o charakterystyce energetycznej budynków oraz art. 8 ust. 1 ustawy o ubezp. obow. zgodne.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000771",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i przepisy (art. 59, art. 67 ust. 1 i 2) sprawdzone; zastrzeżenie, że prawidłowa opcja nie odwzorowuje dokładnie katalogu (opady śniegu, brak tąpnięcia i upadku statku powietrznego), jest trafne. Drobne: przykład „huragan to wiatr o prędkości nie mniejszej niż 24 m/s” pomija drugi element definicji z art. 67 ust. 2 pkt 2 – działanie wyrządzające masowe szkody (pojedyncze szkody, gdy huragan stwierdzono w najbliższym sąsiedztwie).",
+   "suggestedFix": "Opcjonalnie: „np. huragan to wiatr o prędkości nie mniejszej niż 24 m/s, którego działanie wyrządza masowe szkody”."
+  },
+  {
+   "id": "q_000772",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. § 4 ust. 1 (15 000 euro na jedno zdarzenie) i § 4 ust. 2 rozp. Dz.U. 2003 nr 229 poz. 2283 sprawdzone w części tekstu dotyczącej poz. 2283 (plik zaczyna się końcówką poz. 2282); akt w mocy (ELI IN_FORCE). Porównanie z rozp. o świadectwach energetycznych (25 000 euro) prawidłowe; zdanie o sumie gwarancyjnej jako górnej granicy odpowiedzialności zgodne z art. 7 ustawy o ubezp. obow.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000775",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. OWU utraty zysku PZU (UZ/137/2026 z 7.07.2026) § 2 ust. 1 pkt 1, 3 i 8 oraz OWU AXA XL 10/2025 § 2 pkt 17–18 sprawdzone, cytowane definicje zgodne. Tekst uczciwie zaznacza, że prawidłowa opcja łączy okres odszkodowawczy z jego górną granicą; pozostałe opcje (karencja, franszyza czasowa, „okres przekraczający okres odbudowy”) jednoznacznie błędne.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000777",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna. Przepisy Pzp (t.j. Dz.U. 2026 poz. 793) sprawdzone: art. 97 ust. 5 i 7, art. 98 ust. 6 pkt 2 lit. a, art. 220 ust. 1 (90/120 dni) i ust. 3 (przedłużenie do 60 dni), art. 307 ust. 1 i 2 (30/30 dni), art. 453 ust. 2 – zgodne. Drobne: w o4 „zwykle od 30 do 120 dni” sugeruje przedział z minimum 30 dni, a ustawa podaje tylko maksima (termin może być krótszy) i przewiduje jednorazowe przedłużenie.",
+   "suggestedFix": "W o4: „…czyli najwyżej 30, 90 lub 120 dni od upływu terminu składania ofert, z możliwością jednorazowego przedłużenia (art. 97 ust. 5, art. 220 ust. 1 i 3, art. 307 ust. 1 i 2).”"
+  },
+  {
+   "id": "q_000778",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 2 ust. 1 pkt 1, 14, 15 i 17 oraz art. 120 i art. 122 ust. 1 pkt 1 ustawy o ubezp. obow. sprawdzone; definicja Zielonej Karty dosłownie zgodna z pytaniem; przepisy w mocy (DU 2025/1843 dodaje tylko pkt 10b–10c).",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "batch": 97,
+ "results": [
+  {
+   "id": "q_000864",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna: art. 16 ust. 1 udu (t.j. Dz.U. 2026 poz. 12) – 30 dni od otrzymania, odpowiedź wysłana przed upływem terminu wystarcza; ust. 3 (maks. 60 dni) i ust. 4 (fikcja uznania) zgodne z tekstem. Jedyne zmiany późniejsze (DU/2026/644) wchodzą w życie w 2030 r. Uwagi drobne: (1) opis art. 16 ust. 3 jest niepełny – oprócz wyjaśnienia przyczyny opóźnienia zakład musi wskazać okoliczności do ustalenia i przewidywany termin odpowiedzi (nie dłuższy niż 60 dni); (2) „chroni w ubezpieczeniach tylko klientów będących osobami fizycznymi” – art. 2 pkt 1 lit. a obejmuje też spadkobiercę z interesem prawnym, którego nie zawężono do osób fizycznych; lepiej „co do zasady”.",
+   "suggestedFix": "W whyCorrect: „W szczególnie skomplikowanych sprawach zakład wyjaśnia klientowi przyczynę opóźnienia, wskazuje okoliczności, które trzeba ustalić, i podaje przewidywany termin odpowiedzi, nie dłuższy niż 60 dni od otrzymania reklamacji (art. 16 ust. 3).” Oraz „chroni w ubezpieczeniach co do zasady klientów będących osobami fizycznymi”."
+  },
+  {
+   "id": "q_000865",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Przepisy sprawdzone i zgodne: art. 66 ust. 1 i ust. 2 pkt 1 i 10, art. 67 ust. 1, art. 68 ust. 1–2, art. 277 ust. 5, art. 3 ust. 1 pkt 36 udur (t.j. Dz.U. 2025 poz. 1526; późniejsze zmiany DU/2026/176, 644, 846 nie dotyczą tych przepisów); art. 250 § 1 i art. 255 § 1 Kodeksu morskiego (dyspasza – dyspaszer). Odpowiedź o rezerwach jest najlepiej uzasadniona (dawny art. 159 ust. 1 pkt 1 ustawy z 2003 r. wprost; dziś funkcja aktuarialna). Błąd w uzasadnieniu dla opcji o wycenie składki: zdanie „przepisy wiążą jego rolę z rezerwami techniczno-ubezpieczeniowymi” jest nieścisłe – do celów funkcji aktuarialnej należy też opiniowanie ogólnej polityki przyjmowania ryzyka do ubezpieczenia i rozwiązań reasekuracyjnych oraz udział w modelowaniu ryzyka (art. 66 ust. 2 pkt 7–9), co jest bliskie taryfikacji. Brak przepisu na tezę, że składkę ustala zakład ubezpieczeń po ocenie ryzyka (art. 33 ust. 1 udur). Odpowiedź niepewna: brak klucza KNF, a w praktyce rynkowej aktuariusze kalkulują składki (taryfy); ustawa nie wyklucza tego zadania, tylko go nie wymienia – opcja o wycenie składki nie jest jednoznacznie fałszywa.",
+   "suggestedFix": "whyOthersWrong o4: „Ustawa nie wymienia wyceny składki wśród zadań funkcji aktuarialnej, którą nadzoruje aktuariusz. Funkcja ta wyraża jedynie opinię o ogólnej polityce przyjmowania ryzyka do ubezpieczenia (art. 66 ust. 2 pkt 7), a wysokość składek ustala zakład ubezpieczeń po dokonaniu oceny ryzyka (art. 33 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). W praktyce aktuariusze pomagają budować taryfy, ale ustawowo ich rolę opisano przez rezerwy techniczno-ubezpieczeniowe.” Dodać do sources: udur art. 33 ust. 1 i art. 66 ust. 2 pkt 7 (https://eli.gov.pl/eli/DU/2015/1844). Status: needs_review (do sprawdzenia)."
+  },
+  {
+   "id": "q_000866",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna: art. 119 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (t.j. Dz.U. 2026 poz. 783) – 4 miesiące, badanie przez biegłego rewidenta; ust. 2 (zatwierdzenie w 6 miesięcy) i ust. 3 (przedstawienie m.in. ministrowi i organowi nadzoru) zgodne. Późniejsza zmiana DU/2025/1843 dotyczy art. 140mc, nie art. 119. Wszystkie „dlaczego nie” poprawne. Drobna usterka stylu: w pierwszym zdaniu whyCorrect „…ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK Fundusz musi…” brakuje przecinka (czyta się jak nazwa podmiotu).",
+   "suggestedFix": "„Zgodnie z art. 119 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, Fundusz musi w terminie 4 miesięcy…”."
+  },
+  {
+   "id": "q_000880",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna: art. 17 ust. 1 i art. 2 pkt 1 lit. a ustawy o rozpatrywaniu reklamacji… (t.j. Dz.U. 2026 poz. 823; zmiany DU/2026/1098 i 1206 wchodzą w 2027 r. i nie dotyczą tych przepisów); art. 54–55 (Rzecznik Ubezpieczonych stał się Rzecznikiem Finansowym) zgodne. Błędy: (1) o1 – „reprezentuje zakłady ubezpieczeń i zakłady reasekuracji, które do niej przystąpiły” sugeruje dobrowolne członkostwo zakładów ubezpieczeń; tymczasem członkostwo zakładu ubezpieczeń w PIU jest obowiązkowe (art. 422 ust. 1 udur), a „przystąpienie” dotyczy tylko zakładów reasekuracji (art. 422 ust. 3, art. 423). (2) Definicja „uposażony to osoba wskazana w umowie ubezpieczenia na życie” jest nieścisła – uposażonego wskazuje ubezpieczający (jednostronnie, może zmienić lub odwołać wskazanie w każdym czasie, art. 831 § 1 KC), nie jest to postanowienie umowy.",
+   "suggestedFix": "o1: „Polska Izba Ubezpieczeń to samorząd gospodarczy zakładów ubezpieczeń: reprezentuje zakłady ubezpieczeń (członkostwo jest dla nich obowiązkowe) oraz zakłady reasekuracji, które do niej przystąpią, a nie ich klientów (art. 420 ust. 2, art. 422 i art. 423 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).” whyCorrect: „Uposażony to osoba wskazana przez ubezpieczającego do otrzymania sumy ubezpieczenia w razie śmierci ubezpieczonego (art. 831 § 1 Kodeksu cywilnego).” Dodać do sources KC art. 831 § 1 (https://eli.gov.pl/eli/DU/1964/93) i udur art. 422."
+  },
+  {
+   "id": "q_000890",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Liczba potwierdzona w pliku KNF (pobrany xlsx, tablica I.1): agenci zarejestrowani 29 092 (31.12.2022) i 28 060 (31.12.2023); osoby fizyczne wykonujące czynności agencyjne 263 015 i 278 301. Zgodne także ze Sprawozdaniem UKNF za 2024 r. (28 060 za 2023). Linki KNF działają (HTTP 200). Art. 52 ust. 2 udu zgodny. Błąd: zdanie o osobach fizycznych wykonujących czynności agencyjne – „pracowników i współpracowników agentów, którzy w ich imieniu sprzedają ubezpieczenia” jest prawnie nieścisłe: czynności agencyjne wykonuje się w imieniu lub na rzecz zakładu ubezpieczeń (art. 4 ust. 3 udu), a osoby te to osoby fizyczne, przy pomocy których agent wykonuje czynności agencyjne (art. 19 ust. 1, art. 55 ust. 1 pkt 5 udu) – nie działają „w imieniu agenta”, a określenie „pracownicy i współpracownicy” zawęża krąg tych osób.",
+   "suggestedFix": "„Liczba ta nie obejmuje osób fizycznych wykonujących czynności agencyjne, czyli osób, przy pomocy których agenci wykonują czynności agencyjne (art. 19 ust. 1 ustawy o dystrybucji ubezpieczeń). Tych osób było wtedy 278 301 i tablica podaje je osobno.” Dodać do sources udu art. 19 ust. 1."
+  },
+  {
+   "id": "q_000902",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna: art. 52 ust. 1–3 i art. 3 ust. 1 pkt 15 udu (t.j. Dz.U. 2026 poz. 12) zgodne; osoby wykonujące czynności dystrybucyjne zakładu ubezpieczeń nie są wpisywane do rejestru pośredników. Błędy: (1) nieścisła definicja w whyCorrect – „agent oferujący ubezpieczenia uzupełniające to przedsiębiorca, który sprzedaje ubezpieczenie jako dodatek do swojego towaru lub usługi”: art. 3 ust. 1 pkt 1 wymaga łącznie m.in. umowy agencyjnej z zakładem, wykonywania dystrybucji jako działalności ubocznej (nie podstawowej) i wyłączenia instytucji kredytowych i firm inwestycyjnych (np. bank dodający ubezpieczenie do kredytu spełnia uproszczoną definicję, a nie jest takim agentem). (2) Twierdzenia, że agenci uzupełniający trafiają do rejestru agentów, a brokerzy reasekuracyjni do rejestru brokerów (whyCorrect, o1, o3), nie mają podanego przepisu – wynika to z art. 3 ust. 1 pkt 17 i 18 udu.",
+   "suggestedFix": "Zastąpić zdanie: „Agent oferujący ubezpieczenia uzupełniające to przedsiębiorca, który na podstawie umowy agencyjnej z zakładem ubezpieczeń ubocznie (nie jako główną działalność) dystrybuuje wyłącznie ubezpieczenia uzupełniające dostarczane przez siebie towary lub świadczone usługi i nie jest instytucją kredytową ani firmą inwestycyjną (art. 3 ust. 1 pkt 1).” Następne zdanie zakończyć „(art. 3 ust. 1 pkt 17 i 18)”; w o3 dodać „(art. 3 ust. 1 pkt 17)”. Dodać do sources udu art. 3 ust. 1 pkt 1, 17 i 18 (https://eli.gov.pl/eli/DU/2017/2486)."
+  },
+  {
+   "id": "q_000903",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna: art. 99 ust. 1–4, art. 101 i art. 4 pkt 1–2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (t.j. Dz.U. 2026 poz. 783; zmiana DU/2025/1843 ich nie dotyczy) zgodne z opisem. Błędy: (1) „Portfel ubezpieczeń to zbiór umów ubezpieczenia przenoszonych z jednego zakładu do drugiego” – definicja błędna: portfel to ogół umów ubezpieczenia danego zakładu (w danym zakresie), a przeniesienie jest tylko jedną z operacji na portfelu. (2) o3 – „BFG działa w sektorze bankowym … jak wskazuje tytuł ustawy” bez przepisu; zakres BFG (gwarantowanie depozytów, przymusowa restrukturyzacja, także SKOK, firm inwestycyjnych i CCP) wynika z art. 1 ust. 1 ustawy o BFG; brak tej ustawy w sources.",
+   "suggestedFix": "whyCorrect: „Portfel ubezpieczeń to ogół umów ubezpieczenia zawartych przez zakład (tu: umów OC przejmowanych od innego zakładu).” o3: „Bankowy Fundusz Gwarancyjny zajmuje się obowiązkowym systemem gwarantowania depozytów i przymusową restrukturyzacją (art. 1 ust. 1 ustawy o Bankowym Funduszu Gwarancyjnym…). Ustawa o ubezpieczeniach obowiązkowych nie daje mu żadnej roli przy przejęciu portfela OC – pomocy udziela UFG (art. 99 ust. 1).” Dodać do sources: ustawa z 10 czerwca 2016 r. o BFG, art. 1 ust. 1 (https://eli.gov.pl/eli/DU/2016/996)."
+  },
+  {
+   "id": "q_000908",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none – wartości potwierdzone w pobranym pliku KNF (V_Statistical_statement_KNF_2023, tablica V.12, 01.01–31.12.2023): brokerzy ubezpieczeniowi i reasekuracyjni 12 219 686,56 tys. zł (osoby fizyczne 690 716, osoby prawne 11 528 970), agenci 36 212 626 tys. zł, razem dział II 55 186 559 tys. zł; tablica V.5: brokerzy w dziale I 3 294 075 tys. zł (suma ok. 15,5 mld zł). Linki działają. Definicje działu II i składki przypisanej brutto poprawne.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000915",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź dobrze uzasadniona: art. 96 ust. 4 (nadzór nad UFG – minister), art. 115 ust. 2, art. 119 ust. 3, art. 126 ust. 1, art. 139 ust. 3, art. 140 ust. 3 ustawy o ubezpieczeniach obowiązkowych zgodne; art. 2 ust. 1–3 ustawy o nadzorze ubezpieczeniowym i emerytalnym (t.j. Dz.U. 2025 poz. 1591, sprawdzone w pobranym tekście) i art. 329 ust. 1, 420, 423 udur zgodne. Dodatkowo art. 1 ust. 2 pkt 3 ustawy o nadzorze nad rynkiem finansowym nie wymienia ustawy o ubezpieczeniach obowiązkowych wśród podstaw nadzoru ubezpieczeniowego; w pierwotnym tekście z 2003 r. też brak nadzoru KNF/KNUiFE nad UFG i PBUK. Drobne: w o1 opiniowanie statutu PBUK przez KNF wynika z art. 139 ust. 3, a nie z art. 140 ust. 3 (tam tylko sprawozdanie); art. 1 ust. 2 pkt 3 ustawy o nadzorze nad rynkiem finansowym jest w sources, ale nie w tekście.",
+   "suggestedFix": "o1: „KNF jedynie opiniuje statut (art. 139 ust. 3) i otrzymuje roczne sprawozdanie Biura (art. 140 ust. 3).” Opcjonalnie w whyCorrect: „Ustawa o nadzorze nad rynkiem finansowym nie wymienia ustawy o ubezpieczeniach obowiązkowych wśród przepisów, na podstawie których KNF sprawuje nadzór ubezpieczeniowy (art. 1 ust. 2 pkt 3).”"
+  },
+  {
+   "id": "q_000917",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź zgodna z kluczem KNF i z Kodeksem morskim: art. 202 § 2 (agent morski zawiera w imieniu armatora m.in. umowy ubezpieczenia morskiego), art. 208 § 1 (makler morski pośredniczy m.in. w zawieraniu umów ubezpieczenia morskiego), art. 201 i art. 7 zgodne (t.j. Dz.U. 2023 poz. 1309; zmiana DU/2026/1004 dodaje przepis po art. 37 i nie dotyczy art. 201–211). Błąd: summary stwierdza bez zastrzeżenia, że agent i makler działają „bez zgody ministra finansów czy KNF”. Kodeks morski rzeczywiście takiej zgody nie wymaga, ale ustawa o dystrybucji ubezpieczeń nie wyłącza agentów i maklerów morskich (art. 1–6 udu): zawodowe pośrednictwo ubezpieczeniowe za wynagrodzeniem wymaga wpisu do rejestru agentów albo zezwolenia KNF i wpisu do rejestru brokerów (art. 3 ust. 1 pkt 2, 5 i 15, art. 52 ust. 1). Uwaga z pola notes nie trafiła do tekstu dla uczącego się, który może wywnioskować, że makler morski nie potrzebuje zezwolenia KNF.",
+   "suggestedFix": "summary: „Kodeks morski pozwala maklerowi morskiemu pośredniczyć w zawieraniu umów ubezpieczenia morskiego, a agentowi morskiemu zawierać je w imieniu armatora, i sam nie uzależnia tego od zgody ministra finansów ani KNF.” Na końcu whyCorrect dodać: „Pytanie dotyczy tylko Kodeksu morskiego; kto zawodowo wykonuje dystrybucję ubezpieczeń, podlega też ustawie o dystrybucji ubezpieczeń (wpis do rejestru agentów albo zezwolenie KNF dla brokera, art. 52 ust. 1).” Dodać do sources udu art. 52 ust. 1 (https://eli.gov.pl/eli/DU/2017/2486)."
+  }
+ ]
+}

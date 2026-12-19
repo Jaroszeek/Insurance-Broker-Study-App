@@ -1,0 +1,517 @@
+{
+ "batch": 58,
+ "questions": [
+  {
+   "id": "q_000586",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustandaryzowany dokument zawierający informacje o produkcie ubezpieczeniowym przekazuje się przy produktach, których przedmiotem są ryzyka z działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, czyli przy pozostałych ubezpieczeniach osobowych i ubezpieczeniach majątkowych.",
+    "whyCorrect": "Art. 8 ust. 4 ustawy o dystrybucji ubezpieczeń stanowi, że informacje o proponowanym produkcie ubezpieczeniowym, którego przedmiotem są ryzyka wymienione w dziale II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, przekazuje się w postaci ustandaryzowanego dokumentu. Sporządza go twórca produktu, czyli zakład ubezpieczeń, broker ubezpieczeniowy lub agent ubezpieczeniowy, który tworzy produkt ubezpieczeniowy. Zgodnie z art. 8 ust. 5 pkt 6 dokument ten ma na górze pierwszej strony ustawowe oznaczenie „Dokument zawierający informacje o produkcie ubezpieczeniowym”. Dział II załącznika nosi tytuł „Pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe” i obejmuje wszystkie grupy od 1 do 18 (m.in. ubezpieczenia wypadku i choroby, casco, ubezpieczenia od ognia i innych żywiołów, OC, gwarancje ubezpieczeniowe, pomoc w podróży). Przepis wdraża art. 20 ust. 5 dyrektywy IDD (unijnej dyrektywy o dystrybucji ubezpieczeń), który wymaga takiego dokumentu przy ubezpieczeniach innych niż ubezpieczenia na życie.",
+    "whyOthersWrong": {
+     "o1": "Dział I załącznika to ubezpieczenia na życie, a art. 8 ust. 4 ustawy o dystrybucji ubezpieczeń wymaga ustandaryzowanego dokumentu tylko przy ryzykach z działu II. Także art. 20 ust. 5 dyrektywy IDD ogranicza ten obowiązek do ubezpieczeń innych niż na życie.",
+     "o2": "Słowo „wyłącznie” zawęża przepis. Grupa 3 (casco pojazdów lądowych) i grupa 10 (OC z tytułu posiadania i użytkowania pojazdów lądowych z napędem własnym) należą do działu II, ale art. 8 ust. 4 obejmuje wszystkie ryzyka z tego działu, a nie tylko te dwie grupy.",
+     "o3": "Art. 8 ust. 4 nie odsyła do ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, lecz do działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Dokument przekazuje się przy ubezpieczeniach z działu II zarówno obowiązkowych, jak i dobrowolnych, więc ograniczenie go „wyłącznie” do ubezpieczeń obowiązkowych jest błędne."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 8 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 8 ust. 5 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik – dział I i dział II (grupy 1–18)",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (IDD)",
+      "slug": "dyrektywa_idd",
+      "provision": "art. 20 ust. 5",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive problems. Verified in the library: art. 8 ust. 4 and ust. 5 pkt 6 UDU (t.j. Dz.U. 2026 poz. 12; the only later amendment, Dz.U. 2026 poz. 644, in force 2030, does not touch art. 8); annex to u.d.u.r. (dział I 'Ubezpieczenia na życie', dział II 'Pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe', groups 1-18; later amendments Dz.U. 2026 poz. 846/176/644 do not touch the annex); IDD art. 20 ust. 5 (non-life only). Answer o4 repeats the statute verbatim; no other option can be correct. All three whyOthersWrong entries correct. Form OK (1-sentence summary, 5 sentences, no letter references). Minor/optional only: (1) group 3 is shortened to 'casco pojazdów lądowych' (statute adds 'z wyjątkiem pojazdów szynowych', which are group 4); (2) the text does not mention that for large risks the distributor is not obliged to hand over this information (art. 9 ust. 8 UDU) - not required by the question and nothing stated is wrong. ELI URLs returned HTTP 200 (eli.gov.pl gives intermittent 500 under repeated requests)."
+    }
+   }
+  },
+  {
+   "id": "q_000587",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Reprezentant do spraw roszczeń wykonuje swoje obowiązki na podstawie pełnomocnictwa udzielonego przez zakład ubezpieczeń, a nie na podstawie decyzji organu państwa.",
+    "whyCorrect": "Art. 80 ust. 2 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych stanowi wprost, że reprezentant do spraw roszczeń wykonuje swoje obowiązki na podstawie pełnomocnictwa udzielonego przez zakład ubezpieczeń. Pełnomocnictwo to upoważnienie, którym jedna osoba umocowuje drugą do działania w jej imieniu. Potwierdza to definicja z art. 3 ust. 1 pkt 36 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: reprezentant to pełnomocnik zakładu prowadzącego ubezpieczenia OC posiadaczy pojazdów mechanicznych (z wyjątkiem OC przewoźnika), umocowany w innym państwie UE niż państwo siedziby zakładu do reprezentowania zakładu oraz rozpatrywania i zaspokajania roszczeń w jego imieniu i na jego rachunek. Reprezentanta ustanawia więc sam zakład ubezpieczeń. Art. 13 ustawy o działalności ubezpieczeniowej i reasekuracyjnej wymaga, aby reprezentantem była osoba prawna lub fizyczna dająca rękojmię należytego wykonywania czynności likwidacyjnych i regulowania płatności odszkodowawczych, a zakład w ciągu 30 dni od ustanowienia reprezentanta przekazał jego dane Ubezpieczeniowemu Funduszowi Gwarancyjnemu; żaden z tych przepisów nie przewiduje decyzji organu państwa.",
+    "whyOthersWrong": {
+     "o1": "Przepisy o reprezentancie do spraw roszczeń nie przewidują decyzji Przewodniczącego KNF, na podstawie której reprezentant miałby działać. Zgodnie z art. 80 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK podstawą jego działania jest pełnomocnictwo od zakładu ubezpieczeń.",
+     "o2": "Prezes UOKiK (Urzędu Ochrony Konkurencji i Konsumentów) nie ustanawia reprezentantów zakładów ubezpieczeń i nie wydaje w tej sprawie decyzji. Reprezentant działa na podstawie pełnomocnictwa udzielonego przez zakład ubezpieczeń (art. 80 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).",
+     "o3": "Przepisy o reprezentancie do spraw roszczeń nie przewidują decyzji Ministra Finansów. Reprezentanta ustanawia zakład ubezpieczeń, który udziela mu pełnomocnictwa i przekazuje jego dane do UFG (art. 13 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 80 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 36",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 13 ust. 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 80 ust. 2 u.u.o. (t.j. Dz.U. 2026 poz. 783) is verbatim the text of the correct option; the later amendment Dz.U. 2025 poz. 1843 (in force 2026-06-24) does not touch art. 80. Art. 3 ust. 1 pkt 36 and art. 13 ust. 1-3 u.d.u.r. (t.j. Dz.U. 2025 poz. 1526) say what the explanation claims and are not changed by Dz.U. 2026 poz. 846/176/644. Final answer equals the KNF key (o4). All three whyOthersWrong entries correct. Form OK (1-sentence summary, 5 sentences, no letter references)."
+    }
+   }
+  },
+  {
+   "id": "q_000588",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obsługa roszczeń kierowanych do zakładu ubezpieczeń, wycena szkód i sporządzanie ekspertyz nie są dystrybucją ubezpieczeń.",
+    "whyCorrect": "Art. 6 pkt 2 ustawy o dystrybucji ubezpieczeń stanowi wprost, że za dystrybucję ubezpieczeń nie uznaje się obsługi roszczeń kierowanych do zakładu ubezpieczeń lub zakładu reasekuracji, wyceny szkód i sporządzania ekspertyz związanych z tymi szkodami. Takie czynności wykonują np. likwidatorzy szkód i rzeczoznawcy; nie są one dystrybucją także wtedy, gdy wykonuje je sam zakład ubezpieczeń. Wyłączenie wynika z art. 2 ust. 2 lit. b dyrektywy IDD, który nie uznaje za dystrybucję zawodowej obsługi roszczeń zakładu ubezpieczeń ani likwidacji i wyceny szkód przez biegłych. Trzeba je odróżnić od udzielania przez pośrednika ubezpieczeniowego pomocy w administrowaniu umowami i ich wykonywaniu, także w sprawach o odszkodowanie lub świadczenie, którą art. 4 ust. 1 pkt 3 ustawy zalicza do dystrybucji. Chodzi tam o wsparcie przy wykonywaniu umowy (np. pomoc w zgłoszeniu szkody), a nie o samą obsługę roszczenia, wycenę szkody czy ekspertyzę.",
+    "whyOthersWrong": {
+     "o1": "Czynności przygotowawcze zmierzające do zawarcia umowy ubezpieczenia są dystrybucją ubezpieczeń: art. 4 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń wymienia doradzanie, proponowanie lub wykonywanie innych czynności przygotowawczych zmierzających do zawarcia umów ubezpieczenia.",
+     "o2": "Zawieranie umów gwarancji ubezpieczeniowych w imieniu zakładu ubezpieczeń jest dystrybucją ubezpieczeń: art. 4 ust. 1 pkt 2 ustawy o dystrybucji ubezpieczeń wymienia zawieranie umów ubezpieczenia lub umów gwarancji ubezpieczeniowych w imieniu zakładu ubezpieczeń.",
+     "o3": "Art. 4 ust. 6 ustawy o dystrybucji ubezpieczeń stanowi, że dystrybucja ubezpieczeń polega również na organizowaniu i nadzorowaniu czynności agencyjnych u agenta ubezpieczeniowego lub agenta oferującego ubezpieczenia uzupełniające."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 6 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 4 ust. 1 pkt 1–3 i ust. 6",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (IDD)",
+      "slug": "dyrektywa_idd",
+      "provision": "art. 2 ust. 2 lit. b",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 6 pkt 2 UDU is verbatim the correct option; art. 4 ust. 1 pkt 1, 2, 3 and ust. 6 UDU confirm that the three other options are distribution; IDD art. 2 ust. 2 lit. b quoted correctly ('zawodowej obsługi roszczeń zakładu ubezpieczeń ani likwidacji i wyceny szkód przez biegłych'). All in force today. The two imprecise sentences flagged in check 1 are gone; the distinction between art. 6 pkt 2 and art. 4 ust. 1 pkt 3 is now described with the statutory wording. Form OK (1-sentence summary, 5 sentences, no letter references)."
+    }
+   }
+  },
+  {
+   "id": "q_000621",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń odpowiada na reklamację klienta będącego osobą prawną lub spółką nieposiadającą osobowości prawnej w terminie 30 dni od dnia jej otrzymania.",
+    "whyCorrect": "Art. 16 ust. 1 ustawy o dystrybucji ubezpieczeń stanowi, że zakład ubezpieczeń udziela odpowiedzi na reklamację klienta będącego osobą prawną lub spółką nieposiadającą osobowości prawnej w terminie 30 dni od dnia jej otrzymania. Do zachowania terminu wystarczy wysłanie odpowiedzi przed jego upływem. Ten przepis jest potrzebny, ponieważ ustawa o reklamacjach i Rzeczniku Finansowym w sprawach ubezpieczeń obejmuje tylko klientów będących osobami fizycznymi (art. 2 pkt 1 lit. a tej ustawy), choć dla nich przewiduje taki sam 30-dniowy termin (art. 6). W szczególnie skomplikowanych sprawach termin można wydłużyć do 60 dni, jeśli zakład wyjaśni klientowi przyczynę opóźnienia (art. 16 ust. 3). Jeżeli zakład nie odpowie w terminie, uważa się, że uznał reklamację (art. 16 ust. 4).",
+    "whyOthersWrong": {
+     "o1": "Przepisy nie pozwalają klientowi wyznaczyć terminu odpowiedzi, nawet z zastrzeżeniem minimum 7 dni. Termin określa ustawa: 30 dni, a w szczególnie skomplikowanych przypadkach najwyżej 60 dni.",
+     "o2": "Termin 14 dni nie wynika z art. 16 ustawy o dystrybucji ubezpieczeń. Ustawowy termin odpowiedzi na reklamację wynosi 30 dni od dnia jej otrzymania.",
+     "o4": "Obowiązek jest uregulowany wprost: art. 16 ust. 1 ustawy o dystrybucji ubezpieczeń nakazuje zakładowi ubezpieczeń odpowiedzieć na reklamację osoby prawnej lub spółki nieposiadającej osobowości prawnej w terminie 30 dni."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 16 ust. 1, 3 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 2 pkt 1 lit. a; art. 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive problems. Art. 16 ust. 1, 3, 4 UDU and art. 2 pkt 1 lit. a, art. 6 ustawy o reklamacjach verified; in force today (later amendments effective 2027/2030 do not touch them). Minor: \"termin można wydłużyć do 60 dni, jeśli zakład wyjaśni klientowi przyczynę opóźnienia\" lists only one of the three elements required by art. 16 ust. 3 (also: okoliczności do ustalenia, przewidywany termin)."
+    }
+   }
+  },
+  {
+   "id": "q_000622",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według Biuletynu Kwartalnego KNF „Rynek ubezpieczeń 4/2024” składka przypisana brutto zakładów działu I (ubezpieczenia na życie) wyniosła w 2024 r. około 23,6 mld zł.",
+    "whyCorrect": "Składki przypisane brutto w dziale I to kwoty składek z umów ubezpieczenia należne w okresie sprawozdawczym, niezależnie od tego, czy zostały opłacone, liczone przed odliczeniem udziału reasekuratorów (§ 2 ust. 1 pkt 15 lit. a i pkt 17 rozporządzenia Ministra Finansów w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji). W Biuletynie Kwartalnym KNF „Rynek ubezpieczeń 4/2024” (część B, aktualizacja z 13.06.2025) tablica B.24 „Techniczny rachunek zakładów ubezpieczeń na życie” podaje za 2024 r. składki przypisane brutto w wysokości 23 601 586 tys. zł, czyli w zaokrągleniu 23,6 mld zł. Tablica B.25 (działalność bezpośrednia) daje po zaokrągleniu tę samą kwotę. Dla porównania w 2023 r. było to około 22,8 mld zł, a cały rynek (dział I i II) zebrał w 2024 r. około 85,7 mld zł składki przypisanej brutto.",
+    "whyOthersWrong": {
+     "o1": "Kwota 19,6 mld zł nie odpowiada danym KNF za 2024 r. dla działu I, które wynoszą około 23,6 mld zł (w 2023 r. było to około 22,8 mld zł).",
+     "o2": "Kwota 21,6 mld zł nie odpowiada danym KNF za 2024 r. dla działu I, które wynoszą około 23,6 mld zł.",
+     "o4": "Jedna z podanych kwot, 23,6 mld zł, zgadza się z danymi KNF za 2024 r., więc stwierdzenie, że żadna kwota nie jest poprawna, jest fałszywe."
+    },
+    "sources": [
+     {
+      "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2024 (aktualizacja 13.06.2025), część B – Zagregowane raporty finansowe, tablice B.3, B.24 i B.25",
+      "slug": null,
+      "provision": "Tablica B.24, poz. „1. Składki przypisane brutto”, kolumna 01.01.2024–31.12.2024",
+      "url": "https://www.knf.gov.pl/publikacje_i_opracowania/dane_statystyczne?articleId=93184&p_id=18",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562, zm. Dz.U. 2025 poz. 1894)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 15 lit. a i pkt 17",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Figures re-checked in the KNF file itself (Biuletyn Kwartalny. Rynek ubezpieczeń 4/2024, część B, aktualizacja 13.06.2025): Tabl. B.24 gross written premiums 2024 = 23 601 585,96 tys. zł, 2023 = 22 847 747,90 tys. zł; Tabl. B.25 (direct business) 2024 = 23 601 551,50 tys. zł; Tabl. B.3 (all insurers) 2024 = 85 676 348,94 tys. zł. So 23,6 mld zł is the only matching option. Definition verified in the official text of rozporządzenie MF z 12.04.2016 (Dz.U. 2016 poz. 562, status in ELI: obowiązujący): § 2 ust. 1 pkt 15 lit. a (dział I: kwoty składek z tytułu umów ubezpieczenia należne w okresie sprawozdawczym, niezależnie od tego, czy je opłacono) and pkt 17 (brutto = przed uwzględnieniem udziału reasekuratorów); the only amending act, Dz.U. 2025 poz. 1894 (from 2026-01-01), changes § 2 ust. 1 pkt 30-30g, § 19, § 22 etc., not pkt 15 or 17. KNF page URL works. All three whyOthersWrong entries correct. Form OK (1-sentence summary, 4 sentences)."
+    }
+   }
+  },
+  {
+   "id": "q_000636",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczeniowy Fundusz Gwarancyjny ma ustawowy obowiązek udostępniać poszkodowanemu lub uprawnionemu informacje i dokumenty gromadzone w celu ustalenia swojej odpowiedzialności lub wysokości świadczenia.",
+    "whyCorrect": "Art. 14 ust. 5 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że Ubezpieczeniowy Fundusz Gwarancyjny „ma obowiązek udostępniać” poszkodowanemu lub uprawnionemu informacje i dokumenty gromadzone w celu ustalenia odpowiedzialności Funduszu lub wysokości świadczenia. Poszkodowany to osoba, która poniosła szkodę, a uprawniony to osoba, której przysługuje świadczenie. Mogą one żądać pisemnego potwierdzenia udostępnionych informacji oraz sporządzenia na własny koszt kopii dokumentów potwierdzonych za zgodność z oryginałem. Na żądanie UFG musi udostępnić te informacje i dokumenty także w postaci elektronicznej. Sposób udostępniania nie może nadmiernie utrudniać dostępu, a koszty kopii nie mogą odbiegać od zwykłych stawek rynkowych.",
+    "whyOthersWrong": {
+     "o1": "Udostępnianie tych informacji nie jest zakazane. Przeciwnie, art. 14 ust. 5 ustawy o ubezpieczeniach obowiązkowych wprost go nakazuje.",
+     "o3": "Ustawa nie zostawia UFG swobody: używa sformułowania „ma obowiązek udostępniać”. Jest to więc obowiązek Funduszu, a nie tylko jego uprawnienie.",
+     "o4": "Przepis nie uzależnia udostępnienia informacji i dokumentów od zgody jakiegokolwiek sądu. Poszkodowany lub uprawniony może ich żądać bezpośrednio od UFG."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 14 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive problems. Art. 14 ust. 5 u.u.o. (t.j. Dz.U. 2026 poz. 783) says \"ma obowiązek udostępniać\"; the later amendment Dz.U. 2025 poz. 1843 does not touch art. 14. All three whyOthersWrong entries correct. Minor wording: \"Na żądanie UFG musi udostępnić...\" can be read as \"at UFG's request\"."
+    }
+   }
+  },
+  {
+   "id": "q_000643",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "16 kwietnia 2025 r. KNF zakazała Insurance JSC „DallBogg: Life and Health” z siedzibą w Sofii zawierania na terytorium Polski umów ubezpieczenia OC posiadaczy pojazdów mechanicznych, z wyłączeniem OC przewoźnika.",
+    "whyCorrect": "17 kwietnia 2025 r. KNF opublikowała komunikat o zakazie wykonywania na terytorium Polski działalności ubezpieczeniowej przez Insurance JSC „DallBogg: Life and Health” z siedzibą w Sofii. Wynika z niego, że decyzją z 16 kwietnia 2025 r. Komisja zakazała temu bułgarskiemu zakładowi zawierania umów ubezpieczenia w grupie 10 ubezpieczeń innych niż na życie, czyli OC posiadaczy pojazdów mechanicznych, z wyłączeniem OC przewoźnika. Decyzji nadano rygor natychmiastowej wykonalności, czyli zakaz działał od razu, choć zakład mógł jeszcze wnieść o ponowne rozpatrzenie sprawy albo zaskarżyć decyzję do sądu administracyjnego. Podstawą był art. 214 ust. 5 w związku z art. 214 ust. 4a ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Art. 214 ust. 4a pozwala KNF w pilnym przypadku zastosować wobec zakładu z innego państwa UE uprawnienia przysługujące jej wobec zakładów krajowych z pominięciem zwykłego trybu z ust. 2–4 (zalecenie, decyzja, zawiadomienie nadzoru państwa siedziby); o zastosowanych środkach KNF musi jednak poinformować organ nadzoru państwa siedziby. Art. 214 ust. 5 pozwala jej w tym trybie zakazać takiemu zakładowi działalności w Polsce.",
+    "whyOthersWrong": {
+     "o1": "Komunikat KNF o decyzji z kwietnia 2025 r. dotyczy bułgarskiego DallBogg; Accredited Insurance (Europe) Limited z Malty nie jest w nim wymieniony.",
+     "o2": "Zakaz z kwietnia 2025 r. opisany w komunikacie KNF dotyczy DallBogg, a nie duńskiego Gefion Insurance A/S.",
+     "o3": "Komunikat KNF z kwietnia 2025 r. nie dotyczy Chubb European Group SE. Dopisek „Wielka Brytania” też jest nieścisły: według noty prawnej na polskiej stronie Chubb spółka ma siedzibę we Francji (Courbevoie), a w Polsce działa przez oddział."
+    },
+    "sources": [
+     {
+      "act": "Komunikat KNF: Zakaz wykonywania na terytorium Rzeczypospolitej Polskiej działalności ubezpieczeniowej przez Insurance JSC „DallBogg: Life and Health” (17.04.2025)",
+      "slug": null,
+      "provision": "decyzja KNF z 16.04.2025",
+      "url": "https://www.knf.gov.pl/komunikacja/komunikaty?articleId=93417&p_id=18",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 214 ust. 2–5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE – nota prawna na stronie chubb.com/pl-pl",
+      "slug": null,
+      "provision": "stopka strony (siedziba i forma prawna spółki)",
+      "url": "https://www.chubb.com/pl-pl/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. KNF communication re-read at the cited URL (data aktualizacji 17.04.2025): decision of 16.04.2025, Insurance JSC \"DallBogg: Life and Health\" z siedzibą w Sofii, group 10 of non-life insurance - ban on concluding OC ppm contracts excluding carrier's liability, rygor natychmiastowej wykonalności, remedies (wniosek o ponowne rozpatrzenie sprawy albo skarga do WSA w Warszawie), basis art. 214 ust. 5 w zw. z art. 214 ust. 4a u.d.u.r. - all as stated; the question repeats the communication's wording. Art. 214 ust. 2-5 u.d.u.r. read in the library: the description of ust. 4a (skips the procedure of ust. 2-4, but KNF must inform the home-state supervisor) and of ust. 5 is now accurate. Chubb legal note on chubb.com/pl-pl confirms registered office in Courbevoie, France, and the Polish branch. whyOthersWrong for the Maltese and Danish insurers is brief but accurate and makes no unverified claims (their earlier supervisory history could not be searched: web search budget exhausted). Form OK (1-sentence summary, 6 sentences)."
+    }
+   }
+  },
+  {
+   "id": "q_000648",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rynek produktów ubezpieczeniowych wprowadzanych do obrotu, dystrybuowanych lub sprzedawanych w Polsce lub z Polski monitoruje organ nadzoru, czyli Komisja Nadzoru Finansowego.",
+    "whyCorrect": "Art. 63 ustawy o dystrybucji ubezpieczeń stanowi, że organ nadzoru monitoruje rynek produktów ubezpieczeniowych, które są wprowadzane do obrotu, dystrybuowane lub sprzedawane na terytorium Rzeczypospolitej Polskiej lub z jej terytorium. Według art. 3 ust. 1 pkt 12 tej ustawy organem nadzoru jest Komisja Nadzoru Finansowego. Przepis wdraża art. 1 ust. 5 dyrektywy IDD, który nakłada na właściwe organy państw członkowskich obowiązek monitorowania rynku, także rynku ubezpieczeń uzupełniających. Monitorowanie rynku jest więc zadaniem nadzorczym KNF.",
+    "whyOthersWrong": {
+     "o2": "Rzecznik Finansowy zajmuje się ochroną klientów podmiotów rynku finansowego, m.in. rozpatruje ich wnioski po nieuwzględnieniu reklamacji. Art. 63 ustawy o dystrybucji ubezpieczeń nie powierza mu monitorowania rynku produktów ubezpieczeniowych.",
+     "o3": "Ustawa o dystrybucji ubezpieczeń nie nakłada na powiatowego rzecznika konsumentów obowiązku monitorowania rynku produktów ubezpieczeniowych. Art. 63 przypisuje to zadanie organowi nadzoru, czyli KNF.",
+     "o4": "Art. 63 ustawy o dystrybucji ubezpieczeń wskazuje organ nadzoru, którym według art. 3 ust. 1 pkt 12 jest KNF, a nie Urząd Ochrony Konkurencji i Konsumentów."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 63; art. 3 ust. 1 pkt 12",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (IDD)",
+      "slug": "dyrektywa_idd",
+      "provision": "art. 1 ust. 5",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 17 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 63 and art. 3 ust. 1 pkt 12 UDU, IDD art. 1 ust. 5 and art. 17 ust. 1 pkt 1 ustawy o Rzeczniku Finansowym verified and in force; all three whyOthersWrong entries correct."
+    }
+   }
+  },
+  {
+   "id": "q_000656",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Interesy klientów zakładów ubezpieczeń będących osobami fizycznymi (ubezpieczających, ubezpieczonych, uposażonych i uprawnionych) reprezentuje Rzecznik Finansowy.",
+    "whyCorrect": "Według art. 17 ust. 1 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej Rzecznik Finansowy chroni klientów podmiotów rynku finansowego, których interesy reprezentuje. Art. 2 pkt 1 lit. a tej ustawy zalicza do tych klientów będących osobami fizycznymi ubezpieczających, ubezpieczonych, uposażonych lub uprawnionych z umowy ubezpieczenia. Uposażony to osoba wskazana w umowie do odbioru świadczenia na wypadek śmierci ubezpieczonego. Rzecznik rozpatruje m.in. wnioski klientów, których roszczeń nie uwzględniono w trybie reklamacji. Od wejścia w życie tej ustawy w 2015 r. Rzecznik Finansowy zastąpił dawnego Rzecznika Ubezpieczonych (art. 54).",
+    "whyOthersWrong": {
+     "o1": "Rzecznik Ubezpieczonych już nie istnieje. Zgodnie z art. 54 ustawy o Rzeczniku Finansowym z dniem jej wejścia w życie (2015 r.) stał się Rzecznikiem Finansowym.",
+     "o3": "Polska Izba Ubezpieczeń to samorząd gospodarczy zakładów ubezpieczeń. Według art. 426 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej reprezentuje wspólne interesy swoich członków, czyli ubezpieczycieli, a nie klientów.",
+     "o4": "Ustawa o Rzeczniku Finansowym nie przewiduje organu o nazwie „Arbiter Ubezpieczeniowy”. Reprezentowanie interesów klientów ubezpieczeniowych powierza Rzecznikowi Finansowemu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 17 ust. 1; art. 2 pkt 1 lit. a; art. 54",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 420 ust. 2; art. 426 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive problems. Art. 17 ust. 1, art. 2 pkt 1 lit. a, art. 54 ustawy o Rzeczniku Finansowym and art. 420 ust. 2, art. 426 ust. 1 u.d.u.r. verified; \"Arbiter Ubezpieczeniowy\" does not appear in the library acts. Minor: \"Uposażony to osoba wskazana w umowie...\" - under art. 831 § 1 KC the person is indicated by the ubezpieczający, who may change or revoke the indication at any time, so it need not be in the contract itself."
+    }
+   }
+  },
+  {
+   "id": "q_000659",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Do rejestru pośredników ubezpieczeniowych wpisuje się agentów i brokerów, ale nie osoby wykonujące czynności dystrybucyjne zakładu ubezpieczeń, bo nie są one pośrednikami.",
+    "whyCorrect": "Art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń wymienia podmioty podlegające wpisowi do rejestru pośredników ubezpieczeniowych: agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające, brokera ubezpieczeniowego oraz brokera reasekuracyjnego. Rejestr ten składa się z rejestru agentów i rejestru brokerów i prowadzi go KNF (art. 52 ust. 2 i 3). Osoba wykonująca czynności dystrybucyjne zakładu ubezpieczeń to uprawniony pracownik, przez którego zakład sam bezpośrednio prowadzi dystrybucję (art. 4 ust. 5). Nie jest ona pośrednikiem, dlatego nie ma jej na tej liście. Wymagania wobec takich osób (m.in. egzamin przeprowadzany przez zakład ubezpieczeń) określa art. 19 ust. 1, ale nie przewiduje on wpisu do rejestru.",
+    "whyOthersWrong": {
+     "o1": "Agent oferujący ubezpieczenia uzupełniające podlega wpisowi do rejestru pośredników ubezpieczeniowych, a dokładniej do rejestru agentów (art. 52 ust. 1 oraz art. 3 ust. 1 pkt 1 i 17 ustawy o dystrybucji ubezpieczeń).",
+     "o2": "Agent ubezpieczeniowy podlega wpisowi do rejestru pośredników ubezpieczeniowych (rejestru agentów). Zgodnie z art. 3 ust. 1 pkt 2 wpis do rejestru agentów jest wręcz elementem definicji agenta ubezpieczeniowego.",
+     "o3": "Broker reasekuracyjny jest wprost wymieniony w art. 52 ust. 1 i wpisuje się go do rejestru brokerów, który obejmuje brokerów ubezpieczeniowych i reasekuracyjnych (art. 3 ust. 1 pkt 4 i 18)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 52 ust. 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 4 ust. 5; art. 19 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 1, 2, 4, 17 i 18",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive problems. Art. 52 ust. 1-3, art. 4 ust. 5, art. 19 ust. 1, art. 3 ust. 1 pkt 1, 2, 4, 17, 18 UDU verified and in force. Minor: the reason \"bo nie są one pośrednikami\" may be over-generalised by a learner, because persons performing agency activities are also not intermediaries, yet they may act only after being entered in the register of agents (art. 19 ust. 2, art. 55 ust. 1 pkt 5)."
+    }
+   }
+  }
+ ]
+}

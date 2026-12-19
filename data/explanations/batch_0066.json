@@ -1,0 +1,251 @@
+{
+ "batch": 66,
+ "questions": [
+  {
+   "id": "q_000552",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zasada proximate cause oznacza, że o odpowiedzialności ubezpieczyciela za szkodę decyduje przyczyna dominująca, czyli ta, która rzeczywiście była najskuteczniejszą (wiodącą) przyczyną szkody, a nie np. pierwsza czy ostatnia w czasie.",
+    "whyCorrect": "Proximate cause (dosłownie „przyczyna bliższa”, w polskiej praktyce tłumaczona jako przyczyna dominująca) to zasada wywodząca się z prawa angielskiego i praktyki londyńskiego rynku ubezpieczeniowego. Brytyjska ustawa Marine Insurance Act 1906 w sekcji 55 ust. 1 stanowi, że ubezpieczyciel odpowiada za szkodę spowodowaną w sposób dominujący („proximately caused”) przez ubezpieczone ryzyko i nie odpowiada za szkodę, której takie ryzyko w ten sposób nie spowodowało. Orzecznictwo angielskie (sprawa Leyland Shipping v Norwich Union) wyjaśniło, że chodzi o przyczynę najbliższą pod względem skuteczności – dominującą, efektywną, działającą – a nie o ostatnie zdarzenie w czasie. W praktyce, gdy szkoda ma kilka przyczyn, ustala się, która z nich była wiodąca, i sprawdza, czy jest objęta ochroną, czy wyłączona. W polskim prawie podobną rolę pełni wymóg, aby szkoda powstała „wskutek” przewidzianego w umowie wypadku (art. 805 § 2 pkt 1 k.c.).",
+    "whyOthersWrong": {
+     "o2": "Wypłata zawsze do pełnej sumy ubezpieczenia bez względu na przyczynę przeczy samej zasadzie, która służy właśnie do ustalenia, czy przyczyna szkody jest objęta ochroną. W ubezpieczeniu majątkowym ubezpieczyciel płaci odszkodowanie za szkodę powstałą wskutek wypadku przewidzianego w umowie (art. 805 § 2 pkt 1 k.c.), a suma ubezpieczenia jest tylko górną granicą odpowiedzialności, a nie kwotą wypłacaną automatycznie (art. 824 § 1 k.c.).",
+     "o3": "Zasada nie każe brać pod uwagę pierwszego zdarzenia w łańcuchu przyczyn. Liczy się przyczyna dominująca, czyli najskuteczniejsza, niezależnie od tego, czy wystąpiła jako pierwsza, w środku czy na końcu łańcucha zdarzeń.",
+     "o4": "Przy wielu przyczynach nie wypłaca się osobnych odszkodowań za każdą z nich – ustala się przyczynę dominującą i od niej zależy, czy ta jedna szkoda jest objęta ochroną. Gdy działa kilka równie skutecznych przyczyn, a jedna z nich jest w umowie wyraźnie wyłączona, według orzecznictwa angielskiego (sprawa Wayne Tank) wyłączenie przeważa i ubezpieczyciel nie odpowiada."
+    },
+    "sources": [
+     {
+      "act": "Marine Insurance Act 1906 (Wielka Brytania)",
+      "slug": null,
+      "provision": "section 55(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/Edw7/6/41/section/55",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "DLA Piper, Jane Childs, „Getting to grips with the proximate cause when thinking about causation”, 5 lipca 2024 r.",
+      "slug": null,
+      "provision": "omówienie spraw Leyland Shipping v Norwich Union oraz Wayne Tank",
+      "url": "https://www.dlapiper.com/en-pl/insights/publications/2024/07/getting-to-grips-with-the-proximate-cause-when-thinking-about-causation",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź poprawna i jednoznaczna (pozostałe opcje przeczą samej zasadzie; brak klucza KNF nie rodzi wątpliwości). Sprawdzono: Marine Insurance Act 1906 s. 55(1) na legislation.gov.uk – brzmienie zgodne („liable for any loss proximately caused by a peril insured against… not liable for any loss which is not proximately caused”), przepis nieuchylony; artykuł DLA Piper (J. Childs, 5.07.2024) działa i potwierdza Leyland Shipping [1918] A.C. 350 („proximate in efficiency”, „dominant, effective or operative cause”, nie ostatnia w czasie) oraz Wayne Tank [1974] Q.B. 57 („the exclusion prevails”); art. 805 § 2 pkt 1 i art. 824 § 1 k.c. (t.j. DU/2026/795; zmiana DU/2026/507 wchodzi w życie dopiero 1.11.2028) – brzmienie zgodne. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter). Drobne uwagi redakcyjne: (1) „dosłownie «przyczyna bliższa»” – dosłownie jest to przyczyna najbliższa (causa proxima), co zresztą wyjaśnienie samo mówi dwa zdania dalej („najbliższą pod względem skuteczności”); (2) streszczenie s. 55(1) pomija zastrzeżenie „unless the policy otherwise provides” (reguła względnie obowiązująca); (3) zdanie o prawie polskim wskazuje tylko art. 805 § 2 pkt 1 k.c. – warto dopowiedzieć, że sam związek przyczynowy ocenia się w Polsce według art. 361 § 1 k.c. (normalne następstwa), żeby czytelnik nie uznał, że k.c. zna test przyczyny dominującej; (4) przy art. 824 § 1 k.c. pominięto „jeżeli nie umówiono się inaczej”."
+    }
+   }
+  },
+  {
+   "id": "q_001560",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ryzyko można ubezpieczyć tylko wtedy, gdy dotyczy zdarzenia losowego, czyli przyszłego, niepewnego i niezależnego od woli ubezpieczającego lub ubezpieczonego – ta zasada dotyczy także ubezpieczenia sprzętu elektronicznego.",
+    "whyCorrect": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej określa działalność ubezpieczeniową jako udzielanie ochrony na wypadek ryzyka wystąpienia skutków zdarzeń losowych (art. 4 ust. 1). Zdarzenie losowe to niezależne od woli ubezpieczającego lub ubezpieczonego zdarzenie przyszłe i niepewne, którego wystąpienie powoduje uszczerbek w dobrach osobistych lub majątkowych albo zwiększenie potrzeb majątkowych (art. 3 ust. 1 pkt 57). Losowy charakter zdarzenia jest więc podstawowym warunkiem ubezpieczalności ryzyka, czyli tego, czy w ogóle da się je objąć ubezpieczeniem. Tak samo zbudowane są ogólne warunki ubezpieczenia (OWU – wzorzec umowy stosowany przez ubezpieczyciela) sprzętu elektronicznego: np. według OWU Sprzętu elektronicznego Warty (symbol C8052, dla umów zawieranych od 17 maja 2026 r.) ubezpieczyciel odpowiada za szkody powstałe wskutek zdarzeń losowych (§ 5 ust. 1), czyli zdarzeń nagłych, nieprzewidzianych i niezależnych od woli ubezpieczającego (§ 2 pkt 31). Te same OWU wyłączają szkody będące bezpośrednim następstwem ciągłej eksploatacji, w szczególności normalnego zużycia sprzętu (§ 6 ust. 2 pkt 11) – takie zużycie jest skutkiem pewnym i przewidywalnym, a nie losowym.",
+    "whyOthersWrong": {
+     "o1": "O ubezpieczalności nie decyduje opinia brokera – oględziny mogą pomóc w ocenie ryzyka, ale przyjęcie ryzyka do ubezpieczenia należy do zakładu ubezpieczeń. Ubezpieczalność wynika z cech samego zdarzenia (jego losowości), a nie z oceny pośrednika.",
+     "o2": "Umowa z brokerem dotyczy relacji klienta z pośrednikiem, a nie cech ubezpieczanego ryzyka. Ubezpieczenie można zawrzeć także bez brokera, bezpośrednio u ubezpieczyciela, więc posiadanie takiej umowy nie może być warunkiem ubezpieczalności.",
+     "o4": "Wymóg całkowitego wykluczenia jakiegokolwiek wpływu ubezpieczonego na zajście zdarzenia idzie za daleko: „niezależne od woli” w definicji zdarzenia losowego oznacza, że zdarzenie nie zostało celowo wywołane, a nie że ubezpieczony nie może w ogóle wpływać na jego prawdopodobieństwo, np. przez mniej lub bardziej staranne obchodzenie się ze sprzętem. Kodeks cywilny liczy się z takim wpływem: ubezpieczyciel jest wolny od odpowiedzialności, jeżeli ubezpieczający wyrządził szkodę umyślnie, a w razie rażącego niedbalstwa odszkodowanie nie należy się, chyba że umowa lub OWU stanowią inaczej albo zapłata odpowiada w danych okolicznościach względom słuszności (art. 827 § 1 k.c.; przy ubezpieczeniu na cudzy rachunek zasady te stosuje się odpowiednio do ubezpieczonego – art. 827 § 4 k.c.). Z mocy ustawy szkoda spowodowana zwykłą nieostrożnością nie zwalnia więc ubezpieczyciela z odpowiedzialności, choć ubezpieczony miał wpływ na jej powstanie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 57",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego TUiR „WARTA” S.A., symbol C8052 (mają zastosowanie do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 31 (definicja zdarzenia losowego), s. 8–9",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego TUiR „WARTA” S.A., symbol C8052 (mają zastosowanie do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 1, s. 10",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego TUiR „WARTA” S.A., symbol C8052 (mają zastosowanie do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 6 ust. 2 pkt 11, s. 11",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź (charakter losowy zdarzenia) zgodna z kluczem KNF i najlepiej poparta; pozostałe trzy odpowiedzi omówione poprawnie. Sprawdzono w bibliotece: art. 3 ust. 1 pkt 57 i art. 4 ust. 1 u.d.u.r. (t.j. DU/2025/1526) – brzmienie zgodne ze streszczeniem (art. 4 ust. 1 skrócony o „wykonywanie czynności ubezpieczeniowych związanych z oferowaniem i…”, bez zmiany sensu); jedyna obowiązująca już zmiana DU/2026/846 dotyczy tylko art. 35, DU/2026/176 (art. 81) i DU/2026/644 (dodaje pkt 8a w art. 3 ust. 1) jeszcze nie obowiązują i nie dotykają pkt 57. Art. 827 § 1 i § 4 k.c. (t.j. DU/2026/795; DU/2026/507 wchodzi w życie w 2028 r.) – streszczone wiernie: wina umyślna – brak odpowiedzialności; rażące niedbalstwo – odszkodowanie się nie należy, chyba że umowa/OWU stanowią inaczej lub względy słuszności; § 4 – odpowiednie stosowanie do ubezpieczonego. Wniosek o zwykłej nieostrożności (a contrario) poprawny. Pobrano i przeczytano PDF OWU Sprzętu elektronicznego Warty z podanego adresu (HTTP 200, 35 stron, symbol C8052; „Niniejsze OWU mają zastosowanie do Umów ubezpieczenia zawieranych od 17 maja 2026 roku”): § 2 pkt 31 (s. 8–9) – „nagłe, nieprzewidziane i niezależne od woli Ubezpieczającego zdarzenie powodujące Szkodę w przedmiocie ubezpieczenia”; § 5 ust. 1 (s. 10) – odpowiedzialność za Szkody powstałe „wskutek Zdarzeń losowych”; § 6 ust. 2 pkt 11 (s. 11) – wyłączenie szkód „będących bezpośrednim następstwem ciągłej eksploatacji, w szczególności Normalnego zużycia lub Ponadnormatywnego zużycia…” – wszystko zgodne z tekstem wyjaśnienia i ze źródłami (numery stron też). Adresy ELI (DU/2015/1844, DU/1964/93) odpowiadają HTTP 200. Forma: summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter i pozycji odpowiedzi, język prosty."
+    }
+   }
+  },
+  {
+   "id": "q_001569",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zasadę pełności, czyli postulat możliwie pełnego – na ile pozwalają dane warunki – wyrównania strat losowych, ogranicza się przez ukształtowanie zakresu odpowiedzialności zakładu ubezpieczeń, np. przez wyłączenia, sumę ubezpieczenia, franszyzę czy udział własny.",
+    "whyCorrect": "Zasada pełności ochrony ubezpieczeniowej postuluje zapewnienie ubezpieczonym takiego poziomu finansowego wyrównania strat losowych, jaki w danych warunkach jest możliwy do osiągnięcia – nie oznacza więc pokrycia każdej szkody w całości. Ochronę zawęża się, określając w umowie i w ogólnych warunkach ubezpieczenia (OWU – wzorzec umowy stosowany przez ubezpieczyciela) zakres odpowiedzialności zakładu ubezpieczeń: ustawa o działalności ubezpieczeniowej i reasekuracyjnej wymaga, by OWU określały ten zakres (art. 16 pkt 4), a wzorce umów wskazywały, które postanowienia przewidują ograniczenia oraz wyłączenia odpowiedzialności uprawniające do odmowy wypłaty odszkodowania lub jego obniżenia (art. 17 ust. 1 pkt 2). Do szeroko rozumianego zakresu odpowiedzialności należy też suma ubezpieczenia, która – jeżeli nie umówiono się inaczej – stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Ubezpieczyciel może ponadto ograniczać odszkodowanie, wprowadzając udział własny, czyli zmniejszenie odszkodowania o umówiony procent, oraz franszyzę: integralną (brak odszkodowania, gdy szkoda nie przekracza ustalonego minimum) albo redukcyjną (odszkodowanie pomniejszone o ustaloną kwotę lub procent wartości przedmiotu ubezpieczenia). Wszystkie te narzędzia mieszczą się w szeroko rozumianym zakresie odpowiedzialności ustalanym w umowie i OWU, dlatego właśnie przez jego ukształtowanie ogranicza się zasadę pełności.",
+    "whyOthersWrong": {
+     "o2": "Składka to cena ochrony płacona przez ubezpieczającego (art. 805 § 1 k.c.); jej wysokość jest skutkiem tego, jak szeroka jest ochrona, ale sama składka nie ogranicza tego, co ubezpieczyciel pokryje. Niższa składka może towarzyszyć węższej ochronie, lecz ograniczenie wynika wtedy z zakresu odpowiedzialności (np. wyższej franszyzy), a nie ze składki.",
+     "o3": "Sądy nie kształtują ochrony ubezpieczeniowej – rozstrzygają spory na podstawie umowy, OWU i przepisów. Co więcej, niejednoznaczne postanowienia umowy i OWU interpretuje się na korzyść ubezpieczającego, ubezpieczonego lub uprawnionego (art. 15 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), więc wyroki nie są narzędziem ograniczania ochrony.",
+     "o4": "Metody aktuarialne (matematyczno-statystyczne metody wyceny ryzyka) służą do kalkulacji: zakład ubezpieczeń gromadzi dane statystyczne, by na ich podstawie ustalać wysokość składek oraz rezerw techniczno-ubezpieczeniowych, czyli środków na przyszłe wypłaty (art. 33 ust. 3 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), a do celów funkcji aktuarialnej należy m.in. koordynacja ustalania wartości rezerw techniczno-ubezpieczeniowych dla celów wypłacalności (art. 66 ust. 2 pkt 1 tej ustawy). Pomagają więc wycenić ryzyko, ale same nie ograniczają ochrony należnej ubezpieczonemu – jej granice wyznaczają umowa i OWU."
+    },
+    "sources": [
+     {
+      "act": "R. Garbiec, „Ubezpieczenia w teorii i praktyce. Część II. Ubezpieczenia gospodarcze i zdrowotne”, wyd. 5 zmienione i zaktualizowane, Wydawnictwo Politechniki Częstochowskiej, Częstochowa 2022",
+      "slug": null,
+      "provision": "s. 36 (zasada pełności ochrony ubezpieczeniowej; za: J. Handschke, „Funkcje i zasady ubezpieczeń gospodarczych”, [w:] T. Sangowski (red.), „Ubezpieczenia gospodarcze”, Poltext, Warszawa 2000, s. 89)",
+      "url": "https://bibliotekanauki.pl/books/2152087.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "R. Garbiec, „Ubezpieczenia w teorii i praktyce. Część II. Ubezpieczenia gospodarcze i zdrowotne”, wyd. 5 zmienione i zaktualizowane, Wydawnictwo Politechniki Częstochowskiej, Częstochowa 2022",
+      "slug": null,
+      "provision": "s. 76 (suma ubezpieczenia jako górna granica odpowiedzialności; udział własny; franszyza integralna i redukcyjna)",
+      "url": "https://bibliotekanauki.pl/books/2152087.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 16 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 17 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "B. Kucharski, „O granicach odszkodowania oraz «kreatywnej księgowości» ubezpieczycieli w umowie ubezpieczenia autocasco”, Wiadomości Ubezpieczeniowe 3/2021 (doi: 10.33995/wu2021.3.4)",
+      "slug": null,
+      "provision": "s. 61 (suma ubezpieczenia jako granica odpowiedzialności; udział własny i franszyza)",
+      "url": "https://piu.org.pl/wp-content/uploads/2021/12/WU-2021-03_04-Kucharski.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 15 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 33 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 66 ust. 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; odpowiedź (zakres odpowiedzialności zakładu ubezpieczeń) zgodna z kluczem KNF, a żadna z pozostałych odpowiedzi nie jest narzędziem ograniczania ochrony. Sprawdzono w bibliotece: art. 15 ust. 5, art. 16 pkt 4, art. 17 ust. 1 pkt 2, art. 33 ust. 3, art. 66 ust. 2 pkt 1 u.d.u.r. (t.j. DU/2025/1526; obowiązująca zmiana DU/2026/846 dotyczy tylko art. 35) oraz art. 805 § 1 i art. 824 § 1 k.c. (t.j. DU/2026/795) – wszystkie istnieją, obowiązują i mówią to, co podano. Pobrano i przeczytano oba PDF-y (HTTP 200): R. Garbiec, skrypt PCz, wyd. 5, Częstochowa 2022 – s. 36: „Zasada pełności ochrony ubezpieczeniowej postuluje zapewnienie ubezpieczonym takiego poziomu finansowego wyrównania strat losowych, jaki w danych warunkach możliwy jest do osiągnięcia” (przypis: Handschke, s. 89 – pełny opis bibliograficzny zgodny z przypisem 50 skryptu); s. 76: suma ubezpieczenia jako górna granica odpowiedzialności, udział własny (zmniejszenie odszkodowania o określony procent), franszyza integralna i redukcyjna – definicje w wyjaśnieniu zgodne ze źródłem; B. Kucharski, WU 3/2021 – s. 61: „granicą odpowiedzialności ubezpieczyciela jest suma ubezpieczenia… Dodatkowo ubezpieczyciel ma prawo ograniczać odszkodowanie, wprowadzając udział własny oraz franszyzę” – zgodne. Ujęcie sumy ubezpieczenia, franszyzy i udziału własnego jako „szeroko rozumianego” zakresu odpowiedzialności jest wnioskiem autora, ale wyraźnie tak oznaczonym i dającym się obronić (art. 824 § 1 k.c.: „górna granica odpowiedzialności”; art. 17 ust. 1 pkt 2 u.d.u.r.: „ograniczenia odpowiedzialności uprawniające do… obniżenia” odszkodowania). Uwagi wyłącznie redakcyjne: (1) „rezerw techniczno-ubezpieczeniowych, czyli środków na przyszłe wypłaty” – uproszczenie; ustawa mówi o rezerwach „przeznaczonych na pokrycie bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia” (art. 224 ust. 1 u.d.u.r.); (2) „jej [składki] wysokość jest skutkiem tego, jak szeroka jest ochrona” – składka zależy też od oceny ryzyka (art. 33 ust. 1 u.d.u.r.), nie tylko od zakresu ochrony. Żadna z tych uwag nie zmienia poprawności. Forma: summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter. Zastrzeżenie: limit wyszukiwań w sesji wyczerpany – rozdziału Handschkego nie udało się przeczytać bezpośrednio (definicja potwierdzona u Garbca, który go cytuje); nie znaleziono źródła mówiącego dosłownie, że zasadę pełności ogranicza się „przez zakres odpowiedzialności” – tekst wyjaśnienia tego nie udaje, a odpowiedź potwierdza klucz KNF."
+    }
+   }
+  }
+ ]
+}

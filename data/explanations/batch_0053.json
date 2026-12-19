@@ -1,0 +1,524 @@
+{
+ "batch": 53,
+ "questions": [
+  {
+   "id": "q_000471",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie maszyn od awarii (MB, Machinery Breakdown) chroni przede wszystkim przed nagłymi i nieprzewidzianymi uszkodzeniami maszyny z przyczyn wewnętrznych, powstałymi w trakcie jej normalnej eksploatacji.",
+    "whyCorrect": "Istotą ubezpieczenia MB są szkody powstające „od środka” maszyny podczas jej pracy: błędy konstrukcyjne i materiałowe, błędy montażu i obsługi, działanie sił odśrodkowych, nadmierne ciśnienie lub temperatura, zwarcia i przepięcia. Przykładowo ogólne warunki ubezpieczenia maszyn od uszkodzeń PZU SA w § 4 ust. 1 obejmują przypadkowe, nagłe i nieprzewidziane szkody związane z eksploatacją i użytkowaniem maszyn, a § 4 ust. 2 wymienia właśnie takie wewnętrzne przyczyny awarii. Ryzyka zewnętrzne, takie jak ogień, piorun, powódź czy kradzież, są w tych OWU standardowo wyłączone (§ 5 ust. 2 pkt 1–3), bo chroni przed nimi ubezpieczenie mienia od ognia i innych zdarzeń losowych lub od kradzieży. Dlatego główny zakres MB opisuje nagła i niespodziewana awaria wewnętrzna urządzenia podczas prawidłowej eksploatacji.",
+    "whyOthersWrong": {
+     "o2": "Pożar i uderzenie pioruna to typowe ryzyka ubezpieczenia mienia od ognia; w ubezpieczeniu maszyn są standardowo wyłączone (np. OWU PZU § 5 ust. 2 pkt 1 i 2). Ryzyko ognia wewnętrznego i bezpośredniego uderzenia pioruna można najwyżej dokupić klauzulą za dodatkową składką, więc nie jest to podstawowy zakres MB.",
+     "o3": "Powódź i zalanie to ryzyka żywiołowe działające z zewnątrz, właściwe dla ubezpieczenia mienia od zdarzeń losowych. W OWU ubezpieczenia maszyn są wyłączone (np. OWU PZU § 5 ust. 2 pkt 1 – powódź, pkt 2 – wydostanie się wody z instalacji).",
+     "o4": "Umyślne zniszczenie maszyny nie jest istotą tego ubezpieczenia: szkody wyrządzone umyślnie przez ubezpieczającego lub ubezpieczonego są wyłączone (art. 827 § 1 Kodeksu cywilnego, OWU PZU § 5 ust. 1 pkt 4). Niektóre OWU, np. PZU (§ 4 ust. 2 pkt 4), obejmują wprawdzie celowe zniszczenie przez osoby trzecie jako jedną z przykładowych przyczyn szkody, ale jest to element dodatkowy, a nie to, co MB pokrywa „przede wszystkim”."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia maszyn od uszkodzeń PZU SA (uchwała nr UZ/432/2007 z późn. zm., w tym uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; stosowane od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 4 ust. 1 i 2, § 5 ust. 1 pkt 4, § 5 ust. 2 pkt 1–3",
+      "url": "https://www.pzu.pl/_fileserver/item/1515499",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (nagła, niespodziewana awaria wewnętrzna podczas prawidłowej eksploatacji) poprawna. OWU maszyn od uszkodzeń PZU SA pobrane (HTTP 200) i sprawdzone w tekście; na stronie produktu pzu.pl wskazane jako aktualne („od 15.09.2018 r.”): § 4 ust. 1 i 2 (w tym pkt 4 – celowe zniszczenie przez osoby trzecie), § 5 ust. 1 pkt 4, § 5 ust. 2 pkt 1 (piorun, powódź), pkt 2 (ogień, wydostanie się wody z instalacji), pkt 3 (kradzież) – zgodne z opisem; Klauzula (313) ognia wewnętrznego i bezpośredniego uderzenia pioruna istnieje, a § 4 ust. 5 przewiduje klauzule za dodatkową składką. Art. 827 § 1 KC istnieje i obowiązuje. Drobiazg: w omówieniu odpowiedzi o celowym uszkodzeniu zdanie o szkodach wyrządzonych umyślnie „przez ubezpieczającego lub ubezpieczonego” powołuje tylko art. 827 § 1 KC, który mówi o ubezpieczającym; do ubezpieczonego odsyła art. 827 § 4. Treść jest poprawna (obejmuje to też § 5 ust. 1 pkt 4 OWU), brakuje tylko § 4 w przywołaniu. Forma poprawna, bez odwołań do liter."
+    }
+   }
+  },
+  {
+   "id": "q_000474",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie w sprawie obowiązkowego ubezpieczenia OC operatora drona określa szczegółowy zakres tego ubezpieczenia, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów i Gospodarki z 24 października 2025 r. (Dz.U. 2025 poz. 1485) wydano na podstawie art. 209 ust. 8 Prawa lotniczego, który upoważnia ministra do określenia szczegółowego zakresu ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej. Zgodnie z § 1 rozporządzenie reguluje właśnie te trzy kwestie. Minimalną sumę gwarancyjną ustala § 4 ust. 1: równowartość w złotych 50 000 SDR na jedno zdarzenie w okresie ubezpieczenia nie dłuższym niż 12 miesięcy (SDR – specjalne prawa ciągnienia, jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego). Obowiązek ubezpieczenia dotyczy operatorów dronów o masie startowej od 0,25 kg do 20 kg (art. 209 ust. 1a Prawa lotniczego, § 2 ust. 1 rozporządzenia).",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie zawiera zasad wpisu operatorów do rejestru; jego zakres zamyka § 1 (zakres ubezpieczenia, termin powstania obowiązku, minimalna suma gwarancyjna). Rejestrację operatorów dronów regulują inne przepisy lotnicze, a nie rozporządzenie ubezpieczeniowe.",
+     "o2": "Rozporządzenie nie ustala wysokości składki – składkę kalkuluje zakład ubezpieczeń według własnej taryfy. Przepisy wyznaczają jedynie minimalną sumę gwarancyjną, czyli najniższą dopuszczalną górną granicę odpowiedzialności ubezpieczyciela (§ 4).",
+     "o4": "Rozporządzenie nie klasyfikuje lotów ani kategorii operacji. Dotyczy wyłącznie OC operatorów dronów o masie startowej od 0,25 kg do 20 kg (§ 2 ust. 1), więc tym bardziej nie reguluje lotów dronami cięższymi niż 25 kg."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego (Dz.U. 2025 poz. 1485)",
+      "slug": "rozp_2025_1485",
+      "provision": "§ 1, § 2 ust. 1, § 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2025/1485",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 3 lipca 2002 r. – Prawo lotnicze",
+      "slug": "prawo_lotnicze",
+      "provision": "art. 209 ust. 1a i ust. 8",
+      "url": "https://eli.gov.pl/eli/DU/2002/1112",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Rozp. MFiG z 24.10.2025 (Dz.U. 2025 poz. 1485; obowiązuje od 13.11.2025, bez zmian): § 1 (zakres, termin powstania obowiązku, minimalna suma gwarancyjna), § 2 ust. 1 (0,25–20 kg), § 4 ust. 1 (50 000 SDR na jedno zdarzenie, okres do 12 miesięcy) – zgodne. Prawo lotnicze (t.j. Dz.U. 2026 poz. 1407): art. 209 ust. 1a i ust. 8 – zgodne; późniejsze zmiany (Dz.U. 2026 poz. 864 i 176) nie dotykają art. 209. Rozporządzenie nie zawiera nic o rejestrze operatorów, składce ani kategoriach lotów. Trzy błędne odpowiedzi omówione poprawnie; adresy ELI działają (HTTP 200)."
+    }
+   }
+  },
+  {
+   "id": "q_000475",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wzorcowa polisa budowlano-montażowa w standardzie monachijskim (Munich Re) ma trzy sekcje: I – szkody materialne w robotach i mieniu na placu budowy, II – odpowiedzialność cywilną (OC) wobec osób trzecich, III – utratę zysku inwestora z powodu opóźnienia rozpoczęcia działalności.",
+    "whyCorrect": "Wzorcowa polisa Munich Re „Contractors’ all risks policy” (formularz E 111.3-E), udostępniona przez IMIA – międzynarodowe stowarzyszenie ubezpieczycieli ryzyk technicznych – dzieli ochronę na „Section 1 – Material damage” (szkody materialne), „Section 2 – Third party liability” (OC wobec osób trzecich) i „Section 3 – Principal’s advance loss of profits” (utrata zysku inwestora). Sekcja 1 obejmuje roboty kontraktowe, stałe i tymczasowe, razem z materiałami (także dostarczonymi przez inwestora), a ponadto sprzęt i maszyny budowlane oraz koszty uprzątnięcia pozostałości po szkodzie. Sekcja 2 chroni przed roszczeniami osób trzecich za szkody na osobie i w mieniu, które powstały w bezpośrednim związku z budową, na placu budowy lub w jego bezpośrednim sąsiedztwie. Sekcja 3, zwana ALOP (Advance Loss of Profits – utrata zysku z wyprzedzeniem) lub DSU (Delay in Start-Up – opóźnienie rozpoczęcia działalności), wypłaca inwestorowi wskazanemu w polisie jako „Principal” utracony zysk brutto i dodatkowe koszty działalności, gdy szkoda objęta sekcją 1 opóźni rozpoczęcie jego działalności. Materiały IMIA również opisują sekcję utraty zysku (Advance Loss of Profits Section) jako odrębną część polisy obok sekcji szkód materialnych (Material Damage Section).",
+    "whyOthersWrong": {
+     "o1": "W tym zestawieniu brakuje sekcji OC wobec osób trzecich, która we wzorcu monachijskim jest sekcją 2. „Mienie otaczające” nie jest osobną sekcją: szkody w mieniu osób trzecich obok budowy pokrywa sekcja OC, a mienie już istniejące, należące do ubezpieczonego lub będące pod jego pieczą, dołącza się do sekcji szkód materialnych klauzulą dodatkową (Endorsement 119).",
+     "o2": "Szkody materialne i OC wobec osób trzecich wskazano poprawnie, ale trzecią sekcją nie jest mienie otaczające, tylko utrata zysku inwestora. Mienie istniejące dołącza się klauzulą rozszerzającą sekcję szkód materialnych (Endorsement 119), a szkody w mieniu osób trzecich obok budowy pokrywa sekcja OC.",
+     "o4": "Wzorzec nie dzieli szkód materialnych na sekcje według właściciela mienia: roboty kontraktowe, materiały dostarczone przez inwestora oraz sprzęt i maszyny budowlane to pozycje jednej sekcji szkód materialnych. W tym zestawieniu brakuje ponadto sekcji OC wobec osób trzecich i sekcji utraty zysku, a mienie otaczające nie jest odrębną sekcją."
+    },
+    "sources": [
+     {
+      "act": "Munich Re, Contractors’ all risks policy (wzorcowa polisa CAR, formularz E 111.3-E), publikacja IMIA – Examples of standard policies and clauses",
+      "slug": null,
+      "provision": "Section 1 – Material damage (z Schedule: poz. 1 Contract works, 1.2 Materials or items supplied by the Principal(s), 2 Construction plant and equipment, 3 Construction machinery, 4 Clearance of debris); Section 2 – Third party liability; Section 3 – Principal’s advance loss of profits (Definitions)",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Endorsement 119 „Existing property or property belonging to or held in care, custody or control by the insured” (klauzula do wzorcowej polisy CAR, formularz E 244.1-E), publikacja IMIA – Examples of standard policies and clauses",
+      "slug": null,
+      "provision": "Endorsement 119 – rozszerzenie Section 1 o mienie istniejące lub pozostające pod pieczą ubezpieczonego",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/119-Existing-property.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA WGP 11 (00) Risk Control and Claims Handling in Advance Loss of Profits Insurance (ALOP)",
+      "slug": null,
+      "provision": "opis szkody: „Material Damage Section of the Policy” i „Advance Loss of Profits Section of the Policy”; pojęcie „Delay in Start-Up”",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-011-00-AlOP-Risk-control-and-claims-handling-.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Sprawdzono w źródłach (wszystkie trzy PDF-y z imia.com pobrane 2026-12-19, HTTP 200, przeczytane): wzorcowa polisa „Contractors’ all risks policy” (formularz E 111.3-E; na stronie IMIA „Examples of standard policies and clauses” opisana jako „Munich Re – CAR Contractors All Risk”) ma nagłówki „Section 1 – Material damage”, „Section 2 – Third party liability”, „Section 3 – Principal’s advance loss of profits”; Schedule do Section 1: poz. 1 Contract works (permanent and temporary works, including all materials), 1.2 Materials or items supplied by the Principal(s), 2 Construction plant and equipment, 3 Construction machinery, 4 Clearance of debris; Section 2: szkody osób trzecich na osobie i w mieniu „in direct connection with the construction or erection ... on or in the immediate vicinity of the site”; Section 3: „the Insured – named as Principal”, „loss of gross profit” i „increased cost of working”, gdy szkoda objęta Section 1 opóźni rozpoczęcie działalności. Endorsement 119 (E 244.1-E) rozszerza Section 1 o „existing property or property belonging to or held in care, custody or control by the Insured”. IMIA WGP 11 (00) zawiera „Material Damage Section of the Policy”, „Advance Loss of Profits Section of the policy”, „Delay in Start-Up”, „DSU”. Próba obalenia odpowiedzi: wariant z mieniem otaczającym jako trzecią sekcją nie ma oparcia we wzorcu (mienie istniejące to rozszerzenie sekcji 1, mienie osób trzecich – sekcja 2); także inne pytanie KNF w bazie (q_000007) traktuje mienie istniejące (otaczające) jako pozycję Sekcji I. Omówienie trzech błędnych odpowiedzi poprawne i kompletne; forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter). Uwaga wyłącznie stylistyczna: objaśnienie skrótu ALOP jako „utrata zysku z wyprzedzeniem” to kalka językowa, której rynek nie używa; nie wpływa na poprawność, bo dalsza część zdania opisuje sekcję prawidłowo."
+    }
+   }
+  },
+  {
+   "id": "q_000476",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Posiadacz zarejestrowanego pojazdu historycznego nie musi mieć OC przez cały okres rejestracji, ale musi zawrzeć umowę ubezpieczenia OC przed wprowadzeniem pojazdu do ruchu.",
+    "whyCorrect": "Zgodnie z art. 23 ust. 1a ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK posiadacz zarejestrowanego pojazdu musi mieć ochronę OC przez cały okres rejestracji, z wyjątkiem zarejestrowanych pojazdów historycznych. Według art. 23 ust. 2 przepisy o obowiązkowym OC stosuje się do posiadacza pojazdu historycznego od chwili wprowadzenia pojazdu do ruchu. Art. 29 ust. 1 pkt 2 stanowi wprost, że umowę OC dla pojazdów historycznych zawiera się przed wprowadzeniem ich do ruchu. Pojazd historyczny to m.in. pojazd zabytkowy, pojazd mający co najmniej 40 lat albo pojazd mający co najmniej 25 lat uznany przez rzeczoznawcę samochodowego za unikatowy lub ważny dla historii motoryzacji (art. 2 ust. 1 pkt 11).",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie nakazuje zawierania umowy na 12 miesięcy. Wprawdzie co do zasady umowę OC zawiera się na 12 miesięcy (art. 26 ust. 1), ale dla pojazdu historycznego można zawrzeć umowę krótkoterminową na co najmniej 30 dni (art. 27 ust. 1 pkt 5 i ust. 5), a obowiązek ciągłej ochrony go nie dotyczy (art. 23 ust. 1a).",
+     "o2": "Zwolnienie z obowiązku ciągłej ochrony nie obejmuje używania pojazdu w ruchu: art. 23 ust. 2 każe stosować przepisy o obowiązkowym OC od chwili wprowadzenia pojazdu historycznego do ruchu, a art. 29 ust. 1 pkt 2 wymaga zawarcia umowy przed tym momentem.",
+     "o4": "Ustawa nie przewiduje zwolnienia z obowiązku OC ze względu na status kombatanta lub inwalidy wojennego. Obowiązek zależy od rodzaju pojazdu i jego użycia w ruchu, a nie od cech osoby posiadacza."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 23 ust. 1a i ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 29 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 26 ust. 1, art. 27 ust. 1 pkt 5 i ust. 5, art. 2 ust. 1 pkt 11",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (umowa OC przed wprowadzeniem pojazdu do ruchu) poprawna. Ustawa o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783): art. 23 ust. 1a (ciągła ochrona „z wyjątkiem zarejestrowanych pojazdów historycznych”), art. 23 ust. 2, art. 29 ust. 1 pkt 2, art. 26 ust. 1, art. 27 ust. 1 pkt 5 i ust. 5 (min. 30 dni), art. 2 ust. 1 pkt 11 – istnieją i mówią to, co podano; zmiana Dz.U. 2025 poz. 1843 (pojazdy zautomatyzowane) jest już ujęta w tekście jednolitym i nie dotyczy pojazdów historycznych. Ustawa nie zna zwolnienia dla kombatantów ani inwalidów wojennych. Drobiazg redakcyjny: w whyCorrect „Pojazd historyczny to m.in. …”, po czym wymieniono wszystkie trzy kategorie z art. 2 ust. 1 pkt 11 – katalog jest zamknięty, więc „m.in.” sugeruje, że są jeszcze inne."
+    }
+   }
+  },
+  {
+   "id": "q_000477",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sankcję za prowadzenie działalności w zakresie rzeczoznawstwa majątkowego bez obowiązkowego ubezpieczenia OC przewiduje ustawa o gospodarce nieruchomościami w postaci kary pieniężnej nakładanej przez wojewódzkiego inspektora Inspekcji Handlowej.",
+    "whyCorrect": "Obowiązek ubezpieczenia OC przedsiębiorcy wykonującego czynności rzeczoznawstwa majątkowego wynika z art. 175 ust. 4 ustawy o gospodarce nieruchomościami. Konsekwencje jego niespełnienia określa art. 198c ust. 1 tej ustawy: kto prowadzi taką działalność bez zawarcia umowy ubezpieczenia, podlega karze pieniężnej od dwukrotności do pięciokrotności przeciętnego miesięcznego wynagrodzenia w gospodarce narodowej z roku poprzedzającego stwierdzenie naruszenia. Decyzję wydaje wojewódzki inspektor Inspekcji Handlowej (art. 198c ust. 2). Rozporządzenie wykonawcze wydane na podstawie art. 175 ust. 5 reguluje tylko zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną – nie zawiera sankcji.",
+    "whyOthersWrong": {
+     "o1": "Minister Finansów jako organ jednoosobowy nie wydaje uchwał, a sankcji za brak OC rzeczoznawcy nie ustala żaden akt o zasadach działania rzeczoznawców wydany przez ministra. Karę przewiduje bezpośrednio ustawa o gospodarce nieruchomościami (art. 198c).",
+     "o2": "Sankcje za brak obowiązkowego ubezpieczenia nie wynikają z obwieszczenia Prezydenta RP. Kara pieniężna jest przewidziana w ustawie o gospodarce nieruchomościami (art. 198c), a nakłada ją wojewódzki inspektor Inspekcji Handlowej.",
+     "o3": "Rozporządzenie w sprawie obowiązkowego OC rzeczoznawców majątkowych wydał Minister Finansów (Dz.U. 2019 poz. 805), a nie Minister Infrastruktury. Określa ono tylko zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (równowartość 25 000 euro) – bez przepisów o sankcjach."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami",
+      "slug": "ustawa_gospodarka_nieruchomosciami",
+      "provision": "art. 198c ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1997/741",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami",
+      "slug": "ustawa_gospodarka_nieruchomosciami",
+      "provision": "art. 175 ust. 4 i 5",
+      "url": "https://eli.gov.pl/eli/DU/1997/741",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego (Dz.U. 2019 poz. 805)",
+      "slug": "rozp_2019_805",
+      "provision": "§ 1, § 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/805",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Ustawa o gospodarce nieruchomościami (t.j. Dz.U. 2026 poz. 399): art. 175 ust. 4 (obowiązek ubezpieczenia), ust. 5 (delegacja dla ministra właściwego do spraw instytucji finansowych), art. 198c ust. 1 (kara od dwukrotnego do pięciokrotnego przeciętnego miesięcznego wynagrodzenia z roku poprzedzającego rok stwierdzenia naruszenia), ust. 2 (wojewódzki inspektor Inspekcji Handlowej) – zgodne; późniejsze zmiany (Dz.U. 2026 poz. 912, 875, 1542) nie dotykają art. 175 ani art. 198c. Rozp. MF z 26.04.2019 (Dz.U. 2019 poz. 805, obowiązuje): § 1 i § 4 ust. 1 (25 000 euro), bez sankcji – zgodne. Trzy błędne odpowiedzi omówione poprawnie; adresy ELI działają."
+    }
+   }
+  },
+  {
+   "id": "q_000478",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minister Finansów określił w rozporządzeniu z 4 października 2012 r. szczegółowy zakres obowiązkowego ubezpieczenia OC przedsiębiorcy ubiegającego się o zawarcie umowy na prowadzenie działalności w zakresie ochrony lotnictwa cywilnego w portach lotniczych.",
+    "whyCorrect": "Art. 22a ust. 1 pkt 13 ustawy o ochronie osób i mienia zobowiązuje przedsiębiorcę ubiegającego się o zawarcie umowy na ochronę lotnictwa cywilnego w portach lotniczych do zawarcia umowy ubezpieczenia OC za szkody związane z tą działalnością. Art. 22a ust. 2 upoważnia ministra właściwego do spraw instytucji finansowych do określenia w rozporządzeniu szczegółowego zakresu tego ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej. Na tej podstawie wydano rozporządzenie Ministra Finansów z dnia 4 października 2012 r. (Dz.U. 2012 poz. 1123). Określa ono zakres ochrony (§ 2), termin powstania obowiązku (§ 3) i minimalną sumę gwarancyjną – równowartość 5000 SDR na każdy 1000 obsłużonych pasażerów lub 100 000 kg obsłużonych towarów i poczty (§ 4 ust. 1).",
+    "whyOthersWrong": {
+     "o1": "Żadna ustawa nie nakłada obowiązkowego ubezpieczenia OC na osoby wykonujące montaż instalacji hydraulicznych w budynkach o określonej powierzchni, więc Minister Finansów nie wydał w tej sprawie rozporządzenia. W budownictwie obowiązkowe OC dotyczy m.in. architektów i inżynierów budownictwa.",
+     "o2": "Nie istnieje obowiązkowe ubezpieczenie OC przewidziane dla przedsiębiorcy prowadzącego stadninę koni pełnej krwi angielskiej ani rozporządzenie Ministra Finansów określające jego zakres. Takie ryzyko można ubezpieczyć dobrowolnie.",
+     "o3": "Prowadzenie salonu fryzjerskiego nie wymaga obowiązkowego ubezpieczenia OC; fryzjer może wykupić dobrowolne OC działalności gospodarczej. Minister Finansów nie wydał w tej sprawie rozporządzenia."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 4 października 2012 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy ubiegającego się o zawarcie umowy na prowadzenie działalności w zakresie ochrony lotnictwa cywilnego w portach lotniczych (Dz.U. 2012 poz. 1123)",
+      "slug": "rozp_2012_1123",
+      "provision": "§ 1, § 2, § 3, § 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2012/1123",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 sierpnia 1997 r. o ochronie osób i mienia",
+      "slug": "ustawa_ochrona_osob_mienia",
+      "provision": "art. 22a ust. 1 pkt 13 i ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/1997/740",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Ustawa o ochronie osób i mienia (t.j. Dz.U. 2025 poz. 532): art. 22a ust. 1 pkt 13 (obowiązek zawarcia umowy OC) i ust. 2 (delegacja) – zgodne; zmiana Dz.U. 2026 poz. 815 nie dotyka art. 22a. Rozp. MF z 4.10.2012 (Dz.U. 2012 poz. 1123, obowiązuje, bez zmian): § 1, § 2, § 3, § 4 ust. 1 (5000 SDR na każdy 1000 pasażerów lub 100 000 kg towarów i poczty) – zgodne. W bibliotece aktów nie ma rozporządzeń o OC hydraulików, stadnin ani fryzjerów; omówienie trzech błędnych odpowiedzi poprawne. Adresy ELI działają."
+    }
+   }
+  },
+  {
+   "id": "q_000479",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie o obowiązkowym OC operatora drona ustala minimalną sumę gwarancyjną wyrażoną w SDR – równowartość w złotych 50 000 SDR na jedno zdarzenie.",
+    "whyCorrect": "Zgodnie z § 4 ust. 1 rozporządzenia Ministra Finansów i Gospodarki z 24 października 2025 r. (Dz.U. 2025 poz. 1485) minimalna suma gwarancyjna ubezpieczenia OC operatora systemu bezzałogowego statku powietrznego, w okresie ubezpieczenia nie dłuższym niż 12 miesięcy, wynosi w odniesieniu do jednego zdarzenia równowartość w złotych 50 000 SDR. SDR (specjalne prawa ciągnienia) to jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego, często stosowana w przepisach lotniczych. Według § 4 ust. 2 kwotę tę przelicza się po średnim kursie SDR ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy. Przepis wyznacza poziom minimalny – strony mogą umówić się na wyższą sumę gwarancyjną.",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie nie posługuje się dolarem amerykańskim; minimalną sumę gwarancyjną wyraża w SDR (§ 4 ust. 1).",
+     "o3": "Przepis określa sumę minimalną, a nie maksymalną – umowa może przewidywać wyższą sumę gwarancyjną. Kwota nie jest też wyrażona w euro, lecz w SDR.",
+     "o4": "Frank szwajcarski nie występuje w tym rozporządzeniu; minimalną sumę gwarancyjną określono jako równowartość w złotych 50 000 SDR (§ 4 ust. 1)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego (Dz.U. 2025 poz. 1485)",
+      "slug": "rozp_2025_1485",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2025/1485",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 4 ust. 1 rozp. MFiG z 24.10.2025 (Dz.U. 2025 poz. 1485, obowiązuje, bez zmian): minimalna suma gwarancyjna, równowartość w złotych 50 000 SDR na jedno zdarzenie, okres do 12 miesięcy; § 4 ust. 2: średni kurs SDR NBP ogłoszony po raz pierwszy w roku zawarcia umowy – cytowane wiernie. USD, euro i CHF w rozporządzeniu nie występują; suma jest minimalna, nie maksymalna. Forma poprawna, adres ELI działa."
+    }
+   }
+  },
+  {
+   "id": "q_000485",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W polisie CAR/EAR odpowiedzialność wzajemna (cross liability) nie jest objęta standardowo i wymaga dodatkowej klauzuli, dzięki której ubezpieczeni na jednej polisie są traktowani wobec siebie jak osoby trzecie.",
+    "whyCorrect": "Sekcja OC polisy CAR/EAR chroni odpowiedzialność wobec osób trzecich, a uczestnicy budowy ubezpieczeni na tej samej polisie (inwestor, wykonawca, podwykonawcy) nie są dla siebie osobami trzecimi. Rozszerzenie o odpowiedzialność wzajemną wymaga klauzuli: np. w OWU CAR/EAR PZU SA Klauzula nr 002 „Odpowiedzialność cywilna wzajemna” rozszerza, za opłatą dodatkowej składki, zakres OC z Rozdziału II o szkody wyrządzone przez jednego ubezpieczonego innemu ubezpieczonemu objętemu tą samą umową. IMIA (międzynarodowe stowarzyszenie ubezpieczycieli ryzyk technicznych) opisuje cross liability jako rozszerzenie ochrony (cover extension), które działa tak, jakby każdemu ubezpieczonemu wystawiono osobną polisę, ale nie podwyższa łącznego limitu odpowiedzialności ubezpieczyciela. Klauzula nie obejmuje szkód w mieniu, które jest lub mogło być ubezpieczone w sekcji szkód materialnych, ani szkód wyrządzonych pracownikom.",
+    "whyOthersWrong": {
+     "o2": "Ochrona nie jest włączana automatycznie: standardowa sekcja OC obejmuje szkody wyrządzone osobom trzecim, a roszczenia między współubezpieczonymi wymagają klauzuli rozszerzającej (np. Klauzula nr 002 w OWU CAR/EAR PZU, za dodatkową składką). Nawet po rozszerzeniu ochrona ma wyłączenia, np. dla mienia objętego sekcją szkód materialnych i szkód wyrządzonych pracownikom.",
+     "o3": "Nie trzeba zawierać oddzielnych polis: klauzula cross liability działa w ramach jednej polisy, tak jakby każdemu z ubezpieczonych wystawiono osobną polisę. Wystarcza rozszerzenie jednej umowy CAR/EAR.",
+     "o4": "Żaden przepis nie zakazuje w Polsce takiego rozszerzenia – polscy ubezpieczyciele je oferują, np. Klauzula nr 002 „Odpowiedzialność cywilna wzajemna” w OWU CAR/EAR PZU SA."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 z późn. zm., w tym uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; stosowane od 15.09.2018)",
+      "slug": null,
+      "provision": "Rozdział II § 12 ust. 1; Klauzula nr 002 „Odpowiedzialność cywilna wzajemna”",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA WGP 40 (05) EAR/CAR Third Party Liability – Existing and Surrounding Property (IMIA Conference 2005)",
+      "slug": null,
+      "provision": "slajdy „Cover Extensions – Cross Liability” i „Cross Liability”",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/ear_car.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA – Details of Interesting Claim DOIC19 (CAR/TPL): Cross liability claim caused by the fire damage during the construction project",
+      "slug": null,
+      "provision": "opis: „Cross liability under Section II was granted under endorsement”",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/cross-liability-claim-due-fire_damage-CAR_01-2.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. OWU CAR/EAR PZU SA (PDF pobrany, HTTP 200; na pzu.pl wskazane jako aktualne „od 15.09.2018”): Rozdział II § 12 ust. 1 (OC wobec osób trzecich), Klauzula nr 002 „Odpowiedzialność cywilna wzajemna” – „za opłatą dodatkowej składki”, szkody wyrządzone przez jednego Ubezpieczonego innemu, wyłączenia: mienie ubezpieczone lub mogące być ubezpieczone według Rozdziału I oraz szkody wyrządzone pracownikom – zgodne. IMIA WGP 40 (05): slajdy „Cover Extensions – Cross Liability” („as if a separate policy had been issued to each party”) i „Cross Liability” („does not operate to increase the insurance company's overall limit of liability”) – zgodne. IMIA DOIC19: „Cross liability under Section II was granted under endorsement” – cytat dosłowny. Dodatkowo potwierdza to wzorcowa polisa Munich Re (https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf): Section 2 obejmuje wyłącznie „third parties” i wyłącza szkody w mieniu oraz na osobie wykonawców, inwestora i innych firm związanych z projektem; tak samo OWU InterRisk (Klauzula nr 002 do Sekcji II). Trzy błędne odpowiedzi omówione poprawnie."
+    }
+   }
+  },
+  {
+   "id": "q_000488",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "needs_review",
+   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
+   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – none. Sprawdzone w t.j. Dz.U. 2026 poz. 783 (stan prawny 2026-05-27): art. 67 ust. 1 (13 zdarzeń, w tym upadek statku powietrznego) streszczony wiernie; art. 67 ust. 2 pkt 13 – definicja zgodna; art. 72 pkt 1 (100% normy zużycia) i pkt 2 (rozbiórka na podstawie ostatecznych decyzji właściwych organów) – zgodne; art. 73 pkt 1–2 (umyślność, rażące niedbalstwo ubezpieczającego, osoby, za którą odpowiada, domownika) – zgodne. Jedyny późniejszy akt zmieniający (DU/2025/1843, w mocy od 2026-06-24) zmienia art. 2, 23, 27, 29, 32, 33, 33a i dalsze przepisy o OC pojazdów, nie art. 67–73; API Sejmu nie wykazuje innych zmian po tekście jednolitym. Odpowiedź „tak” najlepiej uzasadniona (pytanie powtarza brzmienie art. 67 ust. 1, żadne ustawowe wyłączenie nie dotyczy szczególnie upadku statku powietrznego), ale brak klucza KNF, a wariant „tak, z określonymi w ustawie wyłączeniami” da się obronić (art. 72 i 73 stosują się do każdego zdarzenia z art. 67) – w sieci nie znaleziono klucza. Tekst nie zawyża pewności (wpis dla tego wariantu wprost mówi o braku klucza i niepewności), więc status powinien być needs_review, nie confirmed. Objaśnienie „rażącego niedbalstwa, czyli skrajnego braku ostrożności” ocenione jako dopuszczalna, prosta parafraza utrwalonej definicji (niezachowanie elementarnych zasad ostrożności), nie wprowadza w błąd. Odpowiedzi przecząca i o włączeniu na szczególnych warunkach omówione poprawnie. Forma poprawna: summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter/pozycji; URL https://eli.gov.pl/eli/DU/2003/1152 poprawny (serwer chwilami zwraca 500, ponowne wywołanie 200).",
+   "explanation": {
+    "summary": "Upadek statku powietrznego jest jednym ze zdarzeń losowych wymienionych w art. 67 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, więc z obowiązkowego ubezpieczenia budynków rolniczych przysługuje za takie szkody odszkodowanie.",
+    "whyCorrect": "Art. 67 ust. 1 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych stanowi, że z ubezpieczenia budynków rolniczych przysługuje odszkodowanie za szkody w budynkach powstałe na skutek ognia, huraganu, powodzi, podtopienia, deszczu nawalnego, gradu, opadów śniegu, uderzenia pioruna, eksplozji, obsunięcia się ziemi, tąpnięcia, lawiny lub upadku statku powietrznego. Art. 67 ust. 2 pkt 13 wyjaśnia, że chodzi o szkody wskutek katastrofy lub przymusowego lądowania samolotu silnikowego, bezsilnikowego lub innego obiektu latającego, a także upadku ich części lub przewożonego ładunku. Zakres tego ubezpieczenia obowiązkowego wynika wprost z ustawy, więc tego ryzyka nie trzeba dodatkowo włączać do umowy. Ogólne wyłączenia z art. 73 (np. szkody wyrządzone umyślnie albo wskutek rażącego niedbalstwa, czyli skrajnego braku ostrożności, przez ubezpieczającego) oraz z art. 72 (np. budynki przeznaczone do rozbiórki na podstawie ostatecznej decyzji właściwego organu) obowiązują przy każdym zdarzeniu losowym, także przy tym. Żadne z nich nie dotyczy jednak szczególnie upadku statku powietrznego, a pytanie powtarza brzmienie art. 67 ust. 1.",
+    "whyOthersWrong": {
+     "o2": "Odpowiedź przecząca jest sprzeczna z art. 67 ust. 1 ustawy, który wprost wymienia upadek statku powietrznego wśród zdarzeń losowych objętych obowiązkowym ubezpieczeniem budynków rolniczych.",
+     "o3": "Ten wariant da się obronić: art. 73 wyłącza odpowiedzialność zakładu ubezpieczeń m.in. za szkody wyrządzone umyślnie lub wskutek rażącego niedbalstwa przez ubezpieczającego, osobę, za którą on odpowiada, albo osobę pozostającą z nim we wspólnym gospodarstwie domowym, a art. 72 wyłącza z ubezpieczenia niektóre budynki (np. przeznaczone do rozbiórki na podstawie ostatecznej decyzji właściwego organu albo takie, których stan techniczny osiągnął 100% normy zużycia) – i te przepisy stosuje się także do szkód z upadku statku powietrznego. Żadne z tych wyłączeń nie dotyczy jednak szczególnie tego zdarzenia, a pytanie powtarza brzmienie art. 67 ust. 1, który wymienia upadek statku powietrznego bez zastrzeżeń, dlatego za trafniejszą przyjęto odpowiedź „tak”. KNF nie opublikowała klucza do tego pytania, więc wybór między tymi dwiema odpowiedziami nie jest pewny.",
+     "o4": "Upadek statku powietrznego jest objęty ochroną z mocy art. 67 ust. 1 ustawy, bo zakres obowiązkowego ubezpieczenia budynków rolniczych wynika z ustawy, a nie z dodatkowych postanowień umowy. Nie trzeba go więc włączać na szczególnych warunkach, a twierdzenie, że to ryzyko nie jest objęte ochroną, jest błędne."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 67 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 67 ust. 2 pkt 13",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 72 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 72 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 73 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 73 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzone w t.j. Dz.U. 2026 poz. 783 (stan prawny 2026-05-27): art. 67 ust. 1 (13 zdarzeń, w tym upadek statku powietrznego) streszczony wiernie; art. 67 ust. 2 pkt 13 – definicja zgodna; art. 72 pkt 1 (100% normy zużycia) i pkt 2 (rozbiórka na podstawie ostatecznych decyzji właściwych organów) – zgodne; art. 73 pkt 1–2 (umyślność, rażące niedbalstwo ubezpieczającego, osoby, za którą odpowiada, domownika) – zgodne. Jedyny późniejszy akt zmieniający (DU/2025/1843, w mocy od 2026-06-24) zmienia art. 2, 23, 27, 29, 32, 33, 33a i dalsze przepisy o OC pojazdów, nie art. 67–73; API Sejmu nie wykazuje innych zmian po tekście jednolitym. Odpowiedź „tak” najlepiej uzasadniona (pytanie powtarza brzmienie art. 67 ust. 1, żadne ustawowe wyłączenie nie dotyczy szczególnie upadku statku powietrznego), ale brak klucza KNF, a wariant „tak, z określonymi w ustawie wyłączeniami” da się obronić (art. 72 i 73 stosują się do każdego zdarzenia z art. 67) – w sieci nie znaleziono klucza. Tekst nie zawyża pewności (wpis dla tego wariantu wprost mówi o braku klucza i niepewności), więc status powinien być needs_review, nie confirmed. Objaśnienie „rażącego niedbalstwa, czyli skrajnego braku ostrożności” ocenione jako dopuszczalna, prosta parafraza utrwalonej definicji (niezachowanie elementarnych zasad ostrożności), nie wprowadza w błąd. Odpowiedzi przecząca i o włączeniu na szczególnych warunkach omówione poprawnie. Forma poprawna: summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter/pozycji; URL https://eli.gov.pl/eli/DU/2003/1152 poprawny (serwer chwilami zwraca 500, ponowne wywołanie 200)."
+    }
+   }
+  },
+  {
+   "id": "q_000489",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczyciel może odmówić odszkodowania za kradzież z włamaniem, gdy ubezpieczony nie zastosował wymaganych umową zabezpieczeń, np. nie włączył alarmu, a miało to wpływ na powstanie szkody.",
+    "whyCorrect": "Ogólne warunki ubezpieczenia od kradzieży z włamaniem określają minimalne zabezpieczenia lokalu (zamki, kraty, systemy alarmowe) i nakładają na ubezpieczonego obowiązek ich przestrzegania. Przykładowo OWU mienia od kradzieży z włamaniem i rabunku PZU SA w § 14 ust. 1 pkt 1 zobowiązują ubezpieczonego do przestrzegania wymogów zabezpieczeń z załącznika nr 2 i z umowy, a § 14 ust. 3 zwalniają ubezpieczyciela z odpowiedzialności za szkody powstałe z powodu umyślnego lub rażąco niedbałego naruszenia tego obowiązku. Także § 6 ust. 3 pkt 9 i 12 wyłączają szkody w lokalach niespełniających wymogów zabezpieczeń lub niezabezpieczonych w wymagany sposób, o ile miało to wpływ na powstanie szkody. Niewłączenie wymaganego umową alarmu jest więc typową podstawą odmowy – pod warunkiem związku z powstaniem szkody; przy rażącym niedbalstwie odszkodowanie może zostać wypłacone, jeśli przemawiają za tym względy słuszności.",
+    "whyOthersWrong": {
+     "o1": "Spóźnione zgłoszenie szkody samo w sobie nie uprawnia do odmowy. Według art. 818 § 3 Kodeksu cywilnego ubezpieczyciel może jedynie odpowiednio zmniejszyć świadczenie, jeśli naruszenie terminu było umyślne lub rażąco niedbałe i przyczyniło się do zwiększenia szkody albo uniemożliwiło ustalenie okoliczności wypadku; np. OWU PZU (§ 15 ust. 1) dają na zgłoszenie 3 dni robocze.",
+     "o2": "Pora włamania nie ma znaczenia – ubezpieczenie od kradzieży z włamaniem chroni także poza godzinami pracy, gdy lokal jest zamknięty, i właśnie wtedy wymagane zabezpieczenia mają działać. Wymogi dotyczą sposobu zabezpieczenia lokalu, a nie pory zdarzenia.",
+     "o3": "Wiek mienia i jego umorzenie w księgach nie są podstawą odmowy; wpływają najwyżej na sposób ustalenia wysokości szkody. Wartość rzeczywista to wartość odtworzeniowa pomniejszona o zużycie techniczne (§ 2 pkt 38 OWU PZU), a maszyny i wyposażenie ubezpieczone w wartości księgowej brutto rozlicza się według wartości odtworzeniowej (§ 19 ust. 1 pkt 1 OWU PZU)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od kradzieży z włamaniem i rabunku PZU SA (uchwała nr UZ/9/2016 z 15 stycznia 2016 r., ze zmianami uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 14 ust. 1 pkt 1 i ust. 3; § 6 ust. 3 pkt 9 i 12; § 15 ust. 1 i 3; § 2 pkt 38; § 19 ust. 1 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1513505",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 818 § 3 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. OWU mienia od kradzieży z włamaniem i rabunku PZU SA (PDF pobrany, HTTP 200; na pzu.pl wskazane jako aktualne „do ofert od 15.09.2018”): § 14 ust. 1 pkt 1 (wymogi z Załącznika nr 2 i z umowy), § 14 ust. 3 (wolność od odpowiedzialności przy winie umyślnej lub rażącym niedbalstwie, z klauzulą słuszności), § 6 ust. 3 pkt 9 i 12 (z zastrzeżeniem wpływu na powstanie szkody), § 15 ust. 1 (3 dni robocze) i ust. 3, § 2 pkt 38 (wartość rzeczywista), § 19 ust. 1 pkt 1 – zgodne. Art. 818 § 3 i § 4 KC (t.j. Dz.U. 2026 poz. 795) cytowane wiernie. Wyjaśnienie uczciwie zaznacza wymóg związku z powstaniem szkody. Trzy błędne odpowiedzi omówione poprawnie; forma poprawna."
+    }
+   }
+  }
+ ]
+}

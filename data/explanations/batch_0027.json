@@ -1,0 +1,636 @@
+{
+ "batch": 27,
+ "questions": [
+  {
+   "id": "q_000166",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zawieranie i wykonywanie przez zakład ubezpieczeń umów reasekuracji, w których przekazuje on (ceduje) reasekuratorowi część ryzyka z własnych umów ubezpieczenia lub gwarancji ubezpieczeniowych, ustawa nazywa reasekuracją bierną.",
+    "whyCorrect": "Treść pytania to niemal dosłowny cytat z art. 4 ust. 7 pkt 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Przepis ten wymienia wśród czynności ubezpieczeniowych zawieranie umów reasekuracji lub zlecanie ich zawierania brokerom reasekuracyjnym, a także wykonywanie tych umów, „w zakresie cedowania ryzyka z umów ubezpieczenia lub umów gwarancji ubezpieczeniowych”, i w nawiasie nazywa to wprost „reasekuracją bierną”. Cedowanie oznacza przekazanie części lub całości przyjętego ryzyka innemu zakładowi w zamian za część składki. Słowo „bierna” wskazuje na stronę, która ryzyko oddaje: zakład ubezpieczeń jako cedent kupuje dla siebie ochronę reasekuracyjną. Kluczowe są tu słowa o cedowaniu ryzyka z umów ubezpieczenia, a nie o przyjmowaniu cudzego ryzyka.",
+    "whyOthersWrong": {
+     "o1": "Reasekuracja czynna to strona przeciwna: przyjmowanie ryzyka cedowanego przez zakład ubezpieczeń, które należy do działalności reasekuracyjnej (art. 4 ust. 2 pkt 1 ustawy). W pytaniu ryzyko jest oddawane, a nie przyjmowane.",
+     "o3": "Retrocesja to dalsze przekazanie ryzyka, które reasekurator już wcześniej przyjął w reasekurację („dalsze cedowanie przyjętego ryzyka”, art. 4 ust. 2 ustawy); retrocesja czynna to przyjęcie takiego ryzyka od reasekuratora. Pytanie dotyczy ryzyka z umów ubezpieczenia i gwarancji, a nie z umów reasekuracji.",
+     "o4": "Retrocesję bierną stosuje reasekurator, który oddaje dalej ryzyko przyjęte wcześniej w reasekurację; jest to część działalności reasekuracyjnej (art. 4 ust. 2 pkt 1 ustawy). Gdy zakład ubezpieczeń ceduje ryzyko z własnych umów ubezpieczenia, jest to reasekuracja bierna, a nie retrocesja."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 7 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego, Wytyczne dotyczące reasekuracji biernej/retrocesji (Warszawa 2014)",
+      "slug": null,
+      "provision": "Słowniczek pojęć, pkt 20",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/knf_117796_reasekuracja_wytyczne_38378.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: art. 4 ust. 7 pkt 2 (verbatim wording of the question, „reasekuracja bierna”), art. 4 ust. 2 i ust. 2 pkt 1 („dalsze cedowanie przyjętego ryzyka”, reasekuracja czynna, retrocesja), KNF Wytyczne 2014 słowniczek pkt 20. Later amendments (DU/2026/846 – art. 35; DU/2026/176 – art. 81, from 2027; DU/2026/644 – from 2030) do not touch art. 4. All three other options explained correctly; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000304",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Answer o3 „zakładem ubezpieczeń” is right and settled: the identical question q_001042 (exam 2024-11-26) has the KNF key on this answer, so status confirmed is justified despite no key here. Verified in the library: ustawa o działalności ubezpieczeniowej i reasekuracyjnej art. 3 ust. 1 pkt 6 (groups 4–7, 11, 12 in załącznik dział II are transport risks, so the gloss „m.in. ryzyk transportowych i ryzyk dużych przedsiębiorców” holds), pkt 16, pkt 16a (quote „w imieniu własnym i pozostałych zakładów ubezpieczeń współubezpieczających” verbatim), art. 4 ust. 7 pkt 2, art. 208a pkt 2 and art. 211a ust. 1 pkt 2 (the only places with „wyłącznie koasekurator wiodący jest odpowiedzialny przed ubezpieczającym za całość ryzyka”, as a condition of the cross-border large-risk regime – the leader option is correctly refuted); k.c. art. 805 § 1, art. 808 § 3 (exception and its limit correct). All in force on 2026-12-16; later amendments do not touch them (DU/2026/846 Art. 17 adds only art. 35 ust. 6b; DU/2026/176 – art. 81; DU/2026/644 – art. 3 ust. 1 pkt 8a etc., from 2030; k.c. DU/2026/507 – art. 860 only, from 2028). KNF Wytyczne dotyczące reasekuracji biernej/retrocesji: title page „Warszawa, 2014 r.”, Wstęp contains „pozostaje on w pełni odpowiedzialny za wykonanie wszelkich zobowiązań wynikających z umów ubezpieczenia”; still listed on knf.gov.pl (sektor ubezpieczeniowy → Wytyczne). URLs work (ELI return 200 with a browser User-Agent; KNF PDF 200). Form OK: 1-sentence summary, 5 sentences, no letters/positions, all three other options present. One legally imprecise statement: the reinsurer option describes the cedent as a zakład „który przekazuje (ceduje) mu część swojego ryzyka”. That is narrower than the law (art. 4 ust. 7 pkt 2 – „cedowania ryzyka”, no limit to a part) and than the KNF source cited in the very next sentence, which defines reasekuracja bierna as ceding „całość lub część ubezpieczanego ryzyka”; a learner may take away that reinsurance can only cover part of the risk.",
+   "explanation": {
+    "summary": "W koasekuracji stosunek prawny z ubezpieczonym nawiązują zakłady ubezpieczeń współubezpieczające ryzyko, a nie reasekurator.",
+    "whyCorrect": "Według art. 3 ust. 1 pkt 16 ustawy o działalności ubezpieczeniowej i reasekuracyjnej koasekuracja (współubezpieczenie) to umowa ubezpieczenia, na podstawie której co najmniej dwa zakłady ubezpieczeń, działając w porozumieniu, zobowiązują się do spełnienia świadczenia po zajściu zdarzenia losowego. Po stronie ubezpieczyciela stoją więc zakłady ubezpieczeń, a umowa ubezpieczenia wiąże ubezpieczyciela z ubezpieczającym, czyli tym, kto zawiera umowę i płaci składkę (art. 805 § 1 Kodeksu cywilnego). Ubezpieczony, czyli osoba objęta ochroną, może żądać należnego świadczenia bezpośrednio od ubezpieczyciela, chyba że strony uzgodniły inaczej, przy czym takiego uzgodnienia nie można dokonać po zajściu wypadku (art. 808 § 3 k.c.). Koasekurator wiodący (lider), czyli zakład wybrany spośród uczestników do wykonywania czynności z umowy, działa zgodnie z art. 3 ust. 1 pkt 16a ustawy „w imieniu własnym i pozostałych zakładów ubezpieczeń współubezpieczających”, więc pozostałe zakłady także są stronami umowy i są zobowiązane do świadczenia – lider je reprezentuje, czyli działa w ich imieniu, ale nie wstępuje w ich miejsce. Dlatego prawidłowa jest ogólna odpowiedź: stosunek prawny łączy ubezpieczonego z zakładem (zakładami) ubezpieczeń.",
+    "whyOthersWrong": {
+     "o1": "Reasekurator zawiera umowę z zakładem, który przekazuje (ceduje) mu część swojego ryzyka – tu z zakładem ubezpieczeń – a nie z ubezpieczonym; koasekuracja w ogóle nie jest reasekuracją. KNF w Wytycznych dotyczących reasekuracji biernej/retrocesji z 2014 r. podkreśla, że zakład stosujący reasekurację pozostaje w pełni odpowiedzialny za wykonanie wszystkich zobowiązań z umów ubezpieczenia.",
+     "o2": "Część o zakładzie (zakładach) ubezpieczeń jest prawdziwa, ale dodanie reasekuratora czyni całość błędną: umowę reasekuracji zawiera z reasekuratorem zakład ubezpieczeń, który ceduje ryzyko (art. 4 ust. 7 pkt 2 ustawy), a nie jego klient, więc ubezpieczony nie jest jej stroną.",
+     "o4": "Lider działa w imieniu własnym i pozostałych współubezpieczycieli (art. 3 ust. 1 pkt 16a ustawy), więc oni także są związani umową, a słowo „wyłącznie” jest błędne. Odpowiedzialność wyłącznie lidera przed ubezpieczającym za całość ryzyka ustawa wymienia tylko jako jeden z warunków szczególnego reżimu transgranicznej koasekuracji w Unii Europejskiej dotyczącej dużych ryzyk, czyli m.in. ryzyk transportowych i ryzyk dużych przedsiębiorców (art. 3 ust. 1 pkt 6, art. 208a pkt 2 i art. 211a ust. 1 pkt 2), a nie jako ogólną cechę koasekuracji."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 6, 16 i 16a",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 208a pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 211a ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 7 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego, Wytyczne dotyczące reasekuracji biernej/retrocesji (Warszawa 2014)",
+      "slug": null,
+      "provision": "Wstęp",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/knf_117796_reasekuracja_wytyczne_38378.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Answer o3 „zakładem ubezpieczeń” is right and settled: the identical question q_001042 (exam 2024-11-26) has the KNF key on this answer, so status confirmed is justified despite no key here. Verified in the library: ustawa o działalności ubezpieczeniowej i reasekuracyjnej art. 3 ust. 1 pkt 6 (groups 4–7, 11, 12 in załącznik dział II are transport risks, so the gloss „m.in. ryzyk transportowych i ryzyk dużych przedsiębiorców” holds), pkt 16, pkt 16a (quote „w imieniu własnym i pozostałych zakładów ubezpieczeń współubezpieczających” verbatim), art. 4 ust. 7 pkt 2, art. 208a pkt 2 and art. 211a ust. 1 pkt 2 (the only places with „wyłącznie koasekurator wiodący jest odpowiedzialny przed ubezpieczającym za całość ryzyka”, as a condition of the cross-border large-risk regime – the leader option is correctly refuted); k.c. art. 805 § 1, art. 808 § 3 (exception and its limit correct). All in force on 2026-12-16; later amendments do not touch them (DU/2026/846 Art. 17 adds only art. 35 ust. 6b; DU/2026/176 – art. 81; DU/2026/644 – art. 3 ust. 1 pkt 8a etc., from 2030; k.c. DU/2026/507 – art. 860 only, from 2028). KNF Wytyczne dotyczące reasekuracji biernej/retrocesji: title page „Warszawa, 2014 r.”, Wstęp contains „pozostaje on w pełni odpowiedzialny za wykonanie wszelkich zobowiązań wynikających z umów ubezpieczenia”; still listed on knf.gov.pl (sektor ubezpieczeniowy → Wytyczne). URLs work (ELI return 200 with a browser User-Agent; KNF PDF 200). Form OK: 1-sentence summary, 5 sentences, no letters/positions, all three other options present. One legally imprecise statement: the reinsurer option describes the cedent as a zakład „który przekazuje (ceduje) mu część swojego ryzyka”. That is narrower than the law (art. 4 ust. 7 pkt 2 – „cedowania ryzyka”, no limit to a part) and than the KNF source cited in the very next sentence, which defines reasekuracja bierna as ceding „całość lub część ubezpieczanego ryzyka”; a learner may take away that reinsurance can only cover part of the risk."
+    }
+   }
+  },
+  {
+   "id": "q_000483",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Reasekurację bierną wykonuje zakład ubezpieczeń i jest ona częścią jego działalności ubezpieczeniowej (czynnością ubezpieczeniową), a nie działalności reasekuracyjnej.",
+    "whyCorrect": "Art. 4 ust. 7 pkt 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej zalicza do czynności ubezpieczeniowych, czyli składników działalności ubezpieczeniowej z art. 4 ust. 1, zawieranie i wykonywanie umów reasekuracji w zakresie cedowania (przekazywania) ryzyka z umów ubezpieczenia lub umów gwarancji ubezpieczeniowych i nazywa to wprost „reasekuracją bierną”. Wykonuje ją więc zakład ubezpieczeń, który oddaje część swojego ryzyka reasekuratorowi. Potwierdza to art. 314 ust. 1 pkt 2 ustawy: w planie naprawczym, który zakład przedstawia organowi nadzoru, gdy nie spełnia kapitałowego wymogu wypłacalności, czyli wymaganego poziomu kapitału (art. 312 ust. 2), prognozy składek i odszkodowań podaje się „z wyróżnieniem działalności ubezpieczeniowej, w tym reasekuracji biernej, oraz działalności reasekuracyjnej”. Również KNF w Wytycznych dotyczących reasekuracji biernej/retrocesji z 2014 r. łączy reasekurację bierną z zakładem ubezpieczeń działu I lub II (ubezpieczeń na życie albo pozostałych osobowych i majątkowych), a w odniesieniu do zakładu reasekuracji mówi o retrocesji, czyli dalszym przekazaniu przyjętego ryzyka (Słowniczek pojęć, pkt 20).",
+    "whyOthersWrong": {
+     "o1": "Zakład reasekuracji prowadzi działalność reasekuracyjną: przyjmuje ryzyko cedowane przez zakłady ubezpieczeń lub inne zakłady reasekuracji (reasekuracja czynna) i może cedować je dalej (art. 4 ust. 2 ustawy). To dalsze przekazanie ryzyka ustawa ujmuje jako umowy retrocesji (art. 4 ust. 2 pkt 1), a KNF w słowniczku wytycznych również przypisuje zakładowi reasekuracji retrocesję, a nie reasekurację bierną (pkt 20).",
+     "o2": "Broker nie przejmuje ryzyka i nie jest stroną umowy reasekuracji, tylko pośredniczy w jej zawarciu. Zakład ubezpieczeń może zlecić zawarcie umowy reasekuracji brokerowi reasekuracyjnemu (art. 4 ust. 7 pkt 2 ustawy); to odrębna kategoria brokera, wymagająca zezwolenia na działalność brokerską w zakresie reasekuracji (art. 3 ust. 1 pkt 4 i 5 ustawy o dystrybucji ubezpieczeń), choć ten sam podmiot może mieć zezwolenie zarówno w zakresie ubezpieczeń, jak i reasekuracji (art. 34 ust. 3 tej ustawy).",
+     "o3": "Zakład działający jako zakład ubezpieczeń i reasekuracji może prowadzić także działalność reasekuracyjną (art. 4 ust. 6 ustawy), ale w jej ramach przyjmuje cudze ryzyko (reasekuracja czynna) i ewentualnie ceduje je dalej (retrocesja) – art. 4 ust. 2. Cedowanie ryzyka z własnych umów ubezpieczenia ustawa umieszcza wśród czynności ubezpieczeniowych, a nie w działalności reasekuracyjnej (art. 4 ust. 7 pkt 2)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 1, ust. 7 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 2 pkt 1 i ust. 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 312 ust. 2, art. 314 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 4 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 34 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego, Wytyczne dotyczące reasekuracji biernej/retrocesji (Warszawa 2014)",
+      "slug": null,
+      "provision": "Słowniczek pojęć, pkt 20",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/knf_117796_reasekuracja_wytyczne_38378.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. No KNF key, but the statute settles the answer: art. 4 ust. 7 pkt 2 names cession of risk from insurance contracts „reasekuracja bierna” and lists it among czynności ubezpieczeniowe (art. 4 ust. 1), i.e. within działalność ubezpieczeniowa; no other option is defensible. Verified: art. 4 ust. 1, ust. 2 pkt 1, ust. 6, ust. 7 pkt 2; art. 312 ust. 2; art. 314 ust. 1 pkt 2 (quote „z wyróżnieniem działalności ubezpieczeniowej, w tym reasekuracji biernej, oraz działalności reasekuracyjnej” verbatim; pkt 11 of the same article also separates „program reasekuracji” of an insurer from „program retrocesji” of a reinsurer); ustawa o dystrybucji ubezpieczeń art. 3 ust. 1 pkt 4 i 5, art. 34 ust. 3; KNF Wytyczne 2014, Słowniczek pkt 20 (PDF opened; document still listed on knf.gov.pl among guidelines for the insurance sector). Later amendments do not touch the cited provisions. The check1 objections (broker as „inny podmiot”, non-verbatim quote) are fixed. All three other options correct; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000762",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Koasekuracja (współubezpieczenie) to wspólne ubezpieczenie jednego ryzyka przez kilka zakładów ubezpieczeń na podstawie jednej umowy.",
+    "whyCorrect": "Art. 3 ust. 1 pkt 16 ustawy o działalności ubezpieczeniowej i reasekuracyjnej definiuje koasekurację jako umowę ubezpieczenia, na podstawie której co najmniej dwa zakłady ubezpieczeń, działając w porozumieniu, zobowiązują się do spełnienia określonego świadczenia w razie zajścia zdarzenia losowego przewidzianego w umowie. Jest więc jedno ryzyko objęte jedną umową i kilku ubezpieczycieli, z których każdy przyjmuje jego część. Jeden z nich, koasekurator wiodący, wykonuje czynności określone w umowie w imieniu własnym i pozostałych (art. 3 ust. 1 pkt 16a). Pozwala to rozłożyć duże ryzyko między kilka zakładów.",
+    "whyOthersWrong": {
+     "o1": "To opis reasekuracji biernej: zakład ubezpieczeń przekazuje (ceduje) część ryzyka innemu zakładowi (art. 4 ust. 7 pkt 2 ustawy). W reasekuracji klient ma umowę z jednym ubezpieczycielem, a w koasekuracji kilka zakładów przyjmuje ryzyko w jednej umowie ubezpieczenia.",
+     "o2": "Prowadzenie przez jeden zakład zarówno działalności ubezpieczeniowej, jak i reasekuracyjnej (zakład ubezpieczeń i reasekuracji, art. 4 ust. 6 ustawy) nie jest koasekuracją. Koasekuracja wymaga co najmniej dwóch zakładów ubezpieczeń.",
+     "o3": "Ubezpieczanie wielu podobnych ryzyk przez jeden zakład to po prostu budowanie jego portfela, a nie koasekuracja. W koasekuracji jest odwrotnie: jedno ryzyko i kilku ubezpieczycieli."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 16 i 16a",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 6, ust. 7 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer matches KNF key and art. 3 ust. 1 pkt 16 i 16a (verified); art. 4 ust. 6 i ust. 7 pkt 2 verified; all three other options explained correctly. Minor wording only: the connector „Jest więc ... z których każdy przyjmuje jego część” presents the split into shares as a conclusion from pkt 16, while the definition itself does not mention shares (the statement is correct as a description of co-insurance, only the „więc” inference is loose)."
+    }
+   }
+  },
+  {
+   "id": "q_000845",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Umowa ubezpieczenia, w której co najmniej dwa zakłady ubezpieczeń w porozumieniu zobowiązują się do świadczenia po zajściu zdarzenia losowego, to koasekuracja.",
+    "whyCorrect": "Treść pytania to dosłowna definicja koasekuracji z art. 3 ust. 1 pkt 16 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: „umowę ubezpieczenia, na podstawie której co najmniej dwa zakłady ubezpieczeń, działając w porozumieniu, zobowiązują się do spełnienia określonego świadczenia w przypadku wystąpienia zdarzenia losowego przewidzianego w umowie”. Koasekuracja to inaczej współubezpieczenie: kilku ubezpieczycieli wspólnie przyjmuje jedno ryzyko, każdy w swojej części. Ustawa definiuje też koasekuratora wiodącego, czyli zakład wybrany spośród uczestników do wykonywania czynności z umowy w imieniu własnym i pozostałych (art. 3 ust. 1 pkt 16a).",
+    "whyOthersWrong": {
+     "o1": "„Kooperacja” to ogólne słowo oznaczające współpracę; ustawa o działalności ubezpieczeniowej i reasekuracyjnej w ogóle go nie używa. Wspólne zobowiązanie kilku zakładów w jednej umowie ubezpieczenia ustawa nazywa koasekuracją.",
+     "o3": "Gwarancja ubezpieczeniowa to odrębny od umowy ubezpieczenia rodzaj umowy (ustawa wymienia je osobno w art. 4 ust. 7 pkt 1, a w załączniku jako osobną grupę 15 działu II), w której zakład ubezpieczeń zobowiązuje się zapłacić beneficjentowi, gdy zleceniodawca gwarancji, np. wykonawca, nie wykona swojego zobowiązania. Przykładem jest gwarancja ubezpieczeniowa wnoszona w zamówieniach publicznych jako zabezpieczenie należytego wykonania umowy, które służy pokryciu roszczeń z tytułu niewykonania lub nienależytego wykonania umowy (art. 449 ust. 2 i art. 450 ust. 1 pkt 4 Prawa zamówień publicznych). Nie chodzi w niej o wspólne przyjęcie ryzyka przez kilka zakładów.",
+     "o4": "Reasekuracja to umowa, w której zakład ubezpieczeń (albo zakład reasekuracji) przekazuje (ceduje) część przyjętego ryzyka reasekuratorowi (art. 4 ust. 2 i ust. 7 pkt 2 ustawy). Nie jest to umowa ubezpieczenia z klientem, w której kilka zakładów wspólnie zobowiązuje się do świadczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 16 i 16a",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 2, ust. 7 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupa 15",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793 ze zm.)",
+      "slug": null,
+      "provision": "art. 449 ust. 2, art. 450 ust. 1 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2019/2019",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. The question is the verbatim statutory definition of koasekuracja (art. 3 ust. 1 pkt 16; quote checked word for word), so the answer is certain despite no KNF key. Verified: art. 3 ust. 1 pkt 16a; art. 4 ust. 2, ust. 7 pkt 1 i 2; załącznik, dział II, grupa 15 „Gwarancja ubezpieczeniowa”; the act does not contain the word „kooperacja” (0 hits). Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793, text downloaded from api.sejm.gov.pl): art. 449 ust. 2 and art. 450 ust. 1 pkt 4 say what the explanation claims; later amendments DU/2025/1235, DU/2026/1347 and DU/2026/1542 opened – they do not touch art. 449–450. The wrong „(np. wadium)” example from check1 is replaced by a correct one. All three other options correct; form OK (3 sentences)."
+    }
+   }
+  },
+  {
+   "id": "q_001042",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Answer o2 „zakładem ubezpieczeń” equals the KNF key and is supported by art. 3 ust. 1 pkt 16 i 16a ustawy o działalności ubezpieczeniowej i reasekuracyjnej (all co-insurers are bound; the leader acts in its own name and in the name of the others). Text identical with q_000304; whyOthersWrong correctly mapped to this question's ids (o1 leader, o3 reinsurer, o4 insurer(s) and reinsurer). All cited provisions verified in the library and in force, untouched by later amendments (DU/2026/846, DU/2026/176, DU/2026/644; k.c. DU/2026/507); leader option correctly refuted (exclusive liability of the leader only as a condition in art. 208a pkt 2 and art. 211a ust. 1 pkt 2); large-risk gloss checked against załącznik dział II; KNF Wytyczne 2014 Wstęp quote confirmed and guidelines still listed by KNF; URLs work; form OK. Same defect as in q_000304: in the reinsurer option the cedent „przekazuje (ceduje) mu część swojego ryzyka” – narrower than art. 4 ust. 7 pkt 2 and than the cited KNF Wstęp („całość lub część ubezpieczanego ryzyka”); may teach that reinsurance covers only part of the risk.",
+   "explanation": {
+    "summary": "W koasekuracji stosunek prawny z ubezpieczonym nawiązują zakłady ubezpieczeń współubezpieczające ryzyko, a nie reasekurator.",
+    "whyCorrect": "Według art. 3 ust. 1 pkt 16 ustawy o działalności ubezpieczeniowej i reasekuracyjnej koasekuracja (współubezpieczenie) to umowa ubezpieczenia, na podstawie której co najmniej dwa zakłady ubezpieczeń, działając w porozumieniu, zobowiązują się do spełnienia świadczenia po zajściu zdarzenia losowego. Po stronie ubezpieczyciela stoją więc zakłady ubezpieczeń, a umowa ubezpieczenia wiąże ubezpieczyciela z ubezpieczającym, czyli tym, kto zawiera umowę i płaci składkę (art. 805 § 1 Kodeksu cywilnego). Ubezpieczony, czyli osoba objęta ochroną, może żądać należnego świadczenia bezpośrednio od ubezpieczyciela, chyba że strony uzgodniły inaczej, przy czym takiego uzgodnienia nie można dokonać po zajściu wypadku (art. 808 § 3 k.c.). Koasekurator wiodący (lider), czyli zakład wybrany spośród uczestników do wykonywania czynności z umowy, działa zgodnie z art. 3 ust. 1 pkt 16a ustawy „w imieniu własnym i pozostałych zakładów ubezpieczeń współubezpieczających”, więc pozostałe zakłady także są stronami umowy i są zobowiązane do świadczenia – lider je reprezentuje, czyli działa w ich imieniu, ale nie wstępuje w ich miejsce. Dlatego prawidłowa jest ogólna odpowiedź: stosunek prawny łączy ubezpieczonego z zakładem (zakładami) ubezpieczeń.",
+    "whyOthersWrong": {
+     "o1": "Lider działa w imieniu własnym i pozostałych współubezpieczycieli (art. 3 ust. 1 pkt 16a ustawy), więc oni także są związani umową, a słowo „wyłącznie” jest błędne. Odpowiedzialność wyłącznie lidera przed ubezpieczającym za całość ryzyka ustawa wymienia tylko jako jeden z warunków szczególnego reżimu transgranicznej koasekuracji w Unii Europejskiej dotyczącej dużych ryzyk, czyli m.in. ryzyk transportowych i ryzyk dużych przedsiębiorców (art. 3 ust. 1 pkt 6, art. 208a pkt 2 i art. 211a ust. 1 pkt 2), a nie jako ogólną cechę koasekuracji.",
+     "o3": "Reasekurator zawiera umowę z zakładem, który przekazuje (ceduje) mu część swojego ryzyka – tu z zakładem ubezpieczeń – a nie z ubezpieczonym; koasekuracja w ogóle nie jest reasekuracją. KNF w Wytycznych dotyczących reasekuracji biernej/retrocesji z 2014 r. podkreśla, że zakład stosujący reasekurację pozostaje w pełni odpowiedzialny za wykonanie wszystkich zobowiązań z umów ubezpieczenia.",
+     "o4": "Część o zakładzie (zakładach) ubezpieczeń jest prawdziwa, ale dodanie reasekuratora czyni całość błędną: umowę reasekuracji zawiera z reasekuratorem zakład ubezpieczeń, który ceduje ryzyko (art. 4 ust. 7 pkt 2 ustawy), a nie jego klient, więc ubezpieczony nie jest jej stroną."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 6, 16 i 16a",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 208a pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 211a ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 7 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego, Wytyczne dotyczące reasekuracji biernej/retrocesji (Warszawa 2014)",
+      "slug": null,
+      "provision": "Wstęp",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/knf_117796_reasekuracja_wytyczne_38378.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Answer o2 „zakładem ubezpieczeń” equals the KNF key and is supported by art. 3 ust. 1 pkt 16 i 16a ustawy o działalności ubezpieczeniowej i reasekuracyjnej (all co-insurers are bound; the leader acts in its own name and in the name of the others). Text identical with q_000304; whyOthersWrong correctly mapped to this question's ids (o1 leader, o3 reinsurer, o4 insurer(s) and reinsurer). All cited provisions verified in the library and in force, untouched by later amendments (DU/2026/846, DU/2026/176, DU/2026/644; k.c. DU/2026/507); leader option correctly refuted (exclusive liability of the leader only as a condition in art. 208a pkt 2 and art. 211a ust. 1 pkt 2); large-risk gloss checked against załącznik dział II; KNF Wytyczne 2014 Wstęp quote confirmed and guidelines still listed by KNF; URLs work; form OK. Same defect as in q_000304: in the reinsurer option the cedent „przekazuje (ceduje) mu część swojego ryzyka” – narrower than art. 4 ust. 7 pkt 2 and than the cited KNF Wstęp („całość lub część ubezpieczanego ryzyka”); may teach that reinsurance covers only part of the risk."
+    }
+   }
+  },
+  {
+   "id": "q_001671",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Koasekuracja to ubezpieczenie określonego ryzyka przez dwóch lub więcej ubezpieczycieli na podstawie jednej umowy (polisy) ubezpieczenia.",
+    "whyCorrect": "Art. 3 ust. 1 pkt 16 ustawy o działalności ubezpieczeniowej i reasekuracyjnej określa koasekurację jako umowę ubezpieczenia (jedną umowę), na podstawie której co najmniej dwa zakłady ubezpieczeń, działając w porozumieniu, zobowiązują się do spełnienia świadczenia po zajściu zdarzenia losowego. Polisa to dokument potwierdzający zawarcie umowy ubezpieczenia, więc „jedna polisa” odpowiada tu jednej wspólnej umowie. Każdy z ubezpieczycieli przyjmuje część ryzyka, a koasekurator wiodący obsługuje umowę w imieniu własnym i pozostałych (art. 3 ust. 1 pkt 16a). Ta odpowiedź oddaje wszystkie elementy definicji: jedno ryzyko, co najmniej dwóch ubezpieczycieli, jedna umowa.",
+    "whyOthersWrong": {
+     "o2": "Definicja mówi o „co najmniej dwóch” zakładach i nie ogranicza koasekuracji do dużych ryzyk (art. 3 ust. 1 pkt 16 ustawy); przepisy o koasekuracji dużych ryzyk (art. 211a) dotyczą tylko szczególnego przypadku transgranicznego. Słowa „wyłącznie”, „dwóch” i „kilku polis” czynią tę odpowiedź błędną, bo koasekuracja to jedna umowa.",
+     "o3": "Kartel to porozumienie przedsiębiorców ograniczające konkurencję, a nie ubezpieczyciel ani forma ubezpieczenia. W koasekuracji ryzyko przyjmują same zakłady ubezpieczeń, każdy w swojej części, na podstawie wspólnej umowy ubezpieczenia.",
+     "o4": "To opis reasekuracji biernej: zakład, który zawarł umowę ubezpieczenia, przekazuje (ceduje) część odpowiedzialności innemu zakładowi (art. 4 ust. 7 pkt 2 ustawy). W koasekuracji nikt nie przekazuje ryzyka po zawarciu umowy, tylko kilku ubezpieczycieli od początku wspólnie przyjmuje je w jednej umowie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 16 i 16a",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 211a ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 7 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer matches KNF key and art. 3 ust. 1 pkt 16 i 16a; art. 211a ust. 1 and art. 4 ust. 7 pkt 2 verified; all three other options explained correctly. Minor: (1) whyOthersWrong o2 puts „co najmniej dwóch” in quotation marks, the statute reads „co najmniej dwa zakłady ubezpieczeń” (inflected, not verbatim; meaning unchanged). (2) „przepisy o koasekuracji dużych ryzyk (art. 211a)” – the twin provision art. 208a (foreign EU insurers, risk in Poland) is not mentioned."
+    }
+   }
+  },
+  {
+   "id": "q_001829",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Firmą powołaną w Polsce w 1996 r. do prowadzenia wyłącznie działalności reasekuracyjnej jest spółka, która do stycznia 2004 r. nosiła nazwę Polskie Towarzystwo Reasekuracyjne S.A., a dziś działa jako Polskie Towarzystwo Reasekuracji S.A. (Polish Re).",
+    "whyCorrect": "Spółka podaje na swojej oficjalnej stronie, że „funkcjonuje na rynku ubezpieczeniowym od września 1996 roku” i jest „jedyną firmą w Polsce prowadzącą działalność stricte reasekuracyjną”. Według Krajowego Rejestru Sądowego jej statut sporządzono 5 czerwca 1996 r., a przy wpisie do KRS w lipcu 2001 r. (przeniesieniu z dawnego rejestru handlowego) spółka nosiła nazwę Polskie Towarzystwo Reasekuracyjne Spółka Akcyjna. Nazwę zmieniono na Polskie Towarzystwo Reasekuracji Spółka Akcyjna zmianą statutu z 9 grudnia 2003 r., wpisaną do KRS 7 stycznia 2004 r.; w obrocie międzynarodowym spółka działa jako Polish Re, a od stycznia 2009 r. jej jedynym akcjonariuszem jest Fairfax Financial Holdings Limited z siedzibą w Toronto. Odpowiedź podaje więc dawną nazwę tej spółki, pod którą figurowała w KRS do 2004 r. Prowadzenie wyłącznie reasekuracji odpowiada zasadzie, że zakład reasekuracji może wykonywać tylko działalność reasekuracyjną i czynności z nią bezpośrednio związane (art. 4 ust. 4 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
+    "whyOthersWrong": {
+     "o1": "„Powszechne Towarzystwo Reasekuracyjne S.A.” nie jest nazwą spółki z 1996 r.: w Krajowym Rejestrze Sądowym figurowała ona tylko jako Polskie Towarzystwo Reasekuracyjne S.A., a od 2004 r. jako Polskie Towarzystwo Reasekuracji S.A. Podmieniono pierwsze słowo nazwy, żeby zmylić zdającego.",
+     "o3": "„Państwowe Towarzystwo Reasekuracyjne S.A.” także nie jest nazwą spółki z 1996 r., która w KRS figurowała tylko jako Polskie Towarzystwo Reasekuracyjne S.A., a od 2004 r. jako Polskie Towarzystwo Reasekuracji S.A. To ten sam rodzaj pułapki: podmieniony przymiotnik.",
+     "o4": "Skrót „TUiR” oznacza „towarzystwo ubezpieczeń i reasekuracji”, a więc nazwę wskazującą na prowadzenie działalności ubezpieczeniowej, co nie pasuje do firmy zajmującej się wyłącznie reasekuracją. W KRS spółka z 1996 r. figurowała tylko pod nazwami Polskie Towarzystwo Reasekuracyjne S.A. i Polskie Towarzystwo Reasekuracji S.A."
+    },
+    "sources": [
+     {
+      "act": "Polskie Towarzystwo Reasekuracji (Polish Re) – strona „O nas”",
+      "slug": null,
+      "provision": "opis spółki (działalność od września 1996 r., działalność stricte reasekuracyjna, Fairfax jedynym akcjonariuszem od stycznia 2009 r.)",
+      "url": "https://www.polishre.com/o-nas/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Krajowy Rejestr Sądowy – odpis pełny, KRS 0000024717 (Polskie Towarzystwo Reasekuracji S.A.)",
+      "slug": null,
+      "provision": "dział 1: nazwa (wpis nr 1 z 05.07.2001 – „Polskie Towarzystwo Reasekuracyjne Spółka Akcyjna”, wykreślona wpisem nr 9 z 07.01.2004 – „Polskie Towarzystwo Reasekuracji Spółka Akcyjna”); informacja o statucie (05.06.1996; zmiana z 09.12.2003); dane o wcześniejszej rejestracji (RHB 47857)",
+      "url": "https://api-krs.ms.gov.pl/api/krs/OdpisPelny/0000024717?rejestr=P&format=json",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer matches the KNF key. Official KRS full extract fetched (KRS 0000024717, stan na 30.11.2026): name „POLSKIE TOWARZYSTWO REASEKURACYJNE SPÓŁKA AKCYJNA” entered by wpis nr 1 (05.07.2001) and struck by wpis nr 9 (07.01.2004), which introduced „POLSKIE TOWARZYSTWO REASEKURACJI SPÓŁKA AKCYJNA”; statut 05.06.1996; zmiana statutu 09.12.2003; earlier register RHB 47857; Fairfax Financial Holdings Limited sole shareholder – all as stated. polishre.com/o-nas fetched: both quotes („funkcjonuje na rynku ubezpieczeniowym od września 1996 roku”, „jedyną firmą w Polsce prowadzącą działalność stricte reasekuracyjną”) and „od stycznia 2009 roku ... Fairfax ... z siedzibą w Toronto” confirmed. Art. 4 ust. 4 ustawy verified. The false premise from check1 is removed; the other options are explained only by reference to the names in KRS, without claiming more than the register shows. Form OK."
+    }
+   }
+  },
+  {
+   "id": "q_001830",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Koasekuracja to wspólne ubezpieczenie ryzyka przez kilka zakładów ubezpieczeń, czyli działalność ubezpieczeniowa, a nie reasekuracyjna, ani proporcjonalna, ani nieproporcjonalna.",
+    "whyCorrect": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej definiuje koasekurację jako umowę ubezpieczenia zawieraną przez co najmniej dwa zakłady ubezpieczeń działające w porozumieniu (art. 3 ust. 1 pkt 16). Zawieranie i wykonywanie umów ubezpieczenia to czynności ubezpieczeniowe, czyli działalność ubezpieczeniowa (art. 4 ust. 1 i ust. 7 pkt 1). Działalność reasekuracyjna to natomiast przyjmowanie ryzyka cedowanego (przekazanego) przez zakład ubezpieczeń lub zakład reasekuracji oraz jego dalsze cedowanie (art. 4 ust. 2). W koasekuracji nikt nikomu nie przekazuje ryzyka: każdy koasekurator od początku bierze na siebie bezpośrednio część ryzyka klienta w tej samej umowie ubezpieczenia. Podział na reasekurację proporcjonalną i nieproporcjonalną dotyczy tylko umów reasekuracji, więc koasekuracji nie obejmuje.",
+    "whyOthersWrong": {
+     "o1": "W reasekuracji proporcjonalnej zakład i reasekurator dzielą ryzyko, składkę i szkody w tej samej proporcji (Wytyczne KNF, słowniczek pkt 11). Koasekuracja przypomina ją podziałem ryzyka według udziałów, ale jest umową ubezpieczenia z klientem, a nie umową reasekuracji między zakładami.",
+     "o2": "W reasekuracji nieproporcjonalnej reasekurator pokrywa szkodę ponad ustalony próg (priorytet), a jego udział w szkodzie nie odpowiada udziałowi w składce (Wytyczne KNF, słowniczek pkt 5 i 9). Koasekuracja nie działa w ten sposób i w ogóle nie jest reasekuracją.",
+     "o3": "Skoro koasekuracja nie jest reasekuracją (art. 3 ust. 1 pkt 16 i art. 4 ust. 2 ustawy), nie może też obejmować obu typów reasekuracji, proporcjonalnego i nieproporcjonalnego."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 16",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 1, ust. 2, ust. 7 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego, Wytyczne dotyczące reasekuracji biernej/retrocesji (Warszawa 2014)",
+      "slug": null,
+      "provision": "Słowniczek pojęć, pkt 5, 9 i 11",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/knf_117796_reasekuracja_wytyczne_38378.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer matches KNF key; art. 3 ust. 1 pkt 16, art. 4 ust. 1, ust. 2, ust. 7 pkt 1 verified; KNF Wytyczne 2014 słowniczek pkt 5 (priorytet), pkt 9 (reasekuracja nieproporcjonalna), pkt 11 (reasekuracja proporcjonalna) verified and paraphrased correctly; guidelines are still listed on knf.gov.pl (sektor ubezpieczeniowy / Wytyczne). All three other options explained correctly; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_001889",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Dobrze dobrana reasekuracja bierna chroni zakład o niewyrównanym portfelu i małych środkach własnych przed skutkami dużych szkód i zwiększonej liczby szkód, a przez to zwiększa jego bezpieczeństwo finansowe.",
+    "whyCorrect": "Reasekuracja bierna to przekazanie (cedowanie) części ryzyka reasekuratorowi (art. 4 ust. 7 pkt 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej) i jedna z technik przenoszenia ryzyka, czyli technik przeniesienia na inny podmiot części lub wszystkich ponoszonych ryzyk (art. 3 ust. 1 pkt 47); system zarządzania ryzykiem zakładu musi obejmować reasekurację (art. 57 ust. 2 pkt 6). KNF w Wytycznych dotyczących reasekuracji biernej/retrocesji z 2014 r. wymienia wśród celów strategicznych zakładu, które należy brać pod uwagę przy wyborze rodzaju umów reasekuracji, m.in. ochronę przed dużymi szkodami, stabilizację wskaźnika szkodowości (stosunku szkód do składek) i zmniejszenie obciążeń kapitałowych (Wytyczna 9 pkt 9.2 lit. a, ppkt i–iii). Udział własny, czyli część ryzyka i szkód zatrzymywaną przez zakład, KNF zaleca ustalać m.in. na podstawie analizy wysokości środków własnych oraz jakości portfela, w tym jego zrównoważenia (Wytyczna 9 pkt 9.3). Zakład zatrzymuje więc tylko tyle ryzyka, ile udźwigną jego środki, a resztę ponosi reasekurator, dzięki czemu duża szkoda lub nagromadzenie wielu szkód znacznie mniej zagraża jego wypłacalności. Słowo „wyeliminowanie” jest przesadne, bo reasekuracja ogranicza, a nie usuwa ten wpływ, ale tylko ta odpowiedź opisuje rzeczywisty skutek reasekuracji.",
+    "whyOthersWrong": {
+     "o2": "Reasekuracja kosztuje, bo zakład oddaje reasekuratorowi część składki, ale prawidłowo prowadzona zwiększa bezpieczeństwo finansowe zakładu i po to się ją stosuje: służy m.in. ochronie przed dużymi szkodami i stabilizacji wskaźnika szkodowości (Wytyczne KNF, Wytyczna 9 pkt 9.2 lit. a, ppkt ii–iii), a ustawa wymaga, by była elementem systemu zarządzania ryzykiem (art. 57 ust. 2 pkt 6). Twierdzenie, że nie poprawia bezpieczeństwa, jest błędne.",
+     "o3": "Kapitałowy wymóg wypłacalności to poziom kapitału (środków własnych), który zakład musi co najmniej posiadać na pokrycie swoich ryzyk (art. 250 ust. 2 ustawy). Przy jego obliczaniu zakład uwzględnia wpływ technik przenoszenia ryzyka, w tym reasekuracji, pod warunkiem że uwzględni też wynikające z nich ryzyko kredytowe i inne ryzyka, np. ryzyko, że reasekurator nie zapłaci (art. 249 ust. 8). KNF wymienia zmniejszenie obciążeń kapitałowych wśród celów strategicznych zakładu, którym ma służyć dobór reasekuracji (Wytyczna 9 pkt 9.2 lit. a, ppkt i), więc jej skutkiem jest co do zasady obniżenie, a nie podwyższenie wymogu.",
+     "o4": "Reasekuracja wpływa na wynik i wypłacalność zakładu, dlatego ustawa każe uwzględniać jej wpływ przy obliczaniu kapitałowego wymogu wypłacalności (art. 249 ust. 8). KNF zaleca, by rada nadzorcza otrzymywała raporty o wpływie reasekuracji na wyniki finansowe i wypłacalność zakładu (Wytyczna 5 pkt 5.4), a zakład analizował wpływ programu reasekuracyjnego na swój wynik (Wytyczna 9 pkt 9.6); twierdzenie, że reasekuracja nie ma żadnego wpływu, jest sprzeczne z jej istotą."
+    },
+    "sources": [
+     {
+      "act": "Komisja Nadzoru Finansowego, Wytyczne dotyczące reasekuracji biernej/retrocesji (Warszawa 2014)",
+      "slug": null,
+      "provision": "Wytyczna 5 pkt 5.4; Wytyczna 9 pkt 9.2 lit. a, pkt 9.3, pkt 9.6",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/knf_117796_reasekuracja_wytyczne_38378.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 47",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 57 ust. 2 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 8, art. 250 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 4 ust. 7 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer matches the KNF key; the text itself notes that „wyeliminowanie” is an overstatement and no longer claims that losses „nie zagrażają” solvency. Verified: art. 4 ust. 7 pkt 2, art. 3 ust. 1 pkt 47, art. 57 ust. 2 pkt 6, art. 249 ust. 8, art. 250 ust. 2; KNF Wytyczne 2014 (PDF opened): Wytyczna 5 pkt 5.4, Wytyczna 9 pkt 9.2 lit. a ppkt i–iii, pkt 9.3 lit. a i c, pkt 9.6 – all paraphrased correctly and presented as recommendations; the document is still listed on knf.gov.pl among guidelines for the insurance sector. All three other options correct; form OK. Minor wording only: last sentence of whyCorrect „reasekuracja ogranicza, a nie usuwa ten wpływ” – „ten wpływ” has no clear antecedent and the case is wrong after negation."
+    }
+   }
+  }
+ ]
+}

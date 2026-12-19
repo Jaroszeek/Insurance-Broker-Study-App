@@ -1,0 +1,13 @@
+{
+  "batch": 172,
+  "results": [
+    {
+      "id": "q_001624",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź o3 jest poprawna i zgodna z kluczem KNF. Źródła sprawdzone: Lockton ('premium rates are stable or falling'), IIABA ('In soft markets, premiums decrease, and market capacity typically increases') i Saylor rozdz. 8.1 ('insurance losses are low and prices are very competitive') zawierają cytowane zdania. Art. 224 ust. 1 i art. 211a ust. 1 u.d.u.r. istnieją, cytat 'zamierza zawierać' jest dosłowny, a późniejsze nowelizacje (DU/2026/846, 176, 644) tych przepisów nie zmieniają. W ustawie nie ma obowiązku koasekuracji ani reasekuracji dużych ryzyk. Forma jest poprawna: summary ma 1 zdanie, whyCorrect 6 zdań i nie ma odwołań do liter. BŁĄD (major): w whyOthersWrong.o2 wtrącona definicja zawęża art. 224 ust. 1. Wyjaśnienie mówi 'czyli środków na pokrycie przyszłych zobowiązań z umów', a przepis mówi 'rezerwy techniczno-ubezpieczeniowe dla celów wypłacalności, przeznaczone na pokrycie bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia, umów gwarancji ubezpieczeniowych lub umów reasekuracji'. Brakuje słowa 'bieżących', a takie sformułowanie może wprowadzić w błąd przy pytaniach o rezerwy. Drobne (minor): cytat Lockton 'lower premium and looser requirements' opisuje w oryginale nowych graczy, których po okresie wysokich zysków przyciąga rynek. To mechanizm przejścia w fazę miękką, a nie definicja tej fazy. Angielskie cytaty w tekście dla uczącego się są zbędne.",
+      "suggestedFix": "W whyOthersWrong.o2 zamień 'Obowiązek tworzenia rezerw techniczno-ubezpieczeniowych, czyli środków na pokrycie przyszłych zobowiązań z umów, dotyczy wszystkich umów zakładu ubezpieczeń, a nie tylko dużych ryzyk (art. 224 ust. 1 ...)' na: 'Zakład ubezpieczeń tworzy rezerwy techniczno-ubezpieczeniowe na pokrycie bieżących i przyszłych zobowiązań ze wszystkich zawartych umów ubezpieczenia, gwarancji ubezpieczeniowych i reasekuracji, a nie tylko przy dużych ryzykach (art. 224 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).' Opcjonalnie w whyCorrect zastąp angielskie cytaty polskim opisem albo zostaw tylko 'premium rates are stable or falling' (Lockton) i cytat IIABA. Cytat 'lower premium and looser requirements' przypisz nowym ubezpieczycielom wchodzącym na rynek, którzy wywołują jego mięknięcie."
+    }
+  ]
+}

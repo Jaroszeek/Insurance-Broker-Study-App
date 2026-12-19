@@ -1,0 +1,475 @@
+{
+ "batch": 34,
+ "questions": [
+  {
+   "id": "q_000254",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W standardowym ubezpieczeniu od ognia uderzenie pioruna jest odrębnym ryzykiem podstawowym, więc szkoda wyrządzona bezpośrednim uderzeniem pioruna jest objęta ochroną także wtedy, gdy nie wybuchł pożar.",
+    "whyCorrect": "Podstawowy zakres ubezpieczenia od ognia (na rynku nazywany skrótem FLEXA: ogień, piorun, wybuch, upadek statku powietrznego) obejmuje kilka odrębnych zdarzeń, a nie tylko pożar. Przykładowo Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych Chubb (I/2026) w § 6 ust. 2 wymieniają w zakresie podstawowym obok siebie: pożar, uderzenie pioruna, wybuch i upadek statku powietrznego. Według § 6 ust. 6 pkt 2 tych OWU uderzenie pioruna to szkody spowodowane gwałtownym wyładowaniem elektrycznym w atmosferze, działającym bezpośrednio na ubezpieczone mienie – definicja nie wymaga, żeby wyładowanie wywołało ogień. Tak samo OWU PZU mienia od ognia i innych żywiołów wymieniają uderzenie pioruna jako osobne zdarzenie losowe (§ 4 ust. 2 pkt 3) i definiują je w § 2 pkt 60. Dlatego uszkodzenie konstrukcji dachu przez bezpośrednie uderzenie pioruna jest szkodą objętą ochroną, choć pożaru nie było. Ten sam podział stosuje ustawa przy obowiązkowym ubezpieczeniu budynków rolniczych: piorun to zdarzenie odrębne od ognia (art. 67 ust. 1 i ust. 2 pkt 8 ustawy o ubezpieczeniach obowiązkowych).",
+    "whyOthersWrong": {
+     "o2": "Pożar nie jest warunkiem odpowiedzialności za szkodę od pioruna. Uderzenie pioruna jest w OWU osobnym zdarzeniem, wymienionym obok pożaru i zdefiniowanym jako bezpośrednie działanie wyładowania atmosferycznego na mienie.",
+     "o3": "Bezpośrednie uderzenie pioruna należy do zakresu podstawowego i nie wymaga dokupienia żadnej klauzuli. Dodatkowej klauzuli (klauzuli przepięć) wymagają zwykle dopiero szkody elektryczne od przepięcia, czyli nagłego wzrostu napięcia, które np. definicja uderzenia pioruna w OWU PZU wprost wyłącza.",
+     "o4": "Definicje uderzenia pioruna w OWU nie uzależniają ochrony od burzy z opadami – liczy się samo wyładowanie atmosferyczne działające bezpośrednio na mienie. Opady (np. deszcz nawalny) to osobne ryzyka z własnymi definicjami."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce – dla umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 6 ust. 2 pkt 2, § 6 ust. 6 pkt 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1 grudnia 2020 r., ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 60, § 4 ust. 2 pkt 3",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 67 ust. 1, art. 67 ust. 2 pkt 1 i 8",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w pobranych PDF: Chubb OWU (I/2026, umowy od 13.02.2026) § 6 ust. 2 pkt 2 i § 6 ust. 6 pkt 2; PZU OWU (UZ/333/2020 ze zm. UZ/296/2023) § 2 pkt 60 i § 4 ust. 2 pkt 3; art. 67 ust. 1 i ust. 2 pkt 1 i 8 ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783). Wszystkie cytaty zgodne, URL-e działają (HTTP 200). Trzy pozostałe opcje omówione poprawnie, brak odwołań do liter."
+    }
+   }
+  },
+  {
+   "id": "q_000255",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie gwarantowane przez Skarb Państwa może mieć formę ubezpieczenia bezpośredniego, reasekuracji, udzielenia gwarancji ubezpieczeniowej albo udziału w ubezpieczeniu agencji kredytów eksportowych.",
+    "whyCorrect": "Art. 1 ust. 3 ustawy z 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa wylicza formy, w jakich może być realizowane ubezpieczenie gwarantowane: ubezpieczenie bezpośrednie (pkt 1), ubezpieczenie pośrednie, czyli reasekurację (pkt 2), udzielenie gwarancji ubezpieczeniowej (pkt 3) oraz udział w ubezpieczeniu udzielonym przez agencję kredytów eksportowych (pkt 4). Ubezpieczenie gwarantowane to takie, w którym wypłatę odszkodowań zapewnia Skarb Państwa, przekazując zakładowi ubezpieczeń potrzebne środki (art. 1 ust. 1); prowadzenie tej działalności ustawa powierza Korporacji Ubezpieczeń Kredytów Eksportowych – KUKE (art. 5 ust. 1). Reasekuracja oznacza ubezpieczenie ryzyka, które przyjął już inny ubezpieczyciel. Skoro ubezpieczenie bezpośrednie, reasekuracja i gwarancja są w ustawie wymienione obok siebie, poprawna jest odpowiedź obejmująca wszystkie te formy. Pytanie nazywa gwarancję „finansową”, choć ustawa mówi o gwarancji „ubezpieczeniowej”, ale to nie zmienia wyniku: każda odpowiedź wskazująca tylko jedną formę byłaby niepełna.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczenie bezpośrednie jest jedną z form z art. 1 ust. 3 pkt 1, ale nie jedyną. Ustawa dopuszcza też reasekurację i udzielenie gwarancji ubezpieczeniowej, więc wskazanie tylko tej formy jest niepełne.",
+     "o2": "Reasekuracja (ubezpieczenie pośrednie) jest jedną z form z art. 1 ust. 3 pkt 2, ale nie jedyną – obok niej ustawa wymienia ubezpieczenie bezpośrednie i udzielenie gwarancji ubezpieczeniowej. Wyłącznie do reasekuracji lub udziału w ubezpieczeniu agencji kredytów eksportowych ustawa ogranicza tylko ubezpieczenia ryzyk z grup 3–7 i 9–16 działu II (art. 1 ust. 4).",
+     "o3": "Ustawa przewiduje udzielenie gwarancji ubezpieczeniowej (art. 1 ust. 3 pkt 3), którą pytanie nazywa nieściśle gwarancją finansową, ale to tylko jedna z form. Ta odpowiedź pomija ubezpieczenie bezpośrednie i reasekurację."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa",
+      "slug": "ustawa_ubezpieczenia_eksportowe",
+      "provision": "art. 1 ust. 1, art. 1 ust. 3 pkt 1–4, art. 1 ust. 4, art. 5 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1994/398",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 1 ust. 1, ust. 3 pkt 1–4, ust. 4 i art. 5 ust. 1 ustawy z 7.07.1994 r. (t.j. Dz.U. 2026 poz. 146) zgodne z opisem; nowelizacja Dz.U. 2026 poz. 1668 (wejście w życie 26.12.2026) zmienia w art. 1 tylko ust. 2, nie rusza ust. 3 i 4. Rozbieżność „gwarancja finansowa” (pytanie) vs „gwarancja ubezpieczeniowa” (ustawa) jest w tekście uczciwie ujawniona; ponieważ ubezpieczenie bezpośrednie i reasekuracja są w ustawie wprost, żadna odpowiedź jednoskładnikowa nie może być jedyną poprawną – odpowiedź nie jest niepewna."
+    }
+   }
+  },
+  {
+   "id": "q_000258",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna w obowiązkowym OC rolników dla szkód w mieniu wynosi 6 021 600 zł na jedno zdarzenie, bez względu na liczbę poszkodowanych.",
+    "whyCorrect": "Art. 52 pkt 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że suma gwarancyjna w OC rolników nie może być niższa niż 6 021 600 zł w odniesieniu do jednego zdarzenia, którego skutki są objęte ubezpieczeniem, bez względu na liczbę poszkodowanych – w przypadku szkód w mieniu. Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela za szkody wyrządzone przez ubezpieczonego. Dla szkód na osobie art. 52 pkt 1 przewiduje 29 876 400 zł. Kwoty w złotych wprowadziła ustawa z 13 września 2024 r. (Dz.U. 2024 poz. 1565), która zastąpiła dawne limity w euro; nowe sumy stosuje się do umów OC rolników zawartych od 23 grudnia 2023 r. Takie same minimalne sumy obowiązują w OC posiadaczy pojazdów mechanicznych (art. 36 ust. 1).",
+    "whyOthersWrong": {
+     "o1": "Suma gwarancyjna w OC rolników jest ograniczona – art. 52 określa jej minimalną wysokość osobno dla szkód na osobie i dla szkód w mieniu. Żaden przepis nie przewiduje nielimitowanej sumy.",
+     "o2": "Równowartość 1 050 000 euro na jedno zdarzenie to dawna minimalna suma dla szkód w mieniu, obowiązująca przed zmianą wprowadzoną ustawą z 13 września 2024 r. Obecnie art. 52 pkt 2 podaje kwotę w złotych: 6 021 600 zł.",
+     "o3": "Ustawa nie liczy tej sumy na jednego poszkodowanego, tylko na jedno zdarzenie bez względu na liczbę poszkodowanych, a kwota 100 000 euro nie występuje w art. 52."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 52 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 13 września 2024 r. o zmianie ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych oraz ustawy o działalności ubezpieczeniowej i reasekuracyjnej (Dz.U. 2024 poz. 1565)",
+      "slug": null,
+      "provision": "art. 1 pkt 10, art. 3 ust. 3 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2024/1565",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Merytorycznie poprawne. Art. 52 pkt 1 i 2 oraz art. 36 ust. 1 (t.j. Dz.U. 2026 poz. 783) – kwoty 29 876 400 zł i 6 021 600 zł potwierdzone; Dz.U. 2024 poz. 1565 pobrano z api.sejm.gov.pl: art. 1 pkt 10 nadaje nowe brzmienie art. 52, art. 3 ust. 5 – sumy stosuje się do umów OC rolników zawartych od 23.12.2023; dawne 5 210 000 / 1 050 000 euro potwierdzone w t.j. Dz.U. 2023 poz. 2500. Drobiazg (styl): tekst wspomina tylko umowy zawarte od 23.12.2023, choć cytowany w źródłach art. 3 ust. 3 obejmuje też umowy wcześniejsze, jeżeli zdarzenie zaistniało od tego dnia – zdanie jest prawdziwe, tylko niepełne."
+    }
+   }
+  },
+  {
+   "id": "q_000259",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Certyfikat ubezpieczenia odpowiedzialności za roszczenia morskie wystawia ubezpieczyciel lub inny podmiot, który udziela zabezpieczenia finansowego.",
+    "whyCorrect": "Art. 102c § 2 Kodeksu morskiego stanowi wprost, że certyfikat ubezpieczenia odpowiedzialności za roszczenia morskie wystawia ubezpieczyciel lub inny podmiot, który udziela zabezpieczenia finansowego. Wynika to z art. 102a § 1, według którego armator (ten, kto we własnym imieniu uprawia żeglugę statkiem morskim – art. 7) statku o polskiej przynależności, czyli pływającego pod polską banderą, o pojemności brutto 300 i powyżej musi mieć ubezpieczenie lub inne zabezpieczenie finansowe odpowiedzialności za roszczenia morskie. Ten sam obowiązek ma armator statku o obcej przynależności o takiej pojemności, gdy statek wchodzi do polskiego portu, a jeżeli jest to zgodne z prawem międzynarodowym – także gdy wchodzi na polskie morze terytorialne (art. 102a § 2). Skoro przepis dopuszcza zamiast polisy inne zabezpieczenie finansowe, certyfikat może wystawić także podmiot, który takiego zabezpieczenia udziela. Certyfikat potwierdza posiadanie tego ubezpieczenia (art. 102c § 1), musi być przechowywany na statku (art. 102c § 5), a statek o polskiej przynależności bez certyfikatu nie może być używany w żegludze (art. 102d).",
+    "whyOthersWrong": {
+     "o1": "Przepis nie ogranicza wystawcy wyłącznie do ubezpieczyciela – certyfikat może wystawić także inny podmiot udzielający zabezpieczenia finansowego, bo armator może mieć zamiast ubezpieczenia inne zabezpieczenie finansowe.",
+     "o2": "Kodeks morski mówi o zabezpieczeniu finansowym, a nie rzeczowym. Zabezpieczenie rzeczowe (np. zastaw na rzeczy) nie zostało wymienione w art. 102c § 2, więc podmiot, który go udziela, nie jest wskazany jako wystawca certyfikatu.",
+     "o4": "Kryterium nie jest to, czy zabezpieczenie uzgodniono z armatorem, lecz to, że chodzi o zabezpieczenie finansowe. Przepis nie zawiera sformułowania o zabezpieczeniu uzgodnionym z armatorem."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 7, art. 11 § 1, art. 102a § 1 i § 2, art. 102c § 1, § 2 i § 5, art. 102d",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Sprawdzono w research/law/kodeks_morski/text.txt (t.j. Dz.U. 2023 poz. 1309): art. 102c § 2 – brzmienie dosłownie zgodne z odpowiedzią; art. 7, art. 102a § 1 i § 2, art. 102c § 1 i § 5, art. 102d – streszczone poprawnie (poprawka z check1 wprowadzona: polska przynależność w § 1, statki obce w § 2). Stan prawny: po tekście jednolitym jedyna zmiana to Dz.U. 2026 poz. 1004 (dodaje wyłącznie art. 37a) – potwierdzone także w API ELI Sejmu (akt IN_FORCE). Pozostałe trzy opcje omówione poprawnie; brak odwołań do liter; whyCorrect ma 5 zdań. URL eli.gov.pl/eli/DU/2001/1545 działa (serwer ELI chwilami zwraca 500, przy ponowieniu 200). Drobiazg redakcyjny: dopowiedzenie „o polskiej przynależności, czyli pływającego pod polską banderą” to skrót potoczny – przynależność definiuje art. 10 § 1, a bandera jest jej następstwem (art. 9 § 1, art. 11 § 1; możliwe zwolnienie z obowiązku podnoszenia bandery – art. 11 § 2). Sam Kodeks utożsamia oba pojęcia (art. 20 § 3: „świadectwo polskiej przynależności statku (świadectwo o banderze)”), więc nie wpływa to na poprawność."
+    }
+   }
+  },
+  {
+   "id": "q_000260",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie w sprawie obowiązkowego OC notariuszy określa zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną, ale nie reguluje zwrotu składki za niewykorzystany okres ubezpieczenia.",
+    "whyCorrect": "Według § 1 rozporządzenia Ministra Finansów z 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia OC notariuszy akt ten określa trzy rzeczy: szczegółowy zakres ubezpieczenia, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną. Zakres opisuje § 2, termin – § 3 (najpóźniej w dniu poprzedzającym dokonanie pierwszej czynności notarialnej), a minimalną sumę – § 4 (równowartość 50 000 euro na jedno i wszystkie zdarzenia w okresie ubezpieczenia). W całym rozporządzeniu nie ma przepisu o zwrocie składki. Zwrot składki za okres niewykorzystanej ochrony wynika z ogólnego przepisu art. 813 § 1 Kodeksu cywilnego, a nie z tego rozporządzenia.",
+    "whyOthersWrong": {
+     "o1": "Termin powstania obowiązku ubezpieczenia jest w rozporządzeniu uregulowany: według § 3 obowiązek powstaje najpóźniej w dniu poprzedzającym dzień dokonania pierwszej czynności notarialnej.",
+     "o2": "Minimalną sumę gwarancyjną określa § 4 rozporządzenia – wynosi ona równowartość w złotych 50 000 euro na jedno zdarzenie i na wszystkie zdarzenia w okresie ubezpieczenia.",
+     "o4": "Szczegółowy zakres ubezpieczenia jest głównym przedmiotem rozporządzenia: § 2 określa, jaką odpowiedzialność obejmuje ubezpieczenie i jakie szkody są z niego wyłączone."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej notariuszy",
+      "slug": "rozp_2003_2148",
+      "provision": "§ 1, § 2, § 3, § 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/2148",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 813 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Rozporządzenie MF z 11.12.2003 r. (Dz.U. nr 218 poz. 2148) obowiązuje (ELI: IN_FORCE, bez zmian); § 1 (trzy elementy regulacji), § 2 (zakres i wyłączenia), § 3 (termin), § 4 ust. 1 (50 000 euro na jedno i wszystkie zdarzenia) zgodne z opisem; brak przepisu o zwrocie składki. Art. 813 § 1 KC cytowany prawidłowo. Delegacja z art. 19b Prawa o notariacie bez zmian."
+    }
+   }
+  },
+  {
+   "id": "q_000261",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W obowiązkowym ubezpieczeniu budynków rolniczych powódź to zalanie terenów w następstwie podniesienia się poziomu wody w korytach wód płynących lub stojących.",
+    "whyCorrect": "Art. 67 ust. 2 pkt 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że za szkody spowodowane przez powódź uważa się szkody powstałe wskutek zalania terenów w następstwie podniesienia się poziomu wody w korytach wód płynących lub stojących. Spójnik „lub” oznacza, że definicja obejmuje oba rodzaje wód – wystarczy wzrost poziomu wody w korytach wód płynących albo w korytach wód stojących. Powódź wiąże się więc ze wzrostem poziomu wody w korytach, a nie z samym opadem: zalanie terenów wskutek deszczu nawalnego lub spływu wód po zboczach lub stokach na terenach górskich i falistych ustawa nazywa podtopieniem (art. 67 ust. 2 pkt 4). Powódź jest jednym ze zdarzeń losowych, za których skutki w budynkach przysługuje odszkodowanie z obowiązkowego ubezpieczenia budynków rolniczych (art. 67 ust. 1).",
+    "whyOthersWrong": {
+     "o1": "Zalanie terenów w wyniku deszczu nawalnego ustawa zalicza do podtopienia (art. 67 ust. 2 pkt 4), a sam deszcz nawalny, czyli opad deszczu o współczynniku wydajności co najmniej 4, jest osobnym zdarzeniem (art. 67 ust. 2 pkt 5). Nie jest to powódź w rozumieniu ustawy.",
+     "o3": "Definicja powodzi nie ogranicza się do wód płynących – obejmuje podniesienie się poziomu wody w korytach wód płynących lub stojących.",
+     "o4": "Definicja powodzi nie ogranicza się do wód stojących – obejmuje także podniesienie się poziomu wody w korytach wód płynących."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 67 ust. 1, art. 67 ust. 2 pkt 3–5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w research/law/ustawa_ubezpieczenia_obowiazkowe/text.txt (t.j. Dz.U. 2026 poz. 783): art. 67 ust. 1 (katalog zdarzeń losowych, w tym powódź, podtopienie, deszcz nawalny) oraz art. 67 ust. 2 pkt 3 (powódź – brzmienie dosłownie zgodne z odpowiedzią), pkt 4 (podtopienie) i pkt 5 (deszcz nawalny, współczynnik wydajności co najmniej 4) – wszystkie cytaty zgodne. Nieścisłe zdanie o rzekach/jeziorach/stawach z poprzedniej wersji usunięto. Stan prawny: jedyna zmiana po tekście jednolitym to Dz.U. 2025 poz. 1843 (w życiu od 2026-06-24) – jej art. 3 zmienia art. 2, 23, 27, 29, 32, 33, 33a, 35 i 41, nie art. 67; potwierdzone w API ELI Sejmu (akt IN_FORCE). Trzy pozostałe opcje omówione poprawnie; brak odwołań do liter; whyCorrect ma 4 zdania; URL eli.gov.pl/eli/DU/2003/1152 działa."
+    }
+   }
+  },
+  {
+   "id": "q_000262",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Klauzula przepięciowa rozszerza polisę ogniową o szkody w urządzeniach elektrycznych i elektronicznych spowodowane nagłym wzrostem napięcia, np. wywołanym pośrednim działaniem wyładowań atmosferycznych.",
+    "whyCorrect": "Przepięcie to nagła zmiana (wzrost) napięcia w sieci lub instalacji elektrycznej – tak definiują je np. § 2 pkt 45 OWU PZU mienia od ognia i innych żywiołów oraz § 3 pkt 42 OWU nieruchomości UNIQA (wersja z czerwca 2026 r.). Częstą przyczyną przepięć jest piorun, który uderzył w pobliżu, np. w linię energetyczną, a nie bezpośrednio w ubezpieczony budynek. Standardowa polisa ogniowa takich szkód nie obejmuje: definicja uderzenia pioruna dotyczy tylko bezpośredniego działania wyładowania i wprost wyłącza przepięcie (§ 2 pkt 60 OWU PZU), a OWU Chubb (I/2026) wyłączają szkody w maszynach i instalacjach elektrycznych wywołane działaniem prądu, w tym przepięciem (§ 6 ust. 7 pkt 5). Klauzula przepięć z Załącznika nr 1 do OWU PZU (pkt 1) rozszerza ochronę dla elektrycznych i elektronicznych maszyn, urządzeń i instalacji właśnie o szkody powstałe wskutek przepięcia. Podobnie OWU UNIQA przewidują rozszerzenie ochrony o przepięcia za dodatkową składką (§ 19 ust. 2 pkt 5).",
+    "whyOthersWrong": {
+     "o2": "Bezpośrednie uderzenie pioruna należy do zakresu podstawowego polisy ogniowej (np. § 4 ust. 2 pkt 3 OWU PZU, § 6 ust. 2 OWU Chubb), więc nie jest wyłączone i nie wymaga klauzuli przepięciowej.",
+     "o3": "Klauzula nie ogranicza się do instalacji odgromowej – obejmuje elektryczne i elektroniczne maszyny, urządzenia i instalacje. W klauzuli PZU szkody w odgromnikach są wręcz wyłączone z ochrony.",
+     "o4": "Wada fabryczna nie jest przepięciem, czyli nagłym zdarzeniem w sieci elektrycznej, tylko cechą samego urządzenia, więc klauzula przepięciowa jej nie obejmuje. Nawet w szerszym wariancie od wszystkich ryzyk OWU PZU wyłączają szkody spowodowane wadami materiałowymi i błędami w produkcji (§ 6 ust. 3 pkt 4); za takie wady odpowiada co do zasady producent lub sprzedawca."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1 grudnia 2020 r., ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 45 i 60, § 4 ust. 2 pkt 3, § 4 ust. 4 pkt 1, § 6 ust. 3 pkt 4, Załącznik nr 1 – Klauzula przepięć pkt 1 i 3",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce – dla umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 6 ust. 2, § 6 ust. 6 pkt 2, § 6 ust. 7 pkt 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia nieruchomości UNIQA Towarzystwo Ubezpieczeń S.A. (dla klientów mBanku), zatwierdzone uchwałą Zarządu nr 1/09/06/2026 z 9 czerwca 2026 r., stosowane od 19 czerwca 2026 r.",
+      "slug": null,
+      "provision": "§ 3 pkt 42, § 3 pkt 72 lit. i, § 19 ust. 2 pkt 5",
+      "url": "https://www.mbank.pl/pdf/ind/ubezpieczenia/nieruchomosci/owu-nieruchomosci-od-19-06-2026.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Merytorycznie poprawne; wszystkie cytaty OWU sprawdzone w PDF: PZU § 2 pkt 45 i 60, § 4 ust. 2 pkt 3, § 4 ust. 4 pkt 1, § 6 ust. 3 pkt 4, Zał. 1 klauzula przepięć pkt 1 i pkt 3 lit. b; Chubb § 6 ust. 2, ust. 6 pkt 2, ust. 7 pkt 5; UNIQA § 3 pkt 42, § 3 pkt 72 lit. i, § 19 ust. 2 pkt 5. Drobiazgi: (1) w uzasadnieniu dla instalacji odgromowej zdanie o „odgromnikach” sugeruje, że to to samo co instalacja odgromowa budynku – w klauzuli PZU „odgromniki” stoją obok bezpieczników, styczników i żarówek, czyli chodzi o ograniczniki przepięć (elementy zabezpieczające instalacji elektrycznej), nie o piorunochron; zdanie jest dosłownie prawdziwe, ale skojarzenie nieścisłe. (2) W źródłach „stosowane od 19 czerwca 2026 r.” wynika tylko z nazwy pliku – sam dokument UNIQA podaje jedynie datę uchwały (9.06.2026)."
+    }
+   }
+  },
+  {
+   "id": "q_000264",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna obowiązkowego OC operatora drona o masie startowej od 0,25 kg do 20 kg wynosi równowartość w złotych 50 000 SDR na jedno zdarzenie w okresie ubezpieczenia nie dłuższym niż 12 miesięcy.",
+    "whyCorrect": "Obowiązek zawarcia umowy OC przez operatorów systemów bezzałogowych statków powietrznych (dronów) o masie startowej od 0,25 kg do 20 kg wynika z art. 209 ust. 1a Prawa lotniczego. Szczegóły określa rozporządzenie Ministra Finansów i Gospodarki z 24 października 2025 r., obowiązujące od 13 listopada 2025 r. Jego § 4 ust. 1 stanowi, że minimalna suma gwarancyjna w okresie ubezpieczenia nie dłuższym niż 12 miesięcy, w odniesieniu do jednego zdarzenia, wynosi równowartość w złotych 50 000 SDR. SDR (specjalne prawa ciągnienia) to jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego; kwotę przelicza się po średnim kursie SDR ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2).",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie nie przewiduje kwoty 75 000 SDR – § 4 ust. 1 określa minimalną sumę na 50 000 SDR.",
+     "o3": "Kwota 100 000 SDR nie dotyczy dronów. W Prawie lotniczym pojawia się ona przy niehandlowej eksploatacji statków powietrznych o MTOM do 2700 kg jako suma na każdego pasażera (art. 209 ust. 2), a dla operatora drona minimalna suma to 50 000 SDR.",
+     "o4": "Rozporządzenie nie przewiduje kwoty 125 000 SDR – minimalna suma gwarancyjna wynosi 50 000 SDR na jedno zdarzenie."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego",
+      "slug": "rozp_2025_1485",
+      "provision": "§ 2 ust. 1, § 4 ust. 1 i 2, § 5",
+      "url": "https://eli.gov.pl/eli/DU/2025/1485",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 3 lipca 2002 r. Prawo lotnicze",
+      "slug": "prawo_lotnicze",
+      "provision": "art. 209 ust. 1a i ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2002/1112",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 4 ust. 1 i 2 oraz § 5 rozporządzenia MFiG z 24.10.2025 r. (Dz.U. 2025 poz. 1485; ELI: IN_FORCE) – 50 000 SDR, kurs SDR NBP, wejście w życie 13.11.2025 – zgodne; art. 209 ust. 1a i ust. 2 Prawa lotniczego (t.j. Dz.U. 2026 poz. 1407) zgodne; późniejsze zmiany Prawa lotniczego (Dz.U. 2026 poz. 864 i 176) nie dotyczą art. 209."
+    }
+   }
+  },
+  {
+   "id": "q_000283",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minister Rozwoju i Finansów wydał rozporządzenie z 13 stycznia 2017 r. w sprawie obowiązkowego OC podmiotu upoważnionego do przeprowadzania przeglądów technicznych jachtów komercyjnych.",
+    "whyCorrect": "Art. 26 ust. 2a ustawy o bezpieczeństwie morskim nakłada na podmiot upoważniony do przeprowadzania przeglądów technicznych jachtów komercyjnych obowiązek posiadania ubezpieczenia OC. Art. 26 ust. 2b upoważnia ministra właściwego do spraw instytucji finansowych do określenia w rozporządzeniu szczegółowego zakresu tego ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej. Na tej podstawie Minister Rozwoju i Finansów (tak nazywał się wtedy ten minister) wydał rozporządzenie z 13 stycznia 2017 r. (Dz.U. 2017 poz. 141). Jego § 1 i § 2 określają szczegółowy zakres ubezpieczenia, § 3 – termin powstania obowiązku, a § 4 – minimalną sumę gwarancyjną (równowartość 250 000 euro).",
+    "whyOthersWrong": {
+     "o2": "Żadna ustawa nie nakłada obowiązkowego ubezpieczenia OC na operatorów urządzeń walcowniczych, więc nie ma też rozporządzenia określającego jego zakres.",
+     "o3": "Nie ma ustawowego obowiązku ubezpieczenia OC menedżerów ds. marketingu sportowego ani rozporządzenia ministra finansów w tej sprawie.",
+     "o4": "Szlifierze kamieni szlachetnych nie podlegają obowiązkowemu ubezpieczeniu OC, więc minister nie wydawał rozporządzenia o jego zakresie."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 13 stycznia 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu upoważnionego do przeprowadzania przeglądów technicznych jachtów komercyjnych",
+      "slug": "rozp_2017_141",
+      "provision": "§ 1, § 2, § 3, § 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/141",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim",
+      "slug": "ustawa_bezpieczenstwo_morskie",
+      "provision": "art. 26 ust. 2a i 2b",
+      "url": "https://eli.gov.pl/eli/DU/2011/1368",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Rozporządzenie Ministra Rozwoju i Finansów z 13.01.2017 r. (Dz.U. 2017 poz. 141; ELI: obowiązujący) – § 1–4 zgodne (250 000 euro na jedno i wszystkie zdarzenia); art. 26 ust. 2a i 2b ustawy o bezpieczeństwie morskim (t.j. Dz.U. 2026 poz. 529) zgodne. W API ELI wśród 113 aktów „obowiązkowego ubezpieczenia odpowiedzialności cywilnej” są cztery rozporządzenia Ministra Rozwoju i Finansów (dostawca usług zaufania, jachty komercyjne, pośrednik kredytu hipotecznego, firma audytorska) – żadnego dla zawodów z pozostałych opcji."
+    }
+   }
+  },
+  {
+   "id": "q_000286",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W euro minimalną sumę gwarancyjną określa rozporządzenie z 9 grudnia 2013 r. o obowiązkowym OC przedsiębiorcy świadczącego usługi ochrony osób i mienia, a rozporządzenia lotnicze i jądrowe posługują się jednostką SDR.",
+    "whyCorrect": "§ 4 ust. 1 rozporządzenia Ministra Finansów z 9 grudnia 2013 r. w sprawie obowiązkowego OC przedsiębiorcy wykonującego działalność w zakresie usług ochrony osób i mienia uzależnia minimalną sumę gwarancyjną od rocznego obrotu netto i wyraża ją w euro: od 20 000 euro (obrót do 2 000 000 euro) do 50 000 euro (obrót powyżej 50 000 000 euro). Przedsiębiorca rozpoczynający działalność ma minimalną sumę 20 000 euro (§ 4 ust. 2). Kwoty przelicza się na złote po średnim kursie euro NBP ogłoszonym po raz pierwszy w roku zawarcia umowy (§ 4 ust. 3). Pozostałe wymienione rozporządzenia albo posługują się jednostką SDR, czyli specjalnymi prawami ciągnienia (jednostką rozrachunkową Międzynarodowego Funduszu Walutowego), albo w ogóle nie istnieją.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie z 14 września 2011 r. dotyczące OC osoby eksploatującej urządzenie jądrowe określa minimalną sumę gwarancyjną w SDR – równowartość w złotych 400 000 SDR (§ 2), a nie w euro.",
+     "o2": "Rozporządzenie z 27 grudnia 2012 r. o OC przewoźników lotniczych, obsługi naziemnej i instytucji zapewniających służby żeglugi powietrznej podaje wszystkie minimalne sumy w SDR (§ 4–7), np. 4694 SDR na pasażera za opóźnienie czy 30 000 000 SDR dla Polskiej Agencji Żeglugi Powietrznej.",
+     "o3": "Takie rozporządzenie nie istnieje – data „31 czerwca” jest niemożliwa, bo czerwiec ma 30 dni, a wśród rozporządzeń w sprawie obowiązkowego OC nie ma aktu dotyczącego podmiotów zarządzających rurociągami gazowymi."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 9 grudnia 2013 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy wykonującego działalność gospodarczą w zakresie usług ochrony osób i mienia",
+      "slug": "rozp_2013_1550",
+      "provision": "§ 4 ust. 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2013/1550",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 14 września 2011 r. w sprawie minimalnej sumy gwarancyjnej obowiązkowego ubezpieczenia odpowiedzialności cywilnej osoby eksploatującej urządzenie jądrowe",
+      "slug": "rozp_2011_1217",
+      "provision": "§ 2",
+      "url": "https://eli.gov.pl/eli/DU/2011/1217",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej",
+      "slug": "rozp_2013_67",
+      "provision": "§ 4–8",
+      "url": "https://eli.gov.pl/eli/DU/2013/67",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 4 ust. 1–3 rozporządzenia z 9.12.2013 r. (Dz.U. 2013 poz. 1550) – progi 20 000/25 000/40 000/50 000 euro i kurs euro NBP – zgodne; rozporządzenie jądrowe z 14.09.2011 r. § 2 – 400 000 SDR; rozporządzenie lotnicze z 27.12.2012 r. § 4–7 – wyłącznie SDR (4694 SDR, 30 000 000 SDR potwierdzone), § 8 – kurs SDR. Wszystkie trzy akty obowiązują (ELI: IN_FORCE). Wyszukiwanie w API ELI po „rurociąg” (23 akty) nie zwraca rozporządzenia o OC podmiotów zarządzających rurociągami gazowymi."
+    }
+   }
+  }
+ ]
+}

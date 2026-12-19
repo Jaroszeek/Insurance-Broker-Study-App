@@ -1,0 +1,85 @@
+{
+ "batch": 88,
+ "results": [
+  {
+   "id": "q_000779",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o2 poprawna (art. 94 ust. 1 rozp. 952/2013 – brzmienie zweryfikowane w Dz.U. UE L 269/2013; art. 92 ust. 1 lit. b i art. 94 ust. 2 też się zgadzają). Problemy: (1) Pominięta zmiana prawa: rozporządzenie (UE) 2026/2108 (nowy unijny kodeks celny, Dz.U. UE L z 19.9.2026, w życie 20.9.2026) w art. 284 ust. 1 uchyla rozp. 952/2013, a zgodnie z art. 287 ust. 2 stosuje się je od 21.09.2027 (art. 284 nie jest wśród wyjątków z art. 287 ust. 3). Ta sama reguła przechodzi do art. 199 ust. 1 nowego kodeksu („akredytowana w Unii zgodnie z mającym zastosowanie prawem Unii”). Writer ustawił lawChangeSuspected=false i w notes nazywa wersję 02013R0952-20221212 aktualną bez wzmianki o uchyleniu; tekst w czasie teraźniejszym („UKC to rozporządzenie 952/2013”) zdezaktualizuje się za 9 miesięcy. (2) Zdanie „każdy zakład ubezpieczeń uprawniony do działalności w Unii ... może być gwarantem, bez odrębnego zatwierdzenia” jest przesadzone: art. 94 ust. 3 pozwala organom celnym odmówić uznania zaproponowanego gwaranta, jeśli nie daje pewności zapłaty w terminie; jest to pominięte w tekście dla ucznia (tylko w notes).",
+   "suggestedFix": "W whyCorrect zastąpić zdanie „Oznacza to, że każdy zakład ubezpieczeń ...” zdaniem: „Oznacza to, że zakład ubezpieczeń akredytowany w Unii zgodnie z prawem unijnym może być gwarantem bez odrębnego zatwierdzenia przez organy celne; organy celne mogą jednak odmówić uznania gwaranta, który nie daje pewności zapłaty w terminie (art. 94 ust. 3).” Dodać zdanie: „Od 21 września 2027 r. rozporządzenie 952/2013 zastąpi nowy unijny kodeks celny – rozporządzenie (UE) 2026/2108 (art. 284 i art. 287 ust. 2); tę samą zasadę zawiera jego art. 199 ust. 1.” Ustawić lawChangeSuspected=true z lawChangeNote o rozp. 2026/2108 (stosowanie od 21.09.2027, treść reguły bez zmian) i dodać źródło: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32026R2108, art. 199 ust. 1, art. 284, art. 287."
+  },
+  {
+   "id": "q_000792",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano w OWU Warty C8392 (od 17.05.2026): § 9 ust. 1 (OC deliktowa za szkody osobie trzeciej w bezpośrednim związku z robotami), § 2 pkt 47–49 i 55 (inwestor, wykonawca, podwykonawca), § 12 ust. 1 pkt 4 i ust. 2 pkt 3, § 6 ust. 3 pkt 1; oraz Chubb I/2026 § 3 ust. 3 i § 13 ust. 1–2. Wszystkie cytaty i odesłania się zgadzają; uzasadnienia dla o1, o3, o4 poprawne.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000797",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Zweryfikowano: ustawa o dozorze technicznym (t.j. Dz.U. 2024 poz. 1194) art. 4 pkt 1 i art. 14 ust. 1 (późniejsza zmiana tylko Dz.U. 2026 poz. 252); OWU Warty C8042 (od 17.05.2026) § 21 ust. 1, 2, 4, 7, § 17 ust. 2 pkt 3, § 7 ust. 2; Chubb MU I/2026 § 13 ust. 1 pkt 2 i § 11 ust. 2 pkt 3 – treść zgodna z opisem. Uzasadnienia dla o1–o3 poprawne.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000799",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o4 poprawna; § 7 ust. 2 pkt 1 i § 2 pkt 40 OWU Warty C8392, § 6 ust. 3 pkt 4, klauzula 119 (klauzula dodatkowa) oraz Chubb § 9 ust. 1 pkt 1 i ust. 5 zgadzają się. Błąd: summary twierdzi, że koszty uprzątnięcia pozostałości po szkodzie „są ubezpieczone tylko wtedy, gdy włączono je do umowy”, a whyCorrect przedstawia je jako ubezpieczane „osobną klauzulą”. W cytowanych OWU Warty C8392 jest odwrotnie: klauzula kosztów uprzątnięcia jest klauzulą podstawową, objętą automatycznie zakresem ubezpieczenia (§ 5 ust. 5 pkt 3: limit 10% wartości szkody, nie więcej niż 500 000 zł), i to ponad sumę ubezpieczenia (§ 5 ust. 6). Tylko w OWU Chubb jest to klauzula dodatkowa. Uogólnienie wprowadza ucznia w błąd i jest sprzeczne z własnym źródłem.",
+   "suggestedFix": "Summary: „Suma ubezpieczenia robót w sekcji I polisy CAR powinna odpowiadać pełnej wartości kontraktu (wartości odtworzeniowej robót, łącznie z robotami tymczasowymi), a koszty uprzątnięcia pozostałości po szkodzie są ubezpieczane w ramach odrębnego limitu.” W whyCorrect zdanie o uprzątnięciu zastąpić: „Koszty uprzątnięcia pozostałości po szkodzie mają w OWU odrębny limit: w OWU Warty C8392 są objęte automatycznie, ponad sumę ubezpieczenia, do 10% wartości szkody, nie więcej niż 500 000 zł (§ 5 ust. 5 pkt 3 i ust. 6), a w OWU Chubb – klauzulą dodatkową z limitem określonym w polisie; stąd zastrzeżenie „o ile są objęte”.” Do źródeł Warty dodać § 5 ust. 5 pkt 3 i ust. 6."
+  },
+  {
+   "id": "q_000800",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Treść poprawna: art. 10 ust. 1 i 2, art. 4 pkt 4, art. 122 ust. 1 ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783, rozdział 1 „Przepisy ogólne”) oraz art. 22⁷ ust. 1 i 4 ustawy o radcach prawnych zgadzają się. Drobne: w o4 sformułowanie „PBUK zajmuje się ubezpieczeniami OC komunikacyjnymi w ruchu międzynarodowym” jest luźne – PBUK nie prowadzi działalności ubezpieczeniowej, tylko jest biurem narodowym (zadania z art. 122 ust. 1).",
+   "suggestedFix": "Opcjonalnie w o4: „PBUK to biuro narodowe zakładów ubezpieczeń OC komunikacyjnego, które zajmuje się sprawami międzynarodowego ruchu pojazdów, m.in. wystawia dokumenty ubezpieczeniowe ważne w innych państwach (art. 122 ust. 1 pkt 1 ...).”"
+  },
+  {
+   "id": "q_000802",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o3 poprawna; Chubb I/2026 § 4 pkt 1, § 6 ust. 2 pkt 2, § 6 ust. 6 pkt 2, § 6 ust. 7 pkt 5 zweryfikowane. Problemy: (1) Cytowane OWU PZU (UZ/9/2016 ze zm. UZ/215/2018) są nieaktualne – PZU stosuje OWU mienia od ognia i innych żywiołów ustalone uchwałą UZ/333/2020 ze zm. UZ/296/2023, gdzie definicja uderzenia pioruna to § 2 pkt 60, a lista zdarzeń to § 4 ust. 2 pkt 3. Odesłania „§ 2 pkt 47” i „§ 4 ust. 2 pkt 1 lit. b” wskazują przepisy wersji zastąpionej. (2) Zdanie „Tak samo zakres podstawowy budują OWU UNIQA ... i PZU ...” jest nieprecyzyjne co do PZU: OWU PZU nie mają zakresu podstawowego – przewidują warianty „od ryzyk nazwanych” i „od wszystkich ryzyk” (§ 4 ust. 1), a piorun jest jednym z ok. 20 zdarzeń wariantu od ryzyk nazwanych. (3) Aktualność OWU UNIQA z 2021 r. niepotwierdzona (writer sam to przyznaje w notes), a tekst dla ucznia przytacza je bez zastrzeżenia.",
+   "suggestedFix": "Zastąpić zdanie o UNIQA i PZU zdaniem: „Także w innych OWU uderzenie pioruna jest samodzielnym zdarzeniem losowym obok ognia, np. w wariancie od ryzyk nazwanych OWU PZU mienia od ognia i innych żywiołów (UZ/333/2020 ze zm. UZ/296/2023, § 4 ust. 2 pkt 3).” W ostatnim zdaniu: „definicja w § 2 pkt 60 OWU PZU „z wyłączeniem przepięcia””. Źródło PZU podmienić na aktualną wersję (po sprawdzeniu na pzu.pl); źródło UNIQA usunąć albo zastąpić aktualną wersją. W o1 można zostawić tylko odesłanie do Chubb § 6 ust. 2."
+  },
+  {
+   "id": "q_000803",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. § 4 ust. 1 i 2 rozporządzenia MF z 26.04.2019 (Dz.U. 2019 poz. 802) oraz art. 186 ust. 3 i 4 ustawy o gospodarce nieruchomościami (t.j. Dz.U. 2026 poz. 399; późniejsze zmiany nie dotyczą art. 186) zweryfikowane; cytat dosłowny; brak zmian rozporządzenia.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000811",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o2 poprawna (art. 33 pkt 2 ustawy o ubezpieczeniach obowiązkowych, t.j. Dz.U. 2026 poz. 783; zmiana Dz.U. 2025 poz. 1843 dodała tylko pkt 12 i nowe brzmienie art. 33a). Art. 8 ust. 4 poprawnie opisany. Nieprecyzyjne uzasadnienie: „wyrejestrowany pojazd nie może poruszać się po drogach, więc obowiązek ubezpieczenia OC przestaje go dotyczyć”. Według art. 23 ust. 1 obowiązek dotyczy posiadacza pojazdu mechanicznego za szkody związane z jego ruchem, a „ruch pojazdu” to każde użycie zgodne z funkcją środka transportu, niezależnie od terenu (art. 2 ust. 1 pkt 12b), a definicja pojazdu mechanicznego (pkt 10) nie wymaga rejestracji. Z rejestracją ustawa wiąże obowiązek nieprzerwanej ochrony przez cały okres rejestracji (art. 23 ust. 1a). Zdanie sugeruje, że wyrejestrowany pojazd nigdy nie wymaga OC – to może wprowadzić w błąd przy pytaniach o użycie niezarejestrowanego pojazdu.",
+   "suggestedFix": "Zastąpić ostatnie zdanie whyCorrect: „Ma to sens, bo obowiązek posiadania nieprzerwanej ochrony OC wiąże się z okresem, w którym pojazd jest zarejestrowany (art. 23 ust. 1a), a wyrejestrowany pojazd nie może legalnie poruszać się po drogach publicznych.” Ewentualnie dodać źródło art. 23 ust. 1a."
+  },
+  {
+   "id": "q_000812",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Rozporządzenie MF z 11.12.2003 (Dz.U. 2003 nr 220 poz. 2174): § 2 ust. 1, ust. 2 pkt 4, 5 i 7 oraz ust. 3 zgodne z tekstem; art. 6 ust. 2 ustawy o samorządach zawodowych (t.j. Dz.U. 2025 poz. 1783; zmiana Dz.U. 2026 poz. 1161 nie dotyczy art. 6) i art. 12 ust. 1 Prawa budowlanego zgodne. Rozporządzenie obowiązuje bez zmian.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000814",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Art. 30 ust. 1 i 2 oraz art. 2 ust. 1 pkt 6 ustawy o ubezpieczeniach obowiązkowych oraz art. 80d ust. 2, 3, 3a pkt 1 i ust. 4 pkt 3 Prawa o ruchu drogowym zweryfikowane; późniejsza zmiana Dz.U. 2025 poz. 1734 dotyczy tylko ust. 5b–5c; pozostałe nowelizacje nie dotyczą opłaty ewidencyjnej.",
+   "suggestedFix": ""
+  }
+ ]
+}

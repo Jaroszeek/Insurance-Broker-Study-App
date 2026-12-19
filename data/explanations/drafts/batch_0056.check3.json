@@ -1,0 +1,21 @@
+{
+ "batch": 56,
+ "results": [
+  {
+   "id": "q_000633",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 5 mln zł potwierdzona (art. 824 § 1 KC; OWU PZU § 18 ust. 1 pkt 1, § 19 ust. 1, 4, 5, 11, 13; Chubb I/2026 § 15 ust. 2, § 16 ust. 2; Generali § 9 ust. 1 pkt 3, § 27 ust. 2, § 28 – wszystkie sprawdzone w świeżo pobranych PDF; klucz KNF 13.10.2020 zestaw I pyt. 33 = szkoda częściowa zgodnie z q_001910). Błąd: zdanie 4 whyCorrect „Proporcja realnie obniża odszkodowanie poniżej sumy ubezpieczenia przy szkodzie częściowej (np. szkoda 2 mln zł × 5/8 = 1,25 mln zł)” źle opisuje mechanizm – przy szkodzie 2 mln zł wypłata bez proporcji (2 mln zł) i tak jest poniżej sumy ubezpieczenia; proporcja obniża odszkodowanie poniżej wysokości szkody, nie „poniżej sumy ubezpieczenia”. To samo zdanie przypisuje KNF uzasadnienie („i dlatego KNF … wiąże”), którego klucz nie zawiera – klucz pokazuje tylko wybór odpowiedzi „szkoda częściowa”. Drobne: wyjaśnienie dla 4 mln zł mogłoby dodać, że ta kwota to też suma ubezpieczenia minus 20% zużycia (5 mln × 80%), analogicznie do q_000639.",
+   "suggestedFix": "Zastąpić zdanie 4 whyCorrect: „Realnie proporcja zmniejsza odszkodowanie dopiero przy szkodzie częściowej – wypłata jest wtedy niższa od samej szkody (np. szkoda 2 mln zł × 5/8 = 1,25 mln zł) – co jest zgodne z kluczem KNF do pytania egzaminacyjnego z 13.10.2020 r., w którym zasadę proporcji powiązano ze szkodą częściową.” Opcjonalnie w o1 dopisać: „Tę samą kwotę daje błędne odjęcie 20% zużycia od sumy ubezpieczenia (5 mln × 80%).”"
+  },
+  {
+   "id": "q_000639",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 4,8 mln zł potwierdzona: art. 824 § 1 i art. 824[1] § 1 KC (t.j. DU/2026/795, późniejsza zmiana DU/2026/507 ich nie dotyczy), OWU PZU § 2 pkt 74, § 18 ust. 1 pkt 3, § 19 ust. 10; Chubb I/2026 § 2 ust. 19 pkt 3, § 15 ust. 4, § 16 ust. 3 – brzmią jak podano. Rachunki 8 × 60% = 4,8 i 4,8 × 5/8 = 3 poprawne; wszystkie trzy błędne opcje omówione trafnie. Tylko styl: zdanie 2 whyCorrect ma podwójne „czyli” i utożsamia granicę „faktycznej wartości mienia” z „wysokością faktycznej szkody” – to prawda tylko przy szkodzie całkowitej (tak jest w pytaniu).",
+   "suggestedFix": "Zdanie 2 whyCorrect, np.: „Suma ubezpieczenia 5 mln zł jest wyższa od tej wartości, czyli występuje nadubezpieczenie, a wtedy ubezpieczyciel odpowiada tylko do wartości, według której ustalono sumę ubezpieczenia – tu rzeczywistej, 4,8 mln zł (§ 19 ust. 10 OWU PZU); OWU Chubb mówią o granicy faktycznej szkody, która przy szkodzie całkowitej jest tej wartości równa (§ 16 ust. 3).”"
+  }
+ ]
+}

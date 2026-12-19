@@ -1,0 +1,629 @@
+{
+ "batch": 69,
+ "questions": [
+  {
+   "id": "q_000641",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ryzyko moralne (ang. moral hazard, po polsku często „pokusa nadużycia”) to skłonność osoby chronionej ubezpieczeniem do mniej ostrożnego zachowania, a nawet do celowego wywoływania szkód, bo ich skutki finansowe poniesie ubezpieczyciel.",
+    "whyCorrect": "Moral hazard opisuje zmianę zachowania, która pojawia się wtedy, gdy ryzyko przejął ktoś inny, tu zakład ubezpieczeń. M. Romanowski w „Wiadomościach Ubezpieczeniowych” (PIU, nr 1/2025) opisuje hazard moralny – zjawisko „zwane w Polsce zwodniczo pokusą nadużycia” – jako sytuację, w której ktoś podejmuje większe ryzyko, bo jego koszty ponosi inna osoba. Według autora osoba, która przeniosła ryzyko na ubezpieczyciela, wykazuje tendencję do mniejszej dbałości o zapobieganie zdarzeniu, a w skrajnych przypadkach celowo je wywołuje, na przykład podpala dom, by dostać odszkodowanie. Autor przypomina też, że angielscy ubezpieczyciele już pod koniec XIX wieku używali tego pojęcia na opisanie defraudacji wynikającej z niemoralnych zachowań. Opis „skłonności do mniej ostrożnych działań lub wywoływania szkód z powodu posiadania ubezpieczenia” oddaje więc dokładnie to pojęcie. W polskich podręcznikach spotyka się węższy podział: hazard moralny to nieuczciwość i inne negatywne cechy charakteru, a zwykłe niedbalstwo wywołane świadomością posiadania ochrony to osobny hazard motywacyjny; w szerokim, ekonomicznym znaczeniu moral hazard obejmuje oba zjawiska.",
+    "whyOthersWrong": {
+     "o2": "Zwiększone ryzyko wynikające z cech fizycznych przedmiotu ubezpieczenia (np. palnej konstrukcji budynku) to hazard fizyczny. Dotyczy on rzeczy i warunków zewnętrznych, a nie zachowania człowieka, który ma ubezpieczenie.",
+     "o3": "Działanie sił natury (powódź, huragan, grad) to źródło szkody, czyli niebezpieczeństwo (ang. peril), a nie ryzyko moralne. Nie ma ono nic wspólnego z postawą ubezpieczonego wywołaną posiadaniem ochrony.",
+     "o4": "Weryfikacja AML to obowiązki z ustawy o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu, które w ubezpieczeniach ciążą na zakładach ubezpieczeń wykonujących działalność w dziale I, czyli w ubezpieczeniach na życie, oraz – z wyjątkami – na pośrednikach działających w zakresie tych ubezpieczeń (art. 2 ust. 1 pkt 8 i 9 tej ustawy). Pominięcie tych procedur to naruszenie przepisów przez taki podmiot, a nie pojęcie z oceny ryzyka ubezpieczeniowego; ryzyko moralne dotyczy zachowania ubezpieczonego."
+    },
+    "sources": [
+     {
+      "act": "M. Romanowski, „Umowa ubezpieczenia w Kodeksie cywilnym fasadą umowy nazwanej”, Wiadomości Ubezpieczeniowe 1/2025 (Polska Izba Ubezpieczeń), doi:10.33995/wu2025.1.1",
+      "slug": null,
+      "provision": "s. 14–16 (fragment o hazardzie moralnym)",
+      "url": "https://piu.org.pl/wp-content/uploads/2025/05/WU-2025-01_01_Romanowski.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Encyklopedia Zarządzania (mfiles.pl), hasło „Ryzyko ubezpieczeniowe” (aut. U. Jabłońska, M. Postawa; bibliografia m.in. J. Monkiewicz (red.), Podstawy ubezpieczeń, Poltext 2003; W. Ronka-Chmielowiec (red.), Ubezpieczenia, C.H. Beck 2016)",
+      "slug": null,
+      "provision": "sekcja „Czynniki ryzyka ubezpieczeniowego” – kategorie hazardu (fizyczny, moralny, motywacyjny)",
+      "url": "https://mfiles.pl/pl/index.php/Ryzyko_ubezpieczeniowe",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 1 marca 2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (t.j. Dz.U. 2025 poz. 644)",
+      "slug": "ustawa_aml",
+      "provision": "art. 2 ust. 1 pkt 8 i 9",
+      "url": "https://eli.gov.pl/eli/DU/2018/723",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik – dział I „Ubezpieczenia na życie”",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź (pokusa nadużycia) jedyna pasująca; pozostałe trzy opisy to hazard fizyczny, niebezpieczeństwo (peril) i naruszenie obowiązków AML. Sprawdzono w oryginale: Romanowski, WU 1/2025 (PDF, HTTP 200), s. 14–16 – cytat „zwane w Polsce zwodniczo pokusą nadużycia” dosłowny; „podejmuje większe ryzyko, ponieważ inna osoba ponosi koszty”; „tendencję do mniejszej dbałości”; spalenie domu; defraudacja „w późnych latach XIX wieku”. Encyklopedia Zarządzania (HTTP 200): sekcja „Czynniki ryzyka ubezpieczeniowego”, trzy kategorie hazardu, „Niebezpieczeństwo (peril) – przyczyna lub źródło straty”, autorzy i bibliografia zgodne. Art. 2 ust. 1 pkt 8 i 9 ustawy AML (research/law/ustawa_aml/text.txt, t.j. DU/2025/644) brzmi jak opisano (zakłady ubezpieczeń działu I; pośrednicy w zakresie działu I z wyłączeniem agenta jednego zakładu niepobierającego składek ani kwot należnych klientowi); zmiany DU/2025/1669 (art. 72), DU/2026/875 (art. 129f, od 1.01.2027) i DU/2026/1206 (art. 2 ust. 1 pkt 1 i art. 89, od 11.01.2027) nie dotyczą pkt 8 i 9. Załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej (t.j. DU/2025/1526): „DZIAŁ I Ubezpieczenia na życie” – zgodne. Rozróżnienie hazard moralny / motywacyjny spójne z kluczem KNF do q_001003. Forma: summary 1 zdanie, whyCorrect 6 zdań, brak odwołań do liter."
+    }
+   }
+  },
+  {
+   "id": "q_000686",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ujęciu słownika Polskiej Izby Ubezpieczeń PML (Probable Maximum Loss) to najwyższa prawdopodobna szkoda przy normalnym funkcjonowaniu zainstalowanych zabezpieczeń, a nie wartość całego mienia ani szkoda przy awarii wszystkich zabezpieczeń.",
+    "whyCorrect": "Słownik pojęć Polskiej Izby Ubezpieczeń (PIU) definiuje PML jako najwyższą prawdopodobną szkodę, która może zaistnieć, uwzględniając normalne funkcjonowanie zainstalowanych zabezpieczeń: ścian ogniowych, tryskaczy (automatycznej instalacji gaśniczej) i czasu reakcji straży pożarnej. Tej definicji niemal dosłownie odpowiada opis prawdopodobnej maksymalnej szkody przy założeniu prawidłowego działania systemów zabezpieczeń. Definicje PML nie są jednak jednolite: austriacka encyklopedia VersicherungsWiki i M. Korn („Risk & Insurance”, 2018) wiążą PML z niekorzystnymi okolicznościami, np. awarią instalacji tryskaczowej, a scenariusz z działającymi zabezpieczeniami nazywają odpowiednio EML (Estimated Maximum Loss) i NLE (Normal Loss Expectancy). Dr P. Sikora, omawiając to pytanie (egzamin z 9.09.2025 r.), zauważył, że wcześniejsze pytania egzaminacyjne zakładały w PML awarię zabezpieczeń aktywnych, takich jak tryskacze, a opis z działającymi wszystkimi zabezpieczeniami pasowałby raczej do EML, choć brzmi jak definicja PIU. W innych pytaniach, zwłaszcza rachunkowych, trzeba więc sprawdzać, którego ujęcia PML wymaga treść, ale tutaj ta odpowiedź jest najlepiej uzasadniona, bo pozostałe trzy opisy nie pasują do PML przy żadnej z tych definicji.",
+    "whyOthersWrong": {
+     "o1": "Całkowita wartość mienia narażonego na pożar to ekspozycja, którą M. Korn nazywa sumą narażoną (Amount Subject), a nie szacunek szkody. PML może być od niej niższy, bo uwzględnia zabezpieczenia i oddzielenia pożarowe; równa się jej tylko wtedy, gdy nic nie ogranicza pożaru.",
+     "o3": "Ten opis sam nazywa się „maksymalną możliwą szkodą”, czyli tłumaczeniem Maximum Possible Loss (MPL) – scenariusza najgorszego, a nie prawdopodobnego. PML, jak wskazuje jego nazwa i definicja PIU, dotyczy szkody prawdopodobnej, przy uwzględnieniu istniejących zabezpieczeń.",
+     "o4": "Opis optymalnych warunków i pełnej sprawności zabezpieczeń, które wykluczają powstanie szkody, nie jest żadną miarą szkody. PML szacuje wielkość szkody, która może się zdarzyć, a nie zakłada, że szkody w ogóle nie będzie."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, Słownik pojęć, hasło „PML (Probable Maximum Loss)”",
+      "slug": null,
+      "provision": "hasło „PML (Probable Maximum Loss)”",
+      "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „PML – Probable Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „PML – Probable Maximum Loss” (niekorzystne, ale nie skrajne okoliczności; przykład awarii instalacji tryskaczowej)",
+      "url": "https://www.versicherungswiki.at/pml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami, „Normalschaden”)",
+      "url": "https://www.versicherungswiki.at/eml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+      "slug": null,
+      "provision": "definicje NLE, PML, MFL, EML, MPL i AS",
+      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+      "slug": null,
+      "provision": "część „PML – po raz drugi” (omówienie pytania nr 35)",
+      "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Słownik PIU (HTTP 200) – definicja dosłownie jak w tekście („najwyższa prawdopodobna szkoda, która może zaistnieć, uwzględniając normalne funkcjonowanie zainstalowanych zabezpieczeń (ścian ogniowych, tryskaczy, czasu reakcji straży pożarnej)”). VersicherungsWiki PML (niekorzystne, ale nie skrajne okoliczności; przykład awarii instalacji tryskaczowej) i EML (działające środki, „Normalschaden”), Korn (NLE – wszystkie zabezpieczenia działają; PML – niesprawność zwykle jednej instalacji tryskaczowej, „not total shutdown of all protection systems”; AS), wpis dr. P. Sikory z 23.09.2025, część „PML – po raz drugi” (pyt. 35: wcześniejsze pytania zakładały w PML awarię zabezpieczeń czynnych; opis z działaniem wszystkich wskazywałby na EML; podobna definicja w słowniku PIU) – wszystko zgodne z tekstem. Spór o definicję ujawniony, tekst nie przesadza z pewnością. Odpowiedź utrzymuje się przez eliminację: pozostałe trzy opisy (wartość całego mienia; „maksymalna możliwa szkoda” przy awarii wszystkich zabezpieczeń; brak szkody) nie opisują Probable Maximum Loss w żadnym z cytowanych ujęć, a sam dr Sikora wiąże treść wybranej odpowiedzi z definicją PIU – dlatego answerUncertain=false. Drobne (bez wpływu na poprawność): u Korna Amount Subject to wartość narażona „in a given fire area” (w danej strefie pożarowej), a nie wartość całego mienia – tekst pomija to dookreślenie. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, brak liter)."
+    }
+   }
+  },
+  {
+   "id": "q_000731",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "needs_review",
+   "statusNote": "Odpowiedź zmieniono po kontroli, a KNF nie opublikowała klucza – źródła nie rozstrzygają jej jednoznacznie.",
+   "reviewNote": "Sprawdzający zakwestionował zgodną odpowiedź obu rozwiązujących; poprawka zmieniła odpowiedź (KNF nie opublikowała klucza).",
+   "explanation": {
+    "summary": "Awaria instalacji tryskaczowej zamontowanej na połowie powierzchni to w przyjętym tu ujęciu całkowita awaria jedynej opisanej ochrony aktywnej, czyli scenariusz Maximum Possible Loss (MPL, maksymalna możliwa szkoda) – z zastrzeżeniem, że pytanie jest sporne, a KNF nie opublikowała klucza.",
+    "whyCorrect": "Zabezpieczenia aktywne to urządzenia i służby, które muszą zadziałać w chwili pożaru (np. tryskacze, czyli automatyczna instalacja gaśnicza), a pasywne to elementy budynku i odległości, które ograniczają pożar same z siebie (np. ściany oddzielenia przeciwpożarowego). W pytaniu instalacja tryskaczowa jest jedynym opisanym zabezpieczeniem aktywnym i nie zadziała, a to, że obejmuje tylko połowę powierzchni, nie oznacza częściowej awarii, lecz brak jakiejkolwiek ochrony aktywnej w obiekcie. M. Korn („Risk & Insurance”, 2018) wiąże PML z niesprawnością zwykle tylko jednej instalacji tryskaczowej, a Maximum Possible Loss przyrównuje do scenariusza MFL (Maximum Foreseeable Loss), w którym tryskacze nie działają, a pożar zatrzymuje dopiero ściana ogniowa lub odległość. Serwis TestyNaBrokera (1.05.2026) podaje, powołując się na przekazaną przez zdających odpowiedź Komisji Egzaminacyjnej KNF na odwołanie, że opis z tego pytania i z niemal identycznego pytania z lutego 2026 r. oznacza całkowitą awarię instalacji zamontowanej na połowie obiektu, czyli MPL. Ten sam serwis zastrzega jednak, że według zdających w lipcu 2025 r. mogła być uznawana także odpowiedź PML, a dr P. Sikora i część źródeł zagranicznych (VersicherungsWiki, WTW) łączą awarię tryskaczy właśnie z PML, dlatego odpowiedź jest robocza.",
+    "whyOthersWrong": {
+     "o1": "Estimated Maximum Loss (EML, szacowana maksymalna szkoda) w ujęciu austriackiej encyklopedii VersicherungsWiki i omówień egzaminu (dr P. Sikora, TestyNaBrokera) zakłada normalne okoliczności i działające zabezpieczenia, w tym tryskacze, więc nie pasuje do scenariusza ich awarii. Część definicji zagranicznych (londyńska definicja ROA – Reinsurance Offices' Association – opisana przez WTW, a także M. Korn) ujmuje EML ostrzej, ale omówienia egzaminu z nich nie korzystają.",
+     "o2": "PML (Probable Maximum Loss, prawdopodobna maksymalna szkoda; w pytaniu nazwę zapisano z błędami) według M. Korna i tabeli TestyNaBrokera zakłada tylko częściową niesprawność ochrony aktywnej, np. zwykle jednej instalacji tryskaczowej, a nie utratę całej ochrony aktywnej. To jednak odpowiedź sporna: VersicherungsWiki, WTW i dr P. Sikora (omówienie bliźniaczego pytania z 24.02.2026 r.) wiążą z PML właśnie awarię tryskaczy, a według relacji zdających w lipcu 2025 r. mogła ona być uznawana.",
+     "o4": "Opisany scenariusz odpowiada jednemu z wymienionych standardów: przy całkowitej awarii jedynej ochrony aktywnej – MPL, a w innym ujęciu – PML. Żadne z cytowanych źródeł nie traktuje awarii tryskaczy jako sytuacji spoza tych standardów."
+    },
+    "sources": [
+     {
+      "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+      "slug": null,
+      "provision": "omówienie pytań 2025_7_id13 (to pytanie) i 2026_02_id46, część „Ważny niuans: niespójność między 2025 a 2026” oraz tabela „Hierarchia EML/PML/MPL”",
+      "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+      "slug": null,
+      "provision": "definicje PML, MFL, EML i MPL",
+      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+      "slug": null,
+      "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (omówienie pytania nr 46 o tryskaczach na połowie powierzchni)",
+      "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „PML – Probable Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „PML – Probable Maximum Loss” (przykład awarii instalacji tryskaczowej)",
+      "url": "https://www.versicherungswiki.at/pml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami, „Normalschaden”)",
+      "url": "https://www.versicherungswiki.at/eml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions: „Estimated Maximum Loss (EML)”, „Probable Maximum Loss (PML)”, „Possible Maximum Loss (PML)”",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "low",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; odpowiedź Maximum Possible Loss jest najlepiej uzasadniona, ale źródła jej nie rozstrzygają (brak klucza KNF, relacja z drugiej ręki, sprzeczne definicje) – status needs_review właściwy, a tekst uczciwie to ujawnia. Sprawdzono w oryginale: wpis TestyNaBrokera z 1.05.2026 (HTTP 200) – wymienia 2025_7_id13 i 2026_02_id46, „Z odpowiedzi KNF na odwołanie wynika jednak bezpośrednio…”, zastrzeżenie o lipcu 2025 r. („mogła być uznawana również odpowiedź B) Probably Maximus Loss”), tabela (obraz): PML – aktywne „większość działa, część zawodzi”, MPL – „żadne nie działają”, pasywne „działają w ograniczony sposób”; Korn (PML – niesprawność zwykle jednej instalacji tryskaczowej; Maximum Possible Loss „more akin to the MFL”; MFL – tryskacze nie działają, pożar zatrzymuje ściana ogniowa lub odległość); dr P. Sikora 16.03.2026 (pyt. 46 – awaria tryskaczy to PML, postulat przyznania punktu za PML); VersicherungsWiki PML/EML; WTW (kopia w Internet Archive, HTTP 200): PML – nieskuteczne tryskacze i sygnalizacja pożaru, EML wg ROA – awaria tryskaczy. Wszystko zgodne. Za MPL dodatkowo przemawiają późniejsze pytania z puli (q_000220: „jedyne zabezpieczenie aktywne … w ogóle nie zadziała”; q_000562: częściowe zadziałanie tryskaczy = PML; q_000583). Drobne: drugie zdanie whyCorrect podaje w trybie oznajmującym, że w obiekcie nie ma „jakiejkolwiek ochrony aktywnej” – pytanie tego nie mówi (to interpretacja przypisana niżej Komisji); zastrzeżenie „w przyjętym tu ujęciu” jest tylko w summary. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, brak liter)."
+    }
+   }
+  },
+  {
+   "id": "q_000767",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "needs_review",
+   "statusNote": "Odpowiedź zmieniono po kontroli, a KNF nie opublikowała klucza – źródła nie rozstrzygają jej jednoznacznie.",
+   "reviewNote": "Sprawdzający zakwestionował zgodną odpowiedź obu rozwiązujących; poprawka zmieniła odpowiedź (KNF nie opublikowała klucza).",
+   "explanation": {
+    "summary": "W przyjętym tu ujęciu EML (Estimated Maximum Loss, szacowana maksymalna szkoda) to największa szkoda przy normalnych okolicznościach i działających zabezpieczeniach, czyli scenariusz najbardziej prawdopodobny, a nie najgorszy – z zastrzeżeniem, że KNF nie opublikowała klucza, a definicje rynkowe są sprzeczne.",
+    "whyCorrect": "Austriacka encyklopedia ubezpieczeniowa VersicherungsWiki określa EML jako prawdopodobną maksymalną szkodę przy normalnych okolicznościach i działających środkach ograniczających szkodę – np. gdy tryskacze w czasie pożaru spełniają swoje zadanie – z pominięciem nadzwyczajnych okoliczności („szkoda normalna”). Podobnie referat inżyniera Allianz Global Corporate & Specialty (AGCS) z konferencji IChemE Hazards 29 (2019) opisuje EML jako największą szkodę w normalnych warunkach, z uwzględnieniem urządzeń zabezpieczających i fizycznych systemów ochrony, a scenariusz najgorszy przypisuje odrębnej mierze MFL (Maximum Foreseeable Loss). Tak samo ujmują EML omówienia egzaminu: dr P. Sikora, komentując to pytanie, i tabela serwisu TestyNaBrokera zakładają w EML działanie wszystkich zabezpieczeń, aktywnych i pasywnych. Spośród podanych opisów oddaje to tylko najbardziej prawdopodobny scenariusz, w którym zadziałają zabezpieczenia aktywne (urządzenia, które muszą zadziałać, np. tryskacze) i wszystkie pasywne (elementy budynku, które same ograniczają pożar, np. drzwi ogniotrwałe). Definicje rynkowe są jednak sprzeczne: według artykułu WTW rynek na ogół opiera się na londyńskiej definicji ROA (Reinsurance Offices' Association), która zakłada w EML awarię tryskaczy przy szczelnych ścianach oddzielenia, a M. Korn („Risk & Insurance”, 2018) uznaje EML za podobne do scenariusza najgorszego. Ponadto WTW, AGCS i M. Korn scenariusz z prawidłowo działającymi wszystkimi zabezpieczeniami przypisują osobnej, najłagodniejszej mierze NLE (Normal Loss Expectancy), dlatego wskazaną odpowiedź należy traktować jako roboczą.",
+    "whyOthersWrong": {
+     "o1": "Określenie „maksymalnie najmniej korzystny scenariusz” nie pasuje do EML w ujęciu VersicherungsWiki i AGCS, które wyłączają z EML nadzwyczajne okoliczności, a scenariusz najgorszy przypisują innym miarom (AGCS – MFL, WTW – Possible Maximum Loss, możliwej maksymalnej szkodzie). Bliskie tej treści jest jednak ujęcie londyńskiej definicji ROA (awaria tryskaczy przy wytrzymujących szczelnych ścianach oddzielenia) i M. Korna, według którego EML jest podobne do MFL, czyli scenariusza z niedziałającymi tryskaczami – dlatego to pytanie pozostaje sporne.",
+     "o3": "Żadna z miar zestawionych w artykule WTW ani opisanych przez VersicherungsWiki i AGCS nie zakłada, że zabezpieczenia aktywne, takie jak tryskacze, zadziałają, a zawiodą pasywne. W tych scenariuszach jako pierwsze zawodzą zabezpieczenia aktywne, a pożar najdłużej ograniczają elementy pasywne, np. ściany oddzielenia i odległości.",
+     "o4": "Scenariusz, w którym nie działa żadne zabezpieczenie, ani aktywne, ani pasywne, to najgorszy możliwy przypadek, a cytowane definicje EML wyłączają skrajne zbiegi okoliczności (VersicherungsWiki – nadzwyczajne okoliczności, ROA – katastrofy i rzadkie zbiegi okoliczności). Nawet według ostrzejszej definicji ROA przy liczeniu EML szczelne ściany oddzielenia pożarowego co do zasady wytrzymują pożar."
+    },
+    "sources": [
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „EML – Estimated Maximum Loss” (definicja, przykład z tryskaczami, pominięcie nadzwyczajnych okoliczności – „Normalschaden”)",
+      "url": "https://www.versicherungswiki.at/eml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Grammatika (Allianz Global Corporate & Specialty SE), How does the Insurance Industry use the Principles of Management of Process Safety?, IChemE Hazards 29, Symposium Series No 166, 2019",
+      "slug": null,
+      "provision": "s. 1 – definicje MFL, EML i NLE („The EML is defined as the largest loss to occur under normal conditions where limiting factors… are taken into account”)",
+      "url": "https://www.icheme.org/media/19459/hazards-29-poster-11.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Test egzaminacyjny z dnia 22 kwietnia 2025 r. – część I – wskaźnik PML i EML”, blog.drpawelsikora.pl, 06.05.2025",
+      "slug": null,
+      "provision": "fragment o pytaniu nr 31 (EML – zadziałanie wszystkich zabezpieczeń, czynnych i biernych)",
+      "url": "https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+      "slug": null,
+      "provision": "tabela „Hierarchia EML/PML/MPL” (EML: aktywne – wszystkie działają, pasywne – działają)",
+      "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions: „Normal Loss Expectancy (NLE)”, „Maximum Foreseeable Loss (MFL)”, „Estimated Maximum Loss (EML)”, „Probable Maximum Loss (PML)”, „Possible Maximum Loss (PML)”",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+      "slug": null,
+      "provision": "definicje NLE, MFL i EML",
+      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none co do treści; odpowiedź („najbardziej prawdopodobny scenariusz, zadziałają aktywne i wszystkie pasywne”) najlepiej uzasadniona, lecz bez klucza KNF i przy sprzecznych definicjach rynkowych – needs_review właściwe, tekst nie przesadza z pewnością. Sprawdzono w oryginale: VersicherungsWiki EML („mit normalen Risikoumständen und unter Berücksichtigung von funktionierenden Schadenminderungsmaßnahmen”, tryskacze „ihren Dienst verrichten”, „Normalschaden”); AGCS / IChemE Hazards 29, s. 1 („The EML is defined as the largest loss to occur under normal conditions where limiting factors, such as safety devices, physical protection systems and human factors, are taken into account”; MFL – „most unfavourable circumstances”; NLE – wszystkie systemy działają prawidłowo); dr P. Sikora 6.05.2025 (pyt. 31: EML – zadziałanie wszystkich zabezpieczeń, czynnych i biernych); tabela TnB (EML: aktywne wszystkie działają, pasywne działają); WTW Appendix 1 (EML wg ROA: tryskacze zawodzą, szczelne ściany ogniowe wytrzymują, wyłączone katastrofy i rzadkie zbiegi okoliczności; NLE – wszystkie środki działają; Possible Maximum Loss – splot najbardziej niekorzystnych okoliczności); Korn (EML „similar to the MFL”). Wszystkie przypisania zgodne; kontrargumenty (ROA, Korn, NLE) ujawnione. Spójne z q_000826 z tego samego egzaminu, z kluczem KNF do q_001414 i z późniejszym q_000242. Forma: summary 1 zdanie, whyCorrect 6 zdań (długich, ale poprawnych), brak liter."
+    }
+   }
+  },
+  {
+   "id": "q_000826",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "needs_review",
+   "statusNote": "Odpowiedź zmieniono po kontroli, a KNF nie opublikowała klucza – źródła nie rozstrzygają jej jednoznacznie.",
+   "reviewNote": "Sprawdzający zakwestionował zgodną odpowiedź obu rozwiązujących; poprawka zmieniła odpowiedź (KNF nie opublikowała klucza).",
+   "explanation": {
+    "summary": "W tym pytaniu PML rozwinięto jako Possible Maximum Loss (możliwa maksymalna szkoda), czyli scenariusz najbardziej niekorzystny, w którym zabezpieczenia aktywne nie działają, a pożar zatrzymują dopiero zabezpieczenia pasywne – z zastrzeżeniem, że KNF nie opublikowała klucza, a definicje są rozbieżne.",
+    "whyCorrect": "Skrót PML ma dwa rozwinięcia: Probable Maximum Loss (prawdopodobna maksymalna szkoda) i Possible Maximum Loss (możliwa maksymalna szkoda), na co zwraca uwagę austriacka encyklopedia ubezpieczeniowa VersicherungsWiki; pytanie wskazuje wprost to drugie. W pytaniu z kluczem KNF (egzaminy z lat 2019–2024) „PML – możliwa maksymalna szkoda” to największa szkoda, jaka może powstać na skutek splotu najbardziej niekorzystnych okoliczności, więc pasują tu tylko opisy „maksymalnie najmniej korzystnego scenariusza”, a nie scenariusza najbardziej prawdopodobnego. Niemiecki słownik „Versicherungsalphabet” (cytowany w niemieckiej Wikipedii) i artykuł WTW opisują możliwą maksymalną szkodę jako taką, przy której pożar trwa, dopóki nie zabraknie materiału palnego albo nie zatrzymają go przeszkody nie do pokonania. M. Korn („Risk & Insurance”, 2018) przyrównuje zaś Maximum Possible Loss (MPL – inny skrót tej samej możliwej maksymalnej szkody) do scenariusza, w którym tryskacze nie działają, a ogień zatrzymuje dopiero znacząca ściana ogniowa lub odległość. Odpowiada temu opis, w którym zabezpieczenia aktywne (urządzenia, które muszą zadziałać, np. tryskacze) nie działają, a działają jedynie pasywne (elementy budynku, np. drzwi ogniotrwałe); podobnie tabela serwisu TestyNaBrokera zakłada w MPL, że żadne zabezpieczenie aktywne nie działa, a pasywne działają w ograniczony sposób. Wybór między dwoma najgorszymi opisami jest jednak sporny: dr P. Sikora, omawiając to pytanie, wskazał opis, w którym nie działają ani zabezpieczenia aktywne, ani pasywne, a według niezweryfikowanej relacji zdającego za tamten wybór nie przyznano punktu, dlatego odpowiedź jest robocza.",
+    "whyOthersWrong": {
+     "o1": "To scenariusz normalny, a nie najbardziej niekorzystny, więc nie pasuje do możliwej maksymalnej szkody. VersicherungsWiki i omówienia egzaminu (dr P. Sikora, TestyNaBrokera) przypisują go EML (Estimated Maximum Loss, szacowanej maksymalnej szkodzie), a M. Korn – szkodzie w normalnych warunkach (NLE, Normal Loss Expectancy).",
+     "o2": "Częściowe działanie ochrony aktywnej przy sprawnych zabezpieczeniach pasywnych to według M. Korna i tabeli TestyNaBrokera opis prawdopodobnej maksymalnej szkody (Probable Maximum Loss), która zakłada niesprawność zwykle tylko jednej instalacji tryskaczowej. Pytanie dotyczy jednak szkody możliwej (Possible), czyli scenariusza najgorszego, a nie najbardziej prawdopodobnego.",
+     "o4": "Awarię wszystkich zabezpieczeń, także pasywnych, dr P. Sikora uznaje za opis możliwej maksymalnej szkody, a M. Korn pisze skrótowo, że ten scenariusz zakłada brak ochrony, dlatego pytanie jest sporne. Definicje mówiące o zatrzymaniu pożaru przez przeszkody nie do pokonania zakładają jednak, że oddzielenia pożarowe spełniają swoją rolę, a według niezweryfikowanej relacji zdającego ta odpowiedź nie została uznana."
+    },
+    "sources": [
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „PML – Probable Maximum Loss”",
+      "slug": null,
+      "provision": "uwaga, że pod skrótem PML rozumie się także Possible Maximum Loss (największą możliwą szkodę)",
+      "url": "https://www.versicherungswiki.at/pml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami, „Normalschaden”)",
+      "url": "https://www.versicherungswiki.at/eml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, pytania egzaminacyjne dla brokerów (ubezpieczenia), egzamin 13.02.2024, zestaw II (z kluczem odpowiedzi na ostatnich stronach pliku)",
+      "slug": null,
+      "provision": "pyt. 12 „PML – możliwa maksymalna szkoda to:” i klucz odpowiedzi",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Ubezpieczenia_zestaw_II_13022024_88032.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia (de), hasło „Wahrscheinlicher Höchstschaden”; definicja MPL za J. von Fürstenwerth, A. Weiß, Versicherungsalphabet (VA), 2001, s. 430",
+      "slug": null,
+      "provision": "sekcja „Arten” (definicja möglicher Höchstschaden, MPL)",
+      "url": "https://de.wikipedia.org/wiki/Wahrscheinlicher_H%C3%B6chstschaden",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions: „Possible Maximum Loss (PML)”, „Probable Maximum Loss (PML)”, „Estimated Maximum Loss (EML)”",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+      "slug": null,
+      "provision": "definicje NLE, PML, MFL, EML i MPL",
+      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+      "slug": null,
+      "provision": "tabela „Hierarchia EML/PML/MPL”",
+      "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Test egzaminacyjny z dnia 22 kwietnia 2025 r. – część I – wskaźnik PML i EML”, blog.drpawelsikora.pl, 06.05.2025, wraz z komentarzami z 07.05.2025",
+      "slug": null,
+      "provision": "fragment o pytaniu nr 85 oraz komentarz zdającego z 07.05.2025",
+      "url": "https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "low",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none co do treści; odpowiedź („maksymalnie najmniej korzystny scenariusz, żadne aktywne nie działają, działają jedynie pasywne”) najlepiej uzasadniona, ale wybór między dwoma najgorszymi opisami nie jest rozstrzygnięty (brak klucza; dr P. Sikora wskazał wariant „nic nie działa”; relacja zdającego niezweryfikowana) – needs_review właściwe, spór ujawniony w tekście. Sprawdzono: VersicherungsWiki PML (uwaga, że pod „PML” rozumie się też Possible Maximum Loss – największą możliwą szkodę); klucz KNF do pytania „PML – możliwa maksymalna szkoda to:” (q_001414 w questions.json: egzaminy 2019, 2022, 2023, 2024; plik KNF z 13.02.2024 zestaw II, pyt. 12, HTTP 200, klucz na końcu pliku) – „na skutek splotu najbardziej niekorzystnych okoliczności”; de.wikipedia (Versicherungsalphabet 2001, s. 430: „nur durch unüberwindbare Hindernisse oder fehlende brennbare Substanz angehalten”); WTW (Possible Maximum Loss / MPL: pożar trwa do wyczerpania materiału palnego lub zatrzymania przez „impassable obstacles”); Korn (Maximum Possible Loss „more akin to the MFL”; „Possible assumes no protection”); tabela TnB (MPL: aktywne żadne nie działają, pasywne działają w ograniczony sposób); wpis dr. Sikory z 6.05.2025 (pyt. 85 – wskazuje wariant bez żadnych zabezpieczeń) i komentarz zdającego z 7.05.2025 (0 punktów za ten wariant). Wszystko zgodne z tekstem. Za wybraną treścią przemawiają też późniejsze pytania puli (q_000583, q_000003). Forma: summary 1 zdanie, whyCorrect 6 zdań (długich), brak liter."
+    }
+   }
+  },
+  {
+   "id": "q_000851",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "needs_review",
+   "statusNote": "Niezależne rozwiązania dały różne odpowiedzi, a KNF nie opublikowała klucza.",
+   "reviewNote": "Brak klucza KNF; pytanie z egzaminu 22.04.2025 (zestaw I nr 23, zestaw II nr 9). Rozstrzygnięcie: writer (150 mln zł) zamiast solver2 (50 mln zł). Solver2 zakłada, że w PML tryskacze działają – to ujęcie EML; w tym samym teście pytanie o EML (q_000767, przyjęto: działają zabezpieczenia aktywne i pasywne) oraz o PML (q_000826) wymagają odróżnienia PML od EML, a VersicherungsWiki i Sikora (2026) wiążą PML z awarią tryskaczy. Reguła odstęp ≥ wysokość wyższego budynku pochodzi z VdS 2234 pkt 3.3 (zweryfikowano w PDF) i jest spójna z q_000201, q_000368, q_000554. Podanie wysokości w treści (A 18 m > odstęp A–B 15 m; pozostałe odstępy większe od wysokości) wskazuje, że autor pytania oczekiwał tej reguły. Rozbieżność źródeł: Sikora (06.05.2025) uznał pytanie za wieloznaczne, wymienił wszystkie cztery warianty i osobiście skłaniał się ku 100 mln zł (przyjmując „sakramentalne” 10 m i pomijając wysokość; w tekście omyłkowo „B (100 mln)”), dopuszczając 150 mln zł przy zawaleniu się budynku A na budynek B; komentujący zdający (07.05.2025) twierdzi, że poprawne jest 150 mln zł – niezweryfikowane. Status pozostaje needs_review. Dwa niezależne rozwiązania różnią się (KNF nie opublikowała klucza).",
+   "explanation": {
+    "summary": "Przy najbardziej prawdopodobnym odczytaniu zadania uproszczony PML liczy się bez działania tryskaczy, a jeden pożar obejmuje budynki stojące bliżej siebie, niż wynosi wysokość wyższego z nich, więc wynik to 150 mln zł – choć KNF nie opublikowała klucza, a pytanie jest sporne.",
+    "whyCorrect": "W ujęciu przyjętym tu za austriacką encyklopedią VersicherungsWiki, artykułem WTW i dr. P. Sikorą PML zakłada awarię tryskaczy (automatycznej instalacji gaśniczej) przy działających zabezpieczeniach pasywnych, takich jak odległości między budynkami, więc budynek A może spłonąć w całości. Ten sam wynik daje odczytanie skrótu jako Possible Maximum Loss (tak rozwinięto PML w innym pytaniu z tego egzaminu), o ile odstępy między budynkami nadal zatrzymują pożar. Według wytycznych niemieckich ubezpieczycieli VdS 2234 (pkt 3.3) podstawą oceny prawdopodobnej maksymalnej szkody jest kompleks, czyli budynki bez skutecznego oddzielenia. Budynki o wysokości od 5 do 20 m są według tych wytycznych oddzielone, gdy odstęp między nimi jest co najmniej równy wysokości wyższego budynku. Budynek A (18 m) stoi tylko 15 m od budynku B, więc oba tworzą jeden kompleks wart 100 + 50 = 150 mln zł, a budynek C stoi od obu dalej, niż wynosi wysokość wyższego budynku, więc jest osobnym kompleksem (30 mln zł). Przy definicji PML ze słownika Polskiej Izby Ubezpieczeń (PIU), zakładającej normalne działanie tryskaczy, wyszłoby jednak 50 mln zł, a dr P. Sikora uznał pytanie za wieloznaczne i skłaniał się ku 100 mln zł; za 150 mln zł przemawia konstrukcja zadania i niezweryfikowana relacja zdającego.",
+    "whyOthersWrong": {
+     "o1": "Kwota 50 mln zł to wartość samego budynku B, czyli wynik przy założeniu, że tryskacze w budynku A zadziałają i ten budynek nie spłonie. Tak wyszłoby przy definicji, w której zabezpieczenia działają normalnie (słownik Polskiej Izby Ubezpieczeń dla PML; VersicherungsWiki i dr P. Sikora nazywają taki scenariusz EML, Estimated Maximum Loss) – to główna alternatywa, ale przyjęte tu ujęcie PML zakłada awarię tryskaczy.",
+     "o3": "Kwota 180 mln zł to suma wartości wszystkich trzech budynków, czyli założenie, że pożar przeniesie się także przez odstępy między budynkami. Budynek C stoi 25 m od budynku A i 35 m od budynku B, czyli dalej niż wysokość wyższego budynku w każdej z tych par, więc jest odrębnym kompleksem; podanie w zadaniu odległości i wysokości wskazuje, że mają one znaczenie.",
+     "o4": "Kwota 100 mln zł to wartość samego budynku A: słusznie pomija działanie tryskaczy, ale traktuje każdy budynek jako osobne ryzyko, tak jak przy założeniu, że wystarcza odstęp 10 m (tak liczył dr P. Sikora). Odstęp 15 m między budynkiem A o wysokości 18 m a budynkiem B jest jednak mniejszy niż wysokość budynku A, więc według VdS 2234 nie stanowi oddzielenia i oba budynki trzeba liczyć razem."
+    },
+    "sources": [
+     {
+      "act": "VdS Schadenverhütung, VdS 2234 „Brand- und Komplextrennwände. Merkblatt für die Anordnung und Ausführung”, wyd. 2012-07 (06), z uzupełnieniem VdS 2234-S1:2018-01",
+      "slug": null,
+      "provision": "pkt 3.3 „Komplex” (kompleks jako podstawa oceny prawdopodobnej maksymalnej szkody; oddzielenie przestrzenne budynków o wysokości 5–20 m przy odstępie równym wysokości wyższego budynku) oraz pkt 3.4",
+      "url": "https://vds.de/fileadmin/Website_Content_Images/VdS_Publikationen/vds_2234_web.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „PML – Probable Maximum Loss”",
+      "slug": null,
+      "provision": "definicja PML (przykład: awaria instalacji tryskaczowej w czasie pożaru; uwaga o Possible Maximum Loss)",
+      "url": "https://www.versicherungswiki.at/pml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami, „Normalschaden”)",
+      "url": "https://www.versicherungswiki.at/eml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions: „Probable Maximum Loss (PML)” (nieskuteczne tryskacze i sygnalizacja pożaru)",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+      "slug": null,
+      "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (PML a awaria zabezpieczeń aktywnych; zabezpieczenia pasywne, w tym odległości między budynkami większe niż ich wysokość)",
+      "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Test egzaminacyjny z dnia 22 kwietnia 2025 r. – część I – wskaźnik PML i EML”, blog.drpawelsikora.pl, 06.05.2025, wraz z komentarzami z 07.05.2025",
+      "slug": null,
+      "provision": "omówienie pytania nr 23 z zestawu I (to samo pytanie), warianty jego odczytania i komentarz zdającego",
+      "url": "https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, Słownik pojęć, hasło „PML (Probable Maximum Loss)”",
+      "slug": null,
+      "provision": "hasło „PML (Probable Maximum Loss)” (normalne funkcjonowanie zabezpieczeń, w tym tryskaczy)",
+      "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "low",
+    "verdict": "writer_correct",
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; 150 mln zł to odpowiedź najlepiej uzasadniona (konstrukcja zadania, reguła odstęp–wysokość, relacja zdającego, spójność z późniejszymi zadaniami q_000201, q_000368, q_000554), ale wynik zależy od definicji PML i klucza brak – needs_review właściwe, zastrzeżenia są w summary i whyCorrect. Sprawdzono w oryginale: VdS 2234:2012-07 (06) z uzupełnieniem S1:2018-01 (PDF, HTTP 200), pkt 3.3 („Der Komplex ist Grundlage zur Beurteilung des wahrscheinlichen Höchstschadens”; räumliche Komplextrennung: „zwischen Gebäuden mit einer Gebäudehöhe von 5 m bis 20 m gleich der Höhe des höheren Gebäudes”) i pkt 3.4; VersicherungsWiki PML (awaria tryskaczy; uwaga o Possible Maximum Loss); WTW (PML – nieskuteczne tryskacze i sygnalizacja; pożar ogranicza oddzielenie konstrukcyjne); dr P. Sikora 6.05.2025 (cztery możliwe kwoty, „sakramentalne 10 m”, osobiście 100 mln zł) i 16.03.2026; komentarz zdającego z 7.05.2025 (150 mln zł); słownik PIU. Rachunek poprawny: A–B 15 m < 18 m → 100 + 50 = 150; C: 25 m > 18 m i 35 m > 10 m → osobny kompleks. Drobne: stwierdzenie, że odstęp 15 m „według VdS 2234 nie stanowi oddzielenia”, to uproszczenie – pkt 3.4 dopuszcza przy mniejszym odstępie ocenę wykonania ścian zewnętrznych (przy „uproszczonym PML” bez znaczenia dla wyniku). Forma poprawna (summary 1 zdanie, whyCorrect 6 zdań; litery A/B/C to nazwy budynków z treści pytania, nie odpowiedzi)."
+    }
+   }
+  },
+  {
+   "id": "q_000870",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Skłonność do defraudacji (sprzeniewierzenia, wyłudzenia) to cecha charakteru ubezpieczonego, a więc przykład hazardu moralnego.",
+    "whyCorrect": "Hazard to zespół warunków, które zwiększają prawdopodobieństwo szkody lub jej rozmiar; w teorii ubezpieczeń dzieli się go na fizyczny, moralny i motywacyjny, a czasem także prawny. Encyklopedia Zarządzania (hasło „Ryzyko ubezpieczeniowe”, oparte na polskich podręcznikach ubezpieczeń) definiuje hazard moralny jako zespół warunków podmiotowych danej osoby, wyrażających się w negatywnych tendencjach charakterologicznych lub osobowościowych, „takich jak nieuczciwość czy skłonność do defraudacji”. M. Romanowski w „Wiadomościach Ubezpieczeniowych” (PIU, 1/2025) przypomina, że angielscy ubezpieczyciele już w XIX w. używali pojęcia hazardu moralnego właśnie na opisanie defraudacji wynikającej z niemoralnych zachowań. Skłonność do defraudacji jest więc podręcznikowym przykładem hazardu moralnego.",
+    "whyOthersWrong": {
+     "o1": "Hazard prawny wynika z warunków prawnych, np. przepisów lub orzecznictwa, które wpływają na powstanie i zakres odpowiedzialności oraz wysokość szkód. Nie dotyczy cech charakteru ubezpieczonego.",
+     "o2": "Hazard fizyczny to warunki zewnętrzne lub cechy fizyczne (np. palna konstrukcja budynku, składowanie łatwopalnych materiałów), które wpływają na nasilenie przyczyn strat. Nieuczciwość człowieka nie jest cechą fizyczną.",
+     "o4": "Hazard motywacyjny (ang. morale hazard) to obojętność lub niedbalstwo wywołane samą świadomością posiadania ubezpieczenia. Nie zakłada nieuczciwości; skłonność do defraudacji to trwała negatywna cecha charakteru, czyli hazard moralny."
+    },
+    "sources": [
+     {
+      "act": "Encyklopedia Zarządzania (mfiles.pl), hasło „Ryzyko ubezpieczeniowe” (aut. U. Jabłońska, M. Postawa; bibliografia m.in. J. Monkiewicz (red.), Podstawy ubezpieczeń, Poltext 2003; W. Ronka-Chmielowiec (red.), Ubezpieczenia, C.H. Beck 2016)",
+      "slug": null,
+      "provision": "sekcja „Czynniki ryzyka ubezpieczeniowego” – kategorie hazardu (fizyczny, moralny, motywacyjny)",
+      "url": "https://mfiles.pl/pl/index.php/Ryzyko_ubezpieczeniowe",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Romanowski, „Umowa ubezpieczenia w Kodeksie cywilnym fasadą umowy nazwanej”, Wiadomości Ubezpieczeniowe 1/2025 (Polska Izba Ubezpieczeń), doi:10.33995/wu2025.1.1",
+      "slug": null,
+      "provision": "s. 15 (geneza pojęcia hazardu moralnego – defraudacja)",
+      "url": "https://piu.org.pl/wp-content/uploads/2025/05/WU-2025-01_01_Romanowski.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Encyklopedia Zarządzania sprawdzona dosłownie (hazard moralny: „negatywne tendencje charakterologiczne, czy osobowościowe takich jak nieuczciwość czy skłonność do defraudacji”; trzy kategorie hazardu); Romanowski s. 15 (defraudacja, późne lata XIX w.) – zgodne; spójne z pytaniami z kluczem KNF q_001236, q_001251, q_001543. Trzy pozostałe odpowiedzi omówione poprawnie. Drobne: (1) opis hazardu prawnego nie ma źródła (oparty na brzmieniu odpowiedzi z q_001069); (2) nawias w summary „(sprzeniewierzenia, wyłudzenia)” zrównuje dwa różne pojęcia – defraudacja to sprzeniewierzenie, a wyłudzenie to przykład nieuczciwości wobec ubezpieczyciela."
+    }
+   }
+  },
+  {
+   "id": "q_000925",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Standard zarządzania ryzykiem FERMA definiuje ryzyko jako kombinację prawdopodobieństwa wystąpienia zdarzenia oraz jego skutków.",
+    "whyCorrect": "Standard Zarządzania Ryzykiem opracowały brytyjskie organizacje AIRMIC, ALARM i IRM (2002), a FERMA (Federacja Europejskich Stowarzyszeń Zarządzania Ryzykiem) wydała go m.in. w polskim tłumaczeniu (2003). Rozdział 1 „Ryzyko” stanowi, że ryzyko można zdefiniować jako kombinację prawdopodobieństwa wystąpienia zdarzenia oraz jego skutków. Standard przejmuje tę definicję z Zalecenia ISO/IEC nr 73 (słownika terminów zarządzania ryzykiem). We wstępie zaznaczono też, że ryzyko może wiązać się zarówno z szansami (aspekt pozytywny), jak i z zagrożeniami (aspekt negatywny), dlatego definicja mówi neutralnie o „skutkach”.",
+    "whyOthersWrong": {
+     "o2": "Opis ryzyka jako możliwości, że zdarzenie nastąpi i negatywnie wpłynie na osiągnięcie celów, ujmuje ryzyko wyłącznie jako zagrożenie. Standard FERMA nie zawiera takiej definicji i podkreśla, że ryzyko ma też aspekt pozytywny (szanse).",
+     "o3": "Opis ryzyka jako możliwości wystąpienia zdarzenia prowadzącego do zysku lub straty, mierzonego prawdopodobieństwem i konsekwencjami, brzmi podobnie, ale nie jest definicją ze standardu FERMA. Standard używa zwięzłej formuły z Zalecenia ISO/IEC nr 73: kombinacja prawdopodobieństwa zdarzenia i jego skutków.",
+     "o4": "Twierdzenie, że żadna z podanych definicji nie jest prawidłowa, jest błędne, bo definicja „kombinacja prawdopodobieństwa wystąpienia zdarzenia oraz jego skutków” jest zapisana w rozdziale 1 standardu FERMA."
+    },
+    "sources": [
+     {
+      "act": "FERMA – Standard Zarządzania Ryzykiem (AIRMIC, ALARM, IRM 2002; polskie tłumaczenie FERMA 2003)",
+      "slug": null,
+      "provision": "rozdz. 1 „Ryzyko” oraz Wstęp",
+      "url": "https://www.ferma.eu/app/uploads/2011/11/a-risk-management-standard-polish-version.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w PDF polskiej wersji standardu: s. 2 „© AIRMIC, ALARM, IRM: 2002, translation copyright FERMA: 2003”; Wstęp – IRM, AIRMIC, ALARM; „ryzyko może się wiązać zarówno z szansami (aspekt pozytywny) jak i zagrożeniami (aspekt negatywny)”; odwołanie do „Zalecenie ISO/IEC nr 73. Zarządzanie ryzykiem – Słownictwo – Wytyczne dla norm”; rozdz. 1: „Ryzyko można zdefiniować jako kombinacja prawdopodobieństwa wystąpienia zdarzenia oraz jego skutków (Zalecenie ISO/IEC nr 73)”. Sformułowań z dwóch pozostałych definicji („negatywnie wpłynie na osiągnięcie celów”, „zysku lub straty”) w tekście standardu nie ma (wyszukiwanie po złączeniu łamanych wierszy). URL działa (HTTP 200). Forma poprawna."
+    }
+   }
+  },
+  {
+   "id": "q_001003",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Hazard motywacyjny (ang. morale hazard) to niedbalstwo lub obojętność ubezpieczonego, które pojawiają się dlatego, że wie on o istnieniu ochrony ubezpieczeniowej.",
+    "whyCorrect": "W teorii ubezpieczeń hazard, czyli zespół warunków zwiększających ryzyko szkody, dzieli się na fizyczny, moralny i motywacyjny (czasem także prawny). Encyklopedia Zarządzania (hasło „Ryzyko ubezpieczeniowe”, oparte na polskich podręcznikach ubezpieczeń) opisuje hazard motywacyjny („duchowy”, ang. morale hazard) jako subiektywną reakcję ubezpieczonego wywołaną świadomością istnienia ochrony ubezpieczeniowej. Jego efektem są „wtórne postawy motywacyjne wywołane samym faktem istnienia ubezpieczenia”, np. mniejsza dbałość o mienie. Opis „rażącego niedbalstwa ubezpieczonego wywołanego świadomością istnienia ochrony ubezpieczeniowej” odpowiada temu pojęciu; jako jedyny wiąże zachowanie ubezpieczonego z samym faktem posiadania ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Cechy fizyczne to domena hazardu fizycznego, który obejmuje warunki zewnętrzne lub cechy fizyczne wpływające na nasilenie przyczyn strat. Nie ma tu żadnej reakcji ubezpieczonego na posiadanie ochrony.",
+     "o3": "Negatywne tendencje osobowościowe ubezpieczonego, np. nieuczciwość czy skłonność do defraudacji, to hazard moralny. Hazard motywacyjny nie zakłada złej woli, tylko osłabienie ostrożności z powodu ubezpieczenia.",
+     "o4": "Warunki zewnętrzne o charakterze pozapodmiotowym, czyli niezależne od osoby ubezpieczonego, to w podręcznikowej klasyfikacji hazard fizyczny, a nie motywacyjny."
+    },
+    "sources": [
+     {
+      "act": "Encyklopedia Zarządzania (mfiles.pl), hasło „Ryzyko ubezpieczeniowe” (aut. U. Jabłońska, M. Postawa; bibliografia m.in. J. Monkiewicz (red.), Podstawy ubezpieczeń, Poltext 2003; W. Ronka-Chmielowiec (red.), Ubezpieczenia, C.H. Beck 2016)",
+      "slug": null,
+      "provision": "sekcja „Czynniki ryzyka ubezpieczeniowego” – kategorie hazardu (fizyczny, moralny, motywacyjny)",
+      "url": "https://mfiles.pl/pl/index.php/Ryzyko_ubezpieczeniowe",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Romanowski, „Umowa ubezpieczenia w Kodeksie cywilnym fasadą umowy nazwanej”, Wiadomości Ubezpieczeniowe 1/2025 (Polska Izba Ubezpieczeń), doi:10.33995/wu2025.1.1",
+      "slug": null,
+      "provision": "s. 15–16 (mniejsza dbałość o zapobieganie zdarzeniu po przeniesieniu ryzyka na ubezpieczyciela)",
+      "url": "https://piu.org.pl/wp-content/uploads/2025/05/WU-2025-01_01_Romanowski.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Zgodne z kluczem KNF. Encyklopedia Zarządzania sprawdzona dosłownie („Motywacyjny, duchowy (morale hazard) – subiektywna (indywidualna) reakcja …, wywołana świadomością istnienia ochrony ubezpieczeniowej. Efektem hazardu duchowego są wtórne postawy motywacyjne wywołane samym faktem istnienia ubezpieczenia”; hazard fizyczny: „warunki zewnętrzne (o charakterze pozapodmiotowym) lub cechy fizyczne”); Romanowski s. 15–16 – zgodne. Trzy pozostałe odpowiedzi omówione poprawnie, bez odwołań do liter; spójne z q_001543 i q_001236."
+    }
+   }
+  },
+  {
+   "id": "q_001069",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Hazard fizyczny to zespół warunków o charakterze fizycznym (cechy przedmiotu ubezpieczenia i otoczenia), które zwiększają prawdopodobieństwo powstania straty lub jej rozmiar.",
+    "whyCorrect": "W teorii ubezpieczeń hazard, czyli zespół warunków i okoliczności zwiększających ryzyko szkody, dzieli się na fizyczny, moralny, motywacyjny i prawny. Encyklopedia Zarządzania (hasło „Ryzyko ubezpieczeniowe”, oparte na polskich podręcznikach ubezpieczeń) definiuje hazard fizyczny jako warunki zewnętrzne (o charakterze pozapodmiotowym) lub cechy fizyczne, które mają bezpośredni wpływ na nasilenie przyczyn strat. Przykłady to palna konstrukcja budynku, składowanie łatwopalnych materiałów czy położenie na terenie zalewowym. Opis „zespołu warunków o charakterze fizycznym zwiększających prawdopodobieństwo wystąpienia straty” jest więc definicją hazardu fizycznego.",
+    "whyOthersWrong": {
+     "o2": "Wtórne postawy motywacyjne wywołane faktem istnienia ochrony ubezpieczeniowej (np. obojętność, niedbalstwo) to hazard motywacyjny (ang. morale hazard), a nie fizyczny.",
+     "o3": "Zespół warunków o charakterze podmiotowym, wyrażający się w negatywnych tendencjach charakteru ubezpieczonego (np. nieuczciwości), to hazard moralny. Dotyczy człowieka, a nie fizycznych cech ryzyka.",
+     "o4": "Zespół warunków prawnych wpływających na powstanie i zakres odpowiedzialności to hazard prawny. Jego źródłem są przepisy i orzecznictwo, a nie fizyczne cechy przedmiotu ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Encyklopedia Zarządzania (mfiles.pl), hasło „Ryzyko ubezpieczeniowe” (aut. U. Jabłońska, M. Postawa; bibliografia m.in. J. Monkiewicz (red.), Podstawy ubezpieczeń, Poltext 2003; W. Ronka-Chmielowiec (red.), Ubezpieczenia, C.H. Beck 2016)",
+      "slug": null,
+      "provision": "sekcja „Czynniki ryzyka ubezpieczeniowego” – kategorie hazardu (fizyczny, moralny, motywacyjny)",
+      "url": "https://mfiles.pl/pl/index.php/Ryzyko_ubezpieczeniowe",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; zgodne z kluczem KNF, definicja hazardu fizycznego z Encyklopedii Zarządzania przytoczona wiernie, przykłady trafne, trzy pozostałe odpowiedzi przypisane poprawnie (motywacyjny, moralny, prawny). Drobne: pierwsze zdanie whyCorrect podaje podział na cztery kategorie (z hazardem prawnym) tuż przed powołaniem źródła, które wyróżnia trzy („W ubezpieczeniowej teorii ryzyka wyróżniamy trzy kategorie hazardu”); w q_000870 i q_001003 tej paczki jest ostrożniej: „czasem także prawny”. Opis hazardu prawnego bez źródła."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,587 @@
+{
+ "batch": 56,
+ "questions": [
+  {
+   "id": "q_000531",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu mienia zapasy (środki obrotowe) wycenia się zwykle według ceny ich nabycia lub kosztu wytworzenia, a nie według wartości odtworzeniowej, rynkowej czy likwidacyjnej.",
+    "whyCorrect": "Środki obrotowe to rzeczowe aktywa obrotowe firmy, czyli m.in. towary, surowce, materiały, półprodukty i wyroby gotowe. Ogólne warunki ubezpieczenia (OWU) mienia przyjmują dla nich wycenę kosztową: w OWU Chubb (I/2026) suma ubezpieczenia środków obrotowych „ustalana jest wg ceny nabycia lub kosztu wytworzenia” (§ 6 ust. 3 pkt 2), a wysokość szkody ustala się „jako cenę nabycia lub koszty wytworzenia” (§ 15 ust. 6). Tak samo stanowią OWU PZU (§ 7 ust. 6 pkt 1 i § 18 ust. 1 pkt 5) oraz OWU Generali (§ 9 ust. 3 pkt 1 i § 25 ust. 1 pkt 3). Odpowiada to zasadzie rachunkowości, według której zapasy ujmuje się w księgach według cen nabycia lub kosztów wytworzenia (art. 28 ust. 1 pkt 6 i ust. 11 pkt 1 ustawy o rachunkowości). Odszkodowanie zwraca więc to, co firma faktycznie wydała na zapasy, bez jej marży, czyli zysku ze sprzedaży (np. § 19 ust. 2 pkt 1 OWU PZU).",
+    "whyOthersWrong": {
+     "o2": "Wartość likwidacyjna to kwota możliwa do uzyskania przy wyprzedaży (likwidacji) majątku, zwykle zaniżona. OWU nie przyjmują jej jako podstawy wyceny zapasów – wskazują cenę nabycia lub koszt wytworzenia (np. § 6 ust. 3 pkt 2 i § 15 ust. 6 OWU Chubb).",
+     "o3": "Wartość rynkowa, czyli cena możliwa do uzyskania przy sprzedaży, zawierałaby zysk przedsiębiorcy, a OWU wyłączają marżę z odszkodowania. Cena sprzedaży może najwyżej ograniczać wycenę od góry (OWU PZU: koszty wytworzenia lub nabycia „nie większe jednak niż osiągalna cena sprzedaży”, § 7 ust. 6 pkt 1), ale nie jest podstawą wyceny.",
+     "o4": "Wartość odtworzeniowa (koszt odbudowy lub zakupu nowej rzeczy) to podstawa wyceny środków trwałych, takich jak budynki, maszyny i urządzenia (np. § 6 ust. 3 pkt 1 OWU Chubb), a nie zapasów. Słowo „zawsze” jest tu dodatkowo fałszywe, bo nawet środki trwałe można ubezpieczyć np. w wartości rzeczywistej lub księgowej brutto."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 6 ust. 3 pkt 2; § 15 ust. 6",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 6 pkt 1; § 18 ust. 1 pkt 5; § 19 ust. 2 pkt 1",
+      "url": "https://pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 9 ust. 3 pkt 1; § 25 ust. 1 pkt 3",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 28 ust. 1 pkt 6; art. 28 ust. 11 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (cena nabycia lub koszt wytworzenia) pewna. Sprawdzono w pobranych PDF (HTTP 200): OWU Chubb I/2026 § 6 ust. 3 pkt 1–2 i § 15 ust. 6 (cytaty dosłowne), OWU PZU (UZ/333/2020 ze zm. UZ/296/2023) § 7 ust. 6 pkt 1, § 18 ust. 1 pkt 5, § 19 ust. 2 pkt 1, OWU Generali (od 20.01.2022) § 9 ust. 3 pkt 1 i § 25 ust. 1 pkt 3; art. 28 ust. 1 pkt 6 i ust. 11 pkt 1 ustawy o rachunkowości (t.j. DU/2026/522; zmiany DU/2026/640, 644, 1206 ich nie dotyczą). Trzy pozostałe odpowiedzi omówione poprawnie, forma OK (summary 1 zdanie, whyCorrect 5 zdań). Drobne: w whyOthersWrong.o3 tekst w cudzysłowie „nie większe jednak niż osiągalna cena sprzedaży” nie jest dosłowny – § 7 ust. 6 pkt 1 OWU PZU brzmi: „nie większym jednak niż osiągalna cena sprzedaży gotowego wyrobu” (zmieniona odmiana, ucięta końcówka; sens bez zmian)."
+    }
+   }
+  },
+  {
+   "id": "q_000610",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy ubezpieczeniu w wartości rzeczywistej odszkodowanie za szkodę całkowitą to wartość nowa pomniejszona o zużycie: 240 000 zł × (100% − 2 × 20%) = 144 000 zł.",
+    "whyCorrect": "Wartość rzeczywista to wartość odtworzeniowa (koszt zakupu nowej rzeczy tego samego rodzaju) pomniejszona o stopień zużycia technicznego (§ 2 pkt 74 OWU PZU; § 2 ust. 19 pkt 3 OWU Chubb). Przy ubezpieczeniu w wartości rzeczywistej szkodę ustala się według tej właśnie wartości (§ 18 ust. 1 pkt 3 OWU PZU; § 15 ust. 4 OWU Chubb). Sprzęt ma 2 lata, a zużycie (w pytaniu utożsamione z amortyzacją liniową) wynosi 20% rocznie, więc łącznie 40%: 240 000 zł × 60% = 144 000 zł. Przy szkodzie całkowitej szkoda równa się całej wartości rzeczywistej, a – o ile nie umówiono się inaczej – suma wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody (art. 824[1] § 1 Kodeksu cywilnego).",
+    "whyOthersWrong": {
+     "o1": "240 000 zł to pełna wartość nowa (odtworzeniowa), która należałaby się dopiero przy ubezpieczeniu w wartości odtworzeniowej. Tu sprzęt ubezpieczono w wartości rzeczywistej, więc trzeba odjąć zużycie; strony nie umówiły się na wypłatę wartości nowej, a zgodnie z art. 824[1] § 1 KC (o ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody) należy się 144 000 zł, a nie 240 000 zł.",
+     "o2": "192 000 zł uwzględnia zużycie tylko za jeden rok (240 000 zł × 80%), a sprzęt ma 2 lata, więc zużycie wynosi 40%.",
+     "o4": "96 000 zł odpowiada zużyciu 60%, czyli trzem latom po 20%. Sprzęt ma 2 lata, więc takie potrącenie jest za duże."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 74; § 18 ust. 1 pkt 3",
+      "url": "https://pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 ust. 19 pkt 3; § 15 ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź 144 000 zł poprawna i pewna (240 000 zł × 60%; wariant degresywny 153 600 zł nie występuje wśród odpowiedzi). Sprawdzono w pobranych PDF (HTTP 200): OWU PZU § 2 pkt 74 (dosłownie: wartość odtworzeniowa pomniejszona o stopień zużycia technicznego), § 2 pkt 25 (sprzęt elektroniczny należy do maszyn, urządzeń i wyposażenia) i § 18 ust. 1 pkt 3; OWU Chubb I/2026 § 2 ust. 19 pkt 3 i § 15 ust. 4; art. 824[1] § 1 KC (t.j. DU/2026/795; DU/2026/507 wchodzi w życie w 2028 r. i go nie dotyczy) – zastrzeżenie „o ile nie umówiono się inaczej” jest w obu miejscach. Rachunki w wyjaśnieniach dla 192 000 zł (jeden rok) i 96 000 zł (trzy lata) poprawne; wszystkie trzy pozostałe odpowiedzi omówione; forma OK (summary 1 zdanie, whyCorrect 4 zdania, brak liter). Link eli.gov.pl odpowiada niestabilnie (500, 500, 200) – działa. Drobne: (1) nawias „(koszt zakupu nowej rzeczy tego samego rodzaju)” opisuje wartość odtworzeniową tylko dla maszyn i sprzętu (§ 2 pkt 73 lit. b OWU PZU; dla budynków to koszt odbudowy) – w kontekście sprzętu elektronicznego nie myli; (2) OWU Chubb mówi o „faktycznym stopniu zużycia”, nie o „zużyciu technicznym” – sens ten sam."
+    }
+   }
+  },
+  {
+   "id": "q_000615",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy sumę ubezpieczenia ustala się na poziomie przewidywanej maksymalnej szkody z jednego zdarzenia, a nie pełnej wartości mienia, i szkody pokrywa się do tej kwoty, jest to ubezpieczenie na pierwsze ryzyko.",
+    "whyCorrect": "W ubezpieczeniu na pierwsze ryzyko suma ubezpieczenia jest ustalana niezależnie od całkowitej wartości mienia, w oparciu o szacowaną maksymalną szkodę, jaka może powstać wskutek zdarzenia (§ 2 ust. 14 OWU Chubb I/2026; § 2 pkt 60 OWU PZU). OWU Generali opisują to wprost: ubezpieczający może ustalić sumę „w wysokości prawdopodobnej maksymalnej szkody, jaka może powstać wskutek jednego zdarzenia objętego zakresem ubezpieczenia (ubezpieczenie na pierwsze ryzyko)” (§ 11). Szkody pokrywa się do wysokości tej sumy bez stosowania zasady proporcji, czyli bez obniżania odszkodowania z powodu niedoubezpieczenia (§ 19 ust. 13 pkt 1 OWU PZU; § 16 ust. 2 OWU Chubb). Stosuje się je np. w ubezpieczeniu od kradzieży z włamaniem i rabunku (§ 11 pkt 5 OWU Generali).",
+    "whyOthersWrong": {
+     "o1": "W systemie sum zmiennych sumę ustala się na podstawie przewidywanej najwyższej (dziennej) wartości mienia w okresie ubezpieczenia – stosuje się go do mienia o zmiennej wartości, np. środków obrotowych, z rozliczeniem składki po okresie (§ 2 ust. 16 OWU Chubb; § 10 OWU Generali). Podstawą jest więc wartość mienia, a nie przewidywana strata z jednego zdarzenia.",
+     "o2": "W systemie sum stałych suma ubezpieczenia odpowiada całkowitej wartości mienia (§ 2 ust. 15 OWU Chubb; § 2 pkt 61 OWU PZU), a gdy jest od niej niższa, odszkodowanie obniża się proporcjonalnie.",
+     "o4": "Limit odpowiedzialności z klauzuli dodatkowej to osobna górna granica dla szkód objętych daną klauzulą (np. § 7 ust. 9 OWU PZU, gdzie limity też deklaruje się z myślą o maksymalnej stracie). Pytanie opisuje jednak sposób ustalenia samej sumy ubezpieczenia mienia, a to cecha ubezpieczenia na pierwsze ryzyko."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 ust. 14, 15 i 16; § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 10; § 11",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 60 i 61; § 7 ust. 9; § 19 ust. 13 pkt 1",
+      "url": "https://pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (ubezpieczenie na pierwsze ryzyko) pewna – zgodna także z kluczem KNF do pokrewnego q_001601. Sprawdzono: OWU Chubb § 2 ust. 14, 15, 16 i § 16 ust. 2; OWU PZU § 2 pkt 60 i 61, § 7 ust. 9, § 19 ust. 13 pkt 1; OWU Generali § 10 (rozliczenie składki zaliczkowej i ostatecznej) i § 11 (cytat dosłowny, pkt 5 – kradzież z włamaniem i rabunek). Wszystkie trzy pozostałe odpowiedzi omówione poprawnie; forma OK (summary 1 zdanie, whyCorrect 4 zdania). Drobne: w o2 zasadę proporcji podano bez zastrzeżenia („odszkodowanie obniża się proporcjonalnie”), a OWU przewidują wyjątki (PZU § 19 ust. 13 pkt 2–3; Chubb § 16 ust. 2 – niedoubezpieczenie do 10%)."
+    }
+   }
+  },
+  {
+   "id": "q_000616",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia równa wartości początkowej środka trwałego z ksiąg, bez odejmowania amortyzacji, oznacza ubezpieczenie w wartości księgowej (ewidencyjnej) brutto.",
+    "whyCorrect": "Wartość początkowa środka trwałego to cena jego nabycia lub koszt wytworzenia (powiększone o koszty ulepszeń), a odpisy amortyzacyjne ją zmniejszają (art. 31 ust. 1 i 2 oraz art. 28 ust. 1 pkt 1 ustawy o rachunkowości). Wartość „brutto” oznacza wartość przed odjęciem amortyzacji, a „netto” – po jej odjęciu. OWU definiują wartość księgową brutto jako ewidencyjną wartość początkową z uwzględnieniem przeszacowań (§ 2 pkt 72 OWU PZU; § 2 ust. 19 pkt 1 OWU Chubb; „wartość ewidencyjna brutto” w § 2 pkt 42 OWU Generali). Jest to jedna z dopuszczalnych podstaw ustalenia sumy ubezpieczenia budynków, budowli, maszyn i urządzeń, obok wartości odtworzeniowej i rzeczywistej (§ 7 ust. 3 OWU PZU; § 6 ust. 3 pkt 1 OWU Chubb).",
+    "whyOthersWrong": {
+     "o2": "Ubezpieczenie na pierwsze ryzyko nie określa rodzaju wartości mienia, tylko sposób ustalenia sumy: na poziomie szacowanej maksymalnej szkody, niezależnie od całkowitej wartości mienia (§ 2 ust. 14 OWU Chubb).",
+     "o3": "Wartość odtworzeniowa to aktualny koszt odbudowy lub zakupu nowego mienia tego samego rodzaju (§ 2 pkt 73 OWU PZU; § 2 ust. 19 pkt 2 OWU Chubb), a nie historyczna wartość z ewidencji księgowej. Obie kwoty mogą się znacznie różnić, np. po wzroście cen.",
+     "o4": "Wartość rynkowa to cena możliwa do uzyskania przy sprzedaży na warunkach rynkowych (por. definicję wartości rynkowej nieruchomości w art. 151 ust. 1 ustawy o gospodarce nieruchomościami), a nie wartość początkowa zapisana w księgach."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 28 ust. 1 pkt 1; art. 31 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 72 i 73; § 7 ust. 3",
+      "url": "https://pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 ust. 14; § 2 ust. 19 pkt 1 i 2; § 6 ust. 3 pkt 1",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 42",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami",
+      "slug": "ustawa_gospodarka_nieruchomosciami",
+      "provision": "art. 151 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1997/741",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono: art. 31 ust. 1 i 2 oraz art. 28 ust. 1 pkt 1 ustawy o rachunkowości (t.j. DU/2026/522; późniejsze zmiany ich nie dotyczą), art. 151 ust. 1 ustawy o gospodarce nieruchomościami (bez zmian w DU/2026/912, 875, 1542), OWU PZU § 2 pkt 72 i 73, § 7 ust. 3, OWU Chubb § 2 ust. 14, ust. 19 pkt 1 i 2, § 6 ust. 3 pkt 1, OWU Generali § 2 pkt 42 – wszystkie istnieją i mówią to, co podano. Trzy pozostałe odpowiedzi omówione poprawnie; forma OK (summary 1 zdanie, whyCorrect 4 zdania), URL działają."
+    }
+   }
+  },
+  {
+   "id": "q_000632",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wzrost wartości mienia w trakcie umowy wskutek nowych inwestycji lub zakupów obejmuje ochroną klauzula automatycznego pokrycia.",
+    "whyCorrect": "Klauzula automatycznego pokrycia obejmuje ochroną, bez zawierania nowej umowy, nowo nabyte mienie – z wyjątkiem środków obrotowych (np. materiałów, surowców, towarów i wyrobów gotowych), mienia osób trzecich i mienia pracowniczego – oraz mienie, „którego wartość wzrosła wskutek dokonania inwestycji lub modernizacji” (OWU Generali, Załącznik nr 3, Klauzula 2 pkt 1). Ochrona działa w ramach dodatkowego limitu (tam, jeśli strony nie umówią się inaczej, 20% łącznej sumy ubezpieczenia, nie więcej niż 5 mln zł), pod warunkiem zgłoszenia nabycia lub wzrostu wartości ubezpieczycielowi w ciągu 60 dni od przyjęcia mienia lub inwestycji do ewidencji środków trwałych, a dodatkową składkę nalicza się tylko za okres ochrony (Klauzula 2 pkt 2, 3 i 7). Podobnie działa „klauzula ubezpieczenia nowych inwestycji” w OWU PZU: nowe inwestycje, czyli wyłącznie środki trwałe (budynki, budowle, lokale, maszyny, urządzenia, wyposażenie, obiekty małej architektury i sprzęt elektroniczny), „zostają automatycznie objęte ochroną ubezpieczeniową” z chwilą wpisu do rejestru środków trwałych lub udokumentowanego zakupu (Załącznik nr 1 do OWU PZU). Dzięki temu ochrona nadąża za rosnącą wartością mienia w ubezpieczonej lokalizacji i nie powstaje niedoubezpieczenie, czyli sytuacja, w której suma ubezpieczenia jest niższa od wartości mienia.",
+    "whyOthersWrong": {
+     "o1": "Klauzula inflacyjna dotyczy wzrostu cen: pozwala automatycznie dostosować (zindeksować) sumę ubezpieczenia tego samego mienia do inflacji – w Warcie według wskaźnika inflacji GUS, maksymalnie do ustalonego procentu rocznie. Nie obejmuje nowego mienia ani wzrostu wartości wynikającego z inwestycji; OWU traktują zmianę poziomu cen jako odrębną sytuację wymagającą dostosowania sumy ubezpieczenia (§ 6 ust. 4 OWU Chubb).",
+     "o2": "Klauzula 72 godzin stanowi, że szkody wywołane jednym żywiołem w odstępach nie dłuższych niż 72 godziny traktuje się jak jedną szkodę (OWU Generali, Klauzula 29). Nie ma związku ze wzrostem wartości mienia.",
+     "o3": "Klauzula miejsca ubezpieczenia (lokalizacji) rozszerza ochronę na mienie w nowych lokalizacjach, które ubezpieczony zacznie użytkować w okresie ubezpieczenia (Załącznik nr 1 do OWU PZU). Pytanie dotyczy natomiast wzrostu wartości mienia w już ubezpieczonej lokalizacji."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 37; Załącznik nr 3, Klauzula 2 Automatycznego pokrycia pkt 1, 2, 3 i 7; Klauzula 29 Klauzula 72 godzin",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "Załącznik nr 1 – Klauzula ubezpieczenia nowych inwestycji pkt 1; Klauzula miejsca ubezpieczenia (lokalizacji) pkt 1",
+      "url": "https://pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 6 ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR „WARTA” S.A., artykuł „Aktualizacja sum ubezpieczenia w dobie inflacji” (25.04.2024)",
+      "slug": null,
+      "provision": "część „Dodatkowe pomocne rozwiązania – klauzula inflacyjna w umowie ubezpieczenia”",
+      "url": "https://www.warta.pl/korpo/artykul/aktualizacja-sum-ubezpieczenia-w-dobie-inflacji/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (klauzula automatycznego pokrycia) poprawna i pewna. Sprawdzono w pobranych PDF/stronie (HTTP 200): OWU Generali Załącznik nr 3 Klauzula 2 pkt 1 (cytat dosłowny; wyłączenie środków obrotowych, mienia osób trzecich i pracowniczego), pkt 2 (60 dni od przyjęcia do ewidencji środków trwałych), pkt 3 (20% łącznej sumy, nie więcej niż 5 mln zł, „jeżeli strony nie umówią się inaczej”), pkt 5 (limit ponad sumę ubezpieczenia), pkt 7 (pro rata temporis), § 2 pkt 37, Klauzula 29 (72 godziny); OWU PZU Załącznik nr 1 – klauzula ubezpieczenia nowych inwestycji pkt 1 (cytat dosłowny, wyliczenie środków trwałych zgodne) i klauzula miejsca ubezpieczenia pkt 1; OWU Chubb § 6 ust. 4; artykuł Warty z 25.04.2024 (wskaźnik GUS, maks. do ustalonego procentu rocznie). Trzy pozostałe odpowiedzi omówione poprawnie; forma OK (summary 1 zdanie, whyCorrect 4 zdania, brak liter). Drobne: (1) ostatnie zdanie whyCorrect „nie powstaje niedoubezpieczenie” jest prawdziwe tylko w granicach limitu klauzuli i przy terminowym zgłoszeniu (wynika to z poprzednich zdań, ale warto dopowiedzieć); (2) przy klauzuli PZU pominięto warunek comiesięcznego zgłaszania inwestycji (pkt 2) – nieistotne dla odpowiedzi; (3) nie udało się potwierdzić, czy OWU Generali z 20.01.2022 to najnowsza wersja (limit wyszukiwania wyczerpany; plik poprzedniej wersji ma w nazwie „do 19_01_2022”, co jest spójne) – tekst przypisuje postanowienia konkretnemu OWU, a odpowiedź potwierdza też OWU PZU (wersja UZ/333/2020 ze zm. UZ/296/2023 – według pzu.pl bieżąca, starsza jest w dokumentach archiwalnych)."
+    }
+   }
+  },
+  {
+   "id": "q_000633",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź 5 mln zł potwierdzona (art. 824 § 1 KC; OWU PZU § 18 ust. 1 pkt 1, § 19 ust. 1, 4, 5, 11, 13; Chubb I/2026 § 15 ust. 2, § 16 ust. 2; Generali § 9 ust. 1 pkt 3, § 27 ust. 2, § 28 – wszystkie sprawdzone w świeżo pobranych PDF; klucz KNF 13.10.2020 zestaw I pyt. 33 = szkoda częściowa zgodnie z q_001910). Błąd: zdanie 4 whyCorrect „Proporcja realnie obniża odszkodowanie poniżej sumy ubezpieczenia przy szkodzie częściowej (np. szkoda 2 mln zł × 5/8 = 1,25 mln zł)” źle opisuje mechanizm – przy szkodzie 2 mln zł wypłata bez proporcji (2 mln zł) i tak jest poniżej sumy ubezpieczenia; proporcja obniża odszkodowanie poniżej wysokości szkody, nie „poniżej sumy ubezpieczenia”. To samo zdanie przypisuje KNF uzasadnienie („i dlatego KNF … wiąże”), którego klucz nie zawiera – klucz pokazuje tylko wybór odpowiedzi „szkoda częściowa”. Drobne: wyjaśnienie dla 4 mln zł mogłoby dodać, że ta kwota to też suma ubezpieczenia minus 20% zużycia (5 mln × 80%), analogicznie do q_000639.",
+   "explanation": {
+    "summary": "Przy szkodzie całkowitej niedoubezpieczonego budynku ubezpieczonego w wartości odtworzeniowej ubezpieczyciel wypłaca – jeżeli nie umówiono się inaczej – najwyżej sumę ubezpieczenia, tu 5 mln zł, bo szkoda liczona według kosztu odbudowy (8 mln zł) ją przekracza.",
+    "whyCorrect": "Budynek ubezpieczono w wartości odtworzeniowej, czyli według kosztu odbudowy nowego obiektu, więc szkodę liczy się bez potrącania zużycia (§ 18 ust. 1 pkt 1 OWU PZU; § 15 ust. 2 OWU Chubb) – przy szkodzie całkowitej wynosi ona 8 mln zł, a zużycie 20% nie wyklucza takiego ubezpieczenia (np. OWU Generali dopuszczają wartość odtworzeniową przy zużyciu do 50%, § 9 ust. 1 pkt 3). Jeżeli nie umówiono się inaczej, suma ubezpieczenia stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego; podobnie § 19 ust. 1 OWU PZU i § 27 ust. 2 OWU Generali), więc z 8 mln zł szkody ubezpieczyciel wypłaci najwyżej 5 mln zł. Budynek jest przy tym niedoubezpieczony (suma ubezpieczenia jest niższa od jego wartości), a OWU co do zasady przewidują wtedy zasadę proporcji, czyli obniżenie odszkodowania w stosunku sumy ubezpieczenia do wartości mienia (§ 19 ust. 11 OWU PZU; § 16 ust. 2 OWU Chubb; § 28 OWU Generali) – przy tej szkodzie całkowitej daje ona ten sam wynik: 8 mln × 5/8 = 5 mln zł. Proporcja realnie obniża odszkodowanie poniżej sumy ubezpieczenia przy szkodzie częściowej (np. szkoda 2 mln zł × 5/8 = 1,25 mln zł) i dlatego KNF w kluczu do pytania egzaminacyjnego z 13.10.2020 r. wiąże zasadę proporcji ze szkodą częściową. Rachunek zakłada odbudowę budynku; przy rezygnacji z odbudowy niektóre OWU każą liczyć szkodę z potrąceniem zużycia, czyli według wartości rzeczywistej (§ 19 ust. 4 i 5 OWU PZU; § 15 ust. 2 OWU Chubb), ale pytanie tego nie zakłada.",
+    "whyOthersWrong": {
+     "o1": "4 mln zł wychodzi, gdy od wartości odtworzeniowej odejmie się zużycie (8 mln × 80% = 6,4 mln zł) i dopiero potem zastosuje proporcję 5/8. Przy ubezpieczeniu w wartości odtworzeniowej i odbudowie zużycia się nie potrąca, więc szkoda wynosi 8 mln zł, a skoro przekracza ona sumę ubezpieczenia, odszkodowanie to 5 mln zł.",
+     "o2": "6,4 mln zł to wartość rzeczywista budynku (8 mln × 80%), a tu ubezpieczono go w wartości odtworzeniowej. Kwota ta przekracza też sumę ubezpieczenia 5 mln zł, która – jeżeli nie umówiono się inaczej – jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 KC).",
+     "o4": "8 mln zł to pełna wartość odtworzeniowa budynku. Jeżeli nie umówiono się inaczej, ubezpieczyciel odpowiada najwyżej do sumy ubezpieczenia, czyli 5 mln zł (art. 824 § 1 KC), a budynek był niedoubezpieczony."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 18 ust. 1 pkt 1; § 19 ust. 1, 4, 5 i 11",
+      "url": "https://pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 15 ust. 2; § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 9 ust. 1 pkt 3; § 27 ust. 2; § 28",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z kluczami odpowiedzi z zakresu ubezpieczenia, egzamin brokerski 13.10.2020 r., zestaw I",
+      "slug": null,
+      "provision": "pyt. 33 „Zasada proporcji ma zastosowanie w przypadku:” (odpowiedź wzorcowa: szkoda częściowa)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Pytania%20egzaminacyjne%20z%20kluczami%20odpowiedzi%20z%20zakresu%20ubezpieczenia%20zestaw%20I_71293.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Odpowiedź 5 mln zł potwierdzona (art. 824 § 1 KC; OWU PZU § 18 ust. 1 pkt 1, § 19 ust. 1, 4, 5, 11, 13; Chubb I/2026 § 15 ust. 2, § 16 ust. 2; Generali § 9 ust. 1 pkt 3, § 27 ust. 2, § 28 – wszystkie sprawdzone w świeżo pobranych PDF; klucz KNF 13.10.2020 zestaw I pyt. 33 = szkoda częściowa zgodnie z q_001910). Błąd: zdanie 4 whyCorrect „Proporcja realnie obniża odszkodowanie poniżej sumy ubezpieczenia przy szkodzie częściowej (np. szkoda 2 mln zł × 5/8 = 1,25 mln zł)” źle opisuje mechanizm – przy szkodzie 2 mln zł wypłata bez proporcji (2 mln zł) i tak jest poniżej sumy ubezpieczenia; proporcja obniża odszkodowanie poniżej wysokości szkody, nie „poniżej sumy ubezpieczenia”. To samo zdanie przypisuje KNF uzasadnienie („i dlatego KNF … wiąże”), którego klucz nie zawiera – klucz pokazuje tylko wybór odpowiedzi „szkoda częściowa”. Drobne: wyjaśnienie dla 4 mln zł mogłoby dodać, że ta kwota to też suma ubezpieczenia minus 20% zużycia (5 mln × 80%), analogicznie do q_000639."
+    }
+   }
+  },
+  {
+   "id": "q_000639",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy ubezpieczeniu w wartości rzeczywistej szkoda całkowita to wartość odtworzeniowa minus zużycie (8 mln × 60% = 4,8 mln zł), a wyższa suma ubezpieczenia (5 mln zł) nie zwiększa odszkodowania.",
+    "whyCorrect": "Wartość rzeczywista to wartość odtworzeniowa (koszt odbudowy nowego obiektu) pomniejszona o stopień zużycia technicznego (§ 2 pkt 74 OWU PZU; podobnie § 2 ust. 19 pkt 3 OWU Chubb), a przy ubezpieczeniu w tej wartości według niej ustala się szkodę (§ 18 ust. 1 pkt 3 OWU PZU; § 15 ust. 4 OWU Chubb): 8 mln zł × (100% − 40%) = 4,8 mln zł. Suma ubezpieczenia 5 mln zł jest wyższa od tej wartości, czyli występuje nadubezpieczenie, a wtedy ubezpieczyciel odpowiada tylko do faktycznej wartości mienia – tej, według której ustalono sumę ubezpieczenia, tu rzeczywistej, czyli 4,8 mln zł (§ 19 ust. 10 OWU PZU) – czyli do wysokości faktycznej szkody (§ 16 ust. 3 OWU Chubb). Wynika to z zasady odszkodowawczej: o ile nie umówiono się inaczej, suma pieniężna wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody (art. 824[1] § 1 Kodeksu cywilnego). Odszkodowanie wynosi więc 4,8 mln zł.",
+    "whyOthersWrong": {
+     "o1": "Suma ubezpieczenia to – jeżeli nie umówiono się inaczej – górna granica odpowiedzialności ubezpieczyciela (art. 824 § 1 KC), a nie kwota należna automatycznie. Skoro szkoda wynosi 4,8 mln zł, a strony nie umówiły się inaczej, wypłata 5 mln zł przekraczałaby szkodę (art. 824[1] § 1 KC).",
+     "o3": "8 mln zł to wartość odtworzeniowa (nowa), właściwa dla ubezpieczenia w wartości odtworzeniowej. Tu budynek ubezpieczono w wartości rzeczywistej, więc trzeba odjąć 40% zużycia; ponadto kwota ta przekracza sumę ubezpieczenia.",
+     "o4": "3 mln zł wychodzi przez błędne odjęcie 40% zużycia od sumy ubezpieczenia (5 mln × 60%) albo przez błędne zastosowanie proporcji 5/8 do szkody 4,8 mln zł. Zużycie odejmuje się od wartości odtworzeniowej, a niedoubezpieczenia tu nie ma, bo sumę ubezpieczenia porównuje się z wartością rzeczywistą (4,8 mln zł), a nie odtworzeniową – suma nawet ją przewyższa."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1; art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 74; § 18 ust. 1 pkt 3; § 19 ust. 10",
+      "url": "https://pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 ust. 19 pkt 3; § 15 ust. 4; § 16 ust. 3",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź 4,8 mln zł potwierdzona: art. 824 § 1 i art. 824[1] § 1 KC (t.j. DU/2026/795, późniejsza zmiana DU/2026/507 ich nie dotyczy), OWU PZU § 2 pkt 74, § 18 ust. 1 pkt 3, § 19 ust. 10; Chubb I/2026 § 2 ust. 19 pkt 3, § 15 ust. 4, § 16 ust. 3 – brzmią jak podano. Rachunki 8 × 60% = 4,8 i 4,8 × 5/8 = 3 poprawne; wszystkie trzy błędne opcje omówione trafnie. Tylko styl: zdanie 2 whyCorrect ma podwójne „czyli” i utożsamia granicę „faktycznej wartości mienia” z „wysokością faktycznej szkody” – to prawda tylko przy szkodzie całkowitej (tak jest w pytaniu)."
+    }
+   }
+  },
+  {
+   "id": "q_000646",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Szkoda całkowita to taka, w której naprawa jest niemożliwa albo nieopłacalna, bo jej koszt dorównuje wartości mienia w dniu szkody lub ją przekracza.",
+    "whyCorrect": "Kodeks cywilny nie definiuje szkody całkowitej – robią to ogólne warunki ubezpieczenia (OWU). OWU Generali (mienie od wszystkich ryzyk) określają szkodę całkowitą jako szkodę, „której wartość jest równa lub przekracza wartość rzeczywistą przedmiotu ubezpieczenia, określoną na dzień powstania szkody” (§ 2 pkt 35), a szkodę częściową jako taką, która tej wartości nie przekracza (§ 2 pkt 36); ten sam próg przyjmują obowiązujące od 17 maja 2026 r. OWU maszyn i urządzeń Warty (§ 2 ust. 2 pkt 26 lit. b). Rozstrzyga więc porównanie kosztu przywrócenia mienia do stanu sprzed szkody z wartością mienia w dniu szkody (wartością rzeczywistą, czyli wartością nową pomniejszoną o zużycie): jeśli naprawa kosztowałaby tyle samo lub więcej albo jest niemożliwa, mienie traktuje się jak utracone. Rozmiar szkody pomniejsza się wtedy o wartość pozostałości nadających się do dalszego użytku, przeróbki lub sprzedaży (§ 25 ust. 3 OWU Generali), a odszkodowanie liczy się według wartości przyjętej w umowie – odtworzeniowej, ewidencyjnej brutto albo rzeczywistej (§ 25 ust. 1) – i nie może przekroczyć sumy ubezpieczenia (§ 27 ust. 2).",
+    "whyOthersWrong": {
+     "o1": "Suma ubezpieczenia nie jest miarą szkody całkowitej, bo może być wyższa lub niższa od wartości mienia. Definicja odnosi się do wartości mienia w dniu szkody, a nie do procentu sumy ubezpieczenia.",
+     "o2": "Siła wyższa opisuje przyczynę zdarzenia, a nie rozmiar szkody. O tym, czy szkoda jest całkowita, decyduje stopień zniszczenia mienia w porównaniu z jego wartością, a nie to, co je spowodowało.",
+     "o3": "Szkodę całkowitą ocenia się dla danego przedmiotu ubezpieczenia. Uszkodzenie wszystkich składników majątku może być szkodą częściową (gdy każdy da się opłacalnie naprawić), a zniszczenie jednej maszyny bywa szkodą całkowitą tej maszyny."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 35 i 36; § 25 ust. 1 i 3; § 27 ust. 2",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR „WARTA” S.A. (symbol C8042, obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 26 lit. a i b",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (naprawa niemożliwa lub ekonomicznie nieuzasadniona) poprawna i pewna; pozostałe trzy odpadają przy każdej definicji. Sprawdzono w pobranych PDF (HTTP 200): OWU Generali § 2 pkt 35 (cytat dosłowny) i pkt 36, § 25 ust. 1 (odtworzeniowa / ewidencyjna brutto – pełne koszty, rzeczywista – z potrąceniem zużycia) i ust. 3, § 27 ust. 2; OWU Warty C8042 (obowiązują od 17.05.2026) § 2 ust. 2 pkt 26 lit. a i b – ten sam próg; zastrzeżenie do § 8 ust. 3 pkt 1 lit. a dotyczy tylko wyceny szkody całkowitej w maszynach do 5 lat, nie progu. Kodeks cywilny nie zawiera pojęcia szkody całkowitej (w bibliotece występuje tylko w ustawie o ubezpieczeniach obowiązkowych, bez definicji) – zdanie pierwsze prawdziwe. Wszystkie trzy pozostałe odpowiedzi omówione poprawnie; forma OK (summary 1 zdanie, whyCorrect 4 zdania, brak liter). Drobne: (1) „Rozmiar szkody pomniejsza się wtedy o wartość pozostałości” – § 25 ust. 3 OWU Generali dotyczy każdej szkody, nie tylko całkowitej; słowo „wtedy” może sugerować inaczej; (2) nie udało się potwierdzić, czy OWU Generali z 20.01.2022 to najnowsza wersja (limit wyszukiwania wyczerpany) – definicję potwierdzają aktualne OWU Warty."
+    }
+   }
+  },
+  {
+   "id": "q_000661",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zabór mienia z użyciem przemocy fizycznej lub groźby jej natychmiastowego użycia wobec ubezpieczonego lub jego pracowników to w ubezpieczeniu mienia rabunek.",
+    "whyCorrect": "OWU mienia definiują rabunek jako dokonanie albo usiłowanie zaboru mienia z zastosowaniem przemocy fizycznej wobec ubezpieczonego lub jego pracowników albo groźby natychmiastowego jej użycia, ewentualnie z doprowadzeniem ich do nieprzytomności lub bezbronności (§ 2 pkt 48 OWU PZU; § 2 ust. 22 OWU Chubb; § 2 pkt 29 OWU Generali). Odpowiada to przestępstwu rozboju z Kodeksu karnego: „Kto kradnie, używając przemocy wobec osoby lub grożąc natychmiastowym jej użyciem albo doprowadzając człowieka do stanu nieprzytomności lub bezbronności” (art. 280 § 1 KK). Cechą wyróżniającą rabunek jest działanie przeciwko osobie, a nie pokonanie zabezpieczeń lokalu. Rabunek bywa ubezpieczany razem z kradzieżą z włamaniem, ale to odrębne ryzyka o różnych definicjach.",
+    "whyOthersWrong": {
+     "o1": "Kradzież zwykła to zabór mienia w celu przywłaszczenia, który nie spełnia warunków kradzieży z włamaniem (§ 2 pkt 10 OWU Generali; por. art. 278 § 1 KK) i odbywa się bez przemocy wobec osób. Przemoc lub groźba przemocy przesądza o rabunku.",
+     "o2": "Kradzież z włamaniem to zabór mienia z zamkniętego budynku lub lokalu po usunięciu zabezpieczeń siłą lub narzędziami albo po otwarciu zamków podrobionym lub zdobytym kluczem (§ 2 pkt 22 OWU PZU; § 2 pkt 9 OWU Generali). Sprawca pokonuje zabezpieczenia, a nie używa przemocy wobec ludzi.",
+     "o3": "Oszustwo polega na doprowadzeniu kogoś do niekorzystnego rozporządzenia mieniem przez wprowadzenie go w błąd lub wyzyskanie błędu (art. 286 § 1 KK). Sprawca działa podstępem, a nie przemocą."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 22 i 48",
+      "url": "https://pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 ust. 22",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 9, 10 i 29",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 6 czerwca 1997 r. – Kodeks karny",
+      "slug": "kodeks_karny",
+      "provision": "art. 278 § 1; art. 280 § 1; art. 286 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1997/553",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (rabunek) pewna. Sprawdzono: art. 280 § 1 KK (cytat dosłowny), art. 278 § 1 i art. 286 § 1 KK (t.j. DU/2026/1342; DU/2026/1466 ich nie zmienia), OWU PZU § 2 pkt 22 i 48, OWU Chubb § 2 ust. 22, OWU Generali § 2 pkt 9, 10 i 29. Trzy pozostałe odpowiedzi omówione poprawnie; forma OK (whyCorrect 4 zdania). Drobne: definicja w pierwszym zdaniu whyCorrect to brzmienie § 2 pkt 48 OWU PZU przypisane łącznie trzem OWU – Chubb (§ 2 ust. 22) mówi o przemocy „wobec Ubezpieczającego lub osób za które ponosi on odpowiedzialność”, a Generali (§ 2 pkt 29) o przemocy „na osobie” i nie wspomina o usiłowaniu. Istota definicji jest wspólna, więc nie wpływa to na poprawność."
+    }
+   }
+  },
+  {
+   "id": "q_000662",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy to samo mienie ubezpieczono od tego samego ryzyka u kilku ubezpieczycieli na sumy przekraczające łącznie jego wartość, wypłata nie może przekroczyć szkody, a ubezpieczyciele dzielą ją proporcjonalnie do swoich sum ubezpieczenia (art. 824[1] § 2 KC).",
+    "whyCorrect": "Opis z pytania to podwójne (wielokrotne) ubezpieczenie, uregulowane w art. 824[1] § 2 Kodeksu cywilnego: jeżeli ten sam przedmiot w tym samym czasie jest ubezpieczony od tego samego ryzyka u dwóch lub więcej ubezpieczycieli na sumy, które łącznie przewyższają jego wartość ubezpieczeniową, ubezpieczający nie może żądać świadczenia przenoszącego wysokość szkody. Między ubezpieczycielami każdy odpowiada w takim stosunku, w jakim przyjęta przez niego suma ubezpieczenia pozostaje do łącznych sum z podwójnego lub wielokrotnego ubezpieczenia. Jest to zastosowanie ogólnej zasady odszkodowawczej, że wypłata z ubezpieczenia majątkowego nie może być wyższa od poniesionej szkody (art. 824[1] § 1 KC), więc ubezpieczony nie może się na szkodzie wzbogacić. OWU powtarzają tę regułę (np. § 16 ust. 6 OWU Chubb). Wyjątek przewiduje art. 824[1] § 3 KC: jeśli w którejś umowie uzgodniono wypłatę ponad szkodę, nadwyżki można żądać tylko od tego ubezpieczyciela.",
+    "whyOthersWrong": {
+     "o1": "Reasekuracja to ubezpieczenie ubezpieczyciela: dzieli ryzyko między ubezpieczyciela a reasekuratora według uzgodnionych udziałów, a ubezpieczony nadal otrzymuje całe odszkodowanie od swojego ubezpieczyciela. Przepisów Kodeksu cywilnego o umowie ubezpieczenia, w tym art. 824[1], nie stosuje się do reasekuracji (art. 820 KC).",
+     "o2": "NNW (ubezpieczenie następstw nieszczęśliwych wypadków) to ubezpieczenie osobowe, w którym ubezpieczyciel wypłaca umówioną sumę pieniężną (art. 805 § 2 pkt 2 i art. 829 § 1 pkt 2 KC), a nie odszkodowanie za szkodę. Reguła o ograniczeniu wypłaty do wysokości szkody i podziale między ubezpieczycieli (art. 824[1] KC) należy do przepisów o ubezpieczeniach majątkowych.",
+     "o4": "Cesja (przelew) praw z polisy przenosi wierzytelność o odszkodowanie na inną osobę, np. bank kredytujący (art. 509 § 1 KC). Zmienia się tylko osoba uprawniona do odbioru świadczenia, a nie liczba ubezpieczycieli ani sposób podziału odszkodowania."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1, § 2 i § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 820; art. 805 § 2 pkt 2; art. 829 § 1 pkt 2; art. 509 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 16 ust. 6",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (podwójne ubezpieczenie tego samego mienia) pewna. Art. 824[1] § 1–3 KC (t.j. DU/2026/795; DU/2026/507 wchodzi w życie w 2028 r. i ich nie dotyczy) – § 2 i § 3 oddane wiernie; art. 820, art. 805 § 2 pkt 2, art. 829 § 1 pkt 2, art. 509 § 1 KC i § 16 ust. 6 OWU Chubb zweryfikowane; trzy pozostałe odpowiedzi omówione poprawnie; forma OK (whyCorrect 5 zdań), URL działają. Drobne: zdanie „wypłata z ubezpieczenia majątkowego nie może być wyższa od poniesionej szkody (art. 824[1] § 1 KC)” pomija początek przepisu „O ile nie umówiono się inaczej”. Inaczej niż w q_000610/q_000639 nie oceniam tego jako major, bo następne zdanie (o § 3) wprost mówi, że w umowie można uzgodnić wypłatę ponad szkodę – dyspozytywny charakter reguły jest więc dla czytelnika widoczny; warto jednak ujednolicić."
+    }
+   }
+  }
+ ]
+}

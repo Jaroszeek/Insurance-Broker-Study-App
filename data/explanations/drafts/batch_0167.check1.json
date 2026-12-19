@@ -1,0 +1,61 @@
+{
+ "batch": 167,
+ "results": [
+  {
+   "id": "q_001586",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o3 zgodna z kluczem KNF; sprawdzono w tekstach: art. 4 ust. 1 i 4, art. 8 ust. 1 i 3, art. 11 ust. 1 u.d.u. (t.j. Dz.U. 2026 poz. 12; zmiana DU/2026/644 wchodzi w 2030 r.), art. 7 ust. 1–2 u.d.u.r., Komunikat MF nr 6 z 2012 r. pkt 3.3 i tabela nr 5 (URL działa). Błąd (major): w o2 zdanie „Wyznacza go kierownictwo organizacji, bo musi on mieć w niej odpowiednie uprawnienia (tak opisują to np. wytyczne Ministra Finansów…)” przypisuje wytycznym MF treść, której tam nie ma. Pkt 3.3 mówi tylko, że każde ryzyko powinno mieć właściciela, który odpowiada za to, że ryzyko jest zarządzane i monitorowane, i ma do tego wystarczające uprawnienia; nie mówi, kto go wyznacza. Drobne: art. 11 mówi o brokerze, który „tworzy” produkt (nie tylko „współtworzy”); zdanie „wyłącznie zakład ubezpieczeń, który ma zezwolenie organu nadzoru” upraszcza sprawę, bo zakłady z UE działają w Polsce na podstawie zezwolenia nadzoru swojego państwa.",
+   "suggestedFix": "o2: „Właściciel ryzyka to osoba odpowiedzialna za to, by dane ryzyko było zarządzane i monitorowane, mająca do tego wystarczające uprawnienia (tak opisują to np. wytyczne Ministra Finansów w sprawie zarządzania ryzykiem, pkt 3.3). Wskazanie takich osób i podział odpowiedzialności to zadanie kierownictwa klienta; broker może w tym doradzać, ale nie robi tego za klienta, a polisa nie jest właściwą odpowiedzią na każde ryzyko.” o4: „Broker może wprawdzie tworzyć produkt ubezpieczeniowy (art. 11 ustawy o dystrybucji ubezpieczeń), ale ochrony udziela i ryzyko przejmuje wyłącznie zakład ubezpieczeń (art. 7 ust. 1–2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).”"
+  },
+  {
+   "id": "q_001753",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o4 zgodna z kluczem KNF; sprawdzono art. 815 § 1 k.c. (t.j. Dz.U. 2026 poz. 795; zmiana DU/2026/507 go nie dotyczy; cytat wiernie oddany, także zdanie o przedstawicielu), art. 4 ust. 1 pkt 1 i art. 8 ust. 1 u.d.u., art. 7 ust. 1–2 u.d.u.r. Błąd (major): w o3 definicja w nawiasie „reasekurator wiodący (ten, który przejmuje największą część ryzyka i ustala warunki reasekuracji)” jest nieprecyzyjna. Reasekuratora wiodącego wyróżnia to, że ustala warunki (cenę i zakres), które przyjmują pozostali reasekuratorzy. Zwykle bierze znaczący udział, ale nie musi to być udział największy, więc ucząca się osoba dostaje błędną definicję. Drobne: ostatnie zdanie whyCorrect („dlatego w underwritingu uczestniczą wszystkie trzy strony”) nie zaznacza, że chodzi o umowy zawierane z udziałem pośrednika (przy sprzedaży bezpośredniej pośrednika nie ma).",
+   "suggestedFix": "o3: „Reasekurator wiodący (ten, który ustala warunki reasekuracji, przyjmowane następnie przez pozostałych reasekuratorów) bywa zaangażowany przy bardzo dużych ryzykach. Nie jest jednak koniecznym uczestnikiem underwritingu, bo większość ryzyk ubezpieczyciel ocenia i przyjmuje sam.” Ostatnie zdanie whyCorrect: „Gdy umowę zawiera się z udziałem pośrednika, to on zbiera dane, przekazuje je ubezpieczycielowi i negocjuje warunki, dlatego w underwritingu czynnie uczestniczą wszystkie trzy strony.”"
+  },
+  {
+   "id": "q_001824",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o2 zgodna z kluczem KNF. Sprawdzono w t.j. z API Sejmu: u.s.g. (Dz.U. 2026 poz. 662) art. 2 ust. 2, art. 5 ust. 1–2, art. 35, art. 48 ust. 1 i 1b, art. 51 ust. 3; późniejsze zmiany DU/2026/912 i DU/2026/1273 (art. 36, 37, 37e, 10b) ich nie dotyczą. Pzp (Dz.U. 2026 poz. 793): art. 4 pkt 1, art. 28, 29, 30 ust. 1, art. 133 ust. 1; zmiany DU/2026/1347 i DU/2026/1542 ich nie dotyczą. Sprawdzono też art. 9 pkt 2 u.f.p. Błąd 1 (major): whyCorrect i o3 streszczają art. 29 ust. 2 Pzp bez wyjątku „chyba że jest to uzasadnione obiektywnymi przyczynami”, więc zakaz wygląda na bezwzględny. Błąd 2 (major): uzasadnienie przy o3 sugeruje, że osobny przetarg jest zakazany. Tymczasem art. 30 ust. 1 Pzp wprost dopuszcza zamówienie w częściach, z których każda jest przedmiotem odrębnego postępowania (pod warunkiem liczenia łącznej wartości). Błąd o3 polega na tym, że przedstawia osobne postępowanie jako regułę, jakby jednostki były odrębnymi zamawiającymi. Interpretacja o4 („kierownik jednostki” jako organ jednostki pomocniczej) do przyjęcia.",
+   "suggestedFix": "whyCorrect, zdanie 5: „Nie może też dzielić zamówienia na odrębne zamówienia, jeśli prowadzi to do niestosowania ustawy, chyba że uzasadniają to obiektywne przyczyny (art. 29 ust. 2 Pzp).” o3: „Jednostki pomocnicze nie są odrębnymi zamawiającymi, więc ich ubezpieczenie nie jest z założenia osobnym zamówieniem, tylko częścią zamówienia gminy. Gmina może wprawdzie podzielić zamówienie na części i na każdą przeprowadzić odrębne postępowanie, ale wtedy wartością zamówienia jest łączna wartość wszystkich części (art. 30 ust. 1 Pzp). Podział, który prowadzi do niestosowania ustawy, jest zakazany, chyba że uzasadniają go obiektywne przyczyny (art. 29 ust. 2 Pzp).”"
+  },
+  {
+   "id": "q_001986",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Odpowiedź o3 zgodna z kluczem KNF. Źródło (J. Przyłuska-Schmitt, Roczniki Ekonomii i Zarządzania t. 10(46) nr 1/2018, DOI 10.18290/reiz.2018.10.1-4) jest dostępne pod podanym URL. Potwierdza wszystkie przypisane mu tezy: warunki medyczne dla standardowego ubezpieczenia ochronnego, pytania o wagę, wzrost, choroby, choroby w rodzinie i sporty, zwyżkę składki, klauzule ograniczające odpowiedzialność. Pozostałe odpowiedzi odrzucono poprawnie, forma w porządku (6 zdań). Uwaga: zwrot „grupa standardowa” nie pada w źródle dosłownie, co uczciwie zaznaczono w notatkach.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002018",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Odpowiedź o3 zgodna z kluczem KNF. Sprawdzono art. 68 ust. 1 i ust. 2 pkt 7 oraz art. 69 ust. 1 u.f.p. (t.j. Dz.U. 2026 poz. 1447; zmiany DU/2026/1556 i DU/2026/1590 dotyczą innych przepisów: art. 50, 53, 54). Sprawdzono Komunikat MF nr 23 z 2009 r.: pkt 1.4 (5 grup, w tym „cele i zarządzanie ryzykiem”) i standard 9 (tolerowanie, przeniesienie, wycofanie się, działanie). Akty z 2026 r. nadal się na ten komunikat powołują. Sprawdzono Komunikat MF nr 6 z 2012 r.: pkt 1.2 (cytat dosłowny), pkt 3.5 i tabela nr 5 (zakup polisy jako przeniesienie). Oba URL działają. Uzasadnienia dla o1, o2 i o4 są poprawne.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002038",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o1 zgodna z kluczem KNF; bliźniak q_001824, przepisy sprawdzone jak tam (u.s.g. t.j. 2026 poz. 662, Pzp t.j. 2026 poz. 793, u.f.p. art. 9 pkt 2; późniejsze zmiany ich nie dotyczą). Te same błędy: (1) whyCorrect i o3 streszczają art. 29 ust. 2 Pzp bez wyjątku „chyba że jest to uzasadnione obiektywnymi przyczynami”; (2) uzasadnienie przy o3 sugeruje zakaz osobnego przetargu, choć art. 30 ust. 1 Pzp dopuszcza części, z których każda jest przedmiotem odrębnego postępowania (przy łącznej wartości). Uzasadnienie przy o4 (przynależność terytorialna) jest poprawne: art. 5 ust. 1 u.s.g. (jednostka na terenie gminy), art. 48 ust. 1 i art. 51 ust. 3.",
+   "suggestedFix": "whyCorrect, zdanie 5: „Nie może też dzielić zamówienia na odrębne zamówienia, jeśli prowadzi to do niestosowania ustawy, chyba że uzasadniają to obiektywne przyczyny (art. 29 ust. 2 Pzp).” o3: „Jednostki pomocnicze nie są odrębnymi zamawiającymi, więc ich ubezpieczenie nie jest z założenia osobnym zamówieniem, tylko częścią zamówienia gminy. Gmina może wprawdzie podzielić zamówienie na części i na każdą przeprowadzić odrębne postępowanie, ale wtedy wartością zamówienia jest łączna wartość wszystkich części (art. 30 ust. 1 Pzp). Podział, który prowadzi do niestosowania ustawy, jest zakazany, chyba że uzasadniają go obiektywne przyczyny (art. 29 ust. 2 Pzp).”"
+  },
+  {
+   "id": "q_002097",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o4 zgodna z kluczem KNF. Raport IAIS jest dostępny pod podanym URL (luty 2020, przyjęty 26.02.2020); pkt 3.2.1 oraz akapity 13, 55 i 86 mówią to, co podano. Błąd (major): w o3 zdanie, że gradient „nie opisuje sposobu budowania taryf ubezpieczeniowych”, jest zbyt szerokie i wprowadza w błąd. Metody oparte na gradientach (np. modele gradient boosting) są stosowane w taryfikacji. Właściwy argument: granularność nie oznacza posługiwania się gradientami. Drobne: „Dokładnie to opisuje odpowiedź…” przesadza, bo IAIS nie definiuje granularności jako wielowariantowości odpowiedzi (notatki autora to przyznają); w o1 „przeciwieństwem granularności” to mocne uproszczenie.",
+   "suggestedFix": "o3: „Gradient to pojęcie matematyczne (kierunek i tempo zmiany jakiejś wielkości). Granularność nie oznacza posługiwania się gradientami, tylko szczegółowy podział ryzyk na wiele wariantów, z których każdy wpływa na stawkę. Ta odpowiedź opiera się tylko na podobnym brzmieniu słów.” Ostatnie zdanie whyCorrect: „Tej idei odpowiada odpowiedź o zmienności i wielowariantowości odpowiedzi na pytania oraz idącej za nimi zmienności stawki.” o1 (opcjonalnie): „…to podejście mało szczegółowe, oparte na ocenie underwritera, a nie na wielu wariantach odpowiedzi i odpowiadających im zmianach stawki.”"
+  }
+ ]
+}

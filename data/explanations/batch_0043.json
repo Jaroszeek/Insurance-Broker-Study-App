@@ -1,0 +1,496 @@
+{
+ "batch": 43,
+ "questions": [
+  {
+   "id": "q_000338",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Spośród wymienionych obowiązkowych ubezpieczeń OC tylko w ubezpieczeniu podmiotu przeprowadzającego eksperyment medyczny minimalną sumę gwarancyjną wyrażono w euro, a w pozostałych w SDR.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia OC podmiotu przeprowadzającego eksperyment medyczny w § 4 ust. 1 ustala minimalną sumę gwarancyjną na równowartość w złotych 50 000 euro przy eksperymencie leczniczym i 100 000 euro przy eksperymencie badawczym (na jedno i wszystkie zdarzenia w okresie ubezpieczenia do 12 miesięcy). Zgodnie z § 4 ust. 2 kwoty te przelicza się na złote po średnim kursie euro ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy. To jedyne z wymienionych ubezpieczeń, w którym przepisy posługują się euro. W pozostałych trzech minimalne sumy wyrażono w SDR (specjalne prawa ciągnienia – jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego), która nie jest walutą żadnego państwa.",
+    "whyOthersWrong": {
+     "o1": "§ 4 ust. 1 rozporządzenia z 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia OC operatora systemu bezzałogowego statku powietrznego ustala minimalną sumę gwarancyjną na równowartość w złotych 50 000 SDR, przeliczaną po średnim kursie SDR ogłaszanym przez NBP (§ 4 ust. 2). Jednostką jest więc SDR, a nie euro.",
+     "o3": "Minimalne sumy gwarancyjne OC osoby eksploatującej urządzenie jądrowe wyrażono w SDR: co do zasady 300 000 000 SDR (art. 103 ust. 6 Prawa atomowego), a dla reaktora badawczego i transportu materiału jądrowego z takiego reaktora 400 000 SDR (§ 2 rozporządzenia z 14 września 2011 r.). Euro nie występuje w tych przepisach.",
+     "o4": "§ 6 rozporządzenia z 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia OC przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej ustala minimalne sumy dla obsługi naziemnej na 5 000 000 SDR albo 1 500 000 SDR, zależnie od rodzaju usług. Przelicza się je po kursie SDR (§ 8), a nie euro."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu przeprowadzającego eksperyment medyczny (Dz.U. 2020 poz. 2412)",
+      "slug": "rozp_2020_2412",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2020/2412",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego (Dz.U. 2025 poz. 1485)",
+      "slug": "rozp_2025_1485",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2025/1485",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 14 września 2011 r. w sprawie minimalnej sumy gwarancyjnej obowiązkowego ubezpieczenia odpowiedzialności cywilnej osoby eksploatującej urządzenie jądrowe (Dz.U. 2011 nr 206 poz. 1217)",
+      "slug": "rozp_2011_1217",
+      "provision": "§ 2",
+      "url": "https://eli.gov.pl/eli/DU/2011/1217",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 listopada 2000 r. – Prawo atomowe (t.j. Dz.U. 2026 poz. 1)",
+      "slug": null,
+      "provision": "art. 103 ust. 6 i 7",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej (Dz.U. 2013 poz. 67)",
+      "slug": "rozp_2013_67",
+      "provision": "§ 6 i § 8",
+      "url": "https://eli.gov.pl/eli/DU/2013/67",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o2 confirmed: rozp. DU/2020/2412 § 4 ust. 1-2 (50 000 / 100 000 euro), drone rozp. DU/2025/1485 § 4 (50 000 SDR), rozp. DU/2013/67 § 6 and § 8 (SDR), Prawo atomowe art. 103 ust. 6-7 read in t.j. Dz.U. 2026 poz. 1 (300 000 000 SDR; 400 000-5 000 000 SDR range) and rozp. DU/2011/1217 § 2 (400 000 SDR). The only later amendment of Prawo atomowe (DU/2026/1097, in force 2026-09-02) does not touch art. 103. All URLs resolve. Minor only: the nuclear entry lists the 400 000 SDR cases as research reactor + transport and drops the third category of § 2 pkt 1 (urządzenie jądrowe, w którym jest przechowywany lub składowany materiał jądrowy pochodzący z reaktora badawczego). No effect on the answer."
+    }
+   }
+  },
+  {
+   "id": "q_000339",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Roszczenia między współubezpieczonymi z jednej polisy CAR/EAR są objęte ochroną OC dopiero po włączeniu do umowy klauzuli odpowiedzialności cywilnej wzajemnej (cross liability).",
+    "whyCorrect": "Część OC polisy CAR/EAR (ubezpieczenie wszystkich ryzyk budowy i montażu) chroni ubezpieczonych przed roszczeniami osób trzecich. Uczestnicy wpisani do jednej polisy (inwestor, generalny wykonawca, podwykonawcy) są w niej ubezpieczonymi, a nie osobami trzecimi, dlatego ich wzajemne roszczenia są standardowo wyłączone. Przykładowo OWU PZU SA dla ryzyk budowlano-montażowych (CAR/EAR) w § 14 ust. 2 pkt 1 stanowią, że bez rozszerzenia zakresu odpowiednią klauzulą za dodatkową składką PZU nie odpowiada za szkody wyrządzone przez jednego ubezpieczonego innemu ubezpieczonemu objętemu tą samą umową. Rozszerzenie daje Klauzula nr 002 „Odpowiedzialność cywilna wzajemna”, która obejmuje ochroną OC szkody wyrządzone przez jednego ubezpieczonego innemu, czyli traktuje poszkodowanego współubezpieczonego jak osobę trzecią. Klauzula ma własne wyłączenia (m.in. szkody w mieniu, które jest lub mogło być ubezpieczone w części majątkowej polisy, oraz szkody wyrządzone pracownikom) i działa w ramach podlimitu sumy gwarancyjnej.",
+    "whyOthersWrong": {
+     "o1": "Jedna wspólna polisa może obejmować roszczenia między współubezpieczonymi – służy do tego właśnie klauzula odpowiedzialności wzajemnej dołączana za dodatkową składką. Odrębne polisy OC dla każdego uczestnika nie są do tego potrzebne.",
+     "o3": "Wzajemne zrzeczenie się roszczeń działa odwrotnie niż ochrona OC: poszkodowany uczestnik traci roszczenie, zamiast uzyskać odszkodowanie od ubezpieczyciela sprawcy. Takie oświadczenie nie rozszerza polisy o roszczenia wzajemne.",
+     "o4": "Standardowy zakres części OC polisy CAR/EAR nie obejmuje roszczeń między współubezpieczonymi – w OWU PZU wyłącza je wprost § 14 ust. 2 pkt 1, dopóki nie włączy się klauzuli. Ochrona tych roszczeń nie powstaje więc automatycznie."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA, ustalone uchwałą nr UZ/415/2008 z 21.08.2008 r. ze zmianami (ostatnia: uchwała nr UZ/215/2018 z 6.07.2018 r.), stosowane od 15.09.2018 r.",
+      "slug": null,
+      "provision": "§ 12 ust. 1, § 14 ust. 2 pkt 1, Klauzula nr 002 „Odpowiedzialność cywilna wzajemna”",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – strona produktu „Ubezpieczenie wszystkich ryzyk budowlano-montażowych (CAR/EAR)” (aktualne dokumenty)",
+      "slug": null,
+      "provision": "lista aktualnych OWU",
+      "url": "https://www.pzu.pl/dla-firm-i-pracownikow/majatek-firmy-i-oc/majatek/ubezpieczenie-wszystkich-ryzyk-budowlano-montazowych-car-ear",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified in PZU OWU CAR/EAR (item 1513636, labelled on the PZU product page as in use from 15.09.2018): § 12 ust. 1 (liability towards third parties), § 14 ust. 2 pkt 1 (claims between insureds excluded unless a clause is added for extra premium), Klauzula nr 002 incl. both exclusions and the 'podlimit sumy gwarancyjnej'. Cross-checked against Warta, InterRisk, SGB and Chubb CAR/EAR wordings: all exclude mutual claims by default and offer 'Klauzula 002 – odpowiedzialność wzajemna', so the answer is not insurer-specific."
+    }
+   }
+  },
+  {
+   "id": "q_000340",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie maszyn od awarii obejmuje nagłe i nieprzewidziane uszkodzenia, a wyłącza skutki stopniowego, normalnego zużycia, korozji i starzenia się maszyny.",
+    "whyCorrect": "Ubezpieczenie MB (Machinery Breakdown, ubezpieczenie maszyn od awarii) chroni przed nagłym, nieprzewidzianym uszkodzeniem maszyny z przyczyn wewnętrznych, np. wad materiałowych, błędów obsługi czy działania sił fizycznych: OWU (ogólne warunki ubezpieczenia) Allianz definiują zdarzenie ubezpieczeniowe jako nagłe, przypadkowe i nieprzewidziane powstanie szkody (§ 1), a OWU PZU mówią o szkodzie powstałej w wyniku nieprzewidzianego wypadku (§ 3 ust. 2). Stopniowe ścieranie zębów przekładni, postępująca korozja wału i powolna degradacja uszczelnień nie są zdarzeniem nagłym, lecz przewidywalnym skutkiem eksploatacji, któremu zapobiega się konserwacją. OWU maszyn Allianz (PRMA-O03) w § 2 ust. 6 pkt 8 wyłączają szkody będące bezpośrednim następstwem trwającej eksploatacji, wymieniając normalne zużycie, erozję, korozję, rdzę i kamień kotłowy. Podobnie OWU PZU SA dla maszyn od awarii w § 4 pkt 5 wyłączają szkody będące następstwem naturalnego zużycia (starzenia) maszyn, a w § 4 pkt 3 szkody w częściach z materiałów uszczelniających i innych częściach szybko zużywających się.",
+    "whyOthersWrong": {
+     "o1": "Pęknięcie wskutek ukrytej wady odlewniczej to typowe ryzyko ubezpieczenia od awarii: OWU Allianz wymieniają wprost wady odlewnicze i materiałowe (§ 2 ust. 2 pkt 1), a OWU PZU wady produkcyjne, w tym wadliwy materiał oraz wady i usterki fabryczne niewykryte podczas wykonania maszyny lub jej montażu na stanowisku pracy (lit. b w § 3 ust. 3). Wyłączone są natomiast szkody z wad znanych ubezpieczającemu lub ujawnionych przed zawarciem umowy (Allianz § 2 ust. 6 pkt 7, PZU § 4 pkt 7) oraz szkody powstałe w okresie gwarancyjnym, pokrywane przez producenta lub warsztat naprawczy (PZU § 4 pkt 6), a w Allianz – szkody, za które odpowiada dostawca, producent lub wykonawca usługi, chyba że kwestionuje on odpowiedzialność lub nie ma środków (§ 2 ust. 6 pkt 6). Sama ukryta wada, której nie dało się wykryć, nie jest jednak wyłączona.",
+     "o2": "Nieumyślny błąd człowieka jest typowym ryzykiem ubezpieczenia od awarii: OWU Allianz wymieniają niezręczność i niedbalstwo (§ 2 ust. 2 pkt 4), a OWU PZU działanie człowieka, w tym nieostrożność, niewłaściwe użytkowanie i błędy operatora (lit. a w § 3 ust. 3). Wyłączone są szkody wyrządzone umyślnie lub wskutek rażącego niedbalstwa ubezpieczającego (Allianz § 2 ust. 6 pkt 14, PZU § 4 pkt 8), a gdy błąd popełnił zewnętrzny serwis, ochronę mogą ograniczyć zapisy o szkodach powstałych w czasie naprawy wykonywanej przez zewnętrzne służby techniczne (PZU § 4 pkt 4) lub o odpowiedzialności wykonawcy usługi (Allianz § 2 ust. 6 pkt 6, z wypłatą, gdy wykonawca kwestionuje odpowiedzialność lub nie ma środków). Sam nieumyślny błąd obsługi – inaczej niż stopniowe zużycie – należy jednak do ryzyk objętych ochroną.",
+     "o3": "Rozerwanie elementu przez siłę odśrodkową to klasyczna awaria objęta ochroną: OWU Allianz wymieniają je wprost (§ 2 ust. 2 pkt 6), a OWU PZU zaliczają uszkodzenia przez siły odśrodkowe do objętych ochroną przyczyn eksploatacyjnych (lit. c w § 3 ust. 3). Zdarzenie jest nagłe, a maszyna pracowała w dopuszczalnych parametrach."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia maszyn (OWUM) TUiR Allianz Polska S.A., zatwierdzone uchwałą Zarządu nr 81/2010 z 27.09.2010 r., ze zmianami z Aneksu nr 1 (PRMA-A01 12/15, uchwała nr 221/2015) i Aneksu nr 2 (PRMA-A02 01/19, uchwała nr 175/2018); druk PRMA-O03 01/19",
+      "slug": null,
+      "provision": "§ 1 (definicja zdarzenia ubezpieczeniowego); § 2 ust. 2 pkt 1, 4 i 6; § 2 ust. 6 pkt 6, 7, 8 i 14",
+      "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/duzy-biznes/maszynowe/PRMA-O03__01-19.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia maszyn, urządzeń i aparatów technicznych od awarii dla jednostek prowadzących działalność gospodarczą PZU SA (uchwała nr UZ/432/2007 z 26.07.2007 r. ze zmianami, ostatnia: uchwała nr UZ/215/2018 z 6.07.2018 r.)",
+      "slug": null,
+      "provision": "§ 3 ust. 2; § 3 ust. 3 lit. a–c; § 4 pkt 3, 4, 5, 6, 7 i 8",
+      "url": "https://www.pzu.pl/_fileserver/item/1513611",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive errors. Both OWU downloaded from the cited URLs (HTTP 200) and read in full: Allianz PRMA-O03 01/19 with annexes PRMA-A01 12/15 and PRMA-A02 01/19 – § 1 (zdarzenie ubezpieczeniowe), § 2 ust. 2 pkt 1, 4, 6 and § 2 ust. 6 pkt 6, 7, 8, 14 say what the text claims; PZU OWU (UZ/432/2007, last change UZ/215/2018) – § 3 ust. 2, § 3 ust. 3 lit. a-c, § 4 pkt 3-8 likewise. Answer o4 is the only gradual, non-sudden event; the other three are named insured causes in both wordings, so the answer is not debatable. Wording only: the o2 entry paraphrases PZU § 4 pkt 8 as gross negligence 'ubezpieczającego', while the clause reads 'Ubezpieczającego lub Ubezpieczonego' and carries the proviso 'chyba że w razie rażącego niedbalstwa zapłata odszkodowania odpowiada w danych okolicznościach względom słuszności'. Not verified: whether these are still the versions linked from the insurers' product pages (web search budget exhausted; guessed product-page URLs returned 404/410) – the sources identify the versions precisely, so this does not affect the text."
+    }
+   }
+  },
+  {
+   "id": "q_000343",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "FIDIC to skrót francuskiej nazwy Fédération Internationale des Ingénieurs-Conseils, czyli Międzynarodowej Federacji Inżynierów Konsultantów, która opracowuje wzorcowe warunki kontraktów budowlanych.",
+    "whyCorrect": "Skrót FIDIC pochodzi od francuskiej nazwy Fédération Internationale des Ingénieurs-Conseils (ang. International Federation of Consulting Engineers). To założona w 1913 r. organizacja zrzeszająca krajowe stowarzyszenia inżynierów konsultantów. Publikuje międzynarodowe wzorcowe warunki kontraktów na roboty budowlane, znane jako „książki” w różnych kolorach (np. Czerwona – dla robót projektowanych przez zamawiającego, Żółta – „projektuj i buduj”, Srebrna – kontrakty „pod klucz”). Kontrakty oparte na tych wzorcach określają m.in. obowiązki stron w zakresie ubezpieczeń i zabezpieczeń, dlatego skrót często pojawia się w ubezpieczeniach budowlano-montażowych (CAR/EAR).",
+    "whyOthersWrong": {
+     "o1": "FIDIC nie jest standardem oceny ryzyka katastroficznego ani narzędziem reasekuratorów. To organizacja inżynierów konsultantów, która opracowuje wzorce umów budowlanych.",
+     "o2": "Opis dotyczy zabezpieczenia należytego wykonania kontraktu (tzw. gwarancji dobrego wykonania, ang. performance bond). Takie zabezpieczenie może być wymagane w kontraktach na wzorcach FIDIC, ale nie jest rozwinięciem tego skrótu.",
+     "o4": "To wymyślone angielskie rozwinięcie skrótu. FIDIC pochodzi od francuskiej nazwy federacji inżynierów konsultantów i nie oznacza żadnego standardu polisy."
+    },
+    "sources": [
+     {
+      "act": "FIDIC – strona „History” (oficjalna strona organizacji)",
+      "slug": null,
+      "provision": "francuska nazwa organizacji",
+      "url": "https://fidic.org/history",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "FIDIC – strona „About FIDIC” (oficjalna strona organizacji)",
+      "slug": null,
+      "provision": "opis organizacji i wydawanych wzorów kontraktów",
+      "url": "https://fidic.org/about-fidic",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia (en) – hasło „FIDIC”",
+      "slug": null,
+      "provision": "opis Czerwonej, Żółtej i Srebrnej Książki",
+      "url": "https://en.wikipedia.org/wiki/FIDIC",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. fidic.org/history confirms the French name and the constitution of FIDIC on 22 July 1913; fidic.org/about-fidic confirms 'national associations of consulting engineers' and the standard forms of contract; Red/Yellow/Silver Book descriptions match. All three other options addressed correctly; form is fine."
+    }
+   }
+  },
+  {
+   "id": "q_000348",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sposób przeliczania na złote minimalnej sumy gwarancyjnej OC pośrednika kredytu hipotecznego, wyrażonej w euro, określa rozporządzenie Ministra Rozwoju i Finansów z 19 lipca 2017 r. w sprawie tego ubezpieczenia.",
+    "whyCorrect": "§ 4 ust. 1 rozporządzenia Ministra Rozwoju i Finansów z dnia 19 lipca 2017 r. w sprawie obowiązkowego ubezpieczenia OC pośrednika kredytu hipotecznego ustala minimalną sumę gwarancyjną na równowartość w złotych 460 000 euro na jedno zdarzenie i 750 000 euro na wszystkie zdarzenia (w okresie nie dłuższym niż 12 miesięcy). § 4 ust. 2 tego rozporządzenia stanowi, że kwoty te ustala się według średniego kursu euro ogłoszonego przez NBP po raz pierwszy w roku, w którym zawarto umowę ubezpieczenia. Ustawa o kredycie hipotecznym w art. 55 ust. 3 jedynie upoważnia ministra właściwego do spraw instytucji finansowych do określenia w rozporządzeniu zakresu ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej. Zarówno kwoty, jak i sposób ich przeliczenia wynikają więc z rozporządzenia.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nosi tytuł „o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami” – nie obejmuje kredytu konsumenckiego. Wymaga ona, by pośrednik zawarł umowę ubezpieczenia OC albo umowę gwarancji bankowej lub ubezpieczeniowej, czyli zobowiązanie banku lub ubezpieczyciela do zapłaty za szkody, za które pośrednik odpowiada (art. 55 ust. 1), ale szczegóły ubezpieczenia, w tym sumę w euro i sposób jej przeliczenia, przekazuje do rozporządzenia (art. 55 ust. 3).",
+     "o2": "Związek Banków Polskich to organizacja zrzeszająca banki, a nie organ uprawniony do wydawania rozporządzeń – te wydają m.in. ministrowie na podstawie upoważnienia ustawowego. Ponadto kwoty dla pośrednika kredytu hipotecznego wyrażono wyłącznie w euro, a nie w USD czy CHF.",
+     "o3": "Nie istnieje ustawa „Bankowego Funduszu Gwarancyjnego o sumach ubezpieczenia i sumach gwarancyjnych w ubezpieczeniach majątkowych”. Przeliczenie sumy gwarancyjnej OC pośrednika kredytu hipotecznego reguluje § 4 ust. 2 rozporządzenia w sprawie tego ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 19 lipca 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej pośrednika kredytu hipotecznego (Dz.U. 2017 poz. 1403)",
+      "slug": "rozp_2017_1403",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/1403",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami (t.j. Dz.U. 2025 poz. 720)",
+      "slug": "ustawa_kredyt_hipoteczny",
+      "provision": "art. 55 ust. 1 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/819",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive errors. Rozp. DU/2017/1403 § 4 ust. 1 (460 000 / 750 000 euro, 'w okresie nie dłuższym niż 12 miesięcy') and ust. 2 (średni kurs euro NBP ogłoszony po raz pierwszy w roku zawarcia umowy) match the text; Sejm API: status 'obowiązujący', no amending acts. Ustawa (t.j. DU/2025/720) art. 55 ust. 1 and 3 match; the only euro conversions in the statute are RRSO assumptions in the annex; DU/2026/1206 changes only art. 4 pkt 8 lit. b and takes effect 2027-01-11. The other three options name non-existent acts or issuers – correctly explained. Wording only: the gloss of the guarantee in o1 ('zobowiązanie banku lub ubezpieczyciela do zapłaty za szkody, za które pośrednik odpowiada') is looser than art. 55 ust. 1, which speaks of a guarantee 'na wypadek odpowiedzialności wynikłej z niedochowania należytej staranności w związku z wykonywaniem tej działalności'."
+    }
+   }
+  },
+  {
+   "id": "q_000350",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie w sprawie obowiązkowego OC komorników sądowych określa szczegółowy zakres ubezpieczenia, termin powstania obowiązku ubezpieczenia i minimalną sumę gwarancyjną.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z 25 czerwca 2019 r. w sprawie obowiązkowego ubezpieczenia OC komorników sądowych w § 1 wskazuje, że określa szczegółowy zakres ubezpieczenia, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną. Termin reguluje § 3: obowiązek ubezpieczenia powstaje najpóźniej w dniu, w którym komornik uzyskał prawo wykonywania czynności z art. 3 ustawy o komornikach sądowych. Taki zakres rozporządzenia wynika z upoważnienia w art. 37 ust. 4 ustawy o komornikach sądowych.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie reguluje terminu wypłaty odszkodowania – wynika on z ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, która obejmuje także ubezpieczenia obowiązkowe nałożone innymi ustawami, w tym OC komornika (art. 4 pkt 4). Zakład ubezpieczeń wypłaca odszkodowanie w ciągu 30 dni od zawiadomienia o szkodzie, a gdy wyjaśnienie okoliczności w tym czasie jest niemożliwe – w ciągu 14 dni od dnia, w którym przy zachowaniu należytej staranności było to możliwe, nie później jednak niż w ciągu 90 dni od zawiadomienia, chyba że ustalenie odpowiedzialności lub wysokości odszkodowania zależy od toczącego się postępowania karnego lub cywilnego (art. 14 ust. 1 i 2). Ogólną regułę 30 i 14 dni, ale bez granicy 90 dni, zawiera art. 817 § 1 i 2 Kodeksu cywilnego.",
+     "o2": "Rozporządzenie nie przewiduje żadnych „wariantów aplikacji komorniczej” ani maksymalnej sumy gwarancyjnej. Określa tylko minimalną sumę: równowartość w złotych 100 000 euro na jedno zdarzenie (§ 4 ust. 1), jednakową dla wszystkich komorników.",
+     "o4": "Rozporządzenie nie ustala wysokości składek – kalkuluje je zakład ubezpieczeń. Akt określa jedynie zakres ochrony, termin powstania obowiązku i minimalną sumę gwarancyjną."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 25 czerwca 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej komorników sądowych (Dz.U. 2019 poz. 1321)",
+      "slug": "rozp_2019_1321",
+      "provision": "§ 1, § 3, § 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/1321",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 marca 2018 r. o komornikach sądowych (t.j. Dz.U. 2026 poz. 881)",
+      "slug": "ustawa_komornicy_sadowi",
+      "provision": "art. 37 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2018/771",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 4; art. 14 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 817 § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: rozp. DU/2019/1321 § 1 (zakres, termin powstania obowiązku, minimalna suma gwarancyjna), § 3 (najpóźniej w dniu uzyskania prawa wykonywania czynności z art. 3 ustawy), § 4 ust. 1 (100 000 euro na jedno zdarzenie); Sejm API: 'obowiązujący', in force since 2019-08-18, no amendments. Ustawa o komornikach sądowych (t.j. DU/2026/881) art. 37 ust. 4 is the delegation; DU/2026/26 (from 2027-01-01) does not touch art. 37. Ustawa o ubezpieczeniach obowiązkowych art. 4 pkt 4 and art. 14 ust. 1-2 (30 dni / 14 dni / 90 dni with the criminal-or-civil-proceedings exception; rozdział 1 'Przepisy ogólne') and KC art. 817 § 1-2 (no 90-day cap) are quoted accurately. The regulation contains nothing on payment deadlines, traineeship variants, a maximum sum or premiums, so no other option can be correct."
+    }
+   }
+  },
+  {
+   "id": "q_000351",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zarejestrowana przyczepa jest pojazdem mechanicznym w rozumieniu ustawy o ubezpieczeniach obowiązkowych, więc jej posiadacz musi mieć OC komunikacyjne, zawierane co do zasady na 12 miesięcy.",
+    "whyCorrect": "Według art. 2 ust. 1 pkt 10 lit. a ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK pojazdem mechanicznym jest m.in. przyczepa określona w Prawie o ruchu drogowym. Art. 23 ust. 1 nakłada na posiadacza pojazdu mechanicznego obowiązek zawarcia umowy OC, a art. 23 ust. 1a wymaga, by posiadacz takiego pojazdu zarejestrowanego w Polsce miał ochronę przez cały okres rejestracji (wyjątki: zarejestrowane pojazdy historyczne oraz pojazdy, dla których państwem umiejscowienia ryzyka, czyli państwem, któremu przypisuje się ryzyko ubezpieczeniowe, jest państwo UE, w którym pojazd ma być zarejestrowany). Zgodnie z art. 26 ust. 1 umowę OC zawiera się na 12 miesięcy, z zastrzeżeniem art. 27. Art. 27 dopuszcza umowę krótszą tylko w ściśle określonych przypadkach (np. rejestracja czasowa, pojazd wolnobieżny, pojazd historyczny, a przy rejestracji stałej – przedsiębiorca handlujący pojazdami, na co najmniej 30 dni), więc zwykły posiadacz zarejestrowanej przyczepy zawiera umowę na 12 miesięcy. OC posiadacza przyczepy pokrywa szkody wyrządzone przyczepą niezłączoną z pojazdem ciągnącym (art. 37 ust. 2).",
+    "whyOthersWrong": {
+     "o2": "Przyczepa mieści się w ustawowej definicji pojazdu mechanicznego (lit. a w art. 2 ust. 1 pkt 10), więc jej posiadacz ma obowiązek z art. 23 ust. 1 i 1a. OC pojazdu ciągnącego nie zwalnia z tego obowiązku – obejmuje szkody wyrządzone przyczepą tylko wtedy, gdy jest z nim złączona albo odłączyła się i jeszcze się toczy (art. 37 ust. 1).",
+     "o3": "Umowę na czas nie krótszy niż 3 miesiące ustawa przewiduje dla pojazdów wolnobieżnych (art. 27 ust. 4), a nie dla przyczep. Umowa krótsza niż 12 miesięcy jest dla przyczepy możliwa tylko w szczególnych sytuacjach z art. 27 – np. gdy zawiera ją firma handlująca pojazdami dla przyczepy przeznaczonej do sprzedaży (na co najmniej 30 dni, ust. 2), przy rejestracji czasowej (na czas nie krótszy niż okres tej rejestracji i nie krótszy niż 30 dni, ust. 3) albo gdy przyczepa jest pojazdem historycznym (na co najmniej 30 dni, ust. 5). Żaden z tych wyjątków nie daje zwykłemu posiadaczowi zarejestrowanej przyczepy ogólnej możliwości ubezpieczenia jej na 3 miesiące.",
+     "o4": "Ustawa nie zna umowy OC zawieranej „na okres wprowadzenia do ruchu”. Chwila wprowadzenia do ruchu ma znaczenie dla pojazdów przed rejestracją oraz pojazdów historycznych i wolnobieżnych (art. 23 ust. 2), a posiadacz zarejestrowanej przyczepy musi mieć ochronę przez cały okres rejestracji (art. 23 ust. 1a)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 10 lit. a i pkt 11; art. 23 ust. 1, 1a i 2; art. 26 ust. 1; art. 27 ust. 1–5; art. 37 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive errors; answer o1 equals the KNF key. Verified in t.j. DU/2026/783 (with DU/2025/1843 in force since 2026-06-24, automated vehicles only): art. 2 ust. 1 pkt 10 lit. a and pkt 11, art. 23 ust. 1, 1a (both carve-outs) and 2, art. 26 ust. 1, art. 27 ust. 1-5 (30 dni for dealers / temporary registration / historic vehicles; 3 miesiące only for pojazdy wolnobieżne), art. 37 ust. 1-2. The exceptions that could make a short-term contract possible for a trailer are disclosed and correctly framed as special cases, and the text says 'co do zasady' instead of overstating. Wording only: the o4 entry states without qualification that the holder of a registered trailer 'musi mieć ochronę przez cały okres rejestracji (art. 23 ust. 1a)', although whyCorrect itself lists two exceptions (registered historic vehicles; vehicles whose risk is situated in the EU state of intended registration)."
+    }
+   }
+  },
+  {
+   "id": "q_000353",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W obowiązkowym OC firmy audytorskiej minimalna suma gwarancyjna zależy od przedmiotu działalności firmy (rewizja finansowa lub inne rodzaje usług).",
+    "whyCorrect": "Rozporządzenie Ministra Rozwoju i Finansów z 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia OC firmy audytorskiej w § 3 ust. 1 ustala minimalną sumę gwarancyjną na równowartość w złotych 400 000 euro, jeżeli przedmiotem działalności są czynności rewizji finansowej (m.in. badanie sprawozdań finansowych). § 3 ust. 2 stanowi wprost, że minimalna suma gwarancyjna „zależna jest od przedmiotu działalności firmy audytorskiej” i wynosi 10 000 euro (np. przy usługowym prowadzeniu ksiąg rachunkowych, doradztwie podatkowym, sporządzaniu ekspertyz) albo 2000 euro (przy działalności wydawniczej lub szkoleniowej). Jeśli firma prowadzi kilka rodzajów działalności, sumę ustala się odrębnie dla każdej z nich (§ 3 ust. 3).",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie nie różnicuje minimalnej sumy gwarancyjnej według formy organizacyjno-prawnej firmy audytorskiej (np. spółka czy osoba fizyczna). Jedynym kryterium jest przedmiot działalności (§ 3).",
+     "o3": "Liczba zatrudnionych kluczowych biegłych rewidentów nie wpływa na minimalną sumę gwarancyjną – rozporządzenie nie zawiera takiego kryterium. Kwoty zależą od rodzaju wykonywanych czynności.",
+     "o4": "Miejsce rejestracji firmy nie zmienia wysokości minimalnej sumy. Art. 53 ust. 5 ustawy o biegłych rewidentach dotyczy jedynie firmy z polisą zawartą w innym państwie UE: musi ona zawrzeć polską umowę, gdy jej polisa ma niższą sumę niż polskie minimum lub nie obejmuje badań w Polsce."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej (Dz.U. 2017 poz. 2074)",
+      "slug": "rozp_2017_2074",
+      "provision": "§ 3 ust. 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2074",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (t.j. Dz.U. 2025 poz. 1891)",
+      "slug": "ustawa_biegli_rewidenci",
+      "provision": "art. 53 ust. 5 i 6",
+      "url": "https://eli.gov.pl/eli/DU/2017/1089",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Rozp. DU/2017/2074 § 3 ust. 1-3 verified (400 000 euro for czynności rewizji finansowej; ust. 2 literally 'zależna jest od przedmiotu działalności firmy audytorskiej', 10 000 / 2000 euro; ust. 3 separate sums). Art. 53 ust. 5 and art. 58 ust. 1 of the auditors act match the description of firms approved in another EU state. Amendments DU/2026/640, 644 and 1206 do not touch art. 53."
+    }
+   }
+  },
+  {
+   "id": "q_000355",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy gospodarstwo rolne zmienia posiadacza wskutek śmierci rolnika, osoba obejmująca gospodarstwo w posiadanie musi na piśmie, w ciągu 14 dni, zawiadomić o tym zakład ubezpieczeń.",
+    "whyCorrect": "Art. 48 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK (OC rolników) nakazuje zawiadomić na piśmie zakład ubezpieczeń, w terminie 14 dni od zmiany, o zmianie w posiadaniu gospodarstwa rolnego i o danych nowego posiadacza. Co do zasady obowiązek ten ma dotychczasowy posiadacz, ale gdy zmiana nastąpiła wskutek śmierci rolnika, spoczywa on na osobie obejmującej gospodarstwo w posiadanie. Identyczną regułę dla obowiązkowego ubezpieczenia budynków rolniczych zawiera art. 64 ust. 1. Zawiadomienie obejmuje imię, nazwisko, adres zamieszkania i numer PESEL nowego posiadacza (art. 48 ust. 2), a nowy posiadacz odpowiada za składkę od dnia objęcia gospodarstwa (art. 48 ust. 3). Prawa i obowiązki z umowy OC rolników przechodzą na nowego posiadacza (art. 47 ust. 2).",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie każe zawiadamiać Ubezpieczeniowego Funduszu Gwarancyjnego (instytucji wypłacającej m.in. odszkodowania za szkody od nieubezpieczonych sprawców) o zmianie posiadacza gospodarstwa. Adresatem zawiadomienia jest zakład ubezpieczeń (art. 48 ust. 1).",
+     "o2": "Komisja Nadzoru Finansowego nadzoruje rynek finansowy, ale nie przyjmuje zawiadomień o zmianach w posiadaniu gospodarstw rolnych. Ustawa wskazuje jako adresata zakład ubezpieczeń.",
+     "o4": "Osoba obejmująca gospodarstwo po zmarłym rolniku ma obowiązek informacyjny: musi na piśmie, w ciągu 14 dni, zawiadomić zakład ubezpieczeń o zmianie i podać swoje dane (art. 48 ust. 1 i art. 64 ust. 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 47 ust. 2; art. 48 ust. 1–3; art. 64 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o3 confirmed: art. 48 ust. 1 zd. 2 and art. 64 ust. 1 zd. 2 (duty on the person taking over the farm when the change results from the farmer's death; written notice to the insurer within 14 days), art. 48 ust. 2 and 3, art. 47 ust. 2 all say what the text claims. Minor only: art. 48 ust. 2 reads 'numer PESEL, o ile został nadany' – the qualifier is dropped."
+    }
+   }
+  },
+  {
+   "id": "q_000358",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "OC posiadaczy pojazdów mechanicznych obejmuje, na zasadzie wzajemności, zdarzenia na terytoriach państw, których biura narodowe są sygnatariuszami Porozumienia Wielostronnego.",
+    "whyCorrect": "Art. 25 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK obejmuje ochroną OC zdarzenia w Polsce, a art. 25 ust. 2 rozszerza ją, na zasadzie wzajemności, na zdarzenia na terytoriach państw, których biura narodowe są sygnatariuszami Porozumienia Wielostronnego. Porozumienie Wielostronne to umowa między biurami narodowymi (w Polsce – Polskim Biurem Ubezpieczycieli Komunikacyjnych) z państw UE, EFTA i państw stowarzyszonych, określająca ich wzajemne stosunki (art. 2 ust. 1 pkt 15). Za granicą polisa zapewnia zakres ochrony wymagany przez prawo państwa zdarzenia albo określony w polskiej ustawie – w zależności od tego, który jest szerszy (art. 25 ust. 3).",
+    "whyOthersWrong": {
+     "o1": "Porozumienia o wymianie informacji między organami nadzoru dotyczą nadzoru nad zakładami ubezpieczeń, a nie zasięgu terytorialnego OC komunikacyjnego. Ustawa wiąże ten zasięg z Porozumieniem Wielostronnym biur narodowych (art. 25 ust. 2).",
+     "o2": "Ośrodek Informacji UFG to baza danych o umowach OC komunikacyjnego i reprezentantach do spraw roszczeń (art. 2 ust. 1 pkt 8). Dostęp do niej nie wyznacza terytorialnego zakresu ochrony – decyduje udział biura narodowego w Porozumieniu Wielostronnym.",
+     "o3": "Umowy o współpracy między izbami ubezpieczeniowymi (organizacjami branżowymi) nie wpływają na zasięg terytorialny OC komunikacyjnego. Ustawa wymaga, by biuro narodowe danego państwa było sygnatariuszem Porozumienia Wielostronnego."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 25 ust. 1–3; art. 2 ust. 1 pkt 8 i 15",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o4 confirmed: art. 25 ust. 2 reproduces the question stem, art. 25 ust. 1 and 3 and art. 2 ust. 1 pkt 15 say what the text claims. Minor wording only in whyOthersWrong.o2: 'Ośrodek Informacji UFG to baza danych...' – art. 2 ust. 1 pkt 8 defines it as 'ośrodek gromadzący informacje o umowach obowiązkowego ubezpieczenia OC posiadaczy pojazdów mechanicznych oraz informacje o reprezentantach do spraw roszczeń', and under art. 102 ust. 1 it is a function performed by UFG (which keeps the register of contracts), not a database as such."
+    }
+   }
+  }
+ ]
+}

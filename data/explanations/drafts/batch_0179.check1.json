@@ -1,0 +1,85 @@
+{
+  "batch": 179,
+  "results": [
+    {
+      "id": "q_001738",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 139 ust. 2–4, art. 138 ust. 1 i art. 2 ust. 1 pkt 15 (t.j. DU/2026/783) brzmią tak, jak podaje wyjaśnienie; DU/2025/1843 ich nie zmienia. Statut zatwierdza minister decyzją po opinii organu nadzoru, ogłasza go w Dz. Urz. MF. Odpowiedź zgodna z kluczem KNF.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001743",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Treść poprawna, ale oparta tylko na danych PIU, a pytanie mówi o danych KNF. Dane KNF potwierdzają odpowiedź i rozwiewają wątpliwość z notatki (Amerigo Życie TUW): Biuletyn kwartalny KNF „Rynek ubezpieczeń 4/2021”, Tabl. A.1 (stan na 31.12.2021): 25 zakładów działu I z zezwoleniem, w tym 23 spółki akcyjne i 2 TUW (POLSKI GAZ TUW na ŻYCIE, TUW REJENT-LIFE); Amerigo nie występuje. Sprawozdanie z działalności UKNF i KNF w 2021 r. też podaje 25 zakładów działu I. Siedem TUW-ów w dziale II także zgadza się z Tabl. A.12 (w tym T.U.W. Pocztowe, przemianowane na Agro Ubezpieczenia TUW dopiero 21.02.2022).",
+      "suggestedFix": "Dodać źródło KNF: Biuletyn kwartalny „Rynek ubezpieczeń 4/2021”, Tabl. A.1 (25 zakładów działu I: 23 S.A. i 2 TUW) – https://www.knf.gov.pl/en/REPORTS_AND_ANALYSIS/Insurance/Quarterly_data/4_2021 – i można oprzeć na nim zdanie z whyCorrect: „Według danych KNF na 31.12.2021 r. zezwolenie miało 25 zakładów ubezpieczeń na życie, z czego 23 były spółkami akcyjnymi, a 2 towarzystwami ubezpieczeń wzajemnych: Polski Gaz TUW na Życie i TUW Rejent-Life”. Usunąć z notatki zastrzeżenie o Amerigo."
+    },
+    {
+      "id": "q_001744",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "whyOthersWrong.o3: zdanie „Jedyna opłata w tej ustawie dotyczy postępowania pozasądowego (50 zł…)” jest nieprawdziwe. Art. 20 ust. 1 tej samej ustawy nakłada na podmioty rynku finansowego opłatę na finansowanie działalności Rzecznika i jego Biura. 50 zł z art. 38 ust. 1 to jedyna opłata, którą ustawa nakłada na klienta. Reszta poprawna: art. 17 ust. 1 pkt 1–2, art. 24 ust. 1 pkt 1, art. 36 i art. 38 ust. 1 (t.j. DU/2026/823) brzmią tak, jak podano; późniejsze nowelizacje (DU/2026/1098, 1206) jeszcze nie weszły w życie i nie dotyczą tych przepisów.",
+      "suggestedFix": "o3: „Przepisy nie przewidują opłaty skarbowej za wniosek do Rzecznika w indywidualnej sprawie. Jedyna opłata, jaką ustawa nakłada na klienta, to 50 zł na rachunek Rzecznika przy wszczęciu pozasądowego postępowania w sprawie rozwiązania sporu (art. 38 ust. 1), a nie przy wniosku w indywidualnej sprawie.”"
+    },
+    {
+      "id": "q_001745",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Art. 136d („Biuro przechowuje otrzymane dane przez 21 lat”), art. 105b ust. 8 (21 lat) i art. 105c ust. 9 (3 lata) sprawdzone; innych okresów niż 3, 20 i 21 lat ustawa nie przewiduje, więc 7 i 10 lat słusznie odrzucono. Drobna nieścisłość: whyCorrect mówi, że art. 136a–136c określają, „jakie dane” Biuro może przetwarzać. Tymczasem art. 136c nie wylicza danych, tylko pozwala na decyzje oparte na zautomatyzowanym przetwarzaniu (profilowaniu).",
+      "suggestedFix": "„Art. 136a i 136b określają, jakie szczególne dane (o zdrowiu oraz o wyrokach i naruszeniach prawa) Biuro może przetwarzać przy realizacji tych zadań, art. 136c pozwala mu podejmować decyzje oparte na zautomatyzowanym przetwarzaniu danych, a art. 136d wyznacza jeden, 21-letni okres ich przechowywania.”"
+    },
+    {
+      "id": "q_001746",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 21 ust. 1, 2 i 8 u.d.u.r. (t.j. DU/2025/1526; nowelizacje DU/2026/846, 176, 644 go nie zmieniają) oraz grupa 3 działu I sprawdzone. Rozporządzenie MF z 2.02.2016 (Dz.U. 2016 poz. 167, wydane na podstawie art. 21 ust. 8) według API ELI nadal obowiązuje; § 1 i § 2 ust. 1 (8 elementów) zgadzają się z opisem. Art. 17 rozporządzenia 2017/2359 dotyczy wiedzy i doświadczenia klienta i nie zawiera wzoru ankiety.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001748",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Definicja w whyCorrect jest błędna dla działu I, którego dotyczy pytanie. „Składka przypisana brutto to suma składek należnych zakładom z umów zawartych w danym okresie” opisuje regułę działu II. Według § 2 ust. 1 pkt 15 lit. a rozporządzenia MF z 12.04.2016 w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń (Dz.U. 2016 poz. 562, obowiązuje; nowelizacja DU/2025/1894 nie zmienia pkt 15) w dziale I składka przypisana to składki należne w okresie sprawozdawczym z tytułu umów ubezpieczenia, także zawartych wcześniej, niezależnie od zapłaty; „brutto” oznacza przed udziałem reasekuratorów (pkt 17). Liczby są poprawne i potwierdza je KNF: Sprawozdanie z działalności UKNF i KNF w 2020 r., pkt 9.1.1.2, podaje spadek składki działu I o 0,53 mld zł, tj. o 2,42%, do 20,75 mld zł. Wyjaśnienie powołuje się jednak tylko na PIU i na raport KNF po III kw.",
+      "suggestedFix": "Pierwsze zdanie whyCorrect: „Składka przypisana brutto to kwota składek należnych zakładowi ubezpieczeń w danym okresie, przed odliczeniem udziału reasekuratorów; w ubezpieczeniach na życie obejmuje składki należne w tym okresie ze wszystkich umów, także zawartych wcześniej, niezależnie od tego, czy zostały zapłacone.” Dodać źródło KNF i zdanie: „Według KNF składka działu I spadła w 2020 r. o 0,53 mld zł, tj. o 2,42%, do 20,75 mld zł” – Sprawozdanie z działalności UKNF oraz KNF w 2020 r., rozdz. 9.1.1.2, https://nuk.knf.gov.pl/knf/pl/komponenty/img/SPRAWOZDANIE_2020_76375.pdf; ewentualnie dodać też rozporządzenie Dz.U. 2016 poz. 562, § 2 ust. 1 pkt 15 lit. a i pkt 17 (https://eli.gov.pl/eli/DU/2016/562)."
+    },
+    {
+      "id": "q_001749",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Treść poprawna, a odpowiedź zgodna z kluczem KNF. Dane KNF potwierdzają poziom ok. 98%: Biuletyn kwartalny KNF „Rynek ubezpieczeń 4/2021”, Tabl. B.24, kolumna za 2020 r., podaje składkę przypisaną brutto działu I 20 753 mln zł i udział reasekuratorów 405 mln zł, czyli zatrzymanie 98,0%. Wyjaśnienie cytuje tylko PIU. Drobne zawyżenie w o3: „cedowano zaledwie ok. 2–3% składki”, a według KNF i PIU było to ok. 2%.",
+      "suggestedFix": "Dodać źródło KNF (Biuletyn kwartalny „Rynek ubezpieczeń 4/2021”, Tabl. B.24 – dane za 2020 r.; https://www.knf.gov.pl/en/REPORTS_AND_ANALYSIS/Insurance/Quarterly_data/4_2021). W o3 zmienić „ok. 2–3%” na „ok. 2%”."
+    },
+    {
+      "id": "q_001750",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Liczby potwierdzają dane KNF: Biuletyn kwartalny „Rynek ubezpieczeń 4/2021”, Tabl. A.14, kolumna za 2020 r. (mld zł): PZU 12,54, Ergo Hestia 6,53, Warta 6,25, AXA (od 2021 r. UNIQA TU) 2,03, Compensa 1,91; dział II razem 42,68. Suma trzech = 25,31 (59,3%), czterech = 27,33, pięciu = 29,25. Klucz KNF (25 mld zł) odpowiada trzem liderom. Pytanie nie mówi jednak, o ile zakładów chodzi, a tabele KNF „o największych udziałach w rynku” obejmują pięć zakładów (29,3 mld zł, takiej odpowiedzi nie ma). Tekst nie wspomina o tej niejednoznaczności, choć uzasadnia wybór trzech liderów (dalsze zakłady miały poniżej 5%). Nie ma też źródła KNF.",
+      "suggestedFix": "Dodać źródło KNF (Biuletyn kwartalny „Rynek ubezpieczeń 4/2021”, Tabl. A.14 – składka przypisana brutto za 2020 r.; https://www.knf.gov.pl/en/REPORTS_AND_ANALYSIS/Insurance/Quarterly_data/4_2021). Dodać w whyCorrect jedno zdanie: „Pytanie nie podaje liczby zakładów; klucz odpowiada trzem wyraźnym liderom rynku – cztery największe zakłady zebrały ok. 27,3 mld zł, a pięć (tyle obejmują tabele KNF) ok. 29,3 mld zł.”"
+    },
+    {
+      "id": "q_001751",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Kluczowa liczba nie pochodzi z danych, tylko z wartości odpowiedzi. Summary i whyCorrect podają jako fakt „ok. 2,8 mld zł, czyli ok. 13,5% składki działu I”, a źródła zawierają tylko łączną składkę działu I (PIU). Dane KNF istnieją: Raport UKNF z działalności brokerskiej w 2021 r., Tabela 12, podaje składkę ulokowaną za pośrednictwem brokerów w dziale I w 2020 r. równą 2 980 643 339 zł (ok. 2,98 mld zł, ok. 14,4% z 20,75 mld zł); dział II to 7,95 mld zł, razem 10,9 mld zł. Odpowiedź 2,8 mld zł (klucz KNF) pozostaje najbliższa, bo 3,8 mld zł jest o ok. 0,8 mld zł wyżej. Liczby 2,8 i 13,5% są jednak nieprecyzyjne, a uzasadnienia w whyOthersWrong („zawyżona o ok. 1 mld zł”, „ok. 18%”) opierają się na tym założeniu. Ogólnik o kanałach sprzedaży nie ma źródła.",
+      "suggestedFix": "Summary: „Według danych KNF ze sprawozdań brokerów składka ubezpieczeń na życie (dział I) ulokowana za pośrednictwem brokerów wyniosła w 2020 r. ok. 3,0 mld zł (2,98 mld zł), a spośród podanych kwot najbliższa jest 2,8 mld zł.” whyCorrect: oprzeć na Tabeli 12 raportu KNF (dział I 2,98 mld zł, dział II 7,95 mld zł, razem 10,9 mld zł; ok. 14% składki działu I wynoszącej 20,75 mld zł); dodać zdanie, że kwota w pytaniu mogła pochodzić z wcześniejszego, wstępnego zestawienia. whyOthersWrong: 3,8 mld zł o ok. 0,8 mld zł powyżej danych KNF; 5,8 i 6,8 mld zł to blisko dwa razy więcej, niż wynika z danych. Źródło: UKNF, Raport z działalności brokerskiej 2021, Tabela 12 – https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_z_dzialalnosci_%20brokerskiej_2021.pdf. Usunąć 13,5% i „zawyżona o ok. 1 mld zł”."
+    },
+    {
+      "id": "q_001756",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 11 ust. 5 i 6, art. 3 ust. 3, art. 7 ust. 1 i art. 18zzb ust. 1 pkt 2 ustawy o nadzorze (t.j. DU/2026/935) brzmią tak, jak podano; późniejsze nowelizacje nie zmieniają art. 11. Według API ELI tekst jednolity KPA to DU/2025/1691; art. 127 § 1 i § 3 KPA cytowane poprawnie.",
+      "suggestedFix": ""
+    }
+  ]
+}

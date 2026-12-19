@@ -1,0 +1,573 @@
+{
+ "batch": 9,
+ "questions": [
+  {
+   "id": "q_000064",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Kto obejmuje w posiadanie gospodarstwo rolne z nieubezpieczonymi budynkami rolniczymi, musi zawrzeć umowę ich ubezpieczenia najpóźniej w dniu objęcia gospodarstwa w posiadanie.",
+    "whyCorrect": "Ubezpieczenie budynków wchodzących w skład gospodarstwa rolnego od ognia i innych zdarzeń losowych jest ubezpieczeniem obowiązkowym (art. 4 pkt 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK). Art. 63 ust. 2 tej ustawy stanowi wprost, że obejmujący w posiadanie gospodarstwo rolne, w którym budynki rolnicze nie są ubezpieczone, jest obowiązany do zawarcia umowy ubezpieczenia budynków rolniczych najpóźniej w dniu objęcia gospodarstwa rolnego w posiadanie. Ustawa nie daje więc nowemu posiadaczowi żadnego dodatkowego czasu: ochrona ma istnieć od pierwszego dnia posiadania. Inaczej jest, gdy budynki były już ubezpieczone: wtedy prawa i obowiązki z umowy przechodzą na osobę, która objęła gospodarstwo w posiadanie, a umowa rozwiązuje się z upływem 12 miesięcy, na które ją zawarto, chyba że ta osoba wcześniej wypowie ją na piśmie (art. 63 ust. 1).",
+    "whyOthersWrong": {
+     "o2": "Ustawa nie przewiduje 7-dniowego terminu na zawarcie umowy. Art. 63 ust. 2 wymaga zawarcia umowy najpóźniej w dniu objęcia gospodarstwa w posiadanie.",
+     "o3": "Termin 30 dni po objęciu gospodarstwa w posiadanie nie wynika z przepisów. W ustawie pojawia się natomiast 14-dniowy termin, ale dotyczy on innego obowiązku: zawiadomienia zakładu ubezpieczeń o zmianie posiadacza, który co do zasady ciąży na dotychczasowym rolniku (art. 64 ust. 1), a nie zawarcia umowy.",
+     "o4": "Twierdzenie, że w takiej sytuacji nie ma obowiązku zawarcia umowy, jest sprzeczne z art. 4 pkt 3 i art. 63 ust. 2 ustawy: budynki rolnicze podlegają ubezpieczeniu obowiązkowemu, a nowy posiadacz gospodarstwa z nieubezpieczonymi budynkami musi je ubezpieczyć."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 63 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 63 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 64 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w t.j. Dz.U. 2026 poz. 783: art. 63 ust. 2 (brzmienie identyczne z odpowiedzią: „najpóźniej w dniu objęcia gospodarstwa rolnego w posiadanie”), art. 4 pkt 3, art. 63 ust. 1 (przejście praw i obowiązków, rozwiązanie z upływem 12 miesięcy, chyba że obejmujący wypowie umowę na piśmie – po fix1 opisane zgodnie z przepisem), art. 64 ust. 1 (14 dni na zawiadomienie, co do zasady dotychczasowy rolnik). DU/2025/1843 (art. 3) zmienia tylko art. 2, 23, 27, 29, 32, 33, 33a, 35 i 41. Żadna inna opcja nie da się obronić: ustawa nie zna terminu 7 ani 30 dni na zawarcie umowy, a obowiązek wynika z art. 4 pkt 3 i art. 59. Zdanie „ochrona ma istnieć od pierwszego dnia posiadania” jest dopowiedzeniem celu przepisu, zgodnym z art. 74 ust. 1 (odpowiedzialność od zawarcia umowy i zapłaty składki). Forma poprawna (1 zdanie summary, 4 zdania whyCorrect, brak liter, trzy błędne opcje omówione, URL działa)."
+    }
+   }
+  },
+  {
+   "id": "q_000065",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Kradzież zwykła (zabór mienia bez włamania i bez przemocy) jest zwykle wyłączona z ochrony i można ją dokupić tylko klauzulą dodatkową z osobnym limitem, jeśli ubezpieczyciel ją oferuje.",
+    "whyCorrect": "Standardowe ubezpieczenie od kradzieży obejmuje kradzież z włamaniem i rabunek, a kradzież zwykła (zabór mienia bez śladów włamania i bez przemocy) jest w ogólnych warunkach ubezpieczenia (OWU) wyłączona. Przykładowo w OWU WARTA EKSTRABIZNES PLUS (symbol C7906, dla umów zawieranych od 17 maja 2026 r.) § 20 ust. 1 pkt 15 i pkt 19 wyłączają kradzież zwykłą zarówno w ubezpieczeniu od wszystkich ryzyk, jak i od kradzieży z włamaniem i rabunku. Jednocześnie § 15 ust. 7 pkt 4 pozwala, na wniosek i za dodatkową składką, rozszerzyć ochronę o Klauzulę 5M „Kradzież zwykła” (Załącznik nr 5). § 20 ust. 2 mówi o „włączeniu/podniesieniu limitów klauzul dodatkowych”, a § 22 ust. 1 pkt 4 lit. c wyłącza kradzież zwykłą sprzętu elektronicznego „ponad limit wskazany w Klauzuli 5M”.Kradzież zwykła jest więc ubezpieczalna, ale jako rozszerzenie z osobnym, zwykle niskim limitem (sublimitem, czyli limitem niższym niż suma ubezpieczenia), i tylko jeśli dany ubezpieczyciel taką klauzulę ma w ofercie.",
+    "whyOthersWrong": {
+     "o2": "Kradzież zwykła nie jest automatycznie objęta każdą polisą kradzieżową: typowe OWU wprost ją wyłączają (np. § 20 ust. 1 pkt 19 OWU WARTA EKSTRABIZNES PLUS) i obejmują jedynie kradzież z włamaniem i rabunek.",
+     "o3": "FLEXA to podstawowy zakres ubezpieczenia ognia: pożar, uderzenie pioruna, wybuch i upadek statku powietrznego (Fire, Lightning, EXplosion, Aircraft). Kradzież w żadnej postaci do tego zakresu nie należy.",
+     "o4": "Kradzież zwykła nie jest nieubezpieczalna. Ubezpieczyciele oferują ją jako rozszerzenie ochrony, np. Klauzula 5M „Kradzież zwykła” w OWU WARTA EKSTRABIZNES PLUS."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia WARTA EKSTRABIZNES PLUS, symbol C7906 (TUiR WARTA S.A., dla umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 15 ust. 7 pkt 4 i ust. 11; § 20 ust. 1 pkt 15 i 19, ust. 2; § 22 ust. 1 pkt 4 lit. c; Załącznik nr 5 – Klauzula 5M „Kradzież zwykła”",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/OWU_Warta_Ekstrabiznes_Plus_C7906.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "UNIQA – FLEXA: zakres ubezpieczenia nieruchomości (strona informacyjna ubezpieczyciela)",
+      "slug": null,
+      "provision": "definicja zakresu FLEXA",
+      "url": "https://www.uniqa.pl/porady-nieruchomosci/flexa-zakres-ubezpieczenia-nieruchomosci-co-oznacza/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Merytorycznie bez zastrzeżeń. W pobranym PDF OWU WARTA EKSTRABIZNES PLUS C7906 (HTTP 200, „dla umów zawieranych od dnia 17 maja 2026 r.”) potwierdzono dosłownie: § 15 ust. 7 pkt 4 (Klauzula 5M – Kradzież zwykła, na wniosek i za dodatkową składką), § 15 ust. 11, § 20 ust. 1 pkt 15 (wszystkie ryzyka) i pkt 19 (kradzież z włamaniem, rabunek), § 20 ust. 2, § 22 ust. 1 pkt 4 lit. c („ponad limit wskazany w Klauzuli 5M”), Załącznik nr 5 – Klauzula 5M. Strona UNIQA potwierdza FLEXA = Fire, Lightning, EXplosion, Aircraft; kradzieży tam nie ma. Drugie OWU (Wiener, „Klauzula kradzieży zwykłej” jako rozszerzenie) potwierdza ten sam model, więc odpowiedź nie jest sporna. Drobiazgi: (1) brak spacji po kropce: „…w Klauzuli 5M”.Kradzież”; (2) cytat z § 20 ust. 2 podano w cudzysłowie w zmienionej odmianie (w OWU: „włączenia/podniesienie limitów klauzul dodatkowych”); (3) pierwsze zdanie whyCorrect brzmi kategorycznie („jest w OWU wyłączona”), podczas gdy summary słusznie mówi „zwykle”."
+    }
+   }
+  },
+  {
+   "id": "q_000067",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W obowiązkowym OC rolników zakład ubezpieczeń musi wysłać ubezpieczającemu informację o ubezpieczeniu na kolejny okres nie później niż 14 dni przed upływem 12 miesięcy, na które zawarto umowę.",
+    "whyCorrect": "Umowę OC rolników zawiera się na 12 miesięcy (art. 45 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK). Jeśli rolnik nie wypowie jej na piśmie najpóźniej na jeden dzień przed upływem tego okresu, co do zasady uważa się, że zawarto następną umowę na kolejne 12 miesięcy (art. 46 ust. 1); nie dzieje się tak m.in. wtedy, gdy nie opłacono składki za mijający okres albo gdy zakładowi ubezpieczeń cofnięto zezwolenie lub ogłoszono jego upadłość czy likwidację (art. 46 ust. 2). Art. 46 ust. 1b nakłada na zakład ubezpieczeń obowiązek wysłania ubezpieczającemu informacji o ubezpieczeniu na kolejny okres nie później niż 14 dni przed upływem tych 12 miesięcy. Według art. 46 ust. 1c informacja ta zawiera m.in. wysokość składki na kolejny okres oraz pouczenie o prawie wypowiedzenia umowy i skutkach wypowiedzenia lub jego braku, przy czym tych obowiązków nie stosuje się do umów zawieranych w trybie negocjacji z przedsiębiorcą (art. 46 ust. 1f). Ten sam 14-dniowy termin ustawa przewiduje także w OC posiadaczy pojazdów mechanicznych (art. 28 ust. 1b) i w ubezpieczeniu budynków rolniczych (art. 62 ust. 1b).",
+    "whyOthersWrong": {
+     "o1": "Termin 3 dni przed końcem okresu ubezpieczenia jest za krótki: art. 46 ust. 1b wymaga wysłania informacji najpóźniej 14 dni przed upływem 12 miesięcy.",
+     "o3": "Ustawa nie przewiduje 30-dniowego terminu na wysłanie tej informacji. Art. 46 ust. 1b mówi o 14 dniach.",
+     "o4": "Ustawa nie przewiduje 90-dniowego terminu na wysłanie tej informacji. Art. 46 ust. 1b mówi o 14 dniach przed upływem okresu ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 46 ust. 1b",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 46 ust. 1, 1c, 1f i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 45 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 28 ust. 1b",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 62 ust. 1b",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w t.j. Dz.U. 2026 poz. 783: art. 46 ust. 1b (14 dni przed upływem 12 miesięcy), art. 45 ust. 1, art. 46 ust. 1 (pisemne wypowiedzenie najpóźniej na jeden dzień przed upływem okresu, „z zastrzeżeniem ust. 2”), ust. 1c (treść informacji), ust. 1f (wyłączenie dla umów negocjowanych z przedsiębiorcą), ust. 2 (nieopłacona składka, cofnięcie zezwolenia, upadłość, likwidacja – w tekście z „m.in.”), art. 28 ust. 1b i art. 62 ust. 1b (ten sam termin 14 dni). DU/2025/1843 nie zmienia żadnego z tych przepisów. Terminy 3, 30 i 90 dni nie występują w ustawie dla tego obowiązku. Forma poprawna (5 zdań whyCorrect, brak liter, źródła kompletne, URL działa)."
+    }
+   }
+  },
+  {
+   "id": "q_000068",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie maszyn od awarii (MB) standardowo wyłącza szkody, za które odpowiada producent, sprzedawca lub dostawca z tytułu gwarancji albo rękojmi, bo polisa nie zastępuje tej odpowiedzialności.",
+    "whyCorrect": "Ubezpieczenie maszyn od awarii (MB, Machinery Breakdown) chroni przed nagłymi, nieprzewidzianymi uszkodzeniami maszyn, np. awarią mechaniczną lub elektryczną, ale nie ma zastępować odpowiedzialności producenta lub dostawcy za wady maszyny. Dlatego w Ogólnych Warunkach Ubezpieczenia (OWU) Maszyn i Urządzeń WARTA (symbol C8042, dla umów zawieranych od 17 maja 2026 r.) § 6 ust. 2 pkt 1 wyłącza szkody, za które na podstawie umowy lub przepisów prawa, „w tym z tytułu gwarancji lub rękojmi”, odpowiada producent, sprzedawca, dostawca lub wykonawca usługi. Podobnie Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii Chubb (I/2026), § 7 ust. 1 pkt 2, wyłączają szkody, za które na podstawie przepisów odpowiadają m.in. dostawca, producent, sprzedawca lub wykonawca prac naprawczych lub remontowych. Wyłączenie dotyczy tylko szkód, za które odpowiadają takie podmioty: np. niewłaściwa obsługa maszyny mieści się w definicji awarii mechanicznej (§ 2 ust. 2 pkt 3 OWU WARTA), a gdy za szkodę odpowiada inna osoba trzecia, ubezpieczyciel wypłaca odszkodowanie i dochodzi od niej zwrotu, czyli regresu (art. 828 § 1 Kodeksu cywilnego, § 25 ust. 1 OWU WARTA). Szkodę, za którą odpowiada producent, sprzedawca, dostawca lub wykonawca usługi, OWU WARTA (§ 6 ust. 2 pkt 1) pokrywają tylko wyjątkowo: gdy ten odpowiedzialny podmiot pisemnie zakwestionował swoją odpowiedzialność, nie może realizować zobowiązań z powodu upadłości likwidacyjnej albo nie występuje już w obrocie gospodarczym; OWU Chubb takiego wyjątku nie przewidują.",
+    "whyOthersWrong": {
+     "o1": "Ochrona nie działa równolegle do gwarancji. Szkody, za które odpowiada producent, sprzedawca lub dostawca, są wyłączone: w OWU WARTA C8042 (§ 6 ust. 2 pkt 1) wprost także wtedy, gdy odpowiada on z tytułu gwarancji lub rękojmi, a w OWU Chubb (§ 7 ust. 1 pkt 2) wtedy, gdy odpowiada na podstawie obowiązujących przepisów. Tylko OWU WARTA przewidują wyjątek: ochronę, gdy taki podmiot na piśmie zakwestionuje swoją odpowiedzialność, jest w upadłości likwidacyjnej albo nie występuje już w obrocie gospodarczym.",
+     "o3": "W sprawdzonych OWU (WARTA C8042, Chubb I/2026) nie ma mechanizmu, w którym cesja, czyli przeniesienie uprawnień gwarancyjnych na ubezpieczyciela, włącza takie szkody do ochrony. Wyłączenie zależy od tego, czy za szkodę odpowiada producent, sprzedawca lub dostawca, a nie od cesji.",
+     "o4": "Ograniczenie ochrony do pierwszego roku eksploatacji nie wynika ze sprawdzonych OWU. W pierwszym okresie eksploatacji maszyna zwykle jest na gwarancji, więc szkody gwarancyjne są wtedy właśnie wyłączone, a nie objęte."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042 (TUiR WARTA S.A., dla umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 6 ust. 2 pkt 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042 (TUiR WARTA S.A., dla umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 3; § 25 ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 828 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (o2) poprawna i pewna. Sprawdzono w PDF pobranych 2026-12-19 z podanych URL (HTTP 200): OWU WARTA C8042 (§ 27 ust. 5 – umowy od 17 maja 2026 r.) § 6 ust. 2 pkt 1 – cytat „w tym z tytułu gwarancji lub rękojmi” i trzy wyjątki zgodne; § 2 ust. 2 pkt 3 – niewłaściwa obsługa w definicji awarii mechanicznej; § 25 ust. 1 – regres; OWU Chubb MB (I/2026, od 13 lutego 2026 r.) § 7 ust. 1 pkt 2 – odpowiedzialność „na podstawie obowiązujących przepisów”, bez wzmianki o gwarancji i bez wyjątków (brak też mechanizmu cesji i ograniczenia do pierwszego roku w obu OWU); nazwa „Chubb European Group SE Spółka Europejska Oddział w Polsce” zgodna; art. 828 § 1 k.c. zgodny i obowiązujący (DU/2026/507 go nie dotyczy). whyOthersWrong kompletne i poprawne, forma zgodna (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter). Drobne: „ubezpieczyciel wypłaca odszkodowanie i dochodzi od niej zwrotu” podaje regres jako bezwyjątkowy, a zaraz obok przykład niewłaściwej obsługi (zwykle przez pracownika) – § 25 ust. 2 OWU WARTA wyłącza regres wobec pracownika i domownika (por. art. 828 § 2 k.c.)."
+    }
+   }
+  },
+  {
+   "id": "q_000070",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu utraty zysku (BI) koszt najmu obiektu zastępczego jest pokrywany jako dodatkowy (zwiększony) koszt działalności, jeśli był niezbędny i uzasadniony oraz pozwolił uniknąć lub zmniejszyć spadek obrotu, co do zasady do wysokości straty zysku brutto, której dzięki niemu uniknięto.",
+    "whyCorrect": "Ubezpieczenie utraty zysku (BI, Business Interruption) chroni przed skutkami przerwy w działalności po szkodzie w mieniu: obejmuje nieosiągnięty zysk brutto (w uproszczeniu obrót pomniejszony o koszty zmienne) oraz konieczność ponoszenia zwiększonych kosztów działalności, czyli dodatkowych wydatków na utrzymanie obrotu (§ 5 ust. 1 Ogólnych Warunków Ubezpieczenia Utraty Zysku Chubb, I/2026). Według § 16 ust. 2 pkt 2 tych OWU ubezpieczyciel pokrywa w ramach ubezpieczenia zysku brutto „wzrost kosztów działalności”, czyli dodatkowe, niezbędne i uzasadnione wydatki poniesione w celu uniknięcia lub zmniejszenia spadku obrotu, ale nie więcej niż wskaźnik zysku brutto pomnożony przez spadek obrotu, którego dzięki nim uniknięto. Część wydatków przekraczającą ten limit OWU Chubb nazywają „zwiększonymi kosztami działalności” (§ 2 ust. 1 pkt 3) i pokrywają ją tylko wtedy, gdy w umowie wykupiono dodatkowy limit odpowiedzialności na te koszty (§ 3 ust. 3, § 16 ust. 5). Tak samo działa ubezpieczenie utraty zysku w OWU Maszyn i Urządzeń WARTA (C8042, Sekcja II): zwiększone koszty działalności to udokumentowane i ekonomicznie uzasadnione dodatkowe koszty poniesione, by ograniczyć lub uniknąć spadku obrotu (§ 9 ust. 2 pkt 13), zwracane do wysokości unikniętej straty zysku brutto, a ponad sumę ubezpieczenia tylko w ramach dodatkowego limitu (§ 14 ust. 1 pkt 1 lit. b i § 11 ust. 4). Najem hali zastępczej, który pozwolił utrzymać produkcję, jest typowym przykładem takiego wydatku, więc obciąża polisę BI, o ile był celowy i rzeczywiście ograniczył utratę zysku.",
+    "whyOthersWrong": {
+     "o1": "Wynajęcie obiektu zastępczego nie jest prywatną decyzją bez znaczenia dla polisy. OWU BI wprost pokrywają dodatkowe wydatki poniesione, by uniknąć lub zmniejszyć spadek obrotu (§ 16 ust. 2 pkt 2 OWU Chubb, § 14 ust. 1 pkt 1 lit. b OWU WARTA C8042), a OWU Chubb wręcz wymagają od ubezpieczającego podejmowania bez nieuzasadnionej zwłoki działań w celu przywrócenia działalności (§ 5 ust. 2 pkt 3). Także Kodeks cywilny wymaga, by w razie zajścia wypadku (zdarzenia objętego ubezpieczeniem) ubezpieczający, a przy ubezpieczeniu na cudzy rachunek również ubezpieczony, użył dostępnych mu środków w celu ratowania przedmiotu ubezpieczenia oraz zapobieżenia szkodzie lub zmniejszenia jej rozmiarów (art. 826 § 1 i § 5 k.c.).",
+     "o2": "Standardowe ubezpieczenie mienia pokrywa fizyczną szkodę w hali i jej wyposażeniu, czyli koszt naprawy lub odtworzenia. Koszt najmu obiektu zastępczego, poniesiony, by utrzymać produkcję i obrót, jest skutkiem przerwy w działalności, który obejmuje ubezpieczenie utraty zysku (§ 5 ust. 1 OWU Chubb); polisa mienia może pokryć takie dodatkowe koszty najwyżej w ramach osobno wykupionej klauzuli (np. klauzule kosztów wynajmu zastępczych maszyn lub zwiększonych kosztów działalności w Sekcji I OWU WARTA C8042, § 2 ust. 2 pkt 10), więc nie obciąża on wyłącznie polisy mienia.",
+     "o3": "Zwrot nie jest bezwarunkowy ani nieograniczony. Wydatek musi być niezbędny i uzasadniony, a w podstawowym zakresie jest pokrywany najwyżej do kwoty unikniętej straty zysku brutto (§ 16 ust. 2 pkt 2 OWU Chubb); nadwyżkę pokrywa się tylko w ramach dodatkowego limitu i wyłącznie za okres odszkodowawczy (§ 16 ust. 1 i 5)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 3; § 3 ust. 3; § 5 ust. 1 i ust. 2 pkt 3; § 16 ust. 1, ust. 2 pkt 2 i ust. 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń, symbol C8042 (TUiR WARTA S.A., dla umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 10; § 9 ust. 2 pkt 13; § 11 ust. 4; § 14 ust. 1 pkt 1 lit. b",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 826 § 1 i § 5",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (o4) poprawna i pewna. Sprawdzono w PDF pobranych 2026-12-19 (HTTP 200): OWU Chubb Utraty Zysku I/2026 (od 13 lutego 2026 r.) – § 2 ust. 1 pkt 3 (zwiększone koszty = nadwyżka ponad wskaźnik zysku brutto × uniknięty spadek obrotu), § 3 ust. 3, § 5 ust. 1 i ust. 2 pkt 3, § 16 ust. 1, ust. 2 pkt 2 i ust. 5 – opisane zgodnie; OWU WARTA C8042 – § 9 ust. 2 pkt 13, § 11 ust. 4, § 14 ust. 1 pkt 1 lit. b, § 2 ust. 2 pkt 10 (definicja wymienia klauzule wynajmu zastępczych maszyn i zwiększonych kosztów działalności; Klauzula ZKD w zał. nr 1 obejmuje wynajem lokalizacji zastępczej) – zgodne; art. 826 § 1 i § 5 k.c. oddane wiernie. whyOthersWrong kompletne i poprawne, forma zgodna. Drobne: (1) w pierwszym zdaniu whyCorrect „zwiększone koszty działalności” z § 5 ust. 1 objaśniono jako wszystkie dodatkowe wydatki na utrzymanie obrotu, a dwa zdania dalej – że w OWU Chubb ten termin oznacza tylko nadwyżkę ponad limit; terminologia lekko niespójna, bez wpływu na odpowiedź; (2) Sekcja II OWU WARTA to utrata zysku wskutek szkody w maszynach, nie po pożarze – przykład ilustruje tę samą zasadę, ale nie zaznaczono tego; (3) dla klauzul WARTA lepszym odesłaniem byłby Załącznik nr 1 (Klauzula ubezpieczenia Zwiększonych kosztów działalności, ust. 2 pkt 1) niż sama definicja z § 2 ust. 2 pkt 10."
+    }
+   }
+  },
+  {
+   "id": "q_000072",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minister Finansów, Funduszy i Polityki Regionalnej wydał rozporządzenie z 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia OC podmiotu przeprowadzającego eksperyment medyczny.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 23 grudnia 2020 r. (Dz.U. 2020 poz. 2412) zostało wydane na podstawie art. 23c ust. 3 ustawy o zawodach lekarza i lekarza dentysty. Zgodnie z § 1 określa ono szczegółowy zakres obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu przeprowadzającego eksperyment medyczny, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną. § 2 opisuje, że ubezpieczenie obejmuje szkody wyrządzone uczestnikowi eksperymentu i osobom, których skutki eksperymentu mogą bezpośrednio dotknąć. Nazwa „Minister Finansów, Funduszy i Polityki Regionalnej” pasuje do daty aktu: przypis do rozporządzenia powołuje się na rozporządzenie Prezesa Rady Ministrów z 6 października 2020 r. o zakresie działania tego ministra.",
+    "whyOthersWrong": {
+     "o1": "Nie ma rozporządzenia ministra finansów w sprawie obowiązkowego OC „rzeczoznawcy maszyn specjalistycznych i urządzeń górniczych”. Takie ubezpieczenie nie występuje wśród obowiązkowych ubezpieczeń OC uregulowanych rozporządzeniami ministra finansów.",
+     "o2": "Nie ma rozporządzenia ministra finansów w sprawie obowiązkowego OC fitopatologa prowadzącego diagnostykę i prace laboratoryjne. Ten zawód nie podlega obowiązkowemu ubezpieczeniu OC uregulowanemu takim rozporządzeniem.",
+     "o4": "Nie ma rozporządzenia ministra finansów w sprawie obowiązkowego OC podmiotu prowadzącego studio tatuażu i piercingu. Taka działalność nie jest objęta obowiązkowym ubezpieczeniem OC uregulowanym rozporządzeniem."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu przeprowadzającego eksperyment medyczny (Dz.U. 2020 poz. 2412)",
+      "slug": "rozp_2020_2412",
+      "provision": "§ 1",
+      "url": "https://eli.gov.pl/eli/DU/2020/2412",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu przeprowadzającego eksperyment medyczny (Dz.U. 2020 poz. 2412)",
+      "slug": "rozp_2020_2412",
+      "provision": "§ 2 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2020/2412",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Merytorycznie bez zastrzeżeń. Rozporządzenie Dz.U. 2020 poz. 2412 (obowiązujące, bez zmian): § 1, § 2 ust. 1, podstawa prawna (art. 23c ust. 3) i przypis o rozporządzeniu PRM z 6 października 2020 r. zgodne z tekstem. Art. 23c ust. 3 ustawy o zawodach lekarza i lekarza dentysty sprawdzony w t.j. Dz.U. 2026 poz. 37 – nadal zawiera tę delegację. Twierdzenia „Nie ma rozporządzenia…” dla trzech pozostałych odpowiedzi zweryfikowane wyszukiwaniem po tytułach w API ELI Sejmu (177 aktów z „obowiązkowego ubezpieczenia” w tytule; brak aktów dla fitopatologa, studia tatuażu/piercingu i rzeczoznawcy maszyn specjalistycznych i urządzeń górniczych; jedyne rozporządzenie tego ministra w tej materii to poz. 2412). Drobne: art. 23c ust. 3 powołano w tekście, a ustawy nie ma w sources."
+    }
+   }
+  },
+  {
+   "id": "q_000074",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie w sprawie obowiązkowego OC świadczeniodawcy niebędącego podmiotem wykonującym działalność leczniczą reguluje tylko szczegółowy zakres ubezpieczenia, termin powstania obowiązku ubezpieczenia i minimalną sumę gwarancyjną.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z dnia 22 grudnia 2011 r. (Dz.U. 2011 nr 293 poz. 1728) zostało wydane na podstawie art. 136b ust. 2 ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych, który upoważnia ministra do określenia tylko trzech spraw: szczegółowego zakresu ubezpieczenia, terminu powstania obowiązku ubezpieczenia i minimalnej sumy gwarancyjnej. Dotyczy ono świadczeniodawców z art. 5 pkt 41 lit. b i d tej ustawy, czyli osób z fachowymi uprawnieniami do udzielania świadczeń zdrowotnych, które udzielają ich w ramach działalności gospodarczej, ale nie są podmiotem wykonującym działalność leczniczą (ani podmiotem leczniczym, ani praktyką zawodową lekarza, pielęgniarki, fizjoterapeuty lub diagnosty laboratoryjnego – art. 2 ust. 1 pkt 5 ustawy o działalności leczniczej), oraz podmiotów zajmujących się zaopatrzeniem w wyroby medyczne. Zgodnie z upoważnieniem § 1 rozporządzenia wymienia te trzy sprawy, a § 3 stanowi, że obowiązek ubezpieczenia OC powstaje nie później niż w dniu poprzedzającym dzień, od którego świadczeniodawca jest obowiązany na podstawie umowy o udzielanie świadczeń opieki zdrowotnej wykonywać te świadczenia. Potwierdza to art. 22 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK: przy ubezpieczeniach obowiązkowych wynikających z odrębnych ustaw szczegółowy zakres ubezpieczenia, termin powstania obowiązku ubezpieczenia i minimalną sumę gwarancyjną określają odrębne przepisy. Regulacja terminu powstania obowiązku ubezpieczenia jest więc wprost zawarta w tym rozporządzeniu.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie ustala taryf. Taryfy i wysokość składek w ubezpieczeniach obowiązkowych ustala zakład ubezpieczeń (art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK), a minimalna suma gwarancyjna z § 4 rozporządzenia nie jest taryfą.",
+     "o3": "Rozporządzenie nie zawiera przesłanek rozwiązania umowy, bo upoważnienie z art. 136b ust. 2 obejmuje tylko zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną. W sprawach nieuregulowanych w ustawie do umów ubezpieczenia obowiązkowego stosuje się Kodeks cywilny (art. 22 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK), który reguluje m.in. odstąpienie od umowy (art. 812 § 4 k.c.), wypowiedzenie przez ubezpieczyciela umowy zawartej na czas określony – jedynie w przypadkach wskazanych w ustawie lub z ważnych powodów określonych w umowie albo OWU (art. 812 § 5 k.c.) – oraz wypowiedzenie ze skutkiem natychmiastowym, gdy ubezpieczyciel ponosi odpowiedzialność jeszcze przed zapłatą składki, a składki lub jej pierwszej raty nie zapłacono w terminie (art. 814 § 2 k.c.).",
+     "o4": "Zasad zwrotu składki za niewykorzystany okres ochrony rozporządzenie nie reguluje. Wynikają one z ustawy: art. 813 § 1 Kodeksu cywilnego przyznaje ubezpieczającemu zwrot składki za okres niewykorzystanej ochrony, gdy stosunek ubezpieczenia wygaśnie przed końcem okresu, na jaki zawarto umowę."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 22 grudnia 2011 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej świadczeniodawcy niebędącego podmiotem wykonującym działalność leczniczą, udzielającego świadczeń opieki zdrowotnej (Dz.U. 2011 nr 293 poz. 1728)",
+      "slug": "rozp_2011_1728",
+      "provision": "§ 1, § 3 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/2011/1728",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (t.j. Dz.U. 2025 poz. 1461)",
+      "slug": "ustawa_swiadczenia_opieki_zdrowotnej",
+      "provision": "art. 136b ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2004/2135",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 27 sierpnia 2004 r. o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych (t.j. Dz.U. 2025 poz. 1461)",
+      "slug": "ustawa_swiadczenia_opieki_zdrowotnej",
+      "provision": "art. 5 pkt 41 lit. b i d",
+      "url": "https://eli.gov.pl/eli/DU/2004/2135",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej (t.j. Dz.U. 2026 poz. 156)",
+      "slug": "ustawa_dzialalnosc_lecznicza",
+      "provision": "art. 2 ust. 1 pkt 5",
+      "url": "https://eli.gov.pl/eli/DU/2011/654",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 22 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 8 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 813 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 4 i § 5; art. 814 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź (o2) poprawna i pewna: rozporządzenie Dz.U. 2011 nr 293 poz. 1728 (obowiązuje bez zmian, ELI IN_FORCE) – § 1 (trzy sprawy), § 3 (termin powstania obowiązku), § 4 (minimalna suma) zgodne; art. 136b ust. 2 i art. 5 pkt 41 lit. b i d ustawy o świadczeniach (t.j. Dz.U. 2025 poz. 1461; późniejsze nowelizacje ich nie zmieniają), art. 2 ust. 1 pkt 5 ustawy o działalności leczniczej, art. 4 pkt 4, art. 8 ust. 1 i art. 22 ust. 1–2 ustawy o ubezpieczeniach obowiązkowych, art. 812 § 4–5, 813 § 1, 814 § 2 k.c. – zgodne z tekstem i obowiązujące. whyOthersWrong kompletne i poprawne; forma zgodna; URL ELI działają."
+    }
+   }
+  },
+  {
+   "id": "q_000075",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Klauzula, która obejmuje szkody następcze w prawidłowo wykonanych częściach, a wyłącza koszt wymiany części wadliwej, pokrywa naprawę uszkodzonego stropu, ale nie wymianę wadliwego wspornika.",
+    "whyCorrect": "Opisana klauzula rozdziela dwa rodzaje kosztów. Koszt usunięcia samej wady, czyli wymiany wadliwego elementu, jest wyłączony. Szkoda, którą wada wyrządziła w innych, prawidłowo wykonanych częściach (tzw. szkoda następcza), jest objęta ochroną. Tak samo działa standardowe wyłączenie w ubezpieczeniu ryzyk budowy i montażu (CAR), np. w OWU ryzyk budowy-montażu WARTA (symbol C8392, dla umów zawieranych od 17 maja 2026 r.). Jego § 6 ust. 2 pkt 4 wyłącza koszty naprawy lub wymiany mienia wadliwego lub źle wykonanego, „z zastrzeżeniem, że Warta ponosi odpowiedzialność za Szkody w częściach Robót wykonanych poprawnie”, które powstały wskutek wad lub złego wykonawstwa. Strop był wykonany prawidłowo i został uszkodzony przez wadliwy wspornik, więc koszt jego naprawy mieści się w zakresie ochrony.",
+    "whyOthersWrong": {
+     "o2": "Wymiana samego wadliwego wspornika to koszt usunięcia wady, który klauzula wprost wyłącza (por. § 6 ust. 2 pkt 4 OWU WARTA C8392).",
+     "o3": "Przeprojektowanie nieuszkodzonych wsporników to koszt poprawienia lub ulepszenia rozwiązania, a nie naprawa szkody. OWU wyłączają koszty poprawienia, ulepszenia bądź zmiany wad (§ 6 ust. 2 pkt 6 OWU WARTA C8392), a te wsporniki w ogóle nie uległy szkodzie.",
+     "o4": "Prewencyjna wymiana wszystkich wsporników to wydatek na zapobieganie przyszłym szkodom, a nie naprawa szkody, która już wystąpiła. Nieuszkodzone wsporniki nie poniosły szkody, a wadliwy wspornik jest wyłączony z ochrony."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (TUiR WARTA S.A., dla umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 6 ust. 2 pkt 4 i pkt 6",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Merytorycznie bez zastrzeżeń; odpowiedź wynika z samej treści klauzuli w pytaniu. W PDF OWU WARTA C8392 („od dnia 17 maja 2026 roku”) potwierdzono § 6 ust. 2 pkt 4 (wyłączenie kosztów naprawy lub wymiany mienia z wadami materiałowymi lub źle wykonanego, „z zastrzeżeniem, że Warta ponosi odpowiedzialność za Szkody w częściach Robót wykonanych poprawnie”) i pkt 6 (koszty poprawienia, ulepszenia bądź zmiany wad). Trzy błędne odpowiedzi omówione poprawnie, forma poprawna. Drobiazgi: „ubezpieczenie ryzyk budowy i montażu (CAR)” – skrót CAR oznacza ryzyka budowlane, dla montażu jest EAR; sformułowanie „zmiany wad” w o3 jest niezgrabne (kalka z OWU)."
+    }
+   }
+  },
+  {
+   "id": "q_000081",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według art. 254 Kodeksu morskiego awarię poszczególną stanowią wszelkie szkody i straty w statku, ładunku lub frachcie, których nie zalicza się do awarii wspólnej.",
+    "whyCorrect": "Art. 254 Kodeksu morskiego stanowi: „Wszelkie szkody i straty w statku, ładunku lub frachcie, które nie podlegają zaliczeniu do awarii wspólnej, stanowią awarię poszczególną; ponosi je poszkodowany lub ten, kto za nie odpowiada”. Awarię wspólną stanowią natomiast nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa (art. 250 § 1), a jej straty rozdziela się między statek, ładunek i fracht w stosunku do ich rzeczywistej wartości w miejscu i czasie zakończenia podróży (art. 252 § 1). Awaria poszczególna jest jej przeciwieństwem: nie rozkłada się jej na uczestników wyprawy, tylko obciąża tego, kto poniósł szkodę, albo osobę, która za nią odpowiada. Definicja obejmuje wszystkie trzy elementy wyprawy morskiej: statek, ładunek i fracht (wynagrodzenie przewoźnika za przewóz ładunku).",
+    "whyOthersWrong": {
+     "o1": "Ta definicja pomija statek, a dodaje szkody z odpowiedzialności cywilnej (OC), o których art. 254 Kodeksu morskiego nie wspomina. Przepis wymienia szkody i straty w statku, ładunku lub frachcie.",
+     "o3": "Ta definicja jest za wąska, bo pomija statek. Art. 254 Kodeksu morskiego obejmuje szkody i straty w statku, ładunku lub frachcie.",
+     "o4": "Ta definicja jest za wąska, bo ogranicza awarię poszczególną do szkód w statku. Art. 254 Kodeksu morskiego obejmuje także szkody i straty w ładunku i frachcie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+      "slug": "kodeks_morski",
+      "provision": "art. 254",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+      "slug": "kodeks_morski",
+      "provision": "art. 250 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+      "slug": "kodeks_morski",
+      "provision": "art. 252 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w Kodeksie morskim (t.j. Dz.U. 2023 poz. 1309): art. 254 zacytowany dosłownie i zgodny z odpowiedzią; art. 250 § 1 (nadzwyczajne poświęcenia lub wydatki, rozmyślnie i rozsądnie, ratowanie statku, ładunku i frachtu ze wspólnego niebezpieczeństwa) i art. 252 § 1 (rozdział strat w stosunku do rzeczywistej wartości w miejscu i czasie zakończenia podróży) – po fix1 oddane zgodnie z przepisami. DU/2026/1004 (art. 4) dodaje tylko art. 37a. Pozostałe opcje pomijają statek, ograniczają definicję do statku albo dodają szkody OC, których art. 254 nie wymienia. Forma poprawna (4 zdania whyCorrect, brak liter, źródła kompletne, URL działa)."
+    }
+   }
+  },
+  {
+   "id": "q_000082",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie Fidelity (od sprzeniewierzenia) chroni firmę przed stratami z umyślnych, nieuczciwych działań jej pracowników, czyli co do zasady wszystkich pracowników, a nie tylko wybranej grupy czy wybranej branży.",
+    "whyCorrect": "Fidelity (crime, ubezpieczenie od sprzeniewierzenia) pokrywa bezpośrednią stratę finansową firmy spowodowaną umyślnym, nieuczciwym działaniem pracownika, np. defraudacją. W OWU Chubb fraudProtector (dla umów zawieranych od 15 września 2023 r.) ochrona obejmuje szkodę spowodowaną „nieuczciwością pracownika” (część „Co poszło nie tak”). Pracownikiem jest tam każda osoba regularnie wykonująca dla firmy obowiązki za wynagrodzenie i podlegająca jej poleceniom, a także m.in. studenci, pracownicy tymczasowi i wolontariusze (definicja „Pracownik”). Allianz Trade opisuje swoje ubezpieczenie sprzeniewierzenia podobnie: chroni ono przed umyślnymi, bezprawnymi działaniami „Twoich pracowników”, także praktykantów, stażystów i personelu tymczasowego. Ubezpieczenie jest oferowane przedsiębiorstwom różnych branż, nie tylko instytucjom finansowym.",
+    "whyOthersWrong": {
+     "o2": "Ochrona nie ogranicza się do pracowników szczebla kierowniczego. Definicja pracownika w OWU obejmuje każdą osobę regularnie wykonującą obowiązki dla firmy za wynagrodzenie, a członkowie zarządu są objęci tylko w zakresie, w jakim są pracownikami, albo po rozszerzeniu ochrony.",
+     "o3": "Ubezpieczenie nie jest przeznaczone tylko dla banków. Kupują je przedsiębiorstwa różnych branż. Dla banków istnieje osobny wariant tej ochrony (Bankers Blanket Bond), ale nie zmienia to ogólnego zakresu Fidelity.",
+     "o4": "Ubezpieczenie nie jest ograniczone do banków i instytucji finansowych. Allianz Trade i Chubb oferują je ogólnie firmom, a zakres dopasowuje się do wielkości i rodzaju działalności przedsiębiorstwa."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Chubb fraudProtector (crime), Chubb European Group SE Sp. z o.o. Oddział w Polsce, wersja 09/2023 (dla umów zawieranych od 15 września 2023 r.)",
+      "slug": null,
+      "provision": "część „Co poszło nie tak” pkt a; definicje „Pracownik” i „Nieuczciwość pracownika”",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/owu-crime-202309.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Allianz Trade – Ubezpieczenie od sprzeniewierzenia (strona produktu)",
+      "slug": null,
+      "provision": "opis zakresu ochrony i FAQ",
+      "url": "https://www.allianz-trade.com/pl_PL/ubezpieczenie-ryzyka-od-sprzeniewierzenia-oszustw/ubezpieczenie-sprzeniewierzenia.html",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź (o1) zgodna z kluczem KNF. W PDF OWU Chubb fraudProtector (obowiązuje od 15 września 2023 r.; HTTP 200) potwierdzono: „Co poszło nie tak?” lit. a „nieuczciwością pracownika”; definicję „Pracownik” (osoba pełniąca regularnie obowiązki za zapłatą i podlegająca poleceniom; studenci, pracownicy wypożyczeni, ochotnicy, personel czasowy; dyrektorzy tylko „w zakresie, w jakim są pracownikami”); definicję „Nieuczciwość pracownika”. Strona Allianz Trade potwierdza „umyślnych, bezprawnych działań lub zaniechań ze strony Twoich pracowników”, praktykantów, stażystów, personel tymczasowy oraz możliwość rozszerzenia na członków zarządu. Drobiazgi: (1) w o4 „zakres dopasowuje się do wielkości i rodzaju działalności” – Allianz Trade pisze tak o sumie ubezpieczenia, a produkt opisuje jako przeznaczony dla dużych przedsiębiorstw; (2) wzmianka o Bankers Blanket Bond bez źródła (merytorycznie trafna); (3) wyjaśnienie nie zaznacza, że mimo słowa „odpowiedzialność” w pytaniu nie jest to ubezpieczenie OC pracowników."
+    }
+   }
+  }
+ ]
+}

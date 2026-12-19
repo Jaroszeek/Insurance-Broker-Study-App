@@ -1,0 +1,85 @@
+{
+  "batch": 163,
+  "results": [
+    {
+      "id": "q_001534",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono OWU OC ogólnej PZU (UZ/31/2025, PDF z podanego URL): § 13 ust. 1 pkt 4 (mienie ruchome powierzone do obróbki, naprawy, czyszczenia, konserwacji, serwisowania) i pkt 5 (mienie przechowywane lub chronione) to wyłączenia; § 18 = ryzyko dodatkowe nr 9 (mienie powierzone w celu wykonania usługi), § 19 = ryzyko dodatkowe nr 10 (mienie przechowywane lub chronione). Cytaty zgodne, odpowiedź zgodna z kluczem KNF, uzasadnienia pozostałych odpowiedzi poprawne, forma OK.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001538",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź zgodna z kluczem KNF, ale: (1) wyjaśnienie odpowiedzi o surveyu jest sprzeczne z cytowanym źródłem: IMIA 6-48 (93) E w rozdz. „Services related to the ALOP” pisze „Before acceptance, the risk must be inspected carefully” (przed przyjęciem ryzyko musi zostać dokładnie zbadane), a wyjaśnienie nazywa survey jedynie „zalecaną praktyką”. Uczący się, który sięgnie do źródła, dostanie sprzeczny przekaz. Trzeba oprzeć tę odpowiedź na innym rozróżnieniu: inspekcja to czynność oceny ryzyka (underwritingu) po stronie ubezpieczyciela, a nie przesłanka wynikająca z konstrukcji ubezpieczenia. (2) whyCorrect: „jego zakres nie może być szerszy niż zakres tej polisy” mówi więcej niż źródło, w którym jest „should be the same or more restricted” (powinien być taki sam lub węższy). (3) Wniosek „Warunkiem … jest więc polisa … zawarta przez inwestora” nie wynika wprost z IMIA: dokument mówi, że ALOP jest pisany łącznie z sekcją szkód materialnych CAR/EAR obejmującej kontrakt, a ubezpieczonym w ALOP jest inwestor; nie mówi, kto musi zawrzeć polisę CAR. Trzeba to sformułować ostrożniej. (4) Wyjaśnienie do odpowiedzi o OC: „OC zawodowej … chroni osoby trzecie” jest nieprecyzyjne, bo ubezpieczenie OC obejmuje odpowiedzialność ubezpieczonego (wykonawcy) za szkody wyrządzone osobom trzecim. Pozostałe cytaty są poprawne: w OWU CAR/EAR PZU § 7 ust. 2 pkt 2 wyłącza utratę zysku i straty z opóźnienia, Klauzula nr 115 dotyczy błędów projektowych, a IMIA mówi o ubezpieczonym (principal) i o tym, że ALOP pokrywa opóźnienia wywołane szkodą materialną objętą CAR/EAR. Oba adresy URL działają.",
+      "suggestedFix": "whyCorrect, zdanie 2: zamiast „jego zakres nie może być szerszy niż zakres tej polisy” napisać „jego zakres powinien być taki sam jak w polisie CAR/EAR albo węższy”. Ostatnie zdanie whyCorrect: „Dlatego ALOP/DSU zawiera się jako rozszerzenie polisy budowlano-montażowej obejmującej interes inwestora, zwykle zawieranej przez inwestora, bez niej to ubezpieczenie nie może funkcjonować.” whyOthersWrong o2: „Inspekcja ryzyka (survey) to czynność ubezpieczyciela przy ocenie ryzyka: według IMIA przed przyjęciem ALOP ryzyko należy dokładnie zbadać, żeby dobrać zakres i stawkę. To jednak etap oceny ryzyka, a nie przesłanka wynikająca z konstrukcji ubezpieczenia. ALOP/DSU może istnieć tylko obok polisy budowlano-montażowej, bo odszkodowanie przysługuje wyłącznie za opóźnienie wywołane szkodą materialną objętą tą polisą.” whyOthersWrong o1: „Ubezpieczenie OC zawodowej obejmuje odpowiedzialność wykonawcy za szkody wyrządzone osobom trzecim i nie jest podstawą ALOP/DSU. ALOP uruchamia szkoda materialna na budowie objęta polisą CAR/EAR, a nie odpowiedzialność cywilna wykonawcy.”"
+    },
+    {
+      "id": "q_001539",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Treść wyjaśnienia jest poprawna. Sprawdzono art. 40 ust. 1, 2 i 6 pkt 3 ustawy o prawach konsumenta (t.j. DU/2026/1244; zmiana DU/2026/1353 wchodzi w życie 2027-09-27, więc dziś nie obowiązuje) oraz art. 47 ust. 6 pkt 2, art. 49 pkt 1 i 6 ustawy o ubezpieczeniach obowiązkowych (t.j. DU/2026/783; zmiana DU/2025/1843 nie dotyczy tych przepisów). Samo pytanie jest wadliwe: dla umów ubezpieczenia termin wynosi 30 dni od poinformowania o zawarciu umowy (art. 40 ust. 2), a nie 14 dni od zawarcia. Wyjaśnienie mówi to wprost i nie przesadza z pewnością. Odpowiedź zgodna z kluczem KNF jako jedyna uznaje ustawowe prawo odstąpienia, a pozostałe są sprzeczne z art. 47 ust. 6 pkt 2 i art. 49 pkt 6 UoUO, więc odpowiedź jest rozstrzygnięta przez eliminację. Drobiazg: przy streszczeniu art. 40 ust. 1 pominięto, że oświadczenie składa się na piśmie.",
+      "suggestedFix": "Opcjonalnie w zdaniu 1 whyCorrect dopisać „składając oświadczenie na piśmie”."
+    },
+    {
+      "id": "q_001541",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": false,
+      "problems": "Odpowiedź (koszty zmienne) jest poprawna i zgodna z kluczem KNF. Cytaty z OWU utraty zysku PZU (UZ/137/2026) sprawdzone: § 2 ust. 1 pkt 2 (koszty stałe), pkt 4 (nieubezpieczone koszty działalności = koszty zmienne), pkt 18 (zysk brutto), § 3 ust. 1 i 4 (zysk brutto obejmuje wszystkie koszty stałe). Błąd merytoryczny jest w ostatnim zdaniu whyCorrect: „dlatego § 12 ust. 3 każe pomniejszyć odszkodowanie o koszty zaoszczędzone”. Koszty zmienne nie są wyłączane przez § 12 ust. 3. Są poza ochroną od początku: zysk brutto liczy się po odjęciu nieubezpieczonych kosztów działalności (§ 2 ust. 1 pkt 18), a szkodę oblicza się jako iloczyn wskaźnika zysku brutto i spadku obrotu (§ 12 ust. 1 pkt 1). § 12 ust. 3 (klauzula oszczędności) dotyczy kosztów, które w razie poniesienia pomniejszyłyby zysk brutto, w praktyce ubezpieczonych kosztów stałych, które ustały lub zmalały wskutek szkody. Zdanie sugeruje, że koszty zmienne najpierw są w odszkodowaniu, a potem się je odlicza, a to myli mechanizm ubezpieczenia BI.",
+      "suggestedFix": "Ostatnie zdanie whyCorrect zastąpić: „Logika jest prosta: gdy zakład stoi, nie kupuje surowców ani energii zużywanej w produkcji, więc tych kosztów nie ponosi i nie ma czego wyrównywać; dlatego zysk brutto oblicza się po odjęciu nieubezpieczonych kosztów działalności (§ 2 ust. 1 pkt 18), a szkodę ustala się jako iloczyn wskaźnika zysku brutto i spadku obrotu (§ 12 ust. 1 pkt 1).” W źródłach zamienić „§ 12 ust. 3” na „§ 12 ust. 1 pkt 1”."
+    },
+    {
+      "id": "q_001546",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono OWU PZU Auto (UZ/5/2026, PDF z podanego URL): § 3 ust. 3 (suma ubezpieczenia pojazdu powinna odpowiadać wartości pojazdu brutto, netto albo netto + 50% VAT) i § 2 pkt 56 lit. a–c (wartość rynkowa z notowań Eurotax lub Info-Ekspert; wycena indywidualna przy braku notowań; faktura VAT dla pojazdu fabrycznie nowego, wystawiona nie dawniej niż 6 miesięcy przed zawarciem umowy AC, a jeśli wartość z faktury jest niższa od notowań, stosuje się notowania). Wszystkie twierdzenia zgodne ze źródłem i z kluczem KNF.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001549",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Wszystkie przepisy sprawdzone i obowiązują: rozp. Dz.U. 2013 poz. 67, § 6 (5 000 000 / 1 500 000 SDR, art. 176 Prawa lotniczego, numeracja punktów aktualna w t.j. DU/2026/1407) i § 8 (średni kurs SDR NBP ogłoszony po raz pierwszy w roku zawarcia umowy); rozp. 2019/805 § 4 ust. 1 (25 000 euro); rozp. 2014/1309 § 3 ust. 1 (0,6%, nie mniej niż 1200 euro); rozp. 2016/47 § 4 ust. 1 (50 000 euro). Drobne nieścisłości: w summary jest „procentem obrotu”, a rozporządzenie mówi o procencie całkowitej kwoty transakcji płatniczych; we wyjaśnieniu odpowiedzi o biurach usług płatniczych jest „z 12 miesięcy przed zawarciem umowy”, a przepis mówi o 12 miesiącach poprzedzających miesiąc, w którym umowę się zawiera.",
+      "suggestedFix": "Summary: zamiast „procentem obrotu” napisać „procentem kwoty transakcji płatniczych”. o2: „0,6% całkowitej kwoty transakcji płatniczych z 12 miesięcy poprzedzających miesiąc zawarcia umowy”."
+    },
+    {
+      "id": "q_001552",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono OWU ubezpieczenia mienia od ognia i innych żywiołów PZU (UZ/333/2020 ze zmianami UZ/296/2023): w § 4 ust. 2 są pkt 4 eksplozja, pkt 7 wiatr i pkt 16 huk ponaddźwiękowy, a kradzieży tam nie ma; § 6 ust. 2 pkt 6 w wariancie od wszystkich ryzyk wyłącza szkody „w wyniku kradzieży”. Definicja huku ponaddźwiękowego zgodna z OWU. Art. 67 ust. 1 UoUO wymienia ogień, huragan i eksplozję, a kradzieży nie. Odpowiedź zgodna z kluczem KNF.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001553",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 22a ust. 1 i 2 UoUO (t.j. DU/2026/783) potwierdzony: próg 80%, umowy z art. 4 pkt 1 lub 2, informacja o powództwie z art. 357¹ KC. Zmiana DU/2025/1843 dotyczy tylko art. 2, 23 i 27, nie art. 22a. Uzasadnienia pozostałych odpowiedzi poprawne (górna granica odpowiedzialności zgodnie z art. 7).",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001554",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 8a ust. 1 i 2 Prawa o adwokaturze potwierdzony; zmiana DU/2026/1290 zmienia tylko ust. 3. Potwierdzone też art. 4 pkt 4 i art. 22 ust. 2 UoUO oraz rozp. 2003/2134 § 4 ust. 1 (50 000 euro, akt obowiązuje). Twierdzenie o NNW na placówkach zweryfikowano w t.j. ustawy o służbie zagranicznej (Dz.U. 2026 poz. 788, api.sejm.gov.pl): ustawa wspomina tylko o kosztach ubezpieczenia lokalu mieszkalnego i o świadczeniach zdrowotnych, nie ma w niej obowiązku ubezpieczenia NNW członków rodziny. Odpowiedź zgodna z kluczem KNF.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001557",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 8 ust. 4–7 UoUO (t.j. DU/2026/783) potwierdzony dosłownie („niemniej niż o 95 %”); zmiana DU/2025/1843 nie dotyczy art. 8. Art. 78a ust. 1 Prawa o ruchu drogowym potwierdzony (decyzja organu rejestrującego na wniosek właściciela lub podmiotu z art. 73 ust. 2 i 5), a późniejsze zmiany nie dotyczą art. 78a. Odpowiedź zgodna z kluczem KNF.",
+      "suggestedFix": ""
+    }
+  ]
+}

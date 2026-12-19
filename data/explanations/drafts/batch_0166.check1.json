@@ -1,0 +1,85 @@
+{
+  "batch": 166,
+  "results": [
+    {
+      "id": "q_001583",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Treść poprawna. Sprawdzono w tekście jednolitym DU/2026/783: art. 2 ust. 1 pkt 7 (definicja organu odszkodowawczego), art. 83 ust. 1 i 3, art. 122 ust. 1 pkt 6 (lista zadań Biura bez mediacji), art. 102 ust. 1 (UFG jako ośrodek informacji), art. 78 ust. 2, art. 2 ust. 1 pkt 11a i art. 80 ust. 2 (reprezentant działa na podstawie pełnomocnictwa zakładu); art. 35 ustawy o Rzeczniku Finansowym. Zmiana DU/2025/1843 tych przepisów nie dotyczy. Drobne: tekst powołuje art. 78 ust. 2, art. 83 ust. 1 i art. 2 ust. 1 pkt 11a, a nie ma ich w sources. Zdanie o przesłankach z art. 83 ust. 1 upraszcza przepis (pomija wyjątek z pkt 1 lit. b i 60-dniowy termin z pkt 2), ale słowo „m.in.” to łagodzi.",
+      "suggestedFix": "Dopisać do sources art. 83 ust. 1, art. 78 ust. 2 i art. 2 ust. 1 pkt 11a (ten sam akt, https://eli.gov.pl/eli/DU/2003/1152). Opcjonalnie: „gdy w ciągu 60 dni od zdarzenia nie ustalono ubezpieczyciela albo nie da się ustalić pojazdu sprawcy”."
+    },
+    {
+      "id": "q_001585",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 120 ust. 2 („Siedzibą Biura jest miasto stołeczne Warszawa”), art. 121 ust. 1 i 4 oraz art. 96 ust. 3 (siedziba UFG) brzmią tak, jak podano. Nowsza zmiana DU/2025/1843 ich nie dotyczy.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001606",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Sprawdzono w tekście jednolitym DU/2026/823: art. 37 (udział obowiązkowy), art. 36 ust. 1 i ust. 4 pkt 2, art. 38 ust. 1 (50 zł), art. 39, art. 40 ust. 1 (opinia na wniosek strony) oraz art. 2 pkt 3 lit. f (krajowy i zagraniczny zakład ubezpieczeń). Zmiany DU/2026/1098 i DU/2026/1206 wchodzą w życie w 2027 r. i nie zmieniają art. 36–40. Uzasadnienia dla wszystkich trzech błędnych odpowiedzi są trafne.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001608",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 25a dyrektywy 2009/138/WE (wersja skonsolidowana 2025-01-17) podaje dosłownie nazwę „Europejski Urząd Nadzoru Ubezpieczeń i Pracowniczych Programów Emerytalnych (EIOPA)” i mówi o powiadomieniach i wykazie zakładów. Art. 213 ust. 6 (EUNB 1093/2010, EUNGiPW 1095/2010) i art. 70 ust. 1 lit. c (ERRS 1092/2010) potwierdzone. Ta sama nazwa jest w art. 3 ust. 1 pkt 9 ustawy o dystrybucji ubezpieczeń. Wersja z 2027-01-30 jeszcze nie obowiązuje.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001621",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Art. 4 ust. 7 ustawy o dystrybucji ubezpieczeń zacytowany dosłownie. Art. 3 ust. 1 pkt 7 i 8 (zakład reasekuracji jest dystrybutorem reasekuracji, a nie ubezpieczeń), art. 4 ust. 5 i opis grupy 3 działu I załącznika (oraz definicja UFK, art. 3 ust. 1 pkt 50 udur) są poprawne. Zmiana DU/2026/644 (2030) nie dotyczy art. 4.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001626",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Liczby sprawdzono w pobranym pliku KNF A_informacje_IVQ2021.xlsx: tablica A.3 – razem 22 127 490 tys. zł (2020: 20 745 574 tys. zł, +6,66%), tablica A.5 – 31,97%. Potwierdza je Sprawozdanie UKNF i KNF za 2021 r. (22,13 mld zł, +6,62%). Drobne: definicja składki przypisanej brutto jest nieco luźna. Według § 2 ust. 1 pkt 15 lit. a i pkt 17 rozporządzenia MF z 12.04.2016 (Dz.U. 2016 poz. 562) dla działu I są to składki należne w okresie sprawozdawczym, niezależnie od tego, czy je opłacono, przed uwzględnieniem udziału reasekuratorów.",
+      "suggestedFix": "Opcjonalnie: „Składka przypisana brutto to składki należne z umów ubezpieczenia w danym okresie sprawozdawczym (niezależnie od tego, czy zostały zapłacone), przed odliczeniem udziału reasekuratorów.”"
+    },
+    {
+      "id": "q_001629",
+      "ok": false,
+      "severity": "major",
+      "answerUncertain": true,
+      "problems": "1) Żadna odpowiedź nie zgadza się z danymi KNF o zakładach ubezpieczeń na życie, więc proponowany status „confirmed” jest niewłaściwy; wymagany needs_review. Tablica A.1 Biuletynu 4/2021 (sprawdzona w XLSX) i Sprawozdanie UKNF i KNF za 2021 r. (pkt 9.1.1) podają 25 zakładów działu I, z zezwoleniem i prowadzących działalność. Wartość 30 z klucza KNF nie jest potwierdzona dla zakładów na życie. 2) Uzasadnienie dla 29 jest błędne. Twierdzi, że 29 nie odpowiada żadnej liczbie KNF, ale Sprawozdanie UKNF za 2021 r. podaje, że czynną działalność prowadziło 29 zakładów działu II (30 miało zezwolenie). Ponadto 25 krajowych zakładów na życie + 4 oddziały zagranicznych zakładów na życie (pkt 9.3.2 Sprawozdania) = 29. 3) Streszczenie i uzasadnienie mówią, że 30 zakładów działu II „prowadziło działalność”. Tak podaje tablica A.12, ale Sprawozdanie UKNF podaje 29 prowadzących czynną działalność. Jedyna liczba zgodna w obu źródłach to 30 zakładów działu II posiadających zezwolenie. Hipoteza o pomyleniu działów przez autora jest dopuszczalna, bo oznaczono ją jako przypuszczenie.",
+      "suggestedFix": "Status: needs_review (zachować officialOptionId = o3). Streszczenie: „Według danych KNF na 31.12.2021 r. zezwolenie posiadało 25 krajowych zakładów ubezpieczeń na życie (dział I) i 30 zakładów ubezpieczeń pozostałych osobowych i majątkowych (dział II), więc żadna z podanych liczb nie opisuje zakładów na życie.” W uzasadnieniu zmienić „30 … prowadzących działalność” na „30 zakładów działu II posiadających zezwolenie (tablica A.12; według Sprawozdania UKNF za 2021 r. 29 z nich prowadziło czynną działalność)”. Uzasadnienie dla 29: „Liczba 29 nie jest liczbą zakładów ubezpieczeń na życie (25). W danych KNF pojawia się przy dziale II: według Sprawozdania UKNF za 2021 r. czynną działalność prowadziło 29 zakładów ubezpieczeń osobowych i majątkowych.” Dodać źródło: Sprawozdanie z działalności UKNF oraz KNF w 2021 roku, pkt 9.1.1, https://bip.knf.gov.pl/knf/pl/komponenty/img/Sprawozdanie_z_dzia%C5%82alnosci_UKNF_oraz_KNF_w_2021_roku_80597.pdf"
+    },
+    {
+      "id": "q_001639",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Tablica A.14 w pliku XLSX: razem 47 094 875 tys. zł (2020: 42 675 894 tys. zł, +10,35%). Suma 22,13 + 47,09 = 69,22 mld zł zgadza się ze Sprawozdaniem UKNF za 2021 r. (69,22 mld zł). Uzasadnienia dla wszystkich trzech błędnych odpowiedzi są poprawne.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001640",
+      "ok": true,
+      "severity": "none",
+      "answerUncertain": false,
+      "problems": "none. Tablica A.16 w pliku XLSX: udział działu II w składce ogółem 68,03% w 2021 r. i 67,29% w 2020 r. Tablica A.5: dział I 31,97%. Wszystkie liczby i uzasadnienia są poprawne.",
+      "suggestedFix": ""
+    },
+    {
+      "id": "q_001641",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Poprawne: art. 67 ust. 1 i 2, art. 66 ust. 2 pkt 1, art. 48 ust. 1 pkt 4 i ust. 3, art. 55 („proporcjonalnie do wykonywanych czynności”) i art. 162 ust. 3 pkt 21 udur. Późniejsze zmiany ich nie dotyczą. Drobne: definicję aktuariusza (osoba wpisana do rejestru aktuariuszy) zawiera art. 68 ust. 1, którego nie powołano; art. 162 ust. 3 pkt 21 jest tylko pośrednim potwierdzeniem. Określenie rezerw jako „środków odkładanych na przyszłe wypłaty” to uproszczenie podręcznikowe, nie błąd.",
+      "suggestedFix": "Dodać „(art. 68 ust. 1)” po „Aktuariusz to osoba wpisana do rejestru aktuariuszy” i wpisać art. 68 ust. 1 do sources (https://eli.gov.pl/eli/DU/2015/1844)."
+    }
+  ]
+}

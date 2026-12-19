@@ -1,0 +1,573 @@
+{
+ "batch": 14,
+ "questions": [
+  {
+   "id": "q_000021",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Podstawową zasadą odpowiedzialności deliktowej, czyli odpowiedzialności za czyn niedozwolony (zdarzenie wyrządzające szkodę, z którym ustawa wiąże obowiązek jej naprawienia), jest w Kodeksie cywilnym zasada winy: kto z winy swej wyrządził drugiemu szkodę, musi ją naprawić.",
+    "whyCorrect": "Art. 415 Kodeksu cywilnego otwiera tytuł VI „Czyny niedozwolone” i stanowi, że „kto z winy swej wyrządził drugiemu szkodę, obowiązany jest do jej naprawienia”. Jest to ogólna reguła odpowiedzialności deliktowej, stosowana zawsze, gdy przepis szczególny nie stanowi inaczej. Wina oznacza, że sprawcy można postawić zarzut – działał umyślnie albo przez niedbalstwo. Inne zasady, np. zasada ryzyka z art. 435 i art. 436 k.c. (ruch przedsiębiorstwa wprawianego w ruch siłami przyrody, mechaniczne środki komunikacji), są wyjątkami przewidzianymi dla szczególnych sytuacji.",
+    "whyOthersWrong": {
+     "o2": "Odpowiedzialność na zasadzie ryzyka jest niezależna od winy i wyłączona tylko w ściśle określonych przypadkach – np. według art. 435 § 1 k.c. wtedy, gdy szkoda nastąpiła wskutek siły wyższej (zdarzenia zewnętrznego, którego nie dało się przewidzieć ani mu zapobiec) albo wyłącznie z winy poszkodowanego lub osoby trzeciej, za którą prowadzący przedsiębiorstwo nie ponosi odpowiedzialności. Przewidują ją przepisy szczególne, np. art. 435 i art. 436 k.c., więc jest wyjątkiem, a nie podstawową zasadą odpowiedzialności deliktowej.",
+     "o3": "Odpowiedzialność za niezachowanie należytej staranności to reguła odpowiedzialności dłużnika za niewykonanie lub nienależyte wykonanie zobowiązania, czyli odpowiedzialności kontraktowej (art. 472 k.c.); należyta staranność to staranność ogólnie wymagana w stosunkach danego rodzaju (art. 355 § 1 k.c.). Brak należytej staranności, czyli niedbalstwo, jest wprawdzie jedną z postaci winy, ale wina obejmuje także działanie umyślne. Dlatego przepis o czynach niedozwolonych (art. 415 k.c.) opiera odpowiedzialność na winie w ogóle, a nie na samym niezachowaniu należytej staranności.",
+     "o4": "Odpowiedzialność o charakterze obiektywnym, czyli niezależna od winy sprawcy (np. na zasadzie ryzyka), występuje tylko w przypadkach wskazanych w przepisach szczególnych. Podstawowa reguła z art. 415 k.c. to odpowiedzialność oparta na winie, a więc subiektywna."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 415",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 435 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 436 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 472",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 355 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Sprawdzono w research/law/kodeks_cywilny/text.txt (t.j. Dz.U. 2026 poz. 795, stan prawny 2026-05-19): art. 415 stoi bezpośrednio pod nagłówkiem „TYTUŁ VI Czyny niedozwolone” i brzmi dokładnie jak zacytowano; art. 435 § 1 (siła wyższa albo wyłączna wina poszkodowanego lub osoby trzeciej, „za którą nie ponosi odpowiedzialności”), art. 436 § 1, art. 472 („dłużnik odpowiedzialny jest za niezachowanie należytej staranności”) i art. 355 § 1 istnieją i mówią to, co podano. Obowiązywanie: według api.sejm.gov.pl akt ma status IN_FORCE, ostatnia zmiana objęta tekstem jednolitym to Dz.U. 2026 poz. 184 (2026-05-19), a jedyna późniejsza – Dz.U. 2026 poz. 507 – dodaje tylko § 3 i 4 w art. 860 i wchodzi w życie 2028-11-01. Próba obalenia odpowiedzi nieudana: zasada ryzyka i odpowiedzialność obiektywna wynikają wyłącznie z przepisów szczególnych, a formuła „niezachowanie należytej staranności” to art. 472 (odpowiedzialność dłużnika); zasada winy jest jednoznaczna, brak klucza KNF nie rodzi wątpliwości. Definicja czynu niedozwolonego w summary odpowiada ujęciu podręcznikowemu i nie koliduje z art. 443 k.c.; objaśnienie siły wyższej jest doktrynalne i poprawne. Forma poprawna: summary 1 zdanie, whyCorrect 4 zdania, omówione wszystkie trzy pozostałe warianty, brak odwołań do liter i pozycji, sources zgodne z tekstem. URL https://eli.gov.pl/eli/DU/1964/93 jest prawidłowy, ale serwer eli.gov.pl odpowiada niestabilnie (na 9 prób 4 razy HTTP 200, 5 razy HTTP 500; w tym samym czasie HTTP 500 zwracał też adres innego aktu) – to awarie serwera, nie błąd odnośnika. Uwagi redakcyjne, nieblokujące: (1) tekst dwukrotnie powołuje „art. 436 k.c.” ogólnie jako przykład zasady ryzyka, choć § 2 tego artykułu przy zderzeniu pojazdów i przewozie z grzeczności odsyła do zasad ogólnych (winy) – sformułowanie nie jest błędne, a sources wskazują § 1; (2) „wina obejmuje także działanie umyślne” – wina umyślna może polegać również na zaniechaniu."
+    }
+   }
+  },
+  {
+   "id": "q_000024",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zwykły e-mail, z którego można ustalić, kto go wysłał, spełnia wymogi formy dokumentowej, bo do jej zachowania wystarcza złożenie oświadczenia w postaci dokumentu w sposób umożliwiający ustalenie osoby, która je składa.",
+    "whyCorrect": "Zgodnie z art. 77² Kodeksu cywilnego do zachowania formy dokumentowej wystarcza złożenie oświadczenia woli w postaci dokumentu, w sposób umożliwiający ustalenie osoby składającej oświadczenie. Art. 77³ k.c. definiuje dokument bardzo szeroko jako „nośnik informacji umożliwiający zapoznanie się z jej treścią” – jest nim także wiadomość e-mail. Skoro w wiadomości podano dane nadawcy, da się ustalić, kto złożył oświadczenie. Forma dokumentowa nie wymaga żadnego podpisu – ani własnoręcznego, ani kwalifikowanego elektronicznego. Dlatego e-mail z danymi nadawcy to oświadczenie złożone w formie dokumentowej.",
+    "whyOthersWrong": {
+     "o1": "Forma pisemna wymaga złożenia własnoręcznego podpisu na dokumencie obejmującym treść oświadczenia woli (art. 78 § 1 k.c.). Zwykły e-mail takiego podpisu nie zawiera.",
+     "o3": "Data pewna to data czynności prawnej skuteczna także wobec osób, które w tej czynności nie uczestniczyły. Daje ją urzędowe poświadczenie daty (art. 81 § 1 k.c.), a także m.in. wzmianka notariusza lub organu państwowego na dokumencie albo opatrzenie dokumentu elektronicznego kwalifikowanym elektronicznym znacznikiem czasu (art. 81 § 2 pkt 2 i 3 k.c.). Samo wysłanie e-maila z danymi nadawcy nie nadaje oświadczeniu daty pewnej.",
+     "o4": "Forma elektroniczna wymaga, by oświadczenie złożone w postaci elektronicznej opatrzyć kwalifikowanym podpisem elektronicznym (art. 78¹ § 1 k.c.). Sama elektroniczna postać wiadomości, bez takiego podpisu, nie wystarcza – to forma dokumentowa, a nie elektroniczna."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 77²",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 77³",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 78 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 78¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 81 § 1 i § 2 pkt 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź (forma dokumentowa) poprawna i pewna: art. 77² i art. 77³ k.c. brzmią jak podano; art. 78 § 1 (własnoręczny podpis), art. 78¹ § 1 (kwalifikowany podpis elektroniczny) oraz art. 81 § 1 i § 2 pkt 2 i 3 k.c. (urzędowe poświadczenie daty; wzmianka organu lub notariusza; kwalifikowany elektroniczny znacznik czasu) istnieją, mówią to, co podano, i obowiązują (t.j. Dz.U. 2026 poz. 795; późniejsza zmiana Dz.U. 2026 poz. 507 dotyczy tylko art. 860, od 2028-11-01). Żadna inna odpowiedź nie da się obronić: zwykły e-mail nie ma podpisu własnoręcznego ani kwalifikowanego, a samo wysłanie nie daje daty pewnej. Poprawka z check1 (data pewna) wprowadzona prawidłowo; „m.in.” pokrywa pominięty organ jednostki samorządu terytorialnego. URL działa (HTTP 200). Forma poprawna: summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter, wszystkie trzy pozostałe warianty omówione poprawnie."
+    }
+   }
+  },
+  {
+   "id": "q_000027",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy w umowie zastrzeżono karę umowną, wierzyciel nie może żądać odszkodowania wyższego niż kara, chyba że strony postanowiły w umowie inaczej.",
+    "whyCorrect": "Kara umowna to określona w umowie suma, którą dłużnik zapłaci za niewykonanie lub nienależyte wykonanie zobowiązania niepieniężnego (art. 483 § 1 k.c.). Zgodnie z art. 484 § 1 zd. 2 Kodeksu cywilnego „żądanie odszkodowania przenoszącego wysokość zastrzeżonej kary nie jest dopuszczalne, chyba że strony inaczej postanowiły”. Zasadą jest więc, że kara umowna wyznacza górną granicę odszkodowania. Przepis jest jednak względny (dyspozytywny), czyli strony mogą go zmienić – mogą w umowie zastrzec prawo do dochodzenia odszkodowania przewyższającego karę.",
+    "whyOthersWrong": {
+     "o1": "Art. 484 § 1 k.c. co do zasady wyklucza żądanie odszkodowania przewyższającego karę umowną. Wyższego odszkodowania można dochodzić tylko wtedy, gdy strony tak postanowiły, a nie zawsze.",
+     "o2": "Przepis o karze umownej nie uzależnia możliwości dochodzenia wyższego odszkodowania od tego, czy poszkodowany jest konsumentem. Jedynym wyjątkiem jest odmienne postanowienie stron (art. 484 § 1 k.c.).",
+     "o3": "To zbyt kategoryczne: art. 484 § 1 k.c. pozwala stronom postanowić inaczej, a wtedy wierzyciel może dochodzić odszkodowania przewyższającego karę umowną."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 484 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 483 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Art. 483 § 1 i art. 484 § 1 zd. 2 k.c. zacytowane wiernie, obowiązują (t.j. Dz.U. 2026 poz. 795); trzy pozostałe warianty omówione poprawnie, forma poprawna, URL działa. Drobiazg stylistyczny: „Przepis jest względny (dyspozytywny), czyli strony mogą go zmienić” – strony nie zmieniają przepisu, tylko mogą umówić się inaczej (sens wyjaśnia dalsza część zdania)."
+    }
+   }
+  },
+  {
+   "id": "q_000061",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy ubezpieczona nieruchomość jest obciążona hipoteką, ubezpieczyciel może bez zgody wierzyciela hipotecznego wypłacić ubezpieczającemu odszkodowanie tylko na pokrycie wydatków na przywrócenie nieruchomości do stanu poprzedniego.",
+    "whyCorrect": "Hipoteka to zabezpieczenie długu (np. kredytu bankowego) na nieruchomości, a wierzyciel hipoteczny to ten, czyja wierzytelność jest w ten sposób zabezpieczona. Art. 89 ust. 1 ustawy o księgach wieczystych i hipotece stanowi, że jeżeli nieruchomość obciążona hipoteką lub jej część składowa jest ubezpieczona, zakład ubezpieczeń może bez zgody wierzyciela hipotecznego zapłacić ubezpieczającemu odszkodowanie w celu pokrycia poniesionych przez niego wydatków na przywrócenie nieruchomości do stanu poprzedniego. Odszkodowanie może być wtedy wypłacane w ratach, w miarę przywracania nieruchomości do stanu poprzedniego. Według art. 89 ust. 2 tej ustawy wypłata na inne cele wymaga zgody wierzyciela hipotecznego. Dzięki temu pieniądze z ubezpieczenia odtwarzają wartość nieruchomości, która zabezpiecza dług.",
+    "whyOthersWrong": {
+     "o1": "Wypłata bez zgody wierzyciela hipotecznego jest dopuszczalna tylko w jednym celu – pokrycia wydatków na przywrócenie nieruchomości do stanu poprzedniego (art. 89 ust. 1). Wypłata na inne cele wymaga zgody wierzyciela (art. 89 ust. 2), więc nie można jej dokonywać zawsze.",
+     "o3": "Zgoda wierzyciela hipotecznego nie jest potrzebna, gdy odszkodowanie ma pokryć wydatki ubezpieczającego na przywrócenie nieruchomości do stanu poprzedniego (art. 89 ust. 1). Zgoda jest wymagana tylko przy wypłacie na inne cele (art. 89 ust. 2).",
+     "o4": "Tę sytuację wprost reguluje art. 89 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (t.j. Dz.U. 2026 poz. 1066)",
+      "slug": null,
+      "provision": "art. 89 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1982/147",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (t.j. Dz.U. 2026 poz. 1066)",
+      "slug": null,
+      "provision": "art. 89 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2026/1066",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Ustawy o księgach wieczystych i hipotece nie ma w bibliotece; art. 89 ust. 1 i 2 sprawdzono w PDF tekstu jednolitego Dz.U. 2026 poz. 1066 (api.sejm.gov.pl, stan prawny 2026-07-21, IN_FORCE) – brzmienie dokładnie takie, jak w wyjaśnieniu (w tym raty „w miarę przywracania nieruchomości do stanu poprzedniego” i zgoda wierzyciela przy wypłacie na inne cele). Po dacie tekstu jednolitego brak zmian w mocy (Dz.U. 2025 poz. 1669 i poz. 1792 wchodzą w życie dopiero w 2027 r.). Oba adresy ELI działają (HTTP 200). Drobne: dwa wpisy sources dla tego samego aktu mają różne adresy (raz ELI aktu pierwotnego DU/1982/147, raz tekstu jednolitego DU/2026/1066) – warto ujednolicić; akt warto dodać do research/law."
+    }
+   }
+  },
+  {
+   "id": "q_000080",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Pełnomocnictwo ogólne obejmuje umocowanie wyłącznie do czynności zwykłego zarządu.",
+    "whyCorrect": "Pełnomocnictwo to umocowanie do działania w cudzym imieniu oparte na oświadczeniu reprezentowanego, czyli mocodawcy (art. 96 k.c.). Art. 98 zd. 1 Kodeksu cywilnego stanowi wprost: „Pełnomocnictwo ogólne obejmuje umocowanie do czynności zwykłego zarządu”. Do czynności przekraczających zakres zwykłego zarządu potrzebne jest pełnomocnictwo określające ich rodzaj (rodzajowe), a gdy ustawa tego wymaga – pełnomocnictwo do poszczególnej czynności (szczególne) (art. 98 zd. 2 k.c.). Pełnomocnictwo ogólne trzeba udzielić na piśmie pod rygorem nieważności (art. 99 § 2 k.c.).",
+    "whyOthersWrong": {
+     "o1": "Pełnomocnictwo ogólne nie daje umocowania do wszystkiego – obejmuje tylko czynności zwykłego zarządu (art. 98 zd. 1 k.c.). Do czynności przekraczających ten zakres potrzebne jest pełnomocnictwo rodzajowe albo szczególne.",
+     "o2": "Pełnomocnictwo służy do dokonywania czynności prawnych w imieniu reprezentowanego (art. 95 § 1 i art. 96 k.c.), a nie czynności faktycznych. Poza tym zakres pełnomocnictwa ogólnego wyznacza zwykły zarząd (art. 98 k.c.).",
+     "o3": "To zbyt szeroko: czynności prawne przekraczające zakres zwykłego zarządu wymagają pełnomocnictwa określającego ich rodzaj albo pełnomocnictwa do poszczególnej czynności (art. 98 zd. 2 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 98",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 99 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 95 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 96",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Art. 95 § 1, art. 96, art. 98 zd. 1 i 2 oraz art. 99 § 2 k.c. istnieją, zacytowane wiernie, obowiązują; trzy pozostałe warianty omówione poprawnie; forma poprawna. Drobiazg językowy w whyCorrect: „Pełnomocnictwo ogólne trzeba udzielić” – błąd składni (powinien być dopełniacz)."
+    }
+   }
+  },
+  {
+   "id": "q_000119",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wzorzec umowy (np. ogólne warunki ubezpieczenia) wiąże drugą stronę, jeżeli został jej doręczony przed zawarciem umowy.",
+    "whyCorrect": "Wzorzec umowy to przygotowany przez jedną ze stron zestaw postanowień – ogólne warunki umów, wzór umowy lub regulamin; w ubezpieczeniach są to np. ogólne warunki ubezpieczenia. Art. 384 § 1 Kodeksu cywilnego stanowi, że taki wzorzec wiąże drugą stronę, „jeżeli został jej doręczony przed zawarciem umowy”. Druga strona ma więc otrzymać wzorzec, zanim zwiąże się umową, by mogła poznać jego treść. Wyjątek z art. 384 § 2 k.c. (wystarczy, że druga strona mogła się łatwo dowiedzieć o treści wzorca) dotyczy tylko sytuacji, gdy posługiwanie się wzorcem jest zwyczajowo przyjęte, i co do zasady nie obejmuje umów z konsumentami.",
+    "whyOthersWrong": {
+     "o1": "Ogólna reguła z art. 384 § 1 k.c. wymaga doręczenia wzorca, a nie samego udostępnienia. O udostępnieniu przed zawarciem umowy mówi tylko art. 384 § 4 k.c. – dla wzorców w postaci elektronicznej, które trzeba udostępnić tak, by druga strona mogła je przechowywać i odtwarzać; nie jest to reguła ogólna, której dotyczy pytanie.",
+     "o3": "Przepis wymaga doręczenia wzorca i to przed zawarciem umowy (art. 384 § 1 k.c.), a nie jedynie udostępnienia go w chwili zawierania umowy.",
+     "o4": "Art. 384 § 1 k.c. wymaga doręczenia wzorca przed zawarciem umowy, aby druga strona mogła się z nim zapoznać, zanim się zwiąże. Doręczenie dopiero przy zawieraniu umowy nie odpowiada brzmieniu tego przepisu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 384 § 1 k.c. w obowiązującym brzmieniu (t.j. Dz.U. 2026 poz. 795): „jeżeli został jej doręczony przed zawarciem umowy” – treść pytania powtarza przepis dosłownie. § 2 (zwyczaj, wyłączenie umów konsumenckich z wyjątkiem drobnych, bieżących spraw – oddane przez „co do zasady”) i § 4 (wzorzec elektroniczny – udostępnienie przed zawarciem umowy) opisane poprawnie. Trzy pozostałe warianty omówione poprawnie, forma poprawna."
+    }
+   }
+  },
+  {
+   "id": "q_000139",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Dwudziestoletni termin przedawnienia roszczeń o naprawienie szkody wynikłej ze zbrodni lub występku dotyczy każdej szkody – zarówno na osobie, jak i w mieniu.",
+    "whyCorrect": "Przedawnienie oznacza, że po upływie określonego terminu zobowiązany może uchylić się od zaspokojenia roszczenia (art. 117 § 2 k.c.). Art. 442¹ § 2 Kodeksu cywilnego stanowi, że jeżeli szkoda wynikła ze zbrodni lub występku, czyli z przestępstwa (art. 7 § 1 Kodeksu karnego), roszczenie o jej naprawienie przedawnia się z upływem 20 lat od dnia popełnienia przestępstwa, bez względu na to, kiedy poszkodowany dowiedział się o szkodzie i osobie obowiązanej do jej naprawienia. Przepis mówi ogólnie o „szkodzie” i nie ogranicza się do żadnego jej rodzaju. Obejmuje więc zarówno szkody na osobie (np. uszkodzenie ciała), jak i szkody w mieniu (np. zniszczenie lub kradzież rzeczy). Dodatkowe reguły dla szkód na osobie w § 3 i § 4 tego artykułu nie zawężają zakresu § 2.",
+    "whyOthersWrong": {
+     "o1": "Art. 442¹ § 2 k.c. nie zawęża tej reguły do szkód na osobie. Szczególne zasady dla szkód na osobie zawierają § 3 (przedawnienie nie może skończyć się wcześniej niż po 3 latach od dowiedzenia się o szkodzie i osobie obowiązanej) oraz § 4 (osoby małoletnie), ale nie ograniczają one 20-letniego terminu z § 2.",
+     "o2": "Przepis dotyczy każdej szkody wynikłej ze zbrodni lub występku, więc obejmuje także szkody na osobie, np. obrażenia ciała odniesione w wyniku pobicia.",
+     "o4": "Art. 442¹ § 2 k.c. nie uzależnia 20-letniego terminu od tego, kim jest poszkodowany – dotyczy także np. spółek i innych osób prawnych, które poniosły szkodę w wyniku przestępstwa. Tylko reguła z § 4 dotyczy szczególnie osób małoletnich."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 442¹ § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 442¹ § 3 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 117 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 6 czerwca 1997 r. – Kodeks karny (t.j. Dz.U. 2026 poz. 1342)",
+      "slug": "kodeks_karny",
+      "provision": "art. 7 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1997/553",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 442¹ § 2, § 3 i § 4 k.c., art. 117 § 2 k.c. oraz art. 7 § 1 k.k. (t.j. Dz.U. 2026 poz. 1342; zmiana Dz.U. 2026 poz. 1466 nie dotyczy art. 7) istnieją i mówią to, co podano. § 2 mówi ogólnie o „szkodzie”, bez rozróżnienia rodzaju szkody i osoby poszkodowanego. Trzy pozostałe warianty omówione poprawnie, forma poprawna, adresy działają."
+    }
+   }
+  },
+  {
+   "id": "q_000171",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Za szkodę wyrządzoną przez zawalenie się budowli lub oderwanie się jej części odpowiada samoistny posiadacz budowli.",
+    "whyCorrect": "Art. 434 Kodeksu cywilnego wprost wskazuje, że za taką szkodę odpowiedzialny jest samoistny posiadacz budowli. Posiadacz samoistny to ten, kto faktycznie włada rzeczą jak właściciel (art. 336 k.c.) – najczęściej jest nim właściciel, ale nie zawsze. Odpowiedzialności uniknie tylko wtedy, gdy zawalenie się budowli lub oderwanie się jej części nie wynikło ani z braku utrzymania budowli w należytym stanie, ani z wady w budowie. Posiadacz samoistny nie traci posiadania, gdy odda budowlę w posiadanie zależne, np. w najem (art. 337 k.c.), więc odpowiedzialność z art. 434 k.c. nadal obciąża jego.",
+    "whyOthersWrong": {
+     "o2": "Art. 434 k.c. obciąża tylko posiadacza samoistnego. Posiadacz zależny, który włada budowlą np. jako najemca, dzierżawca czy użytkownik (art. 336 k.c.), nie odpowiada na podstawie tego przepisu.",
+     "o3": "Przepis wiąże odpowiedzialność z samoistnym posiadaniem, a nie z samym prawem własności. Właściciel odpowiada z art. 434 k.c. tylko wtedy, gdy jest zarazem samoistnym posiadaczem; jeśli budowlą jak właściciel włada ktoś inny, odpowiada ten posiadacz.",
+     "o4": "Kodeks cywilny nie wskazuje zarządcy budowli jako odpowiedzialnego na podstawie art. 434 k.c. Zarządca może ewentualnie odpowiadać na innych podstawach (np. na zasadach ogólnych), ale nie z tego przepisu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 434",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 336",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 337",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 434, art. 336 i art. 337 k.c. istnieją i mówią to, co podano (odpowiada samoistny posiadacz; zwolnienie, gdy zdarzenie nie wynikło ani z braku utrzymania budowli w należytym stanie, ani z wady w budowie; oddanie w posiadanie zależne nie pozbawia posiadania samoistnego). Trzy pozostałe warianty omówione poprawnie, forma poprawna."
+    }
+   }
+  },
+  {
+   "id": "q_000182",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy solidarności dłużników wierzyciel może żądać całości lub części świadczenia od wszystkich dłużników łącznie, od kilku z nich lub od każdego z osobna, a zaspokojenie wierzyciela przez któregokolwiek dłużnika zwalnia pozostałych.",
+    "whyCorrect": "Definicję solidarności dłużników zawiera art. 366 § 1 Kodeksu cywilnego, a ta odpowiedź powtarza ją niemal dosłownie. Wierzyciel sam wybiera, od kogo i w jakiej części żąda świadczenia, a każdy z dłużników odpowiada wobec niego za cały dług. Gdy jeden z dłużników spełni świadczenie, pozostali zostają zwolnieni wobec wierzyciela. Aż do pełnego zaspokojenia wierzyciela wszyscy dłużnicy solidarni pozostają zobowiązani (art. 366 § 2 k.c.). Rozliczenia między samymi dłużnikami (tzw. regres, czyli zwrot od współdłużników) następują dopiero potem, według art. 376 k.c.",
+    "whyOthersWrong": {
+     "o1": "Istotą solidarności jest to, że wierzyciel nie musi żądać świadczenia od wszystkich naraz – może żądać go od kilku dłużników albo od każdego z osobna (art. 366 § 1 k.c.).",
+     "o2": "Ograniczenie odpowiedzialności każdego dłużnika do jego udziału przeczy solidarności – dłużnik solidarny odpowiada wobec wierzyciela za całość długu aż do pełnego zaspokojenia wierzyciela (art. 366 k.c.). Nieprawdziwe jest też, że wierzyciel może żądać świadczenia tylko od wszystkich łącznie.",
+     "o3": "Możliwość żądania świadczenia od wszystkich, kilku lub każdego z dłużników jest zgodna z art. 366 § 1 k.c., ale zastrzeżenie, że każdy płaci tylko do wysokości swojego udziału, opisuje zobowiązanie podzielne (art. 379 k.c.), a nie solidarne. Udziały mają znaczenie dopiero w rozliczeniach między dłużnikami po zapłacie (art. 376 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 366 § 1 i § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 376 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 379 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Wybrana odpowiedź powtarza art. 366 § 1 k.c.; art. 366 § 2, art. 376 § 1 i art. 379 § 1 k.c. istnieją i mówią to, co podano. Trzy pozostałe warianty omówione poprawnie (ograniczenie do udziału = dług podzielony z art. 379, nie solidarność), forma poprawna."
+    }
+   }
+  },
+  {
+   "id": "q_000193",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Jeżeli w chwili wydania wyroku szkody na osobie nie da się dokładnie ustalić, poszkodowanemu może być przyznana renta tymczasowa.",
+    "whyCorrect": "Art. 444 Kodeksu cywilnego reguluje naprawienie szkody przy uszkodzeniu ciała lub wywołaniu rozstroju zdrowia, czyli szkody na osobie. Jego § 3 stanowi: „Jeżeli w chwili wydania wyroku szkody nie da się dokładnie ustalić, poszkodowanemu może być przyznana renta tymczasowa”. Renta to świadczenie pieniężne wypłacane okresowo, np. co miesiąc. Renta tymczasowa pozwala zabezpieczyć poszkodowanego, gdy pełne skutki obrażeń nie są jeszcze znane. Przepis mówi „może być przyznana”, więc jest to możliwość, a nie obowiązek sądu.",
+    "whyOthersWrong": {
+     "o2": "Kodeks cywilny nie przewiduje w tej sytuacji odszkodowania „według zasad doświadczenia życiowego”. Przepis procesowy (art. 322 k.p.c.) pozwala sądowi zasądzić odpowiednią sumę według swojej oceny, gdy ścisłe udowodnienie wysokości żądania jest niemożliwe, nader utrudnione lub oczywiście niecelowe, ale pytanie dotyczy rozwiązania z Kodeksu cywilnego – renty tymczasowej z art. 444 § 3 k.c.",
+     "o3": "Kodeks cywilny nie ogranicza poszkodowanego do kwoty bezspornej ustalonej przez ubezpieczyciela i zweryfikowanej przez biegłego. W tej sytuacji art. 444 § 3 k.c. pozwala przyznać rentę tymczasową.",
+     "o4": "Jest odwrotnie: art. 444 § 3 k.c. wprost dopuszcza przyznanie renty tymczasowej, a art. 444 § 2 k.c. przewiduje rentę m.in. przy utracie zdolności do pracy zarobkowej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 444 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 444 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego (t.j. Dz.U. 2026 poz. 468)",
+      "slug": "kodeks_postepowania_cywilnego",
+      "provision": "art. 322",
+      "url": "https://eli.gov.pl/eli/DU/1964/296",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 444 § 3 k.c. zacytowany dosłownie, art. 444 § 2 k.c. zgodny. Art. 322 k.p.c. (t.j. Dz.U. 2026 poz. 468) oddany wiernie; żadna z późniejszych zmian k.p.c. w bibliotece go nie dotyczy. Trzy pozostałe warianty omówione poprawnie, forma poprawna, adresy działają."
+    }
+   }
+  }
+ ]
+}

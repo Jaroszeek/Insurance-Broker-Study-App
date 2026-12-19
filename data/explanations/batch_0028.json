@@ -1,0 +1,489 @@
+{
+ "batch": 28,
+ "questions": [
+  {
+   "id": "q_000213",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W systemie na pierwsze ryzyko suma ubezpieczenia jest ustalana niezależnie od pełnej wartości mienia, dlatego przy wypłacie odszkodowania nie stosuje się zasady proporcji, czyli obniżenia odszkodowania za niedoubezpieczenie.",
+    "whyCorrect": "System na pierwsze ryzyko polega na tym, że sumę ubezpieczenia ustala się niezależnie od całkowitej wartości mienia, w oparciu o szacowaną maksymalną szkodę, jaka może powstać w wyniku wypadku ubezpieczeniowego (tak definiuje go § 2 pkt 57 OWU mienia od ognia i innych żywiołów PZU). Skoro suma z założenia może być niższa od wartości mienia, ubezpieczony nie jest „karany” za niedoubezpieczenie, czyli za sumę niższą od wartości mienia. Dlatego § 19 ust. 13 pkt 1 tych OWU wprost stanowi, że proporcjonalnego obniżenia odszkodowania (zasady proporcji z § 19 ust. 11) nie stosuje się w ubezpieczeniu na pierwsze ryzyko. Tak samo stanowią OWU mienia od ognia Chubb (I/2026) w § 20 ust. 2. Szkoda jest więc pokrywana w pełnej wysokości, ale tylko do wysokości sumy ubezpieczenia, która jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego).",
+    "whyOthersWrong": {
+     "o1": "Nazwa „pierwsze ryzyko” nie oznacza, że ubezpieczyciel płaci tylko za pierwszą szkodę w okresie ubezpieczenia. Ochrona obejmuje także kolejne szkody, a każda wypłata jedynie zmniejsza sumę ubezpieczenia (tzw. konsumpcja sumy), którą ubezpieczający może za zgodą ubezpieczyciela uzupełnić, opłacając składkę uzupełniającą (§ 7 ust. 11 OWU PZU).",
+     "o3": "To cecha przeciwnego systemu, czyli ubezpieczenia na sumy stałe, w którym sumę ustala się na podstawie całkowitej wartości mienia (§ 2 pkt 58 OWU PZU). W systemie na pierwsze ryzyko suma jest ustalana właśnie niezależnie od pełnej wartości mienia.",
+     "o4": "System ubezpieczenia, czyli sposób ustalania sumy ubezpieczenia, nie przesądza o sposobie płacenia składki. OWU PZU dopuszczają zapłatę składki za roczny okres ubezpieczenia w ratach (§ 8 ust. 19), także przy ubezpieczeniu na pierwsze ryzyko."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; wersja „do ofert od 18.11.2023 r.” podana na stronie produktu pzu.pl)",
+      "slug": null,
+      "provision": "§ 2 pkt 57 i 58, § 7 ust. 11, § 8 ust. 19, § 19 ust. 11 i ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych Chubb European Group SE Oddział w Polsce (I/2026), do umów zawieranych od 13.02.2026 r.",
+      "slug": null,
+      "provision": "§ 20 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; odpowiedź (brak zasady proporcji) pewna, pozostałe trzy opcje obalone poprawnie. Sprawdzono w PDF pobranych 18.12.2026 (HTTP 200): OWU PZU mienia od ognia i innych żywiołów (UZ/333/2020 ze zm. UZ/296/2023; strona produktu pzu.pl nadal linkuje plik 1549138 „do ofert od 18.11.2023 r.”) § 2 pkt 57 i 58, § 7 ust. 11, § 8 ust. 19, § 19 ust. 11 i ust. 13 pkt 1; OWU Chubb ogień I/2026 (umowy od 13.02.2026) § 20 ust. 2 – brzmienie zgodne z wyjaśnieniem; poprawka z fix1 (uzupełnienie sumy „za zgodą ubezpieczyciela, opłacając składkę uzupełniającą”) wiernie oddaje § 7 ust. 11. Art. 824 § 1 KC (t.j. DU/2026/795) istnieje i obowiązuje. Uwaga drobna: ostatnie zdanie whyCorrect podaje regułę z art. 824 § 1 KC bez zastrzeżenia „jeżeli nie umówiono się inaczej” (w q_000342 tej samej partii zastrzeżenie dodano); w kontekście pierwszego ryzyka zdanie jest prawdziwe, więc bez wpływu na poprawność. Forma OK (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter, linki działają)."
+    }
+   }
+  },
+  {
+   "id": "q_000251",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wartość rzeczywista to wartość odtworzeniowa pomniejszona o stopień zużycia technicznego, więc dla maszyny o wartości odtworzeniowej 800 000 zł i zużyciu 25% wynosi 600 000 zł.",
+    "whyCorrect": "Przy ubezpieczeniu według wartości rzeczywistej suma ubezpieczenia powinna odpowiadać tej wartości mienia na dzień zawarcia umowy (§ 7 ust. 3 OWU mienia od ognia i innych żywiołów PZU). OWU definiują wartość rzeczywistą jako wartość odtworzeniową, czyli koszt przywrócenia mienia do stanu nowego, pomniejszoną o stopień zużycia technicznego (§ 2 pkt 69 i 70 tych OWU). Obliczenie: 800 000 zł × (100% − 25%) = 800 000 zł × 0,75 = 600 000 zł. Taka suma odpowiada wartości maszyny, więc nie powoduje ani niedoubezpieczenia (sumy za niskiej), ani nadubezpieczenia (sumy za wysokiej).",
+    "whyOthersWrong": {
+     "o1": "800 000 zł to pełna wartość odtworzeniowa, czyli koszt nowej maszyny. Byłaby to właściwa suma przy ubezpieczeniu według wartości odtworzeniowej, a nie rzeczywistej, bo nie uwzględnia 25% zużycia technicznego.",
+     "o2": "200 000 zł to tylko kwota zużycia technicznego (25% z 800 000 zł), a nie wartość maszyny. Sumę ubezpieczenia ustala się na wartość, która zostaje po odjęciu zużycia, czyli 600 000 zł.",
+     "o3": "1 000 000 zł przekracza nawet wartość nowej maszyny, więc byłoby to nadubezpieczenie. Ubezpieczyciel i tak odpowiada tylko do wartości przedmiotu szkody (§ 19 ust. 10 OWU PZU, art. 824[1] § 1 Kodeksu cywilnego), więc nadwyżka sumy nie dałaby wyższego odszkodowania."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; wersja „do ofert od 18.11.2023 r.”)",
+      "slug": null,
+      "provision": "§ 2 pkt 69 i 70, § 7 ust. 3, § 19 ust. 10",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Obliczenie 800 000 zł × 0,75 = 600 000 zł poprawne; pozostałe kwoty trafnie wyjaśnione (800 000 = wartość odtworzeniowa, 200 000 = samo zużycie, 1 000 000 = nadubezpieczenie). Sprawdzono w PDF OWU PZU ogień (plik 1549138): § 2 pkt 69 i 70, § 7 ust. 3, § 19 ust. 10 oraz art. 824[1] § 1 KC – brzmienie zgodne z wyjaśnieniem. Forma OK (summary 1 zdanie, whyCorrect 4 zdania)."
+    }
+   }
+  },
+  {
+   "id": "q_000256",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy ubezpieczeniu podwójnym każdy ubezpieczyciel odpowiada w takim stosunku, w jakim jego suma ubezpieczenia pozostaje do łącznej sumy wszystkich ubezpieczeń, a ubezpieczony nie może otrzymać więcej niż wynosi szkoda.",
+    "whyCorrect": "Ubezpieczenie podwójne (wielokrotne) zachodzi, gdy ten sam przedmiot jest w tym samym czasie ubezpieczony od tego samego ryzyka u kilku ubezpieczycieli na sumy, które łącznie przewyższają jego wartość. Art. 824[1] § 2 Kodeksu cywilnego stanowi, że ubezpieczający nie może wtedy żądać świadczenia przewyższającego szkodę, a między ubezpieczycielami każdy odpowiada w takim stosunku, w jakim jego suma ubezpieczenia pozostaje do łącznych sum. Łączne sumy wynoszą 10 mln + 5 mln = 15 mln zł, więc udział X to 10/15, czyli 2/3. X wypłaci 3 mln zł × 2/3 = 2 mln zł, a Y pozostały 1 mln zł (5/15 × 3 mln zł), razem dokładnie tyle, ile wynosi szkoda. Tę samą zasadę powtarzają OWU, np. § 23 ust. 1 OWU mienia od ognia i innych żywiołów PZU.",
+    "whyOthersWrong": {
+     "o1": "Wypłata całej szkody przez X oznaczałaby, że X ponosi cały ciężar, choć przy odpowiedzialności proporcjonalnej jego udział wynosi tylko 10/15. Pominięty zostałby udział Y (1 mln zł).",
+     "o3": "1,5 mln zł to połowa szkody, czyli podział po równo między dwóch ubezpieczycieli. Kodeks cywilny każe dzielić szkodę według stosunku sum ubezpieczenia (10:5), a nie po równo.",
+     "o4": "1 mln zł przypada na ubezpieczyciela Y (5/15 × 3 mln zł), który ma niższą sumę ubezpieczenia. X ma sumę dwukrotnie wyższą, więc płaci dwa razy więcej, czyli 2 mln zł."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; wersja „do ofert od 18.11.2023 r.”)",
+      "slug": null,
+      "provision": "§ 23 ust. 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 824[1] § 2 KC (t.j. DU/2026/795, bez późniejszych zmian tego przepisu) oddany wiernie, łącznie z zastrzeżeniem „między ubezpieczycielami”; rachunek 3 mln zł × 10/15 = 2 mln zł poprawny, udział Y = 1 mln zł. § 23 ust. 1 OWU PZU ogień istnieje i powtarza przepis KC. Trzy pozostałe odpowiedzi omówione poprawnie. Forma OK (summary 1 zdanie, whyCorrect 5 zdań)."
+    }
+   }
+  },
+  {
+   "id": "q_000270",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy nadubezpieczeniu odszkodowanie nie może przekroczyć rzeczywistej wysokości szkody, więc za całkowicie zniszczoną linię wartą 3 mln zł ubezpieczyciel zapłaci 3 mln zł mimo sumy ubezpieczenia 5 mln zł.",
+    "whyCorrect": "Nadubezpieczenie to sytuacja, w której suma ubezpieczenia jest wyższa od wartości ubezpieczonego mienia. Zgodnie z art. 824[1] § 1 Kodeksu cywilnego, o ile nie umówiono się inaczej, kwota wypłacona przez ubezpieczyciela nie może być wyższa od poniesionej szkody; to zasada odszkodowania, według której ubezpieczenie ma wyrównać stratę, a nie wzbogacić. Suma ubezpieczenia jest tylko górną granicą odpowiedzialności (art. 824 § 1 KC), a nie kwotą należną z góry. Całkowite zniszczenie linii o wartości 3 mln zł oznacza szkodę 3 mln zł i tyle wynosi odszkodowanie. OWU powtarzają tę regułę: przy nadubezpieczeniu PZU odpowiada tylko do wartości przedmiotu szkody (§ 19 ust. 10 OWU mienia od ognia i innych żywiołów PZU).",
+    "whyOthersWrong": {
+     "o2": "Suma ubezpieczenia wyznacza maksimum odpowiedzialności, a nie kwotę wypłacaną automatycznie. Wypłata 5 mln zł za szkodę wartą 3 mln zł wzbogaciłaby ubezpieczonego, czego zakazuje art. 824[1] § 1 KC, jeśli strony wyraźnie nie umówiły się inaczej (w pytaniu nie ma takiej umowy).",
+     "o3": "Ani przepisy, ani OWU nie przewidują liczenia odszkodowania jako średniej sumy ubezpieczenia i wartości mienia. Kwota 4 mln zł przekraczałaby szkodę o 1 mln zł, co narusza zasadę odszkodowania.",
+     "o4": "Zasadę proporcji stosuje się przy niedoubezpieczeniu, czyli gdy suma ubezpieczenia jest niższa od wartości mienia (§ 19 ust. 11 OWU PZU). Tu jest odwrotnie, suma jest wyższa, więc nie ma podstaw, by obniżać odszkodowanie poniżej rzeczywistej szkody."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1, art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; wersja „do ofert od 18.11.2023 r.”)",
+      "slug": null,
+      "provision": "§ 19 ust. 10 i 11",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 824[1] § 1 KC („O ile nie umówiono się inaczej, suma pieniężna wypłacona przez ubezpieczyciela (…) nie może być wyższa od poniesionej szkody”) i art. 824 § 1 KC oddane wiernie, z zachowaniem zastrzeżenia o odmiennej umowie; § 19 ust. 10 i 11 OWU PZU ogień istnieją i mówią to, co podano. Pozostałe opcje (5 mln, 4 mln, 1,8 mln) wyjaśnione poprawnie. Forma OK (summary 1 zdanie, whyCorrect 5 zdań)."
+    }
+   }
+  },
+  {
+   "id": "q_000275",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie według wartości odtworzeniowej pokrywa koszt odbudowy lub naprawy budynku do stanu nowego, ale nie ulepszonego, bez potrącania zużycia technicznego.",
+    "whyCorrect": "Wartość odtworzeniowa to wartość odpowiadająca kosztom przywrócenia mienia do stanu nowego, lecz nie ulepszonego, a w przypadku budynku kosztom remontu lub odbudowy w tym samym miejscu, z zachowaniem dotychczasowej technologii, konstrukcji, wymiarów, materiałów i standardu wykończenia (§ 2 pkt 69 lit. a OWU mienia od ognia i innych żywiołów PZU). Przy ubezpieczeniu w tej wartości wysokość szkody ustala się według wartości odtworzeniowej z dnia szkody (§ 18 ust. 1 pkt 1), a podstawą ustalenia odszkodowania jest wartość odtworzeniowa (§ 19 ust. 4). Ubezpieczony dostaje więc środki na odbudowę według zasady „nowe za stare”, bez potrącenia za zużycie budynku. Potrącenie zużycia technicznego jest cechą ubezpieczenia według wartości rzeczywistej (§ 2 pkt 70).",
+    "whyOthersWrong": {
+     "o1": "Pomniejszenie o stopień zużycia technicznego to zasada ubezpieczenia według wartości rzeczywistej (§ 2 pkt 70 OWU PZU). Przy wartości odtworzeniowej zużycia się co do zasady nie potrąca; OWU przewidują wyjątek, gdy ubezpieczony nie przystąpi do odbudowy lub naprawy w ciągu 12 miesięcy albo z niej zrezygnuje (§ 19 ust. 4–6 OWU PZU).",
+     "o2": "Wartość rynkowa to cena, za jaką budynek można sprzedać, zależna m.in. od lokalizacji i sytuacji na rynku nieruchomości, a nie od kosztów budowy. Wartość odtworzeniowa mierzy koszt odbudowy lub naprawy, a nie cenę sprzedaży.",
+     "o3": "Wartość księgowa netto to wartość z ewidencji środków trwałych pomniejszona o odpisy amortyzacyjne (art. 28 ust. 1 pkt 1 ustawy o rachunkowości). To inna, zwykle znacznie niższa podstawa niż koszt odbudowy; OWU PZU w ogóle nie przewidują jej jako podstawy sumy ubezpieczenia budynku (§ 7 ust. 3 dopuszcza wartość odtworzeniową, rzeczywistą albo księgową brutto)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; wersja „do ofert od 18.11.2023 r.”)",
+      "slug": null,
+      "provision": "§ 2 pkt 69 lit. a i pkt 70, § 7 ust. 3, § 18 ust. 1 pkt 1, § 19 ust. 4–6",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 28 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Sprawdzono w PDF OWU PZU ogień: § 2 pkt 69 lit. a i pkt 70, § 7 ust. 3, § 18 ust. 1 pkt 1, § 19 ust. 4–6 – zgodne; art. 28 ust. 1 pkt 1 ustawy o rachunkowości (t.j. DU/2026/522; zmiany DU/2026/640, 644 i 1206 go nie dotyczą) – zgodny. Uwaga drobna: whyCorrect powołuje § 19 ust. 4 („podstawą ustalenia odszkodowania jest wartość odtworzeniowa”) bez warunku z tego ustępu (przystąpienie do odbudowy, remontu lub naprawy albo zakup nowego mienia w ciągu 12 miesięcy); warunek pojawia się dopiero w whyOthersWrong.o1, więc całość nie wprowadza w błąd."
+    }
+   }
+  },
+  {
+   "id": "q_000276",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu w systemie sum stałych odszkodowanie zmniejsza się w takiej proporcji, w jakiej suma ubezpieczenia pozostaje do faktycznej wartości mienia, czyli 2 mln zł × 6/8 = 1,5 mln zł.",
+    "whyCorrect": "W ubezpieczeniu na sumy stałe sumę ubezpieczenia ustala się na podstawie całkowitej wartości mienia (§ 2 pkt 58 OWU mienia od ognia i innych żywiołów PZU). Jeżeli jest niższa od wartości mienia (niedoubezpieczenie), działa zasada proporcji: odszkodowanie wypłaca się w takim stosunku do szkody, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia (§ 19 ust. 11 tych OWU; podobnie § 20 ust. 2 OWU mienia od ognia Chubb I/2026). Tu 6 mln zł / 8 mln zł = 0,75, więc odszkodowanie wynosi 2 mln zł × 0,75 = 1,5 mln zł i mieści się w sumie ubezpieczenia. OWU PZU nie stosują proporcji m.in. wtedy, gdy wartość mienia nie przekracza 120% sumy ubezpieczenia (§ 19 ust. 13 pkt 3); tu 8 mln zł to ok. 133% z 6 mln zł (próg wynosiłby 7,2 mln zł), więc proporcja ma zastosowanie.",
+    "whyOthersWrong": {
+     "o1": "Pełną kwotę szkody wypłaca się co do zasady wtedy, gdy suma ubezpieczenia odpowiada wartości mienia, gdy mienie ubezpieczono na pierwsze ryzyko albo gdy OWU wyjątkowo wyłączają proporcję (np. OWU PZU przy szkodzie do 10 000 zł lub gdy wartość mienia nie przekracza 120% sumy ubezpieczenia, a OWU Chubb przy wartości odtworzeniowej, gdy suma jest niższa od wartości mienia o nie więcej niż 10%). Żaden z tych przypadków tu nie zachodzi: magazyn ubezpieczono na 75% wartości, a szkoda wynosi 2 mln zł, więc odszkodowanie zostaje proporcjonalnie obniżone.",
+     "o3": "1 mln zł to połowa szkody; taki wynik wymagałby, by suma ubezpieczenia stanowiła 50% wartości mienia (np. 4 z 8 mln zł), a stanowi 75% (6 z 8 mln zł). Zasada proporcji daje więc 2 mln zł × 6/8 = 1,5 mln zł.",
+     "o4": "0,75 to współczynnik proporcji (6/8), a nie kwota odszkodowania w milionach złotych. Współczynnik trzeba pomnożyć przez szkodę: 0,75 × 2 mln zł = 1,5 mln zł."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; wersja „do ofert od 18.11.2023 r.”)",
+      "slug": null,
+      "provision": "§ 2 pkt 58, § 19 ust. 11 i ust. 13",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych Chubb European Group SE Oddział w Polsce (I/2026), do umów zawieranych od 13.02.2026 r.",
+      "slug": null,
+      "provision": "§ 20 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Rachunek 2 mln zł × 6/8 = 1,5 mln zł poprawny; próg 120% (7,2 mln zł, 8/6 ≈ 133%) policzony poprawnie. Sprawdzono w PDF (HTTP 200): OWU PZU ogień § 2 pkt 58, § 19 ust. 11 („w takim stosunku (proporcji) do wysokości powstałej szkody, w jakim przyjęta suma ubezpieczenia pozostaje do faktycznej wartości ubezpieczonego mienia, jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia”) i ust. 13 pkt 1–3 (pierwsze ryzyko; szkoda do 10 000 PLN; wartość do 120% sumy); OWU Chubb ogień I/2026 § 20 ust. 2 (proporcja; wyjątek 10% przy wartości odtworzeniowej i pierwsze ryzyko) – zgodne. Poprawki z fix1 w whyOthersWrong (wyjątki od proporcji; 1 mln zł = suma równa 50% wartości) są rzetelne. Forma OK (summary 1 zdanie, whyCorrect 4 zdania, trzy pozostałe opcje omówione, brak odwołań do liter)."
+    }
+   }
+  },
+  {
+   "id": "q_000279",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu CAR suma ubezpieczenia robót powinna odpowiadać pełnej wartości kontraktu, a jeśli jest niższa, odszkodowanie zmniejsza się proporcjonalnie, czyli 4 mln zł × 12/16 = 3 mln zł.",
+    "whyCorrect": "Ubezpieczenie CAR (Contractors' All Risks) to ubezpieczenie budowy od wszystkich ryzyk. Zgodnie z § 9 ust. 1 pkt 1 OWU budowy/montażu od wszystkich ryzyk Chubb (I/2026) suma ubezpieczenia obiektu budowlanego powinna odpowiadać wartości kontraktu, czyli pełnej wartości odtworzeniowej robót (materiały i urządzenia do wbudowania, robocizna, praca sprzętu, cła, opłaty i podatki). Jeżeli zadeklarowana suma jest niższa od tej, która powinna być zgłoszona, odszkodowanie zmniejsza się w takiej proporcji, w jakiej zadeklarowana suma pozostaje do sumy należnej (§ 9 ust. 5). Tu 12 mln zł / 16 mln zł = 0,75, więc odszkodowanie wynosi 4 mln zł × 0,75 = 3 mln zł.",
+    "whyOthersWrong": {
+     "o1": "Pełne 4 mln zł przysługiwałyby, gdyby suma ubezpieczenia odpowiadała pełnej wartości robót, czyli 16 mln zł. Przy sumie zaniżonej o 25% działa zasada proporcji.",
+     "o2": "3,2 mln zł nie wynika ze stosunku sum (12/16 = 0,75), lecz odpowiadałoby obniżeniu szkody o 20%, dla którego warunki zadania nie dają podstawy. Prawidłowo 4 mln zł × 0,75 = 3 mln zł.",
+     "o4": "2 mln zł to połowa szkody; taki wynik wymagałby, by suma ubezpieczenia stanowiła 50% wartości robót (8 z 16 mln zł). Przy sumie 12 mln zł współczynnik wynosi 0,75, a nie 0,5."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk Chubb European Group SE Oddział w Polsce (I/2026), do umów zawieranych od 13.02.2026 r.",
+      "slug": null,
+      "provision": "§ 9 ust. 1 pkt 1, ust. 3 i ust. 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Rachunek 4 mln zł × 12/16 = 3 mln zł poprawny; pytanie samo zakłada zastosowanie zasady proporcji. Sprawdzono w PDF OWU Chubb Budowa/Montaż I/2026 (HTTP 200, umowy od 13.02.2026): § 9 ust. 1 pkt 1 (wartość kontraktu, tj. pełna wartość odtworzeniowa, składniki lit. a–d), ust. 3 i ust. 5 (zmniejszenie odszkodowania w proporcji sumy ustalonej do sumy, która powinna być zgłoszona) – zgodne. Pozostałe opcje wyjaśnione poprawnie (3,2 mln = obniżka o 20%, 2 mln = współczynnik 0,5). Forma OK (summary 1 zdanie, whyCorrect 4 zdania)."
+    }
+   }
+  },
+  {
+   "id": "q_000299",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy nie można uzyskać potwierdzenia prędkości wiatru, typowe OWU pozwalają uznać huragan na podstawie stanu faktycznego i rozmiaru szkód w miejscu ich powstania lub w sąsiedztwie, czyli m.in. masowego charakteru szkód wiatrowych w okolicy.",
+    "whyCorrect": "OWU definiują huragan jako wiatr o określonej minimalnej prędkości, ale progi różnią się między ubezpieczycielami: np. OWU mienia od ognia Chubb (I/2026) przyjmują co najmniej 17,5 m/s, a OWU PZU Dom (od 1.10.2026 r.) co najmniej 13,8 m/s. Wystąpienie huraganu powinien potwierdzić Instytut Meteorologii i Gospodarki Wodnej (IMGW), czyli instytut prowadzący w Polsce pomiary meteorologiczne. Na wypadek braku takiego potwierdzenia OWU przewidują dowód zastępczy: przyjmuje się stan faktyczny i rozmiar szkód w miejscu ich powstania lub w sąsiedztwie, wyraźnie świadczące o działaniu huraganu (§ 6 ust. 6 pkt 5 OWU Chubb; podobnie § 2 pkt 17 OWU PZU Dom, który mówi o szkodach w miejscu ich powstania lub w bezpośrednim sąsiedztwie). Masowe szkody wiatrowe w bezpośrednim sąsiedztwie ubezpieczonego mienia są właśnie takim obiektywnym dowodem. Według OWU Chubb pojedyncze szkody można uznać za huraganowe tylko wtedy, gdy ich rodzaj i rozmiar świadczą o działaniu wiatru o wymaganej prędkości.",
+    "whyOthersWrong": {
+     "o2": "Potwierdzenie IMGW jest podstawowym, ale nie jedynym dowodem. OWU wprost przewidują sytuację, w której nie da się go uzyskać, i wtedy dopuszczają ocenę stanu faktycznego oraz rozmiaru szkód na miejscu i w sąsiedztwie.",
+     "o3": "Subiektywne odczucie ubezpieczonego nie dowodzi prędkości wiatru. OWU wymagają obiektywnych śladów, czyli stanu faktycznego i rozmiaru szkód świadczących o działaniu huraganu.",
+     "o4": "Brak stacji pomiarowej nie wyłącza odpowiedzialności ubezpieczyciela. OWU regulują właśnie ten przypadek i pozwalają ustalić huragan na podstawie jego skutków w miejscu ubezpieczenia i w okolicy."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych Chubb European Group SE Oddział w Polsce (I/2026), do umów zawieranych od 13.02.2026 r.",
+      "slug": null,
+      "provision": "§ 6 ust. 6 pkt 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia PZU Dom (uchwała Zarządu PZU SA nr UZ/218/2026 z 16.09.2026 r.), obowiązujące od 1.10.2026 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 17",
+      "url": "https://www.pzu.pl/_fileserver/item/1576463",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w PDF (HTTP 200): OWU Chubb ogień I/2026 § 6 ust. 6 pkt 5 (wiatr ≥ 17,5 m/s zdolny wyrządzić masowe szkody; potwierdzenie IMGW; w razie braku możliwości jego uzyskania „stan faktyczny i rozmiar szkód w miejscu ich powstania lub w sąsiedztwie, świadczący wyraźnie o działaniu huraganu”; pojedyncze szkody tylko gdy rodzaj i rozmiar świadczą o wietrze ≥ 17,5 m/s) oraz OWU PZU Dom UZ/218/2026 z 16.09.2026 r. § 2 pkt 17 (≥ 13,8 m/s ustalane przez IMGW; przy braku opinii IMGW – stan faktyczny i rozmiar szkód w miejscu powstania lub w bezpośrednim sąsiedztwie); strona produktu pzu.pl opisuje plik 1576463 jako „obowiązujące od 1.10.2026 r.”. Wyjaśnienie po fix1 nie przedstawia już 17,5 m/s jako standardu rynkowego. Reguła dowodu zastępczego jest zgodna w sprawdzonych OWU, a pozostałe opcje („wyłącznie” IMGW, oświadczenie ubezpieczonego, wyłączenie odpowiedzialności) są błędne w każdym z nich, więc odpowiedź nie jest sporna. Forma OK (summary 1 zdanie, whyCorrect 5 zdań, brak odwołań do liter)."
+    }
+   }
+  },
+  {
+   "id": "q_000316",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wartość księgowa brutto to początkowa (ewidencyjna) wartość środka trwałego, czyli cena nabycia lub koszt wytworzenia, ewentualnie po przeszacowaniu, bez pomniejszania o odpisy amortyzacyjne.",
+    "whyCorrect": "OWU mienia od wszystkich ryzyk PZU definiują wartość księgową brutto jako ewidencyjną wartość początkową z uwzględnieniem przeszacowań wynikających z ustawy o rachunkowości (§ 2 pkt 72), a sumę ubezpieczenia maszyn można ustalić właśnie według tej wartości (§ 7 ust. 3). Wartość początkowa to cena nabycia albo koszt wytworzenia środka trwałego, a słowo „brutto” oznacza, że nie odejmuje się od niej umorzenia, czyli dotychczasowych odpisów amortyzacyjnych. Dla porównania art. 28 ust. 1 pkt 1 ustawy o rachunkowości wycenia środki trwałe w bilansie według ceny nabycia lub kosztu wytworzenia (albo wartości przeszacowanej) pomniejszonych o odpisy amortyzacyjne, co daje wartość netto. Tak samo rozumieją to OWU Chubb, według których wartość księgowa brutto to księgowa wartość początkowa maszyn z uwzględnieniem przeszacowań (§ 9 ust. 1 pkt 3 lit. b OWU budowy/montażu od wszystkich ryzyk, I/2026).",
+    "whyOthersWrong": {
+     "o1": "Cena porównywalnych używanych urządzeń na rynku wtórnym to wartość rynkowa, a nie wartość z ewidencji księgowej. OWU PZU nie przewidują ustalania sumy ubezpieczenia maszyn według wartości rynkowej (§ 7 ust. 3 wymienia wartość odtworzeniową, rzeczywistą i księgową brutto).",
+     "o2": "Wartość pomniejszona o dotychczasowe odpisy amortyzacyjne to wartość księgowa netto (por. art. 28 ust. 1 pkt 1 ustawy o rachunkowości). Wartość brutto z definicji nie uwzględnia umorzenia.",
+     "o4": "Koszt zakupu nowego urządzenia o tych samych parametrach w bieżących cenach to wartość odtworzeniowa (§ 2 pkt 73 OWU PZU), czyli inna podstawa ustalenia sumy ubezpieczenia niż wartość księgowa brutto."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; wersja „do ofert od 18.11.2023 r.” podana na stronie produktu pzu.pl)",
+      "slug": null,
+      "provision": "§ 2 pkt 72 i 73, § 7 ust. 3",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 28 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk Chubb European Group SE Oddział w Polsce (I/2026), do umów zawieranych od 13.02.2026 r.",
+      "slug": null,
+      "provision": "§ 9 ust. 1 pkt 3 lit. b",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Sprawdzono w PDF: OWU PZU mienia od wszystkich ryzyk (plik 1549134, strona produktu pzu.pl nadal wskazuje wersję „do ofert od 18.11.2023 r.”) § 2 pkt 72 (wartość księgowa brutto = ewidencyjna wartość początkowa z uwzględnieniem przeszacowań), pkt 73, § 7 ust. 3; OWU Chubb Budowa/Montaż I/2026 § 9 ust. 1 pkt 3 lit. b; art. 28 ust. 1 pkt 1 ustawy o rachunkowości – zgodne. Uwagi drobne: (1) zdanie „Wartość początkowa to cena nabycia albo koszt wytworzenia środka trwałego” nie ma podanej podstawy – wynika z art. 31 ust. 1 ustawy o rachunkowości (który dodaje też koszty ulepszenia); (2) streszczenie art. 28 ust. 1 pkt 1 pomija odpisy z tytułu trwałej utraty wartości. Bez wpływu na poprawność."
+    }
+   }
+  },
+  {
+   "id": "q_000342",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Limit „na jedno i wszystkie zdarzenia” jest limitem łącznym na cały okres ubezpieczenia i każda wypłata go zmniejsza, więc ubezpieczyciel zapłaci 3 mln zł za pierwszą szkodę i już tylko pozostałe 2 mln zł za drugą.",
+    "whyCorrect": "Limit odpowiedzialności na jedno i wszystkie zdarzenia (wypadki) w okresie ubezpieczenia oznacza, że 5 mln zł to jednocześnie maksimum za pojedyncze zdarzenie i łączne maksimum za wszystkie zdarzenia w tym okresie; tak formułują go np. OWU mienia od wszystkich ryzyk PZU dla limitów w klauzulach dodatkowych (§ 7 ust. 9 pkt 3) i OWU budowy/montażu Chubb dla sumy gwarancyjnej w ubezpieczeniu OC (§ 16 ust. 1–2). Skoro limit jest łączny, suma wszystkich wypłat nie może przekroczyć 5 mln zł, więc każda wypłata zmniejsza kwotę dostępną na kolejne szkody. Podobny mechanizm, tzw. konsumpcję, opisuje § 7 ust. 11 OWU PZU: w ubezpieczeniu na pierwsze ryzyko suma ubezpieczenia oraz odrębne limity odpowiedzialności, także dla klauzul dodatkowych, ulegają obniżeniu o kwoty wypłaconych odszkodowań, a ubezpieczający może je za zgodą ubezpieczyciela uzupełnić, opłacając składkę uzupełniającą (zasada ta nie dotyczy sum stałych). Po wypłacie 3 mln zł za pierwszą szkodę z limitu zostają 2 mln zł i tylko tyle ubezpieczyciel wypłaci za drugą szkodę o wartości 4 mln zł; brakujące 2 mln zł pokrywa sam ubezpieczony. Limit odpowiedzialności działa tu jak suma ubezpieczenia, która zgodnie z art. 824 § 1 Kodeksu cywilnego (jeżeli nie umówiono się inaczej) stanowi górną granicę odpowiedzialności ubezpieczyciela, a OWU PZU wprost stanowią, że ustalony limit jest górną granicą odpowiedzialności za szkody, których dotyczy (§ 2 pkt 54).",
+    "whyOthersWrong": {
+     "o1": "Takie rozliczenie byłoby możliwe tylko przy limicie wyłącznie „na jedno zdarzenie”, bez limitu łącznego. Słowa „i wszystkie zdarzenia” oznaczają, że wszystkie wypłaty w okresie ubezpieczenia razem nie mogą przekroczyć 5 mln zł.",
+     "o3": "Limit na jedno i wszystkie zdarzenia nie ogranicza ochrony do jednego zdarzenia. Obejmuje kolejne szkody, dopóki limit nie zostanie wyczerpany, a po pierwszej wypłacie zostają jeszcze 2 mln zł.",
+     "o4": "Limitu nie dzieli się z góry po równo między zdarzenia. Każda wypłata zmniejsza dostępny limit, więc pierwsza szkoda jest pokryta w całości, a druga do wysokości kwoty, która z limitu pozostała."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; wersja „do ofert od 18.11.2023 r.”)",
+      "slug": null,
+      "provision": "§ 2 pkt 54, § 7 ust. 9 pkt 3 i ust. 11",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk Chubb European Group SE Oddział w Polsce (I/2026), do umów zawieranych od 13.02.2026 r.",
+      "slug": null,
+      "provision": "§ 16 ust. 1 i 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; odpowiedź (3 mln zł + 2 mln zł, łącznie 5 mln zł) pewna. Sprawdzono w PDF (HTTP 200): OWU PZU mienia od wszystkich ryzyk (UZ/333/2020 ze zm. UZ/296/2023; strona produktu nadal linkuje plik 1549134) § 2 pkt 54 (limit stanowi górną granicę odpowiedzialności z tytułu szkód, których dotyczy), § 7 ust. 9 pkt 3 („limitami odpowiedzialności na jeden i wszystkie wypadki ubezpieczeniowe, które zaszły w okresie ubezpieczenia”) i ust. 11 (pierwsze ryzyko; obniżenie o wypłaty; uzupełnienie za zgodą PZU i składką uzupełniającą; nie dotyczy sum stałych); OWU Chubb Budowa/Montaż I/2026 § 16 ust. 1–2 (suma gwarancyjna w sekcji OC „na jedno i na wszystkie zdarzenia powstałe w okresie ubezpieczenia”); art. 824 § 1 KC oddany z zastrzeżeniem „jeżeli nie umówiono się inaczej” – wszystko zgodne. Uwaga drobna (styl): w whyOthersWrong dla rozliczenia 3 + 4 mln zł słowo „tylko” jest zbyt kategoryczne – taka wypłata byłaby możliwa także przy wyższym limicie łącznym albo po uzupełnieniu limitu, o którym mowa w whyCorrect; nie zmienia to wniosku. Zdania whyCorrect są długie, ale mieszczą się w limicie (5 zdań). Brak odwołań do liter."
+    }
+   }
+  }
+ ]
+}

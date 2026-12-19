@@ -1,0 +1,85 @@
+{
+ "batch": 96,
+ "results": [
+  {
+   "id": "q_000919",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer 80.000 zł correct and settled by the KNF-keyed sibling q_001469 (same data: SI 500k, value 800k, preventive sum 500k for 10 objects; key = full loss 70.000 zł; its 48.125 zł distractor is the equal-split result 550/800 × 70.000, so the key rejects the equal-split reading behind 60.000 zł here). Verified: Generali OWU mienia od wszystkich ryzyk (od 20.01.2022) § 28 and klauzula 4 ust. 1–4; Warta C8052 (od 17.05.2026) § 5 ust. 5; all arithmetic (50.000 / 60.000 / 128.000) correct; URLs work. Legal imprecision: art. 824¹ § 1 k.c. opens with „O ile nie umówiono się inaczej”, but whyCorrect („więcej być nie może (art. 824¹ § 1 k.c.)”) and whyOthersWrong.o4 („Odszkodowanie nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.)”) present the dispositive rule as absolute.",
+   "suggestedFix": "whyCorrect, last sentence: „Zasada proporcji nie obniża więc odszkodowania i wynosi ono pełne 80.000 zł, czyli tyle, ile szkoda – o ile nie umówiono się inaczej, więcej być nie może (art. 824¹ § 1 k.c.).” whyOthersWrong.o4: „To odwrócona proporcja (80.000 × 800.000/500.000 zł). O ile nie umówiono się inaczej, odszkodowanie nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), a szkoda wynosi 80.000 zł.” Optionally note in notes the KNF-keyed analogue q_001469."
+  },
+  {
+   "id": "q_000930",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer 20.000 zł correct (KNF-keyed sibling q_001210, same structure, key = full loss). Verified Chubb OWU mienia od wszystkich ryzyk I/2026 (umowy od 13.02.2026): § 2 ust. 14 (definition of first-risk system, SI may be based on estimated maximum loss), § 7 ust. 5 (first-risk limits for kradzież z włamaniem, rabunek, wandalizm), § 16 ust. 2 (no proportion for first-risk limits); URL works. Legal imprecision: whyOthersWrong.o4 „wypłata nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.)” drops the reservation „O ile nie umówiono się inaczej”, presenting a default rule as absolute.",
+   "suggestedFix": "whyOthersWrong.o4: „To wysokość limitu, a nie odszkodowanie. Limit jest tylko górną granicą odpowiedzialności, a wypłata – o ile nie umówiono się inaczej – nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), która wynosi 20.000 zł.”"
+  },
+  {
+   "id": "q_000944",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Answer confirmed by KNF-keyed siblings q_001876 (Leeway = zniesienie zasady proporcji w określonych warunkach) and q_001397 (Leeway applies to sumy stałe; not a feature of first risk; used in electronic equipment insurance). Verified: PIU glossary „Leeway clause” (URL works; proportional-liability system, underinsurance usually 10–15% of SI); Generali OWU mienia od wszystkich ryzyk klauzula 3 Leeway (120% value / 20% loss) and § 28; Generali OWU sprzętu elektronicznego § 35 and klauzula nr 11 Leeway; Warta C8052 § 7 ust. 10–12 (130%, 20% and 40.000 zł, szkoda całkowita); Chubb I/2026 § 16 ust. 2. All three whyOthersWrong entries correct; form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000952",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer 21.000 zł correct (70/100 × 30.000; franchise threshold exceeded whether compared with the loss or – as in KNF key of q_002065 – with the computed indemnity). Built-in tolerances do not apply (InterRisk § 9 ust. 2: 20%/120%; Chubb § 16 ust. 2: 10%). Verified Chubb § 16 ust. 2, Generali § 28, InterRisk § 2 ust. 1 pkt 6, TUW § 2 pkt 4. Minor: (1) TUW WU-27.01 (2018) is superseded by OWU sprzętu elektronicznego WU-27.02 (uchwała nr 141/25 z 16.04.2025, umowy od 17.04.2025, https://tuw.pl/wp-content/uploads/2025/04/WU-27.02-1.pdf) – § 2 pkt 4 wording and numbering unchanged; (2) InterRisk § 2 ust. 1 pkt 6 defines only the exclusion part („szkody, których wartość nie przekracza…”); the „po przekroczeniu wypłaca w całości” part comes from TUW only. Currency of InterRisk OWU (2021) could not be confirmed.",
+   "suggestedFix": "Replace the TUW source with WU-27.02 (same § 2 pkt 4), URL https://tuw.pl/wp-content/uploads/2025/04/WU-27.02-1.pdf; optionally attribute the full two-part definition to TUW and cite InterRisk only for the threshold part."
+  },
+  {
+   "id": "q_000994",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer matches KNF key; verified Generali OWU mienia od wszystkich ryzyk § 9 ust. 3 pkt 1–4 (options mirror it almost verbatim), § 9 ust. 1, § 2 pkt 37 and pkt 44; Chubb I/2026 § 6 ust. 3 pkt 2 and 5. Minor: whyOthersWrong.o4 parenthetical „Wartość nominalną (kwotę wskazaną na banknocie lub monecie)” is narrower than the category it explains – wartości pieniężne also include e.g. czeki, weksle, papiery wartościowe, whose nominal value is the amount stated on the document.",
+   "suggestedFix": "whyOthersWrong.o4: „Wartość nominalną (kwotę wskazaną na banknocie, monecie lub innym dokumencie, np. czeku) przyjmuje się dla wartości pieniężnych, np. gotówki (…)”."
+  },
+  {
+   "id": "q_000998",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer 1.500 zł matches KNF key. Verified TUW OWU sprzętu elektronicznego WU-27.01 § 2 pkt 4–5 and § 5 ust. 6 (400 zł integral franchise). Legal imprecision: whyOthersWrong.o4 „Odszkodowanie nie może też przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.)” drops „O ile nie umówiono się inaczej”. Also (minor): WU-27.01 is superseded by WU-27.02 (umowy od 17.04.2025) – § 2 pkt 4–5 and § 5 ust. 6 identical; InterRisk source is listed but not used in the text.",
+   "suggestedFix": "whyOthersWrong.o4: „Franszyzy nigdy nie dolicza się do odszkodowania. O ile nie umówiono się inaczej, odszkodowanie nie może też przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), która wynosi 1.500 zł.” In whyCorrect and sources replace „WU-27.01” with „WU-27.02” (uchwała Zarządu nr 141/25 z 16.04.2025, umowy od 17.04.2025), URL https://tuw.pl/wp-content/uploads/2025/04/WU-27.02-1.pdf; same paragraph numbers."
+  },
+  {
+   "id": "q_001010",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Answer 14.000 zł matches KNF key. Verified Chubb I/2026 § 2 ust. 14 and 18, § 7 ust. 4, § 16 ust. 2 and 5; Generali § 2 pkt 7, § 11 pkt 3, § 29 ust. 1; arithmetic of 4.500 zł (15.000/50.000 × 15.000) correct. Minor wording: whyOthersWrong.o2 „nie porównuje się sumy ubezpieczenia z wartością mienia ani ze szkodą” is slightly contradictory with „szkodę w granicach sumy pokrywa się w całości” (the sum is still the cap for the loss).",
+   "suggestedFix": "whyOthersWrong.o2, second sentence: „W systemie na pierwsze ryzyko nie stosuje się żadnej proporcji – szkodę mieszczącą się w sumie ubezpieczenia pokrywa się w całości.”"
+  },
+  {
+   "id": "q_001023",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer 5,7 mln zł matches KNF key; proportion 12/16 and Chubb 10% tolerance check correct; Chubb § 2 ust. 18, § 16 ust. 2 and 5, Generali § 28 and Generali SE klauzula nr 6 ust. 4 („10% wartości szkody, nie mniej niż 500 zł”, a clause for equipment installed in vehicles) verified. Misleading inconsistency on the calculation basis: whyCorrect calls udział własny „część szkody” and supports it with Generali's „10% wartości szkody” (percentage of the loss), yet says it is „odejmowana od wyliczonego odszkodowania” and computes 5% of the indemnity (6 mln → 0,3 mln). A learner who takes 5% of the loss (0,4 mln) and deducts it from the computed indemnity, as the text suggests, gets 5,6 mln zł. The result is order-independent only if the percentage is applied to the amount at that stage (loss before proportion, or indemnity after).",
+   "suggestedFix": "Replace whyCorrect sentence 3 with: „Udział własny 5% to określona procentowo część, o którą pomniejsza się wyliczone odszkodowanie – działa jak procentowa franszyza redukcyjna (por. § 2 ust. 18 i § 16 ust. 5 OWU Chubb).” Keep: „6 mln − 5% (0,3 mln) = 5,7 mln zł. Ten sam wynik daje odjęcie 5% od szkody przed zastosowaniem proporcji: (8 − 0,4) × 12/16 = 5,7 mln zł.” Remove the Generali „10% wartości szkody” example and its source entry (or, if kept, state that a percentage of the loss is deducted from the loss before applying the proportion)."
+  },
+  {
+   "id": "q_001041",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none. Answer matches KNF key (also q_001558, q_001314). Verified Generali OWU mienia od wszystkich ryzyk klauzula 4 ust. 1–3 (quote „w celu ograniczenia ewentualnego niedoubezpieczenia” exact), Warta C8052 § 5 ust. 3 and 5, art. 826 § 4 k.c. (t.j. Dz.U. 2026 poz. 795; later amendment DU/2026/507 from 2028-11-01 does not affect it). All three whyOthersWrong entries correct; form OK.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001073",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Answer 5 mln zł matches KNF key; Generali OWU od ognia i innych zdarzeń losowych (od 20.01.2022) § 27 verified (URL works). Legal imprecision in two places: whyCorrect „górna granica odpowiedzialności, którą stanowi suma ubezpieczenia (art. 824 § 1 k.c.)” omits „Jeżeli nie umówiono się inaczej”; whyOthersWrong.o4 „Odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 k.c.)” omits „O ile nie umówiono się inaczej”. Both default rules are presented as absolute.",
+   "suggestedFix": "whyCorrect, last sentence: „Szkoda jest częściowa i niższa od sumy ubezpieczenia, więc suma ubezpieczenia – która, jeżeli nie umówiono się inaczej, stanowi górną granicę odpowiedzialności (art. 824 § 1 k.c.) – nie ogranicza tu dodatkowo wypłaty.” whyOthersWrong.o4: „O ile nie umówiono się inaczej, odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 k.c.), a szkoda wynosi 8 mln zł.”"
+  }
+ ]
+}

@@ -1,0 +1,524 @@
+{
+ "batch": 12,
+ "questions": [
+  {
+   "id": "q_000087",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zgłoszenie ubezpieczycielowi roszczenia przerywa bieg przedawnienia, który zaczyna się na nowo od dnia otrzymania na piśmie oświadczenia ubezpieczyciela o przyznaniu lub odmowie świadczenia.",
+    "whyCorrect": "Przedawnienie to upływ terminu, po którym dłużnik (tu ubezpieczyciel) może odmówić zapłaty, a roszczenia z umowy ubezpieczenia przedawniają się co do zasady z upływem trzech lat (art. 819 § 1 KC). Zgodnie z art. 819 § 4 KC bieg przedawnienia roszczenia o świadczenie do ubezpieczyciela przerywa się także przez zgłoszenie ubezpieczycielowi tego roszczenia lub zdarzenia objętego ubezpieczeniem. Przerwanie oznacza, że czas, który upłynął przed zgłoszeniem, przestaje się liczyć, a termin liczy się od początku. Ten sam przepis stanowi, że bieg przedawnienia rozpoczyna się na nowo od dnia, w którym zgłaszający otrzymał na piśmie oświadczenie ubezpieczyciela o przyznaniu lub odmowie świadczenia. Dopóki więc ubezpieczyciel nie zajmie pisemnego stanowiska, nowy termin przedawnienia nie zaczyna biec.",
+    "whyOthersWrong": {
+     "o2": "Twierdzenie, że termin biegnie dalej bez zmian, przeczy wprost art. 819 § 4 KC, według którego samo zgłoszenie roszczenia lub zdarzenia ubezpieczycielowi przerywa bieg przedawnienia.",
+     "o3": "Przepis mówi o przerwaniu biegu przedawnienia (liczenie terminu od nowa), a nie o zawieszeniu, przy którym termin tylko się wstrzymuje i potem biegnie dalej. Trzydzieści dni to termin na spełnienie świadczenia przez ubezpieczyciela z art. 817 § 1 KC, który nie dotyczy przedawnienia.",
+     "o4": "Zgłoszone roszczenie nadal może się przedawnić, bo po otrzymaniu pisemnego oświadczenia ubezpieczyciela o przyznaniu lub odmowie świadczenia przedawnienie biegnie na nowo (art. 819 § 4 KC). Jeżeli uprawniony nie dochodzi potem roszczenia, na przykład w sądzie, po upływie nowego terminu ubezpieczyciel może podnieść zarzut przedawnienia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 817 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Sprawdzono art. 819 § 1 i § 4 oraz art. 817 § 1 KC (t.j. DU/2026/795; jedyna późniejsza zmiana DU/2026/507 wchodzi w życie 2028-11-01 i nie dotyczy przepisów o umowie ubezpieczenia) – brzmienie zgodne, wybrana odpowiedź powtarza art. 819 § 4 zd. 1 i 2. Adres ELI działa (HTTP 200). Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe odpowiedzi omówione, brak odwołań do liter). Uwaga redakcyjna (bez wpływu na poprawność): ostatnie zdanie whyCorrect („Dopóki więc ubezpieczyciel nie zajmie pisemnego stanowiska…”) jest prawdziwe, a ścisłą regułę (dzień otrzymania pisemnego oświadczenia przez zgłaszającego) podaje zdanie poprzednie; dla jasności można użyć w nim tego samego sformułowania co w przepisie."
+    }
+   }
+  },
+  {
+   "id": "q_000093",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Konsument może odstąpić od umowy ubezpieczenia zawartej na okres dłuższy niż 6 miesięcy w terminie 30 dni od jej zawarcia, a jeśli ubezpieczyciel nie poinformował go o tym prawie najpóźniej przy zawarciu umowy, 30 dni liczy się od dnia, w którym się o nim dowiedział.",
+    "whyCorrect": "Odstąpienie od umowy to jednostronne oświadczenie, po którym umowa przestaje wiązać strony. Według art. 812 § 4 KC, jeżeli umowa ubezpieczenia jest zawarta na okres dłuższy niż 6 miesięcy, ubezpieczający może od niej odstąpić w terminie 30 dni, a gdy jest przedsiębiorcą – w terminie 7 dni od dnia zawarcia umowy; umowa roczna spełnia ten warunek, a ubezpieczający jest konsumentem, więc ma 30 dni. Drugie zdanie tego przepisu dodaje, że jeżeli najpóźniej w chwili zawarcia umowy ubezpieczyciel nie poinformował konsumenta o prawie odstąpienia, termin 30 dni biegnie od dnia, w którym konsument dowiedział się o tym prawie. Ta opcja jako jedyna oddaje obie części reguły, choć w uproszczeniu (przesunięcie początku terminu dotyczy sytuacji, gdy ubezpieczyciel nie poinformował konsumenta o tym prawie). Odstąpienie nie zwalnia z zapłaty składki za okres, w którym ubezpieczyciel udzielał ochrony.",
+    "whyOthersWrong": {
+     "o1": "Kodeks cywilny przewiduje dla konsumenta termin 30 dni, a nie 14 (art. 812 § 4 KC). Termin 14 dni pochodzi z ustawy o prawach konsumenta i dotyczy ogólnie usług finansowych zawieranych na odległość (art. 40 ust. 1), a dla umów ubezpieczenia także ta ustawa przewiduje 30 dni (art. 40 ust. 2).",
+     "o2": "Długość terminu jest prawidłowa, ale odpowiedź jest niepełna: pomija drugie zdanie art. 812 § 4 KC, które dla konsumenta niepoinformowanego o prawie odstąpienia przesuwa początek biegu 30 dni na dzień, w którym się o nim dowiedział. Pytanie dotyczy wprost konsumenta, dlatego właściwa jest odpowiedź pełniejsza.",
+     "o3": "Liczenie terminu od dnia dowiedzenia się o prawie odstąpienia rzeczywiście występuje w art. 812 § 4 KC, ale dotyczy terminu 30-dniowego, a nie 14-dniowego. Długość terminu jest więc błędna."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
+      "slug": "ustawa_prawa_konsumenta",
+      "provision": "art. 40 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2014/827",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono art. 812 § 4 KC (zd. 1: 30 dni / 7 dni dla przedsiębiorcy przy umowie na okres dłuższy niż 6 miesięcy; zd. 2: dla konsumenta niepoinformowanego najpóźniej w chwili zawarcia umowy termin 30 dni biegnie od dnia, w którym dowiedział się o prawie odstąpienia; zd. 3: składka za okres ochrony) oraz art. 40 ust. 1 i 2 ustawy o prawach konsumenta (t.j. DU/2026/1244: 14 dni dla usług finansowych na odległość, 30 dni dla umów ubezpieczenia; zmiana DU/2026/1353 wchodzi w życie dopiero 2027-09-27). Zdanie drugie art. 812 § 4 rozstrzyga na korzyść odpowiedzi pełniejszej; odpowiedź z samym terminem 30 dni od zawarcia jest niepełna, a tekst uczciwie to opisuje i ujawnia uproszczenie w wybranej odpowiedzi – brak podstaw do oznaczenia jako niepewne. Oba adresy ELI działają. Forma poprawna."
+    }
+   }
+  },
+  {
+   "id": "q_000097",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według art. 829 § 1 pkt 1 KC ubezpieczenie na życie może dotyczyć śmierci osoby ubezpieczonej lub dożycia przez nią oznaczonego wieku.",
+    "whyCorrect": "Dożycie oznacza, że świadczenie należy się, jeśli ubezpieczony żyje w określonym momencie przewidzianym w umowie. Art. 829 § 1 pkt 1 KC stanowi, że przy ubezpieczeniu na życie ubezpieczenie osobowe może w szczególności dotyczyć śmierci osoby ubezpieczonej lub dożycia przez nią oznaczonego wieku. Ustawa używa ogólnego sformułowania „oznaczonego wieku” i nie wiąże go z emeryturą, pracą zawodową ani jednostronną decyzją którejkolwiek ze stron. Konkretny wiek wskazuje umowa ubezpieczenia.",
+    "whyOthersWrong": {
+     "o2": "Kodeks cywilny nie odwołuje się do wieku emerytalnego. Strony mogą umówić się na taki wiek, ale przepis mówi szerzej o dożyciu „oznaczonego wieku”.",
+     "o3": "Przepis nie mówi, że wiek oznacza ubezpieczyciel; wiek jest elementem umowy, czyli ustaleniem obu stron. Dodanie, że decyduje o nim ubezpieczyciel, zmienia treść art. 829 § 1 pkt 1 KC.",
+     "o4": "Ustanie aktywności zawodowej to zdarzenie, a nie wiek, i Kodeks cywilny nie wspomina o nim przy opisie ubezpieczenia na życie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 829 § 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 829 § 1 pkt 1 KC (t.j. DU/2026/795): „przy ubezpieczeniu na życie – śmierci osoby ubezpieczonej lub dożycia przez nią oznaczonego wieku” – cytat i wniosek zgodne z przepisem; żadna inna odpowiedź nie ma oparcia w tekście. Forma poprawna (summary 1 zdanie, whyCorrect 4 zdania)."
+    }
+   }
+  },
+  {
+   "id": "q_000098",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na cudzy rachunek ubezpieczony może żądać od ubezpieczyciela informacji o postanowieniach umowy i ogólnych warunków ubezpieczenia w zakresie, w jakim dotyczą jego praw i obowiązków (art. 808 § 4 KC).",
+    "whyCorrect": "Ubezpieczenie na cudzy rachunek to umowa, którą zawiera ubezpieczający, ale ochroną objęta jest inna osoba – ubezpieczony (art. 808 § 1 KC). Ubezpieczony nie jest stroną umowy, dlatego ustawa daje mu osobne prawo do informacji. Zgodnie z art. 808 § 4 KC ubezpieczony może żądać, by ubezpieczyciel udzielił mu informacji o postanowieniach zawartej umowy oraz ogólnych warunków ubezpieczenia (OWU, czyli wzorca umowy stosowanego przez ubezpieczyciela) w zakresie, w jakim dotyczą praw i obowiązków ubezpieczonego. Zakres tego prawa wyznacza więc sytuacja ubezpieczonego, a przepis nie uzależnia go od tego, kto płaci składkę.",
+    "whyOthersWrong": {
+     "o1": "Prawo do informacji nie ogranicza się do składki, lecz obejmuje postanowienia umowy i OWU dotyczące praw i obowiązków ubezpieczonego. Składkę co do zasady płaci ubezpieczający, bo roszczenie o nią przysługuje ubezpieczycielowi wyłącznie przeciwko niemu (art. 808 § 2 KC).",
+     "o2": "Art. 808 § 4 KC ogranicza prawo do informacji do postanowień dotyczących praw i obowiązków ubezpieczonego. Ubezpieczony nie może więc żądać informacji o wszystkich postanowieniach umowy, w tym o tych, które dotyczą wyłącznie relacji ubezpieczającego z ubezpieczycielem.",
+     "o4": "Kodeks cywilny nie uzależnia prawa do informacji od tego, czy ubezpieczony finansuje składkę. Finansowanie składki przez ubezpieczonego ma znaczenie w innym przepisie – art. 19 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, dotyczącym doręczenia warunków umowy przed wyrażeniem zgody – ale nie ogranicza uprawnienia z art. 808 § 4 KC."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 19",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono art. 808 § 1, § 2 i § 4 KC oraz art. 19 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (t.j. DU/2025/1526; zmiany DU/2026/846 – art. 35, DU/2026/176 – art. 81 od 2027-02-18, DU/2026/644 – od 2030 r. nie dotyczą art. 19). Art. 808 § 4 brzmi tak, jak podano (umowa oraz OWU w zakresie praw i obowiązków ubezpieczonego); art. 19 rzeczywiście wiąże skutki z finansowaniem składki przez ubezpieczonego i niedoręczeniem warunków przed wyrażeniem zgody. Adresy działają. Forma poprawna."
+    }
+   }
+  },
+  {
+   "id": "q_000105",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Objęcie ubezpieczeniem okresu sprzed zawarcia umowy jest bezskuteczne, jeżeli w chwili zawarcia umowy którakolwiek ze stron wiedziała lub przy należytej staranności mogła się dowiedzieć, że wypadek już zaszedł albo że odpadła możliwość jego zajścia (art. 806 § 2 KC).",
+    "whyCorrect": "Strony mogą umówić się, że ochrona obejmie także okres poprzedzający zawarcie umowy (tak zwane ubezpieczenie wsteczne). Art. 806 § 2 KC stanowi, że takie objęcie ubezpieczeniem jest bezskuteczne, jeżeli w chwili zawarcia umowy którakolwiek ze stron wiedziała lub przy zachowaniu należytej staranności (czyli staranności ogólnie wymaganej w stosunkach danego rodzaju, art. 355 § 1 KC) mogła się dowiedzieć, że wypadek zaszedł lub że odpadła możliwość jego zajścia w tym okresie. Bezskuteczność oznacza, że to postanowienie nie wywołuje skutków, więc ubezpieczyciel nie odpowiada za taki wypadek. Decyduje wiedza stron (albo możliwość jej uzyskania przy należytej staranności), a nie samo to, że wypadek nastąpił wcześniej. Chodzi o to, by nie obejmować ochroną wypadku, o którym przynajmniej jedna ze stron już wie albo przy należytej staranności mogła się dowiedzieć – ubezpieczenie dotyczy ryzyka, czyli zdarzenia, które dla stron umowy jest niepewne.",
+    "whyOthersWrong": {
+     "o1": "Samo zajście wypadku przed zawarciem umowy nie wystarcza do bezskuteczności. Art. 806 § 2 KC wymaga dodatkowo, by którakolwiek ze stron o tym wiedziała lub przy należytej staranności mogła się dowiedzieć; jeżeli żadna ze stron nie wiedziała i nie mogła wiedzieć, ochrona za ten okres jest skuteczna.",
+     "o2": "Pytania w formularzu wniosku dotyczą obowiązku ubezpieczającego, by przed zawarciem umowy podać znane mu okoliczności (art. 815 § 1 KC), a nie przesłanek bezskuteczności ubezpieczenia wstecznego. Art. 806 § 2 KC nie odwołuje się do treści formularza, lecz do wiedzy stron o zajściu wypadku.",
+     "o3": "Jeżeli wypadek jest objęty wyłączeniem odpowiedzialności, ubezpieczyciel nie odpowiada z powodu zakresu ochrony określonego w umowie, a nie z powodu bezskuteczności z art. 806 § 2 KC. Przepis ten nie wiąże bezskuteczności z wyłączeniami odpowiedzialności."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 806 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 815 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 355 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000109",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Sprawdzone i poprawne: art. 20 ust. 1 pkt 3 u.d.u.r. (t.j. DU/2025/1526) oddany zgodnie z brzmieniem, łącznie z dalszą częścią wyliczenia po „o ile są one gwarantowane”; art. 20 ust. 4; załącznik, dział I „Ubezpieczenia na życie”; art. 185 ust. 3 lit. e i f dyrektywy 2009/138/WE zacytowane dosłownie. Późniejsze zmiany nie dotyczą art. 20: DU/2026/846 art. 17 zmienia tylko art. 35, DU/2026/176 art. 26 zmienia tylko art. 81, a DU/2026/644 art. 14 wchodzi w życie 2030-01-10. Forma poprawna: summary to 1 zdanie, whyCorrect ma 5 zdań, nie ma liter odpowiedzi. (1) Status: zaproponowane „confirmed” jest błędne. Nie ma klucza KNF, zastrzeżenie „o ile są one gwarantowane” jest składniowo niejednoznaczne, a sam tekst przyznaje, że odpowiedź nie jest pewna, więc pytanie powinno mieć status needs_review. Klucz KNF do q_001115 („o ile są gwarantowane” przy wartości wykupu i sumie po zmianie na bezskładkową) pasuje do obu odczytań i sporu nie rozstrzyga. Odpowiedź o1 pozostaje najlepiej uzasadniona, bo jako warunek wystarczający jest prawdziwa przy obu odczytaniach. (2) MAJOR: pierwsze zdanie whyCorrect objaśnia rezerwy techniczno-ubezpieczeniowe jako „środki odkładane przez ubezpieczyciela na przyszłe świadczenia”. To zawęża definicję ustawową, bo rezerwy mają zapewnić pokrycie „bieżących i przyszłych zobowiązań, jakie mogą wynikać z umów ubezpieczenia” (art. 38 ust. 1 ustawy o rachunkowości; dla celów wypłacalności art. 224 ust. 1 u.d.u.r.). KNF sprawdza dokładnie to sformułowanie (q_002005 z kluczem, q_000747). Zdanie pomija też „dla celów rachunkowości” z art. 20 ust. 4, a KNF pyta o rozróżnienie rezerw dla celów rachunkowości i dla celów wypłacalności (q_000847, q_001954). Uwagi drobne: objaśnienie stopy technicznej („którą ubezpieczyciel przyjmuje w swoich wyliczeniach”) jest mgliste; zdania 4 i 5 whyCorrect są bardzo długie.",
+   "explanation": {
+    "summary": "Umowa ubezpieczenia na życie musi określać zasady ustalania świadczeń, w tym sposób kalkulacji i przyznawania udziału ubezpieczonego w zyskach, przy czym przepis zastrzega w tym wyliczeniu „o ile są one gwarantowane” (art. 20 ust. 1 pkt 3 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
+    "whyCorrect": "Udział w zyskach to dodatkowa część świadczenia, którą ubezpieczony otrzymuje z wyników ubezpieczyciela – art. 20 ust. 4 ustawy o działalności ubezpieczeniowej i reasekuracyjnej mówi o udziale w zysku z inwestowania rezerw techniczno-ubezpieczeniowych, czyli środków odkładanych przez ubezpieczyciela na przyszłe świadczenia. Art. 20 ust. 1 pkt 3 tej ustawy nakazuje, by w ubezpieczeniach na życie (dział I załącznika do ustawy) umowa zawierała zasady ustalania świadczeń, w szczególności sposób kalkulacji i przyznawania premii, rabatów i udziału w zyskach ubezpieczonego, określenie stopy technicznej (stopy procentowej, którą ubezpieczyciel przyjmuje w swoich wyliczeniach), wartość wykupu (kwotę wypłacaną przy wcześniejszym rozwiązaniu umowy) oraz wysokość sumy ubezpieczenia po zmianie umowy na bezskładkową (czyli trwającą dalej bez opłacania składek), „o ile są one gwarantowane”, a także określenie kosztów i innych obciążeń pobieranych przez zakład ubezpieczeń przy wypłacie świadczeń. Wybrana odpowiedź nawiązuje do tego ustawowego zastrzeżenia: gwarantowany udział w zyskach trzeba opisać w umowie niezależnie od tego, jak szeroko odczyta się zastrzeżenie. Zastrzeżenie stoi jednak w środku wyliczenia – bezpośrednio po wartości wykupu i sumie ubezpieczenia po zmianie na bezskładkową, a przed kosztami i innymi obciążeniami – więc można je też odnosić tylko do tych dwóch elementów; za takim węższym odczytaniem przemawia dyrektywa Wypłacalność II, która w przepisie o informacjach przekazywanych przed zawarciem umowy na życie wymienia „sposoby obliczania i podziału premii” osobno, bez wzmianki o gwarancji (art. 185 ust. 3 lit. e), a „zakres gwarancji” łączy z wartością wykupu i sumą po zamianie na ubezpieczenie bezskładkowe (lit. f). KNF nie opublikowała klucza do tego pytania, więc wybrana odpowiedź nie jest pewna: przy węższym odczytaniu obowiązek nie zależy od gwarancji i odpowiedź o obowiązku „zawsze” byłaby wtedy częściowo zgodna z przepisem, choć ustawa nic nie mówi o „wartości zerowej”; odpowiedzi o decyzji biznesowej ubezpieczyciela i o progu składki są błędne przy każdym odczytaniu.",
+    "whyOthersWrong": {
+     "o2": "Art. 20 ust. 1 pkt 3 ustawy o działalności ubezpieczeniowej i reasekuracyjnej wymienia udział w zyskach jako jeden z elementów zasad ustalania świadczeń i nie każe wpisywać do każdej umowy na życie udziału w zyskach o „wartości zerowej” – takiego pojęcia w przepisie nie ma, a art. 20 ust. 4 tej ustawy mówi o umowie, która „uwzględnia udział w zysku”, czyli zakłada, że nie każda umowa go przewiduje. Przy węższym odczytaniu zastrzeżenia „o ile są one gwarantowane” samo stwierdzenie, że obowiązek nie zależy od gwarancji, byłoby bliższe przepisowi, ale ustawa nie przewiduje „zerowego” udziału w zyskach – dlatego ta odpowiedź jest słabiej uzasadniona niż wybrana.",
+     "o3": "To, czy umowa w ogóle przewiduje udział w zyskach, zależy od produktu (art. 20 ust. 4 ustawy o działalności ubezpieczeniowej i reasekuracyjnej mówi o umowie, która „uwzględnia udział w zysku”), ale treść umowy w tym zakresie wyznacza art. 20 ust. 1 pkt 3 tej ustawy. Jeżeli udział w zyskach jest gwarantowany, jego zasady muszą znaleźć się w umowie przy każdym odczytaniu przepisu, więc nie jest to „zawsze” decyzja biznesowa ubezpieczyciela.",
+     "o4": "Ustawa nie uzależnia tego obowiązku od tego, czy udział w zyskach może przekroczyć wartość składki. Takiego kryterium nie ma w art. 20 ust. 1 pkt 3 ustawy o działalności ubezpieczeniowej i reasekuracyjnej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 20 ust. 1 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 20 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 185 ust. 3 lit. e i f",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Sprawdzone i poprawne: art. 20 ust. 1 pkt 3 u.d.u.r. (t.j. DU/2025/1526) oddany zgodnie z brzmieniem, łącznie z dalszą częścią wyliczenia po „o ile są one gwarantowane”; art. 20 ust. 4; załącznik, dział I „Ubezpieczenia na życie”; art. 185 ust. 3 lit. e i f dyrektywy 2009/138/WE zacytowane dosłownie. Późniejsze zmiany nie dotyczą art. 20: DU/2026/846 art. 17 zmienia tylko art. 35, DU/2026/176 art. 26 zmienia tylko art. 81, a DU/2026/644 art. 14 wchodzi w życie 2030-01-10. Forma poprawna: summary to 1 zdanie, whyCorrect ma 5 zdań, nie ma liter odpowiedzi. (1) Status: zaproponowane „confirmed” jest błędne. Nie ma klucza KNF, zastrzeżenie „o ile są one gwarantowane” jest składniowo niejednoznaczne, a sam tekst przyznaje, że odpowiedź nie jest pewna, więc pytanie powinno mieć status needs_review. Klucz KNF do q_001115 („o ile są gwarantowane” przy wartości wykupu i sumie po zmianie na bezskładkową) pasuje do obu odczytań i sporu nie rozstrzyga. Odpowiedź o1 pozostaje najlepiej uzasadniona, bo jako warunek wystarczający jest prawdziwa przy obu odczytaniach. (2) MAJOR: pierwsze zdanie whyCorrect objaśnia rezerwy techniczno-ubezpieczeniowe jako „środki odkładane przez ubezpieczyciela na przyszłe świadczenia”. To zawęża definicję ustawową, bo rezerwy mają zapewnić pokrycie „bieżących i przyszłych zobowiązań, jakie mogą wynikać z umów ubezpieczenia” (art. 38 ust. 1 ustawy o rachunkowości; dla celów wypłacalności art. 224 ust. 1 u.d.u.r.). KNF sprawdza dokładnie to sformułowanie (q_002005 z kluczem, q_000747). Zdanie pomija też „dla celów rachunkowości” z art. 20 ust. 4, a KNF pyta o rozróżnienie rezerw dla celów rachunkowości i dla celów wypłacalności (q_000847, q_001954). Uwagi drobne: objaśnienie stopy technicznej („którą ubezpieczyciel przyjmuje w swoich wyliczeniach”) jest mgliste; zdania 4 i 5 whyCorrect są bardzo długie."
+    }
+   }
+  },
+  {
+   "id": "q_000123",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Po powstaniu szkody ubezpieczony powinien ratować mienie i ograniczać szkodę dostępnymi środkami, niezwłocznie zawiadomić ubezpieczyciela i zabezpieczyć miejsce zdarzenia do czasu oględzin.",
+    "whyCorrect": "Obowiązek użycia dostępnych środków w celu ratowania przedmiotu ubezpieczenia oraz zapobieżenia szkodzie lub zmniejszenia jej rozmiarów wynika wprost z art. 826 § 1 KC, a przy ubezpieczeniu na cudzy rachunek (gdy ubezpieczający zawiera umowę na rzecz innej osoby – ubezpieczonego) dotyczy także ubezpieczonego (art. 826 § 5 KC). Obowiązek zawiadomienia ubezpieczyciela o wypadku w określonym terminie mogą przewidywać umowa lub ogólne warunki ubezpieczenia (OWU) (art. 818 § 1 KC); przy ubezpieczeniu na cudzy rachunek można nim obciążyć także ubezpieczonego, chyba że nie wie on o zawarciu umowy na jego rachunek (art. 818 § 2 KC). Przykładowo OWU Mienia od Ognia i Innych Zdarzeń Losowych Chubb (I/2026) w § 17 ust. 3 pkt 1 nakazują ratować mienie, niezwłocznie zawiadomić ubezpieczyciela (najpóźniej w 3 dni od powzięcia wiadomości o szkodzie) oraz zachować stan faktyczny spowodowany zdarzeniem do czasu inspekcji lub oględzin, z zastrzeżeniem uzasadnionych działań ratowniczych, a według § 1 ust. 4 tych OWU obowiązki te obciążają ubezpieczonego, jeżeli wiedział o zawarciu umowy na swoją rzecz. Zabezpieczenie miejsca zdarzenia pozwala ubezpieczycielowi ustalić przebieg zdarzenia i wysokość szkody w postępowaniu likwidacyjnym, czyli w procedurze rozpatrywania szkody, którą zakład ubezpieczeń musi podjąć po otrzymaniu zawiadomienia (art. 29 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Tylko ta odpowiedź zbiera więc typowe obowiązki wynikające z ustawy i z OWU.",
+    "whyOthersWrong": {
+     "o2": "Ubezpieczony nie musi sam ustalać sprawcy ani dochodzić od niego roszczeń przed zgłoszeniem szkody, a zwlekanie ze zgłoszeniem mogłoby naruszyć obowiązek zawiadomienia przewidziany w umowie lub OWU. Umowa lub OWU mogą jedynie wymagać zabezpieczenia możliwości dochodzenia roszczeń wobec sprawcy (art. 826 § 2 KC), bo – jeżeli nie umówiono się inaczej – z dniem zapłaty odszkodowania roszczenie wobec sprawcy przechodzi na ubezpieczyciela do wysokości zapłaconego odszkodowania (art. 828 § 1 KC).",
+     "o3": "Postępowanie w celu ustalenia stanu faktycznego, zasadności roszczeń i wysokości świadczenia prowadzi zakład ubezpieczeń (art. 29 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Niektóre OWU wymagają od ubezpieczającego sporządzenia na własny koszt obliczenia poniesionych szkód (np. § 17 ust. 3 pkt 1 lit. d OWU Chubb), ale powołanie własnego eksperta jest jego uprawnieniem (§ 22 ust. 1 tych OWU), a nie zwyczajowym obowiązkiem.",
+     "o4": "Pozostawienie miejsca szkody całkowicie nietkniętym kłóciłoby się z ustawowym obowiązkiem ratowania mienia i ograniczania szkody (art. 826 § 1 KC), dlatego OWU – np. § 17 ust. 3 pkt 1 lit. e OWU Chubb – wymagają zachowania stanu miejsca szkody tylko z zastrzeżeniem uzasadnionych działań ratowniczych. Sankcja nie jest też automatyczną utratą odszkodowania: według § 17 ust. 5 tych OWU ubezpieczyciel może odmówić odszkodowania w całości lub w części tylko przy winie umyślnej lub rażącym niedbalstwie (czyli rażącym zlekceważeniu podstawowych zasad ostrożności) i tylko wtedy, gdy naruszenie wpłynęło na zwiększenie rozmiarów szkody, ustalenie okoliczności jej powstania lub wysokości odszkodowania (podobną zasadę dla obowiązku zawiadomienia o wypadku zawiera art. 818 § 3 KC)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 826 § 1, 2 i 5",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 818 § 1, 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 828 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 29 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce – dla umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 1 ust. 4, § 17 ust. 3 pkt 1 lit. a, b, d, e, § 17 ust. 5, § 22 ust. 1",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź poprawna; brak błędów merytorycznych. Sprawdzono: art. 826 § 1, 2 i 5, art. 818 § 1, 2 i 3, art. 828 § 1 KC (t.j. DU/2026/795), art. 29 ust. 1 u.d.u.r. (t.j. DU/2025/1526; DU/2026/176 uchyla tylko ust. 5 w art. 29 innej ustawy, art. 29 u.d.u.r. bez zmian) oraz pobrany PDF OWU Chubb I/2026 (HTTP 200, umowy od 13.02.2026): § 1 ust. 4, § 17 ust. 3 pkt 1 lit. a, b (3 dni), d, e, § 17 ust. 5, § 22 ust. 1 – treść zgodna z opisem. Wszystkie trzy pozostałe odpowiedzi odrzucone poprawnie. Forma poprawna (summary 1 zdanie, whyCorrect 5 zdań; „lit. d/e” to jednostki OWU, nie litery odpowiedzi). Uwagi drobne, bez wpływu na poprawność: (1) przy regresie powołano art. 828 § 1 KC, który mówi o roszczeniu ubezpieczającego; dla ubezpieczonego przy umowie na cudzy rachunek podstawą jest dodatkowo art. 828 § 3; (2) parafraza § 17 ust. 3 pkt 1 lit. e OWU pomija alternatywę „lub otrzymania zgody Chubb na przystąpienie do usuwania skutków szkody”."
+    }
+   }
+  },
+  {
+   "id": "q_000129",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź o2 jest pewna. Sprawdzone: art. 827 § 1 i § 4 KC oraz art. 816 KC (t.j. DU/2026/795) oddane zgodnie z brzmieniem. DU/2026/507 wchodzi w życie 2028-11-01 i tych przepisów nie zmienia. OWU Chubb I/2026 sprawdzone w PDF pobranym 2026-12-19 (adres zwraca 200; OWU stosuje się do umów zawieranych od 13.02.2026): § 2 pkt 20 (franszyza redukcyjna), § 17 ust. 1 pkt 2 (przepisy ochrony przeciwpożarowej), § 17 ust. 2 (inspekcja służy ocenie ryzyka i zaleceniom), § 17 ust. 5 (odmowa w całości lub w części, osoby, za które ubezpieczający odpowiada, trzy przesłanki) i § 20 ust. 4 mówią to, co podano. Uzasadnienia odrzucenia pozostałych trzech odpowiedzi są poprawne. Forma poprawna: summary to 1 zdanie, whyCorrect ma 5 zdań, nie ma liter odpowiedzi. MAJOR: w whyCorrect objaśnienie „przy ubezpieczeniu na cudzy rachunek, czyli zawartym na rzecz innej osoby” jest nieścisłe. „Na rzecz innej osoby” sugeruje, że chodzi o osobę uprawnioną do świadczenia. Tymczasem w umowie na cudzy rachunek ubezpieczonym jest osoba inna niż ubezpieczający (art. 808 KC). KNF sprawdza dokładnie to rozróżnienie w q_000970: poprawne jest „osoba inna niż ubezpieczający jest ubezpieczonym”, a błędna odpowiedź to „osoba inna niż ubezpieczający jest uprawniona do otrzymania świadczenia ubezpieczeniowego”. Uwaga drobna: nawias w summary „(a przy ubezpieczeniu na cudzy rachunek – ubezpieczony)” skraca art. 827 § 4, który mówi, że zasady „stosuje się odpowiednio do ubezpieczonego”. Nie wpływa to na odpowiedź.",
+   "explanation": {
+    "summary": "Jeżeli ubezpieczający (a przy ubezpieczeniu na cudzy rachunek – ubezpieczony) wyrządził szkodę wskutek rażącego niedbalstwa, odszkodowanie co do zasady się nie należy, chyba że umowa lub ogólne warunki ubezpieczenia stanowią inaczej albo zapłata odpowiada względom słuszności, więc ubezpieczyciel może odmówić wypłaty lub ją odpowiednio ograniczyć (art. 827 § 1 i 4 Kodeksu cywilnego).",
+    "whyCorrect": "Rażące niedbalstwo to szczególnie poważne zlekceważenie podstawowych zasad ostrożności; w pytaniu przyjęto, że taki charakter miało zaniedbanie obowiązków przeciwpożarowych, m.in. niesprawna instalacja. Zgodnie z art. 827 § 1 Kodeksu cywilnego (KC), jeżeli ubezpieczający wyrządził szkodę wskutek rażącego niedbalstwa, odszkodowanie nie należy się, chyba że umowa lub ogólne warunki ubezpieczenia (OWU) stanowią inaczej albo zapłata odszkodowania odpowiada w danych okolicznościach względom słuszności (czyli poczuciu sprawiedliwości w konkretnej sytuacji); przy ubezpieczeniu na cudzy rachunek, czyli zawartym na rzecz innej osoby, tę zasadę stosuje się odpowiednio do ubezpieczonego (art. 827 § 4 KC). Ustawa pozwala więc odmówić wypłaty, a wyjątki (postanowienia umowy lub OWU albo względy słuszności) mogą uzasadniać wypłatę całości lub części odszkodowania – stąd ubezpieczyciel „może” odmówić albo odpowiednio ograniczyć świadczenie. OWU przewidują taki mechanizm: na przykład OWU Mienia od Ognia i Innych Zdarzeń Losowych Chubb (I/2026) nakładają obowiązek przestrzegania przepisów przeciwpożarowych (§ 17 ust. 1 pkt 2) i pozwalają odmówić odszkodowania w całości lub w części, gdy ubezpieczający lub osoba, za którą ponosi on odpowiedzialność (np. pracownik), umyślnie lub wskutek rażącego niedbalstwa nie dopełnił tego obowiązku, a miało to wpływ na zwiększenie rozmiarów szkody, ustalenie okoliczności jej powstania lub ustalenie wysokości odszkodowania (§ 17 ust. 5). W opisanym przypadku wpływ zaniedbań na powstanie i rozmiar pożaru jest bezsporny, więc ubezpieczyciel może skorzystać z tych uprawnień.",
+    "whyOthersWrong": {
+     "o1": "Podwyżka składki na kolejny okres dotyczy ceny dalszej ochrony i nie rozstrzyga o wypłacie za szkodę, która już powstała. Art. 816 KC pozwala wprawdzie każdej ze stron żądać odpowiedniej zmiany składki, gdy ujawni się okoliczność istotnie zmieniająca prawdopodobieństwo wypadku (od chwili zajścia tej okoliczności, nie wcześniej jednak niż od początku bieżącego okresu ubezpieczenia), ale nie ogranicza to uprawnień ubezpieczyciela z art. 827 § 1 KC.",
+     "o3": "Kodeks cywilny nie uzależnia skutków rażącego niedbalstwa z art. 827 § 1 od tego, czy ubezpieczyciel przeprowadził wcześniej inspekcję obiektu. W OWU inspekcja służy ocenie ryzyka i formułowaniu zaleceń (na przykład § 17 ust. 2 OWU Chubb), a nie zwolnieniu ubezpieczającego z obowiązków przeciwpożarowych.",
+     "o4": "Franszyza redukcyjna to ustalona w umowie kwota lub procent, o które pomniejsza się każde odszkodowanie (§ 2 pkt 20 i § 20 ust. 4 OWU Chubb) – jest to stałe potrącenie, a nie skutek winy ubezpieczającego. Przy rażącym niedbalstwie ubezpieczającego odszkodowanie co do zasady się nie należy (art. 827 § 1 KC), a wypłata całości lub części jest możliwa tylko wtedy, gdy przewidują ją umowa lub OWU albo odpowiada ona względom słuszności, więc ubezpieczyciel nie ma obowiązku wypłacić pełnej kwoty pomniejszonej tylko o franszyzę."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 816",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce – dla umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 20, § 17 ust. 1 pkt 2, § 17 ust. 2, § 17 ust. 5, § 20 ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Odpowiedź o2 jest pewna. Sprawdzone: art. 827 § 1 i § 4 KC oraz art. 816 KC (t.j. DU/2026/795) oddane zgodnie z brzmieniem. DU/2026/507 wchodzi w życie 2028-11-01 i tych przepisów nie zmienia. OWU Chubb I/2026 sprawdzone w PDF pobranym 2026-12-19 (adres zwraca 200; OWU stosuje się do umów zawieranych od 13.02.2026): § 2 pkt 20 (franszyza redukcyjna), § 17 ust. 1 pkt 2 (przepisy ochrony przeciwpożarowej), § 17 ust. 2 (inspekcja służy ocenie ryzyka i zaleceniom), § 17 ust. 5 (odmowa w całości lub w części, osoby, za które ubezpieczający odpowiada, trzy przesłanki) i § 20 ust. 4 mówią to, co podano. Uzasadnienia odrzucenia pozostałych trzech odpowiedzi są poprawne. Forma poprawna: summary to 1 zdanie, whyCorrect ma 5 zdań, nie ma liter odpowiedzi. MAJOR: w whyCorrect objaśnienie „przy ubezpieczeniu na cudzy rachunek, czyli zawartym na rzecz innej osoby” jest nieścisłe. „Na rzecz innej osoby” sugeruje, że chodzi o osobę uprawnioną do świadczenia. Tymczasem w umowie na cudzy rachunek ubezpieczonym jest osoba inna niż ubezpieczający (art. 808 KC). KNF sprawdza dokładnie to rozróżnienie w q_000970: poprawne jest „osoba inna niż ubezpieczający jest ubezpieczonym”, a błędna odpowiedź to „osoba inna niż ubezpieczający jest uprawniona do otrzymania świadczenia ubezpieczeniowego”. Uwaga drobna: nawias w summary „(a przy ubezpieczeniu na cudzy rachunek – ubezpieczony)” skraca art. 827 § 4, który mówi, że zasady „stosuje się odpowiednio do ubezpieczonego”. Nie wpływa to na odpowiedź."
+    }
+   }
+  },
+  {
+   "id": "q_000135",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na życie zawartym na cudzy rachunek zmiana umowy na niekorzyść ubezpieczonego lub osoby uprawnionej do sumy ubezpieczenia na wypadek jego śmierci wymaga zgody ubezpieczonego (art. 829 § 2 KC).",
+    "whyCorrect": "Ubezpieczenie na cudzy rachunek to umowa zawarta przez ubezpieczającego, w której ochroną objęta jest inna osoba – ubezpieczony, na przykład pracownik w ubezpieczeniu grupowym zawartym przez pracodawcę. Art. 829 § 2 zdanie trzecie KC stanowi, że zmiana umowy na niekorzyść ubezpieczonego lub osoby uprawnionej do otrzymania sumy ubezpieczenia w razie śmierci ubezpieczonego wymaga zgody tego ubezpieczonego. Uprawniony to osoba wskazana do otrzymania pieniędzy po śmierci ubezpieczonego. Zgoda jest więc potrzebna, gdy zmiana pogarsza położenie ubezpieczonego albo uprawnionego, a zmiany korzystne dla obu tych osób jej nie wymagają.",
+    "whyOthersWrong": {
+     "o1": "Przeczy to art. 829 § 2 KC, który wprost wymaga zgody ubezpieczonego na zmiany niekorzystne dla niego lub dla uprawnionego do sumy ubezpieczenia na wypadek jego śmierci.",
+     "o2": "Kodeks nie wymaga zgody ubezpieczonego na każdą zmianę umowy, lecz tylko na zmianę na niekorzyść ubezpieczonego lub uprawnionego. Zmiany korzystne mogą być wprowadzone bez jego zgody.",
+     "o3": "Odpowiedź jest niepełna, bo pomija drugą sytuację z art. 829 § 2 KC: zgoda ubezpieczonego jest potrzebna także wtedy, gdy zmiana jest niekorzystna dla osoby uprawnionej do otrzymania sumy ubezpieczenia w razie jego śmierci. Słowo „tylko” wyklucza ten przypadek."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 829 § 2 zd. 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 829 § 2 zd. 3 KC (t.j. DU/2026/795): „Zmiana umowy na niekorzyść ubezpieczonego lub osoby uprawnionej do otrzymania sumy ubezpieczenia w razie śmierci ubezpieczonego wymaga zgody tego ubezpieczonego” – wybrana odpowiedź powtarza przepis, pozostałe trzy omówione poprawnie (w tym niepełna odpowiedź z „tylko”). Forma poprawna (summary 1 zdanie, whyCorrect 4 zdania)."
+    }
+   }
+  },
+  {
+   "id": "q_000153",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustawowe prawo odstąpienia od umowy ubezpieczenia z art. 812 § 4 KC dotyczy tylko umów zawartych na okres dłuższy niż 6 miesięcy, więc przy umowie 3-miesięcznej przedsiębiorcy ono nie przysługuje.",
+    "whyCorrect": "Odstąpienie od umowy to jednostronne oświadczenie, po którym umowa przestaje wiązać strony. Art. 812 § 4 KC przyznaje ubezpieczającemu prawo odstąpienia, „jeżeli umowa ubezpieczenia jest zawarta na okres dłuższy niż 6 miesięcy” – wtedy termin wynosi 30 dni, a gdy ubezpieczający jest przedsiębiorcą, 7 dni od dnia zawarcia umowy. Umowa zawarta na 3 miesiące nie spełnia warunku dotyczącego okresu, więc przepis ten w ogóle nie ma zastosowania, niezależnie od tego, kim jest ubezpieczający. Kodeks cywilny nie przyznaje w tej sytuacji innego ustawowego prawa odstąpienia.",
+    "whyOthersWrong": {
+     "o2": "Termin 7 dni rzeczywiście dotyczy przedsiębiorcy, ale tylko przy umowie zawartej na okres dłuższy niż 6 miesięcy (art. 812 § 4 KC). Przy umowie 3-miesięcznej to prawo nie powstaje.",
+     "o3": "Termin 30 dni z art. 812 § 4 KC dotyczy ubezpieczającego, który nie jest przedsiębiorcą, i także tylko przy umowie zawartej na okres dłuższy niż 6 miesięcy. Tutaj nie jest spełniony ani warunek dotyczący okresu umowy, ani dotyczący osoby ubezpieczającego.",
+     "o4": "Kodeks cywilny nie przewiduje miesięcznego terminu na odstąpienie od umowy ubezpieczenia. Art. 812 § 4 KC zna terminy 30 dni i 7 dni, i to wyłącznie dla umów zawartych na okres dłuższy niż 6 miesięcy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 812 § 4 zd. 1 KC przyznaje prawo odstąpienia tylko przy umowie zawartej „na okres dłuższy niż 6 miesięcy” (30 dni, przedsiębiorca 7 dni od dnia zawarcia umowy) – cytat zgodny z t.j. DU/2026/795; umowa 3-miesięczna nie spełnia warunku, więc według KC prawo odstąpienia nie przysługuje. Pozostałe trzy odpowiedzi omówione poprawnie; pytanie zastrzega „zgodnie z Kodeksem cywilnym”, a ubezpieczający jest przedsiębiorcą, więc art. 40 ustawy o prawach konsumenta nie wchodzi w grę. Forma poprawna."
+    }
+   }
+  }
+ ]
+}

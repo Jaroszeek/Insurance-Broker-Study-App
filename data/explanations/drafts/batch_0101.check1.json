@@ -1,0 +1,85 @@
+{
+ "batch": 101,
+ "results": [
+  {
+   "id": "q_000924",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "1) Żadne źródło nie potwierdza, że udział ubezpieczającego w zysku jest „regułą” w tym ubezpieczeniu. Nie ma klucza KNF. Sprawdzone OWU (KUKE Europolisa, Allianz Trade) nie mają klauzuli udziału w zysku, a Coface opisuje bonus za bezszkodowość jako element oferty, a nie jako regułę. Mimo to tekst przedstawia te mechanizmy jako stałą cechę ubezpieczenia („drugą stroną tego partnerskiego układu są mechanizmy…”), bez żadnego zastrzeżenia, więc zawyża pewność. 2) W wyjaśnieniu do o1 zdanie „zakład ubezpieczeń osiąga wynik z samej składki” jest nieprecyzyjne. Wynik to składki pomniejszone o odszkodowania i koszty, plus przychody z lokat. 3) Cytat z Atradius „z reguły suma ubezpieczenia wynosi 90%” bez kontekstu wprowadza w błąd. Suma ubezpieczenia to kwota, a Atradius ma na myśli pokrycie do 90% szkody. Sprawdzone i poprawne: KUKE § 5 ust. 1 (udział własny 15%), uchwały 311/P/2020 i 82/P/2023 oraz definicja Coface.",
+   "suggestedFix": "Dodać do whyCorrect zdanie: „Takie klauzule nie występują we wszystkich OWU, zwykle ustala się je indywidualnie w polisie, ale spośród podanych odpowiedzi tylko ta opisuje rozwiązania faktycznie stosowane na rynku.” Zamiast cytatu z Atradius napisać: „Atradius podaje, że pokrywa szkody z tytułu nieściągalnych należności do 90%”. W o1 napisać: „Zakład ubezpieczeń osiąga wynik z różnicy między składkami a wypłatami i kosztami (oraz z lokat). Umowne formy udziału w zysku (bonusy, zwroty składki) są przewidziane dla ubezpieczającego, a nie dla ubezpieczyciela.” Status: needs_review."
+  },
+  {
+   "id": "q_000926",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i przepisy są poprawne. Sprawdzone: art. 13 ust. 1 i art. 36 ust. 1 ustawy o ubezpieczeniach obowiązkowych (zmiana DU/2025/1843 ich nie dotyczy) oraz art. 446 § 4 KC; wszystkie obowiązują. Błąd jest w wyjaśnieniu do o3: zdanie, że minimalne sumy gwarancyjne „są tylko górną granicą odpowiedzialności”, jest nieprecyzyjne. Górną granicą jest suma gwarancyjna ustalona w umowie. Kwoty z art. 36 ust. 1 to tylko minimum tej sumy, a umowa może przewidywać wyższą.",
+   "suggestedFix": "Wyjaśnienie do o3: „…Minimalne sumy gwarancyjne OC komunikacyjnego zapisano zresztą wprost w ustawie (art. 36 ust. 1). Suma gwarancyjna ustalona w umowie (nie niższa od tych kwot) wyznacza tylko górną granicę odpowiedzialności, a nie stawkę świadczenia.”"
+  },
+  {
+   "id": "q_000927",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000931",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (euro) jest zgodna z § 4 ust. 1 i 2 rozporządzenia DU/2020/2412, które obowiązuje bez zmian. Mylący jest nawias „minimalna suma gwarancyjna (górna granica odpowiedzialności ubezpieczyciela) … wynosi 50 000 euro”. Sugeruje, że odpowiedzialność ubezpieczyciela kończy się na 50 000 albo 100 000 euro, a to tylko minimum, poniżej którego nie można ustalić sumy gwarancyjnej w umowie.",
+   "suggestedFix": "Zmienić nawias na: „(najniższa dopuszczalna górna granica odpowiedzialności ubezpieczyciela – umowa może przewidywać wyższą)” albo nawias usunąć."
+  },
+  {
+   "id": "q_000937",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź jest poprawna. Sprawdzone: IMIA WGP 6-53, rozdz. „Marine Risks” (ALoP nie obejmuje transportu poza placem budowy, to ryzyko pokrywa „marine consequential loss insurance”) oraz IMIA WGP 25, „Basic Principles” (cel ochrony DSU). Wyjaśnienie do o2 jest niepełne: nie mówi, czym jest ELoP. To Electronic Loss of Profit, czyli ubezpieczenie utraty zysku po szkodzie w sprzęcie elektronicznym lub infrastrukturze IT działającego przedsiębiorstwa. Literówka w whyCorrect: „obejmuje część „morska”” zamiast „morską”.",
+   "suggestedFix": "Wyjaśnienie do o2: „ELoP (Electronic Loss of Profit) to ubezpieczenie utraty zysku wskutek szkody w sprzęcie elektronicznym (np. w infrastrukturze IT) działającego przedsiębiorstwa, zwykle jako uzupełnienie ubezpieczenia sprzętu elektronicznego. Nie dotyczy opóźnienia inwestycji ani szkód w ładunku w transporcie – to ryzyko pokrywa MDSU.” Dodać źródło: https://xyz.pl/kiedy-linia-staje-zegar-tyka-jak-uchronic-fabryke-przed-finansowym-paralizem/ (wypowiedź brokera Attis: „Electronic Loss of Profit (ELoP) dla infrastruktury IT”). Poprawić „morska” na „morską”."
+  },
+  {
+   "id": "q_000938",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź jest poprawna. Nawias „uderzenie pioruna (także przepięcie wywołane wyładowaniem atmosferycznym)” przedstawia przepięcie jako część standardowego zakresu FLEXA. Na rynku polskim uderzenie pioruna oznacza zwykle uderzenie bezpośrednie, a przepięcie bywa osobnym ryzykiem lub rozszerzeniem. Przykład: UNIQA wypłaca odszkodowanie, „gdy piorun uderzy bezpośrednio w dom”, a ubezpieczenie od przepięć sprzedaje osobno. Jedynym źródłem jest niemiecka Wikipedia, brakuje źródła polskiego.",
+   "suggestedFix": "Usunąć nawias o przepięciu albo napisać: „przepięcie bywa włączone albo dokupowane jako rozszerzenie – zależnie od OWU”. Dodać źródło: UNIQA, „FLEXA – zakres ubezpieczenia nieruchomości. Co oznacza?”, https://www.uniqa.pl/porady-nieruchomosci/flexa-zakres-ubezpieczenia-nieruchomosci-co-oznacza/ (Fire, Lightning, EXplosion, Aircraft crash landing)."
+  },
+  {
+   "id": "q_000939",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Sprawdzone i poprawne: art. 10c ust. 4 pkt 2 i 3, art. 3 ust. 1 pkt 1 i ust. 2 pkt 11a ustawy oraz art. 814 § 1 KC. Zmiana DU/2026/965 nie dotyczy art. 10c ani definicji przymrozków, a truskawki nadal są w art. 3 ust. 1 pkt 1. Drobna uwaga: pytanie podaje inny (wcześniejszy) tytuł ustawy („o dopłatach do ubezpieczeń…”), a wyjaśnienie używa obecnego tytułu, nie wspominając, że to ta sama ustawa.",
+   "suggestedFix": "W whyCorrect dopisać przy pierwszym przywołaniu: „(ustawa z 7 lipca 2005 r., w pytaniu przywołana pod wcześniejszym tytułem „o dopłatach do ubezpieczeń upraw rolnych i zwierząt gospodarskich”)”."
+  },
+  {
+   "id": "q_000940",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000941",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź jest pewna. Treść ICC (C) 1/1/09 sprawdzona w zbiorze klauzul TT Club: pożar lub wybuch to kl. 1.1.1, mielizna kl. 1.1.2, poświęcenie w awarii wspólnej kl. 1.2.1, a wyłączenie opóźnienia kl. 4.5 (to samo brzmienie w ICC A i B). Źródło zawiera jednak błędy: CL382 to numer formularza ICC (A), a ICC (C) ma numer CL384. URL prowadzi do strony Joint Cargo Committee, a nie do treści klauzul, i brakuje numerów klauzul. Drobne pominięcie: kl. 4.5 ma wyjątek dla kosztów awarii wspólnej z kl. 2. Po poprawieniu źródła status needs_review nie jest potrzebny.",
+   "suggestedFix": "Źródło: act „Institute Cargo Clauses (C) 1/1/09 (CL384)”, provision „kl. 1.1.1, 1.1.2, 1.2.1 i 4.5”, url https://www.ttclub.com/fileadmin/uploads/tt-club/Documents/ICC.pdf (zbiór klauzul instytutowych, ICC (C) od s. 31). Opcjonalnie dopisać w whyCorrect: „(z wyjątkiem kosztów awarii wspólnej, które pokrywa kl. 2)”. Status: confirmed."
+  },
+  {
+   "id": "q_000946",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź jest poprawna. Sprawdzone: art. 67 ust. 1 oraz ust. 2 pkt 6, 12 i 13 (zmiana DU/2025/1843 nie dotyczy art. 67). Nieprecyzyjne jest zdanie „Szkody od upadku drzewa można objąć ochroną jedynie dobrowolnym ubezpieczeniem”. Jeśli drzewo przewróci huragan (wiatr co najmniej 24 m/s, art. 67 ust. 2 pkt 2), szkoda w budynku jest skutkiem zdarzenia z katalogu i obejmuje ją ubezpieczenie obowiązkowe. Poza katalogiem jest tylko upadek drzewa jako samodzielna przyczyna szkody.",
+   "suggestedFix": "Zastąpić to zdanie tekstem: „Upadek drzewa nie jest samodzielnym zdarzeniem w tym katalogu. Ubezpieczenie obowiązkowe pokryje szkodę tylko wtedy, gdy drzewo przewróciło się wskutek zdarzenia z katalogu (np. huraganu). W pozostałych przypadkach potrzebne jest ubezpieczenie dobrowolne.”"
+  }
+ ]
+}

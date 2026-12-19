@@ -1,0 +1,510 @@
+{
+ "batch": 62,
+ "questions": [
+  {
+   "id": "q_000559",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu ryzyk montażowych (EAR) ochrona na czas prób i rozruchu maszyn jest standardowo ograniczona do 4 tygodni od ich rozpoczęcia, chyba że w umowie ustalono inny okres.",
+    "whyCorrect": "Polisa EAR (Erection All Risks – ubezpieczenie wszystkich ryzyk montażu) może chronić montowane maszyny także w czasie prób gorących, czyli rozruchu i ruchu próbnego po zakończeniu montażu, ale tylko przez ograniczony czas. W OWU wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU szkody powstałe podczas rozruchu, prób lub testów są wyłączone (§ 7 ust. 1 pkt 7), a obejmuje je dopiero klauzula nr 100 za dodatkową składką; klauzula ta stanowi, że jeżeli w umowie nie wskazano długości okresu rozruchu gorącego, prób lub testów, przyjmuje się, iż nie przekracza on 4 tygodni od daty ich rozpoczęcia. Podobnie aktualne OWU ryzyk budowy – montażu Warty (C8392, stosowane od 17 maja 2026 r.) w § 5 ust. 4 pkt 3 ograniczają ochronę prób gorących obiektu montażowego do maksymalnie 4 tygodni i nie dłużej niż okres przewidziany w harmonogramie robót. Po upływie tego okresu ochrona dla danej części wygasa. Dłuższy okres prób jest możliwy, ale trzeba go wyraźnie uzgodnić w polisie.",
+    "whyOthersWrong": {
+     "o1": "72 godziny pojawiają się np. w OWU Warty jako okres, w którym wszystkie szkody wywołane działaniem sił natury traktuje się jako szkody powstałe wskutek jednego zdarzenia (definicja zdarzenia losowego), a nie jako limit ochrony prób i rozruchu. Standardowy okres prób w polisie EAR jest dłuższy i wynosi 4 tygodnie.",
+     "o3": "12 miesięcy to w OWU Warty jeden z wariantów dodatkowego okresu konserwacji, czyli ochrony po zakończeniu robót, a nie okres prób i rozruchu. Ochrona prób gorących jest standardowo ograniczona do 4 tygodni.",
+     "o4": "Ani OWU PZU, ani OWU Warty nie przewidują standardowego 3-miesięcznego okresu prób; tak długi okres można ustalić tylko indywidualnie w umowie. Domyślny limit to 4 tygodnie."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 ze zm., ostatnio uchwałą nr UZ/215/2018 z 6 lipca 2018 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 7; Klauzula nr 100 (Ubezpieczenie szkód w pracach budowlano-montażowych w wyniku rozruchu gorącego, prób lub testów)",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 4 pkt 3 i pkt 7; Klauzula 100 – Ubezpieczenie Prób gorących; § 2 ust. 2 pkt 75",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer o2 confirmed: PZU CAR/EAR OWU § 7 ust. 1 pkt 7 and Klauzula nr 100 (default 'nie przekracza 4 tygodni' when no period is stated), Warta C8392 § 5 ust. 4 pkt 3 (max 4 weeks for Obiekt montażowy), § 5 ust. 4 pkt 7 (12 months = maintenance period), § 2 ust. 2 pkt 75 (72 h = one-event rule), § 25 ust. 6 pkt 3 - all read in the PDFs, quotes accurate, both URLs return the documents. No option letters; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000563",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sekcja I polisy CAR chroni mienie na budowie – roboty (także tymczasowe i pomocnicze, wraz z materiałami do wbudowania) oraz sprzęt i zaplecze budowy – ale dokumentacja projektowa, plany i rysunki nie są jej przedmiotem.",
+    "whyCorrect": "Sekcja I polisy CAR (Contractors' All Risks – ubezpieczenie wszystkich ryzyk budowy) to ubezpieczenie mienia: chroni roboty budowlane i inne mienie fizycznie wykorzystywane na budowie, a dokumentacja projektowa i plany nie są przedmiotem tego ubezpieczenia. OWU wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU w § 7 ust. 1 pkt 15 wyłączają szkody „powstałe w aktach, planach, projektach, rysunkach, specyfikacjach (…) dokumentacji kontraktu”, a OWU ryzyk budowlano-montażowych PZU w § 2 ust. 5 pkt 3 stanowią, że ubezpieczenie nie obejmuje „rysunków, akt, dokumentów”. W OWU Warty C8392 dokumentacji nie ma wśród przedmiotów ubezpieczenia (§ 3 ust. 1). OWU CAR/EAR PZU i OWU Warty pozwalają co najwyżej pokryć w osobnym limicie koszty odtworzenia zniszczonej dokumentacji budowy – w PZU na podstawie dodatkowej klauzuli pokrycia kosztów odtworzenia planów i dokumentów, a w Warcie na podstawie klauzuli ubezpieczenia kosztów odtworzenia dokumentacji budowy (§ 5 ust. 5 pkt 5), która wyłącza koszty ponownego wykonania projektu. Dlatego to dokumentacja jest elementem, który zazwyczaj nie jest objęty Sekcją I.",
+    "whyOthersWrong": {
+     "o1": "Materiały budowlane przeznaczone do wbudowania są częścią ubezpieczanych robót: definicja prac budowlano-montażowych w OWU CAR/EAR PZU (§ 2 pkt 18) i robót budowlano-montażowych w OWU Warty (§ 2 ust. 2 pkt 40) obejmuje materiały, także dostarczone przez inwestora – w PZU, jeśli objęto je umową, a w Warcie, jeśli zgłoszono je i uwzględniono w sumie ubezpieczenia.",
+     "o2": "Roboty tymczasowe, przygotowawcze i pomocnicze są wprost częścią ubezpieczanych robót (OWU CAR/EAR PZU § 2 pkt 18, OWU Warty § 2 ust. 2 pkt 40), a rusztowania oba wzorce wymieniają wśród sprzętu (PZU § 2 pkt 22) albo urządzeń budowlanych (Warta § 2 ust. 2 pkt 63), które mieszczą się w Sekcji I. Nie jest to więc element typowo pozostający poza ochroną.",
+     "o3": "Sprzęt, narzędzia, wyposażenie i zaplecze budowy to odrębna kategoria mienia w Sekcji I, ubezpieczana łącznie z robotami (OWU CAR/EAR PZU § 3 ust. 1 pkt 2 i ust. 2; OWU Warty § 3 ust. 1 pkt 2 i ust. 2 – „Urządzenia budowlane”). W PZU wymaga to ustalenia dla tej kategorii osobnej sumy ubezpieczenia (§ 8 ust. 1–2), a w Warcie szkody w urządzeniach budowlanych są objęte już zakresem podstawowym do limitu 5% sumy ubezpieczenia, nie więcej niż 100 000 zł, ponad sumę ubezpieczenia (§ 5 ust. 4 pkt 1 i ust. 6). W obu wzorcach ten element mieści się więc w Sekcji I, w przeciwieństwie do dokumentacji."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 ze zm., ostatnio uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; na pzu.pl wskazane jako aktualne, od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 2 pkt 18 i 22; § 3 ust. 1–2; § 7 ust. 1 pkt 15; § 8 ust. 1–2; Klauzula pokrycia kosztów odtworzenia planów i dokumentów",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia ryzyk budowlano-montażowych PZU SA (uchwała nr UZ/432/2007 ze zm., ostatnio uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; na pzu.pl wskazane jako aktualne, od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 2 ust. 4 i ust. 5 pkt 3",
+      "url": "https://www.pzu.pl/_fileserver/item/1513634",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (obowiązujące od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 40 i 63; § 3 ust. 1–2; § 5 ust. 4 pkt 1, ust. 5 pkt 5 i ust. 6; Klauzula ubezpieczenia kosztów odtworzenia dokumentacji budowy",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive errors. Answer o4 holds and is not uncertain: PZU CAR/EAR § 7 ust. 1 pkt 15 (quote accurate) and PZU 'ryzyk budowlano-montażowych' § 2 ust. 5 pkt 3 exclude documents expressly; Warta C8392 § 3 ust. 1 does not list documentation and covers only reconstruction costs (§ 5 ust. 5 pkt 5, limit 50 000 PLN; clause ust. 3 excludes re-doing the design); the standard Munich Re CAR wording also excludes 'files, drawings' in Section I. The other three items are expressly insurable in the property section of both wordings (PZU § 2 pkt 18 and 22, § 3 ust. 1-2, § 8 ust. 1-2; Warta § 2 ust. 2 pkt 40 and 63, § 3 ust. 1-2, § 5 ust. 4 pkt 1 and ust. 6) - all read in the PDFs, all three URLs return the documents, pzu.pl product pages list both PZU OWU under 'Aktualne' as 'od 15.09.2018'. No option letters; summary 1 sentence, whyCorrect 5 sentences. Wording only: the text says 'Sekcja I' also for PZU, whose OWU call this part 'Rozdział I - ubezpieczenie szkód rzeczowych (ubezpieczenie mienia)'."
+    }
+   }
+  },
+  {
+   "id": "q_000567",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Spośród wymienionych ubezpieczeń minimalną sumę gwarancyjną w euro (10 000 euro) ma obowiązkowe OC przedsiębiorców usługowo prowadzących księgi rachunkowe, a w pozostałych wyrażono ją w SDR.",
+    "whyCorrect": "Zgodnie z § 4 ust. 1 rozporządzenia Ministra Finansów z 6 listopada 2014 r. w sprawie obowiązkowego ubezpieczenia OC przedsiębiorców wykonujących działalność z zakresu usługowego prowadzenia ksiąg rachunkowych minimalna suma gwarancyjna na jedno zdarzenie wynosi równowartość w złotych 10 000 euro. Według § 4 ust. 2 kwotę przelicza się po średnim kursie euro ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy. Rozporządzenie wydano na podstawie art. 76h ust. 2 ustawy o rachunkowości i nadal obowiązuje. W pozostałych wymienionych ubezpieczeniach sumy wyrażono w SDR (specjalnych prawach ciągnienia – jednostce rozrachunkowej Międzynarodowego Funduszu Walutowego), a nie w euro.",
+    "whyOthersWrong": {
+     "o1": "Dla przedsiębiorców wykonujących obsługę naziemną § 6 rozporządzenia Ministra Finansów z 27 grudnia 2012 r. określa minimalną sumę gwarancyjną w SDR – 5 000 000 SDR albo 1 500 000 SDR, zależnie od rodzaju świadczonych usług.",
+     "o2": "Minimalna suma gwarancyjna OC osoby eksploatującej urządzenie jądrowe jest wyrażona w SDR, a nie w euro: co do zasady wynosi równowartość w złotych 300 000 000 SDR (art. 103 ust. 6 ustawy – Prawo atomowe). Niższą kwotę – 400 000 SDR – przewiduje § 2 rozporządzenia Ministra Finansów z 14 września 2011 r. (wydanego na podstawie art. 103 ust. 10 tej ustawy, w granicach z art. 103 ust. 7) tylko dla reaktora badawczego, urządzenia jądrowego, w którym przechowuje się lub składuje materiał jądrowy z takiego reaktora, oraz dla transportu tego materiału.",
+     "o4": "Dla instytucji zapewniających służby żeglugi powietrznej § 7 ust. 1 rozporządzenia Ministra Finansów z 27 grudnia 2012 r. podaje kwoty w SDR: 30 000 000 SDR dla Polskiej Agencji Żeglugi Powietrznej, 5000 SDR dla jednostek realizujących osłonę meteorologiczną i od 10 000 do 100 000 SDR dla pozostałych podmiotów, zależnie od kodu referencyjnego lotniska."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 6 listopada 2014 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorców wykonujących działalność z zakresu usługowego prowadzenia ksiąg rachunkowych (Dz.U. 2014 poz. 1616)",
+      "slug": "rozp_2014_1616",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140001616",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 76h ust. 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19941210591",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej (Dz.U. 2013 poz. 67)",
+      "slug": "rozp_2013_67",
+      "provision": "§ 1 pkt 3 i 4, § 6, § 7 ust. 1, § 8",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130000067",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 listopada 2000 r. – Prawo atomowe (t.j. Dz.U. 2026 poz. 1)",
+      "slug": null,
+      "provision": "art. 103 ust. 6, 7 i 10",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010030018",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 14 września 2011 r. w sprawie minimalnej sumy gwarancyjnej obowiązkowego ubezpieczenia odpowiedzialności cywilnej osoby eksploatującej urządzenie jądrowe (Dz.U. 2011 nr 206 poz. 1217)",
+      "slug": "rozp_2011_1217",
+      "provision": "§ 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20112061217",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer o3 confirmed: rozp. Dz.U. 2014 poz. 1616 § 4 ust. 1-2 (10 000 euro, NBP rate first published in the year of the contract), in force, no amendments; art. 76h ust. 2 of the accounting act (t.j. Dz.U. 2026 poz. 522) untouched by Dz.U. 2026 poz. 640, 644, 1206. Other options: rozp. Dz.U. 2013 poz. 67 § 6 (5 000 000 / 1 500 000 SDR) and § 7 ust. 1 (30 000 000 SDR, 5000 SDR, 10 000-100 000 SDR) as described; Prawo atomowe art. 103 ust. 6, 7 and 10 read in t.j. Dz.U. 2026 poz. 1 (api.sejm.gov.pl) - 300 000 000 SDR general rule, 400 000-5 000 000 SDR range for research reactors, delegation in ust. 10; the only later amendment (Dz.U. 2026 poz. 1097) does not touch art. 102-103; rozp. Dz.U. 2011 nr 206 poz. 1217 § 2 (400 000 SDR) as described. ISAP ids match the library metadata and the Sejm API address of Prawo atomowe (WDU20010030018); isap.sejm.gov.pl itself blocks automated requests (403), so the pages could not be loaded by script. No option letters; summary 1 sentence, whyCorrect 4 sentences."
+    }
+   }
+  },
+  {
+   "id": "q_000568",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Answer o1 holds and is not uncertain. Verified in the PDFs (both URLs HTTP 200): PZU CAR/EAR (item 1513636, listed as 'Aktualne' on pzu.pl, 'od 15.09.2018'; the 01.04.2026 file on that page is only the product information document) § 2 pkt 4, § 7 ust. 1 pkt 1, § 11 ust. 7, § 18 ust. 2 pkt 1, Klauzula nr 116 (extra premium, only damage caused by further insured works, no franchise wording); Warta C8392 (in force from 17.05.2026) § 2 ust. 2 pkt 25, § 5 ust. 4 pkt 5 and ust. 9, § 25 ust. 6 pkt 1, Klauzula 116 ust. 1-2 (basic clause), Klauzula 116/1 ust. 1 and 3 (additional clause). All paraphrases accurate; the fixes asked for by check1/check2 are applied. Another CAR wording (SGB) also ends cover on partial acceptance, with clause 116 as the extension, so no other option becomes arguable. Remaining defect (major per rubric, a parenthetical definition): whyCorrect sentence 4 renders Warta § 2 ust. 2 pkt 25 as 'np. robót zanikających, czyli takich, które zostaną zakryte dalszymi pracami'. The OWU says 'w tym ulegających zakryciu lub zanikających' and names two categories, as Prawo budowlane art. 22 pkt 7 and art. 25 pkt 3 also do ('robót ulegających zakryciu bądź/lub zanikających'). The draft gives 'zanikające' the description of the other category, 'ulegające zakryciu'. Minor: whyOthersWrong.o4 ends with 'Bez rozszerzenia szkoda w odebranej części w ogóle nie jest pokryta', which is too absolute. The CAR policy does not cover it, but the investor's own property insurance may.",
+   "explanation": {
+    "summary": "Standardowo – o ile umowa nie stanowi inaczej – ochrona z polisy CAR dla części robót kończy się z chwilą odbioru tej części albo rozpoczęcia jej użytkowania, a szkody w odebranych częściach są pokryte tylko na podstawie klauzuli rozszerzającej.",
+    "whyCorrect": "Polisa CAR (ubezpieczenie wszystkich ryzyk budowy) chroni roboty w okresie ich realizacji, a OWU przewidują, że – o ile nie umówiono się inaczej – ochrona odebranej części kończy się wcześniej niż ochrona całej budowy. OWU CAR/EAR PZU (§ 18 ust. 2 pkt 1) stanowią, że jeżeli odbiór lub rozpoczęcie eksploatacji dotyczy tylko części lub etapu prac, odpowiedzialność PZU za tę część kończy się z chwilą jej odbioru potwierdzonego podpisaniem protokołu zdawczo-odbiorczego albo z chwilą rozpoczęcia jej eksploatacji (użytkowania) – zależnie od tego, co nastąpi wcześniej. Podobnie OWU Warty C8392 (§ 25 ust. 6 pkt 1): odpowiedzialność za część obiektu kończy się w dniu jej odbioru albo rozpoczęcia jej użytkowania, zależnie od tego, co nastąpi wcześniej. Warta rozumie przy tym odbiór jako protokolarne przeniesienie ryzyka zniszczenia lub uszkodzenia na inwestora i nie uznaje za odbiór samego technicznego sprawdzenia i odebrania etapu robót (np. robót zanikających, czyli takich, które zostaną zakryte dalszymi pracami), jeżeli ubezpieczone są też kolejne etapy, a odebrana część nie została przekazana do użytkowania (§ 2 ust. 2 pkt 25). Ochronę odebranych części zachowuje się przez rozszerzenie – klauzulę nr 116: w PZU za dodatkową składką, a w Warcie jako klauzulę podstawową, która obowiązuje, gdy jest wymieniona w dokumencie ubezpieczenia (§ 5 ust. 4 pkt 5 i ust. 9). Obie klauzule 116 obejmują tylko szkody powstałe wskutek prowadzenia dalszych ubezpieczonych robót, a szerszy zakres (m.in. pożar, powódź, huragan) daje w Warcie dodatkowa klauzula 116/1.",
+    "whyOthersWrong": {
+     "o2": "Sprawdzone OWU nie przewidują automatycznego przejścia ochrony na polisę mienia inwestora – stanowią jedynie, że ochrona z polisy CAR dla odebranej części wygasa. Ewentualne ubezpieczenie odebranej części w polisie mienia inwestora wymaga odrębnej umowy, a pokrycie z polisy CAR – rozszerzenia klauzulą.",
+     "o3": "Jest odwrotnie – standardowo ochrona dla odebranej części wygasa (OWU CAR/EAR PZU § 18 ust. 2 pkt 1, OWU Warty § 25 ust. 6 pkt 1). Nawet rozszerzenia mają ograniczenia: klauzula 116 (w PZU i w Warcie) obejmuje tylko szkody powstałe wskutek prowadzenia dalszych ubezpieczonych robót, a klauzula 116/1 Warty działa w limicie odpowiedzialności określonym w polisie (ust. 3).",
+     "o4": "Sprawdzone OWU nie przewidują reguły „podwójnej franszyzy” dla odebranych części. Franszyzę redukcyjną (kwotę potrącaną z każdego odszkodowania) ustala się w umowie: w PZU stosuje się ogólną franszyzę z umowy (§ 2 pkt 4, § 11 ust. 7), a klauzula nr 116 nie zawiera odrębnych postanowień o franszyzie, natomiast w Warcie klauzula 116 przewiduje dla takich szkód franszyzę określaną w polisie (ust. 2). Bez rozszerzenia szkoda w odebranej części w ogóle nie jest pokryta."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 ze zm., ostatnio uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; na pzu.pl wskazane jako aktualne, od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 2 pkt 4; § 7 ust. 1 pkt 1; § 11 ust. 7; § 18 ust. 2 pkt 1; Klauzula nr 116 (Ubezpieczenie ukończonych odcinków prac)",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (obowiązujące od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 25; § 5 ust. 4 pkt 5 i ust. 9; § 25 ust. 6 pkt 1; Załącznik nr 1: Klauzula 116 ust. 1–2; Klauzula 116/1 ust. 1 i 3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Answer o1 holds and is not uncertain. Verified in the PDFs (both URLs HTTP 200): PZU CAR/EAR (item 1513636, listed as 'Aktualne' on pzu.pl, 'od 15.09.2018'; the 01.04.2026 file on that page is only the product information document) § 2 pkt 4, § 7 ust. 1 pkt 1, § 11 ust. 7, § 18 ust. 2 pkt 1, Klauzula nr 116 (extra premium, only damage caused by further insured works, no franchise wording); Warta C8392 (in force from 17.05.2026) § 2 ust. 2 pkt 25, § 5 ust. 4 pkt 5 and ust. 9, § 25 ust. 6 pkt 1, Klauzula 116 ust. 1-2 (basic clause), Klauzula 116/1 ust. 1 and 3 (additional clause). All paraphrases accurate; the fixes asked for by check1/check2 are applied. Another CAR wording (SGB) also ends cover on partial acceptance, with clause 116 as the extension, so no other option becomes arguable. Remaining defect (major per rubric, a parenthetical definition): whyCorrect sentence 4 renders Warta § 2 ust. 2 pkt 25 as 'np. robót zanikających, czyli takich, które zostaną zakryte dalszymi pracami'. The OWU says 'w tym ulegających zakryciu lub zanikających' and names two categories, as Prawo budowlane art. 22 pkt 7 and art. 25 pkt 3 also do ('robót ulegających zakryciu bądź/lub zanikających'). The draft gives 'zanikające' the description of the other category, 'ulegające zakryciu'. Minor: whyOthersWrong.o4 ends with 'Bez rozszerzenia szkoda w odebranej części w ogóle nie jest pokryta', which is too absolute. The CAR policy does not cover it, but the investor's own property insurance may."
+    }
+   }
+  },
+  {
+   "id": "q_000570",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Polisa CAR jest typowo zawierana na rachunek wszystkich uczestników procesu budowlanego – inwestora, generalnego wykonawcy i podwykonawców.",
+    "whyCorrect": "Polisę CAR zawiera zwykle jeden podmiot (np. generalny wykonawca lub inwestor), ale na cudzy rachunek, tak by ochroną były objęte wszystkie strony zaangażowane w budowę; pozwala to uniknąć luk w ochronie i sporów o to, kto odpowiada za szkodę w robotach. OWU CAR/EAR PZU (§ 2 pkt 28) definiują Ubezpieczonego jako „podmiot, na rachunek którego została zawarta umowa ubezpieczenia, a w szczególności zleceniodawca/inwestor, generalny wykonawca i podwykonawcy”. OWU Warty C8392 (§ 2 ust. 2 pkt 55) wskazują, że Ubezpieczonym jest podmiot określony w umowie, „w tym inwestor (zamawiający), wykonawca, podwykonawca” związany z realizacją ubezpieczonych robót, a § 1 ust. 5 dopuszcza zawarcie umowy na cudzy rachunek. Typowa polisa CAR obejmuje więc wszystkie strony projektu.",
+    "whyOthersWrong": {
+     "o2": "Ubezpieczony nie musi być wskazany w polisie z nazwy: zgodnie z art. 808 § 1 k.c. „Ubezpieczony może nie być imiennie wskazany w umowie, chyba że jest to konieczne do określenia przedmiotu ubezpieczenia”, co powtarzają OWU CAR/EAR PZU (§ 16 ust. 9). OWU CAR wprost wymieniają jako ubezpieczonych inwestora, wykonawcę i podwykonawców, więc ochrona nie ogranicza się do jednego podmiotu wymienionego z nazwy.",
+     "o3": "Inwestor jest tylko jednym z typowych ubezpieczonych; OWU obejmują również wykonawcę i podwykonawców. Wyłącznie inwestor jest ubezpieczonym tylko w osobnej sekcji utraty przyszłego zysku inwestora w OWU Warty, a nie w podstawowym ubezpieczeniu robót.",
+     "o4": "Generalny wykonawca często zawiera polisę, ale typowo na rzecz wszystkich uczestników budowy – OWU wymieniają obok niego inwestora i podwykonawców."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 ze zm., ostatnio uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; na pzu.pl wskazane jako aktualne, od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 2 pkt 28; § 16 ust. 9",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (obowiązujące od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 1 ust. 5; § 2 ust. 2 pkt 55",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive errors. Answer o1 holds and is not uncertain: PZU CAR/EAR § 2 pkt 28 (quoted verbatim) and Warta C8392 § 2 ust. 2 pkt 55 both list investor, contractor and subcontractors; Warta § 1 ust. 5, PZU § 16 ust. 9 and art. 808 § 1 k.c. (t.j. Dz.U. 2026 poz. 795, quoted verbatim; Dz.U. 2026 poz. 507 not in force until 2028-11-01) as described; the 'investor only' rule exists only in Warta's Section III (pkt 55). No wording supports the 'only ...' options. No option letters; summary 1 sentence, whyCorrect 4 sentences. Wording only: whyCorrect says the policy is concluded 'ale na cudzy rachunek', although the policyholder (general contractor or investor) is normally also an insured, i.e. the contract is concluded on its own account and on the account of the other participants."
+    }
+   }
+  },
+  {
+   "id": "q_000573",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Taryfy i wysokość składek za ubezpieczenia obowiązkowe, w tym za OC podmiotu wykonującego działalność leczniczą, ustala sam zakład ubezpieczeń.",
+    "whyCorrect": "Art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych stanowi: „Taryfy oraz wysokość składek ubezpieczeniowych za ubezpieczenia obowiązkowe ustala zakład ubezpieczeń”. Przepis dotyczy także ubezpieczeń obowiązkowych wynikających z odrębnych ustaw (art. 4 pkt 4), a takim jest OC podmiotu wykonującego działalność leczniczą: obowiązek zawarcia tej umowy nakłada ustawa o działalności leczniczej (art. 17 ust. 1 pkt 4 lit. a dla podmiotów leczniczych oraz odpowiednie przepisy art. 18–19b dla praktyk zawodowych), a zakres ubezpieczenia określa jej art. 25 ust. 1 pkt 1. Tę zasadę potwierdza art. 33 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: zakład ubezpieczeń ustala wysokość składek po dokonaniu oceny ryzyka. Państwo określa tylko minimalne warunki tego ubezpieczenia (zakres i minimalną sumę gwarancyjną), a nie jego cenę.",
+    "whyOthersWrong": {
+     "o1": "ZUS nie ma kompetencji do ustalania taryf ani składek w obowiązkowych ubezpieczeniach OC; art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych przyznaje ją zakładowi ubezpieczeń.",
+     "o2": "Minister właściwy do spraw instytucji finansowych w porozumieniu z ministrem właściwym do spraw zdrowia określa w rozporządzeniu tylko szczegółowy zakres tego ubezpieczenia i minimalną sumę gwarancyjną (art. 25 ust. 5 ustawy o działalności leczniczej; § 1 rozporządzenia Ministra Finansów z 29 kwietnia 2019 r.). Nie ustala taryf ani wysokości składek – te zgodnie z art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych ustala zakład ubezpieczeń.",
+     "o3": "Narodowy Fundusz Zdrowia nie ma kompetencji do ustalania składek za ubezpieczenie OC podmiotów leczniczych; zgodnie z art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych robi to zakład ubezpieczeń."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 8 ust. 1; art. 4 pkt 4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 33 ust. 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej (t.j. Dz.U. 2026 poz. 156)",
+      "slug": "ustawa_dzialalnosc_lecznicza",
+      "provision": "art. 17 ust. 1 pkt 4 lit. a; art. 18 ust. 1 pkt 5; art. 19 ust. 1 pkt 7; art. 19a ust. 1 pkt 5; art. 19b ust. 1 pkt 5; art. 25 ust. 1 pkt 1 i ust. 5",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20111120654",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą (t.j. Dz.U. 2025 poz. 272)",
+      "slug": "rozp_2019_866",
+      "provision": "§ 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190000866",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer o4 confirmed: art. 8 ust. 1 of the compulsory insurance act quoted verbatim and art. 4 pkt 4 as described (t.j. Dz.U. 2026 poz. 783; Dz.U. 2025 poz. 1843 changes art. 2, 23, 27, 29, 32, 33, 33a, 35 only); art. 33 ust. 1 of the insurance activity act (t.j. Dz.U. 2025 poz. 1526); medical activity act (t.j. Dz.U. 2026 poz. 156) art. 17 ust. 1 pkt 4 lit. a, art. 18 ust. 1 pkt 5, art. 19 ust. 1 pkt 7, art. 19a ust. 1 pkt 5, art. 19b ust. 1 pkt 5, art. 25 ust. 1 pkt 1 and ust. 5 - all exist and say what is claimed; Dz.U. 2026 poz. 972 (art. 27a) and poz. 1607 (art. 26, in force 2027-01-04) do not touch them; rozp. t.j. Dz.U. 2025 poz. 272 § 1 as described. ZUS, NFZ and the ministers have no tariff-setting power; all three other options addressed correctly. ISAP ids match the library metadata. No option letters; summary 1 sentence, whyCorrect 4 sentences."
+    }
+   }
+  },
+  {
+   "id": "q_000576",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Z dniem zmiany stanu prawnego lub faktycznego, wskutek której rolnik przestaje podlegać podatkowi rolnemu, umowa obowiązkowego OC rolników ulega rozwiązaniu.",
+    "whyCorrect": "Art. 49 pkt 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że umowa ubezpieczenia OC rolników ulega rozwiązaniu „z dniem zmiany stanu prawnego lub faktycznego powodującego niepodleganie opodatkowaniu podatkiem rolnym albo podatkiem dochodowym od osób fizycznych z tytułu prowadzenia produkcji rolnej stanowiącej dział specjalny”. Obowiązek tego ubezpieczenia jest związany z posiadaniem gospodarstwa rolnego, które ustawa definiuje m.in. przez podleganie podatkowi rolnemu (art. 2 ust. 1 pkt 4). Gdy ta przesłanka odpada, umowa przestaje obowiązywać, a rolnikowi przysługuje zwrot składki za niewykorzystany okres ubezpieczenia (art. 56 ust. 1 pkt 1).",
+    "whyOthersWrong": {
+     "o2": "Ustawa nie przewiduje przekształcenia umowy obowiązkowej w dobrowolną; art. 49 pkt 3 mówi wprost o rozwiązaniu umowy z dniem zmiany stanu prawnego lub faktycznego.",
+     "o3": "Ustawa nie zna przekształcenia umowy OC rolników w umowę nienazwaną; w tej sytuacji umowa ulega rozwiązaniu z dniem zmiany stanu prawnego lub faktycznego (art. 49 pkt 3).",
+     "o4": "Ustawa nie przewiduje zawieszenia umowy OC rolników w takiej sytuacji – umowa ulega rozwiązaniu (art. 49 pkt 3), a niewykorzystana część składki podlega zwrotowi (art. 56 ust. 1 pkt 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 49 pkt 3; art. 56 ust. 1 pkt 1; art. 2 ust. 1 pkt 4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer o1 confirmed: art. 49 pkt 3 quoted verbatim, art. 56 ust. 1 pkt 1 and art. 2 ust. 1 pkt 4 as described (t.j. Dz.U. 2026 poz. 783); the later amendment Dz.U. 2025 poz. 1843 changes art. 2 (adds pkt 10b-10c), 23, 27, 29, 32, 33, 33a, 35 and 41 only. All three other options addressed; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000577",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Polisa CAR/EAR, choć zawierana w formule wszystkich ryzyk, standardowo nie pokrywa kosztu naprawy lub wymiany elementu wadliwie zaprojektowanego, źle wykonanego albo z wadliwego materiału.",
+    "whyCorrect": "Formuła all risks (od wszystkich ryzyk) oznacza, że pokryte są wszystkie nagłe i nieprzewidziane szkody z wyjątkiem tych, które OWU wyraźnie wyłączają, a do typowych wyłączeń należy ryzyko wad. OWU Warty C8392 w § 6 ust. 3 pkt 1 stanowią, że o ile nie umówiono się inaczej, ochrona nie obejmuje kosztów naprawy lub wymiany mienia, które ma wady materiałowe, zostało błędnie zaprojektowane lub źle wykonane, a § 6 ust. 2 pkt 6 dodaje, że samo ujawnienie się wady nie jest szkodą. OWU PZU (§ 7 ust. 1 pkt 4–6) wyłączają szkody spowodowane błędami projektowymi, a w obiekcie budowlanym – koszty wymiany lub naprawy wadliwego materiału albo wadliwego wykonania. Szkody w innych, poprawnie wykonanych częściach robót, spowodowane taką wadą, mogą być pokryte, a w OWU Warty ryzyko projektanta i producenta obejmują klauzule 115 i 200 (§ 5 ust. 4 pkt 10–11) – ale nawet klauzula 200 (ust. 2 pkt 1) nie pokrywa kosztu naprawy lub wymiany samego wadliwego elementu.",
+    "whyOthersWrong": {
+     "o1": "Pożar i wybuch to typowe nagłe zdarzenia losowe (nieprzewidziane i niezależne od woli ubezpieczonego), które polisa CAR/EAR obejmuje ochroną – nie należą do standardowych wyłączeń.",
+     "o2": "Szkody w robotach spowodowane błędem pracownika, np. operatora maszyny, są typowo objęte formułą wszystkich ryzyk, bo są nagłe i niezależne od woli ubezpieczonego. Wyłączone są m.in. szkody wyrządzone umyślnie lub przez rażące niedbalstwo reprezentantów ubezpieczonego (OWU Warty § 6 ust. 2 pkt 1), szkody wyrządzone przez osoby bez wymaganych uprawnień (§ 6 ust. 2 pkt 18) oraz awarie mechaniczne lub elektryczne samych maszyn budowlanych (§ 6 ust. 2 pkt 17), ale nie zwykły błąd obsługi jako taki.",
+     "o3": "Powódź, huragan i inne siły natury to jedne z głównych ryzyk, przed którymi chroni polisa CAR/EAR; OWU traktują je jako zdarzenia losowe objęte ochroną (np. OWU Warty traktują szkody wywołane siłami natury w ciągu 72 godzin jako szkody z jednego zdarzenia). Mogą podlegać limitom lub franszyzom, ale nie standardowemu wyłączeniu."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 6 ust. 2 pkt 1, 3, 5, 6, 17 i 18; § 6 ust. 3 pkt 1; § 5 ust. 1 i ust. 4 pkt 10–11; Klauzula 200 ust. 2 pkt 1; § 2 ust. 2 pkt 75",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 ze zm., ostatnio uchwałą nr UZ/215/2018 z 6 lipca 2018 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 4–6",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer o4 confirmed: Warta C8392 § 6 ust. 3 pkt 1, § 6 ust. 2 pkt 1, 3-6, 17, 18, § 5 ust. 4 pkt 10-11, Klauzula 200 ust. 2 pkt 1, § 2 ust. 2 pkt 75; PZU CAR/EAR § 7 ust. 1 pkt 4-6 - all read in the PDFs and correctly described; the Warta-specific statements are attributed to Warta. Fire/explosion, operator error and natural perils are not excluded in either wording. Form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000578",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Katalog szkód wyłączonych z obowiązkowego OC biur rachunkowych zawiera § 2 ust. 2 rozporządzenia Ministra Finansów z 6 listopada 2014 r.",
+    "whyCorrect": "Art. 76h ust. 1 ustawy o rachunkowości nakłada na przedsiębiorców usługowo prowadzących księgi rachunkowe obowiązek ubezpieczenia OC, a art. 76h ust. 2 upoważnia ministra właściwego do spraw instytucji finansowych do określenia w rozporządzeniu szczegółowego zakresu tego ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej. Na tej podstawie wydano rozporządzenie Ministra Finansów z 6 listopada 2014 r., którego § 2 ust. 2 wymienia szkody nieobjęte ubezpieczeniem. Są to szkody w mieniu wyrządzone osobom bliskim ubezpieczonego, szkody wyrządzone przez ubezpieczonego, który przestał spełniać warunki wykonywania tej działalności, kary umowne oraz szkody powstałe wskutek działań wojennych, stanu wojennego, rozruchów, zamieszek i aktów terroru. Rozporządzenie nadal obowiązuje.",
+    "whyOthersWrong": {
+     "o1": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej reguluje działalność zakładów ubezpieczeń i nadzór nad nimi, a nie zakres poszczególnych obowiązkowych ubezpieczeń OC; wyłączenia dla biur rachunkowych zawiera rozporządzenie wydane na podstawie ustawy o rachunkowości.",
+     "o2": "Nie ma ustawy „o przedsiębiorcach wykonujących działalność księgową”; usługowe prowadzenie ksiąg reguluje ustawa o rachunkowości (art. 76a i art. 76h), która określenie zakresu ubezpieczenia przekazuje do rozporządzenia.",
+     "o3": "Nie ma takiego zarządzenia Prezydenta RP; zakres obowiązkowego OC biur rachunkowych, w tym wyłączenia, określa rozporządzenie ministra właściwego do spraw instytucji finansowych na podstawie art. 76h ust. 2 ustawy o rachunkowości."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 6 listopada 2014 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorców wykonujących działalność z zakresu usługowego prowadzenia ksiąg rachunkowych (Dz.U. 2014 poz. 1616)",
+      "slug": "rozp_2014_1616",
+      "provision": "§ 2 ust. 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140001616",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 76h ust. 1 i 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19941210591",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer o4 confirmed: § 2 ust. 2 pkt 1-4 of rozp. Dz.U. 2014 poz. 1616 (in force, no amendments) summarised accurately; art. 76h ust. 1-2 and art. 76a of the accounting act (t.j. Dz.U. 2026 poz. 522) as described, later amendments do not touch them. All three other options addressed; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000582",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczeniowy fundusz kapitałowy to wydzielony fundusz aktywów stanowiący rezerwę tworzoną ze składek, inwestowany w sposób określony w umowie ubezpieczenia na życie z UFK.",
+    "whyCorrect": "Definicję zawiera art. 3 ust. 1 pkt 50 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: ubezpieczeniowy fundusz kapitałowy (UFK) to, w ubezpieczeniach z działu I grupy 3 załącznika do ustawy (ubezpieczenia na życie związane z UFK oraz ubezpieczenia na życie, w których świadczenie ustala się w oparciu o indeksy lub inne wartości bazowe), „wydzielony fundusz aktywów stanowiący rezerwę tworzoną ze składek ubezpieczeniowych, inwestowany w sposób określony w umowie ubezpieczenia”. UFK jest więc wyodrębnioną częścią aktywów zakładu ubezpieczeń, przeznaczoną na pokrycie zobowiązań wobec klientów, a nie odrębnym podmiotem. Sposób inwestowania tych środków wyznacza umowa ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "UFK nie ma osobowości prawnej – według art. 3 ust. 1 pkt 50 jest wydzielonym funduszem aktywów (rezerwą) w ramach zakładu ubezpieczeń, a nie odrębną osobą prawną.",
+     "o2": "Fundusze zarządzane przez towarzystwa funduszy inwestycyjnych to fundusze inwestycyjne regulowane odrębną ustawą, a UFK jest funduszem aktywów samego zakładu ubezpieczeń, tworzonym ze składek w ramach umowy ubezpieczenia na życie.",
+     "o3": "Ustawowa definicja nie odwołuje się do wyznaczonego doradcy inwestycyjnego; istotą UFK jest to, że stanowi rezerwę tworzoną ze składek ubezpieczeniowych i jest inwestowany w sposób określony w umowie ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 50; załącznik do ustawy, dział I grupa 3",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer o4 confirmed: art. 3 ust. 1 pkt 50 of the insurance activity act (t.j. Dz.U. 2025 poz. 1526) quoted verbatim, annex dział I grupa 3 described correctly; Dz.U. 2026 poz. 846 changes only art. 35, poz. 176 and 644 are not yet in force and do not touch pkt 50. All three other options addressed; form OK."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "batch": 33,
+ "questions": [
+  {
+   "id": "q_000230",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Jeśli nabywca pojazdu nie wypowie przejętej umowy OC, ubezpieczyciel może przeliczyć składkę, a na wniosek nowego posiadacza musi to zrobić.",
+    "whyCorrect": "Zgodnie z art. 31 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK na nabywcę pojazdu przechodzą prawa i obowiązki zbywcy z umowy OC, a umowa trwa do końca okresu, na który ją zawarto, chyba że nabywca ją wypowie. Art. 31 ust. 2 stanowi, że gdy nabywca umowy nie wypowie, zakład ubezpieczeń może dokonać ponownej kalkulacji składki (rekalkulacji, czyli przeliczenia składki) od dnia przejścia własności, z uwzględnieniem zniżek i zwyżek nowego posiadacza, w ramach obowiązującej taryfy. Samo przeliczenie jest więc uprawnieniem ubezpieczyciela, a nie jego obowiązkiem. Obowiązek powstaje dopiero wtedy, gdy nowy posiadacz złoży wniosek o ponowną kalkulację – wtedy zakład musi jej dokonać za okres od dnia przejścia lub przeniesienia własności pojazdu. Nowy posiadacz musi przy tym podać ubezpieczycielowi wszystkie znane sobie okoliczności potrzebne do przeliczenia składki.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie przewiduje automatycznego przeliczenia składki z chwilą zmiany właściciela. Art. 31 ust. 2 mówi, że zakład ubezpieczeń „może” przeliczyć składkę, a obowiązek pojawia się dopiero po wniosku nowego posiadacza.",
+     "o2": "Zbywca pojazdu nie ma prawa żądać przeliczenia składki z umowy, której prawa i obowiązki przeszły na nabywcę – przepis daje to prawo wyłącznie nowemu posiadaczowi. Obowiązkiem zbywcy jest przekazanie nabywcy potwierdzenia zawarcia umowy OC i powiadomienie ubezpieczyciela o sprzedaży w ciągu 14 dni (art. 32 ust. 1).",
+     "o4": "Rekalkulacja jest wprost dopuszczona przez art. 31 ust. 2 ustawy: ubezpieczyciel może jej dokonać z własnej inicjatywy, a na wniosek nowego posiadacza musi."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 31 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 31 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 32 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o3 confirmed by art. 31 ust. 2 zd. 2 (t.j. Dz.U. 2026 poz. 783; DU/2025/1843 does not touch art. 31, it changes only art. 32 ust. 6). Art. 31 ust. 1-2 and art. 32 ust. 1 quoted correctly. Wording only: in whyOthersWrong.o2 the seller's duty is paraphrased as 'powiadomienie ubezpieczyciela o sprzedaży w ciągu 14 dni' - art. 32 ust. 1 speaks of written notice of any transfer of ownership (not only sale) together with the acquirer's data."
+    }
+   }
+  },
+  {
+   "id": "q_000233",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wspólna polisa CAR/EAR (ubezpieczenie wszystkich ryzyk budowy i montażu) zwykle chroni w jednej umowie wszystkich uczestników inwestycji: inwestora, generalnego wykonawcę i podwykonawców.",
+    "whyCorrect": "Polisa CAR/EAR (Contractors' All Risks / Erection All Risks) ubezpiecza cały projekt budowlany lub montażowy, a nie jeden podmiot. Dlatego OWU definiują ubezpieczonego szeroko: w Ogólnych Warunkach Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk Chubb (I/2026) § 2 pkt 1 i 2 ubezpieczającym i ubezpieczonym może być „każdy uczestnik realizacji procesu budowlanego lub montażowego”. W praktyce polisę zawiera inwestor albo generalny wykonawca także na rachunek pozostałych uczestników (ubezpieczenie na cudzy rachunek), co usuwa luki w ochronie i spory o to, czyja polisa ma zapłacić. Potwierdza to np. wniosek InterRisk o ubezpieczenie CAR/EAR (wzór od 02.2026), który jako role ubezpieczającego wymienia zamawiającego/inwestora, generalnego wykonawcę i podwykonawcę. OWU przewidują też klauzulę odpowiedzialności wzajemnej między ubezpieczonymi uczestnikami robót (Chubb, Klauzula 002), co ma sens właśnie dlatego, że w jednej polisie jest wielu ubezpieczonych.",
+    "whyOthersWrong": {
+     "o1": "Przedmiotem ubezpieczenia są roboty budowlano-montażowe, w które pracę i materiały wkładają też wykonawcy, a ryzyko uszkodzenia robót przed odbiorem często obciąża właśnie ich. Dlatego OWU obejmują ochroną każdego uczestnika procesu budowlanego, a nie tylko inwestora.",
+     "o2": "To ujęcie pomija inwestora i podwykonawców, którzy we wspólnej polisie zwykle są ubezpieczonymi. Projektant nie jest typowym ubezpieczonym w polisie CAR/EAR, a szkody spowodowane błędami projektowymi są w OWU co do zasady wyłączone (Chubb, § 8 ust. 2 pkt 3).",
+     "o4": "To ujęcie pomija inwestora (zamawiającego), który jest właścicielem powstającego obiektu i ma w nim interes ubezpieczeniowy. Wspólna polisa inwestycyjna z założenia obejmuje także inwestora."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13.02.2026 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 1 i 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "Klauzula 002 Odpowiedzialność wzajemna; § 8 ust. 2 pkt 3",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. VIG – Wniosek o zawarcie umowy generalnej otwartego pokrycia ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), obowiązujący od 02.2026",
+      "slug": null,
+      "provision": "sekcja „Funkcje pełnione przez Ubezpieczającego”",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/Wniosek-CAR_EAR-UUG_obowiazujace-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o3 confirmed (Chubb OWU I/2026 § 2 pkt 1-2, Klauzula 002, § 8 ust. 2 pkt 3 and the InterRisk form all checked - quotes accurate, URLs live; additionally Warta OWU C8392 def. 55 names 'inwestor (zamawiający), wykonawca, podwykonawca' as insureds). Wording: (1) o2 says 'Projektant nie jest typowym ubezpieczonym' without a source, while the explanation's own key quote insures 'każdy uczestnik realizacji procesu budowlanego' and art. 17 Prawa budowlanego lists projektant among uczestnicy procesu budowlanego - slight internal tension. (2) The InterRisk form lists the functions of the policyholder; on its own it does not show that all three are co-insured in one policy ('Potwierdza to' is a bit strong)."
+    }
+   }
+  },
+  {
+   "id": "q_000234",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ze względu na to, kto ponosi ryzyko niewypłacalności odbiorcy, wyróżnia się faktoring pełny (właściwy, bez regresu) i faktoring niepełny (niewłaściwy, z regresem).",
+    "whyCorrect": "Faktoring to wykup przez faktora (firmę faktoringową lub bank) należności przedsiębiorcy (faktoranta) od jego odbiorców. W faktoringu pełnym faktor przejmuje ryzyko niewypłacalności odbiorcy – jeśli odbiorca nie zapłaci, faktor nie może żądać zwrotu pieniędzy od faktoranta, czyli nie ma regresu (prawa zwrotnego dochodzenia zapłaty). W faktoringu niepełnym ryzyko zostaje u faktoranta: gdy odbiorca nie zapłaci, faktoranta obciąża obowiązek zwrotu otrzymanej zaliczki, czyli faktor działa z regresem. Taki podział (pełny – bez regresu, niepełny – z regresem) przedstawia poradnik Polskiego Związku Faktorów „Faktoring w rachunkowości”. Faktoring pełny nazywa się też właściwym, a niepełny – niewłaściwym (np. e-prawnik.pl), a słownik pojęć GUS opisuje faktoring bez regresu jako bezzwrotne przejęcie przez faktora ryzyka wypłacalności dłużnika.",
+    "whyOthersWrong": {
+     "o1": "Ten wariant przypisuje regres obu rodzajom faktoringu, więc nie oddaje różnicy w rozkładzie ryzyka, która jest podstawą podziału. Faktoring pełny (właściwy) z definicji działa bez regresu, bo ryzyko niewypłacalności odbiorcy przejmuje faktor.",
+     "o2": "Ten wariant zamienia nazwy: faktoring pełny, bez regresu, to faktoring właściwy, a nie niewłaściwy, a faktoring niepełny, z regresem, to faktoring niewłaściwy, a nie właściwy.",
+     "o3": "Ten wariant odwraca kluczową cechę: przypisuje regres faktoringowi pełnemu, a jego brak – niepełnemu. W rzeczywistości w faktoringu pełnym faktor przejmuje ryzyko i nie ma regresu do faktoranta, a w niepełnym regres występuje."
+    },
+    "sources": [
+     {
+      "act": "Polski Związek Faktorów (we współpracy z EY) – poradnik „Faktoring w rachunkowości, czyli jak księgować finansowanie firm na podstawie faktur”",
+      "slug": null,
+      "provision": "rozdz. „Rodzaje faktoringu…”: Faktoring pełny (bez regresu); Faktoring niepełny (z regresem)",
+      "url": "https://kuke-finance.pl/wp-content/uploads/2021/04/pzf-faktoring-w-rachunkowosci-poradnik.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "e-prawnik.pl – Rodzaje faktoringu ze względu na umiejscowienie ryzyka niewypłacalności dłużnika",
+      "slug": null,
+      "provision": "faktoring pełny/niepełny (właściwy/niewłaściwy)",
+      "url": "https://e-prawnik.pl/naleznosci/faktoring/vademecum/rodzaje-faktoringu-ze-wzgledu-na-umiejscowienia-ryzyka-niewyplacalnosci-dluznika-i-ze-wzgledu-na-m.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "GUS – Słownik pojęć stosowanych w statystyce publicznej: „Faktoring bez regresu” (za: K. Kreczmańska-Gigol, Faktoring w teorii i w praktyce, Onepress 2007)",
+      "slug": null,
+      "provision": "hasło „Faktoring bez regresu”",
+      "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/1604,pojecie.html",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Checked: PZF/EY guide (pełny = bez regresu, niepełny = z regresem, obowiązek zwrotu zaliczki), e-prawnik.pl ('nazywanym też odpowiednio właściwym lub niewłaściwym oraz bez regresu i z regresem'), GUS glossary entry 'Faktoring bez regresu' - all say what the text claims, URLs live. All three wrong options correctly characterised."
+    }
+   }
+  },
+  {
+   "id": "q_000235",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Poszkodowany może dochodzić roszczeń bezpośrednio od zakładu ubezpieczeń przy każdym obowiązkowym ubezpieczeniu OC, a nie tylko przy jednym jego rodzaju.",
+    "whyCorrect": "Art. 19 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że poszkodowany w związku ze zdarzeniem objętym umową ubezpieczenia obowiązkowego odpowiedzialności cywilnej może dochodzić roszczeń bezpośrednio od zakładu ubezpieczeń (tzw. roszczenie bezpośrednie – bez konieczności pozywania najpierw sprawcy). Przepis nie ogranicza się do jednego rodzaju ubezpieczenia OC. Obejmuje OC posiadaczy pojazdów mechanicznych i OC rolników (art. 4 pkt 1 i 2), a także obowiązkowe ubezpieczenia OC nałożone odrębnymi ustawami lub ratyfikowanymi umowami międzynarodowymi, np. OC zawodowe (art. 4 pkt 4). O zgłoszonym roszczeniu zakład ubezpieczeń niezwłocznie powiadamia ubezpieczonego. Dlatego prawidłowe jest najszersze sformułowanie – każda umowa ubezpieczenia obowiązkowego OC.",
+    "whyOthersWrong": {
+     "o1": "Roszczenie bezpośrednie wobec ubezpieczyciela nie dotyczy wyłącznie OC posiadaczy pojazdów. Art. 19 ust. 1 obejmuje każdą umowę ubezpieczenia obowiązkowego OC.",
+     "o2": "OC rolników jest tylko jednym z obowiązkowych ubezpieczeń OC (art. 4 pkt 2). Art. 19 ust. 1 nie ogranicza roszczenia bezpośredniego do tego ubezpieczenia.",
+     "o3": "Obowiązkowe OC zawodowe (wynikające z odrębnych ustaw, art. 4 pkt 4) jest objęte art. 19 ust. 1, ale nie tylko ono – przepis dotyczy także OC komunikacyjnego i OC rolników."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 19 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 19 ust. 1 and art. 4 pkt 1, 2, 4 read in the t.j. (Dz.U. 2026 poz. 783) - quoted correctly, in force, not touched by DU/2025/1843."
+    }
+   }
+  },
+  {
+   "id": "q_000237",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Formuła FLEXA obejmuje tylko cztery ryzyka – pożar, uderzenie pioruna, wybuch i upadek statku powietrznego – więc powódź pozostaje poza jej standardowym zakresem.",
+    "whyCorrect": "FLEXA to skrót od angielskich słów Fire, Lightning, EXplosion, Aircraft (pożar, uderzenie pioruna, wybuch, upadek statku powietrznego) i oznacza podstawowy, najwęższy zakres ubezpieczenia mienia od ognia. Jest to zakres ryzyk nazwanych, czyli ochrona obejmuje tylko zdarzenia wprost wymienione w umowie. Powódź do tych czterech ryzyk nie należy – ubezpieczyciele oferują ją jako rozszerzenie zakresu. Przykładowo Warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych UNIQA (indeks UK041/21/02/09) w § 6 ust. 2 lit. a wymieniają w zakresie podstawowym ogień, uderzenie pioruna, eksplozję i upadek statku powietrznego, a powódź umieszczają dopiero w zakresie rozszerzonym, opisanym w § 6 ust. 2 lit. b. Tak samo opisuje FLEXA poradnik UNIQA, wskazując powódź jako ryzyko, o które trzeba ubezpieczenie rozszerzyć.",
+    "whyOthersWrong": {
+     "o1": "Pożar to pierwsze z czterech ryzyk FLEXA (Fire) i należy do zakresu podstawowego. Sama przyczyna pożaru w postaci zaprószenia ognia nie wyprowadza szkody poza ten zakres – zob. np. § 1 pkt 19 i § 6 ust. 2 lit. a warunków UNIQA.",
+     "o2": "Uderzenie pioruna to drugie ryzyko FLEXA (Lightning) i mieści się w zakresie podstawowym ubezpieczenia od ognia – zob. np. § 6 ust. 2 lit. a warunków UNIQA.",
+     "o4": "Wybuch to trzecie ryzyko FLEXA (Explosion). OWU zwykle obejmują nim także wybuch kotłów i innych urządzeń ciśnieniowych – np. UNIQA w definicji eksplozji (§ 1 pkt 21) określa, kiedy rozerwanie naczynia ciśnieniowego uznaje się za eksplozję."
+    },
+    "sources": [
+     {
+      "act": "UNIQA TU S.A. – Warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych, indeks UK041/21/02/09 (zatwierdzone uchwałą Zarządu z 9.02.2021 r.)",
+      "slug": null,
+      "provision": "§ 6 ust. 2 lit. a i b; § 1 pkt 19–22",
+      "url": "https://www.uniqa.pl/dokumenty/Warunki_ubezpieczenia_mienia_od_ognia_i_innych_zdarzen_losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "UNIQA – FLEXA – zakres ubezpieczenia nieruchomości. Co oznacza? (poradnik)",
+      "slug": null,
+      "provision": "rozwinięcie skrótu FLEXA i rozszerzenia zakresu",
+      "url": "https://www.uniqa.pl/porady-nieruchomosci/flexa-zakres-ubezpieczenia-nieruchomosci-co-oznacza/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. UNIQA WU UK041/21/02/09 checked: § 6 ust. 2 lit. a (ogień, uderzenie pioruna, eksplozja, upadek statku powietrznego), lit. b (powódź in the extended scope), § 1 pkt 19-22 definitions - cited correctly; UNIQA guide expands FLEXA the same way and lists powódź among extensions. URLs live."
+    }
+   }
+  },
+  {
+   "id": "q_000239",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sekcja II polisy CAR chroni odpowiedzialność cywilną ubezpieczonych uczestników budowy, w tym inwestora i wykonawców, za szkody osobowe i rzeczowe wyrządzone osobom trzecim w związku z prowadzeniem robót.",
+    "whyCorrect": "Polisa CAR składa się zwykle z Sekcji I (ubezpieczenie mienia – samych robót, materiałów, zaplecza budowy) i Sekcji II (odpowiedzialność cywilna wobec osób trzecich). W Ogólnych Warunkach Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk Chubb (I/2026) § 3 ust. 3 stanowi, że Sekcją II może być objęta pozaumowna odpowiedzialność cywilna ubezpieczającego/ubezpieczonego wobec osób trzecich w związku z wykonywaniem robót budowlano-montażowych. § 13 ust. 1 precyzuje, że chodzi o obowiązek naprawienia szkody osobowej (śmierć, uszkodzenie ciała, rozstrój zdrowia) lub rzeczowej wyrządzonej osobie trzeciej w związku z wykonywaniem robót w miejscu ubezpieczenia. Ponieważ ubezpieczonym może być każdy uczestnik procesu budowlanego (§ 2 pkt 2), ochrona obejmuje zarówno inwestora, jak i wykonawców. Osobą trzecią jest ktoś, kto nie jest stroną umowy ani ubezpieczonym (§ 2 pkt 3).",
+    "whyOthersWrong": {
+     "o1": "Szkody w samych realizowanych robotach to przedmiot Sekcji I (ubezpieczenie mienia), a nie Sekcji II. Co więcej, nawet w Sekcji I koszty naprawy złego wykonawstwa lub wadliwego materiału są co do zasady wyłączone (Chubb, § 8 ust. 2 pkt 1).",
+     "o3": "Sekcja II nie ogranicza się do inwestora ani do szkód rzeczowych. Obejmuje odpowiedzialność wszystkich ubezpieczonych uczestników budowy oraz zarówno szkody rzeczowe, jak i osobowe (Chubb, § 13 ust. 1).",
+     "o4": "Szkody w mieniu właściciela nieruchomości (inwestora) znajdującym się na terenie budowy lub w jej bezpośrednim sąsiedztwie są w Sekcji II wyłączone, o ile zakresu nie zmieniono klauzulą (Chubb, § 15 pkt 2), a inwestor będący ubezpieczonym nie jest osobą trzecią w rozumieniu § 2 pkt 3. Ochronę takiego mienia można dokupić klauzulą rozszerzającą Sekcję I (Chubb, Klauzula 119)."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13.02.2026 r.",
+      "slug": null,
+      "provision": "§ 3 ust. 3; § 13 ust. 1 i 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 2 i 3; § 8 ust. 2 pkt 1; § 15 pkt 2; Klauzula 119",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o2 confirmed (Chubb OWU I/2026 § 3 ust. 3, § 13 ust. 1-2, § 2 pkt 2-3 and 14-15, § 8 ust. 2 pkt 1, § 15 pkt 2, Klauzula 119 - all exist and say what is claimed). Wording: o4 glosses 'mienie właściciela nieruchomości (inwestora)'; § 15 pkt 2 speaks of property owned or held by 'właściciel lub zarządca nieruchomości, na której prowadzone są roboty' - the investor is usually, but not necessarily, that person."
+    }
+   }
+  },
+  {
+   "id": "q_000240",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Za szkody wyrządzone ruchem pojazdów obcych sił zbrojnych przez ich członków poszkodowany kieruje roszczenia bezpośrednio do komisji do rozpatrywania roszczeń powołanej przez Ministra Obrony Narodowej.",
+    "whyCorrect": "Art. 24 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK zwalnia członków sił zbrojnych państw obcych i ich personel cywilny, będących posiadaczami pojazdów tych sił i przebywających w Polsce na podstawie ratyfikowanych umów międzynarodowych, z obowiązku zawarcia umowy OC posiadaczy pojazdów mechanicznych. W zamian art. 24 ust. 2 stanowi, że poszkodowany może dochodzić roszczeń za szkody wyrządzone przez te osoby bezpośrednio od komisji do rozpatrywania roszczeń. Art. 2 ust. 1 pkt 5 ustawy definiuje ją jako komisję do rozpatrywania roszczeń z tytułu szkód wyrządzonych przez wojska obce, powołaną przez Ministra Obrony Narodowej na podstawie ustawy o zasadach pobytu wojsk obcych na terytorium Rzeczypospolitej Polskiej. Dlatego właściwym adresatem roszczeń jest ta komisja, a nie ubezpieczyciel, fundusz gwarancyjny czy organ nadzoru.",
+    "whyOthersWrong": {
+     "o2": "Ubezpieczeniowy Fundusz Gwarancyjny zaspokaja roszczenia w przypadkach wskazanych w ustawie (art. 19 ust. 2 odsyła do art. 98), np. gdy nie ustalono tożsamości sprawcy szkody (art. 98 ust. 1). Dla szkód wyrządzonych pojazdami obcych sił zbrojnych art. 24 ust. 2 wskazuje innego adresata – komisję powołaną przez Ministra Obrony Narodowej.",
+     "o3": "Komisja Nadzoru Finansowego jest w tej ustawie organem nadzoru (art. 2 ust. 1 pkt 6) – nadzoruje rynek finansowy, ale nie rozpatruje roszczeń odszkodowawczych ani nie wypłaca odszkodowań.",
+     "o4": "Rzecznik Finansowy działa na rzecz klientów podmiotów rynku finansowego, np. pomagając im w sporach z ubezpieczycielami, ale nie wypłaca odszkodowań. Art. 24 ust. 2 nie wskazuje go jako adresata roszczeń."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 24 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 5 i 6",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 19 ust. 2; art. 98 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 24 ust. 1-2, art. 2 ust. 1 pkt 5-6, art. 19 ust. 2 and art. 98 ust. 1 read in the t.j. - cited correctly and in force."
+    }
+   }
+  },
+  {
+   "id": "q_000245",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna obowiązkowego ubezpieczenia sponsora i badacza w badaniu klinicznym wyrobu medycznego zależy od liczby uczestników danego badania.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z 2 grudnia 2022 r. w sprawie obowiązkowego ubezpieczenia sponsora i badacza (Dz.U. 2022 poz. 2563) w § 4 ust. 1 stanowi, że minimalna suma gwarancyjna (górna granica odpowiedzialności ubezpieczyciela) na jedno zdarzenie „zależy od liczby uczestników danego badania” – od równowartości 50 000 euro przy badaniu z udziałem do 10 osób do 500 000 euro przy ponad 100 uczestnikach. Tak samo § 4 ust. 2 uzależnia od liczby uczestników sumę na wszystkie zdarzenia – od 250 000 euro do 2 500 000 euro. Sumy te odnoszą się do okresu ubezpieczenia nie dłuższego niż 12 miesięcy i są określone łącznie dla sponsora i badaczy (§ 4 ust. 3). Kwoty w euro przelicza się po średnim kursie NBP ogłoszonym po raz pierwszy w roku zawarcia umowy (§ 4 ust. 4).",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie przewiduje żadnej „kategorii oceny klinicznej” ustalanej przez Ministra Zdrowia. Jedynym kryterium wysokości minimalnej sumy w § 4 jest liczba uczestników badania.",
+     "o2": "Liczba pielęgniarek i położnych nie ma znaczenia dla wysokości sumy. § 4 rozporządzenia odwołuje się do liczby uczestników badania, a nie do liczby personelu medycznego.",
+     "o3": "Rodzaj placówki, w której prowadzi się badanie, nie wpływa na minimalną sumę gwarancyjną w tym ubezpieczeniu. Takiego kryterium nie ma w § 4 rozporządzenia – decyduje liczba uczestników badania."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 2 grudnia 2022 r. w sprawie obowiązkowego ubezpieczenia sponsora i badacza w związku z prowadzeniem badania klinicznego wyrobu lub badania działania wyrobu medycznego do diagnostyki in vitro (Dz.U. 2022 poz. 2563)",
+      "slug": "rozp_2022_2563",
+      "provision": "§ 4 ust. 1–4",
+      "url": "https://eli.gov.pl/eli/DU/2022/2563",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 4 ust. 1-4 of Dz.U. 2022 poz. 2563 checked: 'zależy od liczby uczestników danego badania', 50 000-500 000 euro per event, 250 000-2 500 000 euro for all events, 12-month period, joint sum for sponsor and investigators, NBP rate first announced in the year of the contract - all correct; no later amendments, in force."
+    }
+   }
+  },
+  {
+   "id": "q_000246",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W polisie CAR/EAR ochronę w okresie konserwacji (czyli w okresie gwarancyjnym po odbiorze robót) dają klauzule konserwacyjne, które w wersji rozszerzonej obejmują szkody w ubezpieczonym obiekcie z przyczyn powstałych w czasie budowy, a ujawnionych po odbiorze, oraz szkody wyrządzone przez wykonawcę przy pracach gwarancyjnych.",
+    "whyCorrect": "Okres konserwacji to dodatkowy okres ubezpieczenia, który zaczyna się po odbiorze końcowym obiektu (albo od rozpoczęcia jego użytkowania) i w którym wykonawca usuwa usterki w ramach zobowiązań gwarancyjnych z kontraktu. Zakres ochrony w tym okresie określają klauzule konserwacyjne i jest on węższy niż w czasie budowy; w OWU Chubb (I/2026) obie takie klauzule są klauzulami dodatkowymi, a w OWU Warty C8392 podstawowa Klauzula 003 – Okres konserwacji wchodzi do podstawowego zakresu ochrony (§ 5 ust. 4 pkt 7: 6 lub 12 miesięcy), a rozszerzona Klauzula 004 jest klauzulą dodatkową. Wariant podstawowy (Klauzula 003 u obu ubezpieczycieli) obejmuje tylko szkody w obiekcie spowodowane przez ubezpieczonego przy czynnościach wykonywanych w celu wypełnienia zobowiązań gwarancyjnych. Wariant rozszerzony (Klauzula 004) dodaje szkody powstałe wskutek zdarzenia zaistniałego podczas robót w podstawowym okresie ubezpieczenia (Chubb), a w OWU Warty – szkody „wskutek przyczyny zaistniałej na Terenie budowy w okresie realizacji Robót budowlano – montażowych, która ujawniła się w dodatkowym okresie ubezpieczenia” (Klauzula 004 ust. 1 pkt 2). Opis łączący szkody z przyczyn powstałych w czasie budowy, ujawnione po odbiorze, ze szkodami wyrządzonymi przez wykonawcę przy pracach naprawczych odpowiada więc typowemu rozszerzonemu pokryciu okresu konserwacji.",
+    "whyOthersWrong": {
+     "o1": "Okres konserwacji nie jest chroniony w pełnym zakresie „od wszystkich ryzyk”, jak w czasie budowy: klauzule konserwacyjne obejmują tylko wymienione w nich rodzaje szkód, czyli szkody przy pracach gwarancyjnych i – w wersji rozszerzonej – szkody z przyczyn powstałych w czasie budowy. OWU Warty C8392 wprost zastrzegają też, że w okresie konserwacji, o ile nie umówiono się inaczej, nie stosuje się pozostałych klauzul umowy (Klauzula 003 ust. 4 i Klauzula 004 ust. 4).",
+     "o2": "Okres po zakończeniu robót może być objęty ochroną – służą temu klauzule konserwacyjne, a długość okresu konserwacji określa się w polisie (Chubb, Klauzule 003 i 004, ust. 2). W OWU Warty C8392 podstawowa ochrona w okresie konserwacji (6 lub 12 miesięcy) wchodzi nawet do podstawowego zakresu ubezpieczenia (§ 5 ust. 4 pkt 7).",
+     "o3": "Klauzule konserwacyjne 003 i 004 dotyczą szkód w samym ubezpieczonym obiekcie budowlanym lub montażowym, a nie odpowiedzialności cywilnej (OC) wykonawcy wobec osób trzecich. OC w okresie konserwacji bywa osobnym, dodatkowym rozszerzeniem (np. „Klauzula OC w okresie konserwacji” w OWU Warty C8392), więc ochrona w tym okresie nie sprowadza się wyłącznie do OC wykonawcy."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "Załącznik nr 1 (Klauzule dodatkowe): Klauzula 003 Konserwacja, ust. 1–2; Klauzula 004 Konserwacja – rozszerzone pokrycie, ust. 1–2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392, stosowane do umów zawieranych od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 5 ust. 4 pkt 7",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392, stosowane do umów zawieranych od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "Załącznik nr 1: Klauzula 003 – Okres konserwacji, ust. 1, 2 i 4 (klauzula podstawowa); Klauzula 004 – Okres konserwacji rozszerzonej, ust. 1 i 4 (klauzula dodatkowa); Klauzula OC w okresie konserwacji, ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "No substantive errors. Both PDFs downloaded again on 2026-12-18 (HTTP 200) and read in full. Chubb OWU Budowy/Montażu od Wszystkich Ryzyk (I/2026, umowy od 13.02.2026): Załącznik nr 1 'Klauzule dodatkowe', Klauzula 003 Konserwacja ust. 1-2 and Klauzula 004 Konserwacja - rozszerzone pokrycie ust. 1 pkt 1-2, ust. 2 say exactly what the text claims; § 19 ust. 10 confirms cover normally ends at final acceptance / handover to use. Warta OWU C8392 (umowy od 17.05.2026): § 5 ust. 4 pkt 7 (6 or 12 months, Klauzula 003 in the basic scope), Załącznik nr 1 'Klauzule podstawowe' Klauzula 003 ust. 1, 2, 4, 'Klauzule dodatkowe' Klauzula 004 ust. 1 pkt 1-2 and ust. 4, and 'Klauzula OC w okresie konserwacji' ust. 1 (additional clause, Sekcja II) all exist and match; the quotation from Klauzula 004 ust. 1 pkt 2 is verbatim. Answer o4 is the only defensible one: it reproduces the two limbs of the extended maintenance clause 004 (same structure also in PZU CAR/EAR clauses 003 'Konserwacja prosta' / 004 'Konserwacja rozszerzona'), while 'full scope', 'no cover' and 'only OC' are contradicted by every OWU checked. The text does not overstate: it says the option matches the extended variant and that the basic variant covers only damage caused during guarantee works. All three whyOthersWrong entries present and correct. Form OK: summary 1 sentence, whyCorrect 5 sentences, no option letters, URLs work. Style only: sentence 2 of whyCorrect is very long (two insurers, three clause references joined by a semicolon)."
+    }
+   }
+  },
+  {
+   "id": "q_000249",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W obowiązkowym ubezpieczeniu budynków rolniczych wartość pozostałości nadających się do dalszego użytku, przeróbki lub odbudowy zmniejsza wysokość szkody.",
+    "whyCorrect": "Art. 69 pkt 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi wprost, że wysokość szkody w budynkach rolniczych zmniejsza się o wartość pozostałości, które mogą być przeznaczone do dalszego użytku, przeróbki lub odbudowy. Pozostałości (np. ocalałe elementy konstrukcji czy materiały budowlane) mają nadal wartość dla rolnika, więc odliczenie ich wartości zapobiega temu, by odszkodowanie przewyższyło rzeczywistą stratę. Ten sam przepis w pkt 2 przewiduje z kolei zwiększenie wysokości szkody, w granicach sumy ubezpieczenia, o udokumentowane koszty uprzątnięcia miejsca szkody do 5% wartości szkody. Nie należy mylić tych dwóch elementów: pozostałości zmniejszają szkodę, a koszty uprzątnięcia ją zwiększają.",
+    "whyOthersWrong": {
+     "o1": "Pozostałości mają wpływ na wysokość szkody – art. 69 pkt 1 nakazuje pomniejszyć szkodę o ich wartość.",
+     "o2": "Zwiększenie wysokości szkody przewiduje art. 69 pkt 2, ale dotyczy ono udokumentowanych kosztów uprzątnięcia miejsca szkody (do 5% wartości szkody), a nie wartości pozostałości. Pozostałości szkodę zmniejszają.",
+     "o4": "Ustawa nie przewiduje przejścia pozostałości na własność zakładu ubezpieczeń – skoro ich wartość odlicza się od wysokości szkody (art. 69 pkt 1), pozostają one przy ubezpieczonym. Twierdzenie, że żadne z podanych rozwiązań nie jest poprawne, jest więc błędne, bo prawidłowe jest stwierdzenie, że pozostałości zmniejszają szkodę."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 69 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 69 pkt 1 and 2 read in the t.j. - quoted correctly (reduction by value of remains; increase by documented clean-up costs up to 5% of the loss within the sum insured), in force, not touched by DU/2025/1843."
+    }
+   }
+  }
+ ]
+}

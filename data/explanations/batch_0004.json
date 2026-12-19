@@ -1,0 +1,657 @@
+{
+ "batch": 4,
+ "questions": [
+  {
+   "id": "q_000003",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "MPL nie jest z założenia równy wartości całej lokalizacji, bo nawet w najczarniejszym scenariuszu pożar zatrzymuje się na skutecznym oddzieleniu (ścianie oddzielenia przeciwpożarowego albo wystarczającej odległości między budynkami), więc MPL to największa strata w obrębie jednego takiego obszaru.",
+    "whyCorrect": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to najbardziej pesymistyczny scenariusz oceny ryzyka: zakłada się w nim, że zabezpieczenia aktywne, takie jak tryskacze czy interwencja straży pożarnej, nie zadziałają. M. Korn (Risk & Insurance, 2018) opisuje taki scenariusz tak, że tryskacze nie działają, a rozprzestrzenianie się ognia zatrzyma tylko istotna ściana ogniowa albo odległość między obiektami; dodaje, że Maximum Possible Loss jest bliski właśnie temu scenariuszowi. Podobnie polskie przepisy budowlane traktują strefę pożarową jako budynek lub jego część oddzieloną elementami oddzielenia przeciwpożarowego albo pasem wolnego terenu (§ 238 ust. 1 rozporządzenia w sprawie warunków technicznych z 2026 r.), a PZU w poradniku „Ryzyko pożaru” wskazuje, że budynki oddalone od siebie o ponad 20 m stanowią odrębne strefy pożarowe. Jeśli więc lokalizacja dzieli się na kilka skutecznie oddzielonych części, MPL odpowiada wartości największej z nich, a nie sumie wartości całej lokalizacji; pełna wartość lokalizacji wychodzi tylko wtedy, gdy takich oddzieleń nie ma.",
+    "whyOthersWrong": {
+     "o1": "Stwierdzenie, że MPL zawsze równa się pełnej wartości lokalizacji, pomija ściany oddzielenia przeciwpożarowego i odległości między budynkami, które ograniczają zasięg pożaru nawet w najgorszym scenariuszu. Pełna wartość lokalizacji jest wynikiem tylko w szczególnym przypadku, gdy cały zakład stanowi jeden obszar bez skutecznych oddzieleń.",
+     "o2": "W scenariuszu MPL nie uwzględnia się działania zabezpieczeń aktywnych, więc obecność tryskaczy nie zmienia wielkości MPL. Tryskacze nie są też powodem, by MPL obejmował całą lokalizację – o zasięgu straty decydują oddzielenia i odległości.",
+     "o4": "Nie ma ogólnego wymogu reasekuracyjnego, który nakazywałby przyjmować MPL równy wartości całej lokalizacji. Jak pokazuje opracowanie LEA Risk, jedni ubezpieczyciele opierają program reasekuracji na łącznej wartości ubezpieczonego mienia (TIV), a inni na szacunkach EML lub PML – to wybór metody przez ubezpieczyciela, a nie definicja MPL."
+    },
+    "sources": [
+     {
+      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+      "slug": null,
+      "provision": "opis scenariuszy MFL oraz Maximum Possible Loss",
+      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+      "slug": null,
+      "provision": "§ 238 ust. 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU, „Ryzyko pożaru – poradnik dla przedsiębiorców” (materiał marketingowy, 2024)",
+      "slug": null,
+      "provision": "rozdz. I „Konstrukcja obiektów i wydzielenia pożarowe” – wydzielenia pożarowe przestrzenne",
+      "url": "https://pzu.pl/_fileserver/item/1548185",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "LEA Risk, „03.25 Understanding PML & EML – Selecting the appropriate loss metric for underwriting decisions”",
+      "slug": null,
+      "provision": "część „Which metric is the best”",
+      "url": "https://www.learisk.com/uploads/circulares/2026/09/03_25_Selecting_the_Appropriate_Insurance_Metric.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź potwierdzona, pozostałe opcje błędne w każdym ujęciu. Źródła sprawdzone: Korn (MFL: tryskacze nie działają, pożar zatrzymuje „significant firewall or space separation”; „Maximum Possible Loss is more akin to the MFL”) – zgodne; § 238 ust. 1 rozp. Dz.U. 2026 poz. 1579 istnieje, obowiązuje od 1.12.2026, treść zgodna; PZU („ponad 20 m”) – zgodne; LEA Risk (TIV vs EML/PML) – zgodne; wszystkie URL działają. Uwagi redakcyjne: (1) streszczenie utożsamia każdą ścianę oddzielenia przeciwpożarowego ze skutecznym oddzieleniem w MPL, a Korn mówi o „istotnej” ścianie ogniowej – warto dodać „o odpowiednio wysokiej odporności”; (2) definicja MPL przyjęta tutaj (zawodzą aktywne, oddzielenia i odległości działają) jest sprzeczna z q_000242 (o1) i q_000243 (o1) z tej samej paczki, gdzie MPL to zawodność także zabezpieczeń pasywnych – poprawić trzeba tamte wpisy, nie ten."
+    }
+   }
+  },
+  {
+   "id": "q_000017",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rezygnacja z części prewencji po zawarciu ubezpieczenia, bo szkodę „i tak pokryje ubezpieczyciel”, to przykład ryzyka moralnego w szerokim, ekonomicznym znaczeniu, czyli pokusy nadużycia (moral hazard).",
+    "whyCorrect": "Ryzyko moralne w szerokim, ekonomicznym znaczeniu (hazard moralny, w Polsce nazywany też pokusą nadużycia, ang. moral hazard) to sytuacja, w której ktoś podejmuje większe ryzyko lub zachowuje się mniej ostrożnie, bo skutki jego decyzji poniesie inna osoba. M. Romanowski w „Wiadomościach Ubezpieczeniowych” (PIU, nr 1/2025) pisze, że przenosząc ryzyko na ubezpieczyciela, osoba zagrożona wykazuje tendencję do mniejszej dbałości o zachowania, które zmniejszają ryzyko zajścia zdarzenia, i że u klientów ubezpieczycieli takie zachowanie ujawnia się po zawarciu umowy, w okresie trwania ochrony. Przedsiębiorca z pytania zmienił zachowanie dopiero po zawarciu ubezpieczenia i właśnie z powodu ochrony ograniczył prewencję, czyli działania zapobiegające szkodom – to dokładnie ten mechanizm. Uwaga: w węższej klasyfikacji hazardów, stosowanej w innych pytaniach egzaminu KNF z oficjalnym kluczem, hazard moralny oznacza negatywne tendencje charakteru ubezpieczonego (pyt. 58 zestawu I z 2.07.2024 r.), a subiektywną reakcję ubezpieczonego wywołaną świadomością istnienia ochrony nazywa się hazardem motywacyjnym (pyt. 9 zestawu I z 26.09.2023 r.). W tym pytaniu nie ma jednak odpowiedzi „hazard motywacyjny”, a wskazana odpowiedź sama nazywa ryzyko moralne pokusą nadużycia (moral hazard), czyli używa tego pojęcia w szerokim znaczeniu, które obejmuje opisane zachowanie.",
+    "whyOthersWrong": {
+     "o1": "Ryzyko katastroficzne to skupienie wielu silnie powiązanych ze sobą narażeń, np. wielu domów w jednym miejscu, które jedno zdarzenie, takie jak powódź czy huragan, niszczy jednocześnie. Opisana sytuacja dotyczy zachowania jednego ubezpieczonego, a nie skali zdarzenia.",
+     "o2": "Ryzyko fizyczne (hazard fizyczny) to materialne warunki otoczenia, które zwiększają częstotliwość lub rozmiar szkód, np. śliskie drogi, słabo oświetlone schody czy stara instalacja elektryczna. Tu źródłem zagrożenia nie są cechy obiektu, lecz postawa i decyzje ubezpieczonego.",
+     "o4": "„Ryzyko finansowe” to nazwa kategorii ryzyka, a nie zjawiska polegającego na tym, że ubezpieczony po zawarciu umowy zmienia swoje zachowanie, bo liczy na ochronę. Ten mechanizm ma własną nazwę – pokusa nadużycia, czyli ryzyko moralne w szerokim znaczeniu."
+    },
+    "sources": [
+     {
+      "act": "M. Romanowski, „Umowa ubezpieczenia w Kodeksie cywilnym fasadą umowy nazwanej”, Wiadomości Ubezpieczeniowe (PIU) nr 1/2025, DOI 10.33995/wu2025.1.1",
+      "slug": null,
+      "provision": "s. 14–16 – fragment o hazardzie moralnym (pokusie nadużycia): definicja ekonomiczna, ujawnianie się po zawarciu umowy, hazard moralny ex ante i ex post, „tendencja do mniejszej dbałości”",
+      "url": "https://piu.org.pl/wp-content/uploads/2025/05/WU-2025-01_01_Romanowski.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Pytania egzaminacyjne z zakresu ubezpieczeń – zestaw I z kluczem odpowiedzi, egzamin dla kandydatów na brokerów z 2.07.2024 r.",
+      "slug": null,
+      "provision": "pyt. 58 („Hazard moralny to:”) wraz z kluczem odpowiedzi",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Zestaw_I_ubezpieczenia_02_07_2024_89822.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Pytania egzaminacyjne z zakresu ubezpieczeń – zestaw I z kluczem odpowiedzi, egzamin dla kandydatów na brokerów z 26.09.2023 r.",
+      "slug": null,
+      "provision": "pyt. 9 („Hazard motywacyjny to:”) wraz z kluczem odpowiedzi",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/26_09_2023_ubezpieczenia_zestaw_I_84163.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Risk Management for Enterprises and Individuals (otwarty podręcznik, Saylor Academy)",
+      "slug": null,
+      "provision": "rozdz. 1.5 „Perils and Hazards” – physical hazards, moral hazards, morale hazards",
+      "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-05-perils-and-hazards.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Risk Management for Enterprises and Individuals (otwarty podręcznik, Saylor Academy)",
+      "slug": null,
+      "provision": "rozdz. 1.4 „Types of Risks—Risk Exposures” – część „Catastrophic Loss Exposure and Fundamental or Systemic Pure Risk”",
+      "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s05-04-types-of-risks-risk-exposures.html",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź (ryzyko moralne / pokusa nadużycia) jest jedyną pasującą opcją i zgadza się z q_000641. Sprawdzono: Romanowski, WU 1/2025, s. 14–16 (definicja ekonomiczna hazardu moralnego, „zwane w Polsce zwodniczo pokusą nadużycia”, ujawnianie się po zawarciu umowy w okresie trwania ochrony, „tendencję do mniejszej dbałości”, hazard ex ante / ex post; DOI 10.33995/wu2025.1.1) – cytaty wierne; klucze KNF obejrzane na stronach z kluczem: 2.07.2024 zestaw I pyt. 58 – C (negatywne tendencje charakteru ubezpieczonego), 26.09.2023 zestaw I pyt. 9 – B (subiektywna reakcja wywołana świadomością istnienia ochrony); Saylor rozdz. 1.5 (physical hazards: slippery roads, poorly lit stairwells, old wiring; moral vs morale hazard) i rozdz. 1.4 (catastrophic risk = concentration of strong, positively correlated risk exposures, such as many homes in the same location) – zgodne. Wszystkie URL działają. Forma poprawna: summary 1 zdanie, whyCorrect 5 zdań, trzy pozostałe opcje omówione, brak odwołań do liter."
+    }
+   }
+  },
+  {
+   "id": "q_000076",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Całkowitą energię cieplną (obciążenie ogniowe) oblicza się, mnożąc gęstość obciążenia ogniowego przez powierzchnię strefy: 1200 MJ/m² × 500 m² = 600 000 MJ.",
+    "whyCorrect": "Gęstość obciążenia ogniowego to energia cieplna wyrażona w megadżulach (MJ), która może powstać przy spaleniu materiałów palnych znajdujących się w strefie pożarowej, przypadająca na jeden metr kwadratowy jej powierzchni – stąd jednostka MJ/m². Tak definiuje ją i oblicza (według normy PN-B-02852: suma iloczynów masy materiałów i ich ciepła spalania podzielona przez powierzchnię rzutu) raport z obliczeń gęstości obciążenia ogniowego opublikowany na gov.pl. Obowiązujące rozporządzenie w sprawie warunków technicznych (Dz.U. 2026 poz. 1579) w § 217 ust. 2 pkt 2 lit. a nakazuje ustalać tę gęstość według Polskich Norm, a jego załącznik nr 1 wskazuje normę PN-B-02852:2001. Skoro gęstość to energia podzielona przez powierzchnię, całkowitą energię otrzymuje się odwrotnie – mnożąc gęstość przez powierzchnię: 1200 MJ/m² × 500 m² = 600 000 MJ. Jednostki się zgadzają: metry kwadratowe się skracają i zostają same megadżule.",
+    "whyOthersWrong": {
+     "o1": "Wynik 2,4 MJ to iloraz 1200 i 500, a dzielenie gęstości przez powierzchnię nie ma sensu fizycznego (jednostki się nie zgadzają). Całkowita energia w strefie nie może być mniejsza od energii przypadającej na jeden metr kwadratowy (1200 MJ).",
+     "o3": "Wynik 1700 MJ to suma 1200 i 500, a nie można dodawać wielkości wyrażonych w różnych jednostkach (MJ/m² i m²). Taki wynik nie ma znaczenia fizycznego.",
+     "o4": "Wynik 60 000 MJ jest dziesięciokrotnie za mały – to błąd o jedno zero przy mnożeniu. Prawidłowo 1200 × 500 = 600 000."
+    },
+    "sources": [
+     {
+      "act": "Raport z obliczeń gęstości obciążenia ogniowego (opracowanie rzeczoznawcy ds. zabezpieczeń przeciwpożarowych dla Ministerstwa Przedsiębiorczości i Technologii, grudzień 2019 r., opublikowane na gov.pl)",
+      "slug": null,
+      "provision": "pkt 5 „Pojęcia i zasady dotyczące obliczania gęstości obciążenia ogniowego” i pkt 7 (wzór z PN-B-02852)",
+      "url": "https://www.gov.pl/attachment/86283683-87a1-43db-8199-62080e38b68d",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+      "slug": null,
+      "provision": "§ 217 ust. 2 pkt 2 lit. a oraz załącznik nr 1 (PN-B-02852:2001)",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Rachunek poprawny (1200 × 500 = 600 000 MJ; 2,4 = iloraz, 1700 = suma, 60 000 = błąd o rząd wielkości). Raport na gov.pl (grudzień 2019, dla MPiT): definicja gęstości obciążenia ogniowego i wzór Qd = Σ(Qci·Gi)/F zgodne z opisem. § 217 ust. 2 pkt 2 lit. a rozp. Dz.U. 2026 poz. 1579 oraz pozycja PN-B-02852:2001 w załączniku nr 1 potwierdzone; akt obowiązuje od 1.12.2026. URL działają."
+    }
+   }
+  },
+  {
+   "id": "q_000103",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zabezpieczenie pasywne (bierne) to element konstrukcji budynku, który sam, bez uruchamiania czegokolwiek, ogranicza rozprzestrzenianie się pożaru – takim zabezpieczeniem jest ściana oddzielenia przeciwpożarowego o wymaganej odporności ogniowej.",
+    "whyCorrect": "Zabezpieczenia pasywne są częścią budynku i działają stale, samą swoją obecnością: przez określony czas powstrzymują przejście ognia i dymu, nie wymagając wykrycia pożaru ani uruchomienia żadnego urządzenia. Ściana oddzielenia przeciwpożarowego dzieli budynek na strefy pożarowe – według § 238 ust. 1 rozporządzenia w sprawie warunków technicznych (Dz.U. 2026 poz. 1579) strefę pożarową stanowi budynek albo jego część oddzielona elementami oddzielenia przeciwpożarowego lub pasem wolnego terenu. PZU w poradniku „Ryzyko pożaru” omawia ściany przeciwpożarowe jako „wydzielenia pożarowe konstrukcyjne”, odrębnie od systemu sygnalizacji pożaru, hydrantów i stałych urządzeń gaśniczych. Odporność ogniowa oznacza czas, przez jaki taka ściana zachowuje swoje właściwości ochronne w czasie pożaru – dlatego musi ona spełniać wymagane parametry.",
+    "whyOthersWrong": {
+     "o1": "Automatyczna instalacja tryskaczowa musi zadziałać (tryskacz otwiera się i podaje wodę), więc jest zabezpieczeniem aktywnym. Rozporządzenie o ochronie przeciwpożarowej budynków (§ 2 ust. 1 pkt 9) zalicza stałe urządzenia gaśnicze do urządzeń przeciwpożarowych, czyli urządzeń służących m.in. do wykrywania i zwalczania pożaru.",
+     "o2": "System sygnalizacji pożaru z czujkami dymu aktywnie wykrywa pożar i uruchamia alarm, więc jest zabezpieczeniem aktywnym. Urządzenia systemu sygnalizacji pożarowej są wymienione wśród urządzeń przeciwpożarowych w § 2 ust. 1 pkt 9 rozporządzenia o ochronie przeciwpożarowej budynków.",
+     "o3": "Sieć hydrantów wewnętrznych służy do gaszenia i działa dopiero po uruchomieniu i podaniu wody, więc jest zabezpieczeniem aktywnym. Hydranty wewnętrzne również są wymienione w wykazie urządzeń przeciwpożarowych w § 2 ust. 1 pkt 9 rozporządzenia o ochronie przeciwpożarowej budynków."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 czerwca 2010 r. w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów (t.j. Dz.U. 2023 poz. 822, zm. Dz.U. 2024 poz. 1716 i Dz.U. 2026 poz. 1276)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 9",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/822/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+      "slug": null,
+      "provision": "§ 238 ust. 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU, „Ryzyko pożaru – poradnik dla przedsiębiorców” (materiał marketingowy, 2024)",
+      "slug": null,
+      "provision": "pkt 2 „Wydzielenia pożarowe konstrukcyjne” oraz części II–V (SSP, hydranty, stałe urządzenia gaśnicze)",
+      "url": "https://pzu.pl/_fileserver/item/1548185",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; odpowiedź pewna. Sprawdzono: § 2 ust. 1 pkt 9 rozp. MSWiA z 7.06.2010 r. (t.j. Dz.U. 2023 poz. 822, status obowiązujący; zmiany Dz.U. 2024 poz. 1716 – § 3, § 4, § 28a, § 37, załączniki – oraz Dz.U. 2026 poz. 1276 – § 4, zał. nr 1a – nie dotyczą § 2) rzeczywiście wymienia stałe urządzenia gaśnicze, urządzenia systemu sygnalizacji pożarowej i hydranty wewnętrzne jako urządzenia służące do zapobiegania powstaniu, wykrywania, zwalczania pożaru lub ograniczania jego skutków; § 238 ust. 1 rozp. Dz.U. 2026 poz. 1579 (w mocy od 1.12.2026) – brzmienie zgodne z parafrazą; poradnik PZU – pkt 2 „Wydzielenia pożarowe konstrukcyjne” (ściany przeciwpożarowe) oraz części II–V – zgodne. URL działają. Forma poprawna (summary 1 zdanie, whyCorrect 4 zdania, bez liter). Drobne: rok „2024” w opisie źródła PZU nie wynika z dokumentu (brak daty w treści; metadane PDF: 30.10.2023)."
+    }
+   }
+  },
+  {
+   "id": "q_000113",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy zapasach mocno wahających się w ciągu roku najlepsza jest polisa obrotowa z deklaracjami (w OWU nazywana ubezpieczeniem na sumy zmienne): limit ustala się na najwyższy przewidywany stan, a składkę rozlicza według zgłaszanych, rzeczywistych stanów zapasów.",
+    "whyCorrect": "W tym systemie suma ubezpieczenia jest ustalana na poziomie przewidywanej maksymalnej wartości zapasów, więc nawet przy stanie 10 mln zł nie grozi niedoubezpieczenie, czyli sytuacja, w której suma ubezpieczenia jest niższa od wartości mienia, a odszkodowanie zostaje proporcjonalnie obniżone. Składka nie jest jednak liczona od maksimum przez cały rok: przy zawarciu umowy płaci się składkę zaliczkową, a po zakończeniu okresu ubezpieczenia rozlicza się ją na podstawie raportu ubezpieczającego o średnich miesięcznych stanach zapasów. Przykładowo Chubb w OWU Mienia od Wszystkich Ryzyk (I/2026) definiuje „system ubezpieczenia na sumy zmienne” w § 2 pkt 16, dopuszcza go dla środków obrotowych w § 7 ust. 3, a zasady rozliczenia składki opisuje w § 11 ust. 2. Warto pamiętać, że w tych OWU składka zaliczkowa nie podlega zwrotowi (§ 11 ust. 2 pkt 3) – ubezpieczający dopłaca różnicę, gdy średnie stany okażą się wyższe od założonych, dlatego zaliczkę ustala się rozsądnie, a nie od maksimum.",
+    "whyOthersWrong": {
+     "o1": "Polisa na sumy stałe z sumą równą maksymalnemu stanowi chroni przed niedoubezpieczeniem, ale składka jest iloczynem stawki i sumy ubezpieczenia (§ 11 ust. 1 OWU Chubb), więc ubezpieczający płaci przez cały rok od 10 mln zł, choć przez większość czasu zapasy są niższe. To właśnie nadpłata składki, której pytanie każe uniknąć.",
+     "o2": "Kilka następujących po sobie polis krótkoterminowych nie dopasowuje się samoczynnie do bieżących stanów: jeżeli zapasy wzrosną w trakcie trwania którejś z nich, suma może okazać się za niska. Każda polisa wymaga też osobnego zawarcia, a całość zależy od trafnego przewidzenia wahań.",
+     "o4": "W systemie pierwszego ryzyka nie stosuje się proporcjonalnego obniżenia odszkodowania (§ 16 ust. 2 OWU Chubb), ale suma ubezpieczenia – jeżeli nie umówiono się inaczej – stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Przy sumie równej średniemu stanowi, a zapasach sięgających 10 mln zł, większa szkoda zostanie pokryta tylko do wysokości tej sumy; ponadto w tych OWU system pierwszego ryzyka przewidziano tylko dla wybranych kategorii mienia, a nie dla środków obrotowych (§ 7 ust. 4)."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE, Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13.02.2026 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 14–16, § 7 ust. 1, 3 i 4, § 11 ust. 1 i 2, § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; odpowiedź pewna (rodzeństwo q_000819 opisuje tę samą polisę obrotową z deklaracją; q_001278 z kluczem: środki obrotowe ubezpiecza się zazwyczaj na sumy zmienne). OWU Chubb Mienia od Wszystkich Ryzyk I/2026 (umowy od 13.02.2026) sprawdzone: § 2 pkt 14–16, § 7 ust. 3–4, § 11 ust. 1 (składka = stawka × suma), § 11 ust. 2 (składka zaliczkowa, rozliczenie do 30 dni po okresie według średnich miesięcznych stanów, dopłata różnicy, zaliczka bezzwrotna), § 16 ust. 2 (brak proporcji przy pierwszym ryzyku) – zgodne z opisem; art. 824 § 1 k.c. (t.j. Dz.U. 2026 poz. 795, obowiązuje) przytoczony z zastrzeżeniem „jeżeli nie umówiono się inaczej”. URL działają. Forma poprawna (whyCorrect 4 zdania). Drobne (redakcyjne): końcówka whyCorrect „zaliczkę ustala się rozsądnie, a nie od maksimum” jest mniej ścisła niż § 11 ust. 2 pkt 1 OWU – składka zaliczkowa to wskazany w polisie procent składki należnej, liczonej od zadeklarowanej (maksymalnej) sumy ubezpieczenia."
+    }
+   }
+  },
+  {
+   "id": "q_000201",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "needs_review",
+   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
+   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – Odpowiedź 100 mln zł jest najlepiej uzasadniona, ale źródła jej nie rozstrzygają: brak klucza KNF, a przy innych konwencjach wychodzi 60 mln zł (stałe 10 m dr. Sikory; 8 m z § 283 ust. 1 WT) albo 125 mln zł (MPL jako całkowita zawodność także zabezpieczeń biernych – dr Sikora 16.03.2026: „Scenariusz Maximum Possible Loss (MPL) zakłada ich całkowitą zawodność”, gdzie do biernych zalicza „odległości między budynkami większe niż ich wysokość”). Status musi być „do sprawdzenia”, nie „confirmed”. Tekst tego nie ukrywa („najpewniej zakłada”, „wynik zależy jednak od przyjętej definicji…”, brak klucza KNF), więc nie przesądza zbyt mocno. Sprawdzone w źródłach: Dz.U. 2026 poz. 1579 (pobrany PDF) – § 238 ust. 1 (strefa pożarowa = budynek oddzielony pasem wolnego terenu nie węższym niż odległość z § 283 ust. 1–7), § 283 ust. 1 (tabela 8/15/20 m według ZL/IN/PM i gęstości obciążenia ogniowego, bez wysokości), ust. 2–4 (+50%/+100%), ust. 6–7 (−25%/−50% przy stałych samoczynnych urządzeniach gaśniczych wodnych), § 220 ust. 1 (ZL/PM/IN), § 395 (wejście w życie 1.12.2026; brak późniejszych zmian w wykazie DU 2026) – zgodne z tekstem; rachunek 15 m × 0,75 = 11,25 m poprawny. VdS 2234 pkt 3.3 („Mindestabstand zwischen Gebäuden mit einer Gebäudehöhe von 5 m bis 20 m gleich der Höhe des höheren Gebäudes”; Komplex jako „Grundlage zur Beurteilung des wahrscheinlichen Höchstschadens”), Korn (MFL: „significant firewall or space separation”; MPL „more akin to the MFL”), WTW (S. Sølvsten, K. Herwig, 11.03.2022; „impassable obstacles”), PZU (ponad 20 m – odrębne strefy, poniżej – ocena indywidualna), dr Sikora 6.05.2025 („sakramentalne” 10 m) i 16.03.2026 – zgodne; wszystkie URL działają. Rachunek: A+B = 100 mln zł (12 m < 20 m), C osobno 25 mln zł (65 m i 60 m), MPL = 100 mln zł – poprawny. whyCorrect ma 6 zdań, bez odwołań do liter opcji (A/B/C to nazwy budynków z treści pytania). Drobne (bez wpływu na poprawność): (1) przykłady przy TestyNaBrokera („np. tryskacze”, „np. ściany ogniowe i odstępy między budynkami”) dopisał autor – tabela TnB w wierszu MPL podaje tylko „żadne nie działają” / „działają w ograniczony sposób”; (2) „maleje o 25%… gdy… ma jeden z budynków” upraszcza § 283 ust. 6–7, które tylko dopuszczają zmniejszenie i wymagają urządzeń we wszystkich strefach pożarowych przylegających do danej ściany; (3) o4 nie nazywa pułapki, z której bierze się 40 mln zł (uznanie, że tryskacze ochronią budynek A) – samo uzasadnienie jest poprawne przy każdej konwencji; (4) zdania whyCorrect są bardzo długie (zwłaszcza 3.), co utrudnia lekturę.",
+   "explanation": {
+    "summary": "Przy kryterium, które pytanie najpewniej zakłada (budynki są oddzielone, gdy odstęp między nimi jest co najmniej równy wysokości wyższego z nich), i z pominięciem tryskaczy budynki A i B (12 m od siebie) tworzą jeden obszar pożarowy wart 100 mln zł, a budynek C, oddalony o 60–65 m, jest odrębny – dlatego uproszczony MPL wynosi 100 mln zł.",
+    "whyCorrect": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to scenariusz najgorszego przypadku: według M. Korna (Risk & Insurance) jest zbliżony do scenariusza MFL (Maximum Foreseeable Loss, maksymalna przewidywalna szkoda), w którym tryskacze nie działają, a pożar zatrzymuje dopiero znacząca ściana ogniowa lub odstęp między budynkami, a według artykułu WTW ogień pali się, dopóki nie wyczerpie materiału palnego albo nie zatrzymają go przeszkody nie do przejścia. Tryskacze w budynku A nie zmniejszają więc szacunku (także serwis TestyNaBrokera przyjmuje dla MPL, że nie działa żadne zabezpieczenie aktywne, np. tryskacze, a pasywne, np. ściany ogniowe i odstępy między budynkami, działają w ograniczony sposób), a o wyniku decyduje to, które budynki są skutecznie oddzielone – przy czym przepisy nie określają, jak liczyć MPL, a kryteria oddzielenia nie są jednolite. Warunki techniczne (§ 238 ust. 1 w związku z § 283 ust. 1–7 rozporządzenia z 20 listopada 2026 r., Dz.U. 2026 poz. 1579) uznają budynek za odrębną strefę pożarową (część zabudowy wydzieloną tak, by pożar nie przeszedł dalej), jeśli od sąsiedniego dzieli go pas wolnego terenu nie węższy niż wymagana odległość, która nie zależy od wysokości budynków: według tabeli wynosi od 8 do 20 m, zależnie od rodzaju budynków (np. mieszkalne, produkcyjno-magazynowe) i gęstości obciążenia ogniowego (ilości ciepła, jaką mogą wydzielić materiały palne na 1 m² powierzchni), rośnie przy ścianach lub dachach słabiej chroniących przed ogniem i maleje o 25%, gdy stałe samoczynne urządzenia gaśnicze wodne (np. tryskacze) ma jeden z budynków, albo o 50%, gdy mają je oba – tego skrócenia w MPL się nie uwzględnia, bo zakłada się, że tryskacze zawiodą. Pytanie nie podaje rodzaju budynków ani obciążenia ogniowego, podaje natomiast ich wysokości, co wskazuje na regułę taką jak w wytycznych niemieckich ubezpieczycieli VdS 2234 (pkt 3.3, gdzie służy ona do wyznaczania kompleksów, czyli grup budynków oddzielonych od innych, przy ocenie prawdopodobnej szkody maksymalnej): budynki o wysokości od 5 do 20 m są oddzielone przestrzennie, jeśli odstęp między nimi jest co najmniej równy wysokości wyższego z nich. Odstęp między A i B (12 m) jest mniejszy od wysokości budynku A (20 m), więc przy tym kryterium pożar może przenieść się między nimi i trzeba je liczyć łącznie: 60 + 40 = 100 mln zł. Budynek C, oddalony o 65 m od A i 60 m od B, jest oddzielony także według poradnika PZU „Ryzyko pożaru” (odrębne strefy pożarowe przy odległości ponad 20 m) i tworzy osobny obszar wart 25 mln zł, więc MPL to wartość największego obszaru, czyli 100 mln zł – wynik zależy jednak od przyjętej definicji MPL i kryterium oddzielenia, a KNF nie opublikowała klucza do tego pytania.",
+    "whyOthersWrong": {
+     "o1": "Kwota 60 mln zł to wartość samego budynku A, czyli założenie, że A jest oddzielony od B. Przy odstępie 12 m i wysokości A wynoszącej 20 m kryterium VdS nie jest spełnione – 60 mln zł wyszłoby tylko przy łagodniejszym kryterium, np. stałym odstępie 10 m, o którym wspomina dr P. Sikora, albo podstawowej odległości 8 m z tabeli w § 283 ust. 1 warunków technicznych (m.in. między budynkami mieszkalnymi, inwentarskimi i produkcyjno-magazynowymi, jeśli w tych ostatnich gęstość obciążenia ogniowego nie przekracza 1000 MJ/m²), do której zastosowania pytanie nie daje danych. Tryskacze w A nie mogą tu pomóc – ani same, ani przez skrócenie wymaganej odległości o 25% z § 283 ust. 6 (np. z 15 m do 11,25 m, czyli poniżej 12 m) – bo w MPL nie uwzględnia się zabezpieczeń aktywnych.",
+     "o3": "Kwota 125 mln zł to suma wartości wszystkich trzech budynków, czyli założenie, że spłonie cała lokalizacja. Pomija ona to, że budynek C jest oddalony od pozostałych o 60–65 m; taki wynik dałoby tylko założenie, że w MPL zawodzą także odległości między budynkami (tak MPL opisuje dr P. Sikora), tymczasem podanie w pytaniu odległości i wysokości budynków wskazuje, że mają one znaczenie dla wyniku.",
+     "o4": "Kwota 40 mln zł to wartość samego budynku B. Nie jest to największy obszar – budynek B nie jest oddzielony od A, więc trzeba je liczyć razem, a nawet sam budynek A jest od niego droższy."
+    },
+    "sources": [
+     {
+      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+      "slug": null,
+      "provision": "opis scenariuszy MFL oraz MPL (Maximum Possible Loss „more akin to the MFL”; tryskacze nie działają, pożar zatrzymuje ściana ogniowa lub odstęp)",
+      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions: „Possible Maximum Loss (PML)” / Maximum Possible Loss (MPL)",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+      "slug": null,
+      "provision": "tabela „Hierarchia EML/PML/MPL” (wiersz MPL)",
+      "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+      "slug": null,
+      "provision": "§ 238 ust. 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+      "slug": null,
+      "provision": "§ 283 ust. 1–7",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+      "slug": null,
+      "provision": "§ 220 ust. 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "VdS 2234:2012-07 (06) „Brand- und Komplextrennwände – Merkblatt für die Anordnung und Ausführung” (z uzupełnieniem VdS 2234-S1:2018-01), VdS Schadenverhütung",
+      "slug": null,
+      "provision": "pkt 3.3 „Komplex” – räumliche Komplextrennung (odstęp równy wysokości wyższego budynku dla budynków 5–20 m; kompleks jako podstawa oceny „wahrscheinlicher Höchstschaden”)",
+      "url": "https://vds.de/fileadmin/Website_Content_Images/VdS_Publikationen/vds_2234_web.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU, „Ryzyko pożaru – poradnik dla przedsiębiorców” (materiał marketingowy)",
+      "slug": null,
+      "provision": "rozdz. I – „Wydzielenia pożarowe przestrzenne” (odległość ponad 20 m; poniżej 20 m ocena indywidualna)",
+      "url": "https://pzu.pl/_fileserver/item/1548185",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+      "slug": null,
+      "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (MPL – całkowita zawodność zabezpieczeń aktywnych i pasywnych, w tym odległości między budynkami)",
+      "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Test egzaminacyjny z dnia 22 kwietnia 2025 r. – część I – wskaźnik PML i EML”, blog.drpawelsikora.pl, 06.05.2025",
+      "slug": null,
+      "provision": "omówienie pytania nr 23 („sakramentalne” 10 m odległości między budynkami)",
+      "url": "https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź 100 mln zł jest najlepiej uzasadniona, ale źródła jej nie rozstrzygają: brak klucza KNF, a przy innych konwencjach wychodzi 60 mln zł (stałe 10 m dr. Sikory; 8 m z § 283 ust. 1 WT) albo 125 mln zł (MPL jako całkowita zawodność także zabezpieczeń biernych – dr Sikora 16.03.2026: „Scenariusz Maximum Possible Loss (MPL) zakłada ich całkowitą zawodność”, gdzie do biernych zalicza „odległości między budynkami większe niż ich wysokość”). Status musi być „do sprawdzenia”, nie „confirmed”. Tekst tego nie ukrywa („najpewniej zakłada”, „wynik zależy jednak od przyjętej definicji…”, brak klucza KNF), więc nie przesądza zbyt mocno. Sprawdzone w źródłach: Dz.U. 2026 poz. 1579 (pobrany PDF) – § 238 ust. 1 (strefa pożarowa = budynek oddzielony pasem wolnego terenu nie węższym niż odległość z § 283 ust. 1–7), § 283 ust. 1 (tabela 8/15/20 m według ZL/IN/PM i gęstości obciążenia ogniowego, bez wysokości), ust. 2–4 (+50%/+100%), ust. 6–7 (−25%/−50% przy stałych samoczynnych urządzeniach gaśniczych wodnych), § 220 ust. 1 (ZL/PM/IN), § 395 (wejście w życie 1.12.2026; brak późniejszych zmian w wykazie DU 2026) – zgodne z tekstem; rachunek 15 m × 0,75 = 11,25 m poprawny. VdS 2234 pkt 3.3 („Mindestabstand zwischen Gebäuden mit einer Gebäudehöhe von 5 m bis 20 m gleich der Höhe des höheren Gebäudes”; Komplex jako „Grundlage zur Beurteilung des wahrscheinlichen Höchstschadens”), Korn (MFL: „significant firewall or space separation”; MPL „more akin to the MFL”), WTW (S. Sølvsten, K. Herwig, 11.03.2022; „impassable obstacles”), PZU (ponad 20 m – odrębne strefy, poniżej – ocena indywidualna), dr Sikora 6.05.2025 („sakramentalne” 10 m) i 16.03.2026 – zgodne; wszystkie URL działają. Rachunek: A+B = 100 mln zł (12 m < 20 m), C osobno 25 mln zł (65 m i 60 m), MPL = 100 mln zł – poprawny. whyCorrect ma 6 zdań, bez odwołań do liter opcji (A/B/C to nazwy budynków z treści pytania). Drobne (bez wpływu na poprawność): (1) przykłady przy TestyNaBrokera („np. tryskacze”, „np. ściany ogniowe i odstępy między budynkami”) dopisał autor – tabela TnB w wierszu MPL podaje tylko „żadne nie działają” / „działają w ograniczony sposób”; (2) „maleje o 25%… gdy… ma jeden z budynków” upraszcza § 283 ust. 6–7, które tylko dopuszczają zmniejszenie i wymagają urządzeń we wszystkich strefach pożarowych przylegających do danej ściany; (3) o4 nie nazywa pułapki, z której bierze się 40 mln zł (uznanie, że tryskacze ochronią budynek A) – samo uzasadnienie jest poprawne przy każdej konwencji; (4) zdania whyCorrect są bardzo długie (zwłaszcza 3.), co utrudnia lekturę."
+    }
+   }
+  },
+  {
+   "id": "q_000220",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "needs_review",
+   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+   "reviewNote": "Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie.",
+   "explanation": {
+    "summary": "Scenariusz, w którym jedyne zabezpieczenie aktywne – instalacja tryskaczowa – w ogóle nie zadziała, a pożar ograniczają już tylko oddzielenia budowlane i odległości, najpewniej odpowiada standardowi MPL (Maximum Possible Loss), choć pytanie jest sporne, bo część źródeł nazywa taki scenariusz PML.",
+    "whyCorrect": "Scenariusze szkody maksymalnej różnią się tym, jak pesymistycznie zakłada się działanie zabezpieczeń aktywnych (urządzeń, które muszą zadziałać w chwili pożaru, np. tryskaczy) i pasywnych (elementów budynku, które same ograniczają pożar, np. ścian oddzielenia przeciwpożarowego): im mniej z nich „działa”, tym wyższa szacowana strata. Według M. Korna (Risk & Insurance, 2018) PML to strata przy częściowym upośledzeniu ochrony – zwykle tylko jednej instalacji tryskaczowej, np. przy zamkniętym zaworze – ale nie przy całkowitym wyłączeniu wszystkich systemów ochrony; w scenariuszu najgorszym (MFL) tryskacze nie działają wcale, a pożar zatrzymuje dopiero istotna ściana ogniowa albo odległość, i temu scenariuszowi najbliższy jest Maximum Possible Loss. W pytaniu tryskacze są jedynym zabezpieczeniem aktywnym i nie działają w ogóle, więc nie zostaje żadna ochrona aktywna – to całkowita, a nie częściowa awaria. Serwis TestyNaBrokera (1.05.2026) podaje – na podstawie odpowiedzi KNF na odwołanie przekazanej przez zdających – że opis z niemal identycznych pytań (egzaminy z lipca 2025 r. i lutego 2026 r.) należy rozumieć jako całkowitą awarię instalacji tryskaczowej, i dlatego przyjmuje odpowiedź MPL; zastrzega jednak, że w lipcu 2025 r. mogła być uznawana także odpowiedź PML, a do żadnego z tych pytań KNF nie opublikowała klucza. W roboczej tabeli tego serwisu PML oznacza, że większość zabezpieczeń aktywnych działa, a część zawodzi, a MPL – że nie działa żadne zabezpieczenie aktywne, a pasywne działają w ograniczony sposób.",
+    "whyOthersWrong": {
+     "o1": "EML (Estimated Maximum Loss) w ujęciu polskich omówień egzaminu (dr P. Sikora, TestyNaBrokera) i austriackiej encyklopedii VersicherungsWiki zakłada działanie zabezpieczeń, w tym tryskaczy, więc nie pasuje do scenariusza, w którym instalacja tryskaczowa w ogóle nie działa. Część definicji zagranicznych (londyńska definicja ROA opisana w artykule WTW) zakłada co prawda w EML awarię tryskaczy, ale omówienia egzaminu z niej nie korzystają.",
+     "o2": "PML (Probable Maximum Loss) według M. Korna i tabeli TestyNaBrokera zakłada tylko częściowe upośledzenie ochrony aktywnej, np. niesprawność jednej z instalacji tryskaczowych, a nie całkowitą utratę jedynego zabezpieczenia aktywnego. Część źródeł definiuje jednak PML jako scenariusz, w którym nie działają zabezpieczenia aktywne, a działają pasywne (dr P. Sikora; podobnie artykuł WTW, według którego w PML nieskuteczne są podstawowe zabezpieczenia, takie jak tryskacze i sygnalizacja pożaru) – przy takim podejściu tę odpowiedź dałoby się bronić, dlatego pytanie jest sporne.",
+     "o4": "NLE (Normal Loss Expectancy) to strata oczekiwana w normalnych warunkach, gdy wszystkie zabezpieczenia są sprawne i działają zgodnie z założeniami (tak M. Korn i artykuł WTW). To przeciwieństwo scenariusza, w którym tryskacze w ogóle nie działają."
+    },
+    "sources": [
+     {
+      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+      "slug": null,
+      "provision": "opis scenariuszy NLE, PML, MFL, EML i MPL",
+      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+      "slug": null,
+      "provision": "omówienie pytań 2025_7_id13 i 2026_02_id46 (tryskacze na połowie powierzchni), część „Ważny niuans: niespójność między 2025 a 2026” oraz tabela „Hierarchia EML/PML/MPL”",
+      "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+      "slug": null,
+      "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” – omówienie pytania nr 46 (definicje EML, PML, MPL)",
+      "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions: „Normal Loss Expectancy (NLE)”, „Estimated Maximum Loss (EML)”, „Probable Maximum Loss (PML)”",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami)",
+      "url": "https://www.versicherungswiki.at/eml/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none – tekst rzetelny i nie zawyża pewności. MPL to najlepiej uzasadniona odpowiedź (całkowita awaria jedynego zabezpieczenia aktywnego; przeredagowanie spornych pytań q_000731 i q_000473; spójne z q_000297 z tego samego egzaminu, gdzie PML = większość zabezpieczeń aktywnych działa, część może zawieść, oraz z q_000583), ale brak klucza KNF i definicje są sprzeczne (dr Sikora i WTW: niedziałające tryskacze = PML; ROA: awaria tryskaczy także w EML) – do sprawdzenia. Źródła zgodne z opisem: Korn (PML: „some impairment to normally only one sprinkler system, but not total shutdown of all protection systems”; MFL; Maximum Possible Loss „more akin to the MFL”; NLE), wpis TnB z 1.05.2026 (odpowiedź KNF na odwołanie przekazana przez zdających, zastrzeżenie o lipcu 2025 r., tabela-obraz: PML – większość działa, część zawodzi; MPL – żadne nie działają, pasywne w ograniczony sposób), dr Sikora 16.03.2026 (pyt. 46 – dwie prawidłowe odpowiedzi; EML – działają jedne i drugie), WTW Appendix 1 (NLE, EML wg ROA, PML), VersicherungsWiki (EML – działające tryskacze). URL działają (kopia WTW w web.archive.org odpowiada 200, sporadycznie 429). Forma poprawna: summary 1 zdanie, whyCorrect 5 zdań, bez liter."
+    }
+   }
+  },
+  {
+   "id": "q_000223",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Instalacja tryskaczowa, system sygnalizacji pożarowej, pompy i hydranty wewnętrzne to zabezpieczenia aktywne, czyli urządzenia, które muszą zadziałać (wykryć lub gasić pożar), w odróżnieniu od pasywnych elementów budynku, takich jak ściany oddzielenia przeciwpożarowego.",
+    "whyCorrect": "Zabezpieczenia aktywne to urządzenia i instalacje, które w razie pożaru muszą się uruchomić – samoczynnie albo ręcznie – aby wykryć ogień, zaalarmować lub go zwalczać. Rozporządzenie o ochronie przeciwpożarowej budynków (§ 2 ust. 1 pkt 9) wymienia wśród „urządzeń przeciwpożarowych”, służących do wykrywania, zwalczania pożaru lub ograniczania jego skutków, m.in. stałe urządzenia gaśnicze (takie jak tryskacze), urządzenia systemu sygnalizacji pożarowej, hydranty wewnętrzne i pompy w pompowniach przeciwpożarowych – czyli dokładnie elementy z pytania. Zabezpieczenia pasywne działają inaczej: są częścią konstrukcji budynku i ograniczają pożar samą swoją obecnością, np. ściany oddzielenia przeciwpożarowego wyznaczające strefy pożarowe (§ 238 ust. 1 rozporządzenia w sprawie warunków technicznych z 2026 r.). Tak samo rozdziela je PZU w poradniku „Ryzyko pożaru”: osobno wydzielenia konstrukcyjne, osobno system sygnalizacji pożaru, hydranty i stałe urządzenia gaśnicze.",
+    "whyOthersWrong": {
+     "o1": "Zabezpieczenia pasywne to elementy budowlane, które ograniczają pożar bez uruchamiania czegokolwiek, np. ściany i stropy oddzielenia przeciwpożarowego. Wymienione urządzenia muszą zadziałać, więc nie są pasywne.",
+     "o2": "Zabezpieczenia organizacyjne to działania ludzi i procedury, np. kontrole bezpieczeństwa, zakaz palenia czy instrukcje postępowania. Tryskacze, system sygnalizacji, pompy i hydranty to urządzenia techniczne, a nie procedury.",
+     "o3": "Zabezpieczenia konstrukcyjne to elementy samej struktury budynku, np. ściany oddzielenia przeciwpożarowego o określonej odporności ogniowej. Wymienione instalacje są w budynku montowane, ale nie stanowią jego konstrukcji i działają dopiero po uruchomieniu."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 czerwca 2010 r. w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów (t.j. Dz.U. 2023 poz. 822, zm. Dz.U. 2024 poz. 1716 i Dz.U. 2026 poz. 1276)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 9",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/822/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+      "slug": null,
+      "provision": "§ 238 ust. 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU, „Ryzyko pożaru – poradnik dla przedsiębiorców” (materiał marketingowy, 2024)",
+      "slug": null,
+      "provision": "rozdz. I pkt 1–2 oraz części II–V (SSP, hydranty, agregaty, stałe urządzenia gaśnicze)",
+      "url": "https://pzu.pl/_fileserver/item/1548185",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 2 ust. 1 pkt 9 rozp. MSWiA z 7.06.2010 r. (t.j. Dz.U. 2023 poz. 822, obowiązuje; nowelizacje z 2024 i 2026 r. nie zmieniły § 2) rzeczywiście wymienia stałe urządzenia gaśnicze, urządzenia systemu sygnalizacji pożarowej, hydranty wewnętrzne i pompy w pompowniach przeciwpożarowych; § 238 ust. 1 rozp. Dz.U. 2026 poz. 1579 i poradnik PZU zgodne z opisem; URL działają. Parafraza celu urządzeń pomija „zapobieganie powstaniu” pożaru – bez znaczenia dla treści."
+    }
+   }
+  },
+  {
+   "id": "q_000242",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "needs_review",
+   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+   "reviewNote": "Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie.",
+   "explanation": {
+    "summary": "W ujęciu przyjmowanym w omówieniach egzaminu brokerskiego EML (Estimated Maximum Loss, szacowana maksymalna szkoda) to najłagodniejszy ze scenariuszy szkody maksymalnej: zabezpieczenia aktywne i pasywne działają zgodnie z projektem, a szacuje się największą szkodę, jakiej można realnie oczekiwać – choć część definicji zagranicznych ujmuje EML ostrzej.",
+    "whyCorrect": "W ocenie ryzyka pożarowego stosuje się kilka scenariuszy szkody maksymalnej, które różnią się założeniami co do zadziałania zabezpieczeń aktywnych (urządzeń, które muszą zadziałać w chwili pożaru, np. tryskaczy i sygnalizacji pożaru) i pasywnych (elementów budynku, które same ograniczają pożar, np. ścian oddzielenia przeciwpożarowego). Austriacka encyklopedia ubezpieczeniowa VersicherungsWiki określa EML jako prawdopodobną maksymalną szkodę przy normalnych okolicznościach i działających środkach ograniczających szkodę – np. gdy tryskacze w czasie pożaru spełniają swoje zadanie – z pominięciem nadzwyczajnych okoliczności, a inżynier Allianz Global Corporate & Specialty w opracowaniu z konferencji IChemE Hazards 29 (2019) – jako największą szkodę w normalnych warunkach, z uwzględnieniem czynników ograniczających, takich jak urządzenia zabezpieczające i fizyczne systemy ochrony. Tak samo ujmują EML polskie omówienia egzaminu: dr P. Sikora przyjmuje, że w EML działają wszystkie zabezpieczenia, a serwis TestyNaBrokera w tabeli scenariuszy – że działają wszystkie zabezpieczenia aktywne i pasywne. EML nie jest przy tym szkodą przeciętną, lecz maksymalną, ale realistyczną, czyli z pominięciem skrajnie mało prawdopodobnych zbiegów okoliczności – dlatego opis o zabezpieczeniach działających zgodnie z projektem i o maksymalnej szkodzie racjonalnie oczekiwanej najlepiej oddaje EML. Definicje rynkowe nie są jednak jednolite: według londyńskiej definicji Reinsurance Offices' Association (ROA), opisanej w artykule WTW, przy liczeniu EML zakłada się awarię tryskaczy, a szczelne ściany oddzielenia pożarowego wytrzymują, M. Korn (Risk & Insurance) stawia EML tuż poniżej najgorszego scenariusza, a do tego pytania nie ma klucza KNF.",
+    "whyOthersWrong": {
+     "o1": "Założenie, że nie zadziała żadne zabezpieczenie, ani aktywne, ani pasywne, to skrajnie pesymistyczny scenariusz – przeciwieństwo EML, z którego VersicherungsWiki, definicja ROA i M. Korn wyłączają nadzwyczajne lub rzadkie zbiegi okoliczności, a nawet według ostrej definicji ROA szczelne ściany oddzielenia pożarowego przy EML wytrzymują. Część autorów (dr P. Sikora) tak opisuje MPL, choć w innych ujęciach nawet w MPL pożar zatrzymują skuteczne oddzielenia i odległości.",
+     "o2": "Założenie, że zawodzą zabezpieczenia aktywne, a działają tylko pasywne, jest bardziej pesymistyczne niż EML w ujęciu VersicherungsWiki, Allianz i polskich omówień egzaminu: zależnie od konwencji nazywa się je PML (tak dr P. Sikora) albo MFL lub MPL (tak w tabeli serwisu TestyNaBrokera). Zbliżona do niego jest jednak londyńska definicja EML (ROA), według której przy liczeniu EML zakłada się awarię tryskaczy przy wytrzymujących ścianach oddzielenia pożarowego, dlatego pytanie pozostaje sporne.",
+     "o3": "Założenie, że zadziałają zabezpieczenia aktywne, a zawiodą pasywne, nie odpowiada żadnemu z opisywanych scenariuszy: nie zakłada tego żadna z ośmiu miar szkody zestawionych w artykule WTW. Kolejne, coraz bardziej pesymistyczne scenariusze zakładają najpierw awarię zabezpieczeń aktywnych (tryskaczy), a pożar zatrzymują dopiero oddzielenia budowlane i odległości."
+    },
+    "sources": [
+     {
+      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+      "slug": null,
+      "provision": "hasło „EML – Estimated Maximum Loss” (definicja, przykład z tryskaczami, pominięcie nadzwyczajnych okoliczności – „Normalschaden”)",
+      "url": "https://www.versicherungswiki.at/eml/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Grammatika (Allianz Global Corporate & Specialty SE), How does the Insurance Industry use the Principles of Management of Process Safety?, IChemE Hazards 29, Symposium Series No 166, 2019",
+      "slug": null,
+      "provision": "s. 1 – definicje MFL, EML i NLE („The EML is defined as the largest loss to occur under normal conditions where limiting factors… are taken into account”)",
+      "url": "https://www.icheme.org/media/19459/hazards-29-poster-11.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+      "slug": null,
+      "provision": "część „PML – po raz drugi” (EML – działają wszystkie zabezpieczenia; PML – działają bierne; Possible Maximum Loss – nie działa żadne)",
+      "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+      "slug": null,
+      "provision": "tabela „Hierarchia EML/PML/MPL” (wiersze EML, MFL, MPL)",
+      "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions (osiem miar szkody, w tym „Estimated Maximum Loss (EML)” według ROA)",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+      "slug": null,
+      "provision": "opis scenariuszy MFL, EML i MPL",
+      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych; tekst ujawnia rozbieżności (ROA, Korn) i brak klucza. Odpowiedź (działają zabezpieczenia aktywne i pasywne, maksymalna szkoda racjonalnie oczekiwana) jest najlepiej uzasadniona: VersicherungsWiki („funktionierende Schadenminderungsmaßnahmen”, przykład z tryskaczami, „Normalschaden”), Allianz / IChemE Hazards 29 („largest loss to occur under normal conditions where limiting factors… are taken into account”), dr Sikora 23.09.2025 (EML – działają wszystkie zabezpieczenia), tabela TnB; spójna z q_000297 i q_000243 z tego samego egzaminu. Definicja ROA (WTW: awaria tryskaczy, szczelne ściany wytrzymują) odpowiada jednak opcji o samych zabezpieczeniach pasywnych, a klucza KNF brak – do sprawdzenia. Cytaty sprawdzone, URL działają, summary 1 zdanie, whyCorrect 5 zdań, bez liter. Drobne: przy opcji „zadziałają aktywne, zawiodą pasywne” napisano „żadna z ośmiu miar szkody zestawionych w artykule WTW” – artykuł mówi o dziewięciu definicjach (Possible Maximum Loss i MPL liczy osobno), a dodatek 1 ma osiem haseł; sama teza (żadna miara nie zakłada działania aktywnych przy zawodności pasywnych) jest zgodna ze źródłem."
+    }
+   }
+  },
+  {
+   "id": "q_000243",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Dla tego samego obiektu MPL jest nie niższy niż PML, a PML nie niższy niż EML, bo każdy kolejny scenariusz zakłada bardziej pesymistycznie działanie zabezpieczeń, a im mniej zabezpieczeń działa, tym większa strata.",
+    "whyCorrect": "Scenariusze różnią się stopniem pesymizmu założeń, choć ich definicje nie są jednolite: według dr. P. Sikory EML zakłada działanie wszystkich zabezpieczeń, PML – zawodność zabezpieczeń aktywnych (np. tryskaczy) przy działających pasywnych (np. ścianach oddzielenia przeciwpożarowego), a MPL – zawodność wszystkich; w innych ujęciach (M. Korn, tabela serwisu TestyNaBrokera) PML to awaria tylko części zabezpieczeń aktywnych, a w MPL nie działa żadne zabezpieczenie aktywne i pożar ograniczają już tylko oddzielenia i odległości. W obu ujęciach EML zakłada najwięcej działających zabezpieczeń, PML mniej, a MPL najmniej, a im mniej zabezpieczeń „zalicza się” w scenariuszu, tym większy obszar może objąć pożar i tym wyższa szacowana strata. Także M. Korn (Risk & Insurance, 2018) stawia najwyżej scenariusz, w którym tryskacze nie działają, a pożar zatrzymuje tylko ściana ogniowa lub odległość (MFL, do którego zbliżony jest Maximum Possible Loss), a PML – niżej; EML umieszcza jednak tuż poniżej MFL, a londyńska definicja ROA (opisana w artykule WTW) zakłada w EML awarię tryskaczy, więc kolejność EML i PML zależy od konwencji. Relacja jest opisana jako „nie niższa”, a nie „wyższa”, bo w szczególnych przypadkach wartości mogą być równe – Korn podaje, że w drewnianym obiekcie bez tryskaczy NLE, PML i MFL mogą wynosić 100% wartości narażonej na szkodę.",
+    "whyOthersWrong": {
+     "o1": "Teza, że EML jest zawsze najwyższa, bo uwzględnia pełną zawodność zabezpieczeń, odwraca pojęcia: najbardziej pesymistyczne założenia (zawodność co najmniej wszystkich zabezpieczeń aktywnych) przyjmuje MPL, więc EML nie może być od niego wyższa. Nawet definicje, które ujmują EML ostrzej (ROA, Korn), wyłączają z niej rzadkie zbiegi okoliczności; według opracowania Allianz scenariusz najgorszy (MFL) jest zawsze nie niższy niż EML, a według Korna EML jest zwykle nieco niższy od MFL.",
+     "o3": "Scenariusze szkody maksymalnej szacuje się na podstawie układu obiektu, oddzieleń i zabezpieczeń, a nie przyjmuje z definicji jako sumę ubezpieczenia; suma ubezpieczenia to – jeżeli nie umówiono się inaczej – górna granica odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.), którą strony ustalają w umowie. W zakładzie z oddzielonymi budynkami nawet MPL bywa niższy od łącznej wartości mienia, bo pożar zatrzymują skuteczne oddzielenia lub odległości.",
+     "o4": "Teza, że MPL jest zawsze niższa od EML, bo uwzględnia oddzielenia ogniowe, jest błędna: oddzielenia ogniowe uwzględnia się także w EML, który zakłada działanie wszystkich zabezpieczeń, więc nie one decydują o różnicy. MPL to scenariusz najbardziej pesymistyczny, więc nie może być niższy od EML."
+    },
+    "sources": [
+     {
+      "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+      "slug": null,
+      "provision": "część „PML – po raz drugi” (definicje EML, PML, MPL)",
+      "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+      "slug": null,
+      "provision": "opis scenariuszy NLE, PML, MFL, EML i MPL oraz przykład obiektu drewnianego bez tryskaczy",
+      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+      "slug": null,
+      "provision": "tabela „Hierarchia EML/PML/MPL”",
+      "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+      "slug": null,
+      "provision": "Appendix 1 – Definitions: „Estimated Maximum Loss (EML)”, „Possible Maximum Loss (PML)”",
+      "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "M. Grammatika (Allianz Global Corporate & Specialty SE), How does the Insurance Industry use the Principles of Management of Process Safety?, IChemE Hazards 29, Symposium Series No 166, 2019",
+      "slug": null,
+      "provision": "s. 1 – definicje MFL i EML („MFL always exceeding or equalling the EML”)",
+      "url": "https://www.icheme.org/media/19459/hazards-29-poster-11.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Wybór opcji pewny – pozostałe trzy relacje są błędne w każdej konwencji (scenariusz najgorszy zawsze najwyższy; wartości nie są z definicji równe sumie ubezpieczenia). Cytaty potwierdzone: dr Sikora 23.09.2025 (EML / PML / Possible Maximum Loss), Korn (PML, MFL, EML „similar to the MFL… slightly lower”, przykład obiektu drewnianego bez tryskaczy), tabela TnB, WTW / ROA (awaria tryskaczy w EML), Allianz („MFL always exceeding or equalling the EML”), art. 824 § 1 k.c. (z zastrzeżeniem „jeżeli nie umówiono się inaczej”, obowiązuje). URL działają, summary 1 zdanie, whyCorrect 4 zdania, bez liter. Drobne (redakcyjne, bez wpływu na odpowiedź): (1) zdanie 2 whyCorrect „W obu ujęciach EML zakłada najwięcej działających zabezpieczeń” obejmuje także M. Korna, wymienionego w zdaniu 1 jako autor drugiego ujęcia, u którego EML jest zbliżony do MFL – zdanie 3 samo to prostuje („EML umieszcza jednak tuż poniżej MFL”), ale sformułowania są niespójne; (2) summary podaje relację „PML nie niższy niż EML” bez zastrzeżenia, że to konwencja przyjęta w pytaniach egzaminu (zastrzeżenie jest dopiero w whyCorrect)."
+    }
+   }
+  }
+ ]
+}

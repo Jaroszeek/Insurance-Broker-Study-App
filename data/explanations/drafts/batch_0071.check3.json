@@ -1,0 +1,21 @@
+{
+  "batch": 71,
+  "results": [
+    {
+      "id": "q_000592",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": true,
+      "problems": "Answer o4 is the best-supported one, but the sources do not settle it: no KNF key, and Warta C8042 § 7 ust. 3 allows replacement value (pkt 1) or gross book value (pkt 2, KB = initial book value with revaluations, § 2 ust. 2 pkt 32, i.e. the 'bez uwzględnienia amortyzacji' option) as equal bases, while Chubb I/2026 § 8 ust. 2 allows only replacement value. The text says this openly (not presented as settled), so status should be needs_review, not confirmed. Everything else checked against the downloaded PDFs (both HTTP 200, Chubb I/2026, Warta C8042 in force from 17.05.2026) and the law library: Chubb § 2 pkt 7, § 8 ust. 2–3, § 15 ust. 2–3, § 16 ust. 2 (10% threshold), Warta § 2 ust. 2 pkt 32–34, § 7 ust. 3 and 5, § 8 ust. 3 pkt 1 lit. a/b, art. 824 § 1 k.c., art. 28 ust. 1 pkt 1 and art. 31 ust. 1 uor (later amendments DU/2026/640, 644, 1206 do not touch them) – all exist and say what is claimed. All three other options are covered correctly. Form OK: summary 1 sentence, whyCorrect 6 sentences, no option letters. Minor only: (1) 'za młodszą płaci sumę ubezpieczenia bez potrącania zużycia' – Warta § 8 ust. 3 pkt 1 lit. a takes the sum insured as the value of the loss, which is still reduced by salvage (§ 8 ust. 5 pkt 1) and the deductible (§ 8 ust. 6 pkt 2); (2) 'wartość księgowa netto' is a market term – art. 28 ust. 1 pkt 1 uor prescribes valuation at cost or revalued amount less depreciation and impairment write-downs, it does not use that name.",
+      "suggestedFix": "Optional: '(za młodszą jako wartość szkody przyjmuje sumę ubezpieczenia bez potrącania zużycia, § 8 ust. 3 pkt 1 OWU C8042)'; in the gross-book-value-with-depreciation entry: 'wartość pomniejszona o odpisy amortyzacyjne (w praktyce: wartość księgowa netto) to wartość, w jakiej środki trwałe wycenia się na dzień bilansowy (art. 28 ust. 1 pkt 1 ustawy o rachunkowości)'. Set status needs_review."
+    },
+    {
+      "id": "q_000605",
+      "ok": true,
+      "severity": "minor",
+      "answerUncertain": false,
+      "problems": "Answer o2 is correct and the only option that fits the stem. Verified in the downloaded PDFs (HTTP 200): Warta C8042 (from 17.05.2026) § 9 ust. 2 pkt 5 (max indemnity period from the day of the property damage; time to restore property, restart and reach the turnover the insured would have had without the loss), pkt 9, 11, 13, 14 ('Zysk brutto obejmuje ... wszystkie rodzaje Kosztów stałych'), § 10 ust. 1–2, § 11 ust. 1, § 16 ust. 1–2 (12 months unless agreed otherwise), § 17 ust. 2 pkt 5; Warta C8392 § 2 ust. 2 pkt 37, 42, 44, § 5 ust. 4 pkt 3 ('maksymalnie 4 tygodnie' for an Obiekt montażowy), Klauzula 100 ust. 1 ('liczonym od daty ich rozpoczęcia'); art. 819 § 1 k.c. ('z upływem lat trzech') in the library, no later amendment. All three other options explained correctly. Form OK: summary 1 sentence, whyCorrect 5 sentences, no option letters. Minor only: (1) the period-of-insurance entry illustrates fire insurance with the machinery OWU (C8042 § 16 ust. 1–2); the general statement is right, but a fire/property OWU would be a closer example; (2) the paraphrase of § 9 ust. 2 pkt 9 ('dopóki szkoda obniża obrót') omits 'i ubezpieczone koszty'.",
+      "suggestedFix": "Optional: '... trwa, dopóki szkoda wpływa ujemnie na obrót i ubezpieczone koszty działalności, nie dłużej jednak niż maksymalny okres odszkodowawczy (§ 9 ust. 2 pkt 9)'. Optionally cite a fire/property OWU for the period of insurance or keep C8042 as an explicit 'np.' example (as now)."
+    }
+  ]
+}

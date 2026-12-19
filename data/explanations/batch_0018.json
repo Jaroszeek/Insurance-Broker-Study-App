@@ -1,0 +1,503 @@
+{
+ "batch": 18,
+ "questions": [
+  {
+   "id": "q_000110",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W obowiązkowym ubezpieczeniu OC zakład ubezpieczeń zwraca ubezpieczającemu niezbędne koszty zastępstwa prawnego w postępowaniu cywilnym tylko wtedy, gdy postępowanie to zostało podjęte na jego polecenie lub za jego zgodą.",
+    "whyCorrect": "Zasadę tę wprost wyraża art. 15 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK. Zgodnie z nim zakład ubezpieczeń, w granicach sumy gwarancyjnej (czyli górnej granicy swojej odpowiedzialności), zwraca ubezpieczającemu niezbędne koszty obrony w postępowaniu karnym i koszty zastępstwa prawnego (np. wynagrodzenie adwokata lub radcy prawnego) w postępowaniu cywilnym, „podjętych na polecenie lub za zgodą zakładu ubezpieczeń”. Warunek polecenia albo zgody ma sens, bo to ubezpieczyciel ostatecznie płaci odszkodowanie i powinien mieć wpływ na to, czy i jak prowadzi się spór. Zwrot obejmuje przy tym tylko koszty niezbędne i jest ograniczony sumą gwarancyjną.",
+    "whyOthersWrong": {
+     "o1": "Postępowanie podjęte bez wiedzy zakładu ubezpieczeń nie mogło być przez niego ani polecone, ani zaakceptowane, więc nie spełnia warunku z art. 15 ust. 2 ustawy. Takie koszty ubezpieczający ponosi sam.",
+     "o2": "Brak zgody zakładu ubezpieczeń wyklucza obowiązek zwrotu, bo art. 15 ust. 2 ustawy wymaga właśnie polecenia albo zgody ubezpieczyciela.",
+     "o4": "Zwrot tych kosztów nie następuje „w każdym przypadku z mocy prawa”: ustawa uzależnia go od polecenia lub zgody zakładu ubezpieczeń, ogranicza do kosztów niezbędnych i do wysokości sumy gwarancyjnej. Dlatego prawdziwa jest odpowiedź o postępowaniu podjętym na polecenie lub za zgodą zakładu, a nie twierdzenie, że żadna z wymienionych sytuacji nie jest prawidłowa."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 15 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź i przepis potwierdzone: art. 15 ust. 2 ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783) brzmi dokładnie tak, jak cytuje wyjaśnienie; zmiana Dz.U. 2025 poz. 1843 nie dotyczy art. 15. Tylko czytelność: w podsumowaniu „na jego polecenie lub za jego zgodą” lepiej nazwać podmiot wprost. Sens jest jednoznaczny z kontekstu (ubezpieczający nie działa na własne polecenie, a whyCorrect cytuje przepis dosłownie), więc nie ma ryzyka błędnej nauki."
+    }
+   }
+  },
+  {
+   "id": "q_000115",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź poprawna i zgodna z rynkiem. Sprawdzono pobrany PDF WARTA C8392 (I/I-CAREAR/0526, do umów zawieranych od 17 maja 2026 r., URL działa): § 2 ust. 2 pkt 25 i 60, § 5 ust. 4 pkt 4, 6 i 7 lit. b, § 25 ust. 1, 2, 5, ust. 6 pkt 1 i ust. 7 oraz Klauzule 003, 004, 201, Klauzula przerwania robót, Klauzula przedłużenia okresu ubezpieczenia i Klauzula przedłużonej ochrony ubezpieczeniowej istnieją i mówią to, co podano. Próba obalenia: OWU Chubb budowy/montażu od wszystkich ryzyk (§ 19 ust. 10 pkt 1–2) i OWU InterRisk mają ten sam koniec ochrony (odbiór końcowy albo przekazanie do użytkowania, co nastąpi wcześniej); żaden sprawdzony wzorzec nie przewiduje ochrony do daty z polisy niezależnie od odbioru ani automatycznego okresu dodatkowego. Błąd (major): w summary „kończy się wcześniej z chwilą odbioru końcowego robót albo rozpoczęcia użytkowania obiektu (lub jego części)” – naturalne odczytanie: rozpoczęcie użytkowania części obiektu kończy całą podstawową ochronę. § 25 ust. 6 pkt 1 OWU WARTA (i Chubb) kończy ochronę przy odbiorze lub użytkowaniu części tylko „w odniesieniu do tej części”. W whyCorrect zastrzeżenie „dla tej części” dodano tylko przy odbiorze, a przy rozpoczęciu użytkowania już nie. Drobiazgi: (1) definicja formuły „od wszystkich ryzyk” jako „od wszelkich nagłych zdarzeń” pomija, że zdarzenie losowe ma być także nieprzewidziane i niezależne od woli ubezpieczającego i ubezpieczonego (§ 2 ust. 2 pkt 75); (2) w odpowiedzi o 12 miesiącach „dla robót trwających ponad 3 miesiące” – § 5 ust. 4 pkt 7 lit. b mówi o okresie realizacji ustalonym w harmonogramie z dnia rozpoczęcia robót, a nie o faktycznym czasie ich trwania.",
+   "explanation": {
+    "summary": "Podstawowa ochrona z polisy CAR/EAR trwa najdłużej do końca okresu wskazanego w polisie, ale kończy się wcześniej z chwilą odbioru końcowego robót albo rozpoczęcia użytkowania obiektu (lub jego części) – zależnie od tego, co nastąpi wcześniej.",
+    "whyCorrect": "CAR/EAR (Contractors' All Risks / Erection All Risks) to ubezpieczenie ryzyk budowy i montażu w formule „od wszystkich ryzyk”, czyli od wszelkich nagłych zdarzeń, których OWU wyraźnie nie wyłączają; chroni roboty w czasie ich realizacji. Przykładowo § 25 ust. 6 pkt 1 OWU ryzyk budowy – montażu TUiR WARTA (symbol C8392, stosowane do umów od 17 maja 2026 r.) stanowi, że o ile nie umówiono się inaczej, odpowiedzialność ubezpieczyciela kończy się z upływem okresu ubezpieczenia z polisy, nie później jednak niż w dniu odbioru końcowego obiektu (a przy odbiorze części – dla tej części) albo w dniu rozpoczęcia jego użytkowania (eksploatacji), w zależności od tego, które zdarzenie nastąpi wcześniej. Odbiór oznacza tu protokolarne przeniesienie ryzyka zniszczenia, uszkodzenia lub utraty obiektu na inwestora (zamawiającego) lub innego zleceniodawcę robót (§ 2 ust. 2 pkt 25 tych OWU), więc od tej chwili to on ponosi to ryzyko. Data z polisy jest zatem tylko górną granicą: jeśli budowa się przedłuża, okres ubezpieczenia trzeba przedłużyć, a jeśli obiekt zostanie odebrany lub oddany do użytku wcześniej, podstawowa ochrona kończy się wcześniej.",
+    "whyOthersWrong": {
+     "o1": "Umowę dla danej budowy zawiera się na czas określony, wskazany w polisie (§ 25 ust. 1 OWU WARTA), a nie automatycznie na 12 miesięcy – budowa może trwać krócej lub dłużej niż rok. Na 12 miesięcy zawiera się w tych OWU (o ile nie umówiono się inaczej) tylko umowę generalną, czyli jedną umowę obejmującą wiele budów rozpoczynanych w czasie jej trwania, ale i wtedy okres ochrony każdej budowy ustala się w polisie (§ 25 ust. 2), a ochrona kończy się z odbiorem lub rozpoczęciem użytkowania (§ 25 ust. 6 pkt 1). 12 miesięcy to w tych OWU także długość okresu konserwacji dla robót trwających ponad 3 miesiące (§ 5 ust. 4 pkt 7 lit. b), ale to węższa ochrona po odbiorze, a nie podstawowa ochrona robót.",
+     "o3": "Nie ma automatycznego 30-dniowego przedłużenia podstawowej ochrony po zakończeniu budowy: o ile nie umówiono się inaczej, kończy się ona z odbiorem końcowym albo rozpoczęciem użytkowania obiektu (§ 25 ust. 6 pkt 1 OWU WARTA). Potem może działać węższa ochrona w dodatkowym okresie z odrębnych klauzul (§ 25 ust. 5) – okres konserwacji obejmuje szkody wyrządzone przez wykonawcę przy wypełnianiu zobowiązań gwarancyjnych (Klauzula 003), okres konserwacji rozszerzonej dodatkowo szkody z przyczyny powstałej jeszcze w czasie budowy, która ujawniła się później (Klauzula 004), a okres gwarancji szkody wskutek m.in. błędów projektowych i wad materiałowych (Klauzula 201) – albo, za dodatkową składką i zgodą ubezpieczyciela, okres ubezpieczenia można przedłużyć do wydania pozwolenia na użytkowanie (lub braku sprzeciwu nadzoru budowlanego) i rozpoczęcia użytkowania, ale nie dłużej niż do końca okresu z polisy (§ 25 ust. 7, Klauzula przedłużonej ochrony ubezpieczeniowej). Limit „maksymalnie 30 dni” dotyczy w tych OWU sytuacji sprzed zakończenia budowy: ochrony w czasie przerwania robót (§ 5 ust. 4 pkt 4) oraz przedłużenia ochrony, gdy roboty się wydłużają (§ 5 ust. 4 pkt 6 i Klauzula przedłużenia okresu ubezpieczenia).",
+     "o4": "Okres z polisy jest tylko górną granicą ochrony. Jeżeli wcześniej nastąpi odbiór końcowy albo obiekt zacznie być użytkowany, podstawowa ochrona ustaje wcześniej (§ 25 ust. 6 pkt 1 OWU WARTA), więc faktyczne zakończenie prac ma znaczenie."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (I/I-CAREAR/0526), stosowane do umów zawieranych od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 25 i 60; § 5 ust. 4 pkt 4, 6 i 7; § 25 ust. 1, 2, 5, ust. 6 pkt 1 i ust. 7; Załącznik nr 1 – Klauzula 003 (Okres konserwacji), Klauzula 004 (Okres konserwacji rozszerzonej), Klauzula 201 (Okres gwarancji), Klauzula ubezpieczenia w okresie przerwania Robót budowlano – montażowych, Klauzula przedłużenia okresu ubezpieczenia, Klauzula przedłużonej ochrony ubezpieczeniowej",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Odpowiedź poprawna i zgodna z rynkiem. Sprawdzono pobrany PDF WARTA C8392 (I/I-CAREAR/0526, do umów zawieranych od 17 maja 2026 r., URL działa): § 2 ust. 2 pkt 25 i 60, § 5 ust. 4 pkt 4, 6 i 7 lit. b, § 25 ust. 1, 2, 5, ust. 6 pkt 1 i ust. 7 oraz Klauzule 003, 004, 201, Klauzula przerwania robót, Klauzula przedłużenia okresu ubezpieczenia i Klauzula przedłużonej ochrony ubezpieczeniowej istnieją i mówią to, co podano. Próba obalenia: OWU Chubb budowy/montażu od wszystkich ryzyk (§ 19 ust. 10 pkt 1–2) i OWU InterRisk mają ten sam koniec ochrony (odbiór końcowy albo przekazanie do użytkowania, co nastąpi wcześniej); żaden sprawdzony wzorzec nie przewiduje ochrony do daty z polisy niezależnie od odbioru ani automatycznego okresu dodatkowego. Błąd (major): w summary „kończy się wcześniej z chwilą odbioru końcowego robót albo rozpoczęcia użytkowania obiektu (lub jego części)” – naturalne odczytanie: rozpoczęcie użytkowania części obiektu kończy całą podstawową ochronę. § 25 ust. 6 pkt 1 OWU WARTA (i Chubb) kończy ochronę przy odbiorze lub użytkowaniu części tylko „w odniesieniu do tej części”. W whyCorrect zastrzeżenie „dla tej części” dodano tylko przy odbiorze, a przy rozpoczęciu użytkowania już nie. Drobiazgi: (1) definicja formuły „od wszystkich ryzyk” jako „od wszelkich nagłych zdarzeń” pomija, że zdarzenie losowe ma być także nieprzewidziane i niezależne od woli ubezpieczającego i ubezpieczonego (§ 2 ust. 2 pkt 75); (2) w odpowiedzi o 12 miesiącach „dla robót trwających ponad 3 miesiące” – § 5 ust. 4 pkt 7 lit. b mówi o okresie realizacji ustalonym w harmonogramie z dnia rozpoczęcia robót, a nie o faktycznym czasie ich trwania."
+    }
+   }
+  },
+  {
+   "id": "q_000116",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wskazanie w umowie obowiązkowego ubezpieczenia budynków rolniczych późniejszego terminu płatności składki jest dozwolone – umowa jest ważna, a ochrona zaczyna się już z chwilą jej zawarcia.",
+    "whyCorrect": "Art. 74 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK co do zasady wiąże początek odpowiedzialności zakładu ubezpieczeń z zawarciem umowy i zapłatą składki lub jej pierwszej raty. Art. 74 ust. 2 wprost dopuszcza jednak, by zakład ubezpieczeń wskazał w umowie późniejszy termin płatności składki lub jej pierwszej raty – wtedy jego odpowiedzialność rozpoczyna się z chwilą zawarcia umowy. Skoro ustawa sama reguluje skutki takiego zapisu, jest on dopuszczalny i nie wpływa na ważność umowy. Rolnik jest więc chroniony od dnia zawarcia umowy, mimo że składkę zapłaci później.",
+    "whyOthersWrong": {
+     "o1": "Żaden przepis nie przewiduje nieważności takiej umowy – przeciwnie, art. 74 ust. 2 ustawy określa skutek odroczenia płatności składki: odpowiedzialność ubezpieczyciela zaczyna się z chwilą zawarcia umowy.",
+     "o2": "Komisja Nadzoru Finansowego nadzoruje zakłady ubezpieczeń, ale nie zatwierdza poszczególnych umów ubezpieczenia ani uzgodnionych w nich terminów płatności składki; ustawa nie przewiduje takiego wymogu.",
+     "o3": "Wójt (burmistrz, prezydent miasta) kontroluje tylko, czy rolnik spełnił obowiązek zawarcia umowy ubezpieczenia budynków rolniczych (art. 84 ust. 4 pkt 1 ustawy). Nie zgłasza się mu warunków umowy, w tym terminu płatności składki."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 74 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 84 ust. 4 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none – art. 74 ust. 1 i 2 oraz art. 84 ust. 4 pkt 1 ustawy (t.j. Dz.U. 2026 poz. 783) zgodne z opisem; zmiana Dz.U. 2025 poz. 1843 ich nie dotyczy; pozostałe odpowiedzi omówione poprawnie."
+    }
+   }
+  },
+  {
+   "id": "q_000117",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Umowa obowiązkowego ubezpieczenia OC obejmuje szkody będące następstwem zdarzenia, które miało miejsce w okresie ubezpieczenia.",
+    "whyCorrect": "Tak stanowi art. 9a ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK: umowa ubezpieczenia obowiązkowego OC obejmuje szkody, o których mowa w art. 9, „będące następstwem zdarzenia, które miało miejsce w okresie ubezpieczenia”. Decyduje więc moment zdarzenia, które wywołało szkodę (np. wypadku, błędu zawodowego), a nie moment ujawnienia szkody czy zgłoszenia roszczenia. Jeśli zdarzenie nastąpiło w czasie trwania ochrony, ubezpieczyciel odpowiada także wtedy, gdy szkoda ujawni się albo poszkodowany zgłosi roszczenie już po zakończeniu umowy.",
+    "whyOthersWrong": {
+     "o1": "Zdarzenia sprzed okresu ubezpieczenia nie są objęte ochroną, bo art. 9a wiąże ochronę wyłącznie ze zdarzeniami, które nastąpiły w okresie ubezpieczenia.",
+     "o3": "Zdarzenie, które nastąpiło po zakończeniu okresu ubezpieczenia, nie jest objęte tą umową; ochronę musi zapewnić umowa obowiązująca w chwili tego zdarzenia.",
+     "o4": "Ustawa nie rozciąga ochrony na zdarzenia sprzed okresu ubezpieczenia ani na zdarzenia po jego zakończeniu – art. 9a obejmuje tylko zdarzenia z okresu ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 9a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none – art. 9a ustawy cytowany dosłownie i obowiązuje; uzasadnienia pozostałych odpowiedzi poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_000120",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Krótkoterminowa umowa OC posiadacza pojazdu historycznego (np. na 60 dni) rozwiązuje się z upływem okresu, na który ją zawarto – nie odnawia się automatycznie.",
+    "whyCorrect": "Umowa OC posiadaczy pojazdów mechanicznych zawarta na czas krótszy niż 12 miesięcy to „umowa ubezpieczenia krótkoterminowego” (art. 27 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK); dla pojazdu historycznego można ją zawrzeć na co najmniej 30 dni (art. 27 ust. 1 pkt 5 i ust. 5), więc 60 dni jest dopuszczalne. Zgodnie z art. 33 pkt 1 umowa OC posiadaczy pojazdów mechanicznych ulega rozwiązaniu z upływem okresu, na który została zawarta. Automatyczne zawarcie kolejnej umowy przewiduje art. 28 ust. 1 tylko dla umów zawartych na 12 miesięcy, których posiadacz nie wypowiedział. Po 60 dniach umowa wygasa, a żeby dalej używać pojazdu w ruchu, trzeba zawrzeć nową umowę.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie przewiduje automatycznego odnowienia umowy krótkoterminowej na kolejne 60 dni – z upływem okresu umowa się rozwiązuje (art. 33 pkt 1).",
+     "o2": "Automatyczne zawarcie kolejnej umowy na 12 miesięcy (art. 28 ust. 1) dotyczy wyłącznie umów zawartych na 12 miesięcy, a nie umów krótkoterminowych.",
+     "o3": "Umowę OC posiadaczy pojazdów mechanicznych zawiera się na czas określony; przepisy nie przewidują jej przekształcenia w umowę na czas nieokreślony."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 1 pkt 5 i ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 28 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 33 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none – art. 27 ust. 1 pkt 5 i ust. 5, art. 28 ust. 1 i art. 33 pkt 1 zgodne z opisem; zmiana Dz.U. 2025 poz. 1843 dodała tylko przepisy o pojazdach zautomatyzowanych (art. 27 ust. 1 pkt 7, ust. 7–8, art. 33 pkt 12) i nie wpływa na odpowiedź."
+    }
+   }
+  },
+  {
+   "id": "q_000121",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Na ryzyko ubezpieczającego zakład ubezpieczeń inwestuje składkę w ubezpieczeniach na życie związanych z ubezpieczeniowym funduszem kapitałowym (tzw. unit-linked).",
+    "whyCorrect": "Załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej wyodrębnia w dziale I (ubezpieczenia na życie) grupę 3, która obejmuje ubezpieczenia na życie, jeżeli są związane z ubezpieczeniowym funduszem kapitałowym, a także ubezpieczenia na życie, w których świadczenie ustala się w oparciu o określone indeksy lub inne wartości bazowe. Ubezpieczeniowy fundusz kapitałowy (UFK) to według art. 3 ust. 1 pkt 50 tej ustawy wydzielony fundusz aktywów tworzony ze składek i inwestowany w sposób określony w umowie ubezpieczenia. Przed zawarciem takiej umowy zakład musi przekazać klientowi m.in. informację o ryzyku inwestycyjnym ubezpieczającego lub ubezpieczonego, o ile takie ryzyko występuje (art. 22 ust. 2 pkt 6), a regulamin lokowania środków funduszu musi zawierać informację o tym ryzyku (art. 23 ust. 2 pkt 4). Ustawa posługuje się też pojęciem umów ubezpieczenia na życie, „w których ryzyko lokaty ponosi ubezpieczający” (art. 276 ust. 7 i 10). Świadczenie zależy więc od wartości jednostek funduszu: gdy ich wartość spada, traci klient, a nie zakład ubezpieczeń.",
+    "whyOthersWrong": {
+     "o1": "Nie wszystkie ubezpieczenia na życie mają taki charakter. W klasycznym ubezpieczeniu na życie (dział I grupa 1) czy w ubezpieczeniu posagowym (grupa 2) zakład wypłaca umówioną sumę pieniężną (art. 805 § 2 pkt 2 Kodeksu cywilnego) niezależnie od wyników inwestowania składek, więc ryzyko lokaty ponosi sam.",
+     "o2": "W ubezpieczeniach majątkowych (dział II załącznika) świadczeniem jest odszkodowanie za szkodę powstałą wskutek przewidzianego w umowie wypadku (art. 805 § 2 pkt 1 Kodeksu cywilnego). Jego wysokość nie zależy od wyników inwestowania składek, więc ubezpieczający nie ponosi ryzyka lokaty – ponosi je zakład.",
+     "o4": "Ustawa wprost przewiduje ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający (art. 276 ust. 7), i nakazuje zamieścić informację o ryzyku inwestycyjnym ubezpieczającego lub ubezpieczonego w regulaminie lokowania środków ubezpieczeniowego funduszu kapitałowego (art. 23 ust. 2 pkt 4), a przed zawarciem umowy przekazać ją klientowi, o ile takie ryzyko występuje (art. 22 ust. 2 pkt 6). Nieprawdą jest więc, że zakład zawsze inwestuje składkę na własne ryzyko."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I, grupy 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 50",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 22 ust. 2 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 23 ust. 2 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 276 ust. 7 i 10",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 2 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź poprawna – brzmienie odpowiedzi odpowiada dosłownie grupie 3 działu I załącznika. Sprawdzono w tekście jednolitym Dz.U. 2025 poz. 1526: załącznik dział I grupy 1–3, art. 3 ust. 1 pkt 50, art. 22 ust. 2 pkt 6 (z warunkiem „o ile takie ryzyko występuje”), art. 23 ust. 2 pkt 4, art. 276 ust. 7 i 10 (cytat dosłowny) oraz art. 805 § 2 pkt 1 i 2 KC (t.j. Dz.U. 2026 poz. 795) – istnieją, obowiązują i mówią to, co podano. Zmiany Dz.U. 2026 poz. 846 (art. 35), poz. 176 (art. 81) i poz. 644 (art. 3 ust. 1 pkt 8a, 9a, 9b, art. 174, 222b–222e, 287) oraz KC Dz.U. 2026 poz. 507 nie dotyczą powołanych przepisów. Wszystkie trzy błędne odpowiedzi omówione poprawnie, bez odwołań do liter. URL ELI ustawy działa; URL ELI KC raz zwrócił błąd serwera 500, przy ponownej próbie 200 – problem przejściowy. Drobiazgi (bez wpływu na poprawność): parafraza definicji UFK pomija, że fundusz „stanowi rezerwę tworzoną ze składek”; „ubezpieczenia majątkowe (dział II załącznika)” – dział II obejmuje też pozostałe ubezpieczenia osobowe, a w źródłach wskazano tylko dział I; ostatnie zdanie whyCorrect („gdy ich wartość spada, traci klient”) mogłoby mieć „co do zasady”, skoro tuż wcześniej przytoczono warunek „o ile takie ryzyko występuje” (umowy z UFK mogą przewidywać świadczenia gwarantowane – art. 276 ust. 8)."
+    }
+   }
+  },
+  {
+   "id": "q_000122",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie o obowiązkowym OC operatora drona określa minimalną sumę gwarancyjną w SDR – równowartość w złotych 50 000 SDR na jedno zdarzenie.",
+    "whyCorrect": "Zgodnie z § 4 ust. 1 rozporządzenia Ministra Finansów i Gospodarki z 24 października 2025 r. (Dz.U. 2025 poz. 1485) minimalna suma gwarancyjna ubezpieczenia OC operatora systemu bezzałogowego statku powietrznego, w okresie ubezpieczenia nie dłuższym niż 12 miesięcy, w odniesieniu do jednego zdarzenia wynosi równowartość w złotych 50 000 SDR. SDR (specjalne prawa ciągnienia) to jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego, oparta na koszyku walut. Kwotę w złotych ustala się według średniego kursu SDR ogłoszonego przez NBP po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2). Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela; rozporządzenie wyznacza jej minimum, więc strony mogą umówić się na wyższą.",
+    "whyOthersWrong": {
+     "o1": "Suma jest wyrażona w SDR, a nie w euro – w euro wyrażono sumy np. w rozporządzeniu o OC podmiotu przeprowadzającego eksperyment medyczny, ale nie w rozporządzeniu o OC operatora drona.",
+     "o2": "Rozporządzenie wyznacza sumę minimalną (strony mogą przyjąć wyższą), a nie maksymalną, i nie posługuje się euro, lecz SDR.",
+     "o3": "Rozporządzenie nie używa dolara amerykańskiego i nie ustala sumy maksymalnej – wskazuje minimum 50 000 SDR."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 24 października 2025 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej operatora systemu bezzałogowego statku powietrznego (Dz.U. 2025 poz. 1485)",
+      "slug": "rozp_2025_1485",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2025/1485",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none – § 4 ust. 1 i 2 rozporządzenia MFiG z 24.10.2025 r. (Dz.U. 2025 poz. 1485, obowiązuje od 13.11.2025 r., bez zmian) potwierdza minimalną sumę 50 000 SDR na jedno zdarzenie; odniesienie do euro w rozporządzeniu o eksperymencie medycznym (§ 4 Dz.U. 2020 poz. 2412) też prawdziwe."
+    }
+   }
+  },
+  {
+   "id": "q_000124",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Polisa maszyn od awarii (MB) pokrywa nagłe uszkodzenia maszyn z przyczyn wewnętrznych – np. pęknięcie wału podczas normalnej pracy – których nie obejmuje polisa mienia od ognia i innych zdarzeń losowych.",
+    "whyCorrect": "Ubezpieczenie maszyn od awarii (MB, ang. machinery breakdown) uzupełnia ubezpieczenie mienia od ognia: obejmuje przede wszystkim awarie mechaniczne i elektryczne, czyli uszkodzenia powstające wewnątrz maszyny, a także inne nagłe zdarzenia losowe, których OWU nie wyłączają. Np. OWU Maszyn i Urządzeń TUiR WARTA (symbol C8042, stosowane do umów od 17 maja 2026 r.) obejmują szkody wskutek awarii mechanicznej, awarii elektrycznej lub innych zdarzeń losowych (§ 5 ust. 1), a awarię mechaniczną definiują jako uszkodzenie maszyny lub jej podzespołów z przyczyn wewnętrznych, m.in. wad materiałowych, błędów produkcyjnych czy wadliwego smarowania (§ 2 ust. 2 pkt 3). Pęknięcie wału sprężarki wskutek nagłej awarii wewnętrznej podczas normalnej pracy to typowy przykład takiej szkody. Polisa ogniowa działa natomiast w formule ryzyk nazwanych – pokrywa tylko zdarzenia wymienione w OWU, takie jak pożar, uderzenie pioruna, wybuch czy zalanie (§ 6 ust. 2–4 OWU mienia od ognia i innych zdarzeń losowych Chubb, I/2026) – a awarii maszyny wśród nich nie ma; te OWU wprost wyłączają też szkody wskutek wad materiałowych, konstrukcyjnych i błędów w produkcji (§ 6 ust. 7 pkt 18).",
+    "whyOthersWrong": {
+     "o1": "Spalenie silnika w pożarze hali to szkoda pożarowa, czyli podstawowe ryzyko polisy ogniowej (§ 6 ust. 2 pkt 1 OWU Chubb). Polisy MB zwykle wyłączają pożar: OWU MB WARTA – o ile nie umówiono się inaczej (§ 6 ust. 3 pkt 1), OWU MB Chubb – szkody powstałe w wyniku ognia (§ 7 ust. 1 pkt 5).",
+     "o2": "Zalanie wodą z uszkodzonej instalacji wodno-kanalizacyjnej to ryzyko nazwane polisy mienia od ognia i innych zdarzeń losowych w zakresie rozszerzonym (§ 6 ust. 3 pkt 9 i ust. 6 pkt 13 OWU Chubb). Polisy MB standardowo go nie obejmują: OWU MB WARTA wyłączają zalanie, o ile nie umówiono się inaczej (§ 6 ust. 3 pkt 1), a OWU MB Chubb – szkody wskutek zalania (§ 7 ust. 1 pkt 6).",
+     "o3": "To nie wewnętrzna awaria, lecz umyślne uszkodzenie z zewnątrz, więc wynik zależy od sprawcy i zakresu polis: jeśli zrobił to sam ubezpieczający, ubezpieczyciel jest wolny od odpowiedzialności (art. 827 § 1 Kodeksu cywilnego; tak też § 9 ust. 1 pkt 6 OWU ogniowych Chubb, a OWU MB WARTA wyłączają winę umyślną reprezentantów ubezpieczającego, np. członków zarządu – § 6 ust. 2 pkt 2). Jeśli zrobił to ktoś inny, np. pracownik, polisa MB może pokryć szkodę jako inne zdarzenie losowe (§ 5 ust. 1 OWU MB WARTA), ale nie zawsze: wyłączone są uszkodzenia wyłącznie estetyczne, bez wpływu na działanie maszyny (§ 6 ust. 2 pkt 13), oraz – o ile nie umówiono się inaczej – sabotaż (§ 6 ust. 3 pkt 3), a OWU MB Chubb wyłączają szkody wskutek uderzenia pojazdu lądowego (§ 7 ust. 1 pkt 6). Z kolei umyślne zniszczenie mienia przez osobę trzecią (wandalizm) ubezpiecza się zwykle jako rozszerzenie ochrony mienia – w OWU Chubb przy ubezpieczeniu od kradzieży z włamaniem i rabunku, a nie w zakresie ogniowym (§ 7 ust. 2 i ust. 3 pkt 3) – więc nie jest to jednoznaczny przykład szkody z polisy MB, w przeciwieństwie do wewnętrznej awarii podczas normalnej pracy."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR WARTA S.A., symbol C8042, stosowane do umów zawieranych od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 3, 22 i 42; § 5 ust. 1; § 6 ust. 2 pkt 2 i 13; § 6 ust. 3 pkt 1 i 3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych Chubb European Group SE (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 6 ust. 2 pkt 1, ust. 3 pkt 9, ust. 4, ust. 6 pkt 13, ust. 7 pkt 18; § 7 ust. 2 i ust. 3 pkt 3; § 9 ust. 1 pkt 6",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii Chubb European Group SE (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 5 i 6",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Wszystkie postanowienia sprawdzono w świeżo pobranych PDF (trzy URL-e działają, wydania zgodne: WARTA C8042 od 17 maja 2026 r.; Chubb ogień I/2026 i Chubb MB I/2026 od 13 lutego 2026 r.): WARTA MB § 2 ust. 2 pkt 3, 22, 42, § 5 ust. 1, § 6 ust. 2 pkt 2 i 13, § 6 ust. 3 pkt 1 i 3; Chubb ogień § 6 ust. 2 pkt 1, ust. 3 pkt 9, ust. 4, ust. 6 pkt 13, ust. 7 pkt 18, § 7 ust. 2 i ust. 3 pkt 3, § 9 ust. 1 pkt 6; Chubb MB § 7 ust. 1 pkt 5 i 6 (pkt 6 obejmuje i uderzenie pojazdu lądowego, i zalanie; brak zawężającej definicji); art. 827 § 1 KC. Odpowiedź o wewnętrznej awarii jest jedyną jednoznaczną; uzasadnienie odpowiedzi o umyślnym uszkodzeniu wózkiem uczciwie pokazuje, że wynik zależy od sprawcy i zakresu polis. Drobiazg (nieobowiązkowy): tekst nie mówi, jak tę szkodę potraktuje sama polisa ogniowa – w OWU Chubb „uderzenie pojazdu lądowego” to ryzyko zakresu rozszerzonego (§ 6 ust. 3 pkt 5), ale z wyłączeniem pojazdów będących własnością lub w posiadaniu ubezpieczającego (§ 6 ust. 6 pkt 9); informacja jest tylko w „notes”."
+    }
+   }
+  },
+  {
+   "id": "q_000125",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązek ubezpieczenia OC podmiotu przeprowadzającego eksperyment medyczny powstaje najpóźniej w dniu poprzedzającym dzień rozpoczęcia eksperymentu.",
+    "whyCorrect": "Tak stanowi § 3 rozporządzenia Ministra Finansów, Funduszy i Polityki Regionalnej z 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia OC podmiotu przeprowadzającego eksperyment medyczny (Dz.U. 2020 poz. 2412). Ochrona musi więc istnieć, zanim pierwszy uczestnik zostanie poddany eksperymentowi. Ubezpieczenie obejmuje szkody wyrządzone uczestnikowi eksperymentu oraz osobie, której skutki eksperymentu mogą bezpośrednio dotknąć, jeżeli działanie lub zaniechanie (czyli niepodjęcie potrzebnego działania) miało miejsce w okresie ubezpieczenia (§ 2 ust. 1). Dlatego umowa musi obowiązywać już od startu eksperymentu.",
+    "whyOthersWrong": {
+     "o1": "Przedstawienie końcowych wyników zamyka eksperyment; zawarcie ubezpieczenia dopiero wtedy pozostawiłoby uczestników bez ochrony przez cały czas jego trwania, co przeczy § 3 rozporządzenia.",
+     "o3": "Wypłata odszkodowania następuje już po szkodzie. Ubezpieczenie zawarte dopiero wtedy nie obejmowałoby tej szkody, bo ochrona dotyczy działań lub zaniechań z okresu ubezpieczenia (§ 2 ust. 1), a rozporządzenie wymaga ochrony najpóźniej dzień przed rozpoczęciem eksperymentu.",
+     "o4": "Termin powstania obowiązku nie zależy od wyrządzenia szkody – rozporządzenie wymaga ubezpieczenia najpóźniej w dniu poprzedzającym rozpoczęcie eksperymentu, niezależnie od tego, czy i kiedy dojdzie do szkody."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu przeprowadzającego eksperyment medyczny (Dz.U. 2020 poz. 2412)",
+      "slug": "rozp_2020_2412",
+      "provision": "§ 3",
+      "url": "https://eli.gov.pl/eli/DU/2020/2412",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu przeprowadzającego eksperyment medyczny (Dz.U. 2020 poz. 2412)",
+      "slug": "rozp_2020_2412",
+      "provision": "§ 2 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2020/2412",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none – § 3 i § 2 ust. 1 rozporządzenia z 23.12.2020 r. (Dz.U. 2020 poz. 2412, obowiązuje, bez zmian) zgodne z opisem; uzasadnienia pozostałych odpowiedzi poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_000126",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Polisa od kradzieży i rabunku chroni gotówkę w transporcie tylko wtedy, gdy transport wykonano zgodnie z wymogami zabezpieczenia określonymi w OWU, które zależą zwykle od przewożonej kwoty.",
+    "whyCorrect": "Ubezpieczyciele uzależniają ochronę gotówki w transporcie od spełnienia wymogów zabezpieczenia z OWU, które zwykle odsyłają do rozporządzenia MSWiA w sprawie ochrony wartości pieniężnych i rosną wraz z przewożoną kwotą. Np. OWU mienia i utraty zysku brutto TUiR WARTA (symbol C8182, od 17 maja 2026 r.) uznają wartości pieniężne za należycie zabezpieczone, gdy są transportowane zgodnie z tym rozporządzeniem (§ 28 ust. 5), wyłączają szkody w mieniu niezabezpieczonym zgodnie z § 28, jeśli miało to wpływ na szkodę (§ 8 ust. 2 pkt 11), a limit odpowiedzialności za gotówkę w transporcie uzależniają od sposobu wykonania transportu (Klauzula ubezpieczenia wartości pieniężnych w czasie transportu, ust. 4–5). Podobnie OWU Chubb (I/2026), które przewidują ubezpieczenie rabunku gotówki w transporcie (§ 7 ust. 1 pkt 3), wyłączają szkody, gdy transport realizowano niezgodnie z przepisami o warunkach transportu wartości pieniężnych (§ 7 ust. 4 pkt 4). Samo rozporządzenie stopniuje wymogi według kwoty liczonej w jednostkach obliczeniowych (jedna jednostka to 120-krotność przeciętnego wynagrodzenia z poprzedniego kwartału, § 1 pkt 5): do 0,2 jednostki transport nie wymaga ochrony fizycznej ani zabezpieczenia technicznego (§ 5), do 1 jednostki pieniądze może przewozić osoba transportująca bez konwojenta, jeśli używa pojemnika specjalistycznego (§ 8), a powyżej 1 jednostki co do zasady potrzebny jest bankowóz (§ 6 ust. 1). Transport konwojowany chroni co najmniej jeden konwojent (uzbrojony, kwalifikowany pracownik ochrony – § 1 pkt 8), a przy wyższych kwotach dwóch, trzech lub czterech (§ 9 ust. 1); konwojent nie może przy tym sam przenosić pieniędzy (§ 9 ust. 2), więc obok niego musi być osoba transportująca. Wymóg, by od określonej kwoty transport prowadziły co najmniej dwie upoważnione osoby, jest przykładem takiego warunku – konkretne progi i liczbę osób ustalają OWU lub polisa.",
+    "whyOthersWrong": {
+     "o1": "Ani powołane OWU, ani rozporządzenie MSWiA nie uzależniają ochrony od zgłaszania Policji każdego przewozu; liczy się spełnienie wymogów zabezpieczenia transportu (liczba osób, konwojenci, bankowóz, pojemnik). Policję zawiadamia się dopiero po szkodzie, gdy zachodzi podejrzenie przestępstwa – np. OWU WARTA wymagają tego niezwłocznie, nie później niż w ciągu 24 godzin (§ 29 ust. 2 pkt 1).",
+     "o2": "Bankowóz nie jest wymagany „bez względu na kwotę”. Rozporządzenie MSWiA przewiduje go dopiero dla kwot powyżej 1 jednostki obliczeniowej (§ 6 ust. 1, z wyjątkami w § 6 ust. 2–4), a mniejsze kwoty można przewozić bez niego – do 0,2 jednostki nawet bez ochrony fizycznej i zabezpieczenia technicznego (§ 5), a do 1 jednostki przez osobę transportującą z pojemnikiem specjalistycznym (§ 8).",
+     "o4": "Pora przewozu nie jest warunkiem ochrony – w powołanych OWU (WARTA, Chubb) i w rozporządzeniu MSWiA wymogi dotyczą sposobu zabezpieczenia transportu (liczby osób, ochrony, pojazdu, pojemnika), a nie tego, czy bank jest wtedy otwarty."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia mienia i utraty zysku brutto TUiR WARTA S.A., symbol C8182, stosowane do umów zawieranych od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 34; § 8 ust. 2 pkt 11; § 28 ust. 5; § 29 ust. 2 pkt 1; Załącznik nr 1 – Klauzula ubezpieczenia wartości pieniężnych w czasie transportu, ust. 4–5",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych Chubb European Group SE (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 3; § 7 ust. 4 pkt 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 września 2010 r. w sprawie wymagań, jakim powinna odpowiadać ochrona wartości pieniężnych przechowywanych i transportowanych przez przedsiębiorców i inne jednostki organizacyjne (t.j. Dz.U. 2016 poz. 793 ze zm.)",
+      "slug": null,
+      "provision": "§ 1 pkt 5 i 8; § 5; § 6 ust. 1–4; § 8; § 9 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2010/1128",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Sprawdzono w świeżo pobranych PDF: WARTA C8182 (od 17 maja 2026 r.) § 2 ust. 2 pkt 34, § 8 ust. 2 pkt 11, § 28 ust. 5, § 29 ust. 2 pkt 1 (24 godziny), Klauzula ubezpieczenia wartości pieniężnych w czasie transportu ust. 4–5; Chubb I/2026 § 7 ust. 1 pkt 3 i ust. 4 pkt 4 – zgodne. Rozporządzenie MSWiA z 7 września 2010 r. (t.j. Dz.U. 2016 poz. 793; API Sejmu: IN_FORCE, brak nowszego tekstu jednolitego; zmiany po t.j.: Dz.U. 2021 poz. 1739, 2022 poz. 495, 607, 1970 – nie zmieniły § 1 pkt 5 i 8, § 5, § 6 ust. 1–3, § 8, § 9; poz. 1739 dodała § 6 ust. 4): § 1 pkt 5 (120-krotność), § 1 pkt 8, § 5 (0,2 j.o.), § 6 ust. 1, § 8, § 9 ust. 1 i 2 – liczby i treść zgodne; wniosek z § 9 ust. 2 (obok konwojenta musi być osoba transportująca) poprawny. URL ELI działa (serwer eli.gov.pl zwraca chwilami błąd 500, po ponowieniu 200). whyCorrect ma 6 zdań. Ostatnie zdanie („konkretne progi i liczbę osób ustalają OWU lub polisa”) jest trafne i ma oparcie w powołanych OWU WARTA: § 28 ust. 5 ustala wymóg przez odesłanie do rozporządzenia, a § 28 ust. 2 i § 8 ust. 2 pkt 11 przewidują wymogi ustalane indywidualnie w polisie. Drobiazg: można to wskazać wprost (dopisać § 28 ust. 2) i dodać, że OWU robią to często przez odesłanie do rozporządzenia. Przykład z poprawnej odpowiedzi (od określonej kwoty co najmniej dwie osoby) występuje na rynku dosłownie: OWU InterRisk mienia od kradzieży z włamaniem i rabunku (uchwała nr 05/06/07/2021), § 9 ust. 1 – limit 0,1 j.o., gdy transport chroni wyłącznie osoba transportująca, i 0,3 j.o., gdy oprócz osoby transportującej chroni go jedna nieuzbrojona osoba (czyli dwie osoby); dalej 1 j.o. (pracownik ochrony i zabezpieczenia techniczne), 3 j.o. (co najmniej jeden konwojent), 10 j.o. (co najmniej dwóch konwojentów)."
+    }
+   }
+  }
+ ]
+}

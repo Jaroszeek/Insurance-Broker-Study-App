@@ -1,0 +1,29 @@
+{
+ "batch": 55,
+ "results": [
+  {
+   "id": "q_000464",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź (ubezpieczenia na życie) jest właściwa w ramach Kodeksu cywilnego, a temat I.9 dotyczy umowy ubezpieczenia w k.c. Potwierdzają to pytania KNF q_001921 (klucz „na wypadek śmierci”) i q_000833. Sprawdzone w t.j. DU/2026/795: art. 831 § 1 i § 1¹, 829 § 1 pkt 1, 808 § 1 i § 3 oraz 921¹² k.c. brzmią tak, jak podano. Zmiana DU/2026/507 tych przepisów nie dotyczy. Błąd (niepełne „dlaczego źle” dla trzech błędnych odpowiedzi): wyjaśnienia dla papierów wartościowych, umowy na cudzy rachunek i wierzytelności opierają się wyłącznie na tym, że k.c. przewiduje umowę na okaziciela tylko przy ubezpieczeniach osobowych, „a nie przy ubezpieczeniach majątkowych”. Pytanie nie mówi jednak „zgodnie z k.c.”, a obowiązujący Kodeks morski (t.j. DU/2023/1309; zmiana DU/2026/1004 dodaje tylko art. 37a) w art. 295 § 2 przewiduje, że polisa ubezpieczenia morskiego może być wystawiona na okaziciela. Ubezpieczenie morskie jest majątkowe (art. 292–293 k.m.; przedmiotem może być m.in. „wierzytelność zabezpieczona na statku”). Może też być zawarte na rzecz osoby trzeciej, nawet niewskazanej imiennie (art. 296 § 1–2 k.m., „na rzecz tego, kogo dotyczy”). Uczący się wyniesie więc fałszywą regułę, że forma na okaziciela w ogóle nie występuje w ubezpieczeniach majątkowych. Drobne: (1) art. 831 § 1¹ k.c. wymaga uprzedniej zgody ubezpieczonego na wszystkie uprawnienia z § 1, czyli także na samo zawarcie umowy na okaziciela, a tekst wiąże zgodę tylko ze zmianą lub odwołaniem zastrzeżenia; (2) zdanie, że świadczenie przypada temu, kto przedstawi dokument ubezpieczenia, nadal nie ma potwierdzenia w źródle, bo wyszukiwanie w sieci nic nie dało. Podano je jednak ostrożnie („przyjmuje się”) i zgadza się z kluczem KNF q_001921, więc może zostać.",
+   "suggestedFix": "Na końcu whyCorrect lub przy umowie na cudzy rachunek dodać: „Odrębnie Kodeks morski pozwala wystawić na okaziciela polisę ubezpieczenia morskiego (art. 295 § 2 k.m.). To szczególna regulacja ubezpieczeń morskich, niezwiązana ani z umową na cudzy rachunek, ani z ubezpieczeniem wierzytelności. Pytanie dotyczy instytucji z Kodeksu cywilnego, którą przewiduje tylko art. 831 § 1 k.c.”. W wyjaśnieniach dla trzech błędnych odpowiedzi pisać „Kodeks cywilny” zamiast samego „Kodeks”. Do sources dodać Kodeks morski, art. 295 § 2 i art. 296 § 1–2 (https://eli.gov.pl/eli/DU/2001/1545). W whyCorrect zamiast „potrzebuje do tego uprzedniej zgody ubezpieczonego” napisać: „uprzedniej zgody ubezpieczonego potrzebuje zarówno do zawarcia umowy na okaziciela, jak i do zmiany lub odwołania tego zastrzeżenia”."
+  },
+  {
+   "id": "q_000466",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna. Art. 829 § 2 zd. 3, art. 805 § 1 i art. 808 § 2 k.c. (t.j. DU/2026/795) oraz art. 18 ust. 1 zd. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (t.j. DU/2025/1526) brzmią tak, jak podano. Późniejsze zmiany tej ustawy (DU/2026/846, DU/2026/176, DU/2026/644) nie dotyczą art. 18; trafienia „art. 18” w ich tekstach odnoszą się do innych ustaw. Poprawki z check1 i check2 wprowadzono. Błąd: ostatnie zdanie whyCorrect („Zgoda jest więc potrzebna tylko przy zmianach na niekorzyść ubezpieczonego lub … uposażonego, a nie przy każdej zmianie”) brzmi jak ogólna reguła i pomija art. 831 § 1¹ k.c. Ten przepis w umowie na cudzy rachunek wymaga uprzedniej zgody ubezpieczonego na wskazanie, zmianę lub odwołanie uposażonego (oraz na zawarcie umowy na okaziciela) niezależnie od tego, czy zmiana jest dla kogoś niekorzystna, chyba że umowa lub OWU pozwalają ubezpieczonemu wykonywać te uprawnienia samodzielnie. W bazie jest pytanie KNF q_001161 (klucz: „oświadczenia ubezpieczającego złożonego za uprzednią zgodą ubezpieczonego”). Uczący się, który zapamięta „zgoda tylko przy zmianie na niekorzyść”, odpowie na nie źle.",
+   "suggestedFix": "Ostatnie zdanie whyCorrect: „Na podstawie art. 829 § 2 zgoda jest więc potrzebna przy zmianach na niekorzyść ubezpieczonego lub osoby uprawnionej do sumy na wypadek jego śmierci (tzw. uposażonego), a nie przy każdej zmianie. Odrębnie art. 831 § 1¹ wymaga uprzedniej zgody ubezpieczonego na wskazanie, zmianę lub odwołanie uposażonego, chyba że umowa lub ogólne warunki ubezpieczenia pozwalają ubezpieczonemu robić to samodzielnie.” Do sources dodać art. 831 § 1¹ k.c."
+  },
+  {
+   "id": "q_000503",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź pewna przez eliminację. Trzy pozostałe odpowiedzi są wprost sprzeczne z art. 826 § 3 k.c.: przepis obejmuje też rażące niedbalstwo, nie wymaga odstąpienia ani wypowiedzenia umowy, wymaga związku naruszenia ze szkodą i pozwala ubezpieczycielowi uwolnić się od odpowiedzialności. Sprawdzone w t.j. DU/2026/795: art. 826 § 1, § 3 i § 5, art. 815 § 3 i art. 818 § 3 brzmią tak, jak podano. Zastrzeżenia (k.c. nie zna pojęcia „obowiązki prewencyjne”; obowiązki sprzed wypadku wynikają z OWU) podano w tekście uczciwie. Poprawki z check1 i check2 wprowadzono. Forma poprawna: summary to 1 zdanie, whyCorrect 5 zdań, bez odwołań do liter. Drobne: (1) wtrącenie „rażącego niedbalstwa (czyli poważnego zaniedbania)” upraszcza pojęcie: w orzecznictwie chodzi o naruszenie elementarnych zasad ostrożności; (2) art. 815 § 3 obejmuje też niezgłoszenie zmian okoliczności w czasie trwania umowy (§ 2), a tekst wymienia tylko obowiązek sprzed zawarcia umowy. Nie zmienia to sensu wyjaśnienia.",
+   "suggestedFix": "Opcjonalnie: „rażącego niedbalstwa (czyli naruszenia podstawowych, elementarnych zasad ostrożności)” oraz „przy obowiązku podania okoliczności przed zawarciem umowy (i zgłaszania ich zmian, jeśli umowa tego wymaga)”."
+  }
+ ]
+}

@@ -1,0 +1,601 @@
+{
+ "batch": 70,
+ "questions": [
+  {
+   "id": "q_000637",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Grupa 3 działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej to ubezpieczenia casco pojazdów lądowych (z wyjątkiem pojazdów szynowych), obejmujące szkody w pojazdach samochodowych i w pojazdach lądowych bez własnego napędu.",
+    "whyCorrect": "Załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej dzieli ubezpieczenia na działy (dział I – ubezpieczenia na życie, dział II – pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe), a działy na numerowane grupy. W dziale II grupa 3 to „ubezpieczenia casco pojazdów lądowych, z wyjątkiem pojazdów szynowych, obejmujące szkody w: 1) pojazdach samochodowych; 2) pojazdach lądowych bez własnego napędu”. Casco to ubezpieczenie samego pojazdu (np. od uszkodzenia, zniszczenia lub kradzieży), a nie odpowiedzialności jego posiadacza wobec innych osób. Wskazana odpowiedź jest skróconym brzmieniem tej grupy, dlatego jest prawidłowa. Warto zapamiętać sąsiednie grupy: casco pojazdów szynowych to grupa 4, a casco statków powietrznych – grupa 5 działu II.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczenia na życie związane z ubezpieczeniowym funduszem kapitałowym oraz ubezpieczenia na życie ze świadczeniem ustalanym w oparciu o indeksy lub inne wartości bazowe to wprawdzie grupa 3, ale działu I (ubezpieczenia na życie), a nie działu II. To typowa pułapka: ten sam numer grupy w innym dziale.",
+     "o3": "Ubezpieczenia odpowiedzialności cywilnej wszelkiego rodzaju wynikającej z posiadania i użytkowania pojazdów lądowych z napędem własnym (łącznie z OC przewoźnika) to grupa 10 działu II, a nie grupa 3.",
+     "o4": "Ubezpieczenia kredytu (m.in. ogólnej niewypłacalności, kredytu eksportowego, spłaty rat, kredytu hipotecznego i rolniczego) to grupa 14 działu II, a nie grupa 3."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I, grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupy 10 i 14",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Zweryfikowano w research/law/ustawa_dzialalnosc_ubezpieczeniowa/text.txt (załącznik): dział II gr. 3 = casco pojazdów lądowych z wyjątkiem szynowych (pojazdy samochodowe; pojazdy lądowe bez własnego napędu), gr. 4 = casco pojazdów szynowych, gr. 5 = casco statków powietrznych, gr. 10 = OC pojazdów lądowych z napędem własnym łącznie z OC przewoźnika, gr. 14 = kredyt; dział I gr. 3 = UFK/indeksy. Zmiany DU/2026/846, 176, 644 nie dotyczą załącznika. Bliźniacze pytanie q_001885 z kluczem KNF potwierdza treść gr. 3 działu I."
+    }
+   }
+  },
+  {
+   "id": "q_000640",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Szczególne zasady lokowania aktywów z umów ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający, określa rozporządzenie Ministra Finansów z dnia 10 lutego 2025 r., wydane na podstawie art. 276 ust. 10 ustawy o działalności ubezpieczeniowej i reasekuracyjnej.",
+    "whyCorrect": "Art. 276 ust. 10 ustawy o działalności ubezpieczeniowej i reasekuracyjnej zawiera upoważnienie ustawowe (delegację): minister właściwy do spraw instytucji finansowych określi, w drodze rozporządzenia, „szczególne zasady związane z lokowaniem przez zakład ubezpieczeń aktywów z umów ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający” (będący osobą fizyczną albo gdy koszt składki ponosi ubezpieczony będący osobą fizyczną). Na tej podstawie wydano rozporządzenie Ministra Finansów z dnia 10 lutego 2025 r. w sprawie szczególnych zasad związanych z lokowaniem przez zakład ubezpieczeń aktywów z umów ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający (Dz.U. z 2025 r. poz. 505). Jego § 1 stanowi wprost, że rozporządzenie „określa szczególne zasady związane z lokowaniem przez zakład ubezpieczeń aktywów z umów ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający” – czyli powtarza słowa z pytania. Rozporządzenie weszło w życie po upływie 30 dni od ogłoszenia (§ 38), tj. 18 maja 2025 r., i reguluje m.in. to, w jakie aktywa i w jakich granicach mogą być lokowane środki ubezpieczeniowych funduszy kapitałowych (wydzielonych funduszy tworzonych ze składek w ubezpieczeniach z elementem inwestycyjnym).",
+    "whyOthersWrong": {
+     "o1": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej zawiera ogólną zasadę ostrożnego inwestora i kilka reguł dla tych umów (art. 276 ust. 7–9), ale szczególnych zasad lokowania sama nie określa – w art. 276 ust. 10 przekazuje ich uregulowanie do rozporządzenia. Ustawa jest więc podstawą prawną, a nie aktem, który te zasady określa.",
+     "o2": "Ustawa o dystrybucji ubezpieczeń reguluje sprzedaż ubezpieczeń (np. obowiązki informacyjne dystrybutorów i badanie adekwatności produktów inwestycyjnych), a nie sposób, w jaki zakład ubezpieczeń lokuje aktywa.",
+     "o4": "Przepisy prawa takie zasady określają: wynikają one z rozporządzenia Ministra Finansów z 2025 r. (Dz.U. 2025 poz. 505), wydanego na podstawie art. 276 ust. 10 ustawy o działalności ubezpieczeniowej i reasekuracyjnej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 276 ust. 10",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 276 ust. 7–9",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 10 lutego 2025 r. w sprawie szczególnych zasad związanych z lokowaniem przez zakład ubezpieczeń aktywów z umów ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający (Dz.U. 2025 poz. 505)",
+      "slug": null,
+      "provision": "§ 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/505/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 10 lutego 2025 r. w sprawie szczególnych zasad związanych z lokowaniem przez zakład ubezpieczeń aktywów z umów ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający (Dz.U. 2025 poz. 505)",
+      "slug": null,
+      "provision": "§ 38",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/505/text.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 276 ust. 10 UDUiR zgodny z cytatem. Rozporządzenie spoza biblioteki sprawdzone w api.sejm.gov.pl/eli/acts/DU/2025/505 oraz w tekście PDF: Rozporządzenie Ministra Finansów z dnia 10 lutego 2025 r., Dz.U. 2025 poz. 505, ogłoszone 17.04.2025, wejście w życie 18.05.2025, status obowiązujący (IN_FORCE), podstawa prawna art. 276 ust. 10; § 1 i § 38 brzmią tak, jak podano; § 3 określa dopuszczalne lokaty środków UFK. URL-e działają (HTTP 200)."
+    }
+   }
+  },
+  {
+   "id": "q_000696",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "RODO podaje wizerunek twarzy jako przykład danych biometrycznych, a dane biometryczne przetwarzane w celu jednoznacznej identyfikacji osoby należą do szczególnych kategorii danych, których przetwarzanie jest co do zasady zabronione.",
+    "whyCorrect": "Art. 4 pkt 14 RODO definiuje dane biometryczne jako dane osobowe, które wynikają ze specjalnego przetwarzania technicznego, dotyczą cech fizycznych, fizjologicznych lub behawioralnych osoby fizycznej oraz umożliwiają lub potwierdzają jej jednoznaczną identyfikację, „takie jak wizerunek twarzy lub dane daktyloskopijne” (odciski palców). Art. 9 ust. 1 RODO zalicza dane biometryczne przetwarzane w celu jednoznacznego zidentyfikowania osoby fizycznej do szczególnych kategorii danych (tzw. danych wrażliwych) i zaczyna się od słów „Zabrania się przetwarzania”. Zakaz nie jest bezwzględny: art. 9 ust. 2 przewiduje wyjątki, np. wyraźną zgodę osoby, której dane dotyczą, albo przetwarzanie niezbędne do ustalenia, dochodzenia lub obrony roszczeń. Trzeba przy tym pamiętać o motywie 51 RODO (motyw to część wstępna rozporządzenia, która objaśnia jego przepisy): fotografie są objęte definicją danych biometrycznych tylko wtedy, gdy są przetwarzane specjalnymi metodami technicznymi umożliwiającymi jednoznaczną identyfikację osoby lub potwierdzenie jej tożsamości, np. w systemie rozpoznawania twarzy. Pytanie odnosi się do wizerunku twarzy w znaczeniu z art. 4 pkt 14, dlatego prawidłowe jest stwierdzenie, że należy on do danych biometrycznych, których przetwarzanie jest „co do zasady” zabronione.",
+    "whyOthersWrong": {
+     "o1": "Wizerunek twarzy pozwala rozpoznać konkretną osobę, a według art. 4 pkt 1 RODO daną osobową jest każda informacja o zidentyfikowanej lub możliwej do zidentyfikowania osobie fizycznej, m.in. na podstawie czynników określających jej fizyczną tożsamość. Wizerunek jest więc daną osobową.",
+     "o2": "W definicji danych biometrycznych (art. 4 pkt 14 RODO) wizerunek twarzy jest wprost wymieniony jako przykład, a dane biometryczne przetwarzane w celu jednoznacznego zidentyfikowania osoby należą do szczególnych kategorii z art. 9 ust. 1 – dlatego w ujęciu przepisów, do których odwołuje się pytanie, ta odpowiedź nie jest prawidłowa. W praktyce zwykłe zdjęcie twarzy, którego nie przetwarza się specjalnymi metodami technicznymi służącymi identyfikacji, pozostaje jednak „zwykłą” daną osobową (motyw 51 RODO).",
+     "o4": "Dane genetyczne (art. 4 pkt 13 RODO) to dane o odziedziczonych lub nabytych cechach genetycznych, wynikające zwykle z analizy próbki biologicznej – wizerunek twarzy do nich nie należy. Ponadto dane genetyczne także objęte są zakazem z art. 9 ust. 1, więc co do zasady nie wolno ich przetwarzać bez spełnienia jednego z warunków z art. 9 ust. 2 (np. wyraźnej zgody)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO)",
+      "slug": "rodo",
+      "provision": "art. 4 pkt 14",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO)",
+      "slug": "rodo",
+      "provision": "art. 9 ust. 1 i 2",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO)",
+      "slug": "rodo",
+      "provision": "art. 4 pkt 1 i 13",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO)",
+      "slug": "rodo",
+      "provision": "motyw 51",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32016R0679",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Brak błędów merytorycznych. Zweryfikowano: art. 4 pkt 1, 13, 14 oraz art. 9 ust. 1 i ust. 2 lit. a, f RODO zgodne z tekstem w bibliotece; motyw 51 zgodny dosłownie z tekstem Dz.U. UE L 119 (Urząd Publikacji UE); RODO nie ma aktów zmieniających ani nowszej wersji skonsolidowanej niż 02016R0679-20160504, a sprostowania R(02) i R(03) nie dotyczą motywu 51, art. 4 pkt 13–14 ani art. 9. Odpowiedź o danych biometrycznych jest rozstrzygnięta linią KNF: bliźniacze q_001555 (klucz KNF) przeciwstawia „dane osobowe zwykłe (z art. 6 RODO)” „danym biometrycznym” i wskazuje dane biometryczne, dlatego answerUncertain=false; tekst nie przesadza z pewnością, bo podaje zastrzeżenie z motywu 51. Wszystkie trzy błędne opcje omówione poprawnie; forma zgodna (1 zdanie, 5 zdań, bez liter). Jedyna uwaga redakcyjna (minor): nawias „motyw to część wstępna rozporządzenia, która objaśnia jego przepisy” jest nieścisły językowo – motyw to jeden z punktów preambuły, a nie cała część wstępna, i sam nie jest przepisem."
+    }
+   }
+  },
+  {
+   "id": "q_000703",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Operacyjna odporność cyfrowa dotyczy zarządzania ryzykiem związanym z ICT (systemami informatycznymi), które mieści się w ryzyku operacyjnym.",
+    "whyCorrect": "Art. 3 ust. 1 pkt 40 ustawy o działalności ubezpieczeniowej i reasekuracyjnej definiuje ryzyko operacyjne jako możliwość poniesienia straty wynikającą z niewłaściwych lub błędnych procesów wewnętrznych, z działań personelu lub systemów lub ze zdarzeń zewnętrznych – awarie i ataki na systemy informatyczne mieszczą się więc w tym ryzyku. Rozporządzenie (UE) 2022/2554 (DORA) już w tytule mówi o „operacyjnej odporności cyfrowej”, a w art. 3 pkt 1 definiuje ją jako zdolność podmiotu finansowego do budowania, gwarantowania i weryfikowania swojej operacyjnej integralności i niezawodności, m.in. przez zapewnienie bezpieczeństwa sieci i systemów informatycznych wspierających ciągłe świadczenie usług. Zgodnie z art. 6 ust. 1 DORA ramy zarządzania ryzykiem związanym z ICT (technologiami informacyjno-komunikacyjnymi) są częścią ogólnego systemu zarządzania ryzykiem i mają zapewnić wysoki poziom operacyjnej odporności cyfrowej. Także art. 47 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej wiąże zachowanie ciągłości działania zakładu z zarządzaniem sieciami i systemami informatycznymi zgodnie z DORA.",
+    "whyOthersWrong": {
+     "o2": "Ryzyko aktuarialne (art. 3 ust. 1 pkt 43 ustawy o działalności ubezpieczeniowej i reasekuracyjnej) to możliwość straty wynikającej z niewłaściwych założeń przy wycenie składek i tworzeniu rezerw techniczno-ubezpieczeniowych, a nie z awarii czy braku bezpieczeństwa systemów informatycznych.",
+     "o3": "Ryzyko ubezpieczeniowe dotyczy samej przyjętej ochrony, np. tego, że szkód będzie więcej lub będą wyższe, niż zakładano. Nie obejmuje zdolności zakładu do odpierania zakłóceń w jego systemach informatycznych.",
+     "o4": "Ryzyka finansowe zakładu to przede wszystkim ryzyko kredytowe, płynności i rynkowe (art. 3 ust. 1 pkt 39, 41 i 42 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), związane z niewypłacalnością kontrahentów, brakiem płynnych środków czy wahaniami cen aktywów. Odporność cyfrowa dotyczy natomiast systemów i procesów, czyli sfery operacyjnej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 40",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego (DORA)",
+      "slug": "rozporzadzenie_dora",
+      "provision": "art. 3 pkt 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02022R2554-20221227",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego (DORA)",
+      "slug": "rozporzadzenie_dora",
+      "provision": "art. 6 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02022R2554-20221227",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 47 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 39, 41, 42 i 43",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Zweryfikowano: art. 3 ust. 1 pkt 40 (ryzyko operacyjne), pkt 39, 41, 42, 43 oraz art. 47 ust. 2 UDUiR; art. 3 pkt 1 i art. 6 ust. 1 DORA – treść zgodna z opisem. Żaden przepis nie mówi dosłownie o „części ryzyka operacyjnego”, ale wniosek wynika wprost z definicji ryzyka operacyjnego (straty z działań systemów/zdarzeń zewnętrznych) i z DORA (m.in. zmieniany przez DORA przepis mówi o „ryzykach operacyjnych ... innych niż ryzyka związane z ICT”); pozostałe opcje nie dają się obronić. Tekst nie zawyża pewności."
+    }
+   }
+  },
+  {
+   "id": "q_000759",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Składka jest inwestowana na ryzyko ubezpieczającego w ubezpieczeniach na życie z działu I grupy 3 – związanych z ubezpieczeniowym funduszem kapitałowym albo ze świadczeniem ustalanym w oparciu o indeksy lub inne wartości bazowe.",
+    "whyCorrect": "Załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej w dziale I grupie 3 wymienia „ubezpieczenia na życie, jeżeli są związane z ubezpieczeniowym funduszem kapitałowym, a także ubezpieczenia na życie, w których świadczenie zakładu ubezpieczeń jest ustalane w oparciu o określone indeksy lub inne wartości bazowe”. Ubezpieczeniowy fundusz kapitałowy (UFK) to według art. 3 ust. 1 pkt 50 tej ustawy wydzielony fundusz aktywów stanowiący rezerwę tworzoną ze składek, inwestowany w sposób określony w umowie – wartość świadczenia zależy więc od wyników inwestycji. Ustawa nazywa takie umowy umowami ubezpieczenia na życie, „w których ryzyko lokaty ponosi ubezpieczający” (art. 276 ust. 7), a zakład tworzy dla nich odrębną rezerwę ubezpieczeń na życie, gdy ryzyko lokaty ponosi ubezpieczający (art. 277 ust. 3 pkt 6). Regulamin UFK musi też zawierać informację o ryzyku inwestycyjnym ubezpieczającego lub ubezpieczonego (art. 23 ust. 2 pkt 4).",
+    "whyOthersWrong": {
+     "o1": "Twierdzenie, że zakład zawsze inwestuje składkę na własne ryzyko, jest sprzeczne z ustawą o działalności ubezpieczeniowej i reasekuracyjnej, która wprost przewiduje umowy ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający (art. 276 ust. 7, art. 277 ust. 3 pkt 6).",
+     "o2": "Nie dotyczy to wszystkich ubezpieczeń na życie. W klasycznym ubezpieczeniu na życie (grupa 1), posagowym (grupa 2) czy rentowym (grupa 4) zakład wypłaca świadczenie w wysokości ustalonej w umowie i sam ponosi ryzyko lokowania składek; ryzyko inwestycyjne przechodzi na ubezpieczającego dopiero w grupie 3 działu I.",
+     "o3": "W dziale II (pozostałe ubezpieczenia osobowe i majątkowe) zakład wypłaca odszkodowanie lub świadczenie według umowy, niezależnie od wyników swoich inwestycji, więc ryzyko lokat ponosi on sam. Umowy z ryzykiem lokaty po stronie ubezpieczającego dotyczą ubezpieczeń na życie z działu I grupy 3."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I, grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 50",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 276 ust. 7",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 277 ust. 3 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 23 ust. 2 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Zweryfikowano: załącznik dział I gr. 3, art. 3 ust. 1 pkt 50, art. 23 ust. 2 pkt 4, art. 276 ust. 7, art. 277 ust. 3 pkt 6 UDUiR – istnieją, obowiązują i mają podaną treść; późniejsze zmiany ich nie dotyczą."
+    }
+   }
+  },
+  {
+   "id": "q_000766",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Składka jest inwestowana na ryzyko ubezpieczającego w ubezpieczeniach z działu I grupy 3 załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej (ubezpieczenia na życie z ubezpieczeniowym funduszem kapitałowym lub ze świadczeniem opartym o indeksy).",
+    "whyCorrect": "Dział I grupa 3 załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej obejmuje „ubezpieczenia na życie, jeżeli są związane z ubezpieczeniowym funduszem kapitałowym, a także ubezpieczenia na życie, w których świadczenie zakładu ubezpieczeń jest ustalane w oparciu o określone indeksy lub inne wartości bazowe”. Ubezpieczeniowy fundusz kapitałowy (UFK) to wydzielony fundusz aktywów tworzony ze składek i inwestowany w sposób określony w umowie (art. 3 ust. 1 pkt 50), więc wartość świadczenia zależy od wyników inwestycji. Ustawa określa takie umowy jako umowy, „w których ryzyko lokaty ponosi ubezpieczający” (art. 276 ust. 7), a zakład tworzy dla nich odrębną rezerwę ubezpieczeń na życie, gdy ryzyko lokaty ponosi ubezpieczający (art. 277 ust. 3 pkt 6). Regulamin UFK musi zawierać informację o ryzyku inwestycyjnym ubezpieczającego lub ubezpieczonego (art. 23 ust. 2 pkt 4).",
+    "whyOthersWrong": {
+     "o2": "Nie dotyczy to wszystkich ubezpieczeń z działu I. W klasycznym ubezpieczeniu na życie (grupa 1), posagowym (grupa 2) czy rentowym (grupa 4) zakład wypłaca świadczenie w wysokości określonej w umowie i sam ponosi ryzyko lokowania składek; ryzyko inwestycyjne przechodzi na ubezpieczającego tylko w grupie 3.",
+     "o3": "Dział II to pozostałe ubezpieczenia osobowe i majątkowe, w których zakład wypłaca odszkodowanie lub świadczenie według umowy, niezależnie od wyników swoich lokat – ryzyko inwestycyjne ponosi więc zakład, a nie ubezpieczający.",
+     "o4": "Twierdzenie, że zakład zawsze inwestuje składkę na własne ryzyko, jest sprzeczne z ustawą o działalności ubezpieczeniowej i reasekuracyjnej, która wprost przewiduje umowy ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający (art. 276 ust. 7, art. 277 ust. 3 pkt 6)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I, grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 50",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 276 ust. 7",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 277 ust. 3 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 23 ust. 2 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Te same przepisy co w q_000759 – zweryfikowane; wszystkie trzy błędne opcje omówione poprawnie."
+    }
+   }
+  },
+  {
+   "id": "q_000774",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "DORA obejmuje pośredników ubezpieczeniowych, reasekuracyjnych i oferujących ubezpieczenia uzupełniające, ale wyłącza tych z nich, którzy są mikro-, małymi lub średnimi przedsiębiorstwami – stosuje się więc tylko do dużych pośredników.",
+    "whyCorrect": "Art. 2 ust. 1 lit. o) rozporządzenia (UE) 2022/2554 (DORA) wymienia wśród podmiotów objętych rozporządzeniem „pośredników ubezpieczeniowych, pośredników reasekuracyjnych i pośredników oferujących ubezpieczenia uzupełniające”. Jednocześnie art. 2 ust. 3 lit. e) stanowi, że rozporządzenie nie ma zastosowania do takich pośredników „będących mikroprzedsiębiorstwami, małymi lub średnimi przedsiębiorstwami”. Progi określa art. 3 pkt 60, 63 i 64 DORA – np. średnie przedsiębiorstwo zatrudnia mniej niż 250 osób i ma roczny obrót nieprzekraczający 50 mln EUR lub bilans roczny nieprzekraczający 43 mln EUR. W efekcie DORA, stosowana od 17 stycznia 2025 r. (art. 64), obejmuje tylko tych pośredników, którzy przekraczają progi dla średnich przedsiębiorstw, czyli duże przedsiębiorstwa.",
+    "whyOthersWrong": {
+     "o1": "DORA nie wyłącza pośredników całkowicie – art. 2 ust. 1 lit. o) wprost zalicza ich do podmiotów objętych rozporządzeniem. Wyłączenie z art. 2 ust. 3 lit. e) dotyczy tylko pośredników będących mikro-, małymi lub średnimi przedsiębiorstwami.",
+     "o2": "DORA nie obejmuje wszystkich pośredników, bo art. 2 ust. 3 lit. e) wyłącza z jej stosowania pośredników będących mikroprzedsiębiorstwami, małymi lub średnimi przedsiębiorstwami.",
+     "o3": "Jest odwrotnie: pośrednicy będący mikroprzedsiębiorstwami, małymi lub średnimi przedsiębiorstwami są właśnie wyłączeni z DORA na podstawie art. 2 ust. 3 lit. e)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego (DORA)",
+      "slug": "rozporzadzenie_dora",
+      "provision": "art. 2 ust. 1 lit. o)",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02022R2554-20221227",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego (DORA)",
+      "slug": "rozporzadzenie_dora",
+      "provision": "art. 2 ust. 3 lit. e)",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02022R2554-20221227",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego (DORA)",
+      "slug": "rozporzadzenie_dora",
+      "provision": "art. 3 pkt 60, 63 i 64",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02022R2554-20221227",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2022/2554 z dnia 14 grudnia 2022 r. w sprawie operacyjnej odporności cyfrowej sektora finansowego (DORA)",
+      "slug": "rozporzadzenie_dora",
+      "provision": "art. 64",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02022R2554-20221227",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Zweryfikowano w tekście DORA: art. 2 ust. 1 lit. o), art. 2 ust. 3 lit. e), art. 3 pkt 60, 63, 64 (progi: <250 osób, obrót ≤ 50 mln EUR lub bilans ≤ 43 mln EUR), art. 64 (stosowanie od 17.01.2025). Urząd Publikacji UE nie wykazuje wersji skonsolidowanej późniejszej niż 02022R2554-20221227."
+    }
+   }
+  },
+  {
+   "id": "q_000781",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Do umów ubezpieczenia zawieranych z towarzystwem ubezpieczeń wzajemnych przez jego członków nie stosuje się przepisów o zamówieniach publicznych (art. 103 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
+    "whyCorrect": "Zgodnie z art. 102 ustawy o działalności ubezpieczeniowej i reasekuracyjnej towarzystwem ubezpieczeń wzajemnych (TUW) jest zakład ubezpieczeń, który ubezpiecza swoich członków na zasadzie wzajemności; jeżeli statut nie stanowi inaczej, uzyskanie członkostwa w TUW jest związane z zawarciem umowy ubezpieczenia (art. 111 ust. 1). Art. 103 tej ustawy stanowi: „Do umów ubezpieczenia zawieranych z towarzystwem ubezpieczeń wzajemnych przez podmioty będące członkami tego towarzystwa nie stosuje się przepisów o zamówieniach publicznych”. Oznacza to, że członek TUW, który co do zasady musiałby wybierać ubezpieczyciela w trybie zamówień publicznych (np. jednostka publiczna), może zawrzeć umowę ubezpieczenia z tym towarzystwem bez przeprowadzania przetargu.",
+    "whyOthersWrong": {
+     "o2": "Art. 103 wyłącza wyłącznie przepisy o zamówieniach publicznych. Ubezpieczenia obowiązkowe zawierane w TUW (np. OC posiadaczy pojazdów mechanicznych) podlegają ustawie o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych tak samo jak w innych zakładach ubezpieczeń.",
+     "o3": "TUW jest zakładem ubezpieczeń, a jego działalność – w tym umowy z członkami – reguluje właśnie ustawa o działalności ubezpieczeniowej i reasekuracyjnej (TUW opisują jej art. 102 i następne). Nie można więc wyłączyć stosowania tej ustawy; to ona zawiera omawiane wyłączenie.",
+     "o4": "Art. 103 nie wyłącza przepisów o dystrybucji ubezpieczeń. Dystrybucja ubezpieczeń TUW, także przez agentów czy brokerów, podlega ustawie o dystrybucji ubezpieczeń tak jak w przypadku innych zakładów ubezpieczeń."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 103",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 102",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 111 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Zweryfikowano: art. 103 ustawy o działalności ubezpieczeniowej i reasekuracyjnej zacytowany dosłownie i pokrywa się z treścią pytania; art. 102 i art. 111 ust. 1 oddane zgodnie z tekstem (t.j. Dz.U. 2025 poz. 1526); nowelizacje DU/2026/846, DU/2026/176 i DU/2026/644 nie zmieniają art. 102–111; rozdział o TUW nie zawiera innych wyłączeń dotyczących umów z członkami (art. 109 ust. 5 i art. 110 dotyczą wymogów kapitałowych towarzystwa); ustawa o dystrybucji ubezpieczeń i ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK nie przewidują wyjątku dla TUW. Odpowiedź potwierdza bliźniacze q_000977 z kluczem KNF („o zamówieniach publicznych”). Trzy błędne opcje omówione poprawnie; forma zgodna (1 zdanie, 3 zdania, bez liter); URL ELI działa."
+    }
+   }
+  },
+  {
+   "id": "q_000786",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniach z działu I (na życie) i działu II zakazane jest różnicowanie składek i świadczeń ze względu na ciążę i macierzyństwo (art. 34 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
+    "whyCorrect": "Art. 34 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi: „Różnicowanie składek ubezpieczeniowych i świadczeń do celów ubezpieczeń z działu I i II załącznika do ustawy i związanych z nimi usług finansowych ze względu na ciążę i macierzyństwo jest zakazane”. Dział I załącznika to ubezpieczenia na życie, więc zakaz obejmuje umowę ubezpieczenia na życie (a także ubezpieczenia z działu II). Zakład nie może zatem np. podnieść składki ani obniżyć świadczenia z tego powodu, że ubezpieczona jest w ciąży lub niedawno urodziła dziecko. Uzupełnia to art. 34 ust. 1, według którego kryterium płci nie może prowadzić do różnicowania składek i świadczeń poszczególnych osób.",
+    "whyOthersWrong": {
+     "o1": "Wiek jest podstawowym czynnikiem ryzyka w ubezpieczeniach na życie (prawdopodobieństwo śmierci rośnie z wiekiem) i ustawa nie zakazuje uwzględniania go przy ustalaniu składek. Zakazy z art. 34 dotyczą płci oraz ciąży i macierzyństwa.",
+     "o3": "Grupa zawodowa może wpływać na ryzyko (np. zawody niebezpieczne), a zakład może ją uwzględniać w ocenie ryzyka i taryfie. Ustawa o działalności ubezpieczeniowej i reasekuracyjnej nie wprowadza w tym zakresie zakazu różnicowania.",
+     "o4": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej nie zakazuje różnicowania składek i świadczeń ze względu na zatrudnienie lub jego brak. Ustawowy zakaz z art. 34 ust. 2 dotyczy ciąży i macierzyństwa, a z art. 34 ust. 1 – płci."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 34 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 34 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 34 ust. 1 i 2 UDUiR zgodne z cytatem i opisem; obowiązują, późniejsze zmiany ich nie dotyczą. Bliźniacze q_001066 i q_001312 z kluczem KNF potwierdzają odpowiedź (ciąża i macierzyństwo)."
+    }
+   }
+  },
+  {
+   "id": "q_000808",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "UFG przetwarza dane osobowe dotyczące zdrowia z mocy ustawy, w zakresie niezbędnym do realizacji wskazanych w niej zadań (art. 98b ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).",
+    "whyCorrect": "Dane dotyczące zdrowia należą według art. 9 ust. 1 RODO do szczególnych kategorii danych, których przetwarzanie jest co do zasady zabronione, ale art. 9 ust. 2 dopuszcza wyjątki, m.in. gdy przetwarzanie jest niezbędne do dochodzenia roszczeń (lit. f) lub ze względów związanych z ważnym interesem publicznym na podstawie prawa państwa członkowskiego (lit. g). Polska ustawa przewiduje taką podstawę dla Ubezpieczeniowego Funduszu Gwarancyjnego: art. 98b ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych stanowi, że „Fundusz przetwarza dane osobowe dotyczące zdrowia w zakresie niezbędnym do realizacji zadań, o których mowa w art. 98 ust. 1–2a i art. 102a”. Chodzi m.in. o zaspokajanie roszczeń za szkody na osobie wyrządzone przez nieustalonych lub nieubezpieczonych sprawców (art. 98 ust. 1) oraz prowadzenie bazy danych o wypłaconych odszkodowaniach i świadczeniach (art. 102a). Podstawą jest więc sam przepis ustawy, a nie zgoda jakiegokolwiek organu.",
+    "whyOthersWrong": {
+     "o1": "Przepisy nie uzależniają przetwarzania danych o zdrowiu przez UFG od zgody Przewodniczącego Komisji Nadzoru Finansowego. Podstawą jest bezpośrednio art. 98b ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK.",
+     "o2": "Ani RODO, ani polska ustawa nie wymagają zgody Prezesa Urzędu Ochrony Danych Osobowych na przetwarzanie danych o zdrowiu przez UFG. Wyjątek od zakazu z art. 9 ust. 1 RODO wynika tu z przepisu ustawy (art. 98b), a nie z indywidualnego zezwolenia organu.",
+     "o4": "Nie ma ustawowego zakazu – przeciwnie, art. 98b ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK wprost upoważnia Fundusz do przetwarzania danych dotyczących zdrowia, co jest niezbędne m.in. do likwidacji szkód na osobie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98b",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 1 i art. 102a ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO)",
+      "slug": "rodo",
+      "provision": "art. 9 ust. 1 i ust. 2 lit. f) i g)",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Merytorycznie poprawne: art. 98b ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK zacytowany dosłownie, art. 98 ust. 1 i art. 102a ust. 1 oraz art. 9 ust. 1 i ust. 2 lit. f), g) RODO zgodne; zmiana DU/2025/1843 nie dotyczy tych przepisów. Drobiazg redakcyjny: skrót „nieubezpieczonych sprawców” – ustawa mówi o nieustalonej tożsamości posiadacza/kierującego oraz o posiadaczu pojazdu (rolniku) bez obowiązkowego OC (art. 98 ust. 1 pkt 1 i 3)."
+    }
+   }
+  }
+ ]
+}
