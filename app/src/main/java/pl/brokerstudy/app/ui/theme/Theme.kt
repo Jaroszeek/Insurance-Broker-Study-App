@@ -14,25 +14,25 @@ import androidx.compose.ui.unit.dp
 
 // Tokens: design-system/broker-knf/tokens.json (contrast verified by scripts/check_contrast.py).
 private val Light = lightColorScheme(
-    primary = Color(0xFF27348B), onPrimary = Color(0xFFFFFFFF), primaryContainer = Color(0xFFE1E6FF), onPrimaryContainer = Color(0xFF111A52),
-    secondary = Color(0xFF334155), onSecondary = Color(0xFFFFFFFF), secondaryContainer = Color(0xFFE9ECF8), onSecondaryContainer = Color(0xFF1A2145),
-    tertiary = Color(0xFF8A6414), onTertiary = Color(0xFFFFFFFF), tertiaryContainer = Color(0xFFFBF0D5), onTertiaryContainer = Color(0xFF5A3F06),
-    background = Color(0xFFF5F6FB), onBackground = Color(0xFF0B1026), surface = Color(0xFFFFFFFF), onSurface = Color(0xFF11162B),
-    surfaceVariant = Color(0xFFECEEF6), onSurfaceVariant = Color(0xFF4A5170), outline = Color(0xFF6B7390), outlineVariant = Color(0xFFDFE3EF),
+    primary = Color(0xFF5B3DF0), onPrimary = Color(0xFFFFFFFF), primaryContainer = Color(0xFFE6E0FF), onPrimaryContainer = Color(0xFF23107A),
+    secondary = Color(0xFF4A4568), onSecondary = Color(0xFFFFFFFF), secondaryContainer = Color(0xFFECE8FB), onSecondaryContainer = Color(0xFF221C44),
+    tertiary = Color(0xFF8A5A00), onTertiary = Color(0xFFFFFFFF), tertiaryContainer = Color(0xFFFFEBC2), onTertiaryContainer = Color(0xFF573800),
+    background = Color(0xFFF6F4FE), onBackground = Color(0xFF140F2B), surface = Color(0xFFFFFFFF), onSurface = Color(0xFF17122E),
+    surfaceVariant = Color(0xFFECE8F8), onSurfaceVariant = Color(0xFF524C70), outline = Color(0xFF746E92), outlineVariant = Color(0xFFE2DDF3),
     error = Color(0xFFB91C1C), onError = Color(0xFFFFFFFF), errorContainer = Color(0xFFFEE2E2), onErrorContainer = Color(0xFF7F1D1D),
     surfaceContainerLowest = Color(0xFFFFFFFF), surfaceContainerLow = Color(0xFFFFFFFF), surfaceContainer = Color(0xFFFFFFFF),
-    surfaceContainerHigh = Color(0xFFF0F2FA), surfaceContainerHighest = Color(0xFFE6E9F5),
+    surfaceContainerHigh = Color(0xFFF1EDFD), surfaceContainerHighest = Color(0xFFE7E1F8),
 )
 
 private val Dark = darkColorScheme(
-    primary = Color(0xFFB7C3FF), onPrimary = Color(0xFF101B57), primaryContainer = Color(0xFF2B388A), onPrimaryContainer = Color(0xFFE1E6FF),
-    secondary = Color(0xFFCBD5E1), onSecondary = Color(0xFF0F172A), secondaryContainer = Color(0xFF232C50), onSecondaryContainer = Color(0xFFDDE2FA),
-    tertiary = Color(0xFFE9C46A), onTertiary = Color(0xFF2A1D00), tertiaryContainer = Color(0xFF43340F), onTertiaryContainer = Color(0xFFFBE7B5),
-    background = Color(0xFF070B16), onBackground = Color(0xFFE6E9F7), surface = Color(0xFF10162A), onSurface = Color(0xFFE8EBF7),
-    surfaceVariant = Color(0xFF1A2240), onSurfaceVariant = Color(0xFFBAC2DE), outline = Color(0xFF7D87AB), outlineVariant = Color(0xFF29325A),
+    primary = Color(0xFFBFB0FF), onPrimary = Color(0xFF23107A), primaryContainer = Color(0xFF4630B8), onPrimaryContainer = Color(0xFFECE6FF),
+    secondary = Color(0xFFCFC8EC), onSecondary = Color(0xFF0F172A), secondaryContainer = Color(0xFF2E2852), onSecondaryContainer = Color(0xFFE6E0FF),
+    tertiary = Color(0xFFFFC766), onTertiary = Color(0xFF3A2500), tertiaryContainer = Color(0xFF4E3500), onTertiaryContainer = Color(0xFFFFE3AE),
+    background = Color(0xFF0C0918), onBackground = Color(0xFFEFEBFF), surface = Color(0xFF1A162C), onSurface = Color(0xFFF0ECFF),
+    surfaceVariant = Color(0xFF292342), onSurfaceVariant = Color(0xFFC6BFE2), outline = Color(0xFF8C84AD), outlineVariant = Color(0xFF352E54),
     error = Color(0xFFFCA5A5), onError = Color(0xFF450A0A), errorContainer = Color(0xFF3B1515), onErrorContainer = Color(0xFFFECACA),
-    surfaceContainerLowest = Color(0xFF070B16), surfaceContainerLow = Color(0xFF10162A), surfaceContainer = Color(0xFF10162A),
-    surfaceContainerHigh = Color(0xFF182040), surfaceContainerHighest = Color(0xFF212B52),
+    surfaceContainerLowest = Color(0xFF0C0918), surfaceContainerLow = Color(0xFF1A162C), surfaceContainer = Color(0xFF1A162C),
+    surfaceContainerHigh = Color(0xFF241F3C), surfaceContainerHighest = Color(0xFF302950),
 )
 
 /** Semantic colours not covered by Material 3 roles. Meaning is always also given by an icon and text. */
@@ -59,14 +59,17 @@ private val DarkStatus = StatusColors(
 
 val LocalStatusColors = staticCompositionLocalOf { LightStatus }
 
-/** Brand accents for the hero card and icon; the same in both themes. */
 object Brand {
-    val heroStart = Color(0xFF0F1840)
-    val heroEnd = Color(0xFF2F3FA8)
-    val onHero = Color(0xFFFFFFFF)
-    val onHeroMuted = Color(0xFFCDD5F8)
-    val gold = Color(0xFFF0CE84)
-    val onGold = Color(0xFF2A1D00)
+    val gold = Color(0xFFFFD27A)
+}
+
+/** Gradient accents, the same in both themes. White text passes 4.5:1 on both ends of each. */
+enum class Accent(val start: Color, val end: Color) {
+    Violet(Color(0xFF6A45F5), Color(0xFF4326C9)),
+    Rose(Color(0xFFD13272), Color(0xFFA81F78)),
+    Teal(Color(0xFF0A7F78), Color(0xFF075E78)),
+    Amber(Color(0xFFB45A08), Color(0xFF93400E)),
+    Blue(Color(0xFF2F6BEB), Color(0xFF2546C4)),
 }
 
 /** Motion tokens. Compose scales them with the system animator setting, so "remove animations" is respected. */

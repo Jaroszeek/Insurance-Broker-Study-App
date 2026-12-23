@@ -233,9 +233,11 @@ Before delivering any UI code, verify:
 - [ ] No content hidden behind fixed navbars
 - [ ] No horizontal scroll on mobile
 
-## Wersja 1.1 – styl premium (obowiązuje przed zapisami powyżej)
-- **Kolory:** granat/indygo + oszczędne złoto; wartości w `tokens.json` (kontrast: `scripts/check_contrast.py`). Złoto tylko na karcie głównej i pierścieniu.
-- **Czcionka:** Plus Jakarta Sans (zmienna, OFL), lekki tracking 0,02 em dla tekstu do 19 sp.
-- **Kształty:** 10 / 18 / 28 dp. Jedna mocna karta (HeroCard) na ekran, reszta: biała powierzchnia z cienkim obrysem.
-- **Ruch:** 180 / 320 / 900 ms, krzywa (0.2, 0, 0, 1). W głąb: przesunięcie + zanikanie; zakładki: przenikanie; pytania: przesunięcie w kierunku czytania. Systemowe „usuń animacje” wyłącza całość.
-- **Ikona:** złota tarcza z otwartą książką na granatowym gradiencie; wariant monochromatyczny.
+## Wersja 1.2 – żywy styl (obowiązuje przed zapisami powyżej)
+- **Tło:** AuroraBackground (fiolet, róż, morski) w obu motywach. **Kafle:** AccentTile z gradientem; pięć akcentów w `tokens.json`, biały tekst ≥ 4,5:1 na obu końcach.
+- **Nawigacja:** pływający pasek z 4 zakładkami i przesuwającym się wskaźnikiem; „O aplikacji” pod ikoną na Starcie.
+- **Nauka:** po odpowiedzi panel od dołu z wynikiem i „Następne pytanie”; wyjaśnienie w osobnych kartach.
+- **Działy:** stała ikona i kolor (`TopicLook.kt`), zawsze obok kodu i nazwy.
+- **Czcionka:** Plus Jakarta Sans, tracking 0,02 em do 19 sp. **Kształty:** 12 / 20 / 28 dp. **Ruch:** 180 / 320 / 900 ms i sprężyny; systemowe „usuń animacje” wyłącza całość.
+- **Ikona:** biała tarcza z otwartą książką na fioletowym gradiencie.
+- Inspiracje (zasady, bez kopiowania kodu): android/compose-samples (Jetcaster, Jetsnack, Reply), chrisbanes/haze, Kyant0/AndroidLiquidGlass.

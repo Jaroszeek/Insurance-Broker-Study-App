@@ -182,3 +182,6 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 
 ## Wersja 1.1.0 (2026-12-23)
 Styl premium na prośbę użytkownika: paleta, Plus Jakarta Sans, przejścia, ikona, karta postępu. Baza pytań bez zmian (VERSION = 1). Zasady: `design-system/broker-knf/MASTER.md`.
+
+## Wersja 1.2.0 (2026-12-23)
+Przebudowa interfejsu (kafle, pływający pasek, panel wyniku, karty wyjaśnień). Baza pytań bez zmian.

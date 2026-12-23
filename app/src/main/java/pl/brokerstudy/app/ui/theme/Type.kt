@@ -24,9 +24,10 @@ private fun s(size: Int, line: Int, w: FontWeight = FontWeight.Normal) =
     TextStyle(fontFamily = Jakarta, fontWeight = w, fontSize = size.sp, lineHeight = line.sp, letterSpacing = if (size <= 19) 0.02.em else 0.sp)
 
 val AppTypography = Typography(
-    displaySmall = s(36, 42, FontWeight.ExtraBold).copy(letterSpacing = (-0.8).sp),
+    displayMedium = s(48, 52, FontWeight.ExtraBold).copy(letterSpacing = (-1.5).sp),
+    displaySmall = s(38, 44, FontWeight.ExtraBold).copy(letterSpacing = (-1).sp),
     headlineMedium = s(28, 36, FontWeight.ExtraBold).copy(letterSpacing = (-0.5).sp),
-    headlineSmall = s(26, 34, FontWeight.ExtraBold).copy(letterSpacing = (-0.4).sp),
+    headlineSmall = s(28, 36, FontWeight.ExtraBold).copy(letterSpacing = (-0.4).sp),
     titleLarge = s(21, 28, FontWeight.Bold),
     titleMedium = s(17, 24, FontWeight.Bold),
     titleSmall = s(15, 20, FontWeight.SemiBold),
@@ -39,10 +40,10 @@ val AppTypography = Typography(
 )
 
 /** Question stem: a bit larger than body text, semibold; scales with the system font size. */
-val QuestionTextStyle = s(19, 28, FontWeight.Bold)
+val QuestionTextStyle = s(20, 30, FontWeight.Bold)
 
 val AppShapes = Shapes(
-    small = RoundedCornerShape(10.dp),
-    medium = RoundedCornerShape(18.dp),
+    small = RoundedCornerShape(12.dp),
+    medium = RoundedCornerShape(20.dp),
     large = RoundedCornerShape(28.dp),
 )

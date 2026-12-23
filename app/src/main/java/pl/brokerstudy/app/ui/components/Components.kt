@@ -1,5 +1,13 @@
 package pl.brokerstudy.app.ui.components
 
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.Gavel
+import androidx.compose.material.icons.rounded.Lightbulb
+import androidx.compose.material3.ripple
+import androidx.compose.runtime.remember
+import pl.brokerstudy.app.ui.theme.Accent
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.runtime.getValue
@@ -27,8 +35,6 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.RadioButtonChecked
 import androidx.compose.material.icons.filled.RadioButtonUnchecked
 import androidx.compose.material.icons.filled.ReportProblem
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -43,11 +49,7 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.SpanStyle
-import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextDecoration
-import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import pl.brokerstudy.app.data.QuestionView
 import pl.brokerstudy.app.domain.Status
@@ -76,14 +78,16 @@ fun AnswerOption(text: String, state: OptionState, enabled: Boolean, onClick: ()
     }
     val bg by animateColorAsState(container, tween(Motion.FAST), label = "optionBackground")
     val line by animateColorAsState(border, tween(Motion.FAST), label = "optionBorder")
+    val source = remember { MutableInteractionSource() }
     Surface(
-        color = bg, contentColor = content, shape = MaterialTheme.shapes.medium,
-        border = BorderStroke(if (state == OptionState.Neutral) 1.dp else 2.dp, line),
+        color = bg, contentColor = content, shadowElevation = if (state == OptionState.Neutral) 2.dp else 0.dp, shape = MaterialTheme.shapes.medium,
+        border = BorderStroke(if (state == OptionState.Neutral) 1.dp else 2.5.dp, line),
         modifier = modifier
             .fillMaxWidth()
-            .heightIn(min = 60.dp)
+            .pressScale(source, 0.98f)
+            .heightIn(min = 64.dp)
             .clip(MaterialTheme.shapes.medium)
-            .selectable(selected = state != OptionState.Neutral && state != OptionState.MissedCorrect, enabled = enabled, role = Role.RadioButton, onClick = onClick),
+            .selectable(selected = state != OptionState.Neutral && state != OptionState.MissedCorrect, interactionSource = source, indication = ripple(), enabled = enabled, role = Role.RadioButton, onClick = onClick),
     ) {
         Row(Modifier.padding(horizontal = Spacing.l, vertical = Spacing.m), verticalAlignment = Alignment.Top) {
             Icon(icon, contentDescription = null, tint = iconTint, modifier = Modifier.padding(top = 2.dp).size(22.dp))
@@ -172,20 +176,33 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier) {
     Text(text, style = MaterialTheme.typography.titleMedium, modifier = modifier.semantics { heading() })
 }
 
+/** One explanation section: gradient icon, title, content. */
+@Composable
+private fun InfoCard(icon: ImageVector, accent: Accent, title: String, content: @Composable () -> Unit) {
+    Surface(shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.surface, shadowElevation = 2.dp, modifier = Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(Spacing.xl), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                AccentIcon(icon, accent, size = 40.dp)
+                Spacer(Modifier.width(Spacing.m))
+                SectionTitle(title)
+            }
+            content()
+        }
+    }
+}
+
 /** Explanation: summary, why correct, why each other option is wrong, provisions with links. */
 @Composable
 fun ExplanationView(q: QuestionView, order: List<String>, modifier: Modifier = Modifier, scoringId: String = q.currentOptionId) {
     val uri = LocalUriHandler.current
-    Card(
-        modifier = modifier.fillMaxWidth(), shape = MaterialTheme.shapes.large,
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
-    ) {
-        Column(Modifier.padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
-            SectionTitle("W skrócie")
-            Text(q.summary, style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Medium)
-            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-            SectionTitle("Dlaczego ta odpowiedź")
+    Column(modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+        AccentTile(Accent.Violet, watermark = Icons.Rounded.Lightbulb, padding = Spacing.xl) {
+            Column(verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
+                SectionTitle("W skrócie")
+                Text(q.summary, style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.SemiBold)
+            }
+        }
+        InfoCard(Icons.Rounded.Check, Accent.Teal, "Dlaczego ta odpowiedź") {
             if (scoringId != q.currentOptionId) {
                 Text(
                     if (q.status == Status.CHANGED_BY_LAW || q.status == Status.OBSOLETE)
@@ -194,46 +211,37 @@ fun ExplanationView(q: QuestionView, order: List<String>, modifier: Modifier = M
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
-            q.option(q.currentOptionId)?.let { Text("„${it.text}”", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold) }
+            q.option(q.currentOptionId)?.let { Text("„${it.text}”", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold) }
             Text(q.whyCorrect, style = MaterialTheme.typography.bodyLarge)
-            HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-            SectionTitle("Dlaczego nie pozostałe")
-            order.filter { it != q.currentOptionId }.mapNotNull { q.option(it) }.forEach { o ->
+        }
+        InfoCard(Icons.Rounded.Close, Accent.Rose, "Dlaczego nie pozostałe") {
+            order.filter { it != q.currentOptionId }.mapNotNull { q.option(it) }.forEachIndexed { i, o ->
+                if (i > 0) HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
                 Column(verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                    Text("„${o.text}”", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
+                    Text("„${o.text}”", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold)
                     Text(o.whyWrong ?: "", style = MaterialTheme.typography.bodyLarge)
                 }
             }
-            if (q.sources.isNotEmpty()) {
-                HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
-                SectionTitle("Przepisy i źródła")
-                q.sources.forEach { s ->
-                    Row(
-                        Modifier
-                            .fillMaxWidth()
-                            .heightIn(min = 48.dp)
-                            .selectable(selected = false, role = Role.Button, onClick = { runCatching { uri.openUri(s.url) } }),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
+        }
+        if (q.sources.isNotEmpty()) InfoCard(Icons.Rounded.Gavel, Accent.Blue, "Przepisy i źródła") {
+            q.sources.forEach { s ->
+                Surface(
+                    onClick = { runCatching { uri.openUri(s.url) } }, shape = MaterialTheme.shapes.medium, color = MaterialTheme.colorScheme.surfaceContainerHigh,
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
+                ) {
+                    Row(Modifier.padding(Spacing.m), verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
-                            Text(
-                                buildAnnotatedString {
-                                    withStyle(SpanStyle(fontWeight = FontWeight.SemiBold)) { append(s.provision.ifBlank { "Źródło" }) }
-                                    append(" – ")
-                                    append(s.act)
-                                },
-                                style = MaterialTheme.typography.bodyMedium,
-                            )
-                            Text(
-                                s.url, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary,
-                                textDecoration = TextDecoration.Underline, maxLines = 2,
-                            )
+                            Text(s.provision.ifBlank { "Źródło" }, style = MaterialTheme.typography.titleSmall)
+                            Text(s.act, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            // Host only: the full address opens on tap and long URLs are noise.
+                            Text(s.url.substringAfter("://").substringBefore("/").removePrefix("www."), style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary)
                         }
+                        Spacer(Modifier.width(Spacing.s))
                         Icon(Icons.AutoMirrored.Filled.OpenInNew, contentDescription = "Otwórz źródło w przeglądarce", tint = MaterialTheme.colorScheme.primary)
                     }
                 }
-                Text("Stan prawny sprawdzony: ${q.sources.first().checkedOn}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
+            Text("Stan prawny sprawdzony: ${q.sources.first().checkedOn}", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
     }
 }

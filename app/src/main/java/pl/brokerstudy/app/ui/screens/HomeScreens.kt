@@ -1,8 +1,29 @@
 package pl.brokerstudy.app.ui.screens
 
-import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.outlined.Info
+import androidx.compose.material.icons.rounded.EmojiEvents
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.Surface
+import androidx.compose.runtime.remember
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.text.style.TextOverflow
+import pl.brokerstudy.app.ui.components.AccentIcon
+import pl.brokerstudy.app.ui.components.AccentTile
+import pl.brokerstudy.app.ui.components.LocalBarPadding
+import pl.brokerstudy.app.ui.components.pressScale
+import pl.brokerstudy.app.ui.components.topicLook
+import pl.brokerstudy.app.ui.theme.Accent
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.rounded.Quiz
 import androidx.compose.material.icons.rounded.Replay
 import androidx.compose.material.icons.rounded.Timer
 import androidx.compose.material3.ButtonDefaults
@@ -10,12 +31,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.heading
-import pl.brokerstudy.app.ui.components.ActionCard
-import pl.brokerstudy.app.ui.components.HeroCard
 import pl.brokerstudy.app.ui.components.ProgressRing
 import pl.brokerstudy.app.ui.components.SlimProgress
 import pl.brokerstudy.app.ui.theme.Brand
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -31,8 +49,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.TrendingDown
 import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -71,15 +87,17 @@ class HomeViewModel(private val repo: Repository) : ViewModel() {
     val exams = repo.finishedExams()
     var total by mutableIntStateOf(0); private set
     var openExam by mutableStateOf<ExamEntity?>(null); private set
+    var topics by mutableStateOf<List<TopicStat>>(emptyList()); private set
 
     fun refresh() = viewModelScope.launch {
         total = repo.activeCount()
         openExam = repo.openExam()
+        topics = repo.topicStats().filter { it.questions > 0 }
     }
 }
 
 @Composable
-fun HomeScreen(vm: HomeViewModel, onContinue: () -> Unit, onReviews: () -> Unit, onOpenExam: (Long) -> Unit, onExam: () -> Unit) {
+fun HomeScreen(vm: HomeViewModel, onContinue: () -> Unit, onReviews: () -> Unit, onOpenExam: (Long) -> Unit, onExam: () -> Unit, onTopic: (String) -> Unit, onAbout: () -> Unit) {
     LaunchedEffect(Unit) { vm.refresh() }
     val due by vm.due.collectAsState(initial = 0)
     val progress by vm.progress.collectAsState(initial = emptyList<ProgressEntity>())
@@ -87,48 +105,91 @@ fun HomeScreen(vm: HomeViewModel, onContinue: () -> Unit, onReviews: () -> Unit,
     val seen = progress.count { it.timesSeen > 0 }
     val answers = progress.sumOf { it.timesSeen }
     val correct = progress.sumOf { it.timesCorrect }
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.l)) {
-        Text("Egzamin brokerski KNF", style = MaterialTheme.typography.headlineSmall, modifier = Modifier.semantics { heading() })
-        val share = if (vm.total == 0) 0f else seen / vm.total.toFloat()
-        HeroCard {
-            Column(verticalArrangement = Arrangement.spacedBy(Spacing.xl)) {
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.l)) {
-                    ProgressRing(share, Brand.gold, Color.White.copy(alpha = 0.16f)) {
-                        // Repeats the text beside it, so hidden from TalkBack; dp-based size keeps it inside the ring at any font scale.
-                        Text(
-                            if (seen > 0 && share < 0.01f) "<1%" else "${(share * 100).toInt()}%", color = Brand.onHero,
-                            style = MaterialTheme.typography.titleLarge.copy(fontSize = with(LocalDensity.current) { 22.dp.toSp() }), modifier = Modifier.clearAndSetSemantics {},
-                        )
+    val share = if (vm.total == 0) 0f else seen / vm.total.toFloat()
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(vertical = Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+        Row(Modifier.padding(start = Spacing.l, end = Spacing.s), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f).semantics(mergeDescendants = true) { heading() }) {
+                Text("Egzamin brokerski KNF", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                Text(if (seen == 0) "Zaczynamy?" else "Uczymy się dalej", style = MaterialTheme.typography.displaySmall)
+            }
+            IconButton(onClick = onAbout) { Icon(Icons.Outlined.Info, contentDescription = "O aplikacji") }
+        }
+        Column(Modifier.padding(horizontal = Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+            AccentTile(Accent.Violet, padding = Spacing.xl) {
+                Column(verticalArrangement = Arrangement.spacedBy(Spacing.l)) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.l)) {
+                        ProgressRing(share, Brand.gold, Color.White.copy(alpha = 0.22f), diameter = 116.dp, stroke = 12.dp) {
+                            // Repeats the text beside it, so hidden from TalkBack; dp-based size keeps it inside the ring at any font scale.
+                            Text(
+                                if (seen > 0 && share < 0.01f) "<1%" else "${(share * 100).toInt()}%",
+                                style = MaterialTheme.typography.headlineSmall.copy(fontSize = with(LocalDensity.current) { 28.dp.toSp() }), modifier = Modifier.clearAndSetSemantics {},
+                            )
+                        }
+                        Column(Modifier.weight(1f).semantics(mergeDescendants = true) {}, verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                            Text("Przerobione pytania: $seen\u00A0z\u00A0${vm.total}", style = MaterialTheme.typography.titleLarge)
+                            Text(
+                                if (answers == 0) "Skuteczność: brak odpowiedzi" else "Skuteczność: ${(100.0 * correct / answers).roundToInt()}% ($correct z $answers odpowiedzi)",
+                                style = MaterialTheme.typography.bodyMedium,
+                            )
+                        }
                     }
-                    Column(Modifier.weight(1f).semantics(mergeDescendants = true) {}, verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                        Text("Twój postęp", style = MaterialTheme.typography.labelLarge, color = Brand.gold)
-                        Text("Przerobione pytania: $seen\u00A0z\u00A0${vm.total}", style = MaterialTheme.typography.titleMedium, color = Brand.onHero)
-                        Text(
-                            if (answers == 0) "Skuteczność: brak odpowiedzi" else "Skuteczność: ${(100.0 * correct / answers).roundToInt()}% ($correct z $answers odpowiedzi)",
-                            style = MaterialTheme.typography.bodyMedium, color = Brand.onHeroMuted,
-                        )
+                    Button(
+                        onClick = onContinue, colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Accent.Violet.end),
+                        modifier = Modifier.fillMaxWidth().heightIn(min = 60.dp).testTag("continue"),
+                    ) {
+                        Text(if (seen == 0) "Zacznij naukę" else "Kontynuuj naukę", style = MaterialTheme.typography.titleMedium)
+                        Spacer(Modifier.width(Spacing.s)); Icon(Icons.AutoMirrored.Rounded.ArrowForward, contentDescription = null)
                     }
                 }
-                Button(
-                    onClick = onContinue, colors = ButtonDefaults.buttonColors(containerColor = Brand.gold, contentColor = Brand.onGold),
-                    modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("continue"),
-                ) {
-                    Text(if (seen == 0) "Zacznij naukę" else "Kontynuuj naukę", style = MaterialTheme.typography.titleMedium)
-                    Spacer(Modifier.width(Spacing.s)); Icon(Icons.AutoMirrored.Rounded.ArrowForward, contentDescription = null)
+            }
+            vm.openExam?.let { e ->
+                AccentTile(Accent.Amber, Modifier.fillMaxWidth(), onClick = { onOpenExam(e.id) }) {
+                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                        Icon(Icons.Rounded.Timer, contentDescription = null, modifier = Modifier.size(32.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text("Wróć do egzaminu", style = MaterialTheme.typography.titleMedium)
+                            Text("${sessionLabel(e.examDate, e.examSet)} · czas biegnie", style = MaterialTheme.typography.bodyMedium)
+                        }
+                    }
+                }
+            }
+            Row(Modifier.height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                StatTile(Accent.Rose, Icons.Rounded.Replay, "$due", "do powtórki na dziś", onReviews, Modifier.weight(1f))
+                val last = exams.firstOrNull()
+                StatTile(Accent.Teal, Icons.Rounded.EmojiEvents, last?.let { "${it.score}/${it.total}" } ?: "100", if (last != null) "ostatni egzamin próbny" else "pytań w egzaminie próbnym", onExam, Modifier.weight(1f))
+            }
+        }
+        if (vm.topics.isNotEmpty()) {
+            SectionTitle("Ucz się działami", Modifier.padding(start = Spacing.l, top = Spacing.s))
+            // Weakest first once there is enough data, otherwise the exam order.
+            val weak = weakest(vm.topics)
+            LazyRow(contentPadding = PaddingValues(horizontal = Spacing.l), horizontalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                items(weak + (vm.topics - weak.toSet()), key = { it.code }) { t ->
+                    val look = topicLook(t.code)
+                    AccentTile(look.accent, Modifier.width(176.dp).heightIn(min = 168.dp), onClick = { onTopic(t.code) }, watermark = look.icon) {
+                        Column(verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                            Text(t.code + if (t in weak) " · słaby" else "", style = MaterialTheme.typography.titleLarge)
+                            Text(t.name.replaceFirstChar { it.uppercase() }, style = MaterialTheme.typography.labelLarge, maxLines = 4, overflow = TextOverflow.Ellipsis)
+                            Text("${t.seen} z ${t.questions}", style = MaterialTheme.typography.labelMedium)
+                        }
+                    }
                 }
             }
         }
-        vm.openExam?.let { e ->
-            ActionCard(
-                Icons.Rounded.Timer, "Wróć do egzaminu: ${sessionLabel(e.examDate, e.examSet)}", "Czas biegnie dalej", { onOpenExam(e.id) },
-                container = MaterialTheme.colorScheme.tertiaryContainer, content = MaterialTheme.colorScheme.onTertiaryContainer,
-            )
+        Spacer(Modifier.height(LocalBarPadding.current))
+    }
+}
+
+/** Square-ish dashboard tile with one big number. */
+@Composable
+private fun StatTile(accent: Accent, icon: ImageVector, value: String, label: String, onClick: () -> Unit, modifier: Modifier) {
+    AccentTile(accent, modifier.fillMaxHeight().heightIn(min = 156.dp), onClick = onClick, watermark = icon) {
+        Column(Modifier.semantics(mergeDescendants = true) {}) {
+            Icon(icon, contentDescription = null, modifier = Modifier.size(28.dp))
+            Spacer(Modifier.height(Spacing.m))
+            Text(value, style = MaterialTheme.typography.displaySmall, maxLines = 1)
+            Text(label, style = MaterialTheme.typography.labelLarge)
         }
-        ActionCard(Icons.Rounded.Replay, "Powtórki na dziś: $due", if (due == 0) "Na dziś nie masz powtórek" else "Najlepszy moment, żeby je utrwalić", onReviews)
-        ActionCard(
-            Icons.Rounded.Quiz, "Egzamin próbny",
-            exams.firstOrNull()?.let { e -> "Ostatni egzamin: ${e.score}/${e.total} – ${if ((e.score ?: 0) >= 75) "zdany" else "niezdany"}" } ?: "100 pytań, 120 minut, próg 75", onExam,
-        )
     }
 }
 
@@ -146,43 +207,51 @@ fun weakest(stats: List<TopicStat>, n: Int = 3) = stats.filter { it.answered >= 
 fun TopicsScreen(vm: TopicsViewModel, onTopic: (String) -> Unit) {
     LaunchedEffect(Unit) { vm.refresh() }
     val weak = weakest(vm.stats)
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
-        Text("Nauka według działów", style = MaterialTheme.typography.headlineSmall)
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+        Text("Nauka według działów", style = MaterialTheme.typography.displaySmall, modifier = Modifier.semantics { heading() })
         if (weak.isNotEmpty()) {
             SectionTitle("Najsłabsze działy")
             weak.forEach { TopicRow(it, weakFlag = true, onClick = { onTopic(it.code) }) }
-            Spacer(Modifier.size(Spacing.s))
         }
-        SectionTitle("Wszystkie działy (zakres egzaminu)")
-        vm.stats.forEach { TopicRow(it, weakFlag = it in weak, onClick = { onTopic(it.code) }) }
+        listOf("I." to "Część I – teoria i prawo", "II." to "Część II – praktyka").forEach { (prefix, title) ->
+            SectionTitle(title, Modifier.padding(top = Spacing.s))
+            vm.stats.filter { it.code.startsWith(prefix) }.forEach { TopicRow(it, weakFlag = it in weak, onClick = { onTopic(it.code) }) }
+        }
+        Spacer(Modifier.height(LocalBarPadding.current))
     }
 }
 
 @Composable
 private fun TopicRow(t: TopicStat, weakFlag: Boolean, onClick: () -> Unit) {
-    Card(
-        onClick = onClick, enabled = t.questions > 0, modifier = Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.medium, colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+    val look = topicLook(t.code)
+    val source = remember { MutableInteractionSource() }
+    val on = t.questions > 0
+    Surface(
+        onClick = onClick, enabled = on, interactionSource = source, shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.surface,
+        shadowElevation = if (on) 2.dp else 0.dp, modifier = Modifier.fillMaxWidth().pressScale(source),
     ) {
-        Column(Modifier.padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
-            Row(verticalAlignment = Alignment.Top) {
-                Text(t.code, style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary, modifier = Modifier.widthIn(min = 48.dp).padding(end = Spacing.s))
-                Text(t.name.replaceFirstChar { it.uppercase() }, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+        Row(Modifier.padding(Spacing.l), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.l)) {
+            if (on) AccentIcon(look.icon, look.accent, size = 52.dp)
+            else Box(Modifier.size(52.dp).clip(MaterialTheme.shapes.medium).background(MaterialTheme.colorScheme.surfaceVariant), contentAlignment = Alignment.Center) {
+                Icon(look.icon, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
             }
-            val acc = t.accuracy
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    if (t.questions == 0) "Brak pytań w bazie z tego działu"
-                    else "Pytań: ${t.questions} · przerobione: ${t.seen} · skuteczność: ${acc?.let { "${(it * 100).roundToInt()}%" } ?: "–"}",
-                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.weight(1f),
-                )
-                if (weakFlag) {
-                    Icon(Icons.AutoMirrored.Filled.TrendingDown, contentDescription = null, tint = MaterialTheme.colorScheme.error, modifier = Modifier.size(18.dp))
-                    Text(" słaby", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.error)
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(t.code, style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                    if (weakFlag) {
+                        Spacer(Modifier.width(Spacing.s))
+                        Icon(Icons.AutoMirrored.Filled.TrendingDown, contentDescription = null, tint = MaterialTheme.colorScheme.error, modifier = Modifier.size(18.dp))
+                        Text(" słaby", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.error)
+                    }
                 }
+                Text(t.name.replaceFirstChar { it.uppercase() }, style = MaterialTheme.typography.titleSmall)
+                Text(
+                    if (!on) "Brak pytań w bazie z tego działu"
+                    else "Pytań: ${t.questions} · przerobione: ${t.seen} · skuteczność: ${t.accuracy?.let { "${(it * 100).roundToInt()}%" } ?: "–"}",
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+                if (on) SlimProgress(t.seen / t.questions.toFloat(), Modifier.padding(top = Spacing.xs), color = look.accent.start)
             }
-            if (t.questions > 0) SlimProgress(t.seen / t.questions.toFloat())
         }
     }
 }
@@ -203,7 +272,6 @@ fun AboutScreen(vm: AboutViewModel) {
     val uri = LocalUriHandler.current
     val m = vm.meta
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
-        Text("O aplikacji", style = MaterialTheme.typography.headlineSmall)
         SectionTitle("Źródło pytań")
         Text("Pytania pochodzą z testów egzaminacyjnych dla brokerów ubezpieczeniowych opublikowanych przez Urząd Komisji Nadzoru Finansowego (${m["sessionRange"]}, ${m["questionCount"]} unikalnych pytań). Treść pytań przepisano dosłownie.", style = MaterialTheme.typography.bodyLarge)
         Text(

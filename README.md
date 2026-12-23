@@ -8,7 +8,7 @@ sprawdził niezależny agent. Pytania wątpliwe mają w aplikacji plakietkę „
 (lista z uzasadnieniem: `docs/REVIEW.md`). Raport końcowy: `docs/RAPORT_KONCOWY.pdf`.
 
 ## Instalacja na telefonie
-1. Pobierz `broker-knf-1.1.0.apk` z zakładki Releases (wydanie v1.0.0).
+1. Pobierz `broker-knf-1.2.0.apk` z zakładki Releases (wydanie v1.0.0).
 2. Otwórz plik na telefonie i zezwól na instalację z tego źródła („Instaluj nieznane aplikacje”).
 3. Wymagany Android 15 lub nowszy. Aplikacja działa w pełni offline (bez uprawnienia do internetu).
 

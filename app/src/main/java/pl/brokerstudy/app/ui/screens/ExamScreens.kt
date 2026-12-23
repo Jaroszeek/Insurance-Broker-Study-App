@@ -1,15 +1,29 @@
 package pl.brokerstudy.app.ui.screens
 
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.height
+import androidx.compose.material.icons.rounded.EmojiEvents
+import androidx.compose.material.icons.rounded.Timer
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.text.style.TextAlign
+import kotlin.math.roundToInt
+import pl.brokerstudy.app.ui.components.AccentTile
+import pl.brokerstudy.app.ui.components.Confetti
+import pl.brokerstudy.app.ui.components.LocalBarPadding
+import pl.brokerstudy.app.ui.components.topicLook
+import pl.brokerstudy.app.ui.theme.Accent
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.tween
 import androidx.compose.material3.CardDefaults
 import androidx.compose.ui.graphics.Color
-import pl.brokerstudy.app.ui.components.HeroCard
 import pl.brokerstudy.app.ui.components.NoKeyNotice
 import pl.brokerstudy.app.ui.components.ProgressRing
 import pl.brokerstudy.app.ui.components.QuestionTransition
 import pl.brokerstudy.app.ui.components.SlimProgress
-import pl.brokerstudy.app.ui.theme.Brand
 import pl.brokerstudy.app.ui.theme.Motion
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
@@ -30,8 +44,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
-import androidx.compose.material.icons.filled.Cancel
-import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Flag
 import androidx.compose.material.icons.filled.GridView
 import androidx.compose.material.icons.filled.Info
@@ -45,7 +57,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconToggleButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -112,38 +123,54 @@ fun ExamSetupScreen(vm: ExamSetupViewModel, onOpenExam: (Long) -> Unit) {
     LaunchedEffect(Unit) { vm.refresh() }
     var confirmStart by remember { mutableStateOf<(() -> Unit)?>(null) }
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
-        Text("Egzamin próbny", style = MaterialTheme.typography.headlineSmall)
-        Text("${Exam.QUESTIONS} pytań, ${Exam.MINUTES} minut, próg zaliczenia ${Exam.PASS_MARK} poprawnych odpowiedzi. Bez podpowiedzi w trakcie. Możesz oznaczać pytania i wracać do nich. Czas biegnie także po zamknięciu aplikacji.", style = MaterialTheme.typography.bodyLarge)
-        vm.openExamId?.let { id ->
-            Button(onClick = { onOpenExam(id) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text("Wróć do trwającego egzaminu: ${vm.openExamLabel}") }
-        }
+        Text("Egzamin próbny", style = MaterialTheme.typography.displaySmall, modifier = Modifier.semantics { heading() })
         val start: (() -> Unit) -> Unit = { action -> if (vm.openExamId != null) confirmStart = action else action() }
-        if (vm.openExamId == null) {
-            Button(onClick = { start { vm.startRandom(onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("startRandom")) {
-                Text("Rozpocznij egzamin losowy", style = MaterialTheme.typography.titleMedium)
-            }
-        } else {
-            FilledTonalButton(onClick = { start { vm.startRandom(onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp).testTag("startRandom")) {
-                Text("Rozpocznij nowy egzamin losowy")
-            }
-        }
-        Spacer(Modifier.size(Spacing.s))
-        SectionTitle("Archiwalne sesje KNF")
-        Text("Pytania i odpowiedzi w oryginalnej kolejności. Wynik liczony według klucza KNF z dnia egzaminu.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        vm.sessions.forEach { s ->
-            OutlinedCard(
-                onClick = { start { vm.startSession(s, onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), shape = MaterialTheme.shapes.medium,
-                colors = CardDefaults.outlinedCardColors(containerColor = MaterialTheme.colorScheme.surface), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
-            ) {
-                Column(Modifier.fillMaxWidth().padding(Spacing.l)) {
-                    Text(sessionLabel(s.examDate, s.examSet), style = MaterialTheme.typography.titleSmall)
-                    Text(
-                        if (s.keyed == 0) "${s.count} pytań · bez klucza KNF – liczone według odpowiedzi ustalonych z przepisów" else "${s.count} pytań · klucz KNF",
-                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
-                    )
+        vm.openExamId?.let { id ->
+            AccentTile(Accent.Amber, onClick = { onOpenExam(id) }) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                    Icon(Icons.Rounded.Timer, contentDescription = null, modifier = Modifier.size(32.dp))
+                    Text("Wróć do trwającego egzaminu: ${vm.openExamLabel}", style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
                 }
             }
         }
+        AccentTile(Accent.Teal, watermark = Icons.Rounded.EmojiEvents, padding = Spacing.xl) {
+            Column(verticalArrangement = Arrangement.spacedBy(Spacing.l)) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.xl), verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
+                    listOf("${Exam.QUESTIONS}" to "pytań", "${Exam.MINUTES}" to "minut", "${Exam.PASS_MARK}" to "próg").forEach { (n, l) ->
+                        Column(Modifier.semantics(mergeDescendants = true) {}) {
+                            Text(n, style = MaterialTheme.typography.displaySmall); Text(l, style = MaterialTheme.typography.labelLarge)
+                        }
+                    }
+                }
+                Text("Bez podpowiedzi w trakcie. Możesz oznaczać pytania i wracać do nich. Czas biegnie także po zamknięciu aplikacji.", style = MaterialTheme.typography.bodyMedium)
+                Button(
+                    onClick = { start { vm.startRandom(onOpenExam) } }, colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Accent.Teal.end),
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 60.dp).testTag("startRandom"),
+                ) { Text(if (vm.openExamId == null) "Rozpocznij egzamin losowy" else "Rozpocznij nowy egzamin losowy", style = MaterialTheme.typography.titleMedium) }
+            }
+        }
+        SectionTitle("Archiwalne sesje KNF", Modifier.padding(top = Spacing.s))
+        Text("Pytania i odpowiedzi w oryginalnej kolejności. Wynik liczony według klucza KNF z dnia egzaminu. Od 2025 r. KNF nie publikuje klucza, więc liczą się odpowiedzi ustalone z przepisów.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        vm.sessions.groupBy { it.examDate }.forEach { (date, sets) ->
+            val (y, m, d) = date.split("-")
+            Surface(shape = MaterialTheme.shapes.large, color = MaterialTheme.colorScheme.surface, shadowElevation = 2.dp, modifier = Modifier.fillMaxWidth()) {
+                Column(Modifier.padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text("$d.$m.$y", style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+                        Text(if (sets.all { it.keyed == 0 }) "bez klucza KNF" else "klucz KNF", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(Spacing.s)) {
+                        sets.sortedBy { it.examSet.length }.forEach { s ->
+                            FilledTonalButton(
+                                onClick = { start { vm.startSession(s, onOpenExam) } },
+                                modifier = Modifier.weight(1f).heightIn(min = 48.dp).semantics { contentDescription = sessionLabel(s.examDate, s.examSet) },
+                            ) { Text("Zestaw ${s.examSet}") }
+                        }
+                    }
+                }
+            }
+        }
+        Spacer(Modifier.height(LocalBarPadding.current))
     }
     confirmStart?.let { action ->
         AlertDialog(
@@ -226,7 +253,7 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
     val answered = v.items.count { it.selected != null }
 
     Column(Modifier.fillMaxSize()) {
-        Surface(color = MaterialTheme.colorScheme.background) {
+        Surface(color = Color.Transparent, contentColor = MaterialTheme.colorScheme.onBackground) {
             Row(Modifier.fillMaxWidth().padding(horizontal = Spacing.l, vertical = Spacing.s), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Pytanie ${vm.index + 1} z ${v.items.size}", style = MaterialTheme.typography.titleSmall)
@@ -234,7 +261,7 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
                 }
                 Text(
                     mmss(remaining),
-                    style = MaterialTheme.typography.titleMedium.copy(fontFeatureSettings = "tnum"),
+                    style = MaterialTheme.typography.titleLarge.copy(fontFeatureSettings = "tnum"),
                     color = if (remaining < 10 * 60_000) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface,
                     modifier = Modifier.semantics { contentDescription = "Pozostały czas ${remaining / 60000} minut" }.testTag("timer"),
                 )
@@ -280,7 +307,7 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
                 }
             }
         }
-        Surface(color = MaterialTheme.colorScheme.background) {
+        Surface(color = Color.Transparent, contentColor = MaterialTheme.colorScheme.onBackground) {
             // FlowRow: with a very large system font the buttons wrap to a second line instead of squeezing their labels.
             FlowRow(Modifier.fillMaxWidth().padding(Spacing.s), horizontalArrangement = Arrangement.spacedBy(Spacing.s, Alignment.End), verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
                 OutlinedButton(onClick = { vm.goTo(vm.index - 1) }, enabled = vm.index > 0, modifier = Modifier.heightIn(min = 48.dp)) {
@@ -331,6 +358,18 @@ class ExamResultViewModel(private val repo: Repository, val examId: Long) : View
 
 @Composable
 fun ExamResultScreen(vm: ExamResultViewModel, onReview: (Int) -> Unit, onDone: () -> Unit) {
+    // Saved, so returning from a reviewed question does not repeat the burst.
+    var celebrated by rememberSaveable { mutableStateOf(false) }
+    val celebrate = remember(vm.result) { vm.result?.passed == true && !celebrated }
+    LaunchedEffect(celebrate) { if (celebrate) celebrated = true }
+    Box(Modifier.fillMaxSize()) {
+        ExamResultContent(vm, onReview, onDone)
+        if (celebrate) Confetti()
+    }
+}
+
+@Composable
+private fun ExamResultContent(vm: ExamResultViewModel, onReview: (Int) -> Unit, onDone: () -> Unit) {
     val r = vm.result
     val v = vm.view
     if (r == null || v == null) {
@@ -340,15 +379,16 @@ fun ExamResultScreen(vm: ExamResultViewModel, onReview: (Int) -> Unit, onDone: (
     val sc = LocalStatusColors.current
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
         Text(sessionLabel(v.exam.examDate, v.exam.examSet), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        HeroCard(Modifier.testTag("examResult")) {
-            Row(Modifier.semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.l)) {
-                ProgressRing(r.score / r.total.coerceAtLeast(1).toFloat(), Brand.gold, Color.White.copy(alpha = 0.16f)) {
-                    Icon(if (r.passed) Icons.Filled.CheckCircle else Icons.Filled.Cancel, contentDescription = null, tint = Brand.onHero, modifier = Modifier.size(36.dp))
+        AccentTile(if (r.passed) Accent.Teal else Accent.Rose, Modifier.fillMaxWidth().testTag("examResult"), padding = Spacing.xl) {
+            Column(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                ProgressRing(r.score / r.total.coerceAtLeast(1).toFloat(), Color.White, Color.White.copy(alpha = 0.22f), diameter = 200.dp, stroke = 18.dp, sweep = 240f) { shown ->
+                    Text(
+                        "${(shown * r.total).roundToInt()}", modifier = Modifier.clearAndSetSemantics {},
+                        style = MaterialTheme.typography.displayMedium.copy(fontSize = with(LocalDensity.current) { 64.dp.toSp() }, lineHeight = with(LocalDensity.current) { 72.dp.toSp() }),
+                    )
                 }
-                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                    Text(if (r.passed) "Zdany: ${r.score}/${r.total}" else "Niezdany: ${r.score}/${r.total}", style = MaterialTheme.typography.titleLarge, color = Brand.onHero)
-                    Text("Próg zaliczenia: ${Exam.PASS_MARK} poprawnych odpowiedzi.", style = MaterialTheme.typography.bodyMedium, color = Brand.onHeroMuted)
-                }
+                Text(if (r.passed) "Zdany: ${r.score}/${r.total}" else "Niezdany: ${r.score}/${r.total}", style = MaterialTheme.typography.headlineSmall)
+                Text("Próg zaliczenia: ${Exam.PASS_MARK} poprawnych odpowiedzi.", style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center)
             }
         }
         if (v.exam.mode == "session" && v.items.all { it.question.officialOptionId == null }) {
@@ -362,7 +402,7 @@ fun ExamResultScreen(vm: ExamResultViewModel, onReview: (Int) -> Unit, onDone: (
                     Text("${t.topic} ${vm.topicNames[t.topic] ?: ""}", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
                     Text("${t.correct}/${t.total}", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
                 }
-                SlimProgress(t.correct / t.total.toFloat(), Modifier.padding(top = Spacing.xs))
+                SlimProgress(t.correct / t.total.toFloat(), Modifier.padding(top = Spacing.xs), color = topicLook(t.topic).accent.start)
             }
         }
         SectionTitle("Omówienie błędów (${r.mistakes.size})")

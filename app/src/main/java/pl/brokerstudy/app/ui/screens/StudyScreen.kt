@@ -1,5 +1,26 @@
 package pl.brokerstudy.app.ui.screens
 
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.material.icons.rounded.EmojiEvents
+import androidx.compose.material.icons.rounded.TaskAlt
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextAlign
+import pl.brokerstudy.app.ui.components.AccentTile
+import pl.brokerstudy.app.ui.theme.Accent
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Cancel
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Surface
+import pl.brokerstudy.app.ui.components.LocalBarPadding
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -117,20 +138,30 @@ private fun StudyPageContent(vm: StudyViewModel, page: StudyPage, onFinished: ()
     val q = page.question
     val haptic = LocalHapticFeedback.current
     if (q == null) {
-        Column(Modifier.fillMaxSize().padding(Spacing.xl), verticalArrangement = Arrangement.spacedBy(Spacing.l)) {
-            Text(if (vm.mode == "reviews") "Brak powtórek na dziś" else "Koniec pytań w tym zestawie", style = MaterialTheme.typography.headlineSmall)
-            if (vm.answeredCount > 0) Text("Odpowiedzi w tej sesji: ${vm.answeredCount}, poprawnych: ${vm.correctCount}.", style = MaterialTheme.typography.bodyLarge)
-            Text(
-                if (vm.mode == "reviews") "Pytania, na które odpowiadasz w trybie nauki, wracają tu według algorytmu SM-2. Błędne wracają już następnego dnia."
-                else "Wróć później, aby powtórzyć pytania w trybie powtórek.",
-                style = MaterialTheme.typography.bodyLarge,
-            )
-            Button(onClick = onFinished, modifier = Modifier.heightIn(min = 48.dp)) { Text("Wróć") }
+        val reviews = vm.mode == "reviews"
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.l)) {
+            Text(if (reviews) "Powtórki" else "Gotowe", style = MaterialTheme.typography.displaySmall)
+            AccentTile(if (reviews) Accent.Rose else Accent.Teal, Modifier.fillMaxWidth(), padding = Spacing.xl) {
+                Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                    Icon(if (reviews) Icons.Rounded.TaskAlt else Icons.Rounded.EmojiEvents, contentDescription = null, modifier = Modifier.size(88.dp))
+                    Text(if (reviews) "Brak powtórek na dziś" else "Koniec pytań w tym zestawie", style = MaterialTheme.typography.headlineSmall, textAlign = TextAlign.Center)
+                    if (vm.answeredCount > 0) Text("Odpowiedzi w tej sesji: ${vm.answeredCount}, poprawnych: ${vm.correctCount}.", style = MaterialTheme.typography.titleMedium, textAlign = TextAlign.Center)
+                    Text(
+                        if (reviews) "Pytania, na które odpowiadasz, wracają tu w najlepszym momencie do utrwalenia. Błędne już następnego dnia."
+                        else "Wróć później, aby powtórzyć pytania w trybie powtórek.",
+                        style = MaterialTheme.typography.bodyLarge, textAlign = TextAlign.Center,
+                    )
+                    Button(onClick = onFinished, colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = Accent.Violet.end), modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) {
+                        Text("Wróć", style = MaterialTheme.typography.titleMedium)
+                    }
+                }
+            }
         }
         return
     }
     val scoring = page.scoring!!
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l)) {
+    Column(Modifier.fillMaxSize()) {
+    Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(Spacing.l)) {
         ReadingColumn {
             Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
                 Text("Pytanie ${page.index + 1} z ${vm.queue.size} · dział ${q.topic}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -153,23 +184,42 @@ private fun StudyPageContent(vm: StudyViewModel, page: StudyPage, onFinished: ()
                 }
                 AnimatedVisibility(page.selected != null, enter = fadeIn(tween(Motion.MEDIUM)) + slideInVertically(tween(Motion.MEDIUM, easing = Motion.emphasized)) { it / 12 }) {
                     Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
-                        val ok = page.selected == scoring
-                        val sc = LocalStatusColors.current
-                        Text(
-                            if (ok) "Dobrze! To poprawna odpowiedź." else "Niestety, błędna odpowiedź.",
-                            style = MaterialTheme.typography.titleMedium,
-                            color = if (ok) sc.correct else sc.incorrect,
-                            modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }.testTag("resultText"),
-                        )
                         StatusNotices(q)
                         ExplanationView(q, page.order, scoringId = scoring)
                         NoKeyNotice(q)
-                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.End) {
-                            Button(onClick = { vm.next() }, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("nextButton")) { Text("Następne pytanie") }
-                        }
                     }
                 }
             }
+        }
+    }
+    AnimatedVisibility(page.selected != null, enter = slideInVertically(spring(dampingRatio = 0.75f, stiffness = Spring.StiffnessMediumLow)) { it } + fadeIn(tween(Motion.FAST))) {
+        ResultPanel(page.selected == scoring, onNext = { vm.next() })
+    }
+    // Reviews tab: the page ends above the floating tab bar.
+    Spacer(Modifier.height(LocalBarPadding.current))
+    }
+}
+
+/** Coloured panel that rises from the bottom after an answer; "next" is always within reach. */
+@Composable
+private fun ResultPanel(ok: Boolean, onNext: () -> Unit) {
+    val sc = LocalStatusColors.current
+    val inTab = LocalBarPadding.current > 0.dp
+    Surface(
+        color = if (ok) sc.correctContainer else sc.incorrectContainer, contentColor = if (ok) sc.onCorrectContainer else sc.onIncorrectContainer,
+        shape = if (inTab) MaterialTheme.shapes.large else RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp), shadowElevation = 16.dp,
+        modifier = Modifier.fillMaxWidth().padding(horizontal = if (inTab) Spacing.l else 0.dp),
+    ) {
+        Column((if (inTab) Modifier else Modifier.navigationBarsPadding()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(if (ok) Icons.Rounded.CheckCircle else Icons.Rounded.Cancel, contentDescription = null, tint = if (ok) sc.correct else sc.incorrect, modifier = Modifier.size(32.dp))
+                Spacer(Modifier.width(Spacing.m))
+                Text(
+                    if (ok) "Dobrze! To poprawna odpowiedź." else "Niestety, błędna odpowiedź.", style = MaterialTheme.typography.titleMedium,
+                    modifier = Modifier.weight(1f).semantics { liveRegion = LiveRegionMode.Polite }.testTag("resultText"),
+                )
+            }
+            Button(onClick = onNext, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("nextButton")) { Text("Następne pytanie", style = MaterialTheme.typography.titleMedium) }
         }
     }
 }
