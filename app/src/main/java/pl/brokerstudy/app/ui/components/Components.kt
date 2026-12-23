@@ -131,6 +131,14 @@ fun ReviewBadge(modifier: Modifier = Modifier) {
     }
 }
 
+/** Shown above an own practice question, so it is never taken for a KNF one. */
+@Composable
+fun AuthoredBadge(modifier: Modifier = Modifier) {
+    Surface(color = MaterialTheme.colorScheme.primaryContainer, contentColor = MaterialTheme.colorScheme.onPrimaryContainer, shape = MaterialTheme.shapes.small, modifier = modifier) {
+        Text("Pytanie autorskie", style = MaterialTheme.typography.labelMedium, modifier = Modifier.padding(horizontal = Spacing.s, vertical = Spacing.xs))
+    }
+}
+
 /** Status notices shown with a question (key from KNF, law changes, review state). */
 @Composable
 fun StatusNotices(q: QuestionView, modifier: Modifier = Modifier) {
@@ -164,7 +172,12 @@ fun StatusNotices(q: QuestionView, modifier: Modifier = Modifier) {
 /** Neutral background information, so it goes below the explanation. */
 @Composable
 fun NoKeyNotice(q: QuestionView, modifier: Modifier = Modifier) {
-    if (q.officialOptionId == null) Banner(
+    if (q.authored) Banner(
+        Icons.Filled.Info, "Pytanie autorskie, nie z egzaminu KNF",
+        "KNF nie opublikowała pytań z tego działu, więc to pytanie przygotowała i sprawdziła AI na podstawie podanych źródeł. Nie pojawia się w egzaminie próbnym.",
+        MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant, modifier,
+    )
+    else if (q.officialOptionId == null) Banner(
         Icons.Filled.Info, "KNF nie opublikowała klucza",
         "Od 2025 r. KNF publikuje pytania bez klucza odpowiedzi. Odpowiedź ustalono na podstawie przepisów i sprawdzono niezależnie.",
         MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant, modifier,

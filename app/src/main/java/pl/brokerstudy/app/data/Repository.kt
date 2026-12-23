@@ -30,6 +30,9 @@ data class QuestionView(
     val lawChange: LawChange?,
 ) {
     fun option(id: String?) = options.firstOrNull { it.id == id }
+
+    /** Own practice question (ids a_...), not published by KNF. */
+    val authored: Boolean get() = id.startsWith("a_")
 }
 
 data class TopicStat(val code: String, val name: String, val questions: Int, val seen: Int, val answered: Int, val correct: Int) {
@@ -129,7 +132,7 @@ class Repository(
     fun finishedExams(): Flow<List<ExamEntity>> = progress.observeFinishedExams()
 
     suspend fun startRandomExam(): Long {
-        val ids = Exam.pickRandom(questions.activeIds(), random)
+        val ids = Exam.pickRandom(questions.activeKnfIds(), random)
         val qs = load(ids)
         return createExam("random", null, null, qs.map { q ->
             Triple(q.id, displayOrder(q), Scoring.scoringOptionId(q.status, q.officialOptionId, q.currentOptionId, archivalSession = false))

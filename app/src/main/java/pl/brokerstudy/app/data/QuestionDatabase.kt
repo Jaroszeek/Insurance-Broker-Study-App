@@ -73,6 +73,10 @@ interface QuestionDao {
     @Query("SELECT id FROM questions WHERE status != 'obsolete' ORDER BY newestExamDate DESC, id")
     suspend fun activeIds(): List<String>
 
+    /** Questions published by KNF only: the mock exam stays true to the real one. */
+    @Query("SELECT id FROM questions WHERE status != 'obsolete' AND id GLOB 'q_*'")
+    suspend fun activeKnfIds(): List<String>
+
     @Query("SELECT id FROM questions WHERE status != 'obsolete' AND topic = :topic ORDER BY newestExamDate DESC, id")
     suspend fun activeIdsByTopic(topic: String): List<String>
 
@@ -110,7 +114,7 @@ abstract class QuestionDatabase : RoomDatabase() {
 
     companion object {
         /** Bump together with a new questions.db asset; progress lives in ProgressDatabase and survives. */
-        const val VERSION = 1
+        const val VERSION = 2
         const val ASSET = "databases/questions.db"
 
         fun create(context: Context, name: String = "questions.db", asset: String = ASSET): QuestionDatabase =

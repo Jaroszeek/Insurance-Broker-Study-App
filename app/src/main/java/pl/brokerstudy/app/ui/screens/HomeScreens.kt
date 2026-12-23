@@ -262,7 +262,7 @@ class AboutViewModel(private val repo: Repository) : ViewModel() {
     var meta by mutableStateOf<Map<String, String>>(emptyMap()); private set
     init {
         viewModelScope.launch {
-            meta = listOf("knfUrl", "legalStatusDate", "questionCount", "sessionRange", "builtOn").associateWith { repo.meta(it) ?: "" }
+            meta = listOf("knfUrl", "legalStatusDate", "questionCount", "authoredCount", "sessionRange", "builtOn").associateWith { repo.meta(it) ?: "" }
         }
     }
 }
@@ -274,6 +274,7 @@ fun AboutScreen(vm: AboutViewModel) {
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
         SectionTitle("Źródło pytań")
         Text("Pytania pochodzą z testów egzaminacyjnych dla brokerów ubezpieczeniowych opublikowanych przez Urząd Komisji Nadzoru Finansowego (${m["sessionRange"]}, ${m["questionCount"]} unikalnych pytań). Treść pytań przepisano dosłownie.", style = MaterialTheme.typography.bodyLarge)
+        Text("Do działów, z których KNF nie opublikowała pytań, dodano ${m["authoredCount"]} pytań autorskich przygotowanych przez AI. Mają oznaczenie „Pytanie autorskie” i nie pojawiają się w egzaminie próbnym.", style = MaterialTheme.typography.bodyLarge)
         Text(
             m["knfUrl"] ?: "", style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.primary, textDecoration = TextDecoration.Underline,
             modifier = Modifier.heightIn(min = 48.dp).clickableUrl { m["knfUrl"]?.let { runCatching { uri.openUri(it) } } }.padding(vertical = Spacing.s),

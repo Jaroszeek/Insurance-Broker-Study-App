@@ -185,3 +185,7 @@ Styl premium na prośbę użytkownika: paleta, Plus Jakarta Sans, przejścia, ik
 
 ## Wersja 1.2.0 (2026-12-23)
 Przebudowa interfejsu (kafle, pływający pasek, panel wyniku, karty wyjaśnień). Baza pytań bez zmian.
+
+## Wersja 1.3.0 (2026-12-23) – pytania autorskie
+95 pytań dla działów bez pytań KNF (I.3, I.14, I.15, II.4, II.7), id `a_...`, plakietka „Pytanie autorskie”, tylko nauka i powtórki (egzamin losowy bierze `q_*`).
+Źródło: `scripts/workflows/authored.js` (Sonnet 5.6: autor → ślepy rozwiązujący → sprawdzający → poprawki) → `data/authored/run.json` → `make_authored.py` → `build_db.py`. QuestionDatabase.VERSION = 2.

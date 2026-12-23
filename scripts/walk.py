@@ -6,9 +6,9 @@ import xml.etree.ElementTree as ET
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
 def adb(*a, **k): return subprocess.run(["adb", *a], capture_output=True, **k).stdout
 def nodes():
-    for _ in range(4):
+    for _ in range(8):
         adb("shell", "uiautomator dump /sdcard/ui.xml"); x = adb("shell", "cat /sdcard/ui.xml").decode("utf-8", "replace")
-        if "<node" in x: break
+        if x.rstrip().endswith("</hierarchy>"): break
         time.sleep(1)
     return [(n.get("text"), n.get("content-desc"), list(map(int, re.findall(r"\d+", n.get("bounds"))))) for n in ET.fromstring(x).iter("node")]
 def texts(): return [t or d for t, d, _ in nodes() if t or d]
@@ -32,7 +32,7 @@ def answer(nth, skip=2):
     opts = [x for x in ns[q + skip:] if x[1][1] < 2050 and x[0] not in ("Dalej", "Wstecz", "Oznacz")]
     b = opts[nth][1]; adb("shell", f"input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}"); time.sleep(1.2)
 
-start(); shot("01_start"); ok(has(r"z\s2104"), "start: 2104 pytania")
+start(); shot("01_start"); ok(has(r"z\s2199"), "start: 2199 pytania")
 tap("^Działy$"); shot("02_dzialy"); print(texts()[:8])
 tap("^Start$"); tap("^Zacznij naukę$"); shot("03_nauka_pytanie"); q1 = texts()[1]
 answer(0); shot("04_nauka_wynik"); print(texts()[:14])

@@ -66,6 +66,7 @@ import pl.brokerstudy.app.ui.components.AnswerOption
 import pl.brokerstudy.app.ui.components.ExplanationView
 import pl.brokerstudy.app.ui.components.OptionState
 import pl.brokerstudy.app.ui.components.ReadingColumn
+import pl.brokerstudy.app.ui.components.AuthoredBadge
 import pl.brokerstudy.app.ui.components.ReviewBadge
 import pl.brokerstudy.app.ui.components.StatusNotices
 import pl.brokerstudy.app.domain.Status
@@ -167,6 +168,7 @@ private fun StudyPageContent(vm: StudyViewModel, page: StudyPage, onFinished: ()
                 Text("Pytanie ${page.index + 1} z ${vm.queue.size} · dział ${q.topic}", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 SlimProgress((page.index + 1f) / vm.queue.size.coerceAtLeast(1))
                 if (Status.needsBadge(q.status)) ReviewBadge()
+                if (q.authored) AuthoredBadge()
                 Text(q.text, style = QuestionTextStyle, modifier = Modifier.testTag("questionText"))
                 page.order.forEach { id ->
                     val o = q.option(id) ?: return@forEach

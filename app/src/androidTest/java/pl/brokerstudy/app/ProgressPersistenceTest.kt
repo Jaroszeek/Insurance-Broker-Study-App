@@ -88,4 +88,18 @@ class ProgressPersistenceTest {
         qdb.close(); pdb.close()
         ctx.deleteDatabase("t3_questions.db")
     }
+
+    /** Own questions fill topics for study, but the mock exam uses KNF questions only. */
+    @Test
+    fun ownQuestionsAreStudiedButNeverInMockExam() = runTest {
+        ctx.deleteDatabase("t4_questions.db")
+        val qdb = QuestionDatabase.create(ctx, "t4_questions.db")
+        val pdb = androidx.room.Room.inMemoryDatabaseBuilder(ctx, ProgressDatabase::class.java).build()
+        val repo = Repository(qdb.dao(), pdb.dao())
+        assertTrue(repo.topicStats().all { it.questions > 0 })
+        assertTrue(repo.studyQueue("II.7").all { it.startsWith("a_") })
+        repeat(20) { assertTrue(repo.exam(repo.startRandomExam())!!.items.none { it.question.authored }) }
+        qdb.close(); pdb.close()
+        ctx.deleteDatabase("t4_questions.db")
+    }
 }

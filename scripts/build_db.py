@@ -21,6 +21,11 @@ for p in sorted(glob.glob("data/explanations/batch_*.json")):
         expl[x["id"]] = x
 
 errors, final = [], []
+# Own practice questions (ids a_...) for topics without KNF questions: no occurrences, never in exams. See make_authored.py.
+AUTHORED = json.load(open("data/authored/questions.json", encoding="utf-8")) if os.path.exists("data/authored/questions.json") else []
+for a in AUTHORED:
+    expl[a["id"]] = a
+merged = merged + [{k: a[k] for k in ("id", "occurrences", "topic", "text", "options", "shuffleOptions", "officialOptionId")} for a in AUTHORED]
 for q in merged:
     e = expl.get(q["id"])
     if e is None:
@@ -76,7 +81,7 @@ for r in final:
                (r["id"], r["topic"], r["text"], int(r["shuffleOptions"]), r["officialOptionId"], r["currentOptionId"], r["status"], r["statusNote"],
                 x["summary"], x["whyCorrect"], json.dumps(x["sources"], ensure_ascii=False),
                 json.dumps(r["lawChange"], ensure_ascii=False) if r.get("lawChange") else None,
-                max(o["examDate"] for o in r["occurrences"])))
+                max((o["examDate"] for o in r["occurrences"]), default="")))
     for o in r["options"]:
         db.execute("INSERT INTO options (questionId, optionId, text, whyWrong) VALUES (?,?,?,?)",
                    (r["id"], o["id"], o["text"], None if o["id"] == r["currentOptionId"] else x["whyOthersWrong"].get(o["id"])))
@@ -88,7 +93,7 @@ for i, t in enumerate(topics["topics"]):
 dates = sorted({f["examDate"] for f in manifest["files"]})
 checked = sorted({s["checkedOn"] for r in final for s in r["explanation"]["sources"] if s.get("checkedOn")})
 meta = {"knfUrl": manifest["source"], "legalStatusDate": checked[-1] if checked else time.strftime("%Y-%m-%d"),
-        "questionCount": str(len(final)), "sessionRange": f"sesje {dates[0][:4]}–{dates[-1][:4]}", "builtOn": time.strftime("%Y-%m-%d")}
+        "questionCount": str(len(final) - len(AUTHORED)), "authoredCount": str(len(AUTHORED)), "sessionRange": f"sesje {dates[0][:4]}–{dates[-1][:4]}", "builtOn": time.strftime("%Y-%m-%d")}
 for k, v in meta.items():
     db.execute("INSERT INTO meta (key, value) VALUES (?,?)", (k, v))
 db.commit()
