@@ -1,0 +1,470 @@
+{
+ "questions": [
+  {
+   "id": "q_001278",
+   "topic": "II.1",
+   "text": "Środki obrotowe ubezpiecza się od ognia i innych zdarzeń losowych zazwyczaj w systemie:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "na pierwsze ryzyko"
+    },
+    {
+     "id": "o2",
+     "text": "na sumy stałe"
+    },
+    {
+     "id": "o3",
+     "text": "solidarnie na sumy stałe"
+    },
+    {
+     "id": "o4",
+     "text": "na sumy zmienne"
+    }
+   ],
+   "examDates": [
+    "2024-04-23"
+   ],
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "lawChange": null,
+   "explanation": {
+    "summary": "System sum zmiennych jest przewidziany właśnie dla środków obrotowych (zapasów towarów, surowców i wyrobów), których wartość zmienia się w ciągu roku, choć w wielu ogólnych warunkach ubezpieczenia (OWU) trzeba go osobno wybrać.",
+    "whyCorrect": "Środki obrotowe to rzeczowe aktywa obrotowe firmy, np. materiały, surowce, półprodukty, towary i wyroby gotowe (§ 2 pkt 13 OWU Chubb mienia od ognia i innych zdarzeń losowych), a ich stan zwykle zmienia się wraz z dostawami, produkcją i sprzedażą. W systemie sum zmiennych suma ubezpieczenia odpowiada najwyższej dziennej wartości mienia przewidywanej w okresie ubezpieczenia i według OWU Chubb system ten można stosować jedynie do środków obrotowych i mienia osób trzecich (§ 2 pkt 18 i § 13 ust. 3). Najpierw płaci się składkę zaliczkową, a po okresie ubezpieczenia rozlicza się ją według średnich stanów zapasów, więc nie płaci się ostatecznej składki od szczytowego stanu magazynu (§ 15 ust. 2 OWU Chubb). Nie jest to jednak rozwiązanie automatyczne: w PZU środki obrotowe co do zasady ubezpiecza się na sumy stałe (§ 7 ust. 1 pkt 1 lit. b OWU), a sumy zmienne wymagają klauzuli dodatkowej. Klauzula ta wymaga, by wartość mienia podlegała zmianom, a średnia miesięczna wartość przynajmniej środków obrotowych lub mienia osób trzecich z poprzedniego roku wynosiła co najmniej 300 000 zł (pkt 2 klauzuli).",
+    "whyOthersWrong": {
+     "o1": "W systemie pierwszego ryzyka sumę ubezpieczenia ustala się niezależnie od całkowitej wartości mienia, na poziomie szacowanej największej możliwej szkody (§ 2 pkt 16 OWU Chubb). W klasycznych OWU od ognia, np. Chubb i PZU, nie przewidziano go dla środków obrotowych (§ 13 ust. 4 OWU Chubb; § 7 ust. 1 pkt 2 OWU PZU), choć są też pakiety, w których tak się je ubezpiecza (np. § 38 OWU InterRisk Biznes Pro dla mniejszych firm), więc nie jest to zakaz obowiązujący na całym rynku.",
+     "o2": "W systemie sum stałych suma ubezpieczenia odpowiada całkowitej wartości mienia (§ 2 pkt 17 OWU Chubb) i jest to zwykły sposób ubezpieczania np. budynków i maszyn. Środki obrotowe też można tak ubezpieczyć, a w części OWU jest to nawet wariant domyślny (§ 7 ust. 1 pkt 1 lit. b OWU PZU), ale składkę płaci się wtedy od najwyższej przewidywanej wartości zapasów (§ 7 ust. 6 pkt 1), dlatego dla zapasów o wahającej się wartości właściwym, specjalnie przewidzianym systemem są sumy zmienne.",
+     "o3": "OWU Chubb i PZU nie znają takiego systemu: wymieniają sumy stałe, sumy zmienne i pierwsze ryzyko (np. § 13 ust. 1 OWU Chubb). Solidarność to pojęcie z prawa zobowiązań, oznaczające, że wierzyciel może żądać całego świadczenia od każdego z kilku dłużników (art. 366 § 1 Kodeksu cywilnego), a nie sposób ustalania sumy ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 pkt 13, 16, 17 i 18; § 13 ust. 1, 3 i 4; § 15 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów, ustalone uchwałą nr UZ/333/2020 Zarządu PZU SA z dnia 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z dnia 24 października 2023 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 1 i ust. 6 pkt 1; Załącznik nr 1 – Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pkt 1–4",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU SA Vienna Insurance Group – Ogólne Warunki Ubezpieczenia Biznes Pro, zatwierdzone uchwałą nr 01/20/01/2026 Zarządu z dnia 20 stycznia 2026 r. (obowiązujące od 02.2026)",
+      "slug": null,
+      "provision": "§ 38 ust. 1 i ust. 2 pkt 2",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-Biznes-Pro-obowiazujace-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 366 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "Pytanie nie dotyczy przepisu prawa, lecz praktyki ubezpieczeniowej; prawo się nie zmieniło. Klucz KNF (sumy zmienne) przyjęto, bo odpowiada ujęciu, w którym system sum zmiennych jest systemem właściwym dla środków obrotowych: OWU Chubb I/2026 dopuszczają go wyłącznie dla środków obrotowych i mienia osób trzecich (§ 2 pkt 18, § 13 ust. 3), a PZU – w osobnej klauzuli właśnie dla tych kategorii o zmiennej wartości. Zastrzeżenie (stąd confidence medium): w OWU PZU UZ/333/2020 ze zm. UZ/296/2023 środki obrotowe co do zasady ubezpiecza się na sumy stałe (§ 7 ust. 1 pkt 1 lit. b), a sumy zmienne wymagają klauzuli dodatkowej i średnich zapasów co najmniej 300 000 zł (pkt 2 lit. b klauzuli); w Compensa Firma i Generali (wg wersji roboczej autora) sumy zmienne są opcją lub ich brak. Nie znaleziono źródła statystycznego ani podręcznika dostępnego online, które rozstrzygałoby, który system jest stosowany „zazwyczaj”. Słowo „zazwyczaj” w pytaniu odczytano jako „typowo dla tej kategorii mienia”. Nie potwierdzono, czy OWU PZU mienia od ognia nie zmieniono później (inne OWU PZU oparte na uchwale UZ/333/2020, np. PZU Doradca, mają zmiany z 2025 i 2026 r.); OWU Chubb są w wersji I/2026. Zbliżone pytania z 2026 r. (q_000134, q_000380) także łączą system sum zmiennych ze środkami obrotowymi. Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: o3: definicja jest niepełna: „Solidarność to pojęcie z prawa zobowiązań, oznaczające, że wierzyciel może żądać całego świadczenia od każdego z kilku dłużników (art. 366 § 1)”. Art. 366 § 1 definiuje tylko solidarność dłużników; istnieje też solidarność wierzycieli (art. 367 § 1). Drobne: „przynajmniej środków obrotowych lub mienia osób trzecich” zniekształca pkt 2 lit. b klauzuli PZU („przynajmniej jednej z tych kategorii”). Pozostałe twierdzenia zweryfikowane w OWU Chubb, PZU i InterRisk oraz w KC. answerUncertain: klucz KNF o4, ale w PZU środki obrotowe domyślnie idą na sumy stałe.",
+    "o3: definicja jest niepełna: „Solidarność to pojęcie z prawa zobowiązań, oznaczające, że wierzyciel może żądać całego świadczenia od każdego z kilku dłużników (art. 366 § 1)”. Art. 366 § 1 definiuje tylko solidarność dłużników; istnieje też solidarność wierzycieli (art. 367 § 1). Drobne: „przynajmniej środków obrotowych lub mienia osób trzecich” zniekształca pkt 2 lit. b klauzuli PZU („przynajmniej jednej z tych kategorii”). Pozostałe twierdzenia zweryfikowane w OWU Chubb, PZU i InterRisk oraz w KC. answerUncertain: klucz KNF o4, ale w PZU środki obrotowe domyślnie idą na sumy stałe."
+   ]
+  },
+  {
+   "id": "q_001386",
+   "topic": "II.1",
+   "text": "Doszło do szkody pożarowej w 10-letniej maszynie drukarskiej. Wartość odtworzeniowa nowej maszyny 1,2 mln zł. Faktura za naprawę urządzenia 0,8 mln zł. Zużycie techniczne: 10 proc. rocznie. Określ wartość odszkodowania:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "800 000 zł"
+    },
+    {
+     "id": "o2",
+     "text": "720 000 zł"
+    },
+    {
+     "id": "o3",
+     "text": "brak odpowiedzialności zakładu ubezpieczeń jeśli szkoda powstała w wyniku błędu w obsłudze"
+    },
+    {
+     "id": "o4",
+     "text": "żadna odpowiedź nie jest prawidłowa"
+    }
+   ],
+   "examDates": [
+    "2021-05-25",
+    "2022-10-25",
+    "2023-05-09",
+    "2024-02-13"
+   ],
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Przy założeniu, że maszynę ubezpieczono w wartości odtworzeniowej (nowej) bez limitu zużycia i ją naprawiono, odszkodowanie pokrywa udokumentowany koszt naprawy bez potrącania zużycia technicznego, czyli 800 000 zł.",
+    "whyCorrect": "Zadanie nie mówi wprost, jak maszynę ubezpieczono, ale podaje wartość odtworzeniową, czyli koszt nowej maszyny tego samego rodzaju (§ 2 pkt 21 OWU Chubb mienia od ognia; § 2 pkt 69 OWU PZU), więc odpowiedź przyjmuje ubezpieczenie w tej wartości. OWU ognia Chubb i PZU ustalają wtedy szkodę w maszynie według kosztu naprawy lub zakupu nowej, bez potrącania zużycia, pod warunkiem że mienie rzeczywiście się naprawia lub odtwarza (§ 19 ust. 2 pkt 2 OWU Chubb; § 18 ust. 1 pkt 1 i § 19 ust. 4–5 OWU PZU). Faktura na 0,8 mln zł pokazuje, że naprawę wykonano, a jej koszt jest niższy niż wartość nowej maszyny. Pożar jest podstawowym ryzykiem w ubezpieczeniu mienia od ognia (§ 6 ust. 2 pkt 1 OWU Chubb), więc należy się 800 000 zł. Trzeba pamiętać, że inne OWU mogą przy zużyciu technicznym ponad 50% (tu 10 lat po 10%) wypłacać tylko wartość rzeczywistą, czyli pomniejszoną o zużycie (np. § 7 i § 10 OWU Compensa Firma).",
+    "whyOthersWrong": {
+     "o2": "Kwota 720 000 zł to 800 000 zł pomniejszone o 10%, czyli o zużycie za jeden rok. Przy ubezpieczeniu w wartości odtworzeniowej bez limitu zużycia nic się nie potrąca, a tam, gdzie zużycie się uwzględnia, liczy się ono za cały okres użytkowania maszyny, a nie za jeden rok.",
+     "o3": "Pożar wywołany pomyłką osoby obsługującej maszynę jest objęty ochroną. Ubezpieczyciel jest wolny od odpowiedzialności, gdy ubezpieczający wyrządził szkodę umyślnie, a przy rażącym niedbalstwie, czyli skrajnym lekceważeniu podstawowych zasad ostrożności, odszkodowanie co do zasady się nie należy (art. 827 § 1 Kodeksu cywilnego; § 9 ust. 1 pkt 6 OWU Chubb; § 6 ust. 1 pkt 1 OWU PZU). Zwykły błąd w obsłudze nie jest ani winą umyślną, ani rażącym niedbalstwem ubezpieczającego.",
+     "o4": "Przy założeniu ubezpieczenia w wartości odtworzeniowej bez limitu zużycia prawidłowa kwota znajduje się wśród odpowiedzi: to 800 000 zł, pełny koszt naprawy. Inny wynik wymagałby dodatkowego warunku umownego, np. limitu zużycia 50%, którego zadanie nie podaje."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 pkt 21; § 6 ust. 2 pkt 1; § 9 ust. 1 pkt 6; § 12 ust. 3 pkt 1; § 19 ust. 2 pkt 2 i ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów, ustalone uchwałą nr UZ/333/2020 Zarządu PZU SA z dnia 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z dnia 24 października 2023 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 69 i 70; § 6 ust. 1 pkt 1; § 7 ust. 3; § 18 ust. 1 pkt 1; § 19 ust. 4–6",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia Compensa Firma, Compensa TU S.A. Vienna Insurance Group (z Aneksem nr 1 stosowanym od 13.02.2026)",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 1 lit. a; § 10 ust. 1 pkt 2 lit. a",
+      "url": "https://www.compensa.pl/app/uploads/2026/02/owu_compensa_firma_aneks_12022026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "Pytanie nie dotyczy przepisu prawa, lecz zasad likwidacji szkód z OWU; prawo się nie zmieniło. Klucz KNF (800 000 zł) jest stały w czterech sesjach (2021–2024) i zgodny z bliźniaczym pytaniem q_002089 z 2019 r. (zużycie 8% rocznie; opcje bez kwoty 800 000 zł; klucz „żadna odpowiedź nie jest prawidłowa”), co potwierdza, że KNF przyjmuje pełny koszt naprawy bez potrącenia zużycia. Wersja robocza autora wybrała „żadna odpowiedź”, opierając się na progu 50% zużycia z OWU Compensa Firma i Generali; potwierdzono ten próg w Compensa Firma (§ 7 ust. 1 pkt 1 lit. a), ale w OWU mienia od ognia Chubb I/2026 i PZU UZ/333/2020 ze zm. UZ/296/2023 takiego progu nie ma (sprawdzono § 12 ust. 3 pkt 1 i § 19 Chubb oraz § 7 ust. 3 i § 19 PZU), a pytanie podaje wartość odtworzeniową jako podstawę i fakturę za naprawę. Zastrzeżenie (stąd confidence medium): pytanie nie podaje wprost sumy ubezpieczenia ani wartości, według której maszynę ubezpieczono, więc odpowiedź zależy od przyjętych OWU. Nie potwierdzono, czy OWU PZU mienia od ognia nie zmieniono po 2023 r.",
+    "none (przepisy OWU Chubb, PZU, Compensa i art. 827 § 1 KC sprawdzone; założenie o wartości odtworzeniowej zapisane wprost, zadanie go nie podaje)."
+   ]
+  },
+  {
+   "id": "q_001459",
+   "topic": "II.1",
+   "text": "Franszyza redukcyjna w ubezpieczeniach transportowych ma na celu:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "zwiększenie zaangażowania ubezpieczonego w prewencję szkodową"
+    },
+    {
+     "id": "o2",
+     "text": "ograniczenie odpowiedzialności przewoźnika za szkody ładunkowe"
+    },
+    {
+     "id": "o3",
+     "text": "wyłączenie odpowiedzialności zakładu ubezpieczeń za ubytki naturalne i szkody wynikające z natury rzeczy przewożonych ładunków"
+    },
+    {
+     "id": "o4",
+     "text": "zmniejszenie odszkodowania o wartość kosztów likwidacji szkody"
+    }
+   ],
+   "examDates": [
+    "2019-02-26",
+    "2020-02-04",
+    "2021-05-25",
+    "2023-12-05"
+   ],
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Franszyza redukcyjna to ogólny mechanizm pomniejszania odszkodowania o ustaloną w umowie wartość, który w ubezpieczeniach transportowych według przyjętego tu rozumienia egzaminacyjnego ma odsiewać ubytki naturalne i drobne szkody wynikające z natury ładunku.",
+    "whyCorrect": "OWU Warty dla ładunków w transporcie (C4594 § 2 pkt 4 i § 12 ust. 4) określają franszyzę redukcyjną jako wartość ustaloną procentowo, kwotowo lub kwotowo-procentowo, o którą każdorazowo pomniejsza się odszkodowanie, a OWU Generali cargo (§ 2 pkt 10) – jako kwotę. Skoro jest odejmowana od każdej wypłaty, drobne straty, takie jak ubytek wagi wskutek parowania czy wysychania, pozostają po stronie ubezpieczonego. Taki cel, z przykładem parowania wody w transporcie, podaje też artykuł poradnikowy G. Kocurek. Przepis prawa tego celu nie określa, a dzisiejsze OWU cargo wyłączają ubytki naturalne i skutki naturalnych właściwości ładunku także osobnymi postanowieniami (Warta § 7 ust. 1 pkt 2–3; Generali § 7 ust. 1 pkt 1.2 i 1.4).",
+    "whyOthersWrong": {
+     "o1": "Udział ubezpieczonego w szkodzie może zachęcać do dbałości o ładunek i bywa to wskazywane jako jedna z funkcji franszyz. W tym pytaniu chodzi jednak o cel typowy dla transportu, czyli pozostawienie po stronie ubezpieczonego ubytków wynikających z natury ładunku, na które jego staranność ma niewielki wpływ.",
+     "o2": "Franszyza redukcyjna zmniejsza odszkodowanie wypłacane przez ubezpieczyciela jego klientowi i nie ma wpływu na odpowiedzialność przewoźnika wobec właściciela ładunku. Ograniczenia odpowiedzialności przewoźnika wynikają z prawa przewozowego i konwencji międzynarodowych (np. CMR), a nie z umowy ubezpieczenia cargo.",
+     "o4": "Franszyza jest z góry ustaloną w umowie kwotą lub procentem odejmowanym od odszkodowania (OWU Warty C4594 § 12 ust. 4) i nie zależy od kosztów likwidacji szkody, które ponosi ubezpieczyciel."
+    },
+    "sources": [
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia ładunków w transporcie (CARGO), symbol C4594 (stosowane do umów zawieranych od 19 października 2025 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 4, § 7 ust. 1 pkt 2–3, § 12 ust. 4",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_ladunkow_w_transporcie_CARGO_C4594.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A., Ogólne Warunki Ubezpieczenia Mienia w Transporcie (CARGO) (obowiązujące od 20 stycznia 2022 r., z Aneksem nr 1 z 2025 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 10, § 7 ust. 1 pkt 1.2 i 1.4, § 23 ust. 5",
+      "url": "https://www.generali.pl/media/OWU_Ubezpieczenie_mienia_w_transporcie_Cargo_z_Aneksem_nr_1_37cdd2c2b5.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "G. Kocurek, „Franszyza integralna i redukcyjna a umowa ubezpieczenia”, Poradnik Przedsiębiorcy (2019, aktualizacja 2022)",
+      "slug": null,
+      "provision": "część o franszyzie redukcyjnej",
+      "url": "https://poradnikprzedsiebiorcy.pl/-franszyza-integralna-i-redukcyjna-a-umowa-ubezpieczenia",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "OWU Warty C4594 (§ 2 pkt 4, § 7 ust. 1 pkt 2-3, § 12 ust. 4), Generali cargo (§ 2 pkt 10, § 7 ust. 1 pkt 1.2 i 1.4) i artykuł Kocurek potwierdzone. Cel z klucza jest przedstawiony jako rozumienie egzaminacyjne; odpowiedź o zwiększeniu zaangażowania w prewencję pozostaje dyskusyjna."
+   ]
+  },
+  {
+   "id": "q_001473",
+   "topic": "II.1",
+   "text": "W ubezpieczeniu od ognia udział własny wynosi 10.000 zł, suma ustalona wg wartości księgowej brutto 500.000 zł. Po szkodzie częściowej na 360 000 zł oszacowano wartość odtworzeniową na 1 000.000 zł. Wartość zniszczonego elementu stanowi 20% całości.",
+   "options": [
+    {
+     "id": "o1",
+     "text": "odszkodowanie wyniesie 100 000 zł"
+    },
+    {
+     "id": "o2",
+     "text": "odszkodowanie wyniesie 170 000 zł"
+    },
+    {
+     "id": "o3",
+     "text": "odszkodowanie wyniesie 190 000 zł"
+    },
+    {
+     "id": "o4",
+     "text": "odszkodowanie wyniesie 350 000 zł jeżeli w umowie obowiązuje klauzula likwidacyjna, czyli zmiana sposobu rozliczania szkód wg wartości księgowej brutto na wartość odtworzeniową"
+    }
+   ],
+   "examDates": [
+    "2019-06-04",
+    "2022-06-07",
+    "2023-02-07",
+    "2023-12-05"
+   ],
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Klauzula likwidacyjna pozwala rozliczyć szkodę w mieniu ubezpieczonym według wartości księgowej brutto tak, jakby było ubezpieczone w wartości odtworzeniowej: koszt naprawy wypłaca się w pełni do sumy ubezpieczenia, bez redukcji proporcjonalnych, pomniejszony tylko o udział własny (umówioną część szkody, którą pokrywa sam ubezpieczony).",
+    "whyCorrect": "Wartość księgowa brutto to wartość początkowa środka trwałego z ewidencji, tu 500 000 zł wobec wartości odtworzeniowej (kosztu odtworzenia w stanie nowym) 1 000 000 zł. Bez klauzuli likwidacyjnej wynik zależy od ogólnych warunków ubezpieczenia (OWU): Chubb ogranicza szkodę częściową do części wartości księgowej odpowiadającej stopniowi uszkodzenia (§ 19 ust. 3, po udziale własnym 90 000 zł), a Warta C8182 płaci pełny koszt bez proporcji, jeśli suma równa się wartości ewidencyjnej (§ 13 ust. 2 i ust. 9 pkt 4, po udziale własnym 350 000 zł). Klauzula likwidacyjna stanowi natomiast, że odszkodowanie wypłaca się w pełnej wysokości kosztów naprawy do sumy ubezpieczenia, a postanowienia o proporcjonalnej lub innej redukcji nie mają zastosowania. Szkoda 360 000 zł mieści się w sumie 500 000 zł, więc po odjęciu udziału własnego 10 000 zł wypłata wynosi 350 000 zł niezależnie od różnic między OWU.",
+    "whyOthersWrong": {
+     "o1": "100 000 zł to 20% wartości księgowej brutto, czyli limit dla szkody częściowej przyjęty np. w OWU Chubb, ale bez odjęcia udziału własnego 10 000 zł. Nie jest to też reguła obowiązująca we wszystkich OWU.",
+     "o2": "170 000 zł wynika z proporcji wartości księgowej do odtworzeniowej (360 000 zł × 50%) po odjęciu udziału własnego, a taką regułę zawierają np. OWU PZU dla małych i średnich przedsiębiorców z 2008 r. ze zmianami (§ 23 ust. 2). Pytanie nie wskazuje tych warunków, a inne OWU liczą taką szkodę inaczej, więc kwoty tej nie można uznać za wynik ogólny.",
+     "o3": "190 000 zł to 20% wartości odtworzeniowej minus udział własny, czyli przyjęcie, że udział zniszczonego elementu wyznacza wypłatę liczoną od wartości odtworzeniowej. Suma ubezpieczenia opiera się jednak na wartości księgowej, a z klauzulą likwidacyjną wypłaca się koszt naprawy 360 000 zł pomniejszony o udział własny."
+    },
+    "sources": [
+     {
+      "act": "Załącznik nr 9 do zapytania ofertowego – Spis klauzul (dokumentacja zamówienia na ubezpieczenie mienia, opublikowana w serwisie gov.pl)",
+      "slug": null,
+      "provision": "Klauzula likwidacyjna",
+      "url": "https://www.gov.pl/attachment/e746dd6d-3d20-47a5-8af7-3883cb56f7d0",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb, Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 19 ust. 3, § 20 ust. 1, 2 i 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., „Jak wyeliminować zasadę proporcji z umowy ubezpieczenia?” (materiał z webinaru, październik 2022)",
+      "slug": null,
+      "provision": "slajdy 5–7 (wartość księgowa brutto a wartość odtworzeniowa)",
+      "url": "https://www.warta.pl/documents/dokumenty_warta_korpo/jak-wyeliminowac-zasade-proporcji_material-z-webinaru_vf-1.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 13 ust. 2 i ust. 9 pkt 4",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów dla małych i średnich przedsiębiorców (uchwała nr UZ/562/2008 ze zmianami do UZ/393/2015)",
+      "slug": null,
+      "provision": "§ 23 ust. 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1505268",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "350 000 zł z klauzulą, Chubb § 19 ust. 3, Warta § 13 ust. 2 i 9 pkt 4, PZU MŚP § 23 ust. 2 i treść klauzuli (gov.pl) potwierdzone. Pytanie nie wskazuje OWU, a bez klauzuli wynik zależy od warunków, co tekst ujawnia."
+   ]
+  },
+  {
+   "id": "q_001601",
+   "topic": "II.1",
+   "text": "Suma ubezpieczenia na pierwsze ryzyko powinna być oparta na:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "MPL"
+    },
+    {
+     "id": "o2",
+     "text": "PML"
+    },
+    {
+     "id": "o3",
+     "text": "prawdopodobnej, możliwej stracie w ocenie ubezpieczającego"
+    },
+    {
+     "id": "o4",
+     "text": "połowie wartości ubezpieczanego mienia"
+    }
+   ],
+   "examDates": [
+    "2019-10-15",
+    "2023-07-18"
+   ],
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Sumę ubezpieczenia na pierwsze ryzyko ustala sam ubezpieczający, niezależnie od całkowitej wartości mienia, na poziomie straty, jaka według jego oceny może realnie powstać w wyniku zdarzenia.",
+    "whyCorrect": "W systemie na pierwsze ryzyko suma ubezpieczenia nie musi odpowiadać wartości całego mienia: ustala ją ubezpieczający według szacowanej maksymalnej szkody, jaka może powstać w wyniku zdarzenia. Tak stanowią np. § 2 pkt 60 i § 7 ust. 8 OWU PZU mienia od wszystkich ryzyk („w oparciu o szacowaną maksymalną wysokość szkody”, „przewidywana możliwość maksymalnej straty”) oraz § 2 pkt 14 OWU Chubb. Według § 8 ust. 4 OWU AXA XL sumę „ustala we własnym zakresie Ubezpieczający, kierując się wysokością maksymalnej straty, jaką może ponieść w wyniku jednego ze zdarzeń”, a § 11 OWU Generali mówi o sumie „w wysokości prawdopodobnej maksymalnej szkody, jaka może powstać wskutek jednego zdarzenia”. Podstawą jest więc prawdopodobna, możliwa strata oszacowana przez samego ubezpieczającego. Z tego powodu przy ubezpieczeniu na pierwsze ryzyko nie stosuje się zasady proporcji (§ 19 ust. 13 pkt 1 OWU PZU).",
+    "whyOthersWrong": {
+     "o1": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to wskaźnik z technicznej oceny ryzyka opisujący najgorszy scenariusz, w którym zakłada się, że zabezpieczenia czynne (np. tryskacze) nie zadziałają. Przeczytane OWU nie wiążą sumy na pierwsze ryzyko z tym wskaźnikiem, tylko z szacunkiem ubezpieczającego.",
+     "o2": "PML (Probable Maximum Loss, prawdopodobna maksymalna szkoda) to również wskaźnik z technicznej oceny ryzyka, zwykle wyliczany przez ubezpieczyciela lub inżyniera ryzyka dla całej lokalizacji. Choć brzmi podobnie, OWU każą ustalać sumę na pierwsze ryzyko według oceny samego ubezpieczającego, a nie według formalnie wyliczonego PML.",
+     "o4": "Żadne z przeczytanych OWU nie każe ustalać sumy na pierwsze ryzyko na poziomie połowy wartości mienia. Suma zależy od przewidywanej maksymalnej szkody, która może być znacznie niższa albo wyższa niż połowa wartości."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023; do ofert od 18.11.2023)",
+      "slug": null,
+      "provision": "§ 2 pkt 60, § 7 ust. 8, § 19 ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto od wszystkich ryzyk AXA XL (XL Insurance Company SE), wersja 10/2025",
+      "slug": null,
+      "provision": "§ 8 ust. 4",
+      "url": "https://axaxl.com/-/media/axaxl/files/pdfs/About-Us/Our-Companies/AXA-XL_PD-BI-OWU_polish_GLS-10_2025.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk Chubb European Group SE (I/2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 14",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "§ 11",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "Poprawka po kontroli końcowej: spójność opisu MPL z q_000003, q_000220 i q_000583",
+    "Sprawdzone: OWU PZU mienia od wszystkich ryzyk § 2 pkt 60, § 7 ust. 8 (cytaty dosłowne), § 19 ust. 13 pkt 1; Chubb (I/2026) § 2 pkt 14; AXA XL 10/2025 § 8 ust. 4 (cytat dosłowny); Generali § 11 (cytat dosłowny). Odpowiedź zgodna z kluczem KNF, więc niska pewność autora nie uzasadnia statusu do sprawdzenia. Drobne: (1) wyjaśnienia dla MPL i dla połowy wartości mówią o 'przeczytanych OWU', co odnosi się do pracy autora, a nie do treści dla uczącego się; (2) w uzasadnieniu cytowane jest sformułowanie Generali 'prawdopodobnej maksymalnej szkody', czyli dosłownie polska nazwa PML, a w wyjaśnieniu dla PML brakuje wprost powiedzianego, że w OWU chodzi o szacunek samego ubezpieczającego, a nie o techniczny wskaźnik PML. Uczący się może to odebrać jako sprzeczność."
+   ]
+  },
+  {
+   "id": "q_001736",
+   "topic": "II.1",
+   "text": "Kulancja:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "to szczególny rodzaj ugody, w którym zakład ubezpieczeń obawiając się procesu sądowego oferuje wyższy poziom odszkodowania/świadczenia niż wynikałoby to z przeprowadzonego postępowania"
+    },
+    {
+     "id": "o2",
+     "text": "oznacza pozaubezpieczeniowe naruszenie stosunku ubezpieczenia"
+    },
+    {
+     "id": "o3",
+     "text": "ma na celu złagodzenie skutków społecznych zaistniałych zdarzeń szkodowych (stosowane tylko wobec osób fizycznych)"
+    },
+    {
+     "id": "o4",
+     "text": "jest uregulowana ustawowo, w ramach art. 383-387 Kodeksu cywilnego"
+    }
+   ],
+   "examDates": [
+    "2022-06-07",
+    "2023-02-07"
+   ],
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Kulancja to dobrowolna wypłata ubezpieczyciela mimo braku pewnego obowiązku zapłaty, a jej typową postacią jest szczególna ugoda, w której zakład obawiający się procesu sądowego płaci więcej, niż wynikałoby z przeprowadzonego postępowania.",
+    "whyCorrect": "Kulancja (świadczenie ex gratia, czyli „z łaski”) nie ma definicji ustawowej, a Polska Izba Ubezpieczeń opisuje ją jako wyjątkową wypłatę świadczenia, gdy odpowiedzialność ubezpieczyciela nie jest w pełni potwierdzona (np. przy rozbieżnych opiniach prawnych), ze względu na dobro klienta. Niektórzy zaliczają do kulancji także wypłaty marketingowe, dokonywane ze względów społecznych lub marketingowych mimo pewności, że odpowiedzialności nie ma – wtedy nie musi być ani sporu, ani ugody. Typowy wariant opisany w poprawnej odpowiedzi dotyczy sytuacji spornej: ubezpieczyciel płaci, by uniknąć kosztów i ryzyka procesu, zwykle pod warunkiem, że poszkodowany zrezygnuje z dalszych roszczeń. Ugoda to według art. 917 Kodeksu cywilnego umowa, w której strony czynią sobie wzajemne ustępstwa, by usunąć niepewność co do roszczeń albo spór istniejący lub mogący powstać. Tu ubezpieczyciel ustępuje, płacąc więcej, niż wynikało z postępowania likwidacyjnego (czyli ustalenia, czy i ile należy się z umowy), a klient rezygnuje z reszty żądań.",
+    "whyOthersWrong": {
+     "o2": "Kulancja niczego nie narusza – to dobrowolna decyzja ubezpieczyciela o wypłacie na korzyść klienta, a nie złamanie umowy ubezpieczenia ani innego obowiązku.",
+     "o3": "Względy społeczne mogą być jednym z motywów kulancji, ale nie jedynym – liczy się też np. uniknięcie procesu czy dobre relacje z klientem. Nic nie ogranicza kulancji do osób fizycznych, ubezpieczyciel może ją zastosować także wobec firm, więc zastrzeżenie „stosowane tylko wobec osób fizycznych” jest błędne.",
+     "o4": "Kulancja nie jest uregulowana w żadnej ustawie. Art. 383–387 Kodeksu cywilnego dotyczą zupełnie innych spraw: przyjęcia świadczenia niepodzielnego przez jednego z kilku wierzycieli (art. 383), opłat za sposób zapłaty, wzorców umów i niedozwolonych postanowień umownych (art. 383¹–385⁵) oraz nieważności umowy o świadczenie niemożliwe (art. 387), a art. 386 jest uchylony."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń – Słownik pojęć, hasło „Kulancja”",
+      "slug": null,
+      "provision": "hasło „Kulancja” (wypłata przy niepotwierdzonej w pełni odpowiedzialności ubezpieczyciela; wypłaty marketingowe)",
+      "url": "https://piu.org.pl/letter/k",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "K. Broniszewska, „Czy kulancja ubezpieczeniowa podlega opodatkowaniu PIT?”, Infor.pl, 8 marca 2011 r.",
+      "slug": null,
+      "provision": "definicja kulancji, kulancja dyspensywna i marketingowa, wypłata świadczenia spornego w celu uniknięcia sporu sądowego (ugoda)",
+      "url": "https://ksiegowosc.infor.pl/podatki/podatki-osobiste/pit/273700,Czy-kulancja-ubezpieczeniowa-podlega-opodatkowaniu-PIT.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia, hasło „Kulancja” (źródło pomocnicze)",
+      "slug": null,
+      "provision": "wypłata kulancyjna dla uniknięcia kosztów procesu; warunek zawarcia ugody; brak regulacji ustawowej",
+      "url": "https://pl.wikipedia.org/wiki/Kulancja",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 917",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 383, art. 383¹, art. 384, art. 384¹, art. 385, art. 385¹–385⁵, art. 386, art. 387",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "Klucz KNF (o1) jest identyczny we wszystkich 6 wystąpieniach pytania (2019-10-15 jako q_001988, 2022-06-07 i 2023-02-07 jako q_001736). Pisarz wybrał opcję o „pozaubezpieczeniowym naruszeniu stosunku ubezpieczenia” na podstawie niepotwierdzonej definicji podręcznikowej – tego sformułowania nie znaleziono w żadnym źródle. Źródła wspierają elementy klucza: PIU – wypłata przy niepotwierdzonej w pełni odpowiedzialności; Infor.pl i Wikipedia – wypłata spornego świadczenia w celu uniknięcia procesu, warunek zawarcia ugody i zrzeczenia się reszty roszczeń. Zastrzeżenie: część źródeł (PIU, Infor.pl) zalicza do kulancji także wypłaty „marketingowe” przy pewnym braku odpowiedzialności, więc opis z kluczem obejmuje typowy wariant (odpowiedzialność sporna), a nie wszystkie; spośród czterech opcji tylko on jest zgodny ze źródłami. Dosłownego podręcznikowego źródła sformułowania KNF nie odnaleziono. Kulancja nie jest uregulowana ustawowo – brak zmiany prawa; art. 917 i art. 383–387 k.c. odczytane w bibliotece (t.j. Dz.U. 2026 poz. 795). To samo pytanie występuje jako q_001988 (batch 198), gdzie pisarz również wybrał o2 – należy rozstrzygnąć je tak samo. Pewność: średnia.",
+    "none"
+   ]
+  }
+ ]
+}

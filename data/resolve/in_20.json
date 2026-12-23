@@ -1,0 +1,509 @@
+{
+ "questions": [
+  {
+   "id": "q_001275",
+   "topic": "II.2",
+   "text": "Metoda analizy wykorzystywana w celu minimalizacji zagrożeń w instalacjach i procesach, polegająca na weryfikacji założeń projektowych i procesu technologicznego w celu identyfikacji możliwych odchyleń od stanu zakładanego to:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "analiza HAZOP (ang. Hazard and Operability Study)"
+    },
+    {
+     "id": "o2",
+     "text": "analiza HAZID (ang. Hazard Identification)"
+    },
+    {
+     "id": "o3",
+     "text": "metoda \"Co-Jeżeli?\""
+    },
+    {
+     "id": "o4",
+     "text": "wszystkie odpowiedzi są nieprawidłowe"
+    }
+   ],
+   "examDates": [
+    "2024-04-23"
+   ],
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "HAZOP to metoda, w której systematycznie przegląda się założenia projektowe i proces technologiczny, szukając możliwych odchyleń od stanu zamierzonego oraz ich przyczyn i skutków.",
+    "whyCorrect": "HAZOP (Hazard and Operability Study, analiza zagrożeń i zdolności operacyjnych) to ustrukturyzowane i systematyczne badanie instalacji, najczęściej procesowej. Zespół dzieli projekt na fragmenty (węzły) i dla każdego parametru procesu, np. przepływu, ciśnienia czy temperatury, stosuje słowa kluczowe (np. „brak”, „więcej”, „mniej”), by wychwycić możliwe odchylenia od zamierzeń projektowych. Następnie ocenia przyczyny i skutki tych odchyleń oraz istniejące zabezpieczenia. Metoda służy ograniczaniu zagrożeń dla ludzi, urządzeń i środowiska oraz problemów z działaniem instalacji. Zasady jej stosowania opisuje norma IEC 61882.",
+    "whyOthersWrong": {
+     "o2": "HAZID to ogólna, wstępna identyfikacja zagrożeń całego przedsięwzięcia na wczesnym etapie, obejmująca też czynniki zewnętrzne. Nie polega na szczegółowej weryfikacji założeń projektowych w poszukiwaniu odchyleń parametrów procesu.",
+     "o3": "Metoda „Co-Jeżeli?” to mniej sformalizowana technika burzy mózgów, w której zadaje się pytania typu „co się stanie, jeżeli…”. Nie opiera się na systematycznym przeglądzie odchyleń od zamierzeń projektowych z użyciem słów kluczowych, co jest istotą opisanej w pytaniu metody.",
+     "o4": "Twierdzenie, że żadna z wymienionych metod nie pasuje, jest fałszywe, bo opis z pytania dokładnie odpowiada analizie HAZOP."
+    },
+    "sources": [
+     {
+      "act": "Wikipedia – hasło „HAZOP”",
+      "slug": null,
+      "provision": "definicja (systematyczny przegląd założeń projektowych, słowa kluczowe i odchylenia)",
+      "url": "https://pl.wikipedia.org/wiki/HAZOP",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia – hasło „Hazard and operability study”",
+      "slug": null,
+      "provision": "definicja i opis metody (węzły, słowa kluczowe, odchylenia od zamierzeń projektowych, IEC 61882)",
+      "url": "https://en.wikipedia.org/wiki/Hazard_and_operability_study",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IEC 61882:2016 Hazard and operability studies (HAZOP studies) – Application guide (opis normy w sklepie IEC)",
+      "slug": null,
+      "provision": "streszczenie normy",
+      "url": "https://webstore.iec.ch/en/publication/24321",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia – hasło „Process hazard analysis” (HAZID i analizy „what-if” jako odrębne metody)",
+      "slug": null,
+      "provision": "lista metod PHA",
+      "url": "https://en.wikipedia.org/wiki/Process_hazard_analysis",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "none"
+   ]
+  },
+  {
+   "id": "q_001414",
+   "topic": "II.2",
+   "text": "PML - możliwa maksymalna szkoda to:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "górna granica odpowiedzialności zakładu ubezpieczeń"
+    },
+    {
+     "id": "o2",
+     "text": "największa szkoda, jaka może powstać w ubezpieczonym mieniu w wyniku pożaru (lub innego dominującego ryzyka) na skutek splotu najbardziej niekorzystnych okoliczności"
+    },
+    {
+     "id": "o3",
+     "text": "przewidywana maksymalna wartość szkody w ubezpieczeniu przerwy w działalności"
+    },
+    {
+     "id": "o4",
+     "text": "limit odpowiedzialności klubu P&I w przypadku awarii wspólnej"
+    }
+   ],
+   "examDates": [
+    "2019-06-04",
+    "2022-10-25",
+    "2023-05-09",
+    "2024-02-13"
+   ],
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "PML w rozumieniu przyjętym w pytaniu to szacunek największej szkody, jaka może powstać w ubezpieczonym mieniu w jednym zdarzeniu – zwykle pożarze lub innym dominującym ryzyku – przy splocie najbardziej niekorzystnych okoliczności.",
+    "whyCorrect": "Wskaźnik PML (z ang. possible lub probable maximum loss) ustala się przed zawarciem umowy ubezpieczenia mienia, aby ocenić, jak duża może być największa szkoda z jednego zdarzenia w danej lokalizacji – najczęściej dla ryzyka dominującego, jakim jest pożar. Słownik ubezpieczeniowy CUK opisuje PML jako maksymalną szkodę na mieniu, która może powstać podczas jednego zdarzenia, ustalaną z uwzględnieniem splotu najbardziej niekorzystnych okoliczności; przy pożarze zakłada się, że ogień rozprzestrzenia się, dopóki nie napotka przeszkody lub nie skończy się materiał palny. Trzeba jednak pamiętać, że skrót PML bywa rozwijany jako „possible” albo „probable” maximum loss i nie ma jednolitej definicji: CUK przyjmuje, że nawet alarmy przeciwpożarowe nie obniżają PML, a według części opracowań anglojęzycznych przy PML zabezpieczenia częściowo działają, natomiast ich całkowitą awarię zakłada dopiero MFL (maximum foreseeable loss – maksymalna przewidywalna szkoda). Obok funkcjonują też pojęcia MPL (maximum possible/probable loss) i EML (estimated maximum loss – szacowana maksymalna szkoda), dlatego w praktyce należy sprawdzić definicję przyjętą przez danego ubezpieczyciela.",
+    "whyOthersWrong": {
+     "o1": "Górną granicę odpowiedzialności zakładu ubezpieczeń wyznacza suma ubezpieczenia lub limit odpowiedzialności zapisany w umowie; PML jest technicznym szacunkiem możliwej szkody i sam w sobie nie jest granicą odpowiedzialności, choć może być podstawą ustalenia limitu w umowie.",
+     "o3": "PML dotyczy największej szkody w ubezpieczonym mieniu z jednego zdarzenia, a nie wyłącznie ubezpieczenia przerwy w działalności (utraty zysku); zawężenie pojęcia do tego jednego ubezpieczenia nie oddaje jego istoty.",
+     "o4": "Klub P&I (wzajemne ubezpieczenie odpowiedzialności armatorów) i awaria wspólna (nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa, art. 250 § 1 Kodeksu morskiego) to pojęcia ubezpieczeń morskich; PML nie jest limitem odpowiedzialności żadnego ubezpieczyciela ani klubu."
+    },
+    "sources": [
+     {
+      "act": "CUK Ubezpieczenia – Słownik ubezpieczeniowy, hasło „PML (possible maximum loss)”",
+      "slug": null,
+      "provision": "hasło „PML (possible maximum loss) – co to jest?”",
+      "url": "https://cuk.pl/slownik/pml-possible-maximum-loss",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia (ang.), hasło „Probable maximum loss” (z powołaniem na G. Woo, CAS 2002, oraz Rupp 1991)",
+      "slug": null,
+      "provision": "definicja PML i porównanie z MFL",
+      "url": "https://en.wikipedia.org/wiki/Probable_maximum_loss",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 250 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "Tylko styl (o4): klub P&I to organizacja prowadząca wzajemne ubezpieczenie, a awaria wspólna to instytucja prawa morskiego (istotna dla ubezpieczeń morskich). Bez wpływu na poprawność odpowiedzi. CUK, Wikipedia i art. 250 § 1 KM sprawdzone i zgodne."
+   ]
+  },
+  {
+   "id": "q_001522",
+   "topic": "II.2",
+   "text": "Warunki programu ubezpieczeniowego dla jednostek wydatkujących środki publiczne o szacunkowej wartości składki rocznej powyżej 30 000 Euro zdefiniowane są w:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "umowie ubezpieczenia"
+    },
+    {
+     "id": "o2",
+     "text": "slipie brokerskim"
+    },
+    {
+     "id": "o3",
+     "text": "ogłoszeniu publicznym"
+    },
+    {
+     "id": "o4",
+     "text": "specyfikacji istotnych warunków zamówienia"
+    }
+   ],
+   "examDates": [
+    "2019-10-15",
+    "2023-09-26"
+   ],
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Warunki programu ubezpieczeniowego zamawianego przez jednostkę wydatkującą środki publiczne określa się w specyfikacji zamówienia – pod dawną ustawą w specyfikacji istotnych warunków zamówienia (SIWZ), a obecnie w specyfikacji warunków zamówienia (SWZ).",
+    "whyCorrect": "Zakup ubezpieczenia przez jednostkę wydatkującą środki publiczne jest zamówieniem publicznym na usługi. Według ustawy z 29 stycznia 2004 r. – Prawo zamówień publicznych, na której oparto pytanie, ustawy nie stosowano do zamówień o wartości nieprzekraczającej równowartości 30 000 euro (art. 4 pkt 8), a powyżej tego progu w typowych trybach konkurencyjnych, np. w przetargu nieograniczonym, zamawiający przygotowywał specyfikację istotnych warunków zamówienia, zawierającą m.in. opis przedmiotu zamówienia oraz istotne dla stron postanowienia umowy, ogólne warunki umowy albo wzór umowy (art. 36 ust. 1 pkt 3 i 16). To w SIWZ opisywano więc program ubezpieczeniowy: zakres ochrony, sumy ubezpieczenia, klauzule i warunki przyszłej umowy. Obecna ustawa z 11 września 2019 r. – Prawo zamówień publicznych zastąpiła SIWZ specyfikacją warunków zamówienia (SWZ), która w przetargu nieograniczonym (art. 134 ust. 1 pkt 4 i 20) i w trybie podstawowym (art. 281 ust. 1 pkt 5 i 7) również zawiera opis przedmiotu zamówienia i projektowane postanowienia umowy, zaś próg stosowania ustawy przez zamawiających publicznych wynosi od 1 stycznia 2026 r. 170 000 zł (art. 2 ust. 1 pkt 1). Spośród podanych odpowiedzi tylko specyfikacja warunków zamówienia jest dokumentem, w którym ustawa każe określić te warunki.",
+    "whyOthersWrong": {
+     "o1": "Umowę ubezpieczenia zawiera się dopiero po wyborze najkorzystniejszej oferty i musi ona odpowiadać warunkom określonym wcześniej w specyfikacji; to specyfikacja definiuje program, a umowa go realizuje.",
+     "o2": "Slip brokerski to roboczy dokument rynku ubezpieczeniowego, w którym broker przedstawia ubezpieczycielom warunki ryzyka; w postępowaniu o zamówienie publiczne wiążące warunki muszą wynikać z dokumentów zamówienia przewidzianych w Prawie zamówień publicznych, a nie z dokumentu brokera.",
+     "o3": "Ogłoszenie o zamówieniu informuje o wszczęciu postępowania i zawiera podstawowe dane; pełne warunki zamówienia, w tym opis przedmiotu i postanowienia umowy, zawiera specyfikacja – ustawa wprost odróżnia dokumenty zamówienia, w tym SWZ, od ogłoszenia (art. 7 pkt 3 obecnej ustawy)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (t.j. Dz.U. 2019 poz. 1843; uchylona z dniem 2021-01-01)",
+      "slug": null,
+      "provision": "art. 4 pkt 8",
+      "url": "https://eli.gov.pl/eli/DU/2004/177",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 stycznia 2004 r. – Prawo zamówień publicznych (t.j. Dz.U. 2019 poz. 1843; uchylona z dniem 2021-01-01)",
+      "slug": null,
+      "provision": "art. 36 ust. 1 pkt 3 i 16",
+      "url": "https://eli.gov.pl/eli/DU/2004/177",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793)",
+      "slug": null,
+      "provision": "art. 2 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/2019",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793)",
+      "slug": null,
+      "provision": "art. 7 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2019/2019",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793)",
+      "slug": null,
+      "provision": "art. 134 ust. 1 pkt 4 i 20",
+      "url": "https://eli.gov.pl/eli/DU/2019/2019",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793)",
+      "slug": null,
+      "provision": "art. 281 ust. 1 pkt 5 i 7",
+      "url": "https://eli.gov.pl/eli/DU/2019/2019",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "none"
+   ]
+  },
+  {
+   "id": "q_001824",
+   "topic": "II.2",
+   "text": "Realizacja umów ubezpieczenia przez jednostki pomocnicze gminy:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "powinna być dokonywana samodzielnie przez te jednostki"
+    },
+    {
+     "id": "o2",
+     "text": "powinna zostać włączona do SIWZ na ubezpieczenie całej gminy"
+    },
+    {
+     "id": "o3",
+     "text": "stanowi przedmiot osobnego postępowania przetargowego"
+    },
+    {
+     "id": "o4",
+     "text": "powinna zostać dokonana zgodnie z decyzją kierownika jednostki"
+    }
+   ],
+   "examDates": [
+    "2021-10-26"
+   ],
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Jednostki pomocnicze gminy (np. sołectwa, osiedla) nie mają osobowości prawnej, więc ich ubezpieczenia ujmuje się w zamówieniu, które gmina przygotowuje na ubezpieczenie całego swojego majątku.",
+    "whyCorrect": "Gmina ma osobowość prawną (art. 2 ust. 2 ustawy o samorządzie gminnym), a jednostki pomocnicze, czyli sołectwa, dzielnice, osiedla i inne, tworzy rada gminy uchwałą (art. 5 ust. 1–2); ustawa nie daje im osobowości prawnej. Jednostka pomocnicza zarządza mieniem komunalnym tylko w zakresie określonym w statucie (art. 48 ust. 1), a gospodarkę finansową prowadzi w ramach budżetu gminy (art. 51 ust. 3). Zamawiającym w rozumieniu Prawa zamówień publicznych jest więc gmina jako jednostka sektora finansów publicznych (art. 4 pkt 1 Pzp). Przy ustalaniu wartości zamówienia gmina bierze pod uwagę całe szacunkowe wynagrodzenie wykonawcy (art. 28 Pzp). Nie może też dzielić zamówienia na odrębne zamówienia, jeśli prowadzi to do niestosowania ustawy, chyba że uzasadniają to obiektywne przyczyny (art. 29 ust. 2 Pzp). Dlatego ubezpieczenia jednostek pomocniczych ujmuje się w specyfikacji warunków zamówienia (dawniej SIWZ, dziś SWZ) na ubezpieczenie całej gminy.",
+    "whyOthersWrong": {
+     "o1": "Jednostka pomocnicza nie jest odrębnym podmiotem prawa ani odrębnym zamawiającym. Działa w ramach gminy, w granicach statutu i budżetu gminy (art. 48 ust. 1 i art. 51 ust. 3 ustawy o samorządzie gminnym), więc nie zawiera ubezpieczeń samodzielnie, we własnym imieniu.",
+     "o3": "Jednostki pomocnicze nie są odrębnymi zamawiającymi, więc ich ubezpieczenie nie jest z założenia osobnym zamówieniem, tylko częścią zamówienia gminy. Gmina może wprawdzie podzielić zamówienie na części i na każdą przeprowadzić odrębne postępowanie, ale wtedy wartością zamówienia jest łączna wartość wszystkich części (art. 30 ust. 1 Pzp). Podział, który prowadzi do niestosowania ustawy, jest zakazany, chyba że uzasadniają go obiektywne przyczyny (art. 29 ust. 2 Pzp).",
+     "o4": "O sposobie ubezpieczenia nie decyduje według własnego uznania organ jednostki pomocniczej (np. sołtys). Organizację i zadania jednostki pomocniczej określa statut uchwalony przez radę gminy (art. 35 ustawy o samorządzie gminnym). Zamawiającym jest gmina, która musi stosować zasady Pzp, w tym zasady ustalania wartości zamówienia (art. 28–30)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 8 marca 1990 r. o samorządzie gminnym (t.j. Dz.U. 2026 poz. 662)",
+      "slug": null,
+      "provision": "art. 2 ust. 2, art. 5 ust. 1–2, art. 35, art. 48 ust. 1, art. 51 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/1990/95",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793)",
+      "slug": null,
+      "provision": "art. 4 pkt 1, art. 28, art. 29 ust. 2, art. 30 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/2019",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793)",
+      "slug": null,
+      "provision": "art. 133 ust. 1 (specyfikacja warunków zamówienia – SWZ)",
+      "url": "https://eli.gov.pl/eli/DU/2019/2019",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 27 sierpnia 2009 r. o finansach publicznych (t.j. Dz.U. 2026 poz. 1447)",
+      "slug": null,
+      "provision": "art. 9 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2009/1240",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "none. Sprawdzono u.s.g. (t.j. Dz.U. 2026 poz. 662) art. 2, 5, 35, 48, 51 i Pzp (t.j. Dz.U. 2026 poz. 793) art. 28, 29 ust. 2, 30 ust. 1, 133 ust. 1. Odpowiedź o2 zgodna z kluczem."
+   ]
+  },
+  {
+   "id": "q_002038",
+   "topic": "II.2",
+   "text": "Realizacja umów ubezpieczenia przez jednostki pomocnicze gminy:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "powinna zostać włączona do SIWZ na ubezpieczenie całej gminy"
+    },
+    {
+     "id": "o2",
+     "text": "powinna być dokonywana samodzielnie przez te jednostki"
+    },
+    {
+     "id": "o3",
+     "text": "stanowi przedmiot osobnego postępowania przetargowego"
+    },
+    {
+     "id": "o4",
+     "text": "powinna zostać dokonana zgodnie z przynależnością terytorialną danej jednostki"
+    }
+   ],
+   "examDates": [
+    "2019-06-04"
+   ],
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Jednostki pomocnicze gminy (np. sołectwa, osiedla) nie mają osobowości prawnej, więc ich ubezpieczenia ujmuje się w zamówieniu, które gmina przygotowuje na ubezpieczenie całego swojego majątku.",
+    "whyCorrect": "Gmina ma osobowość prawną (art. 2 ust. 2 ustawy o samorządzie gminnym), a jednostki pomocnicze, czyli sołectwa, dzielnice, osiedla i inne, tworzy rada gminy uchwałą (art. 5 ust. 1–2); ustawa nie daje im osobowości prawnej. Jednostka pomocnicza zarządza mieniem komunalnym tylko w zakresie określonym w statucie (art. 48 ust. 1), a gospodarkę finansową prowadzi w ramach budżetu gminy (art. 51 ust. 3). Zamawiającym w rozumieniu Prawa zamówień publicznych jest więc gmina jako jednostka sektora finansów publicznych (art. 4 pkt 1 Pzp). Przy ustalaniu wartości zamówienia gmina bierze pod uwagę całe szacunkowe wynagrodzenie wykonawcy (art. 28 Pzp). Nie może też dzielić zamówienia na odrębne zamówienia, jeśli prowadzi to do niestosowania ustawy, chyba że uzasadniają to obiektywne przyczyny (art. 29 ust. 2 Pzp). Dlatego ubezpieczenia jednostek pomocniczych ujmuje się w specyfikacji warunków zamówienia (dawniej SIWZ, dziś SWZ) na ubezpieczenie całej gminy.",
+    "whyOthersWrong": {
+     "o2": "Jednostka pomocnicza nie jest odrębnym podmiotem prawa ani odrębnym zamawiającym. Działa w ramach gminy, w granicach statutu i budżetu gminy (art. 48 ust. 1 i art. 51 ust. 3 ustawy o samorządzie gminnym), więc nie zawiera ubezpieczeń samodzielnie, we własnym imieniu.",
+     "o3": "Jednostki pomocnicze nie są odrębnymi zamawiającymi, więc ich ubezpieczenie nie jest z założenia osobnym zamówieniem, tylko częścią zamówienia gminy. Gmina może wprawdzie podzielić zamówienie na części i na każdą przeprowadzić odrębne postępowanie, ale wtedy wartością zamówienia jest łączna wartość wszystkich części (art. 30 ust. 1 Pzp). Podział, który prowadzi do niestosowania ustawy, jest zakazany, chyba że uzasadniają go obiektywne przyczyny (art. 29 ust. 2 Pzp).",
+     "o4": "Położenie jednostki nie zmienia tego, kto jest stroną umowy. Jednostka pomocnicza zawsze działa na obszarze gminy, która ją utworzyła (art. 5 ustawy o samorządzie gminnym), zarządza mieniem komunalnym tej gminy i działa w ramach jej budżetu (art. 48 ust. 1 i art. 51 ust. 3). O ubezpieczeniu decyduje więc gmina jako zamawiający."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 8 marca 1990 r. o samorządzie gminnym (t.j. Dz.U. 2026 poz. 662)",
+      "slug": null,
+      "provision": "art. 2 ust. 2, art. 5 ust. 1–2, art. 48 ust. 1, art. 51 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/1990/95",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793)",
+      "slug": null,
+      "provision": "art. 4 pkt 1, art. 28, art. 29 ust. 2, art. 30 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/2019",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793)",
+      "slug": null,
+      "provision": "art. 133 ust. 1 (specyfikacja warunków zamówienia – SWZ)",
+      "url": "https://eli.gov.pl/eli/DU/2019/2019",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 27 sierpnia 2009 r. o finansach publicznych (t.j. Dz.U. 2026 poz. 1447)",
+      "slug": null,
+      "provision": "art. 9 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2009/1240",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "none. Przepisy sprawdzone jak przy q_001824. Odpowiedź o1 zgodna z kluczem."
+   ]
+  },
+  {
+   "id": "q_000028",
+   "topic": "II.6",
+   "text": "Turbina przeznaczona do montażu uległa uszkodzeniu w transporcie drogowym z fabryki na plac montażu. Polisa EAR bez rozszerzeń:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "obejmie szkodę automatycznie w pełnym zakresie"
+    },
+    {
+     "id": "o2",
+     "text": "nie obejmie szkody — transport do miejsca montażu wymaga odrębnego ubezpieczenia mienia w transporcie (cargo)"
+    },
+    {
+     "id": "o3",
+     "text": "obejmie szkodę w połowie"
+    },
+    {
+     "id": "o4",
+     "text": "zawsze obejmie szkodę, o ile przewoźnik posiadał OC"
+    }
+   ],
+   "examDates": [
+    "2026-12-01"
+   ],
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "needs_review",
+   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
+   "lawChange": null,
+   "explanation": {
+    "summary": "W typowej konstrukcji polisy EAR (ubezpieczenia montażu od wszystkich ryzyk) chronione są tylko szkody powstałe w miejscu ubezpieczenia, czyli na placu montażu, więc szkoda w transporcie z fabryki wymaga odrębnego ubezpieczenia cargo (mienia w transporcie) albo klauzuli transportowej – choć część ogólnych warunków ubezpieczenia (OWU) włącza ograniczoną ochronę transportu do zakresu podstawowego.",
+    "whyCorrect": "Ubezpieczenie EAR obejmuje szkody powstałe w miejscu ubezpieczenia, czyli na terenie budowy lub montażu wskazanym w umowie (OWU PZU CAR/EAR, § 4 ust. 1 i § 5 ust. 1; OWU Warty C8392, § 4 ust. 1 i § 5 ust. 1), dlatego turbina uszkodzona w drodze z fabryki, poza tym terenem, bez klauzuli transportowej nie jest objęta ochroną. Także początek odpowiedzialności odniesiono do terenu budowy: w OWU PZU zaczyna się ona nie wcześniej niż z chwilą rozpoczęcia prac albo zakończenia wyładunku mienia na terenie budowy, zależnie od tego, co nastąpi wcześniej (§ 18 ust. 2), a w OWU Warty – nie wcześniej niż w dniu rozpoczęcia robót lub rozładunku mienia w miejscu ubezpieczenia, zależnie od tego, co nastąpi wcześniej (§ 25 ust. 3). W OWU PZU transport lądowy na teren budowy można dołączyć tylko klauzulą dodatkową za dodatkową składką (Klauzula nr 220 „Transport lądowy”), a typowym rozwiązaniem jest odrębne ubezpieczenie cargo; OWU PZU przewidują nawet klauzulę 50/50 na wypadek, gdy przy istniejącej polisie cargo nie da się ustalić, czy szkoda powstała w transporcie, czy po wyładunku. Odpowiedź zależy jednak od OWU: w aktualnych OWU ryzyk budowy-montażu Warty (C8392) klauzula transportowa (Klauzula 220) należy do klauzul podstawowych i obejmuje transport na terytorium Polski od producenta na teren budowy do limitu 5% sumy ubezpieczenia, maks. 500 000 zł (§ 5 ust. 4 pkt 12), o ile zostanie wymieniona w dokumencie ubezpieczenia (§ 5 ust. 9). Odpowiedź, że polisa bez rozszerzeń nie obejmie szkody i potrzebne jest ubezpieczenie cargo, opisuje więc standardową konstrukcję polisy EAR, a przy OWU takich jak Warty część szkody mogłaby zostać pokryta do tego limitu.",
+    "whyOthersWrong": {
+     "o1": "W typowych OWU (np. PZU, § 4 ust. 1 i § 5 ust. 1) polisa EAR bez rozszerzeń nie obejmuje transportu, bo chroni tylko przed szkodami powstałymi w miejscu ubezpieczenia, czyli na terenie budowy. Nawet gdy OWU włączają klauzulę transportową do zakresu podstawowego (Warta C8392, § 5 ust. 4 pkt 12), obowiązuje limit 5% sumy ubezpieczenia, maks. 500 000 zł, więc nie jest to automatyczna ochrona w pełnym zakresie.",
+     "o3": "OWU nie przewidują wypłaty połowy szkody transportowej z polisy EAR bez rozszerzeń. Podział po połowie występuje tylko w klauzuli 50/50 (OWU PZU), która dotyczy sytuacji, gdy istnieje także polisa cargo, a w ciągu 120 dni od zakończenia transportu nie da się ustalić, czy szkoda powstała w transporcie, czy po wyładunku – i to pod warunkiem, że ubezpieczyciel cargo wypłaci drugą połowę.",
+     "o4": "Ubezpieczenie OC (odpowiedzialności cywilnej) przewoźnika chroni jego odpowiedzialność wobec osoby uprawnionej z umowy przewozu i płaci tylko za szkody, za które przewoźnik odpowiada (art. 822 § 1 Kodeksu cywilnego). Nie rozszerza zakresu polisy EAR na transport, więc samo posiadanie przez przewoźnika OC nie sprawia, że szkodę pokryje polisa montażowa."
+    },
+    "sources": [
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), ustalone uchwałą nr UZ/415/2008 z 21 sierpnia 2008 r., ze zmianami (ostatnia: uchwała nr UZ/215/2018 z 6 lipca 2018 r.)",
+      "slug": null,
+      "provision": "§ 4 ust. 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), ustalone uchwałą nr UZ/415/2008 z 21 sierpnia 2008 r., ze zmianami (ostatnia: uchwała nr UZ/215/2018 z 6 lipca 2018 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), ustalone uchwałą nr UZ/415/2008 z 21 sierpnia 2008 r., ze zmianami (ostatnia: uchwała nr UZ/215/2018 z 6 lipca 2018 r.)",
+      "slug": null,
+      "provision": "§ 18 ust. 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), ustalone uchwałą nr UZ/415/2008 z 21 sierpnia 2008 r., ze zmianami (ostatnia: uchwała nr UZ/215/2018 z 6 lipca 2018 r.)",
+      "slug": null,
+      "provision": "Klauzula nr 220 „Transport lądowy”",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), ustalone uchwałą nr UZ/415/2008 z 21 sierpnia 2008 r., ze zmianami (ostatnia: uchwała nr UZ/215/2018 z 6 lipca 2018 r.)",
+      "slug": null,
+      "provision": "Klauzula 50/50",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 4 ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 4 pkt 12 i ust. 9",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 25 ust. 3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "Załącznik nr 1, Klauzula 220 – Transport, ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. z 2026 r. poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": "o2",
+   "openRemarks": [
+    "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – Tekst po poprawce jest zgodny ze źródłami i nie zawyża pewności; odpowiedź wymaga statusu needs_review (nie confirmed). Zweryfikowano w pobranych na nowo OWU (oba adresy HTTP 200): PZU CAR/EAR – § 4 ust. 1 (ochrona na terenie budowy określonym w umowie), § 5 ust. 1 (szkody powstałe „w okresie i miejscu ubezpieczenia”), § 18 ust. 2 (nie wcześniej niż rozpoczęcie prac lub zakończenie wyładunku na terenie budowy, „które z tych zdarzeń nastąpiło wcześniej”), Klauzula nr 220 „Transport lądowy” („za opłatą dodatkowej składki”), Klauzula 50/50 (polisa cargo, 120 dni, warunek wypłaty pozostałych 50% przez ubezpieczyciela cargo); wersję OWU potwierdza karta produktu PZU (item/1568778). Warta C8392 – § 4 ust. 1, § 5 ust. 1, § 5 ust. 4 pkt 12 (transport według Klauzuli 220 do 5% sumy ubezpieczenia, nie więcej niż 500 000 PLN), § 5 ust. 9 (klauzula niewymieniona w dokumencie ubezpieczenia nie ma zastosowania), § 25 ust. 3 (dopisane „zależnie od tego, co nastąpi wcześniej” jest zgodne z brzmieniem), Klauzula 220 ust. 1 (transport w RP od producenta na teren budowy), § 34 ust. 5 (umowy zawierane od 17 maja 2026 r.). Art. 822 § 1 KC zgodny (t.j. Dz.U. 2026 poz. 795). Uwagi check2 wprowadzone (uzasadnienie z miejsca ubezpieczenia, nie z początku odpowiedzialności; osoba uprawniona z umowy przewozu; nowe źródła). Dlaczego answerUncertain: brak klucza KNF, a OWU się różnią – w Warcie Klauzula 220 należy do klauzul podstawowych („ujęte w podstawowym zakresie ochrony”), więc typowa polisa Warty pokryłaby część szkody do limitu, wbrew dosłownej treści odpowiedzi. Odpowiedź pozostaje najlepiej uzasadniona: pozostałe trzy opcje są błędne w każdym OWU, a dodatkowo sprawdzone OWU InterRisk (Klauzula nr 220, za dodatkową składką), Chubb (Klauzula 220 Transport) i Wiener (Klauzula nr 113) także traktują transport jako rozszerzenie – określenie „typowa konstrukcja” jest uzasadnione. Drobne (styl, bez wpływu na poprawność): przy opcji o połowie szkody „tylko w klauzuli 50/50 (OWU PZU)” można odczytać tak, jakby klauzulę 50/50 miało wyłącznie PZU, a występuje ona też w innych OWU (np. Chubb).",
+    "Tekst po poprawce jest zgodny ze źródłami i nie zawyża pewności; odpowiedź wymaga statusu needs_review (nie confirmed). Zweryfikowano w pobranych na nowo OWU (oba adresy HTTP 200): PZU CAR/EAR – § 4 ust. 1 (ochrona na terenie budowy określonym w umowie), § 5 ust. 1 (szkody powstałe „w okresie i miejscu ubezpieczenia”), § 18 ust. 2 (nie wcześniej niż rozpoczęcie prac lub zakończenie wyładunku na terenie budowy, „które z tych zdarzeń nastąpiło wcześniej”), Klauzula nr 220 „Transport lądowy” („za opłatą dodatkowej składki”), Klauzula 50/50 (polisa cargo, 120 dni, warunek wypłaty pozostałych 50% przez ubezpieczyciela cargo); wersję OWU potwierdza karta produktu PZU (item/1568778). Warta C8392 – § 4 ust. 1, § 5 ust. 1, § 5 ust. 4 pkt 12 (transport według Klauzuli 220 do 5% sumy ubezpieczenia, nie więcej niż 500 000 PLN), § 5 ust. 9 (klauzula niewymieniona w dokumencie ubezpieczenia nie ma zastosowania), § 25 ust. 3 (dopisane „zależnie od tego, co nastąpi wcześniej” jest zgodne z brzmieniem), Klauzula 220 ust. 1 (transport w RP od producenta na teren budowy), § 34 ust. 5 (umowy zawierane od 17 maja 2026 r.). Art. 822 § 1 KC zgodny (t.j. Dz.U. 2026 poz. 795). Uwagi check2 wprowadzone (uzasadnienie z miejsca ubezpieczenia, nie z początku odpowiedzialności; osoba uprawniona z umowy przewozu; nowe źródła). Dlaczego answerUncertain: brak klucza KNF, a OWU się różnią – w Warcie Klauzula 220 należy do klauzul podstawowych („ujęte w podstawowym zakresie ochrony”), więc typowa polisa Warty pokryłaby część szkody do limitu, wbrew dosłownej treści odpowiedzi. Odpowiedź pozostaje najlepiej uzasadniona: pozostałe trzy opcje są błędne w każdym OWU, a dodatkowo sprawdzone OWU InterRisk (Klauzula nr 220, za dodatkową składką), Chubb (Klauzula 220 Transport) i Wiener (Klauzula nr 113) także traktują transport jako rozszerzenie – określenie „typowa konstrukcja” jest uzasadnione. Drobne (styl, bez wpływu na poprawność): przy opcji o połowie szkody „tylko w klauzuli 50/50 (OWU PZU)” można odczytać tak, jakby klauzulę 50/50 miało wyłącznie PZU, a występuje ona też w innych OWU (np. Chubb)."
+   ]
+  }
+ ]
+}

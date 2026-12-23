@@ -206,7 +206,7 @@ def assemble(b):
         cor = CORRECTIONS.get(qid)
         if cor:
             expl = cor.get("explanation", expl); final = cor.get("currentOptionId", final)
-            status = cor.get("status", status); short = cor.get("statusNote", short)
+            status = cor.get("status", status); short = cor.get("statusNote", short); law_change = cor.get("lawChange", law_change)
             notes.append("Poprawka po kontroli końcowej: " + cor["reason"])
         errs = validate(q, expl, final) if status != "obsolete" else []
         if errs:

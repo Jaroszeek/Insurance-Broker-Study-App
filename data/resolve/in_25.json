@@ -1,0 +1,400 @@
+{
+ "questions": [
+  {
+   "id": "q_000735",
+   "topic": "II.6",
+   "text": "Ubezpieczenie kredytu kupieckiego obejmuje:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "wyłącznie straty spowodowane niewypłacalnością dłużników"
+    },
+    {
+     "id": "o2",
+     "text": "wyłącznie straty spowodowane niewypłacalnością dłużników, z włączeniem kar i odsetek"
+    },
+    {
+     "id": "o3",
+     "text": "wyłącznie straty spowodowane niewypłacalnością dłużników, z włączeniem kar i odsetek oraz innych kosztów np. transportu, etc."
+    },
+    {
+     "id": "o4",
+     "text": "straty spowodowane niewypłacalnością dłużników, z włączeniem kar i odsetek oraz innych kosztów np. transportu, etc."
+    }
+   ],
+   "examDates": [
+    "2019-02-26",
+    "2023-09-26",
+    "2023-12-05",
+    "2024-02-13",
+    "2024-04-23",
+    "2025-07-02"
+   ],
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Ubezpieczenie kredytu kupieckiego chroni sprzedawcę przed brakiem zapłaty za towary lub usługi sprzedane z odroczonym terminem płatności, gdy kupujący stanie się niewypłacalny, i co do zasady nie pokrywa jako odszkodowania kar umownych, odsetek ani dodatkowych kosztów sprzedawcy, np. transportu.",
+    "whyCorrect": "Kredyt kupiecki to odroczony termin zapłaty, który sprzedawca daje kupującemu za dostarczony towar lub usługę. Jego ubezpieczenie (ubezpieczenie należności handlowych) należy do grupy 14 działu II, czyli ubezpieczeń kredytu, w tym ogólnej niewypłacalności (załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Przykładowo OWU KUKE „Europolisa” (OWU to ogólne warunki ubezpieczenia) obejmują ryzyko całkowitego lub częściowego braku zapłaty należności, jeśli wynika on z prawnie stwierdzonej niewypłacalności kontrahenta (np. ogłoszenia upadłości), z faktycznie stwierdzonej niewypłacalności (bezskutecznej egzekucji) albo z braku zapłaty przez 90 dni od zgłoszenia sprawy do windykacji (§ 3 ust. 2); w pytaniu słowo „niewypłacalność” obejmuje w uproszczeniu także taki przedłużający się brak zapłaty, który OWU nazywają „opóźnieniem”. Te same OWU wyłączają tzw. należności uboczne: kary umowne, odsetki ustawowe i za opóźnienie, odszkodowania za zwłokę, a także różnice kursowe i koszty przelewów (§ 4 pkt 3–5). Jako odszkodowanie ubezpieczyciel pokrywa więc stratę na samej należności z faktury za towar lub usługę, gdy dłużnik nie płaci z tych powodów, a kar i odsetek nie pokrywa (koszty windykacji, czyli dochodzenia długu, oraz koszty sądowe w razie sporu z dłużnikiem rozliczają osobne postanowienia tych OWU, w określonych granicach – § 12).",
+    "whyOthersWrong": {
+     "o2": "Kary umowne i odsetki to należności uboczne, które OWU ubezpieczenia należności wyłączają z ochrony (np. § 4 pkt 3 OWU KUKE „Europolisa”). Ubezpieczyciel pokrywa należność główną, a nie dodatkowe roszczenia sprzedawcy wobec dłużnika.",
+     "o3": "Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane.",
+     "o4": "To ten sam zbyt szeroki zakres, tylko bez słowa „wyłącznie”. Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia krótkoterminowych należności – Europolisa, KUKE S.A. (Uchwała Nr 311/P/2020 z 10.12.2020 r., ze zmianami z Uchwały Nr 82/P/2023 z 27.02.2023 r.; wersja „Luty 2023 r.”)",
+      "slug": null,
+      "provision": "§ 1 (definicje „Należność”, „Szkoda”), § 2 ust. 1, § 3 ust. 1 i 2, § 4 pkt 3–5 i 15, § 12",
+      "url": "https://api.kuke.com.pl/file/download/03671417-8d32-11ee-975e-00abcd082070",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupa 14",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "Drobne, bez wpływu na poprawność: w whyOthersWrong dla o3 i o4 odwołania „§ 1”, „§ 4 pkt 15”, „§ 4 pkt 3” nie nazywają dokumentu (chodzi o OWU KUKE „Europolisa”, wymienione tylko w whyCorrect i w wyjaśnieniu dla o2). Odpowiedź o1 zgodna z kluczem KNF; PDF OWU (§ 1, § 2, § 3, § 4 pkt 3-5 i 15, § 12) i załącznik dział II grupa 14 potwierdzają treść."
+   ]
+  },
+  {
+   "id": "q_000738",
+   "topic": "II.6",
+   "text": "Zgodnie z obowiązującym rozporządzeniem Ministra Finansów, obowiązkowe ubezpieczenie OC podmiotu wykonującego działalność leczniczą obejmuje szkody:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "będące następstwem zabiegów chirurgii plastycznej lub zabiegów kosmetycznych, jeśli są udzielane w przypadkach będących następstwem wady wrodzonej, urazu, choroby lub następstwem jej leczenia"
+    },
+    {
+     "id": "o2",
+     "text": "polegające na utracie rzeczy"
+    },
+    {
+     "id": "o3",
+     "text": "wyrządzone przez podmiot wykonujący działalność leczniczą w okresie zawieszenia prawa do prowadzenia działalności leczniczej"
+    },
+    {
+     "id": "o4",
+     "text": "polegające na zniszczeniu rzeczy"
+    }
+   ],
+   "examDates": [
+    "2025-07-02"
+   ],
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Obowiązkowe OC podmiotu leczniczego obejmuje szkody po zabiegach chirurgii plastycznej lub kosmetycznych wykonanych z powodu wady wrodzonej, urazu, choroby lub jej leczenia, a nie obejmuje szkód w rzeczach.",
+    "whyCorrect": "Ten zakres wynika z rozporządzenia Ministra Finansów z 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC podmiotu wykonującego działalność leczniczą. Jego § 2 ust. 3 wprost stanowi, że ubezpieczenie OC obejmuje szkody będące następstwem zabiegów chirurgii plastycznej lub zabiegów kosmetycznych, jeśli są udzielane w przypadkach będących następstwem wady wrodzonej, urazu, choroby lub jej leczenia. Chodzi więc o zabiegi z powodów medycznych, a nie czysto estetycznych. Co do zasady ubezpieczenie obejmuje szkody wynikające z udzielania świadczeń zdrowotnych albo z niezgodnego z prawem zaniechania ich udzielenia (§ 1 i § 2 ust. 1). Zakresu tego nie można ograniczyć w umowie (§ 2 ust. 4).",
+    "whyOthersWrong": {
+     "o2": "§ 2 ust. 2 pkt 2 rozporządzenia wyłącza z ubezpieczenia szkody polegające na uszkodzeniu, zniszczeniu lub utracie rzeczy, więc np. zgubienie rzeczy pacjenta nie jest objęte tym obowiązkowym OC.",
+     "o3": "§ 2 ust. 2 pkt 1 rozporządzenia wyłącza szkody wyrządzone przez podmiot po pozbawieniu go prawa do prowadzenia działalności leczniczej lub w okresie zawieszenia tego prawa.",
+     "o4": "Zniszczenie rzeczy, tak samo jak ich uszkodzenie i utrata, jest wyłączone z ubezpieczenia na podstawie § 2 ust. 2 pkt 2 rozporządzenia."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą (t.j. Dz.U. 2025 poz. 272)",
+      "slug": "rozp_2019_866",
+      "provision": "§ 2 ust. 2 pkt 1 i 2, § 2 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2019/866",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": "o1",
+   "openRemarks": [
+    "Answer o1 confirmed: § 2 ust. 3 of rozp. MF z 29.04.2019 (t.j. Dz.U. 2025 poz. 272, in force, no later amendments) is quoted almost verbatim; § 2 ust. 2 pkt 1 and 2 support all three rejections; § 2 ust. 4 as claimed. Minor wording only: (1) summary says „OC podmiotu leczniczego”; under art. 2 ust. 1 pkt 5 ustawy o działalności leczniczej „podmiot leczniczy” is only one kind of „podmiot wykonujący działalność leczniczą” (the other: professional practices of doctors, nurses, physiotherapists and laboratory diagnosticians), and the regulation covers all of them; (2) § 1, § 2 ust. 1 and § 2 ust. 4 are cited in the text but not listed in sources."
+   ]
+  },
+  {
+   "id": "q_000769",
+   "topic": "II.6",
+   "text": "Standardowe ubezpieczenie od ognia (tzw. FLEXA) nie obejmuje zazwyczaj szkód spowodowanych przez:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "pożar powstały wskutek zaprószenia ognia"
+    },
+    {
+     "id": "o2",
+     "text": "uderzenie pioruna"
+    },
+    {
+     "id": "o3",
+     "text": "eksplozję kotła lub innego urządzenia ciśnieniowego"
+    },
+    {
+     "id": "o4",
+     "text": "samozapłon materiałów (samorzutne samozapalenie się substancji, np. siano)"
+    }
+   ],
+   "examDates": [
+    "2025-04-22"
+   ],
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "needs_review",
+   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+   "lawChange": null,
+   "explanation": {
+    "summary": "Samozapłon materiałów, na przykład siana, to szkoda wynikająca z właściwości samego mienia, którą klasyczne polisy ogniowe wyłączają, choć polskie warunki ubezpieczenia nie zawsze robią to wprost.",
+    "whyCorrect": "FLEXA to skrót od angielskich nazw czterech ryzyk: pożar (Fire), uderzenie pioruna (Lightning), wybuch (EXplosion) i upadek statku powietrznego (Aircraft). Samozapłon to samorzutne zapalenie się materiału wskutek jego własnego nagrzewania się lub fermentacji. Klasyczne brytyjskie warunki ubezpieczenia od ognia wyłączają z ryzyka pożaru szkody w mieniu spowodowane jego własną samorzutną fermentacją lub samonagrzewaniem (np. warunki KBIS, definicja ryzyka FIRE), a australijski sąd zastosował podobne wyłączenie w sprawie tlących się hałd paszy (Dalby Bio-Refinery v Allianz, 2019). W Polsce nie jest to regułą: ogień powstały bez paleniska, który może się sam rozprzestrzeniać, mieści się w definicji pożaru (§ 6 ust. 6 pkt 1 OWU Chubb), a wyraźne wyłączenie samozapalenia jako naturalnej właściwości mienia znaleziono np. w części PZU Doradca dotyczącej transportu (§ 34 ust. 1 pkt 11), nie w ubezpieczeniu od ognia. Mimo to jest to najlepsza odpowiedź, ponieważ pożar od zaprószenia ognia, piorun i wybuch należą w polskich warunkach ubezpieczenia do podstawowego zakresu ochrony ogniowej, a samozapłon wiąże się z właściwościami samego mienia i bywa wyłączany.",
+    "whyOthersWrong": {
+     "o1": "Pożar wywołany zaprószeniem ognia to zwykły pożar, czyli ogień, który przedostał się poza palenisko lub powstał bez paleniska i może się sam rozprzestrzeniać (§ 6 ust. 6 pkt 1 OWU Chubb). Zwykła nieostrożność nie wyłącza ochrony; ubezpieczyciel nie płaci, gdy szkodę wyrządził umyślnie ubezpieczający lub ubezpieczony (a jeśli nie umówiono się inaczej, także domownik ubezpieczającego), przy rażącym zaś niedbalstwie, czyli szczególnie poważnym braku ostrożności ubezpieczającego lub ubezpieczonego, co do zasady też nie, chyba że umowa, OWU lub względy słuszności przemawiają za wypłatą (art. 827 § 1, 3 i 4 k.c.).",
+     "o2": "Uderzenie pioruna to litera „L” (Lightning) w skrócie FLEXA, czyli jedno z czterech podstawowych ryzyk. OWU definiują je jako wyładowanie atmosferyczne działające bezpośrednio na ubezpieczone mienie (np. § 6 ust. 6 pkt 2 OWU Chubb).",
+     "o3": "Wybuch to litery „EX” w skrócie FLEXA, a polskie OWU zaliczają do niego także nagłe rozerwanie ścian naczyń ciśnieniowych (np. § 6 ust. 6 pkt 3 OWU Chubb). W klasycznych polisach brytyjskich ochrona wybuchu kotłów bywa ograniczona do kotłów używanych wyłącznie w gospodarstwie domowym, ale pytanie o typowy zakres FLEXA na polskim rynku traktuje wybuch jako ryzyko objęte."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 6 ust. 2; § 6 ust. 6 pkt 1–3; § 6 ust. 7 pkt 1",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KBIS British Equestrian Insurance – Equestrian Establishment Combined Insurance (ubezpieczyciel Canopius), warunki polisy, definicje ryzyk",
+      "slug": null,
+      "provision": "Contingency Definitions 1 (FIRE, wyłączenie c) oraz definicja EXPLOSION",
+      "url": "https://cdn-res.keymedia.com/insurr/ProgramForm/27928.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki kompleksowego ubezpieczenia PZU Doradca (uchwała nr UZ/333/2020 ze zmianami, ostatnia: UZ/77/2026 z 27 kwietnia 2026 r.)",
+      "slug": null,
+      "provision": "§ 34 ust. 1 pkt 11 (ubezpieczenie mienia w transporcie krajowym)",
+      "url": "https://www.pzu.pl/_fileserver/item/1570044",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "UNIQA – FLEXA: zakres ubezpieczenia nieruchomości. Co oznacza?",
+      "slug": null,
+      "provision": "rozwinięcie skrótu FLEXA",
+      "url": "https://www.uniqa.pl/porady-nieruchomosci/flexa-zakres-ubezpieczenia-nieruchomosci-co-oznacza/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Lander & Rogers – omówienie wyroku Dalby Bio-Refinery Ltd v Allianz Australia Ltd [2019] FCAFC 85 (wyłączenie spontaneous combustion / spontaneous fermentation or heating w polisie ISR)",
+      "slug": null,
+      "provision": "Perils Exclusion 6c (wyłączenie spontaneous combustion / spontaneous fermentation or heating)",
+      "url": "https://landers.com.au/legal-insights-news/federal-court-of-appeal-confirms-that-insurers-are-not-liable-for-damage-caused-by-spontaneous-heating",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1, 3 i 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": "o4",
+   "openRemarks": [
+    "Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie.",
+    "none. Sprawdzone: art. 827 § 1, 3, 4 k.c. (DU/2026/507 go nie zmienia), OWU Chubb § 6 ust. 2, 6, 7, KBIS (FIRE wyłączenie c, EXPLOSION), PZU Doradca § 34 ust. 1 pkt 11, UNIQA, Dalby. Obie poprawki po check2 wprowadzone poprawnie. Brak klucza KNF, a warunki rynkowe różnią się w sprawie samozapłonu, stąd needs_review."
+   ]
+  },
+  {
+   "id": "q_000821",
+   "topic": "II.6",
+   "text": "Umowa krótkoterminowego ubezpieczenia OC posiadaczy pojazdów mechanicznych nie może być zawarta w odniesieniu do pojazdu mechanicznego:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "zarejestrowanego czasowo"
+    },
+    {
+     "id": "o2",
+     "text": "będącego pojazdem do jazd testowych"
+    },
+    {
+     "id": "o3",
+     "text": "będącego pojazdem historycznym"
+    },
+    {
+     "id": "o4",
+     "text": "żadna z odpowiedzi a-c nie jest prawidłowa"
+    }
+   ],
+   "examDates": [
+    "2021-05-25",
+    "2021-10-26",
+    "2025-04-22"
+   ],
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Krótkoterminowe ubezpieczenie OC komunikacyjne (zawierane na mniej niż 12 miesięcy) wolno zawrzeć m.in. dla pojazdu zarejestrowanego czasowo, pojazdu do jazd testowych i pojazdu historycznego, więc żaden z tych pojazdów nie jest z niego wykluczony.",
+    "whyCorrect": "Art. 27 ust. 1 ustawy o ubezpieczeniach obowiązkowych wylicza pojazdy, dla których można zawrzeć umowę OC posiadaczy pojazdów mechanicznych na czas krótszy niż 12 miesięcy (umowę ubezpieczenia krótkoterminowego). Na liście są wprost: pojazd zarejestrowany czasowo (pkt 2), pojazd historyczny (pkt 5) i pojazd do jazd testowych (pkt 6). Dalsze przepisy określają minimalny czas niektórych takich umów: dla pojazdu zarejestrowanego czasowo nie krótszy niż okres tej rejestracji, ale co najmniej 30 dni (art. 27 ust. 3), a dla pojazdu historycznego co najmniej 30 dni (art. 27 ust. 5). Skoro wszystkie trzy wymienione pojazdy mogą być objęte umową krótkoterminową, prawidłowe jest stwierdzenie, że żadna z tych trzech sytuacji jej nie wyklucza.",
+    "whyOthersWrong": {
+     "o1": "Pojazd zarejestrowany czasowo to jeden z podstawowych przypadków, w których umowę krótkoterminową wolno zawrzeć (art. 27 ust. 1 pkt 2). Umowa trwa wtedy co najmniej tyle, ile czasowa rejestracja, i nie krócej niż 30 dni (art. 27 ust. 3).",
+     "o2": "Pojazd do jazd testowych (niezarejestrowany wcześniej w Polsce ani za granicą, używany przez podmiot uprawniony na podstawie decyzji o profesjonalnej rejestracji, art. 2 ust. 1 pkt 10a) jest wprost wymieniony w art. 27 ust. 1 pkt 6 wśród pojazdów, dla których można zawrzeć umowę krótkoterminową.",
+     "o3": "Pojazd historyczny (np. zabytkowy albo mający co najmniej 40 lat) jest wymieniony w art. 27 ust. 1 pkt 5. Umowę krótkoterminową można dla niego zawrzeć na co najmniej 30 dni (art. 27 ust. 5)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 1 pkt 2, 5 i 6",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 3 i 5; art. 2 ust. 1 pkt 10a i 11",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": null,
+   "openRemarks": [
+    "none"
+   ]
+  },
+  {
+   "id": "q_000874",
+   "topic": "II.6",
+   "text": "Suma ubezpieczenia w ubezpieczeniu mienia (najczęściej Sekcja/Dział I Warunków) w typowym ubezpieczeniu ryzyk budowlano-montażowych (CAR/EAR) w odniesieniu do obiektu budowlanego powinna odpowiadać całkowitej wartości:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "odtworzeniowej"
+    },
+    {
+     "id": "o2",
+     "text": "rzeczywistej"
+    },
+    {
+     "id": "o3",
+     "text": "rynkowej"
+    },
+    {
+     "id": "o4",
+     "text": "prac kontraktowych"
+    }
+   ],
+   "examDates": [
+    "2025-02-11"
+   ],
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu CAR/EAR sumę ubezpieczenia wznoszonego obiektu ustala się według całkowitej (pełnej) wartości prac określonej w kontrakcie.",
+    "whyCorrect": "Ubezpieczenie CAR/EAR (ubezpieczenie wszystkich ryzyk budowy i montażu) chroni obiekt w trakcie jego wznoszenia, więc jego wartość wyznacza umowa o roboty, czyli kontrakt, a nie wycena gotowego budynku. Według § 8 ust. 2 pkt 1 OWU CAR/EAR PZU suma ubezpieczenia prac budowlano-montażowych ustalana jest według całkowitej wartości tych prac określonej w kontrakcie, powiększonej o wartość materiałów i urządzeń dostarczonych przez inwestora do wbudowania. Podobnie § 8 ust. 2 pkt 1 OWU robót budowlano-montażowych Compensy (dawniej Wiener) wymaga, by suma odpowiadała pełnej wartości kontraktu przewidywanej na dzień zakończenia jego realizacji, wraz z materiałami dostarczonymi przez zamawiającego. Dzięki temu suma odpowiada temu, ile kosztowałoby ponowne wykonanie zniszczonych robót na warunkach kontraktu.",
+    "whyOthersWrong": {
+     "o1": "Wartość odtworzeniowa (koszt odbudowy lub zakupu nowego przedmiotu) to typowa podstawa sumy ubezpieczenia istniejących budynków i maszyn w ubezpieczeniu mienia. W CAR/EAR obiekt dopiero powstaje, więc OWU każą przyjąć wartość kontraktu; wartość odtworzeniową nową stosują one np. do maszyn budowlanych.",
+     "o2": "Wartość rzeczywista to wartość nowego przedmiotu pomniejszona o zużycie, stosowana do mienia używanego. Wznoszony obiekt nie ma zużycia, a OWU CAR/EAR wiążą sumę ubezpieczenia z wartością kontraktu, a nie z wartością rzeczywistą.",
+     "o3": "Wartość rynkowa to cena możliwa do uzyskania przy sprzedaży, zależna m.in. od lokalizacji i popytu. Nie odpowiada kosztowi ponownego wykonania zniszczonych robót, dlatego OWU CAR/EAR jej nie stosują."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 ze zm., ostatnia zmiana uchwałą nr UZ/430/2015 z dnia 23 grudnia 2015 r.)",
+      "slug": null,
+      "provision": "§ 8 ust. 2 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1505235",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia robót budowlano-montażowych Compensa TU S.A. Vienna Insurance Group (uchwała Zarządu Compensy nr 01/07/2024, w życie od 1 lipca 2024 r.)",
+      "slug": null,
+      "provision": "§ 8 ust. 2 pkt 1",
+      "url": "https://wiener.pl/sites/default/files/files-ubezpieczenia-korpo-majatkowe/budowlanomontazowe/owu_robot_budowlano_montazowych_01072024.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": "o4",
+   "openRemarks": [
+    "none. Sprawdzone w PDF-ach: § 8 ust. 2 pkt 1 OWU CAR/EAR PZU (całkowita wartość prac określona w kontrakcie wraz z materiałami inwestora) i § 8 ust. 2 pkt 1 OWU Compensy nr 01/07/2024 (pełna wartość kontraktu na dzień zakończenia realizacji). Wartość nowa odtworzeniowa dla maszyn budowlanych jest w § 8 ust. 2 pkt 3 OWU PZU."
+   ]
+  },
+  {
+   "id": "q_000906",
+   "topic": "II.6",
+   "text": "Zgodnie z obowiązującym rozporządzeniem Ministra Finansów, obowiązkowe ubezpieczenie OC podmiotu wykonującego działalność leczniczą obejmuje szkody:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "będące następstwem zabiegów chirurgii plastycznej lub zabiegów kosmetycznych, jeśli są udzielane w przypadkach będących następstwem wady wrodzonej, urazu, choroby lub następstwem jej leczenia"
+    },
+    {
+     "id": "o2",
+     "text": "polegające na zapłacie kar umownych"
+    },
+    {
+     "id": "o3",
+     "text": "polegające na uszkodzeniu rzeczy"
+    },
+    {
+     "id": "o4",
+     "text": "powstałe wskutek rozruchów i zamieszek"
+    }
+   ],
+   "examDates": [
+    "2025-02-11"
+   ],
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Obowiązkowe OC podmiotu wykonującego działalność leczniczą obejmuje szkody po zabiegach chirurgii plastycznej lub kosmetycznych, jeśli wykonano je z powodu wady wrodzonej, urazu, choroby lub jej leczenia.",
+    "whyCorrect": "Zakres tego ubezpieczenia określa rozporządzenie Ministra Finansów z 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC podmiotu wykonującego działalność leczniczą. Jego § 2 ust. 3 stanowi wprost, że ubezpieczenie OC obejmuje szkody będące następstwem zabiegów chirurgii plastycznej lub zabiegów kosmetycznych, jeśli są udzielane w przypadkach będących następstwem wady wrodzonej, urazu, choroby lub następstwem jej leczenia. Chodzi więc o zabiegi wykonywane z przyczyn medycznych, np. odtworzenie wyglądu po wypadku, a nie o zabiegi czysto estetyczne. Ogólnie ubezpieczenie obejmuje szkody wynikłe z udzielania świadczeń zdrowotnych albo niezgodnego z prawem zaniechania ich udzielenia (§ 1 rozporządzenia i art. 25 ust. 1 pkt 1 ustawy o działalności leczniczej).",
+    "whyOthersWrong": {
+     "o2": "Zgodnie z § 2 ust. 2 pkt 3 rozporządzenia ubezpieczenie OC nie obejmuje szkód polegających na zapłacie kar umownych. Kara umowna to kwota, którą strona umowy zobowiązała się zapłacić za jej niewykonanie lub nienależyte wykonanie.",
+     "o3": "Szkody polegające na uszkodzeniu, zniszczeniu lub utracie rzeczy są wyłączone z tego ubezpieczenia (§ 2 ust. 2 pkt 2 rozporządzenia).",
+     "o4": "Szkody powstałe wskutek działań wojennych, stanu wojennego, rozruchów i zamieszek oraz aktów terroru są wyłączone z tego ubezpieczenia (§ 2 ust. 2 pkt 4 rozporządzenia)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą (t.j. Dz.U. 2025 poz. 272)",
+      "slug": "rozp_2019_866",
+      "provision": "§ 2 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2019/866",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą (t.j. Dz.U. 2025 poz. 272)",
+      "slug": "rozp_2019_866",
+      "provision": "§ 2 ust. 2 pkt 2–4",
+      "url": "https://eli.gov.pl/eli/DU/2019/866",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej",
+      "slug": "ustawa_dzialalnosc_lecznicza",
+      "provision": "art. 25 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2011/654",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "secondSolver": "o1",
+   "openRemarks": [
+    "none. Sprawdzone: rozp. MF z 29.04.2019 (t.j. DU/2025/272, bez późniejszych zmian) § 1, § 2 ust. 2 pkt 2–4 i § 2 ust. 3 – cytaty dosłowne i poprawne; art. 25 ust. 1 pkt 1 ustawy o działalności leczniczej (t.j. DU/2026/156; nowele DU/2026/972 i DU/2026/1607 nie zmieniają art. 25). Wszystkie trzy whyOthersWrong poprawne."
+   ]
+  }
+ ]
+}
