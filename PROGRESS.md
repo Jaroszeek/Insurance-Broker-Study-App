@@ -179,3 +179,6 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
   Po zakończeniu: zapisz wyniki do `data/explanations/runs/<runId>.json`, usuń paczkę 74 z `runs/wf_cda9390c-df6.json`,
   uruchom `assemble_explanations.py`. Po kolejnym przerwaniu: `resume_state.py` z args serii i listą WSZYSTKICH runów.
 - Klucz podpisu: `C:\Users\jasio\Desktop\Claude Projects\BrokerStudyKeystore\` (poza repo).
+
+## Wersja 1.1.0 (2026-12-23)
+Styl premium na prośbę użytkownika: paleta, Plus Jakarta Sans, przejścia, ikona, karta postępu. Baza pytań bez zmian (VERSION = 1). Zasady: `design-system/broker-knf/MASTER.md`.

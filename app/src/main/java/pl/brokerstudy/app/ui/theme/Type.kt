@@ -3,47 +3,46 @@ package pl.brokerstudy.app.ui.theme
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Shapes
 import androidx.compose.material3.Typography
+import androidx.compose.ui.text.ExperimentalTextApi
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
-import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontVariation
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import pl.brokerstudy.app.R
 
-/** IBM Plex Sans (SIL OFL 1.1), bundled for offline use; full Polish character set. */
-val Plex = FontFamily(
-    Font(R.font.plex_regular, FontWeight.Normal),
-    Font(R.font.plex_italic, FontWeight.Normal, FontStyle.Italic),
-    Font(R.font.plex_medium, FontWeight.Medium),
-    Font(R.font.plex_semibold, FontWeight.SemiBold),
-    Font(R.font.plex_bold, FontWeight.Bold),
-)
+/** Plus Jakarta Sans (SIL OFL 1.1), one variable font bundled for offline use; full Polish character set. */
+@OptIn(ExperimentalTextApi::class)
+private fun jakarta(w: FontWeight) = Font(R.font.jakarta, w, variationSettings = FontVariation.Settings(FontVariation.weight(w.weight)))
+val Jakarta = FontFamily(listOf(FontWeight.Normal, FontWeight.Medium, FontWeight.SemiBold, FontWeight.Bold, FontWeight.ExtraBold).map(::jakarta))
 
 private fun s(size: Int, line: Int, w: FontWeight = FontWeight.Normal) =
-    TextStyle(fontFamily = Plex, fontWeight = w, fontSize = size.sp, lineHeight = line.sp)
+    // The font has narrow word spaces; slight tracking keeps long legal text easy to read.
+    TextStyle(fontFamily = Jakarta, fontWeight = w, fontSize = size.sp, lineHeight = line.sp, letterSpacing = if (size <= 19) 0.02.em else 0.sp)
 
 val AppTypography = Typography(
-    displaySmall = s(34, 42, FontWeight.SemiBold),
-    headlineMedium = s(28, 36, FontWeight.SemiBold),
-    headlineSmall = s(24, 32, FontWeight.SemiBold),
-    titleLarge = s(22, 28, FontWeight.SemiBold),
-    titleMedium = s(17, 24, FontWeight.SemiBold),
+    displaySmall = s(36, 42, FontWeight.ExtraBold).copy(letterSpacing = (-0.8).sp),
+    headlineMedium = s(28, 36, FontWeight.ExtraBold).copy(letterSpacing = (-0.5).sp),
+    headlineSmall = s(26, 34, FontWeight.ExtraBold).copy(letterSpacing = (-0.4).sp),
+    titleLarge = s(21, 28, FontWeight.Bold),
+    titleMedium = s(17, 24, FontWeight.Bold),
     titleSmall = s(15, 20, FontWeight.SemiBold),
-    bodyLarge = s(17, 26),
+    bodyLarge = s(16, 26),
     bodyMedium = s(15, 22),
     bodySmall = s(13, 18),
-    labelLarge = s(15, 20, FontWeight.Medium),
+    labelLarge = s(15, 20, FontWeight.SemiBold),
     labelMedium = s(13, 18, FontWeight.Medium),
     labelSmall = s(12, 16, FontWeight.Medium),
 )
 
 /** Question stem: a bit larger than body text, semibold; scales with the system font size. */
-val QuestionTextStyle = s(19, 27, FontWeight.SemiBold)
+val QuestionTextStyle = s(19, 28, FontWeight.Bold)
 
 val AppShapes = Shapes(
-    small = RoundedCornerShape(8.dp),
-    medium = RoundedCornerShape(12.dp),
-    large = RoundedCornerShape(16.dp),
+    small = RoundedCornerShape(10.dp),
+    medium = RoundedCornerShape(18.dp),
+    large = RoundedCornerShape(28.dp),
 )

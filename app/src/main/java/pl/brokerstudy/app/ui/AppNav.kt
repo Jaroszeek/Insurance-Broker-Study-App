@@ -1,13 +1,53 @@
 package pl.brokerstudy.app.ui
 
+import androidx.compose.animation.AnimatedContentTransitionScope
+import androidx.compose.animation.AnimatedContentTransitionScope.SlideDirection
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Surface
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.sp
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.ui.unit.dp
+import androidx.navigation.NavBackStackEntry
+import pl.brokerstudy.app.ui.theme.Motion
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.filled.Category
-import androidx.compose.material.icons.filled.Home
-import androidx.compose.material.icons.filled.Info
-import androidx.compose.material.icons.filled.Quiz
-import androidx.compose.material.icons.filled.Replay
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.outlined.Category
+import androidx.compose.material.icons.rounded.Category
+import androidx.compose.material.icons.outlined.Home
+import androidx.compose.material.icons.rounded.Home
+import androidx.compose.material.icons.outlined.Info
+import androidx.compose.material.icons.rounded.Info
+import androidx.compose.material.icons.outlined.Quiz
+import androidx.compose.material.icons.rounded.Quiz
+import androidx.compose.material.icons.outlined.Replay
+import androidx.compose.material.icons.rounded.Replay
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -50,18 +90,14 @@ import pl.brokerstudy.app.ui.screens.StudyViewModel
 import pl.brokerstudy.app.ui.screens.TopicsScreen
 import pl.brokerstudy.app.ui.screens.TopicsViewModel
 
-private data class Tab(val route: String, val label: String, val icon: ImageVector)
+private data class Tab(val route: String, val label: String, val icon: ImageVector, val selectedIcon: ImageVector)
 
 private val tabs = listOf(
-    Tab("home", "Start", Icons.Filled.Home),
-    Tab("topics", "Działy", Icons.Filled.Category),
-    Tab("exam", "Egzamin", Icons.Filled.Quiz),
-    Tab("reviews", "Powtórki", Icons.Filled.Replay),
-    Tab("about", "O aplikacji", Icons.Filled.Info),
-)
-
-private val titles = mapOf(
-    "study" to "Nauka", "examRun/{id}" to "Egzamin próbny", "examResult/{id}" to "Wynik egzaminu", "examReview/{id}/{pos}" to "Omówienie pytania",
+    Tab("home", "Start", Icons.Outlined.Home, Icons.Rounded.Home),
+    Tab("topics", "Działy", Icons.Outlined.Category, Icons.Rounded.Category),
+    Tab("exam", "Egzamin", Icons.Outlined.Quiz, Icons.Rounded.Quiz),
+    Tab("reviews", "Powtórki", Icons.Outlined.Replay, Icons.Rounded.Replay),
+    Tab("about", "O aplikacji", Icons.Outlined.Info, Icons.Rounded.Info),
 )
 
 @Composable
@@ -79,52 +115,99 @@ fun AppNav(repo: Repository, nav: NavHostController = rememberNavController()) {
         launchSingleTop = true
         restoreState = true
     }
-    Scaffold(
+    // Height of the tab bar; tab pages keep this much space at the bottom.
+    var barHeight by remember { mutableStateOf(0.dp) }
+    val density = LocalDensity.current
+
+    @Composable
+    fun TabPage(content: @Composable () -> Unit) =
+        Box(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal)).padding(bottom = barHeight), contentAlignment = Alignment.TopCenter) {
+            Box(Modifier.widthIn(max = 720.dp)) { content() }
+        }
+
+    @Composable
+    fun DetailPage(title: String, content: @Composable () -> Unit) = Scaffold(
+        containerColor = MaterialTheme.colorScheme.background,
         topBar = {
-            if (!isTab) {
-                TopAppBar(
-                    title = { Text(titles[route.substringBefore("?")] ?: "", maxLines = 1, overflow = TextOverflow.Ellipsis) },
-                    navigationIcon = { IconButton(onClick = { nav.popBackStack() }) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Wstecz") } },
-                )
-            }
+            TopAppBar(
+                title = { Text(title, maxLines = 1, overflow = TextOverflow.Ellipsis, style = MaterialTheme.typography.titleLarge) },
+                navigationIcon = { IconButton(onClick = { nav.popBackStack() }) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Wstecz") } },
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
+            )
         },
-        bottomBar = {
-            if (isTab) NavigationBar {
-                tabs.forEach { t ->
-                    NavigationBarItem(selected = route == t.route, onClick = { goTab(t.route) }, icon = { Icon(t.icon, contentDescription = null) }, label = { Text(t.label, maxLines = 1) })
+    ) { pad -> Box(Modifier.padding(pad)) { content() } }
+
+    Surface(color = MaterialTheme.colorScheme.background) {
+        Box(Modifier.fillMaxSize()) {
+            // Every destination owns its bars, so nothing jumps while two screens are visible.
+            NavHost(
+                nav, startDestination = "home", modifier = Modifier.fillMaxSize(),
+                enterTransition = { if (betweenTabs()) tabEnter else slideIntoContainer(SlideDirection.Start, slide) { it / 4 } + fadeIn(fadeInSpec) },
+                exitTransition = { if (betweenTabs()) tabExit else slideOutOfContainer(SlideDirection.Start, slide) { it / 4 } + fadeOut(fadeOutSpec) },
+                popEnterTransition = { if (betweenTabs()) tabEnter else slideIntoContainer(SlideDirection.End, slide) { it / 4 } + fadeIn(fadeInSpec) },
+                popExitTransition = { if (betweenTabs()) tabExit else slideOutOfContainer(SlideDirection.End, slide) { it / 4 } + fadeOut(fadeOutSpec) },
+            ) {
+                composable("home") { TabPage {
+                    HomeScreen(vm { HomeViewModel(repo) }, onContinue = { nav.navigate("study") }, onReviews = { goTab("reviews") },
+                        onOpenExam = { nav.navigate("examRun/$it") }, onExam = { goTab("exam") })
+                } }
+                composable("topics") { TabPage { TopicsScreen(vm { TopicsViewModel(repo) }, onTopic = { nav.navigate("study?topic=$it") }) } }
+                composable("study?topic={topic}", arguments = listOf(navArgument("topic") { type = NavType.StringType; nullable = true; defaultValue = null })) { e ->
+                    val topic = e.arguments?.getString("topic")
+                    DetailPage(if (topic == null) "Nauka" else "Dział $topic") { StudyScreen(vm("study-$topic") { StudyViewModel(repo, "study", topic) }, onFinished = { nav.popBackStack() }) }
                 }
+                composable("reviews") { TabPage { StudyScreen(vm("reviews") { StudyViewModel(repo, "reviews", null) }, onFinished = { goTab("home") }) } }
+                composable("exam") { TabPage { ExamSetupScreen(vm { ExamSetupViewModel(repo) }, onOpenExam = { nav.navigate("examRun/$it") }) } }
+                composable("examRun/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { e ->
+                    val id = e.arguments!!.getLong("id")
+                    DetailPage("Egzamin próbny") {
+                        ExamScreen(vm("exam-$id") { ExamViewModel(repo, id) }, onFinished = { nav.navigate("examResult/$id") { popUpTo("exam") } })
+                    }
+                }
+                composable("examResult/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { e ->
+                    val id = e.arguments!!.getLong("id")
+                    DetailPage("Wynik egzaminu") {
+                        ExamResultScreen(vm("result-$id") { ExamResultViewModel(repo, id) }, onReview = { nav.navigate("examReview/$id/$it") }, onDone = { nav.popBackStack() })
+                    }
+                }
+                composable("examReview/{id}/{pos}", arguments = listOf(navArgument("id") { type = NavType.LongType }, navArgument("pos") { type = NavType.IntType })) { e ->
+                    val id = e.arguments!!.getLong("id")
+                    val parent = remember(e) { nav.getBackStackEntry("examResult/{id}") }
+                    val resultVm: ExamResultViewModel = viewModel(parent, key = "result-$id", factory = viewModelFactory { initializer { ExamResultViewModel(repo, id) } })
+                    DetailPage("Omówienie pytania") { ExamReviewScreen(resultVm, e.arguments!!.getInt("pos")) }
+                }
+                composable("about") { TabPage { AboutScreen(vm { AboutViewModel(repo) }) } }
             }
-        },
-    ) { pad ->
-        NavHost(nav, startDestination = "home", modifier = Modifier.padding(pad)) {
-            composable("home") {
-                HomeScreen(vm { HomeViewModel(repo) }, onContinue = { nav.navigate("study") }, onReviews = { goTab("reviews") },
-                    onOpenExam = { nav.navigate("examRun/$it") }, onExam = { goTab("exam") })
+            AnimatedVisibility(
+                visible = isTab, modifier = Modifier.align(Alignment.BottomCenter),
+                enter = slideInVertically(slide) { it } + fadeIn(fadeInSpec), exit = slideOutVertically(slide) { it } + fadeOut(fadeOutSpec),
+            ) {
+                // Five labels share one row, so their font scale is capped; icons and TalkBack names stay complete.
+                CompositionLocalProvider(LocalDensity provides Density(density.density, density.fontScale.coerceAtMost(1.1f))) { Column(Modifier.onSizeChanged { barHeight = with(density) { it.height.toDp() } }) {
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+                    NavigationBar(containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
+                        tabs.forEach { t ->
+                            val on = route == t.route
+                            NavigationBarItem(
+                                selected = on, onClick = { goTab(t.route) }, icon = { Icon(if (on) t.selectedIcon else t.icon, contentDescription = null) }, label = { Text(t.label, maxLines = 1, softWrap = false, style = MaterialTheme.typography.labelSmall.copy(letterSpacing = 0.sp)) },
+                                colors = NavigationBarItemDefaults.colors(
+                                    indicatorColor = MaterialTheme.colorScheme.primaryContainer, selectedIconColor = MaterialTheme.colorScheme.onPrimaryContainer,
+                                    selectedTextColor = MaterialTheme.colorScheme.onSurface,
+                                ),
+                            )
+                        }
+                    }
+                } }
             }
-            composable("topics") { TopicsScreen(vm { TopicsViewModel(repo) }, onTopic = { nav.navigate("study?topic=$it") }) }
-            composable("study?topic={topic}", arguments = listOf(navArgument("topic") { type = NavType.StringType; nullable = true; defaultValue = null })) { e ->
-                val topic = e.arguments?.getString("topic")
-                StudyScreen(vm("study-$topic") { StudyViewModel(repo, "study", topic) }, onFinished = { nav.popBackStack() })
-            }
-            composable("reviews") { StudyScreen(vm("reviews") { StudyViewModel(repo, "reviews", null) }, onFinished = { goTab("home") }) }
-            composable("exam") { ExamSetupScreen(vm { ExamSetupViewModel(repo) }, onOpenExam = { nav.navigate("examRun/$it") }) }
-            composable("examRun/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { e ->
-                val id = e.arguments!!.getLong("id")
-                ExamScreen(vm("exam-$id") { ExamViewModel(repo, id) }, onFinished = {
-                    nav.navigate("examResult/$id") { popUpTo("exam") }
-                })
-            }
-            composable("examResult/{id}", arguments = listOf(navArgument("id") { type = NavType.LongType })) { e ->
-                val id = e.arguments!!.getLong("id")
-                ExamResultScreen(vm("result-$id") { ExamResultViewModel(repo, id) }, onReview = { nav.navigate("examReview/$id/$it") }, onDone = { nav.popBackStack() })
-            }
-            composable("examReview/{id}/{pos}", arguments = listOf(navArgument("id") { type = NavType.LongType }, navArgument("pos") { type = NavType.IntType })) { e ->
-                val id = e.arguments!!.getLong("id")
-                val parent = remember(e) { nav.getBackStackEntry("examResult/{id}") }
-                val resultVm: ExamResultViewModel = viewModel(parent, key = "result-$id", factory = viewModelFactory { initializer { ExamResultViewModel(repo, id) } })
-                ExamReviewScreen(resultVm, e.arguments!!.getInt("pos"))
-            }
-            composable("about") { AboutScreen(vm { AboutViewModel(repo) }) }
         }
     }
 }
+
+private val slide = tween<IntOffset>(Motion.MEDIUM, easing = Motion.emphasized)
+private val fadeInSpec = tween<Float>(Motion.MEDIUM - 80, delayMillis = 60)
+private val fadeOutSpec = tween<Float>(Motion.FAST / 2)
+private val tabEnter = fadeIn(fadeInSpec) + scaleIn(tween(Motion.MEDIUM, easing = Motion.emphasized), initialScale = 0.97f)
+private val tabExit = fadeOut(fadeOutSpec)
+
+private fun AnimatedContentTransitionScope<NavBackStackEntry>.betweenTabs() =
+    listOf(initialState, targetState).all { e -> tabs.any { it.route == e.destination.route } }

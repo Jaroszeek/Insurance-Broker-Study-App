@@ -9,7 +9,7 @@ import sys
 
 import pymupdf
 
-FONT_DIR = "app/src/main/res/font"
+FONT_DIR = "scripts/fonts"
 
 
 def inline(t):

@@ -232,3 +232,10 @@ Before delivering any UI code, verify:
 - [ ] Responsive: 375px, 768px, 1024px, 1440px
 - [ ] No content hidden behind fixed navbars
 - [ ] No horizontal scroll on mobile
+
+## Wersja 1.1 – styl premium (obowiązuje przed zapisami powyżej)
+- **Kolory:** granat/indygo + oszczędne złoto; wartości w `tokens.json` (kontrast: `scripts/check_contrast.py`). Złoto tylko na karcie głównej i pierścieniu.
+- **Czcionka:** Plus Jakarta Sans (zmienna, OFL), lekki tracking 0,02 em dla tekstu do 19 sp.
+- **Kształty:** 10 / 18 / 28 dp. Jedna mocna karta (HeroCard) na ekran, reszta: biała powierzchnia z cienkim obrysem.
+- **Ruch:** 180 / 320 / 900 ms, krzywa (0.2, 0, 0, 1). W głąb: przesunięcie + zanikanie; zakładki: przenikanie; pytania: przesunięcie w kierunku czytania. Systemowe „usuń animacje” wyłącza całość.
+- **Ikona:** złota tarcza z otwartą książką na granatowym gradiencie; wariant monochromatyczny.

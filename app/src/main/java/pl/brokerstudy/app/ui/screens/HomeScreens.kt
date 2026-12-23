@@ -1,5 +1,20 @@
 package pl.brokerstudy.app.ui.screens
 
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
+import androidx.compose.material.icons.rounded.Quiz
+import androidx.compose.material.icons.rounded.Replay
+import androidx.compose.material.icons.rounded.Timer
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.heading
+import pl.brokerstudy.app.ui.components.ActionCard
+import pl.brokerstudy.app.ui.components.HeroCard
+import pl.brokerstudy.app.ui.components.ProgressRing
+import pl.brokerstudy.app.ui.components.SlimProgress
+import pl.brokerstudy.app.ui.theme.Brand
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -14,15 +29,11 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.MenuBook
-import androidx.compose.material.icons.filled.Replay
 import androidx.compose.material.icons.automirrored.filled.TrendingDown
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Icon
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -77,33 +88,47 @@ fun HomeScreen(vm: HomeViewModel, onContinue: () -> Unit, onReviews: () -> Unit,
     val answers = progress.sumOf { it.timesSeen }
     val correct = progress.sumOf { it.timesCorrect }
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.l)) {
-        Text("Egzamin brokerski KNF", style = MaterialTheme.typography.headlineSmall)
-        Button(onClick = onContinue, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("continue")) {
-            Icon(Icons.AutoMirrored.Filled.MenuBook, contentDescription = null); Spacer(Modifier.width(Spacing.s))
-            Text(if (seen == 0) "Zacznij naukę" else "Kontynuuj naukę", style = MaterialTheme.typography.titleMedium)
-        }
-        FilledTonalButton(onClick = onReviews, modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp)) {
-            Icon(Icons.Filled.Replay, contentDescription = null); Spacer(Modifier.width(Spacing.s))
-            Text("Powtórki na dziś: $due", style = MaterialTheme.typography.titleMedium)
-        }
-        vm.openExam?.let { e ->
-            FilledTonalButton(onClick = { onOpenExam(e.id) }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text("Wróć do egzaminu: ${sessionLabel(e.examDate, e.examSet)}") }
-        }
-        Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)) {
-            Column(Modifier.fillMaxWidth().padding(Spacing.l).semantics(mergeDescendants = true) {}, verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
-                SectionTitle("Postęp")
-                Text("Przerobione pytania: $seen z ${vm.total}", style = MaterialTheme.typography.bodyLarge)
-                LinearProgressIndicator(progress = { if (vm.total == 0) 0f else seen / vm.total.toFloat() }, modifier = Modifier.fillMaxWidth())
-                Text(
-                    if (answers == 0) "Skuteczność: brak odpowiedzi" else "Skuteczność: ${(100.0 * correct / answers).roundToInt()}% ($correct z $answers odpowiedzi)",
-                    style = MaterialTheme.typography.bodyLarge,
-                )
-                exams.firstOrNull()?.let { e ->
-                    Text("Ostatni egzamin: ${e.score}/${e.total} – ${if ((e.score ?: 0) >= 75) "zdany" else "niezdany"}", style = MaterialTheme.typography.bodyLarge)
+        Text("Egzamin brokerski KNF", style = MaterialTheme.typography.headlineSmall, modifier = Modifier.semantics { heading() })
+        val share = if (vm.total == 0) 0f else seen / vm.total.toFloat()
+        HeroCard {
+            Column(verticalArrangement = Arrangement.spacedBy(Spacing.xl)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.l)) {
+                    ProgressRing(share, Brand.gold, Color.White.copy(alpha = 0.16f)) {
+                        // Repeats the text beside it, so hidden from TalkBack; dp-based size keeps it inside the ring at any font scale.
+                        Text(
+                            if (seen > 0 && share < 0.01f) "<1%" else "${(share * 100).toInt()}%", color = Brand.onHero,
+                            style = MaterialTheme.typography.titleLarge.copy(fontSize = with(LocalDensity.current) { 22.dp.toSp() }), modifier = Modifier.clearAndSetSemantics {},
+                        )
+                    }
+                    Column(Modifier.weight(1f).semantics(mergeDescendants = true) {}, verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                        Text("Twój postęp", style = MaterialTheme.typography.labelLarge, color = Brand.gold)
+                        Text("Przerobione pytania: $seen\u00A0z\u00A0${vm.total}", style = MaterialTheme.typography.titleMedium, color = Brand.onHero)
+                        Text(
+                            if (answers == 0) "Skuteczność: brak odpowiedzi" else "Skuteczność: ${(100.0 * correct / answers).roundToInt()}% ($correct z $answers odpowiedzi)",
+                            style = MaterialTheme.typography.bodyMedium, color = Brand.onHeroMuted,
+                        )
+                    }
+                }
+                Button(
+                    onClick = onContinue, colors = ButtonDefaults.buttonColors(containerColor = Brand.gold, contentColor = Brand.onGold),
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).testTag("continue"),
+                ) {
+                    Text(if (seen == 0) "Zacznij naukę" else "Kontynuuj naukę", style = MaterialTheme.typography.titleMedium)
+                    Spacer(Modifier.width(Spacing.s)); Icon(Icons.AutoMirrored.Rounded.ArrowForward, contentDescription = null)
                 }
             }
         }
-        FilledTonalButton(onClick = onExam, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Text("Egzamin próbny") }
+        vm.openExam?.let { e ->
+            ActionCard(
+                Icons.Rounded.Timer, "Wróć do egzaminu: ${sessionLabel(e.examDate, e.examSet)}", "Czas biegnie dalej", { onOpenExam(e.id) },
+                container = MaterialTheme.colorScheme.tertiaryContainer, content = MaterialTheme.colorScheme.onTertiaryContainer,
+            )
+        }
+        ActionCard(Icons.Rounded.Replay, "Powtórki na dziś: $due", if (due == 0) "Na dziś nie masz powtórek" else "Najlepszy moment, żeby je utrwalić", onReviews)
+        ActionCard(
+            Icons.Rounded.Quiz, "Egzamin próbny",
+            exams.firstOrNull()?.let { e -> "Ostatni egzamin: ${e.score}/${e.total} – ${if ((e.score ?: 0) >= 75) "zdany" else "niezdany"}" } ?: "100 pytań, 120 minut, próg 75", onExam,
+        )
     }
 }
 
@@ -137,12 +162,12 @@ fun TopicsScreen(vm: TopicsViewModel, onTopic: (String) -> Unit) {
 private fun TopicRow(t: TopicStat, weakFlag: Boolean, onClick: () -> Unit) {
     Card(
         onClick = onClick, enabled = t.questions > 0, modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        shape = MaterialTheme.shapes.medium, colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
     ) {
-        Column(Modifier.padding(Spacing.m), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+        Column(Modifier.padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
             Row(verticalAlignment = Alignment.Top) {
-                Text(t.code, style = MaterialTheme.typography.titleSmall, modifier = Modifier.width(44.dp))
+                Text(t.code, style = MaterialTheme.typography.titleSmall, color = MaterialTheme.colorScheme.primary, modifier = Modifier.widthIn(min = 48.dp).padding(end = Spacing.s))
                 Text(t.name.replaceFirstChar { it.uppercase() }, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
             }
             val acc = t.accuracy
@@ -157,7 +182,7 @@ private fun TopicRow(t: TopicStat, weakFlag: Boolean, onClick: () -> Unit) {
                     Text(" słaby", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.error)
                 }
             }
-            if (t.questions > 0) LinearProgressIndicator(progress = { t.seen / t.questions.toFloat() }, modifier = Modifier.fillMaxWidth())
+            if (t.questions > 0) SlimProgress(t.seen / t.questions.toFloat())
         }
     }
 }
@@ -193,6 +218,6 @@ fun AboutScreen(vm: AboutViewModel) {
         Text("• Zmiana prawa – pokazujemy odpowiedź według obecnych przepisów, a pod nią klucz KNF z dnia egzaminu.\n• Do sprawdzenia – wątpliwe pytanie; zaliczana jest odpowiedź z klucza KNF.\n• Nieaktualne – po zmianach prawa żadna odpowiedź nie jest poprawna; pytanie występuje tylko w archiwalnej sesji.\n• KNF nie opublikowała klucza – od 2025 r. KNF publikuje pytania bez klucza; odpowiedź ustalono z przepisów i potwierdzono niezależnie.\n• W archiwalnej sesji KNF wynik liczony jest według oryginalnego klucza.", style = MaterialTheme.typography.bodyLarge)
         SectionTitle("Prywatność")
         Text("Aplikacja działa w całości offline. Nie ma kont, reklam ani analityki. Postęp jest zapisywany tylko na tym urządzeniu.", style = MaterialTheme.typography.bodyLarge)
-        Text("Baza pytań z ${m["builtOn"]}. Czcionka IBM Plex Sans (SIL Open Font License 1.1).", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, fontWeight = FontWeight.Normal)
+        Text("Baza pytań z ${m["builtOn"]}. Czcionka Plus Jakarta Sans (SIL Open Font License 1.1).", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, fontWeight = FontWeight.Normal)
     }
 }

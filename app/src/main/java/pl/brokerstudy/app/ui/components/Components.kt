@@ -1,5 +1,10 @@
 package pl.brokerstudy.app.ui.components
 
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.draw.clip
+import pl.brokerstudy.app.ui.theme.Motion
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -69,12 +74,15 @@ fun AnswerOption(text: String, state: OptionState, enabled: Boolean, onClick: ()
         OptionState.Selected -> cs.primary
         OptionState.Neutral -> cs.outline
     }
+    val bg by animateColorAsState(container, tween(Motion.FAST), label = "optionBackground")
+    val line by animateColorAsState(border, tween(Motion.FAST), label = "optionBorder")
     Surface(
-        color = container, contentColor = content, shape = MaterialTheme.shapes.medium,
-        border = BorderStroke(if (state == OptionState.Neutral) 1.dp else 2.dp, border),
+        color = bg, contentColor = content, shape = MaterialTheme.shapes.medium,
+        border = BorderStroke(if (state == OptionState.Neutral) 1.dp else 2.dp, line),
         modifier = modifier
             .fillMaxWidth()
-            .heightIn(min = 56.dp)
+            .heightIn(min = 60.dp)
+            .clip(MaterialTheme.shapes.medium)
             .selectable(selected = state != OptionState.Neutral && state != OptionState.MissedCorrect, enabled = enabled, role = Role.RadioButton, onClick = onClick),
     ) {
         Row(Modifier.padding(horizontal = Spacing.l, vertical = Spacing.m), verticalAlignment = Alignment.Top) {
@@ -95,7 +103,7 @@ private data class Style(val container: Color, val content: Color, val border: C
 @Composable
 fun Banner(icon: ImageVector, title: String, body: String?, container: Color, content: Color, modifier: Modifier = Modifier) {
     Surface(color = container, contentColor = content, shape = MaterialTheme.shapes.medium, modifier = modifier.fillMaxWidth()) {
-        Row(Modifier.padding(Spacing.m)) {
+        Row(Modifier.padding(Spacing.l)) {
             Icon(icon, contentDescription = null, modifier = Modifier.size(22.dp))
             Spacer(Modifier.width(Spacing.m))
             Column {
@@ -146,10 +154,17 @@ fun StatusNotices(q: QuestionView, modifier: Modifier = Modifier) {
         if (q.status == Status.OBSOLETE) {
             Banner(Icons.Filled.Info, "Pytanie nieaktualne", q.statusNote ?: "Po zmianach prawa żadna odpowiedź nie jest dziś poprawna. Wynik liczony według klucza KNF z dnia egzaminu.", sc.infoContainer, sc.onInfoContainer)
         }
-        if (q.officialOptionId == null) {
-            Banner(Icons.Filled.Info, "KNF nie opublikowała klucza", "Od 2025 r. KNF publikuje pytania bez klucza odpowiedzi. Odpowiedź ustalono na podstawie przepisów i sprawdzono niezależnie.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
-        }
     }
+}
+
+/** Neutral background information, so it goes below the explanation. */
+@Composable
+fun NoKeyNotice(q: QuestionView, modifier: Modifier = Modifier) {
+    if (q.officialOptionId == null) Banner(
+        Icons.Filled.Info, "KNF nie opublikowała klucza",
+        "Od 2025 r. KNF publikuje pytania bez klucza odpowiedzi. Odpowiedź ustalono na podstawie przepisów i sprawdzono niezależnie.",
+        MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant, modifier,
+    )
 }
 
 @Composable
@@ -162,7 +177,7 @@ fun SectionTitle(text: String, modifier: Modifier = Modifier) {
 fun ExplanationView(q: QuestionView, order: List<String>, modifier: Modifier = Modifier, scoringId: String = q.currentOptionId) {
     val uri = LocalUriHandler.current
     Card(
-        modifier = modifier.fillMaxWidth(),
+        modifier = modifier.fillMaxWidth(), shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow),
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
     ) {

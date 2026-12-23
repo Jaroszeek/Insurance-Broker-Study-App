@@ -1,5 +1,16 @@
 package pl.brokerstudy.app.ui.screens
 
+import androidx.compose.animation.Crossfade
+import androidx.compose.animation.core.tween
+import androidx.compose.material3.CardDefaults
+import androidx.compose.ui.graphics.Color
+import pl.brokerstudy.app.ui.components.HeroCard
+import pl.brokerstudy.app.ui.components.NoKeyNotice
+import pl.brokerstudy.app.ui.components.ProgressRing
+import pl.brokerstudy.app.ui.components.QuestionTransition
+import pl.brokerstudy.app.ui.components.SlimProgress
+import pl.brokerstudy.app.ui.theme.Brand
+import pl.brokerstudy.app.ui.theme.Motion
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -30,10 +41,8 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilledTonalButton
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconToggleButton
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedCard
@@ -118,12 +127,15 @@ fun ExamSetupScreen(vm: ExamSetupViewModel, onOpenExam: (Long) -> Unit) {
                 Text("Rozpocznij nowy egzamin losowy")
             }
         }
-        HorizontalDivider()
+        Spacer(Modifier.size(Spacing.s))
         SectionTitle("Archiwalne sesje KNF")
         Text("Pytania i odpowiedzi w oryginalnej kolejności. Wynik liczony według klucza KNF z dnia egzaminu.", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         vm.sessions.forEach { s ->
-            OutlinedCard(onClick = { start { vm.startSession(s, onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp)) {
-                Column(Modifier.fillMaxWidth().padding(horizontal = Spacing.l, vertical = Spacing.m)) {
+            OutlinedCard(
+                onClick = { start { vm.startSession(s, onOpenExam) } }, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), shape = MaterialTheme.shapes.medium,
+                colors = CardDefaults.outlinedCardColors(containerColor = MaterialTheme.colorScheme.surface), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+            ) {
+                Column(Modifier.fillMaxWidth().padding(Spacing.l)) {
                     Text(sessionLabel(s.examDate, s.examSet), style = MaterialTheme.typography.titleSmall)
                     Text(
                         if (s.keyed == 0) "${s.count} pytań · bez klucza KNF – liczone według odpowiedzi ustalonych z przepisów" else "${s.count} pytań · klucz KNF",
@@ -212,11 +224,9 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
     val item = v.items[vm.index]
     val remaining = Exam.remainingMs(v.exam.deadlineAt, now)
     val answered = v.items.count { it.selected != null }
-    val scroll = rememberScrollState()
-    LaunchedEffect(vm.index) { scroll.scrollTo(0) }
 
     Column(Modifier.fillMaxSize()) {
-        Surface(tonalElevation = 2.dp) {
+        Surface(color = MaterialTheme.colorScheme.background) {
             Row(Modifier.fillMaxWidth().padding(horizontal = Spacing.l, vertical = Spacing.s), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
                     Text("Pytanie ${vm.index + 1} z ${v.items.size}", style = MaterialTheme.typography.titleSmall)
@@ -233,40 +243,44 @@ fun ExamScreen(vm: ExamViewModel, onFinished: () -> Unit) {
                 }
             }
         }
-        LinearProgressIndicator(progress = { answered / v.items.size.toFloat() }, modifier = Modifier.fillMaxWidth())
-        if (showGrid) Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
-            Text("Przegląd pytań", style = MaterialTheme.typography.titleLarge)
-            Text("Wypełniony przycisk = odpowiedź zaznaczona, F = pytanie oznaczone. Dotknij numeru, aby przejść do pytania.", style = MaterialTheme.typography.bodyMedium)
-            Row(horizontalArrangement = Arrangement.spacedBy(Spacing.s)) {
-                OutlinedButton(onClick = { showGrid = false }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Wróć do pytania") }
-                Button(onClick = { showGrid = false; confirmFinish = true }, modifier = Modifier.heightIn(min = 48.dp).testTag("finishFromOverview")) { Text("Zakończ egzamin") }
-            }
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.xs), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                v.items.forEach { it ->
-                    val answeredIt = it.selected != null
-                    val label = "${it.position + 1}${if (it.flagged) " F" else ""}"
-                    val desc = "Pytanie ${it.position + 1}, ${if (answeredIt) "z odpowiedzią" else "bez odpowiedzi"}${if (it.flagged) ", oznaczone" else ""}"
-                    val go = { vm.goTo(it.position); showGrid = false }
-                    // Equal-width cells (widthIn) so one- and two-digit numbers line up in a grid.
-                    val cell = Modifier.heightIn(min = 48.dp).widthIn(min = 72.dp).semantics { contentDescription = desc }
-                    val pad = PaddingValues(horizontal = Spacing.xs)
-                    if (answeredIt) Button(onClick = go, modifier = cell, contentPadding = pad) { Text(label) }
-                    else OutlinedButton(onClick = go, modifier = cell, contentPadding = pad) { Text(label) }
+        SlimProgress(answered / v.items.size.toFloat(), Modifier.padding(horizontal = Spacing.l))
+        Crossfade(showGrid, Modifier.weight(1f), animationSpec = tween(Motion.FAST), label = "overview") { overview ->
+            if (overview) Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                Text("Przegląd pytań", style = MaterialTheme.typography.titleLarge)
+                Text("Wypełniony przycisk = odpowiedź zaznaczona, F = pytanie oznaczone. Dotknij numeru, aby przejść do pytania.", style = MaterialTheme.typography.bodyMedium)
+                Row(horizontalArrangement = Arrangement.spacedBy(Spacing.s)) {
+                    OutlinedButton(onClick = { showGrid = false }, modifier = Modifier.heightIn(min = 48.dp)) { Text("Wróć do pytania") }
+                    Button(onClick = { showGrid = false; confirmFinish = true }, modifier = Modifier.heightIn(min = 48.dp).testTag("finishFromOverview")) { Text("Zakończ egzamin") }
                 }
-            }
-        } else Column(Modifier.weight(1f).verticalScroll(scroll).padding(Spacing.l)) {
-            ReadingColumn {
-                Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
-                    if (item.flagged) Text("Oznaczone do powrotu", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.tertiary)
-                    Text(item.question.text, style = QuestionTextStyle, modifier = Modifier.testTag("questionText"))
-                    item.order.forEach { id ->
-                        val o = item.question.option(id) ?: return@forEach
-                        AnswerOption(o.text, if (item.selected == id) OptionState.Selected else OptionState.Neutral, enabled = true, onClick = { vm.select(id) }, modifier = Modifier.testTag("option_$id"))
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.xs), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                    v.items.forEach { it ->
+                        val answeredIt = it.selected != null
+                        val label = "${it.position + 1}${if (it.flagged) " F" else ""}"
+                        val desc = "Pytanie ${it.position + 1}, ${if (answeredIt) "z odpowiedzią" else "bez odpowiedzi"}${if (it.flagged) ", oznaczone" else ""}"
+                        val go = { vm.goTo(it.position); showGrid = false }
+                        // Equal-width cells (widthIn) so one- and two-digit numbers line up in a grid.
+                        val cell = Modifier.heightIn(min = 48.dp).widthIn(min = 72.dp).semantics { contentDescription = desc }
+                        val pad = PaddingValues(horizontal = Spacing.xs)
+                        if (answeredIt) Button(onClick = go, modifier = cell, contentPadding = pad) { Text(label) }
+                        else OutlinedButton(onClick = go, modifier = cell, contentPadding = pad) { Text(label) }
+                    }
+                }
+            } else QuestionTransition(item, { it.position }, Modifier.fillMaxSize()) { item ->
+                Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l)) {
+                    ReadingColumn {
+                        Column(verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
+                            if (item.flagged) Text("Oznaczone do powrotu", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.tertiary)
+                            Text(item.question.text, style = QuestionTextStyle, modifier = Modifier.testTag("questionText"))
+                            item.order.forEach { id ->
+                                val o = item.question.option(id) ?: return@forEach
+                                AnswerOption(o.text, if (item.selected == id) OptionState.Selected else OptionState.Neutral, enabled = true, onClick = { vm.select(id) }, modifier = Modifier.testTag("option_$id"))
+                            }
+                        }
                     }
                 }
             }
         }
-        Surface(tonalElevation = 2.dp) {
+        Surface(color = MaterialTheme.colorScheme.background) {
             // FlowRow: with a very large system font the buttons wrap to a second line instead of squeezing their labels.
             FlowRow(Modifier.fillMaxWidth().padding(Spacing.s), horizontalArrangement = Arrangement.spacedBy(Spacing.s, Alignment.End), verticalArrangement = Arrangement.spacedBy(Spacing.s)) {
                 OutlinedButton(onClick = { vm.goTo(vm.index - 1) }, enabled = vm.index > 0, modifier = Modifier.heightIn(min = 48.dp)) {
@@ -326,32 +340,36 @@ fun ExamResultScreen(vm: ExamResultViewModel, onReview: (Int) -> Unit, onDone: (
     val sc = LocalStatusColors.current
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(Spacing.l), verticalArrangement = Arrangement.spacedBy(Spacing.m)) {
         Text(sessionLabel(v.exam.examDate, v.exam.examSet), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Banner(
-            if (r.passed) Icons.Filled.CheckCircle else Icons.Filled.Cancel,
-            if (r.passed) "Zdany: ${r.score}/${r.total}" else "Niezdany: ${r.score}/${r.total}",
-            "Próg zaliczenia: ${Exam.PASS_MARK} poprawnych odpowiedzi.",
-            if (r.passed) sc.correctContainer else sc.incorrectContainer,
-            if (r.passed) sc.onCorrectContainer else sc.onIncorrectContainer,
-            modifier = Modifier.testTag("examResult"),
-        )
+        HeroCard(Modifier.testTag("examResult")) {
+            Row(Modifier.semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.l)) {
+                ProgressRing(r.score / r.total.coerceAtLeast(1).toFloat(), Brand.gold, Color.White.copy(alpha = 0.16f)) {
+                    Icon(if (r.passed) Icons.Filled.CheckCircle else Icons.Filled.Cancel, contentDescription = null, tint = Brand.onHero, modifier = Modifier.size(36.dp))
+                }
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                    Text(if (r.passed) "Zdany: ${r.score}/${r.total}" else "Niezdany: ${r.score}/${r.total}", style = MaterialTheme.typography.titleLarge, color = Brand.onHero)
+                    Text("Próg zaliczenia: ${Exam.PASS_MARK} poprawnych odpowiedzi.", style = MaterialTheme.typography.bodyMedium, color = Brand.onHeroMuted)
+                }
+            }
+        }
         if (v.exam.mode == "session" && v.items.all { it.question.officialOptionId == null }) {
             Banner(Icons.Filled.Info, "Sesja bez klucza KNF", "Wynik liczony według odpowiedzi ustalonych na podstawie przepisów, nie według klucza KNF.", MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant)
         }
         SectionTitle("Wynik według działów")
+        Text("Od najsłabszego działu", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
         r.byTopic.forEach { t ->
             Column(Modifier.fillMaxWidth().semantics(mergeDescendants = true) {}) {
                 Row(Modifier.fillMaxWidth()) {
                     Text("${t.topic} ${vm.topicNames[t.topic] ?: ""}", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
                     Text("${t.correct}/${t.total}", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
                 }
-                LinearProgressIndicator(progress = { t.correct / t.total.toFloat() }, modifier = Modifier.fillMaxWidth())
+                SlimProgress(t.correct / t.total.toFloat(), Modifier.padding(top = Spacing.xs))
             }
         }
         SectionTitle("Omówienie błędów (${r.mistakes.size})")
         if (r.mistakes.isEmpty()) Text("Brak błędów.", style = MaterialTheme.typography.bodyLarge)
         v.items.filter { it.selected != it.scoring }.forEach { it ->
-            Card(onClick = { onReview(it.position) }, modifier = Modifier.fillMaxWidth(), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)) {
-                Column(Modifier.padding(Spacing.m)) {
+            Card(onClick = { onReview(it.position) }, modifier = Modifier.fillMaxWidth(), shape = MaterialTheme.shapes.medium, colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)) {
+                Column(Modifier.fillMaxWidth().padding(Spacing.l)) {
                     Text("Pytanie ${it.position + 1}${if (it.selected == null) " · bez odpowiedzi" else ""}", style = MaterialTheme.typography.labelMedium, color = sc.incorrect)
                     Text(it.question.text, style = MaterialTheme.typography.bodyMedium, maxLines = 3)
                 }
@@ -383,6 +401,7 @@ fun ExamReviewScreen(vm: ExamResultViewModel, position: Int) {
                 if (item.selected == null) Text("Nie zaznaczono odpowiedzi.", style = MaterialTheme.typography.titleSmall, color = LocalStatusColors.current.incorrect)
                 StatusNotices(item.question)
                 ExplanationView(item.question, item.order, scoringId = item.scoring)
+                NoKeyNotice(item.question)
             }
         }
     }
