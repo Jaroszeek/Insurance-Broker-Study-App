@@ -45,12 +45,12 @@
    "id": "q_001944",
    "officialOptionId": "o3",
    "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "obsolete",
+   "statusNote": "Od 13.02.2026 reklamację w postaci elektronicznej można złożyć bez warunku, że podmiot wskazał do tego środki komunikacji. Odpowiedź z klucza jest najbliższa prawdy, ale zawiera ten nieaktualny warunek.",
+   "reviewNote": "Poprawka po kontroli końcowej: Ustawa Dz.U. 2025 poz. 1545 od 13.02.2026 usunęła z art. 3 ust. 2 warunek wskazania środków elektronicznych przez podmiot, więc żadna opcja nie jest dziś w pełni poprawna.",
    "explanation": {
-    "summary": "Reklamację można złożyć w każdej jednostce podmiotu rynku finansowego obsługującej klientów: na piśmie (w postaci papierowej lub elektronicznej) albo ustnie, więc ustawa nie ogranicza klienta do jednej formy.",
-    "whyCorrect": "Art. 3 ust. 1 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego pozwala złożyć reklamację w każdej jednostce podmiotu rynku finansowego (np. zakładu ubezpieczeń), która obsługuje klientów. Według art. 3 ust. 2 reklamację można złożyć na piśmie albo ustnie. Pismo może mieć postać papierową (osobiście w jednostce, przesyłką pocztową albo przez firmę doręczającą korespondencję w UE) lub elektroniczną (środkiem komunikacji elektronicznej albo na adres do doręczeń elektronicznych). Ustnie reklamację składa się telefonicznie albo osobiście do protokołu w czasie wizyty w jednostce. Tylko odpowiedź o formie pisemnej, ustnej lub elektronicznej obejmuje wszystkie te drogi. Zastrzeżenie, że środki elektroniczne musi wcześniej wskazać podmiot, pochodzi z dawnego brzmienia przepisu: od 13.02.2026 nie obowiązuje.",
+    "summary": "Reklamację można złożyć w każdej jednostce podmiotu rynku finansowego obsługującej klientów: na piśmie (w postaci papierowej lub elektronicznej) albo ustnie, a postać elektroniczna nie zależy już od wskazania środków przez ten podmiot.",
+    "whyCorrect": "Odpowiedź o formie pisemnej, ustnej lub elektronicznej była zgodna z przepisem w dniu egzaminu i jako jedyna nie ogranicza klienta do jednej formy. Obecnie art. 3 ust. 2 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego pozwala złożyć reklamację na piśmie w postaci papierowej (osobiście w jednostce, przesyłką pocztową albo przez podmiot doręczający korespondencję w UE) lub elektronicznej (środkiem komunikacji elektronicznej albo na adres do doręczeń elektronicznych). Dopuszcza też reklamację ustną, telefonicznie albo osobiście do protokołu podczas wizyty w jednostce. Zawarty w tej odpowiedzi warunek, że środki elektroniczne musi wskazać podmiot, usunięto z dniem 13.02.2026, więc dziś nie jest ona w pełni prawdziwa.",
     "whyOthersWrong": {
      "o1": "Postać elektroniczna jest tylko jedną z dopuszczalnych dróg. Art. 3 ust. 2 pozwala też złożyć reklamację na papierze oraz ustnie (telefonicznie lub do protokołu).",
      "o2": "Przesyłka pocztowa to tylko jeden ze sposobów złożenia reklamacji na papierze. Można ją też złożyć osobiście, elektronicznie lub ustnie, więc słowo „tylko” czyni tę odpowiedź błędną.",
@@ -58,22 +58,35 @@
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
       "slug": "ustawa_reklamacje_rzecznik_finansowy",
       "provision": "art. 3 ust. 1 i 2",
       "url": "https://eli.gov.pl/eli/DU/2015/1348",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 17 października 2025 r. o zmianie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (Dz.U. 2025 poz. 1545)",
       "slug": null,
       "provision": "art. 1 pkt 1",
       "url": "https://eli.gov.pl/eli/DU/2025/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa o rozpatrywaniu reklamacji przez podmioty rynku finansowego – tekst jednolity sprzed zmiany (Dz.U. 2024 poz. 1109)",
+      "slug": null,
+      "provision": "art. 3 ust. 2 pkt 3 (dawne brzmienie)",
+      "url": "https://eli.gov.pl/eli/DU/2024/1109",
+      "checkedOn": "2026-12-23"
      }
     ]
    },
-   "lawChange": null,
+   "lawChange": {
+    "amendingAct": "Ustawa z dnia 17 października 2025 r. o zmianie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+    "reference": "Dz.U. 2025 poz. 1545, art. 1 pkt 1",
+    "effectiveDate": "2026-02-13",
+    "url": "https://eli.gov.pl/eli/DU/2025/1545",
+    "description": "Nowe brzmienie art. 3 ust. 2 usunęło warunek, że reklamację elektroniczną można złożyć tylko środkami wskazanymi do tego celu przez podmiot rynku finansowego."
+   },
    "review": {
     "writer": "o3",
     "writerConfidence": "medium",

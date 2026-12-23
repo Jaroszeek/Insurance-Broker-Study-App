@@ -115,10 +115,10 @@
    "currentOptionId": "o4",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Odpowiedź zgodna z kluczem; doprecyzowano, że określenie „hybrydowe” we wpisie na blogu PIU dotyczy produktu Colonnade, a nie całego rynku.",
    "explanation": {
-    "summary": "Ubezpieczenie cyber jest dobrowolne i żaden przepis ani ogólna zasada rynkowa nie uzależnia jego zawarcia od backupu w chmurze, audytu UDT czy gwarancji producenta serwerów, więc żadne z tych stwierdzeń nie jest prawidłowe.",
-    "whyCorrect": "Ubezpieczenie cyber chroni przed skutkami incydentów informatycznych, takich jak włamanie do systemów, wyciek danych czy wymuszenie okupu za zaszyfrowane dane. Według eksperckiego wpisu na blogu Polskiej Izby Ubezpieczeń to ubezpieczenie hybrydowe: łączy odpowiedzialność cywilną wobec osób trzecich z kosztami własnymi ubezpieczonego, np. okupem, ochroną reputacji czy przerwą w działalności. Ubezpieczyciel ocenia ryzyko na podstawie szczegółowej analizy tego, jak firma zarządza danymi. Wyniki tej oceny wpływają na decyzję i warunki (zakres, składkę), ale żadna ustawa nie wymienia sztywnych warunków zawarcia umowy. Żadne z wymienionych wymagań nie jest więc ogólnym warunkiem zawarcia ubezpieczenia cyber.",
+    "summary": "Ubezpieczenie cyber nie ma jednego, ogólnego warunku w postaci kopii danych w chmurze, audytu serwerów przez UDT ani gwarancji producenta, więc żadne z tych stwierdzeń nie jest prawidłowe.",
+    "whyCorrect": "Ubezpieczenie cyber chroni przed skutkami incydentów informatycznych, takich jak włamanie do systemów, wyciek danych czy wymuszenie okupu. Ekspertka ubezpieczyciela Colonnade we wpisie na blogu Polskiej Izby Ubezpieczeń opisuje produkt tej firmy jako hybrydowy: obejmuje on odpowiedzialność wobec osób trzecich oraz koszty własne ubezpieczonego, np. okup, ochronę reputacji czy przerwę w działalności. Według tego wpisu ocena ryzyka w ubezpieczeniu cyber wymaga szczegółowej analizy tego, jak firma zarządza danymi. Poszczególni ubezpieczyciele mogą stawiać własne wymagania dotyczące zabezpieczeń, ale żadne z wymienionych w pytaniu nie jest ogólnym warunkiem zawarcia umowy.",
     "whyOthersWrong": {
      "o1": "Posiadanie kopii zapasowych w chmurze może być jednym z elementów, które ubezpieczyciel bierze pod uwagę przy ocenie ryzyka, ale nie jest prawnym ani powszechnym warunkiem zawarcia umowy. Kopie zapasowe można zresztą przechowywać także w inny sposób, np. lokalnie lub offline.",
      "o2": "Urząd Dozoru Technicznego to państwowa osoba prawna zajmująca się bezpieczeństwem urządzeń technicznych. Żaden przepis nie wymaga pozytywnego audytu serwerów wykonanego przez UDT jako warunku zawarcia ubezpieczenia cyber, a ryzyko ocenia sam ubezpieczyciel.",
@@ -128,18 +128,19 @@
      {
       "act": "Polska Izba Ubezpieczeń, Blog PIU: „Ubezpieczenie cyber a RODO – jak przedsiębiorcy wybierają zakres ubezpieczenia?” (A. Grygorowicz, Colonnade Insurance S.A., 21.09.2018)",
       "slug": null,
-      "provision": "cały wpis (ocena ryzyka, zakres ochrony)",
+      "provision": "cały wpis (zakres ochrony produktu Colonnade, ocena ryzyka)",
       "url": "https://piu.org.pl/blogpiu/ubezpieczenie-cyber-a-rodo-zainteresowanie-bedzie-roslo/",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Urząd Dozoru Technicznego – strona główna (opis instytucji)",
       "slug": null,
       "provision": "opis UDT jako państwowej osoby prawnej działającej w obszarze bezpieczeństwa urządzeń technicznych",
       "url": "https://www.udt.gov.pl/",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {
@@ -458,11 +459,11 @@
    "id": "q_001893",
    "officialOptionId": "o3",
    "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "needs_review",
+   "statusNote": "Od 24 czerwca 2026 r. okres „ważności profesjonalnego dowodu rejestracyjnego, nie krótszy niż 30 dni” ustawa przewiduje już tylko dla zautomatyzowanych pojazdów testowych używanych do prac badawczych. Dla pozostałych pojazdów do jazd testowych nie wskazuje dziś okresu umowy; klucz KNF odpowiada wcześniejszemu brzmieniu przepisu.",
+   "reviewNote": "Poprawka po kontroli końcowej: Po nowelizacji Dz.U. 2025 poz. 1843 wskazana przez KNF odpowiedź jest prawdziwa tylko dla zautomatyzowanych pojazdów testowych (art. 27 ust. 7), a żadna inna odpowiedź nie jest lepsza.",
    "explanation": {
-    "summary": "Według klucza KNF, opartego na przepisie obowiązującym do 23 czerwca 2026 r., krótkoterminowe OC pojazdu do jazd testowych zawiera się na okres ważności profesjonalnego dowodu rejestracyjnego, nie krótszy niż 30 dni, ale od 24 czerwca 2026 r. przepis o tym okresie dotyczy już tylko zautomatyzowanych pojazdów testowych używanych do prac badawczych.",
+    "summary": "Zasadę, że krótkoterminowe OC pojazdu do jazd testowych zawiera się na okres ważności profesjonalnego dowodu rejestracyjnego, nie krótszy niż 30 dni, od 24 czerwca 2026 r. przepis przewiduje już tylko dla zautomatyzowanych pojazdów testowych używanych do prac badawczych.",
     "whyCorrect": "Art. 27 ust. 7 ustawy o ubezpieczeniach obowiązkowych w brzmieniu obowiązującym do 23 czerwca 2026 r. pozwalał podmiotowi uprawnionemu (np. producentowi lub dystrybutorowi pojazdów z profesjonalną rejestracją) zawrzeć umowę krótkoterminową, czyli na mniej niż 12 miesięcy, na okres ważności profesjonalnego dowodu rejestracyjnego, nie krótszy niż 30 dni. Nowelizacja z 21 listopada 2025 r. (Dz.U. 2025 poz. 1843) od 24 czerwca 2026 r. zmieniła ten ustęp tak, że obejmuje on tylko pojazd do jazd testowych będący pojazdem zautomatyzowanym lub w pełni zautomatyzowanym, wykorzystywanym do prac badawczych. Art. 27 ust. 1 pkt 6 nadal dopuszcza umowę krótkoterminową dla pojazdu do jazd testowych, ale dla zwykłych pojazdów testowych ustawa nie określa już wprost, na jaki okres się ją zawiera. Wskazana odpowiedź odpowiada więc dawnemu brzmieniu przepisu i kluczowi KNF.",
     "whyOthersWrong": {
      "o1": "Ani dawne, ani obecne brzmienie art. 27 nie przewiduje dla pojazdów do jazd testowych górnej granicy 14 dni. Dawny ust. 7 wiązał okres umowy z ważnością profesjonalnego dowodu rejestracyjnego i ustalał minimum 30 dni.",
@@ -475,28 +476,28 @@
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
       "provision": "art. 27 ust. 7 (brzmienie obowiązujące do 23 czerwca 2026 r. oraz obecne)",
       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 21 listopada 2025 r. o zmianie ustawy – Prawo o ruchu drogowym oraz niektórych innych ustaw (Dz.U. 2025 poz. 1843)",
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
       "provision": "art. 3 pkt 3 lit. b i art. 8",
       "url": "https://eli.gov.pl/eli/DU/2025/1843",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
       "provision": "art. 27 ust. 1 pkt 6 i ust. 4",
       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
-      "provision": "art. 2 pkt 10a",
+      "provision": "art. 2 ust. 1 pkt 10a",
       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

@@ -357,16 +357,16 @@
    "id": "q_001629",
    "officialOptionId": "o3",
    "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "key_disputed",
+   "statusNote": "Klucz KNF wskazuje 30, ale według danych KNF na koniec 2021 r. było 25 krajowych zakładów ubezpieczeń na życie, a 30 to liczba zakładów działu II (pozostałe ubezpieczenia osobowe i majątkowe). Żadna z podanych odpowiedzi nie jest zgodna z tymi danymi.",
+   "reviewNote": "Poprawka po kontroli końcowej: Biuletyn KNF 4/2021 i Sprawozdanie za 2021 r. podają 25 zakładów ubezpieczeń na życie, a 30 to liczba zakładów działu II; żadna opcja nie jest prawidłowa, a prawo się nie zmieniło.",
    "explanation": {
-    "summary": "Według danych KNF na 31.12.2021 r. zezwolenie posiadało 25 krajowych zakładów ubezpieczeń na życie (dział I) i 30 zakładów pozostałych ubezpieczeń osobowych i majątkowych (dział II), więc żadna z podanych liczb nie opisuje zakładów ubezpieczeń na życie.",
-    "whyCorrect": "Klucz egzaminacyjny wskazuje liczbę 30, ale nie potwierdzają tego dane KNF o zakładach ubezpieczeń na życie. Zarówno tablica A.1 Biuletynu Kwartalnego KNF 4/2021, jak i pkt 9.1.1 Sprawozdania z działalności UKNF oraz KNF w 2021 roku podają 25 takich zakładów, zarówno z zezwoleniem, jak i prowadzących działalność. Liczba 30 to liczba zakładów działu II posiadających zezwolenie (tablica A.12; według Sprawozdania 29 z nich prowadziło czynną działalność). Prawdopodobnie autor pytania pomylił działy, ale to tylko przypuszczenie. Zapamiętaj stan faktyczny: 25 zakładów na życie i 30 zakładów działu II z zezwoleniem.",
+    "summary": "Według danych KNF na 31 grudnia 2021 r. zezwolenie posiadało 25 krajowych zakładów ubezpieczeń na życie (dział I), a 30 to liczba zakładów pozostałych ubezpieczeń osobowych i majątkowych (dział II).",
+    "whyCorrect": "Klucz egzaminacyjny wskazuje liczbę 30, ale nie potwierdzają tego dane KNF o zakładach ubezpieczeń na życie. Tablica A.1 Biuletynu Kwartalnego KNF 4/2021 i pkt 9.1.1 Sprawozdania z działalności UKNF oraz KNF w 2021 roku podają 25 takich zakładów, zarówno z zezwoleniem, jak i prowadzących działalność. Liczba 30 to liczba krajowych zakładów działu II z zezwoleniem (tablica A.12; według Sprawozdania 29 z nich prowadziło czynną działalność). Zapamiętaj: 25 zakładów na życie i 30 zakładów działu II z zezwoleniem.",
     "whyOthersWrong": {
-     "o1": "Liczba 27 nie jest liczbą zakładów ubezpieczeń na życie na koniec 2021 r., których według KNF było 25.",
-     "o2": "Liczba 29 nie jest liczbą zakładów ubezpieczeń na życie (25). W danych KNF pojawia się przy dziale II: według Sprawozdania za 2021 r. czynną działalność prowadziło 29 zakładów pozostałych ubezpieczeń osobowych i majątkowych.",
-     "o4": "Liczba 32 nie jest liczbą zakładów ubezpieczeń na życie na koniec 2021 r., których według KNF było 25."
+     "o1": "Liczba 27 nie odpowiada danym KNF, według których na koniec 2021 r. było 25 krajowych zakładów ubezpieczeń na życie.",
+     "o2": "Krajowych zakładów ubezpieczeń na życie było 25, a nie 29. Liczba 29 to według Sprawozdania za 2021 r. zakłady działu II prowadzące czynną działalność. Sprawozdanie osobno wymienia 4 oddziały zakładów ubezpieczeń na życie z innych państw, ale nie zalicza ich do krajowych zakładów z zezwoleniem KNF.",
+     "o4": "Liczba 32 nie odpowiada danym KNF, według których na koniec 2021 r. było 25 krajowych zakładów ubezpieczeń na życie."
     },
     "sources": [
      {
@@ -374,21 +374,21 @@
       "slug": null,
       "provision": "Tablica A.1. Zakłady ubezpieczeń na życie według kryteriów agregacji (stan na 31.12.2021)",
       "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, Część A – Informacje o zakładach ubezpieczeń (opublikowano 18.03.2022)",
       "slug": null,
       "provision": "Tablica A.12. Zakłady ubezpieczeń pozostałych osobowych i majątkowych według kryteriów agregacji (stan na 31.12.2021)",
       "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Sprawozdanie z działalności Urzędu Komisji Nadzoru Finansowego oraz Komisji Nadzoru Finansowego w 2021 roku",
       "slug": null,
-      "provision": "pkt 9.1.1. Podmioty rynku ubezpieczeniowego",
+      "provision": "pkt 9.1.1 (zakłady krajowe) i pkt 9.3.2 (oddziały zakładów z innych państw)",
       "url": "https://bip.knf.gov.pl/knf/pl/komponenty/img/Sprawozdanie_z_dzia%C5%82alnosci_UKNF_oraz_KNF_w_2021_roku_80597.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -507,12 +507,12 @@
    "currentOptionId": "o1",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Klucz wynika wprost z art. 67 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Doprecyzowano wyjaśnienie (definicja aktuariusza z art. 68 ust. 1).",
    "explanation": {
     "summary": "Osobą nadzorującą funkcję aktuarialną w zakładzie ubezpieczeń może być wyłącznie aktuariusz.",
-    "whyCorrect": "Art. 67 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi: „Osobą nadzorującą funkcję aktuarialną w zakładzie ubezpieczeń i zakładzie reasekuracji może być wyłącznie aktuariusz”. Funkcja aktuarialna to jedna z kluczowych funkcji systemu zarządzania; należy do niej m.in. koordynacja ustalania rezerw techniczno-ubezpieczeniowych, czyli środków odkładanych na przyszłe wypłaty, dla celów wypłacalności (art. 66 ust. 2). Aktuariusz to osoba wpisana do rejestru aktuariuszy – dlatego do wniosku o zezwolenie na prowadzenie działalności dołącza się kopię decyzji o wpisie kandydata do tego rejestru (art. 162 ust. 3 pkt 21). Aktuariusza nadzorującego tę funkcję powołuje i odwołuje zarząd (art. 67 ust. 2).",
+    "whyCorrect": "Art. 67 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi: „Osobą nadzorującą funkcję aktuarialną w zakładzie ubezpieczeń i zakładzie reasekuracji może być wyłącznie aktuariusz”. Funkcja aktuarialna to jedna z kluczowych funkcji systemu zarządzania; należy do niej m.in. koordynacja ustalania wartości rezerw techniczno-ubezpieczeniowych (środków odkładanych na przyszłe wypłaty) dla celów wypłacalności (art. 66 ust. 2 pkt 1). Aktuariusz to osoba fizyczna wykonująca czynności z zakresu matematyki ubezpieczeniowej, finansowej i statystyki, wpisana do rejestru aktuariuszy (art. 68 ust. 1). Aktuariusza nadzorującego tę funkcję powołuje i odwołuje zarząd, a jeżeli aktuariusz jest członkiem zarządu – organ właściwy do powoływania i odwoływania zarządu (art. 67 ust. 2).",
     "whyOthersWrong": {
-     "o2": "Rękojmia prowadzenia spraw zakładu w sposób należyty to wymóg dla członków zarządu (art. 48 ust. 1 pkt 4), a osoby nadzorujące kluczowe funkcje muszą dawać rękojmię należytego wykonywania zadań (art. 48 ust. 3). Sama rękojmia nie wystarcza: przepis szczególny – art. 67 ust. 1 – zastrzega nadzór nad funkcją aktuarialną wyłącznie dla aktuariusza.",
+     "o2": "Rękojmia prowadzenia spraw zakładu w sposób należyty to jeden z wymogów dla członków zarządu (art. 48 ust. 1 pkt 4). Sama rękojmia nie wystarcza, bo art. 67 ust. 1 zastrzega nadzór nad funkcją aktuarialną wyłącznie dla aktuariusza.",
      "o3": "Ustawa nie wymaga, by funkcję aktuarialną nadzorował członek zarządu. Art. 67 ust. 2 jedynie dopuszcza, że aktuariusz może być członkiem zarządu (wtedy powołuje go organ właściwy do powoływania zarządu); zasadniczo aktuariusza powołuje i odwołuje zarząd.",
      "o4": "Spełnianie wymagań kompetencji i rękojmi „proporcjonalnie” dotyczy osób wykonujących czynności w ramach innych kluczowych funkcji i to proporcjonalnie do wykonywanych czynności, a nie do wielkości zakładu (art. 55). Nie dotyczy to osoby nadzorującej funkcję aktuarialną, którą może być wyłącznie aktuariusz (art. 67 ust. 1)."
     },
@@ -522,35 +522,35 @@
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 67 ust. 1 i 2",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 66 ust. 2",
+      "provision": "art. 66 ust. 2 pkt 1",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 48 ust. 1 pkt 4 i ust. 3",
+      "provision": "art. 48 ust. 1 pkt 4",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 55",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 162 ust. 3 pkt 21",
+      "provision": "art. 68 ust. 1",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

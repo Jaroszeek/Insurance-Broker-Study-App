@@ -270,10 +270,10 @@
    "currentOptionId": "o1",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Klucz zgodny z dosłownym brzmieniem: „franczyza” to według SJP PWN sposób współpracy firm, nie metoda ograniczania odpowiedzialności. Usunięto zbędny cytat z glosy, dodano źródła dla udziału własnego i znaczenia słowa.",
    "explanation": {
     "summary": "Udział własny i limity odpowiedzialności (a także franszyza, pisana przez „sz”) to techniczne ograniczenia odpowiedzialności ubezpieczyciela, natomiast „franczyza” (przez „cz”) oznacza franchising – model współpracy gospodarczej, a nie narzędzie ubezpieczeniowe.",
-    "whyCorrect": "W ubezpieczeniach majątkowych odpowiedzialność ubezpieczyciela ogranicza się kwotowo: sumą ubezpieczenia i odrębnymi limitami odpowiedzialności, franszyzami (integralną i redukcyjną) oraz udziałem własnym – literatura wymienia sumę ubezpieczenia jako limit odpowiedzialności oraz „inne ograniczenia odpowiedzialności (np. udziały własne, franszyzy redukcyjne)” (glosa G. Wolaka), a OWU przewidują potrącanie franszyz i limity odpowiedzialności (§ 20 ust. 4 i § 21 ust. 2 OWU Chubb (I/2026)). Termin ubezpieczeniowy to „franszyza” – część szkody pozostawiona na ryzyku ubezpieczającego (słownik PIU). „Franczyza” to inne pojęcie: franchising, czyli umowa, w której przedsiębiorca prowadzi działalność pod marką i według systemu innej firmy; nie jest to metoda ograniczania odpowiedzialności ubezpieczyciela. Ponieważ udział własny i limity odpowiedzialności należą do tych metod, z wymienionych pozycji jedynie „franczyza” do nich nie należy. Pytanie jest jednak niejednoznaczne: wskazanie opiera się na pisowni „franczyza” (franchising), natomiast sama franszyza (przez „sz”) jest metodą ograniczania odpowiedzialności.",
+    "whyCorrect": "Udział własny, limity odpowiedzialności i franszyzy to postanowienia umowy, które zmniejszają to, co wypłaci ubezpieczyciel; przykładowo ogólne warunki ubezpieczenia mienia Chubb (I/2026) nakazują potrącać od odszkodowania franszyzy redukcyjne (§ 20 ust. 4) i przewidują koszty objęte limitem odpowiedzialności (§ 21 ust. 2). Allianz w swoim poradniku traktuje udział własny i franszyzę redukcyjną jako pojęcia dziś używane zamiennie: to kwota, którą przy szkodzie ubezpieczony pokrywa sam. „Franczyza” to inne słowo – Słownik języka polskiego PWN objaśnia je jako sposób współpracy między firmami (franchising), a nie jako element umowy ubezpieczenia. Z wymienionych pozycji tylko franczyza nie ogranicza więc odpowiedzialności ubezpieczyciela. Uwaga na pisownię: ubezpieczeniowa „franszyza” (przez „sz”) należy do tych metod, a o odpowiedzi decyduje tu właśnie to, że w pytaniu chodzi o „franczyzę”.",
     "whyOthersWrong": {
      "o2": "Udział własny to umowna część każdej szkody (kwotowo lub procentowo), którą ponosi sam ubezpieczony; jest klasycznym technicznym ograniczeniem odpowiedzialności ubezpieczyciela, więc do tych metod należy.",
      "o3": "Limit odpowiedzialności (np. osobny limit dla określonego mienia lub kosztów) obniża górną granicę wypłaty poniżej sumy ubezpieczenia; to również techniczne ograniczenie odpowiedzialności ubezpieczyciela.",
@@ -281,27 +281,35 @@
     },
     "sources": [
      {
-      "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera F), hasła „Franszyza integralna” i „Franszyza redukcyjna”",
-      "slug": null,
-      "provision": "hasła „Franszyza integralna”, „Franszyza redukcyjna”",
-      "url": "https://piu.org.pl/letter/f",
-      "checkedOn": "2026-12-16"
-     },
-     {
       "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
       "slug": null,
       "provision": "§ 20 ust. 4, § 21 ust. 2",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
-      "act": "G. Wolak, Klauzula proporcji w umowie ubezpieczenia majątkowego. Glosa do wyroku SN z 28.05.2019 r., II CSK 454/18, Studia Prawnicze KUL 1(85) 2021",
+      "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera F), hasła „Franszyza integralna” i „Franszyza redukcyjna”",
       "slug": null,
-      "provision": "fragment o systemie pierwszego ryzyka (suma ubezpieczenia jako limit odpowiedzialności, udziały własne, franszyzy redukcyjne)",
-      "url": "https://doi.org/10.31743/sp.5452",
-      "checkedOn": "2026-12-16"
+      "provision": "hasła „Franszyza integralna”, „Franszyza redukcyjna”",
+      "url": "https://piu.org.pl/letter/f",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Allianz Polska, poradnik: Franszyza integralna i redukcyjna - co oznaczają te pojęcia w OWU?",
+      "slug": null,
+      "provision": "franszyza redukcyjna a udział własny",
+      "url": "https://www.allianz.pl/pl_PL/poradnik-ubezpieczeniowy-dla-kierowcy/czym-jest-franszyza-integralna-i-redukcyjna.html",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Słownik języka polskiego PWN, hasło „franczyza”",
+      "slug": null,
+      "provision": "znaczenie hasła „franczyza”",
+      "url": "https://sjp.pwn.pl/szukaj/franczyza.html",
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {
@@ -323,8 +331,8 @@
    "officialOptionId": "o3",
    "currentOptionId": "o2",
    "status": "key_disputed",
-   "statusNote": "Klucz KNF wygląda na błędny, choć przepisy się nie zmieniły. Wyjaśnienie opisuje odpowiedź zgodną z przepisami.",
-   "reviewNote": "Klucz KNF z egzaminu 2019-10-15 (zestaw I poz. 78 i zestaw II poz. 95) wskazuje 7,49 mln zł; odczyt klucza zweryfikowany (trzech czytelników, brak rozbieżności, w obu zestawach litera C). To samo pytanie (q_001595) KNF na egzaminach 2021-05-25 i 2023-07-18 (4 wystąpienia) kluczuje jako 7 mln zł – KNF sam zmienił odpowiedź. 7,49 mln zł = 7 × 9,1/8,5 (lub 5,76 × 1,3) przekracza szkodę i sumę ubezpieczenia, co wyklucza art. 824 § 1 i art. 824¹ § 1 KC (przepisy niezmienione, t.j. Dz.U. 2026 poz. 795; w treści pytania brak umownego odstępstwa od nich). Brak zmiany prawa – pojęcie z praktyki ubezpieczeniowej. Definicje leeway na rynku są różne: PIU podaje typowy poziom 10–15% sumy ubezpieczenia, Chubb ma wbudowaną tolerancję 10%, pytanie ustala 130%; przy każdym odczytaniu (wyłączenie proporcji do 130% albo podwyższenie limitu do 130% sumy) 8,5 mln zł < 9,1 mln zł, więc wynik to 7 mln zł. „Wartość po szkodzie” rozumiem jako wartość budynku ustaloną na dzień szkody. Pewność: wysoka. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu.",
+   "statusNote": "Klucz KNF wskazuje 7,49 mln zł, czyli więcej niż szkoda i suma ubezpieczenia; poprawny wynik to 7 mln zł. Tak to samo pytanie KNF punktowała w latach 2021 i 2023.",
+   "reviewNote": "Klucz KNF z egzaminu 2019-10-15 (zestaw I poz. 78 i zestaw II poz. 95) wskazuje 7,49 mln zł; odczyt klucza zweryfikowany (trzech czytelników, brak rozbieżności, w obu zestawach litera C). To samo pytanie (q_001595) KNF na egzaminach 2021-05-25 i 2023-07-18 (4 wystąpienia) kluczuje jako 7 mln zł – KNF sam zmienił odpowiedź. 7,49 mln zł = 7 × 9,1/8,5 (lub 5,76 × 1,3) przekracza szkodę i sumę ubezpieczenia, co wyklucza art. 824 § 1 i art. 824¹ § 1 KC (przepisy niezmienione, t.j. Dz.U. 2026 poz. 795; w treści pytania brak umownego odstępstwa od nich). Brak zmiany prawa – pojęcie z praktyki ubezpieczeniowej. Definicje leeway na rynku są różne: PIU podaje typowy poziom 10–15% sumy ubezpieczenia, Chubb ma wbudowaną tolerancję 10%, pytanie ustala 130%; przy każdym odczytaniu (wyłączenie proporcji do 130% albo podwyższenie limitu do 130% sumy) 8,5 mln zł < 9,1 mln zł, więc wynik to 7 mln zł. „Wartość po szkodzie” rozumiem jako wartość budynku ustaloną na dzień szkody. Pewność: wysoka. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu. Poprawka po kontroli końcowej: Utrzymano 7 mln zł: 7,49 mln zł przekracza szkodę i sumę ubezpieczenia (art. 824 § 1 i art. 824¹ § 1 KC), a KNF w latach 2021 i 2023 punktowała to samo pytanie jako 7 mln zł.",
    "explanation": {
     "summary": "Klauzula leeway 130% wyłącza zasadę proporcji, dopóki wartość mienia w dniu szkody nie przekracza 130% sumy ubezpieczenia; tu 8,5 mln zł mieści się w progu 9,1 mln zł, więc szkoda 7 mln zł zostaje pokryta w całości.",
     "whyCorrect": "Suma ubezpieczenia wynosi 7 mln zł, a wartość odtworzeniowa budynku (koszt odbudowy do stanu nowego) w dniu szkody to 8,5 mln zł, więc zachodzi niedoubezpieczenie. Bez klauzuli ubezpieczyciel zastosowałby zasadę proporcji, czyli obniżyłby odszkodowanie w stosunku sumy ubezpieczenia do rzeczywistej wartości mienia: 7 mln × 7/8,5 ≈ 5,76 mln zł (tak działa np. § 20 ust. 2 OWU Chubb (I/2026)). Klauzula leeway to postanowienie umowy, które wyłącza zasadę proporcji, jeżeli niedoubezpieczenie nie przekracza ustalonego poziomu (słownik Polskiej Izby Ubezpieczeń, hasło „Leeway clause”); przy progu 130% granica wynosi 7 mln × 1,3 = 9,1 mln zł. Wartość 8,5 mln zł mieści się w tym progu, więc proporcji się nie stosuje i odszkodowanie równa się szkodzie, czyli 7 mln zł. Kwota ta nie przekracza ani szkody, ani sumy ubezpieczenia, a więc granic, które obowiązują, o ile nie umówiono się inaczej (art. 824¹ § 1 i art. 824 § 1 Kodeksu cywilnego), przy czym zadanie takiego odstępstwa nie przewiduje.",
@@ -339,28 +347,28 @@
       "slug": null,
       "provision": "hasło „Leeway clause” (wyłączenie zasady proporcji, gdy niedoubezpieczenie nie przekracza ustalonego poziomu)",
       "url": "https://piu.org.pl/?p=11733",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13 lutego 2026 r.)",
       "slug": null,
       "provision": "§ 20 ust. 2 (zasada proporcji i 10% tolerancji niedoubezpieczenia przy wartości odtworzeniowej)",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
       "slug": "kodeks_cywilny",
       "provision": "art. 824 § 1",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
       "slug": "kodeks_cywilny",
       "provision": "art. 824¹ § 1",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -432,7 +440,7 @@
    "currentOptionId": "o1",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": "To samo pytanie co q_001736 (batch 173, rozstrzygnięte jako key_correct); klucz KNF (opcja o ugodzie) jest identyczny we wszystkich 6 wystąpieniach (2019-10-15, 2022-06-07, 2023-02-07); odczyt klucza 2019 zweryfikowany (zestaw I poz. 41 i zestaw II poz. 70 – litera A, brak rozbieżności). Pisarz wybrał opcję o „pozaubezpieczeniowym naruszeniu stosunku ubezpieczenia”, którego to sformułowania nie potwierdza żadne źródło. Źródła wspierają elementy klucza: PIU – wypłata przy niepotwierdzonej w pełni odpowiedzialności; Infor.pl i Wikipedia – wypłata spornego świadczenia w celu uniknięcia procesu, warunek zawarcia ugody i zrzeczenia się reszty roszczeń. Zastrzeżenie: część źródeł zalicza do kulancji także wypłaty „marketingowe” przy pewnym braku odpowiedzialności, więc opis z klucza obejmuje typowy wariant (odpowiedzialność sporna); spośród czterech opcji tylko on jest zgodny ze źródłami. Kulancja nie jest uregulowana ustawowo – brak zmiany prawa; art. 917 i art. 383–387 KC odczytane w bibliotece (t.j. Dz.U. 2026 poz. 795). Pewność: średnia.",
+   "reviewNote": "To samo pytanie co q_001736 (batch 173, rozstrzygnięte jako key_correct); klucz KNF (opcja o ugodzie) jest identyczny we wszystkich 6 wystąpieniach (2019-10-15, 2022-06-07, 2023-02-07); odczyt klucza 2019 zweryfikowany (zestaw I poz. 41 i zestaw II poz. 70 – litera A, brak rozbieżności). Pisarz wybrał opcję o „pozaubezpieczeniowym naruszeniu stosunku ubezpieczenia”, którego to sformułowania nie potwierdza żadne źródło. Źródła wspierają elementy klucza: PIU – wypłata przy niepotwierdzonej w pełni odpowiedzialności; Infor.pl i Wikipedia – wypłata spornego świadczenia w celu uniknięcia procesu, warunek zawarcia ugody i zrzeczenia się reszty roszczeń. Zastrzeżenie: część źródeł zalicza do kulancji także wypłaty „marketingowe” przy pewnym braku odpowiedzialności, więc opis z klucza obejmuje typowy wariant (odpowiedzialność sporna); spośród czterech opcji tylko on jest zgodny ze źródłami. Kulancja nie jest uregulowana ustawowo – brak zmiany prawa; art. 917 i art. 383–387 KC odczytane w bibliotece (t.j. Dz.U. 2026 poz. 795). Pewność: średnia. Poprawka po kontroli końcowej: Klucz potwierdzony: spośród opcji tylko opis ugody jest zgodny ze słownikiem PIU i opracowaniami o kulancji. Treść wyjaśnienia bez zmian.",
    "explanation": {
     "summary": "W typowym przypadku kulancja przybiera postać szczególnej ugody: zakład ubezpieczeń, gdy jego odpowiedzialność jest niepewna lub sporna i chce uniknąć procesu sądowego, wypłaca więcej, niż wynikałoby z postępowania likwidacyjnego, a poszkodowany rezygnuje z dalszych roszczeń.",
     "whyCorrect": "Kulancja (świadczenie ex gratia, czyli „z łaski”) nie ma definicji w ustawie – to pojęcie wypracowane w praktyce ubezpieczeniowej. Polska Izba Ubezpieczeń opisuje ją jako wyjątkową wypłatę świadczenia w sytuacji, gdy odpowiedzialność ubezpieczyciela nie jest w pełni potwierdzona (np. przy rozbieżnych opiniach prawnych), a ubezpieczyciel mimo to decyduje się zapłacić ze względu na dobro klienta. Opracowania praktyczne dodają, że ubezpieczyciel robi to, by uniknąć kosztów i ryzyka procesu sądowego, a warunkiem wypłaty jest zwykle zawarcie ugody, w której poszkodowany rezygnuje z dochodzenia pozostałej części roszczeń. Ugoda to według art. 917 Kodeksu cywilnego umowa, w której strony czynią sobie wzajemne ustępstwa, by usunąć niepewność co do roszczeń albo spór istniejący lub mogący powstać. Przy kulancji ubezpieczyciel ustępuje, płacąc więcej, niż wynikało z jego postępowania likwidacyjnego (czyli z ustalenia, czy i ile należy się z umowy), a klient ustępuje, zrzekając się reszty żądań – dlatego opis kulancji jako szczególnego rodzaju ugody zawieranej z obawy przed procesem jest trafny. Pojęcie bywa rozumiane szerzej i obejmuje też wypłaty marketingowe mimo braku odpowiedzialności, bez sporu i ugody, ale spośród podanych odpowiedzi trafny jest opis ugody.",
@@ -447,35 +455,35 @@
       "slug": null,
       "provision": "hasło „Kulancja” (wypłata przy niepotwierdzonej w pełni odpowiedzialności ubezpieczyciela; wypłaty marketingowe)",
       "url": "https://piu.org.pl/letter/k",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "K. Broniszewska, „Czy kulancja ubezpieczeniowa podlega opodatkowaniu PIT?”, Infor.pl, 8 marca 2011 r.",
       "slug": null,
       "provision": "definicja kulancji; wypłata w celu uniknięcia sporu sądowego i dążenie do ugody; kulancja dyspensywna i marketingowa",
       "url": "https://ksiegowosc.infor.pl/podatki/podatki-osobiste/pit/273700,Czy-kulancja-ubezpieczeniowa-podlega-opodatkowaniu-PIT.html",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Wikipedia, hasło „Kulancja” (źródło pomocnicze)",
       "slug": null,
       "provision": "wypłata dla uniknięcia kosztów procesu sądowego; warunek zawarcia ugody; brak regulacji ustawowej",
       "url": "https://pl.wikipedia.org/wiki/Kulancja",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
       "slug": "kodeks_cywilny",
       "provision": "art. 917",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
       "slug": "kodeks_cywilny",
       "provision": "art. 383, art. 383¹, art. 384, art. 385, art. 385¹–385⁵, art. 386, art. 387",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

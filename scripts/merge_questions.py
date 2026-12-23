@@ -103,13 +103,15 @@ def map_options(head, q):
     """Map occurrence letters to head option ids by content (exact, loose, then closest)."""
     hl = {L: loose(head["options"][L]) for L in "ABCD"}
     out, used = {}, set()
+    # exact matches first, so that a reworded option cannot take another option's exact counterpart (q_000734)
     for L in "ABCD":
-        lo = loose(q["options"][L])
-        cand = [H for H in "ABCD" if hl[H] == lo and H not in used]
-        if not cand:
-            cand = sorted((H for H in "ABCD" if H not in used),
-                          key=lambda H: -difflib.SequenceMatcher(None, hl[H], lo).ratio())
-        out[L] = f"o{'ABCD'.index(cand[0]) + 1}"; used.add(cand[0])
+        cand = [H for H in "ABCD" if hl[H] == loose(q["options"][L]) and H not in used]
+        if cand:
+            out[L] = f"o{'ABCD'.index(cand[0]) + 1}"; used.add(cand[0])
+    for L in "ABCD":
+        if L not in out:
+            H = max((H for H in "ABCD" if H not in used), key=lambda H: difflib.SequenceMatcher(None, hl[H], loose(q["options"][L])).ratio())
+            out[L] = f"o{'ABCD'.index(H) + 1}"; used.add(H)
     return out
 
 merged, key_issues = [], []

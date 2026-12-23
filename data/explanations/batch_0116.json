@@ -352,12 +352,12 @@
    "currentOptionId": "o1",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Potwierdzono definicję HAZOP (Wikipedia, opis normy IEC 61882). Zawężono opis HAZID, usuwając niepotwierdzoną wzmiankę o czynnikach zewnętrznych.",
    "explanation": {
     "summary": "HAZOP to metoda, w której systematycznie przegląda się założenia projektowe i proces technologiczny, szukając możliwych odchyleń od stanu zamierzonego oraz ich przyczyn i skutków.",
     "whyCorrect": "HAZOP (Hazard and Operability Study, analiza zagrożeń i zdolności operacyjnych) to ustrukturyzowane i systematyczne badanie instalacji, najczęściej procesowej. Zespół dzieli projekt na fragmenty (węzły) i dla każdego parametru procesu, np. przepływu, ciśnienia czy temperatury, stosuje słowa kluczowe (np. „brak”, „więcej”, „mniej”), by wychwycić możliwe odchylenia od zamierzeń projektowych. Następnie ocenia przyczyny i skutki tych odchyleń oraz istniejące zabezpieczenia. Metoda służy ograniczaniu zagrożeń dla ludzi, urządzeń i środowiska oraz problemów z działaniem instalacji. Zasady jej stosowania opisuje norma IEC 61882.",
     "whyOthersWrong": {
-     "o2": "HAZID to ogólna, wstępna identyfikacja zagrożeń całego przedsięwzięcia na wczesnym etapie, obejmująca też czynniki zewnętrzne. Nie polega na szczegółowej weryfikacji założeń projektowych w poszukiwaniu odchyleń parametrów procesu.",
+     "o2": "HAZID to ogólna, jakościowa identyfikacja zagrożeń, wykonywana zwykle na wczesnym etapie projektu. Nie polega na szczegółowej weryfikacji założeń projektowych w poszukiwaniu odchyleń parametrów procesu.",
      "o3": "Metoda „Co-Jeżeli?” to mniej sformalizowana technika burzy mózgów, w której zadaje się pytania typu „co się stanie, jeżeli…”. Nie opiera się na systematycznym przeglądzie odchyleń od zamierzeń projektowych z użyciem słów kluczowych, co jest istotą opisanej w pytaniu metody.",
      "o4": "Twierdzenie, że żadna z wymienionych metod nie pasuje, jest fałszywe, bo opis z pytania dokładnie odpowiada analizie HAZOP."
     },
@@ -367,30 +367,38 @@
       "slug": null,
       "provision": "definicja (systematyczny przegląd założeń projektowych, słowa kluczowe i odchylenia)",
       "url": "https://pl.wikipedia.org/wiki/HAZOP",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Wikipedia – hasło „Hazard and operability study”",
       "slug": null,
       "provision": "definicja i opis metody (węzły, słowa kluczowe, odchylenia od zamierzeń projektowych, IEC 61882)",
       "url": "https://en.wikipedia.org/wiki/Hazard_and_operability_study",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "IEC 61882:2016 Hazard and operability studies (HAZOP studies) – Application guide (opis normy w sklepie IEC)",
       "slug": null,
       "provision": "streszczenie normy",
       "url": "https://webstore.iec.ch/en/publication/24321",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Wikipedia – hasło „Process hazard analysis” (HAZID i analizy „what-if” jako odrębne metody)",
       "slug": null,
       "provision": "lista metod PHA",
       "url": "https://en.wikipedia.org/wiki/Process_hazard_analysis",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Gexcon – Introduction to HAZID",
+      "slug": null,
+      "provision": "definicja i etap projektu, na którym wykonuje się HAZID",
+      "url": "https://www.gexcon.com/blog/introduction-to-hazid/",
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {

@@ -214,12 +214,12 @@
    "id": "q_001374",
    "officialOptionId": "o1",
    "currentOptionId": "o2",
-   "status": "key_disputed",
-   "statusNote": "Klucz KNF wygląda na błędny, choć przepisy się nie zmieniły. Wyjaśnienie opisuje odpowiedź zgodną z przepisami.",
-   "reviewNote": "Klucz KNF wskazuje o1 (\"są tożsame\"). Uznany za wątpliwy: Kodeks morski w obecnym brzmieniu definiuje armatora (art. 7) i przewoźnika (art. 103, art. 172) odrębnie; nowelizacja DU/2026/1004 nie zmienia tych przepisów w tym zakresie, więc nie jest to zmiana prawa. Grupa 12 działu II załącznika do ustawy o działalności ubezpieczeniowej obejmuje OC za żeglugę łącznie z OC przewoźnika, co może tłumaczyć klucz (wspólne traktowanie w ubezpieczeniach), ale nie czyni pojęć tożsamymi. Żaden przepis nie mówi wprost o relacji \"szerszy/węższy\"; ściśle pojęcia się krzyżują (przewoźnik nie musi być armatorem), więc o2 jest najlepszą z dostępnych odpowiedzi, nie w pełni ścisłą. Zalecane needs_review. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu.",
+   "status": "needs_review",
+   "statusNote": "Klucz KNF uznaje te pojęcia za tożsame, choć Kodeks morski definiuje je odrębnie. Przepisy nie mówią wprost, które jest szersze – odpowiedź o szerszym pojęciu armatora jest najbliższa prawdy, ale uproszczona.",
+   "reviewNote": "Klucz KNF wskazuje o1 (\"są tożsame\"). Uznany za wątpliwy: Kodeks morski w obecnym brzmieniu definiuje armatora (art. 7) i przewoźnika (art. 103, art. 172) odrębnie; nowelizacja DU/2026/1004 nie zmienia tych przepisów w tym zakresie, więc nie jest to zmiana prawa. Grupa 12 działu II załącznika do ustawy o działalności ubezpieczeniowej obejmuje OC za żeglugę łącznie z OC przewoźnika, co może tłumaczyć klucz (wspólne traktowanie w ubezpieczeniach), ale nie czyni pojęć tożsamymi. Żaden przepis nie mówi wprost o relacji \"szerszy/węższy\"; ściśle pojęcia się krzyżują (przewoźnik nie musi być armatorem), więc o2 jest najlepszą z dostępnych odpowiedzi, nie w pełni ścisłą. Zalecane needs_review. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu. Poprawka po kontroli końcowej: Kodeks morski (art. 7, 103, 172) rozróżnia oba pojęcia, więc klucza nie można potwierdzić, ale przepisy nie ustalają wprost relacji szerszy–węższy. Dlatego status do weryfikacji.",
    "explanation": {
-    "summary": "Spośród podanych odpowiedzi najbliższe przepisom jest uznanie armatora za pojęcie szersze niż przewoźnik morski, bo przewóz to tylko jeden z rodzajów żeglugi, choć to uproszczenie i przepisy nie określają wprost takiej relacji.",
-    "whyCorrect": "Według art. 7 Kodeksu morskiego armatorem jest ten, kto we własnym imieniu uprawia żeglugę statkiem morskim własnym lub cudzym. Morski statek handlowy może przy tym służyć nie tylko do przewozu ładunku lub pasażerów, ale też np. do rybołówstwa morskiego, holowania czy ratownictwa (art. 3 § 2). Przewoźnik morski to natomiast strona umowy przewozu, która podejmuje się przewieźć drogą morską rzeczy (art. 103) albo pasażera i jego bagaż (art. 172 § 1), więc działa tylko w jednym wycinku żeglugi. „Szerszy” to najlepsza z dostępnych odpowiedzi, ale uproszczenie: przewoźnik nie zawsze jest armatorem statku, który wykonuje przewóz. Z takim ujęciem zgodne jest to, że w załączniku do ustawy o działalności ubezpieczeniowej i reasekuracyjnej (dział II, grupa 12) odpowiedzialność przewoźnika mieści się w grupie ubezpieczeń OC za żeglugę morską i śródlądową.",
+    "summary": "Kodeks morski definiuje armatora i przewoźnika odrębnie, a spośród podanych odpowiedzi najbliższe prawdy jest uznanie armatora za pojęcie szersze, choć to uproszczenie, którego przepisy wprost nie potwierdzają.",
+    "whyCorrect": "Według art. 7 Kodeksu morskiego armatorem jest ten, kto we własnym imieniu uprawia żeglugę statkiem morskim własnym lub cudzym. Morski statek handlowy może przy tym służyć nie tylko do przewozu ładunku lub pasażerów, ale też np. do rybołówstwa morskiego, holowania czy ratownictwa (art. 3 § 2). Przewoźnik to natomiast strona umowy przewozu, która podejmuje się przewieźć drogą morską rzeczy (art. 103) albo pasażera i jego bagaż (art. 172 § 1), więc jego rola dotyczy tylko przewozu. Określenie „szerszy” jest jednak uproszczeniem: przewoźnik nie zawsze jest armatorem statku, który faktycznie wykonuje przewóz (art. 172 § 2), a żaden z powołanych przepisów nie mówi, które pojęcie jest szersze.",
     "whyOthersWrong": {
      "o1": "Kodeks morski definiuje te pojęcia odrębnie: armatora przez uprawianie żeglugi we własnym imieniu (art. 7), a przewoźnika przez umowę przewozu (art. 103 i art. 172 § 1). Armator może prowadzić żeglugę niezwiązaną z przewozem (np. statkiem rybackim lub holownikiem), a przewoźnik może nie być armatorem, np. gdy powierza wykonanie przewozu pasażera armatorowi (art. 172 § 2).",
      "o3": "Armator może uprawiać różne rodzaje żeglugi, nie tylko przewóz, więc to nie przewoźnik jest pojęciem szerszym. Zdarza się, że przewoźnik nie jest armatorem, ale sam przewóz jest tylko jednym z rodzajów żeglugi.",
@@ -231,49 +231,56 @@
       "slug": "kodeks_morski",
       "provision": "art. 7",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
       "slug": "kodeks_morski",
       "provision": "art. 3 § 2",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
       "slug": "kodeks_morski",
       "provision": "art. 103",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
       "slug": "kodeks_morski",
       "provision": "art. 136 § 2",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
       "slug": "kodeks_morski",
       "provision": "art. 172 § 1",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
       "slug": "kodeks_morski",
       "provision": "art. 172 § 2",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "załącznik, dział II, grupa 12",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "czernis.pl – opracowanie „Analiza pojęcia „Armator” w różnych systemach prawnych”",
+      "slug": null,
+      "provision": "część I „Prawo polskie”, pkt 7–8",
+      "url": "http://www.czernis.pl/public/mypic/Artyku%C5%82y/pojecie_armator.pdf",
+      "checkedOn": "2026-12-23"
      }
     ]
    },

@@ -1,0 +1,663 @@
+{
+ "questions": [
+  {
+   "id": "q_001117",
+   "topic": "II.6",
+   "text": "Typowe ubezpieczenie cyber co do zasady:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "jest możliwe do zawarcia pod warunkiem posiadania gwarancji producenta serwerów"
+    },
+    {
+     "id": "o2",
+     "text": "pokrywa zakresem ochrony ubezpieczeniowej koszty kar pieniężnych w związku z nieumyślnym naruszeniem standardów obsługi płatności PCI DSS w przypadku wycieku danych o kartach płatniczych"
+    },
+    {
+     "id": "o3",
+     "text": "pokrywa zakresem ochrony ubezpieczeniowej fizyczne uszkodzenie stacji roboczych"
+    },
+    {
+     "id": "o4",
+     "text": "nie pokrywa zakresem ubezpieczenia kosztów związanych z zawiadomieniem osoby, której dane zostały utracone"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o2",
+   "whyCorrect": "PCI DSS (Payment Card Industry Data Security Standard) to standard bezpieczeństwa danych kart płatniczych, którego przestrzeganie wynika z umowy o obsługę płatności kartami; po wycieku danych kart przedsiębiorca może zostać obciążony karami i opłatami. Polskie ogólne warunki ubezpieczenia (OWU) cyber wprost je obejmują: np. PZU (uchwała nr UZ/162/2023, pkt 1.4 i 2.5) pokrywa „Kary za Nieprzestrzeganie Standardów PCI i Koszty Oceny” spowodowane naruszeniem danych. Podobnie Hiscox wyłącza grzywny, ale robi wyraźny wyjątek dla opłat PCI. Takie kary bywają ograniczone podlimitem (osobną, niższą kwotą maksymalną), a to, czy polisa pokryje inne grzywny i kary, zależy od jej warunków. Mowa o naruszeniu nieumyślnym, co pasuje do istoty ubezpieczenia: za szkodę wyrządzoną umyślnie ubezpieczyciel co do zasady nie odpowiada (art. 827 § 1 k.c.).",
+   "sources": [
+    "PZU SA – Ogólne warunki ubezpieczenia od ryzyk cybernetycznych (uchwała Zarządu PZU SA nr UZ/162/2023 z 31 maja 2023 r.), pkt 1.4, 2.5, 2.14, 3.1",
+    "Hiscox UK – Cyber and data insurance (strona produktu: zakres i wyłączenia, m.in. „other than PCI charges”, „damage to tangible property”), sekcje „What does cyber insurance cover?” (naprawa lub wymiana sprzętu) i „What does cyber insurance not cover?” (tangible property; fines other than PCI charges)",
+    "EIOPA, Understanding Cyber Insurance – A Structured Dialogue with Insurance Companies (2018), rozdz. 2.1.1, tabela 1b (Incident notification); rys. 9 (wyłączenie szkód w mieniu)",
+    "Chubb European Group SE Oddział w Polsce – Ubezpieczenie cyber, ulotka „Kwotowanie masowe” (OWU Chubb ERM2.2, rozszerzenie „Wymiana Sprzętu IT (bricking)”), sekcja „Nowatorskie ulepszenia zakresu”",
+    "Chubb – Wniosek o ubezpieczenie Cyber ERM 2 (09.2023), pytania o karty płatnicze i zgodność z PCI DSS, pytania o przetwarzanie danych kart płatniczych i poziom zgodności z PCI DSS; definicja PCI DSS",
+    "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO), art. 34 ust. 1",
+    "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795), art. 827 § 1"
+   ]
+  },
+  {
+   "id": "q_001118",
+   "topic": "II.6",
+   "text": "Na podstawie właściwego rozporządzenia, wskaż które ze szkód nie są objęte zakresem obowiązkowego ubezpieczenia odpowiedzialności cywilnej notariuszy:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "jedynie szkody powstałe wskutek działań wojennych"
+    },
+    {
+     "id": "o2",
+     "text": "jedynie szkody powstałe wskutek rozruchów i zamieszek"
+    },
+    {
+     "id": "o3",
+     "text": "jedynie szkody powstałe wskutek aktów terroru"
+    },
+    {
+     "id": "o4",
+     "text": "wszystkie wymienione w odpowiedziach A-C szkody zostały wyłączone z zakresu przedmiotowego ubezpieczenia OC"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o4",
+   "whyCorrect": "Szczegółowy zakres obowiązkowego OC notariuszy określa rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. (Dz.U. Nr 218, poz. 2148). Jego § 2 ust. 2 pkt 3 stanowi, że ubezpieczenie OC nie obejmuje szkód powstałych wskutek działań wojennych, stanu wojennego, rozruchów i zamieszek, a także aktów terroru. Wyłączenie obejmuje więc łącznie wszystkie trzy przyczyny wskazane w pytaniu. Ten sam ustęp wyłącza też np. szkody polegające na uszkodzeniu, zniszczeniu lub utracie mienia wyrządzone osobom bliskim lub innemu ubezpieczonemu będącemu wspólnikiem (§ 2 ust. 2 pkt 1) oraz szkody wyrządzone po skreśleniu z listy notariuszy lub w czasie zawieszenia, chyba że są następstwem wykonywania zawodu przed skreśleniem lub zawieszeniem (pkt 2). Poza tymi wyłączeniami ubezpieczyciel nie może umownie ograniczyć wypłaty odszkodowań (§ 2 ust. 3).",
+   "sources": [
+    "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej notariuszy (Dz.U. 2003 nr 218 poz. 2148), § 2 ust. 2 pkt 3",
+    "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej notariuszy (Dz.U. 2003 nr 218 poz. 2148), § 2 ust. 3"
+   ]
+  },
+  {
+   "id": "q_001123",
+   "topic": "II.6",
+   "text": "Zgodnie z regułami Incoterms 2020 w przypadku dostawy na warunkach FOB (ang. Free On Board) ryzyko związane z uszkodzeniem lub utratą przesyłki od momentu przekazania jej przewoźnikowi morskiemu wyznaczonemu przez kupującego przechodzi na:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "sprzedającego"
+    },
+    {
+     "id": "o2",
+     "text": "kupującego"
+    },
+    {
+     "id": "o3",
+     "text": "przewoźnika"
+    },
+    {
+     "id": "o4",
+     "text": "po aktualizacji reguł Incoterms w 2020 r. warunki FOB nie obowiązują"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o2",
+   "whyCorrect": "Incoterms to opracowane przez Międzynarodową Izbę Handlową (ICC) reguły określające m.in. miejsce dostawy i moment przejścia ryzyka między sprzedającym a kupującym. Zgodnie z opisem ICC przy FOB (Free On Board) sprzedający dostarcza towar na pokład statku wskazanego przez kupującego w porcie załadunku. W regułach Incoterms ryzyko przechodzi na kupującego w chwili dostawy, więc od tego momentu ryzyko utraty lub uszkodzenia przesyłki ponosi kupujący. To kupujący organizuje przewóz morski i powinien zadbać o ubezpieczenie ładunku w podróży, bo FOB nie nakłada na sprzedającego obowiązku ubezpieczenia.",
+   "sources": [
+    "International Chamber of Commerce (ICC) – Incoterms® 2020 (strona oficjalna: opis 11 reguł, FOB – Free On Board), FOB – „The seller delivers the goods on board the vessel nominated by the buyer at the named port of shipment”",
+    "U.S. International Trade Administration – Know Your Incoterms, opis reguł Incoterms 2020 (przejście ryzyka związane z dostawą; Incoterms 2020 jako wersja aktualna)"
+   ]
+  },
+  {
+   "id": "q_001129",
+   "topic": "II.6",
+   "text": "Na podstawie regulacji ustawowych Minister Finansów uregulował we właściwym rozporządzeniu szczegółowy zakres obowiązkowego ubezpieczenia odpowiedzialności cywilnej:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "trenerów sportowych drużyn piłkarskich"
+    },
+    {
+     "id": "o2",
+     "text": "osób prowadzących stadniny koni rasy huculskiej"
+    },
+    {
+     "id": "o3",
+     "text": "organizatorów imprez masowych, na które wstęp jest odpłatny"
+    },
+    {
+     "id": "o4",
+     "text": "jubilerów złotników"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o3",
+   "whyCorrect": "Art. 53 ust. 1 ustawy z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych nakłada na organizatora imprezy masowej, na którą wstęp jest odpłatny, obowiązek zawarcia umowy OC za szkody wyrządzone uczestnikom. Art. 53 ust. 2 upoważnia ministra właściwego do spraw instytucji finansowych, czyli Ministra Finansów, działającego w porozumieniu z ministrem właściwym do spraw kultury fizycznej, do określenia w rozporządzeniu szczegółowego zakresu tego ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej. Na tej podstawie wydano rozporządzenie Ministra Finansów z dnia 11 marca 2010 r. (Dz.U. Nr 54, poz. 323). Jego § 1 wprost stanowi, że określa ono szczegółowy zakres obowiązkowego OC organizatorów imprez masowych, na które wstęp jest odpłatny. Rozporządzenie reguluje m.in. wyłączenia (§ 2 ust. 2), termin powstania obowiązku (§ 3) i minimalne sumy gwarancyjne (§ 4–5).",
+   "sources": [
+    "Rozporządzenie Ministra Finansów z dnia 11 marca 2010 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej organizatorów imprez masowych (Dz.U. 2010 nr 54 poz. 323), § 1",
+    "Ustawa z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych (t.j. Dz.U. 2023 poz. 616), art. 53 ust. 1 i 2",
+    "Ustawa z dnia 25 czerwca 2010 r. o sporcie (t.j. Dz.U. 2026 poz. 95), art. 38 ust. 1",
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (Dz.U. 2003 nr 124 poz. 1152 — t.j. DU/2026/783), art. 2 ust. 1 pkt 12, art. 44"
+   ]
+  },
+  {
+   "id": "q_001133",
+   "topic": "II.6",
+   "text": "W zakres ryzyk podstawowych (FLEXA) wchodzą ryzyka:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "ogień, uderzenie pioruna, osuwanie się ziemi, wybuch, upadek statku powietrznego"
+    },
+    {
+     "id": "o2",
+     "text": "ogień, uderzenie pioruna, wybuch, upadek statku powietrznego, huragan"
+    },
+    {
+     "id": "o3",
+     "text": "ogień, uderzenie pioruna, wybuch, powódź, huragan"
+    },
+    {
+     "id": "o4",
+     "text": "ogień, uderzenie pioruna, wybuch, upadek statku powietrznego"
+    }
+   ],
+   "examDates": [
+    "2021-05-25",
+    "2022-06-07",
+    "2023-02-07",
+    "2024-09-17"
+   ],
+   "currentOptionId": "o4",
+   "whyCorrect": "Skrót FLEXA pochodzi od angielskich nazw ryzyk: Fire (ogień, pożar), Lightning (uderzenie pioruna), EXplosion (wybuch) i Aircraft crash landing (upadek lub katastrofa statku powietrznego). Tak objaśnia go m.in. UNIQA w swoim poradniku o ubezpieczeniu nieruchomości. Jest to najwęższy, podstawowy zakres ubezpieczenia mienia od ryzyk nazwanych, czyli wprost wymienionych w umowie. Inne zdarzenia, takie jak powódź, huragan czy osuwanie się ziemi, to ryzyka dodatkowe, które dokupuje się jako rozszerzenie zakresu.",
+   "sources": [
+    "UNIQA TU S.A. – poradnik „FLEXA – zakres ubezpieczenia nieruchomości. Co oznacza?”, objaśnienie skrótu FLEXA i lista ryzyk dodatkowych"
+   ]
+  },
+  {
+   "id": "q_001136",
+   "topic": "II.6",
+   "text": "Rolnik spóźnił się 10 dni z zawarciem umowy obowiązkowego ubezpieczenia budynków rolniczych. Opłata za niespełnienie obowiązku ubezpieczenia w takiej sytuacji:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "jest w pełnej wysokości"
+    },
+    {
+     "id": "o2",
+     "text": "wynosi 20% opłaty podstawowej"
+    },
+    {
+     "id": "o3",
+     "text": "wynosi 33% opłaty podstawowej"
+    },
+    {
+     "id": "o4",
+     "text": "wynosi 50% opłaty podstawowej"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o1",
+   "whyCorrect": "Zgodnie z art. 88 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK osoba, która nie spełniła obowiązku zawarcia umowy ubezpieczenia obowiązkowego, musi wnieść opłatę. Dla ubezpieczenia budynków rolniczych art. 88 ust. 2 pkt 3 ustala ją na równowartość jednej czwartej minimalnego wynagrodzenia za pracę. Uzależnienie wysokości opłaty od długości okresu bez ochrony (art. 88 ust. 3) ustawa przewiduje wyłącznie dla posiadaczy pojazdów mechanicznych. Dla budynków rolniczych takiej gradacji nie ma, więc nawet 10-dniowe opóźnienie oznacza opłatę w pełnej wysokości. Opłatę wnosi się na rzecz gminy właściwej ze względu na miejsce położenia gospodarstwa rolnego (art. 88 ust. 8).",
+   "sources": [
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783), art. 88 ust. 1, ust. 2 pkt 3, ust. 3, ust. 8"
+   ]
+  },
+  {
+   "id": "q_001137",
+   "topic": "II.6",
+   "text": "Maksymalny okres odszkodowawczy w typowym ubezpieczeniu od przerw w działalności (ang. Business Interruption):",
+   "options": [
+    {
+     "id": "o1",
+     "text": "deklaruje ubezpieczający"
+    },
+    {
+     "id": "o2",
+     "text": "jest zawsze krótszy niż okres ubezpieczenia polisy bazowej"
+    },
+    {
+     "id": "o3",
+     "text": "nie może być krótszy niż okres ubezpieczenia polisy bazowej"
+    },
+    {
+     "id": "o4",
+     "text": "wynika z ogólnych warunków ubezpieczenia"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o1",
+   "whyCorrect": "Okres odszkodowawczy to czas, przez który ubezpieczyciel pokrywa utracony zysk po szkodzie w mieniu. Jego górną granicę, czyli maksymalny okres odszkodowawczy, wybiera ubezpieczający. Robi to według tego, ile czasu firma potrzebowałaby na odbudowę mienia i powrót do poprzednich obrotów. Przykładowo w Ogólnych warunkach ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 z 7 lipca 2026 r.) § 2 ust. 1 pkt 3 definiuje maksymalny okres odszkodowawczy jako okres „wskazany przez ubezpieczającego w umowie ubezpieczenia”. Ten okres trzeba podać już we wniosku o ubezpieczenie (§ 7 ust. 2 pkt 4 tych OWU). Od jego długości zależy też suma ubezpieczenia (§ 6 ust. 2).",
+   "sources": [
+    "Ogólne warunki ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 Zarządu PZU SA z 7 lipca 2026 r., stosowane od 28.07.2026), § 2 ust. 1 pkt 3 i pkt 8, § 6 ust. 2, § 7 ust. 2 pkt 4"
+   ]
+  },
+  {
+   "id": "q_001142",
+   "topic": "II.6",
+   "text": "Posiadacz pojazdu mechanicznego będącego pojazdem historycznym:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "ma obowiązek zawarcia umowy ubezpieczenia OC posiadaczy pojazdów mechanicznych na okres 12 miesięcy"
+    },
+    {
+     "id": "o2",
+     "text": "ma obowiązek zawarcia umowy ubezpieczenia krótkoterminowego OC posiadaczy pojazdów mechanicznych"
+    },
+    {
+     "id": "o3",
+     "text": "ma możliwość zawarcia umowy ubezpieczenia krótkoterminowego OC posiadaczy pojazdów mechanicznych"
+    },
+    {
+     "id": "o4",
+     "text": "nie ma możliwości zawarcia umowy ubezpieczenia krótkoterminowego OC posiadaczy pojazdów mechanicznych"
+    }
+   ],
+   "examDates": [
+    "2020-10-13",
+    "2021-05-25",
+    "2021-10-26",
+    "2024-09-17"
+   ],
+   "currentOptionId": "o3",
+   "whyCorrect": "Zgodnie z art. 26 ust. 1 ustawy o ubezpieczeniach obowiązkowych umowę OC posiadaczy pojazdów mechanicznych zawiera się co do zasady na 12 miesięcy, z zastrzeżeniem art. 27. Art. 27 ust. 1 pkt 5 pozwala zawrzeć umowę na czas krótszy niż 12 miesięcy, gdy pojazd jest pojazdem historycznym. Ustawa nazywa taką umowę „umową ubezpieczenia krótkoterminowego”. Według art. 27 ust. 5 umowę krótkoterminową dla pojazdu historycznego można zawrzeć na co najmniej 30 dni. Przepis mówi „można”, więc to uprawnienie posiadacza, a nie obowiązek, dzięki któremu właściciel zabytkowego auta może opłacać OC np. tylko w sezonie jazd. Pozwala na to także art. 23 ust. 1a: posiadacz zarejestrowanego pojazdu historycznego nie musi mieć ochrony przez cały okres rejestracji.",
+   "sources": [
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych, art. 27 ust. 1 pkt 5 i ust. 5",
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych, art. 26 ust. 1",
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych, art. 23 ust. 1a"
+   ]
+  },
+  {
+   "id": "q_001145",
+   "topic": "II.6",
+   "text": "Wymagana obowiązującymi regulacjami prawnymi minimalna suma gwarancyjna obowiązkowego ubezpieczenia odpowiedzialności cywilnej pośrednika w obrocie nieruchomościami dotyczy:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "okresu ubezpieczenia nie dłuższego niż 24 miesiące"
+    },
+    {
+     "id": "o2",
+     "text": "okresu ubezpieczenia nie dłuższego niż 12 miesięcy"
+    },
+    {
+     "id": "o3",
+     "text": "okresu ubezpieczenia nie dłuższego niż 36 miesiące"
+    },
+    {
+     "id": "o4",
+     "text": "dowolnego okresu ubezpieczenia"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o2",
+   "whyCorrect": "Suma gwarancyjna to górna granica wypłat ubezpieczyciela w ubezpieczeniu odpowiedzialności cywilnej. § 4 ust. 1 rozporządzenia Ministra Finansów z 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC pośrednika w obrocie nieruchomościami określa jej minimum. Wynosi ono równowartość w złotych 25 000 euro w odniesieniu do jednego zdarzenia oraz do wszystkich zdarzeń w okresie ubezpieczenia nie dłuższym niż 12 miesięcy. Wymagane minimum odnosi się więc do okresu ubezpieczenia najwyżej rocznego. Kwotę w złotych przelicza się po średnim kursie euro NBP ogłoszonym po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2).",
+   "sources": [
+    "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej pośrednika w obrocie nieruchomościami (Dz.U. 2019 poz. 804), § 4 ust. 1 i 2"
+   ]
+  },
+  {
+   "id": "q_001146",
+   "topic": "II.6",
+   "text": "W typowym ubezpieczeniu mienia od ognia i innych zdarzeń losowych, sumę ubezpieczenia dla mienia osób trzecich ustala się, co do zasady, w wartości:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "odtworzeniowej"
+    },
+    {
+     "id": "o2",
+     "text": "rzeczywistej z uwzględnieniem marży lub prowizji"
+    },
+    {
+     "id": "o3",
+     "text": "rzeczywistej bez uwzględnienia marży lub prowizji"
+    },
+    {
+     "id": "o4",
+     "text": "odpowiadającej cenie nabycia lub kosztom wytworzenia"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o3",
+   "whyCorrect": "Mienie osób trzecich to cudze rzeczy ruchome, które firma przyjęła np. do naprawy, przechowania, obróbki albo sprzedaży komisowej. Wartość rzeczywista to wartość rzeczy z uwzględnieniem jej zużycia. Przykładowo w Ogólnych warunkach ubezpieczenia mienia od ognia i innych żywiołów PZU SA § 7 ust. 6 pkt 2 stanowi, że sumę ubezpieczenia dla mienia osób trzecich stanowi najwyższa wartość rzeczywista tego mienia. Powiększa się ją o nakłady ubezpieczonego na wykonanie usługi, a przy sprzedaży komisowej pomniejsza o prowizję komisową. Odszkodowanie także „nie obejmuje marży naliczonej przez ubezpieczonego” (§ 19 ust. 2 pkt 1). Jest to zgodne z ogólną zasadą, że – o ile nie umówiono się inaczej – odszkodowanie nie może być wyższe od poniesionej szkody (art. 824^1 § 1 Kodeksu cywilnego), natomiast marżę wyłączają z odszkodowania same OWU.",
+   "sources": [
+    "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24 października 2023 r., do ofert od 18.11.2023), § 2 pkt 29, § 7 ust. 3, § 7 ust. 6 pkt 1 i 2, § 18 ust. 1 pkt 6, § 19 ust. 2 pkt 1",
+    "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny, art. 824^1 § 1"
+   ]
+  },
+  {
+   "id": "q_001149",
+   "topic": "II.6",
+   "text": "W typowym ubezpieczeniu ryzyk budowlano-montażowych (CAR/EAR) co do zasady:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "możliwe jest objęcie ochroną odpowiedzialności cywilnej deliktowej i kontraktowej (najczęściej Sekcja/Dział II Warunków) wraz z czystymi stratami finansowymi"
+    },
+    {
+     "id": "o2",
+     "text": "możliwe jest objęcie ochroną odpowiedzialności cywilnej (najczęściej Sekcja/Dział II Warunków); w takim przypadku odpowiedzialność wzajemna (ang. Cross Liability) nie wymaga dodatkowego rozszerzenia"
+    },
+    {
+     "id": "o3",
+     "text": "suma ubezpieczenia w ubezpieczeniu mienia (najczęściej Sekcja/Dział I Warunków) powinna być określana w odniesieniu do obiektu w wysokości odpowiadającej kosztom odtworzenia"
+    },
+    {
+     "id": "o4",
+     "text": "straty lub szkody wynikłe z błędów projektowych mogą być włączone do umowy w drodze specjalnego rozszerzenia"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o4",
+   "whyCorrect": "CAR/EAR (Contractors' All Risks / Erection All Risks) to ubezpieczenie wszystkich ryzyk budowy i montażu: część I obejmuje mienie, czyli prace budowlano-montażowe, a część II odpowiedzialność cywilną. W podstawowym zakresie szkody spowodowane błędami projektowymi są wyłączone, np. w OWU wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA mówi o tym § 7 ust. 1 pkt 4. Te same OWU przewidują jednak Klauzulę nr 115 „Ubezpieczenie szkód powstałych wskutek błędów projektowych”. Za dodatkową składką rozszerza ona ochronę części I o szkody w pracach budowlano-montażowych spowodowane błędami projektowymi. Odszkodowanie pomniejsza się wtedy o koszty, które ubezpieczony i tak poniósłby na usunięcie błędu, gdyby wykrył go przed szkodą.",
+   "sources": [
+    "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 z 21 sierpnia 2008 r. ze zmianami, ostatnio uchwałą nr UZ/215/2018 z 6 lipca 2018 r., stosowane od 15.09.2018), § 7 ust. 1 pkt 4; Klauzula nr 115",
+    "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 z 21 sierpnia 2008 r. ze zmianami, ostatnio uchwałą nr UZ/215/2018 z 6 lipca 2018 r., stosowane od 15.09.2018), § 8 ust. 2 pkt 1; § 12 ust. 1; § 14 ust. 1 pkt 3; Klauzula nr 002"
+   ]
+  },
+  {
+   "id": "q_001151",
+   "topic": "II.6",
+   "text": "Zgodnie z prawem, obowiązkowe ubezpieczenie odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą obejmuje szkody:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "będące następstwem zabiegów chirurgii plastycznej lub zabiegów kosmetycznych, jeśli są udzielane w przypadkach będących następstwem wady wrodzonej, urazu, choroby lub następstwem jej leczenia"
+    },
+    {
+     "id": "o2",
+     "text": "polegające na zniszczeniu rzeczy"
+    },
+    {
+     "id": "o3",
+     "text": "powstałe wskutek działań wojennych"
+    },
+    {
+     "id": "o4",
+     "text": "polegające na zapłacie kar umownych"
+    }
+   ],
+   "examDates": [
+    "2024-09-17"
+   ],
+   "currentOptionId": "o1",
+   "whyCorrect": "Zakres tego ubezpieczenia określa rozporządzenie Ministra Finansów z 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC podmiotu wykonującego działalność leczniczą. Według § 2 ust. 3 ubezpieczenie OC obejmuje szkody będące następstwem zabiegów chirurgii plastycznej lub zabiegów kosmetycznych, jeśli są udzielane w przypadkach będących następstwem wady wrodzonej, urazu, choroby lub jej leczenia. Treść tej odpowiedzi jest prawie dosłownym cytatem z tego przepisu. Taki zabieg ma charakter leczniczy, a nie wyłącznie estetyczny, dlatego ustawodawca objął go obowiązkową ochroną. Zgodnie z § 2 ust. 4 ubezpieczyciel nie może umownie ograniczyć tego zakresu.",
+   "sources": [
+    "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą (Dz.U. 2019 poz. 866; t.j. Dz.U. 2025 poz. 272), § 2 ust. 3",
+    "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą (Dz.U. 2019 poz. 866; t.j. Dz.U. 2025 poz. 272), § 2 ust. 2 pkt 2–4",
+    "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny, art. 483 § 1"
+   ]
+  },
+  {
+   "id": "q_001152",
+   "topic": "II.6",
+   "text": "Typowe ubezpieczenie mienia od wszystkich ryzyk, co do zasady, nie obejmuje:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "uszkodzenia przez kuny wełny mineralnej wypełniającej dach"
+    },
+    {
+     "id": "o2",
+     "text": "uszkodzenia maszyny podczas jej transportu wewnątrzzakładowego"
+    },
+    {
+     "id": "o3",
+     "text": "kosztów usunięcia zanieczyszczeń z gleby i jej rekultywację"
+    },
+    {
+     "id": "o4",
+     "text": "kosztów uprzątnięcia pozostałości po szkodzie (także rozbiórki i demontażu)"
+    }
+   ],
+   "examDates": [
+    "2024-07-02"
+   ],
+   "currentOptionId": "o3",
+   "whyCorrect": "Ubezpieczenie od wszystkich ryzyk (all risks) obejmuje każdą nagłą szkodę w mieniu, której OWU wprost nie wyłączają. Koszty usunięcia zanieczyszczeń gleby i rekultywacji, czyli przywrócenia gruntu do wcześniejszej użyteczności, należą do standardowych wyłączeń. Przykładowo w Ogólnych warunkach ubezpieczenia mienia od wszystkich ryzyk PZU SA § 5 ust. 4 pkt 1 pokrywa koszty uprzątnięcia pozostałości po szkodzie. Zastrzega jednak, że nie obejmują one „kosztów poniesionych na usunięcie zanieczyszczeń gleby, wody i powietrza oraz rekultywację gruntów”. Te same koszty wymienia § 19 ust. 3 pkt 5 wśród elementów, których odszkodowanie nie uwzględnia. Dodatkowo § 6 ust. 2 pkt 3 wyłącza szkody w glebie, a § 6 ust. 1 pkt 3 lit. d szkody będące następstwem zanieczyszczenia środowiska.",
+   "sources": [
+    "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24 października 2023 r., do ofert od 18.11.2023), § 5 ust. 4 pkt 1; § 19 ust. 3 pkt 5",
+    "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24 października 2023 r., do ofert od 18.11.2023), § 4 ust. 1; § 6 ust. 1 pkt 3 lit. d i pkt 8; § 6 ust. 2 pkt 3 i pkt 8; § 6 ust. 3 pkt 3 lit. a"
+   ]
+  },
+  {
+   "id": "q_001155",
+   "topic": "II.6",
+   "text": "Okoliczności mające wpływ na ustalenie wysokości składki ubezpieczeniowej, które wyszły na jaw po wysłaniu przez zakład ubezpieczeń informacji o obowiązkowym ubezpieczeniu budynków rolniczych na kolejny okres:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "mogą być podstawą do podwyższenia przez zakład ubezpieczeń składki ubezpieczeniowej"
+    },
+    {
+     "id": "o2",
+     "text": "powodują rozwiązanie umowy ubezpieczenia z mocy prawa"
+    },
+    {
+     "id": "o3",
+     "text": "uprawniają zakład ubezpieczeń do rozwiązania umowy ubezpieczenia"
+    },
+    {
+     "id": "o4",
+     "text": "nie mają wpływu na ewentualną podwyżkę składki ubezpieczeniowej"
+    }
+   ],
+   "examDates": [
+    "2024-07-02"
+   ],
+   "currentOptionId": "o1",
+   "whyCorrect": "Umowa obowiązkowego ubezpieczenia budynków rolniczych odnawia się automatycznie na kolejne 12 miesięcy, jeśli rolnik jej nie wypowie (art. 62 ust. 1 ustawy o ubezpieczeniach obowiązkowych), z wyjątkami z art. 62 ust. 2, np. gdy nie opłacono w całości składki za mijający okres. Najpóźniej 14 dni przed końcem okresu ubezpieczyciel wysyła informację o ubezpieczeniu na kolejny okres (art. 62 ust. 1b). Informacja ta zawiera wysokość składki i pouczenie, że składka może się zmienić, jeśli po jej wysłaniu wyjdą na jaw okoliczności mające wpływ na składkę (art. 62 ust. 1c pkt 2). Art. 62 ust. 1e stanowi wprost, że w takiej sytuacji zakład ubezpieczeń może odpowiednio zwiększyć składkę, uwzględniając te okoliczności. Wzywa wtedy ubezpieczającego do zapłaty podwyższonej składki.",
+   "sources": [
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych, art. 62 ust. 1e",
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych, art. 62 ust. 1b i ust. 1c pkt 2",
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych, art. 65",
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych, art. 62 ust. 1 i 2"
+   ]
+  },
+  {
+   "id": "q_001164",
+   "topic": "II.6",
+   "text": "Nieprawidłowe przeprowadzenia zabiegu operacyjnego jest przykładem triggera:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "act committed"
+    },
+    {
+     "id": "o2",
+     "text": "loss occurence"
+    },
+    {
+     "id": "o3",
+     "text": "loss manifestation"
+    },
+    {
+     "id": "o4",
+     "text": "claims made"
+    }
+   ],
+   "examDates": [
+    "2024-07-02"
+   ],
+   "currentOptionId": "o1",
+   "whyCorrect": "Trigger to zdarzenie, którego zajście w okresie ubezpieczenia uruchamia ochronę w ubezpieczeniu OC. Przy triggerze act committed (zasada czynu) liczy się chwila działania lub zaniechania ubezpieczonego, które wyrządziło szkodę, czyli np. moment błędu w trakcie zabiegu. Właśnie tak skonstruowane jest obowiązkowe OC podmiotów leczniczych. Zgodnie z § 2 ust. 1 rozporządzenia Ministra Finansów z 29 kwietnia 2019 r. ochrona obejmuje szkody „wyrządzone działaniem lub zaniechaniem ubezpieczonego, które miało miejsce w okresie trwania ochrony ubezpieczeniowej”. Nieprawidłowe przeprowadzenie zabiegu operacyjnego to typowy przykład takiego działania. Skutki dla pacjenta mogą ujawnić się dużo później, a mimo to odpowiada polisa z okresu, w którym operację wykonano.",
+   "sources": [
+    "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą (Dz.U. 2019 poz. 866; t.j. Dz.U. 2025 poz. 272), § 2 ust. 1",
+    "Ogólne warunki ubezpieczenia odpowiedzialności cywilnej ogólnej PZU SA (uchwała nr UZ/31/2025 z 11 marca 2025 r., dla ofert od 22.03.2025), § 6 pkt 30; Klauzula nr 4 ust. 3 (wypadek ubezpieczeniowy jako działanie lub zaniechanie ubezpieczonego)"
+   ]
+  },
+  {
+   "id": "q_001169",
+   "topic": "II.6",
+   "text": "Specjalistyczne ubezpieczenie odpowiedzialności za szkody w środowisku (tzw. ubezpieczenie środowiskowe) co do zasady:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "nie obejmuje ochroną ubezpieczeniową szkód w gruntach własnych spowodowanych działalnością ubezpieczonego"
+    },
+    {
+     "id": "o2",
+     "text": "obejmuje ochroną ubezpieczeniową szkody spowodowane przez wprowadzone do obrotu produkty ubezpieczonego"
+    },
+    {
+     "id": "o3",
+     "text": "obejmuje ochroną ubezpieczeniową szkody wynikłe ze stopniowej emisji zanieczyszczeń do gruntu spowodowanej działalnością ubezpieczonego"
+    },
+    {
+     "id": "o4",
+     "text": "nie obejmuje ochroną ubezpieczeniową szkód w gatunkach chronionych spowodowanych działalnością ubezpieczonego"
+    }
+   ],
+   "examDates": [
+    "2024-07-02"
+   ],
+   "currentOptionId": "o3",
+   "whyCorrect": "Zwykłe ubezpieczenie OC działalności wyłącza szkody wynikłe z zanieczyszczenia albo, po dokupieniu klauzuli, obejmuje je tylko wtedy, gdy przyczyna była nagła, niespodziewana i niezależna od woli ubezpieczającego (np. klauzula 10 OWU OC Chubb I/2026). Ubezpieczenie środowiskowe wypełnia tę lukę: obejmuje także zanieczyszczenia stopniowe, czyli powolne przenikanie substancji do gruntu lub wód przez dłuższy czas. Karta produktu Chubb wymienia ochronę „w przypadku nagłego, stopniowego i przypadkowego zanieczyszczenia”. OWU PPL I/2026 definiują stan zanieczyszczenia szeroko, m.in. jako wyciek, przeciek lub przedostanie się substancji do gruntu (pkt 2.14), bez wymogu nagłości. Dlatego szkody wynikłe ze stopniowej emisji zanieczyszczeń do gruntu spowodowanej działalnością ubezpieczonego są co do zasady objęte ochroną.",
+   "sources": [
+    "Chubb European Group SE Oddział w Polsce, Ogólne warunki ubezpieczenia z tytułu zanieczyszczenia środowiska naturalnego (PPL I/2026), obowiązujące od 13.02.2026, pkt 2.11, pkt 2.14, pkt 3.1 (Sekcja 1), pkt 9.2",
+    "Chubb, karta produktu „Ubezpieczenie z tytułu zanieczyszczenia środowiska naturalnego” (CPL), Kluczowa ochrona ubezpieczeniowa; Główne wyłączenia",
+    "Chubb European Group SE Oddział w Polsce, Ogólne warunki ubezpieczenia odpowiedzialności cywilnej (I/2026), obowiązujące od 13.02.2026, § 4 ust. 2 pkt 10; Załącznik nr 1, klauzula 10",
+    "Ustawa z dnia 13 kwietnia 2007 r. o zapobieganiu szkodom w środowisku i ich naprawie, art. 6 pkt 11 lit. a i c"
+   ]
+  },
+  {
+   "id": "q_001170",
+   "topic": "II.6",
+   "text": "Taryfy składek za obowiązkowe ubezpieczenie odpowiedzialności cywilnej przedsiębiorców wykonujących działalność z zakresu usługowego prowadzenia ksiąg rachunkowych ustala:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "Komisja Nadzoru Finansowego"
+    },
+    {
+     "id": "o2",
+     "text": "Minister Finansów"
+    },
+    {
+     "id": "o3",
+     "text": "zakład ubezpieczeń"
+    },
+    {
+     "id": "o4",
+     "text": "Krajowe Stowarzyszenie Biur Rachunkowych działające przy Ministrze Finansów"
+    }
+   ],
+   "examDates": [
+    "2024-07-02"
+   ],
+   "currentOptionId": "o3",
+   "whyCorrect": "Obowiązek zawarcia umowy OC przez przedsiębiorców usługowo prowadzących księgi rachunkowe wynika z art. 76h ust. 1 ustawy o rachunkowości. Szczegóły tego ubezpieczenia określa rozporządzenie Ministra Finansów z 6 listopada 2014 r. Jest to więc ubezpieczenie obowiązkowe w rozumieniu art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, czyli ubezpieczenie wynikające z przepisów odrębnej ustawy. Zgodnie z art. 8 ust. 1 tej ustawy taryfy oraz wysokość składek za ubezpieczenia obowiązkowe ustala zakład ubezpieczeń. Rozporządzenie określa tylko zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (10 000 euro na jedno zdarzenie, § 4 ust. 1), a nie składki.",
+   "sources": [
+    "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych, art. 4 pkt 4, art. 8 ust. 1",
+    "Ustawa z dnia 29 września 1994 r. o rachunkowości, art. 76h ust. 1 i 2",
+    "Rozporządzenie Ministra Finansów z dnia 6 listopada 2014 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorców wykonujących działalność z zakresu usługowego prowadzenia ksiąg rachunkowych, § 1, § 4 ust. 1"
+   ]
+  },
+  {
+   "id": "q_001176",
+   "topic": "II.6",
+   "text": "W typowym ubezpieczeniu OC członków zarządu (D&O), co do zasady, osobą ubezpieczoną może być osoba fizyczna będąca:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "wyłącznie odpowiedzialną za zarządzanie ryzykiem zgodności (ang. Compliance Officer) w spółce"
+    },
+    {
+     "id": "o2",
+     "text": "wyłącznie głównym księgowym w spółce"
+    },
+    {
+     "id": "o3",
+     "text": "wyłącznie współmałżonkiem lub spadkobiorcą członka zarządu lub rady nadzorczej spółki"
+    },
+    {
+     "id": "o4",
+     "text": "wszystkie odpowiedzi są prawidłowe"
+    }
+   ],
+   "examDates": [
+    "2024-07-02"
+   ],
+   "currentOptionId": "o4",
+   "whyCorrect": "Ogólne warunki ubezpieczeń D&O stosują szeroką definicję osoby ubezpieczonej. OWU Elite D&O Chubb (pkt 3.50) obejmują członków władz spółki, prokurentów, określonych pracowników (pkt 3.35) i wprost głównego księgowego, a także małżonka lub konkubenta oraz spadkobiercę w zakresie, w jakim z mocy prawa odpowiadają za działania ubezpieczonego. Podobnie OWU D&O Protect Colonnade obejmują osobę odpowiedzialną za księgi rachunkowe (§ 8 pkt 29 i 30) i chronią współmałżonków oraz spadkobierców (§ 6 ust. 6). Compliance officer, czyli osoba dbająca o zgodność działania spółki z przepisami, jest zwykle ubezpieczony, jeżeli pełni w spółce funkcję kierowniczą (lub, zależnie od OWU, nadzorczą). Pytanie jest sformułowane niezręcznie: słowo „wyłącznie” należy rozumieć tak, że do ochrony może wystarczyć pełnienie jednej z tych ról.",
+   "sources": [
+    "Chubb European Group SE Oddział w Polsce, Elite D&O – Ogólne Warunki Ubezpieczenia (wchodzą w życie 15 września 2023 r.), pkt 3.35, pkt 3.50",
+    "Colonnade Insurance S.A. Oddział w Polsce, D&O Protect – Ogólne warunki ubezpieczenia odpowiedzialności władz spółki (zatwierdzone 18.06.2024, stosowane do umów od 24.06.2024), § 6 ust. 6, § 8 pkt 29 i 30"
+   ]
+  },
+  {
+   "id": "q_001178",
+   "topic": "II.6",
+   "text": "Szkoda polegająca na utracie rzeczy wniesionych do hotelu i pozostawionych w pokoju hotelowym co do zasady:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "jest możliwa do pokrycia zakresem ubezpieczenia OC działalności (ogólnej) w drodze rozszerzenia zakresu odpowiedzialności o szkody w rzeczach ruchomych znajdujących się w pieczy lub pod kontrolą ubezpieczonego"
+    },
+    {
+     "id": "o2",
+     "text": "jest możliwa do pokrycia zakresem ubezpieczenia OC działalności (ogólnej) w drodze rozszerzenia zakresu odpowiedzialności o OC za produkt"
+    },
+    {
+     "id": "o3",
+     "text": "jest pokryta standardowym zakresem ubezpieczenia OC działalności (ogólnej)"
+    },
+    {
+     "id": "o4",
+     "text": "nie jest możliwa do pokrycia zakresem ubezpieczenia OC działalności (ogólnej)"
+    }
+   ],
+   "examDates": [
+    "2024-07-02"
+   ],
+   "currentOptionId": "o1",
+   "whyCorrect": "Utrzymujący zarobkowo hotel odpowiada za utratę lub uszkodzenie rzeczy wniesionych przez gościa, chyba że szkoda wynikła z właściwości rzeczy, siły wyższej albo wyłącznie z winy poszkodowanego lub osób z nim związanych (art. 846 § 1 k.c.), a rzeczą wniesioną jest m.in. rzecz znajdująca się w hotelu w czasie pobytu gościa (art. 846 § 2 k.c.). Standardowy zakres OC działalności wyłącza jednak mienie w pieczy lub pod kontrolą ubezpieczonego (np. § 8 pkt 4 OWU OC Warty C7653). Można to zmienić rozszerzeniem: klauzula nr 4 Warty obejmuje szkody rzeczowe w takim mieniu, a szkoda rzeczowa to według tych OWU także utrata rzeczy (§ 2 pkt 14). Zakres klauzul trzeba jednak sprawdzić, bo np. klauzula 7 OWU OC Chubb obejmuje tylko uszkodzenie i zniszczenie, więc nie wystarczy na wypadek zaginięcia czy kradzieży; część ubezpieczycieli ma też osobną klauzulę OC hotelu za rzeczy gości (np. klauzula nr 15 TUW).",
+   "sources": [
+    "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny, art. 846 § 1 i 2",
+    "TUiR „Warta” S.A., Ogólne warunki ubezpieczenia odpowiedzialności cywilnej działalności, symbol C7653, obowiązujące od 17 maja 2026 r., § 2 pkt 14, § 8 pkt 4, Załącznik nr 1 klauzula nr 4",
+    "TUW „TUW”, Ogólne warunki ubezpieczenia odpowiedzialności cywilnej WU-09.05, stosowane do umów od 17 kwietnia 2025 r., Klauzula nr 15 ust. 1",
+    "Chubb European Group SE Oddział w Polsce, Ogólne warunki ubezpieczenia odpowiedzialności cywilnej (I/2026), obowiązujące od 13.02.2026, Załącznik nr 1, klauzula 7 pkt 1"
+   ]
+  },
+  {
+   "id": "q_001181",
+   "topic": "II.6",
+   "text": "Typowe ubezpieczenie maszyn od awarii (ang. Machinery Breakdown), co do zasady, obejmuje ochroną ubezpieczeniową:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "maszyny wyłącznie w trakcie ich pracy lub postoju"
+    },
+    {
+     "id": "o2",
+     "text": "szkody w takich częściach maszyny jak ostrza i wiertła"
+    },
+    {
+     "id": "o3",
+     "text": "szkody spowodowane wpadnięciem maszyny do wykopu na placu budowy"
+    },
+    {
+     "id": "o4",
+     "text": "szkody w maszynach wynikające z wad produkcyjnych (np. błędów projektowych lub konstrukcyjnych)"
+    }
+   ],
+   "examDates": [
+    "2024-07-02"
+   ],
+   "currentOptionId": "o4",
+   "whyCorrect": "Ubezpieczenie maszyn od awarii (Machinery Breakdown) chroni przede wszystkim przed nagłymi szkodami z przyczyn wewnętrznych i z błędów obsługi. OWU PZU maszyn od awarii (§ 3) wymieniają wprost wady produkcyjne, czyli błędy w projektowaniu lub konstrukcji, wadliwy materiał oraz niewykryte wady fabryczne. OWU Chubb (§ 5 ust. 1) również obejmują wady materiałowe i wykonawcze oraz błędy konstrukcyjne. Trzeba pamiętać, że szkody, za które odpowiada producent lub dostawca, np. w ramach gwarancji, są zwykle wyłączone (PZU § 4 pkt 6, Chubb § 7 ust. 1 pkt 2).",
+   "sources": [
+    "PZU SA, Ogólne warunki ubezpieczenia maszyn, urządzeń i aparatów technicznych od awarii dla jednostek prowadzących działalność gospodarczą (uchwała UZ/432/2007, ze zmianami do UZ/215/2018 z 6.07.2018 r.), § 2 ust. 3 i 4, § 3, § 4 pkt 3 i 6",
+    "PZU SA, Ogólne warunki ubezpieczenia maszyn i sprzętu budowlanego od uszkodzeń (uchwała UZ/432/2007, ze zmianami do UZ/215/2018 z 6.07.2018 r.), § 5 ust. 2 pkt 1",
+    "Chubb European Group SE Oddział w Polsce, Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), stosowane do umów od 13.02.2026, § 5 ust. 1, § 7 ust. 1 pkt 2 i 9"
+   ]
+  }
+ ]
+}

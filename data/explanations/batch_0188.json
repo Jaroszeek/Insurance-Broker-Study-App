@@ -127,12 +127,12 @@
    "id": "q_001809",
    "officialOptionId": "o3",
    "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "obsolete",
+   "statusNote": "Kwota bazowa z art. 272 ust. 1 pkt 2 ustawy została zwaloryzowana z 3 700 000 do 4 000 000 euro i ma zastosowanie od początku roku obrotowego następującego po ogłoszeniu komunikatu.",
+   "reviewNote": "Poprawka po kontroli końcowej: Po egzaminie komunikat KNF (Dz. Urz. KNF 2022 poz. 23) podniósł próg z 3 700 000 do 4 000 000 euro, a takiej kwoty nie ma wśród odpowiedzi.",
    "explanation": {
     "summary": "Ustawa wymienia dla zakładu działu II prowadzącego działalność choćby w jednej z grup 10–15 kwotę 3 700 000 euro, lecz po waloryzacji (podwyższeniu o inflację) ogłoszonej przez KNF obowiązujący dziś próg to równowartość w złotych 4 000 000 euro.",
-    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 2 ustawy wymienia kwotę 3 700 000 euro dla zakładów działu II, które działają w co najmniej jednej z grup 10–15, i właśnie o tę ustawową kwotę chodzi w poprawnej odpowiedzi. Grupy 10–13, czyli ubezpieczenia odpowiedzialności cywilnej (OC), należą do tego przedziału. Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 4 000 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Odpowiedź o 3 700 000 euro to więc kwota sprzed waloryzacji, a w praktyce stosuje się dziś 4 000 000 euro.",
+    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 2 ustawy wymienia kwotę 3 700 000 euro dla zakładów działu II, które działają w co najmniej jednej z grup 10–15, i tę właśnie ustawową kwotę wskazuje klucz KNF. Grupy 10–13, czyli ubezpieczenia odpowiedzialności cywilnej (OC), należą do tego przedziału. Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 4 000 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Klucz KNF (3 700 000 euro) był więc poprawny w dniu egzaminu, ale dziś żadna z odpowiedzi nie podaje obowiązującego progu, który wynosi 4 000 000 euro.",
     "whyOthersWrong": {
      "o1": "Równowartość 3 600 000 euro to zapisana w ustawie kwota dla zakładów reasekuracji innych niż wewnętrzne (art. 272 ust. 1 pkt 4), po waloryzacji (podwyższeniu o inflację) 3 900 000 euro. Wewnętrzny zakład reasekuracji to taki, którego właścicielem (akcjonariuszem lub udziałowcem) jest firma spoza sektora finansowego albo podmiot finansowy niebędący ubezpieczycielem ani reasekuratorem lub niewchodzący w skład grupy z takimi zakładami, a jego celem jest reasekurowanie wyłącznie ryzyk właścicieli lub podmiotów z jego grupy (art. 3 ust. 1 pkt 53b). Kwota ta nie dotyczy zakładów ubezpieczeń działu II.",
      "o2": "Równowartość 2 500 000 euro to zapisana w ustawie kwota dla zakładów działu II działających wyłącznie w grupach 1–9 i 16–18 (art. 272 ust. 1 pkt 1), dziś po waloryzacji 2 700 000 euro. Działalność w grupach 10–13 oznacza wyższy próg.",
@@ -144,39 +144,45 @@
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 272 ust. 1 pkt 2",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 272 ust. 2–4 i 6",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "załącznik, dział II, grupy 10–15",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego (Dz. Urz. KNF 2022 poz. 23)",
       "slug": null,
       "provision": "pkt 1 i 2",
       "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 3 ust. 1 pkt 53b",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
-   "lawChange": null,
+   "lawChange": {
+    "amendingAct": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego",
+    "reference": "Dz. Urz. KNF 2022 poz. 23, pkt 1 ppkt 2 i pkt 2",
+    "effectiveDate": "2023-01-01",
+    "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
+    "description": "Kwota bazowa z art. 272 ust. 1 pkt 2 ustawy została zwaloryzowana z 3 700 000 do 4 000 000 euro i ma zastosowanie od początku roku obrotowego następującego po ogłoszeniu komunikatu."
+   },
    "review": {
     "writer": "o3",
     "writerConfidence": "medium",
@@ -242,12 +248,12 @@
    "id": "q_001881",
    "officialOptionId": "o2",
    "currentOptionId": "o2",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "obsolete",
+   "statusNote": "Kwota bazowa z art. 272 ust. 1 pkt 1 ustawy została zwaloryzowana z 2 500 000 do 2 700 000 euro i ma zastosowanie od początku roku obrotowego następującego po ogłoszeniu komunikatu.",
+   "reviewNote": "Poprawka po kontroli końcowej: Po egzaminie komunikat KNF (Dz. Urz. KNF 2022 poz. 23) podniósł próg z 2 500 000 do 2 700 000 euro, a takiej kwoty nie ma wśród odpowiedzi.",
    "explanation": {
     "summary": "Ustawa wymienia dla zakładu działu II działającego wyłącznie w grupach 1–9 i 16–18 kwotę 2 500 000 euro, lecz po waloryzacji (podwyższeniu o inflację) ogłoszonej przez KNF obowiązujący dziś próg to równowartość w złotych 2 700 000 euro.",
-    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 1 ustawy wymienia dla zakładów działających wyłącznie w grupach 1–9 oraz 16–18 działu II kwotę 2 500 000 euro i właśnie o tę ustawową kwotę chodzi w poprawnej odpowiedzi. Grupy 16–18 to ubezpieczenia ryzyk finansowych, ochrony prawnej oraz pomocy w podróży (assistance). Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 2 700 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Odpowiedź o 2 500 000 euro to więc kwota sprzed waloryzacji, a w praktyce stosuje się dziś 2 700 000 euro.",
+    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 1 ustawy wymienia dla zakładów działających wyłącznie w grupach 1–9 oraz 16–18 działu II kwotę 2 500 000 euro i tę właśnie ustawową kwotę wskazuje klucz KNF. Grupy 16–18 to ubezpieczenia ryzyk finansowych, ochrony prawnej oraz pomocy w podróży (assistance). Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 2 700 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Klucz KNF (2 500 000 euro) był więc poprawny w dniu egzaminu, ale dziś żadna z odpowiedzi nie podaje obowiązującego progu, który wynosi 2 700 000 euro.",
     "whyOthersWrong": {
      "o1": "Kwoty 2 600 000 euro nie ma ani w ustawie, ani w komunikacie KNF. Dla tych grup ustawa wymienia 2 500 000 euro, a po waloryzacji obowiązuje 2 700 000 euro.",
      "o3": "Równowartość 3 700 000 euro to zapisana w ustawie kwota dla zakładów działu II działających w którejkolwiek z grup 10–15 oraz dla zakładów działu I (art. 272 ust. 1 pkt 2 i 3), dziś po waloryzacji 4 000 000 euro. Grupy 16–18 do grup 10–15 nie należą.",
@@ -259,39 +265,45 @@
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 272 ust. 1 pkt 1",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 272 ust. 2–4",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "załącznik, dział II, grupy 16–18",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego (Dz. Urz. KNF 2022 poz. 23)",
       "slug": null,
       "provision": "pkt 1 i 2",
       "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 3 ust. 1 pkt 53b",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
-   "lawChange": null,
+   "lawChange": {
+    "amendingAct": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego",
+    "reference": "Dz. Urz. KNF 2022 poz. 23, pkt 1 ppkt 1 i pkt 2",
+    "effectiveDate": "2023-01-01",
+    "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
+    "description": "Kwota bazowa z art. 272 ust. 1 pkt 1 ustawy została zwaloryzowana z 2 500 000 do 2 700 000 euro i ma zastosowanie od początku roku obrotowego następującego po ogłoszeniu komunikatu."
+   },
    "review": {
     "writer": "o2",
     "writerConfidence": "medium",
@@ -486,12 +498,12 @@
    "id": "q_002064",
    "officialOptionId": "o1",
    "currentOptionId": "o1",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "obsolete",
+   "statusNote": "Kwota bazowa z art. 272 ust. 1 pkt 1 ustawy została zwaloryzowana z 2 500 000 do 2 700 000 euro i ma zastosowanie od początku roku obrotowego następującego po ogłoszeniu komunikatu.",
+   "reviewNote": "Poprawka po kontroli końcowej: Po egzaminie komunikat KNF (Dz. Urz. KNF 2022 poz. 23) podniósł próg z 2 500 000 do 2 700 000 euro, a takiej kwoty nie ma wśród odpowiedzi.",
    "explanation": {
     "summary": "Ustawa wymienia dla zakładu działu II działającego wyłącznie w grupach 1–9 i 16–18 kwotę 2 500 000 euro, lecz po waloryzacji (podwyższeniu o inflację) ogłoszonej przez KNF obowiązujący dziś próg to równowartość w złotych 2 700 000 euro.",
-    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 1 ustawy wymienia dla zakładów działających wyłącznie w grupach 1–9 oraz 16–18 działu II kwotę 2 500 000 euro i właśnie o tę ustawową kwotę chodzi w poprawnej odpowiedzi. Grupy 1–9 to m.in. ubezpieczenia wypadku i choroby, casco pojazdów, ładunków w transporcie (cargo) oraz mienia od ognia, żywiołów i kradzieży. Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 2 700 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Odpowiedź o 2 500 000 euro to więc kwota sprzed waloryzacji, a w praktyce stosuje się dziś 2 700 000 euro.",
+    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 1 ustawy wymienia dla zakładów działających wyłącznie w grupach 1–9 oraz 16–18 działu II kwotę 2 500 000 euro i tę właśnie ustawową kwotę wskazuje klucz KNF. Grupy 1–9 to m.in. ubezpieczenia wypadku i choroby, casco pojazdów, ładunków w transporcie (cargo) oraz mienia od ognia, żywiołów i kradzieży. Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 2 700 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Klucz KNF (2 500 000 euro) był więc poprawny w dniu egzaminu, ale dziś żadna z odpowiedzi nie podaje obowiązującego progu, który wynosi 2 700 000 euro.",
     "whyOthersWrong": {
      "o2": "Równowartość 3 600 000 euro to zapisana w ustawie kwota dla zakładów reasekuracji innych niż wewnętrzne (art. 272 ust. 1 pkt 4), po waloryzacji (podwyższeniu o inflację) 3 900 000 euro. Wewnętrzny zakład reasekuracji to taki, którego właścicielem (akcjonariuszem lub udziałowcem) jest firma spoza sektora finansowego albo podmiot finansowy niebędący ubezpieczycielem ani reasekuratorem lub niewchodzący w skład grupy z takimi zakładami, a jego celem jest reasekurowanie wyłącznie ryzyk właścicieli lub podmiotów z jego grupy (art. 3 ust. 1 pkt 53b). Kwota ta nie dotyczy zakładów ubezpieczeń działu II.",
      "o3": "Równowartość 3 700 000 euro to zapisana w ustawie kwota dla zakładów działu II działających w którejkolwiek z grup 10–15 oraz dla zakładów działu I (art. 272 ust. 1 pkt 2 i 3), dziś po waloryzacji 4 000 000 euro. Grupy 1–9 do grup 10–15 nie należą.",
@@ -503,39 +515,45 @@
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 272 ust. 1 pkt 1",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 272 ust. 2–4",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "załącznik, dział II, grupy 1–9",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego (Dz. Urz. KNF 2022 poz. 23)",
       "slug": null,
       "provision": "pkt 1 i 2",
       "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 3 ust. 1 pkt 53b",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
-   "lawChange": null,
+   "lawChange": {
+    "amendingAct": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego",
+    "reference": "Dz. Urz. KNF 2022 poz. 23, pkt 1 ppkt 1 i pkt 2",
+    "effectiveDate": "2023-01-01",
+    "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
+    "description": "Kwota bazowa z art. 272 ust. 1 pkt 1 ustawy została zwaloryzowana z 2 500 000 do 2 700 000 euro i ma zastosowanie od początku roku obrotowego następującego po ogłoszeniu komunikatu."
+   },
    "review": {
     "writer": "o1",
     "writerConfidence": "medium",

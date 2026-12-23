@@ -428,45 +428,57 @@
    "id": "q_000879",
    "officialOptionId": null,
    "currentOptionId": "o1",
-   "status": "needs_review",
-   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
-   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – Tekst rzetelnie zaznacza niejednolitość źródeł. Odpowiedź bez klucza KNF, oparta w zasadzie na jednym poradniku i klasycznym podziale: pozostawić „do sprawdzenia”.",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – Tekst rzetelnie zaznacza niejednolitość źródeł. Odpowiedź bez klucza KNF, oparta w zasadzie na jednym poradniku i klasycznym podziale: pozostawić „do sprawdzenia”. Poprawka po kontroli końcowej: Klucz KNF (m.in. 5.12.2023 r.) przypisuje wyłączenie odpowiedzialności za ubytki naturalne franszyzie redukcyjnej; franszyza integralna i warunkowa to to samo i tego celu nie realizują.",
    "explanation": {
-    "summary": "Według klasycznego podziału franszyz, aby wyłączyć odpowiedzialność za przewidywalne szkody, takie jak ubytki naturalne, stosuje się franszyzę redukcyjną, potrącaną z każdego odszkodowania.",
-    "whyCorrect": "Franszyza redukcyjna (bezwarunkowa) to określona w OWU lub umowie kwota albo procent, o który pomniejsza się każde odszkodowanie (OWU PZU mienia od ognia i innych żywiołów, § 2 pkt 16). Ubytki naturalne, np. parowanie, wysychanie czy rozsypywanie się towaru w transporcie, występują niemal zawsze i nie są zdarzeniem losowym, czyli przypadkowym i niepewnym. Potrącenie stałej części z każdego odszkodowania eliminuje tę przewidywalną część strat, a ubezpieczyciel pokrywa tylko to, co przekracza normalny ubytek. Poradnik rynkowy (Poradnik Przedsiębiorcy) podaje ubytki naturalne w transporcie (np. parowanie wody) właśnie jako przykład zastosowania franszyzy redukcyjnej. Ten sam cel widać w OWU, które wyłączają z odszkodowania wartość ubytków w granicach obowiązujących norm (OWU PZU, § 19 ust. 2 pkt 1). Źródła nie są jednak w pełni jednolite, bo część materiałów przypisuje franszyzie redukcyjnej także rolę zachęty do zapobiegania szkodom, typową dla udziału własnego.",
+    "summary": "Aby wyłączyć odpowiedzialność za przewidywalne straty, takie jak ubytki naturalne, stosuje się franszyzę redukcyjną, potrącaną z każdego odszkodowania.",
+    "whyCorrect": "Franszyza redukcyjna (bezwarunkowa) to określona w umowie lub ogólnych warunkach ubezpieczenia (OWU) kwota albo procent, o który pomniejsza się każde odszkodowanie (np. § 2 pkt 16 OWU PZU mienia od ognia i innych żywiołów). Ubytki naturalne, np. parowanie czy wysychanie towaru, są w dużej mierze przewidywalne, a więc nie mają pewnego charakteru losowego, czyli przypadkowego zdarzenia. Potrącenie stałej części z każdego odszkodowania usuwa tę przewidywalną część strat z odpowiedzialności ubezpieczyciela. KNF w kluczu do egzaminu brokerskiego (m.in. 5.12.2023 r.) wskazała, że franszyza redukcyjna w ubezpieczeniach transportowych ma na celu wyłączenie odpowiedzialności zakładu ubezpieczeń za ubytki naturalne i szkody wynikające z natury przewożonych rzeczy.",
     "whyOthersWrong": {
      "o2": "Franszyza integralna oznacza, że ubezpieczyciel nie płaci za szkody poniżej ustalonego progu, ale gdy szkoda go przekroczy, wypłaca ją w całości. Jej celem jest uniknięcie kosztownej likwidacji drobnych szkód. Nie usuwa więc ubytków naturalnych z większych szkód, bo powyżej progu są one pokrywane w pełni.",
      "o3": "Franszyza warunkowa to tylko inna nazwa franszyzy integralnej: działa tak samo i ma ten sam cel, czyli wyeliminowanie drobnych szkód, a nie ubytków naturalnych.",
-     "o4": "Udział własny to część każdej szkody (zwykle procent), którą ubezpieczony pokrywa sam. W klasycznym podziale służy przede wszystkim temu, by zachęcić ubezpieczonego do dbałości o mienie i zapobiegania szkodom. Przy wyłączaniu ubytków naturalnych w klasycznym podziale wskazuje się franszyzę redukcyjną, choć granica między nią a udziałem własnym nie zawsze jest ostra."
+     "o4": "Udział własny to część szkody (często procent), którą ubezpieczony pokrywa sam, by był bardziej zainteresowany zapobieganiem szkodom; w praktyce bywa do franszyzy redukcyjnej podobny. Dla wyłączenia ubytków naturalnych KNF w kluczu wskazuje jednak franszyzę redukcyjną."
     },
     "sources": [
+     {
+      "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z zakresu ubezpieczenia z kluczem, egzamin brokerski 5.12.2023 r., zestaw I",
+      "slug": null,
+      "provision": "pyt. 99 „Franszyza redukcyjna w ubezpieczeniach transportowych ma na celu:”",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Zestaw_I_ubezpieczenia_05_87163.12_87163.2024_87163.pdf",
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
+     },
      {
       "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r., druk PZU SA 6C00/V)",
       "slug": null,
       "provision": "§ 2 pkt 16; § 19 ust. 2 pkt 1",
       "url": "https://www.pzu.pl/_fileserver/item/1549138",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
      },
      {
       "act": "Poradnik Przedsiębiorcy, G. Kocurek, „Franszyza integralna i redukcyjna a umowa ubezpieczenia” (sekcje „Franszyza redukcyjna” i „Franszyza integralna”)",
       "slug": null,
       "provision": "sekcja „Franszyza redukcyjna” (przykład ubytków naturalnych w transporcie)",
       "url": "https://poradnikprzedsiebiorcy.pl/-franszyza-integralna-i-redukcyjna-a-umowa-ubezpieczenia",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
      },
      {
       "act": "Politechnika Gdańska, Wydział Zarządzania i Ekonomii – materiały dydaktyczne „Statystyka ubezpieczeniowa, część 4” (franszyza i jej rodzaje)",
       "slug": null,
       "provision": "„Franszyza i jej rodzaje” – franszyza integralna (warunkowa) i redukcyjna (bezwarunkowa); „Funkcje franszyz”",
       "url": "https://zie.pg.edu.pl/documents/214262/41545113/Statystyka%20ubezpieczeniowa%20cz%C4%99%C5%9B%C4%87%204",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
      },
      {
       "act": "Infor.pl, A. Wiśniewska, „Czym jest franszyza redukcyjna i franszyza integralna?” (5.01.2012)",
       "slug": null,
       "provision": "cel franszyzy integralnej – wyeliminowanie likwidacji szkód drobnych",
       "url": "https://www.infor.pl/prawo/ubezpieczenia/ubezpieczenia-majatkowe/298831,Czym-jest-franszyza-redukcyjna-i-franszyza-integralna.html",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
      }
     ]
    },

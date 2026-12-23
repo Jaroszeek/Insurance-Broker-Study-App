@@ -106,12 +106,12 @@
    "id": "q_001539",
    "officialOptionId": "o2",
    "currentOptionId": "o2",
-   "status": "needs_review",
-   "statusNote": "Klucz KNF podaje 14 dni, ale dla umów ubezpieczenia ustawa daje konsumentowi 30 dni (art. 40 ust. 2 ustawy o prawach konsumenta). Na egzaminie to jedyna odpowiedź potwierdzająca prawo odstąpienia z ustawy.",
-   "reviewNote": "Poprawka po kontroli końcowej: termin 14 dni z klucza niezgodny z art. 40 ust. 2 ustawy o prawach konsumenta; żadna opcja nie podaje 30 dni; spójność z q_001143",
+   "status": "key_disputed",
+   "statusNote": "Prawo odstąpienia istnieje, ale termin 14 dni z klucza KNF jest błędny: przy umowie ubezpieczenia konsument ma 30 dni od poinformowania o zawarciu umowy lub od późniejszego potwierdzenia informacji (art. 40 ust. 2 ustawy o prawach konsumenta).",
+   "reviewNote": "Poprawka po kontroli końcowej: Art. 40 ust. 2 ustawy o prawach konsumenta (30 dni, tak samo w pierwotnym brzmieniu z 2014 r.) przeczy terminowi z klucza.",
    "explanation": {
-    "summary": "Od umowy obowiązkowego OC rolników zawartej na odległość konsument może odstąpić na podstawie art. 40 ustawy o prawach konsumenta. Ma na to 30 dni, a nie 14 dni, jak podaje odpowiedź uznana w kluczu.",
-    "whyCorrect": "Termin 14 dni od dnia zawarcia, podany w tej odpowiedzi, jest niezgodny z prawem: dla umów ubezpieczenia art. 40 ust. 2 ustawy o prawach konsumenta daje konsumentowi 30 dni od dnia poinformowania go o zawarciu umowy albo od dnia potwierdzenia informacji, jeżeli nastąpiło później. Termin 14 dni z art. 40 ust. 1 dotyczy innych umów o usługi finansowe. Odpowiedź wskazano, ponieważ zgadza się z kluczem egzaminu i jako jedyna potwierdza, że prawo odstąpienia wynika wprost z ustawy. Według art. 49 pkt 6 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK umowa OC rolników ulega rozwiązaniu z dniem odstąpienia przez ubezpieczającego w trybie art. 40 ustawy o prawach konsumenta, a art. 47 ust. 6 pkt 2 każe rolnikowi zawrzeć nową umowę najpóźniej w dniu takiego odstąpienia (obowiązek ubezpieczenia trwa dalej).",
+    "summary": "Konsument, który zawarł na odległość umowę obowiązkowego OC rolników, może od niej odstąpić w terminie 30 dni (art. 40 ust. 2 ustawy o prawach konsumenta), a nie 14 dni, jak podaje odpowiedź uznana w kluczu.",
+    "whyCorrect": "Spośród podanych możliwości tylko ta potwierdza, że ubezpieczającemu przysługuje ustawowe prawo odstąpienia, ale podany w niej termin 14 dni od dnia zawarcia umowy jest błędny. Dla umów ubezpieczenia art. 40 ust. 2 ustawy o prawach konsumenta daje konsumentowi 30 dni od dnia poinformowania go o zawarciu umowy albo od dnia potwierdzenia informacji, jeżeli nastąpiło to później. Termin 14 dni z art. 40 ust. 1 dotyczy innych umów o usługi finansowe. Prawo to przysługuje ubezpieczającemu będącemu konsumentem, czyli osobie fizycznej zawierającej umowę niezwiązaną bezpośrednio z jej działalnością gospodarczą lub zawodową (art. 22¹ Kodeksu cywilnego). Z dniem odstąpienia w tym trybie umowa OC rolników ulega rozwiązaniu (art. 49 pkt 6 ustawy o ubezpieczeniach obowiązkowych), a rolnik musi zawrzeć nową umowę najpóźniej w dniu odstąpienia (art. 47 ust. 6 pkt 2).",
     "whyOthersWrong": {
      "o1": "Twierdzenie, że prawo odstąpienia nie przysługuje, jest sprzeczne z art. 49 pkt 6 ustawy o ubezpieczeniach obowiązkowych, który przewiduje rozwiązanie umowy OC rolników z dniem odstąpienia w trybie art. 40 ustawy o prawach konsumenta. Wyjątki z art. 40 ust. 6 tej ustawy (np. ubezpieczenia podróżne i bagażowe zawarte na mniej niż 30 dni) nie dotyczą OC rolników zawieranego na 12 miesięcy.",
      "o3": "Prawo odstąpienia od umowy o usługi finansowe zawartej na odległość wynika bezpośrednio z ustawy (art. 40 ustawy o prawach konsumenta), a nie z postanowień umowy, więc nie zależy od tego, czy strony je w umowie zapisały.",
@@ -123,35 +123,42 @@
       "slug": "ustawa_prawa_konsumenta",
       "provision": "art. 40 ust. 1",
       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140000827",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
       "slug": "ustawa_prawa_konsumenta",
       "provision": "art. 40 ust. 2",
       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140000827",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
       "slug": "ustawa_prawa_konsumenta",
       "provision": "art. 40 ust. 6 pkt 3",
       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140000827",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
       "provision": "art. 49 pkt 6",
       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
       "provision": "art. 47 ust. 6 pkt 2",
       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 22¹",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
      }
     ]
    },

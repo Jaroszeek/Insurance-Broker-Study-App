@@ -6,14 +6,14 @@
    "officialOptionId": null,
    "currentOptionId": "o3",
    "status": "needs_review",
-   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
-   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź 19,5 mln zł jest najlepiej uzasadniona, ale źródła jej nie rozstrzygają: nie ma klucza KNF, a polskie OWU są rozbieżne. Według OWU Warty C8392 (§ 7 ust. 2 pkt 1 oraz § 5 ust. 5 pkt 3 i ust. 6 – limit ponad sumę ubezpieczenia) i OWU Chubb I/2026 (§ 9 ust. 1 pkt 1 i limit z klauzuli) suma ubezpieczenia wynosi 19 mln zł. Według wzorca IMIA (poz. 4 i „Total sum insured under Section 1”) i OWU InterRisk 2026 (§ 20 ust. 1 pkt 2) wynosi 19,5 mln zł. Proponowany status „confirmed” jest więc nieuzasadniony – właściwy to needs_review (tak też w notatkach fix2). Sprawdzono pobrane PDF (wszystkie URL zwracają HTTP 200 i PDF): IMIA E 111.3-E – Section 1 („provided a separate sum therefor has been entered in the Schedule”), Memo 1 (w tym zasada proporcji), Schedule Section 1 poz. 1, 4 i wiersz „Total sum insured under Section 1”, Section 2 „Third party liability”; InterRisk (uchwała 01/20/01/2026 z 20.01.2026) – § 15 ust. 1 („w tym roboty tymczasowe”), § 15 ust. 2 pkt 1, § 18 ust. 2 pkt 4, § 20 ust. 1 pkt 2 (cytat dosłowny), definicja kosztów uprzątnięcia (§ 2 pkt 8 – „stan umożliwiający naprawienie Szkody”, zgodna z opisem w nawiasie); Warta C8392 (od 17.05.2026) – § 2 ust. 2 pkt 40 („zarówno stałe, jak i tymczasowe”), § 5 ust. 5 pkt 3 (10% wartości szkody, maks. 500 000 zł), § 5 ust. 6 (ponad sumę ubezpieczenia); Chubb I/2026 (od 13.02.2026) – § 9 ust. 1 pkt 1, § 9 ust. 5, klauzula kosztów uprzątnięcia ust. 2. Wszystkie cytaty i numery są zgodne z tekstami. Błąd (major): tekst dwukrotnie przypisuje pytaniu treść, której ono nie zawiera, i w ten sposób przesądza sporny krok. W whyCorrect jest „pytanie podaje te koszty jako objęty ochroną składnik do wyliczenia sumy Sekcji I”, a we wpisie o 19 mln zł – „ale pytanie podaje je jako składnik sumy Sekcji I”. Pytanie mówi tylko, że koszty uprzątnięcia są „(objęte ochroną)”. Nie mówi, że wchodzą do sumy Sekcji I – właśnie o to pyta. W układzie Warty koszty objęte ochroną leżą poza sumą ubezpieczenia. Drobne: „ubezpieczane na pełną wartość kontraktu (Memo 1)” – Memo 1 mówi o pełnej wartości robót kontraktowych w chwili zakończenia budowy, łącznie z materiałami i elementami dostarczonymi przez inwestora (Schedule poz. 1.1 i 1.2; podobnie InterRisk § 18 ust. 2 pkt 1). Wpisy o 18 i 18,5 mln zł są poprawne. Forma jest poprawna: summary to 1 zdanie, whyCorrect – 6 zdań, bez odwołań do liter.",
+   "statusNote": "Ogólne warunki ubezpieczenia różnią się: gdy koszty uprzątnięcia mają osobny limit ponad sumę ubezpieczenia (np. Warta), suma wyniosłaby 19 mln zł, a 19,5 mln zł odpowiada wzorcowi polisy CAR organizacji IMIA. KNF nie opublikowała klucza.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź 19,5 mln zł jest najlepiej uzasadniona, ale źródła jej nie rozstrzygają: nie ma klucza KNF, a polskie OWU są rozbieżne. Według OWU Warty C8392 (§ 7 ust. 2 pkt 1 oraz § 5 ust. 5 pkt 3 i ust. 6 – limit ponad sumę ubezpieczenia) i OWU Chubb I/2026 (§ 9 ust. 1 pkt 1 i limit z klauzuli) suma ubezpieczenia wynosi 19 mln zł. Według wzorca IMIA (poz. 4 i „Total sum insured under Section 1”) i OWU InterRisk 2026 (§ 20 ust. 1 pkt 2) wynosi 19,5 mln zł. Proponowany status „confirmed” jest więc nieuzasadniony – właściwy to needs_review (tak też w notatkach fix2). Sprawdzono pobrane PDF (wszystkie URL zwracają HTTP 200 i PDF): IMIA E 111.3-E – Section 1 („provided a separate sum therefor has been entered in the Schedule”), Memo 1 (w tym zasada proporcji), Schedule Section 1 poz. 1, 4 i wiersz „Total sum insured under Section 1”, Section 2 „Third party liability”; InterRisk (uchwała 01/20/01/2026 z 20.01.2026) – § 15 ust. 1 („w tym roboty tymczasowe”), § 15 ust. 2 pkt 1, § 18 ust. 2 pkt 4, § 20 ust. 1 pkt 2 (cytat dosłowny), definicja kosztów uprzątnięcia (§ 2 pkt 8 – „stan umożliwiający naprawienie Szkody”, zgodna z opisem w nawiasie); Warta C8392 (od 17.05.2026) – § 2 ust. 2 pkt 40 („zarówno stałe, jak i tymczasowe”), § 5 ust. 5 pkt 3 (10% wartości szkody, maks. 500 000 zł), § 5 ust. 6 (ponad sumę ubezpieczenia); Chubb I/2026 (od 13.02.2026) – § 9 ust. 1 pkt 1, § 9 ust. 5, klauzula kosztów uprzątnięcia ust. 2. Wszystkie cytaty i numery są zgodne z tekstami. Błąd (major): tekst dwukrotnie przypisuje pytaniu treść, której ono nie zawiera, i w ten sposób przesądza sporny krok. W whyCorrect jest „pytanie podaje te koszty jako objęty ochroną składnik do wyliczenia sumy Sekcji I”, a we wpisie o 19 mln zł – „ale pytanie podaje je jako składnik sumy Sekcji I”. Pytanie mówi tylko, że koszty uprzątnięcia są „(objęte ochroną)”. Nie mówi, że wchodzą do sumy Sekcji I – właśnie o to pyta. W układzie Warty koszty objęte ochroną leżą poza sumą ubezpieczenia. Drobne: „ubezpieczane na pełną wartość kontraktu (Memo 1)” – Memo 1 mówi o pełnej wartości robót kontraktowych w chwili zakończenia budowy, łącznie z materiałami i elementami dostarczonymi przez inwestora (Schedule poz. 1.1 i 1.2; podobnie InterRisk § 18 ust. 2 pkt 1). Wpisy o 18 i 18,5 mln zł są poprawne. Forma jest poprawna: summary to 1 zdanie, whyCorrect – 6 zdań, bez odwołań do liter. Poprawka po kontroli końcowej: Pozostawiono needs_review, bo wzorzec IMIA i OWU InterRisk dają 19,5 mln zł, a konstrukcja OWU Warty 19 mln zł; usunięto przypisywanie pytaniu treści, której nie zawiera.",
    "explanation": {
     "summary": "W standardowym wzorcu polisy CAR łączna suma ubezpieczenia Sekcji I (ubezpieczenie mienia) obejmuje roboty kontraktowe – stałe i tymczasowe, razem z materiałami – oraz osobną sumę na objęte ochroną koszty uprzątnięcia pozostałości po szkodzie, czyli tutaj 18 + 1 + 0,5 = 19,5 mln zł.",
-    "whyCorrect": "Polisa CAR (Contractors' All Risks – ubezpieczenie budowy od wszystkich ryzyk) ma Sekcję I, czyli ubezpieczenie mienia związanego z budową, i Sekcję II, czyli odpowiedzialność cywilną wobec osób trzecich. We wzorcu polisy CAR udostępnianym przez IMIA (międzynarodowe stowarzyszenie ubezpieczycieli ryzyk inżynieryjnych; formularz E 111.3-E) pierwszą pozycją Sekcji I są roboty kontraktowe – stałe i tymczasowe, łącznie z materiałami do wbudowania – ubezpieczane na pełną wartość kontraktu (Memo 1), a roboty tymczasowe zaliczają do przedmiotu ubezpieczenia także OWU Warty (§ 2 ust. 2 pkt 40) i InterRisk (§ 15 ust. 1). Koszty uprzątnięcia pozostałości po szkodzie (rozbiórka, demontaż i wywóz zniszczonych elementów, aby można było naprawić szkodę) nie należą do wartości robót: według wzorca IMIA ubezpieczyciel zwraca je tylko wtedy, gdy wpisano dla nich osobną sumę, która jest pozycją 4 Sekcji I i wchodzi do wiersza „Total sum insured under Section 1”, czyli łącznej sumy ubezpieczenia Sekcji I. Podobnie OWU InterRisk z 2026 r. pokrywają te koszty pod warunkiem ustalenia w umowie „odrębnej sumy ubezpieczenia ponad wartość kontraktu” (§ 20 ust. 1 pkt 2, § 15 ust. 2 pkt 1). Nie wszystkie polskie OWU są tak zbudowane – w OWU Chubb koszty uprzątnięcia mają limit odpowiedzialności z klauzuli dodatkowej, a w OWU Warty ich limit (10% wartości szkody, najwyżej 500 000 zł) obowiązuje ponad sumę ubezpieczenia (§ 5 ust. 5 pkt 3 i ust. 6) – ale pytanie podaje te koszty jako objęty ochroną składnik do wyliczenia sumy Sekcji I, co odpowiada układowi wzorca. Łączna suma Sekcji I wynosi więc 18 mln zł (roboty stałe i materiały) + 1 mln zł (roboty tymczasowe) + 0,5 mln zł (koszty uprzątnięcia) = 19,5 mln zł.",
+    "whyCorrect": "Polisa CAR (Contractors' All Risks – ubezpieczenie budowy od wszystkich ryzyk) ma Sekcję I, czyli ubezpieczenie mienia związanego z budową, i Sekcję II, czyli odpowiedzialność cywilną wobec osób trzecich. We wzorcu polisy CAR udostępnianym przez IMIA (międzynarodowe stowarzyszenie ubezpieczycieli ryzyk inżynieryjnych; formularz E 111.3-E) pierwszą pozycją Sekcji I są roboty kontraktowe – stałe i tymczasowe, łącznie z materiałami do wbudowania – ubezpieczane na pełną wartość robót w chwili zakończenia budowy, także z materiałami dostarczonymi przez inwestora (Memo 1), a roboty tymczasowe zaliczają do przedmiotu ubezpieczenia także OWU Warty (§ 2 ust. 2 pkt 40) i InterRisk (§ 15 ust. 1). Koszty uprzątnięcia pozostałości po szkodzie (rozbiórka, demontaż i wywóz zniszczonych elementów, aby można było naprawić szkodę) nie należą do wartości robót: według wzorca IMIA ubezpieczyciel zwraca je tylko wtedy, gdy wpisano dla nich osobną sumę, która jest pozycją 4 Sekcji I i wchodzi do wiersza „Total sum insured under Section 1”, czyli łącznej sumy ubezpieczenia Sekcji I. Podobnie OWU InterRisk z 2026 r. pokrywają te koszty pod warunkiem ustalenia w umowie „odrębnej sumy ubezpieczenia ponad wartość kontraktu” (§ 20 ust. 1 pkt 2, § 15 ust. 2 pkt 1). Polskie OWU nie są tu jednolite – w OWU Chubb koszty uprzątnięcia obejmuje klauzula dodatkowa z własnym limitem, a w OWU Warty ich limit (10% wartości szkody, najwyżej 500 000 zł) działa ponad sumę ubezpieczenia (§ 5 ust. 5 pkt 3 i ust. 6), więc przy takiej konstrukcji suma wyniosłaby 19 mln zł; wynik 19,5 mln zł opiera się na układzie wzorca IMIA i OWU InterRisk. Łączna suma Sekcji I wynosi więc 18 mln zł (roboty stałe i materiały) + 1 mln zł (roboty tymczasowe) + 0,5 mln zł (koszty uprzątnięcia) = 19,5 mln zł.",
     "whyOthersWrong": {
      "o1": "Kwota 18 mln zł obejmuje tylko roboty stałe i materiały, a pomija roboty tymczasowe (1 mln zł) i objęte ochroną koszty uprzątnięcia (0,5 mln zł). Tak zaniżona suma robót kontraktowych oznacza niedoubezpieczenie, czyli sumę niższą od wymaganej, przez które odszkodowanie obniża się proporcjonalnie (wzorzec CAR IMIA, Memo 1; OWU Chubb § 9 ust. 5).",
-     "o2": "19 mln zł to tylko wartość robót kontraktowych, stałych i tymczasowych, z materiałami. Pomija 0,5 mln zł kosztów uprzątnięcia pozostałości, które według zadania są objęte ochroną; we wzorcu polisy CAR mają one osobną sumę w Sekcji I, wliczaną do jej łącznej sumy. Taka kwota pasowałaby do umowy, w której koszty uprzątnięcia pokrywa limit ponad sumę ubezpieczenia (jak w OWU Warty), ale pytanie podaje je jako składnik sumy Sekcji I.",
+     "o2": "19 mln zł to tylko wartość robót kontraktowych, stałych i tymczasowych, z materiałami. Pomija 0,5 mln zł kosztów uprzątnięcia pozostałości, które według zadania są objęte ochroną; we wzorcu polisy CAR mają one osobną sumę w Sekcji I, wliczaną do jej łącznej sumy. Taka kwota pasuje do umowy, w której koszty uprzątnięcia pokrywa limit ponad sumę ubezpieczenia (jak w OWU Warty), dlatego odpowiedź zależy od przyjętego wzorca.",
      "o4": "Kwota 18,5 mln zł dolicza koszty uprzątnięcia, ale pomija roboty tymczasowe za 1 mln zł. Roboty tymczasowe należą do pozycji „roboty kontraktowe” razem z robotami stałymi (wzorzec IMIA, poz. 1 Sekcji I; OWU InterRisk § 15 ust. 1), więc również muszą być ubezpieczone w Sekcji I."
     },
     "sources": [
@@ -22,28 +22,28 @@
       "slug": null,
       "provision": "Section 1 – Material damage (zwrot kosztów uprzątnięcia: „provided a separate sum therefor has been entered in the Schedule”); Memo 1 – Sums insured; Schedule, Section 1: poz. 1 „Contract works (permanent and temporary works, including all materials to be incorporated herein)”, poz. 4 „Clearance of debris”, „Total sum insured under Section 1”",
       "url": "https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlano-montażowych (CAR/EAR), uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.",
       "slug": null,
       "provision": "§ 15 ust. 1, § 15 ust. 2 pkt 1, § 18 ust. 2 pkt 4, § 20 ust. 1 pkt 2",
       "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-ryzyk-budowlanych-i-montazowych-od-02.2026.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu (symbol C8392), obowiązujące od 17 maja 2026 r.",
       "slug": null,
       "provision": "§ 2 ust. 2 pkt 40; § 5 ust. 5 pkt 3 i ust. 6",
       "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), dla umów zawieranych od 13 lutego 2026 r.",
       "slug": null,
       "provision": "§ 9 ust. 1 pkt 1, § 9 ust. 5; Klauzula ubezpieczenia kosztów uprzątnięcia pozostałości po szkodzie, ust. 2",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -122,10 +122,10 @@
    "currentOptionId": "o1",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Odpowiedź potwierdzona w OWU Chubb, InterRisk i PZU (klauzula 002); w wyjaśnieniu dodano tylko numer przepisu z definicją osoby trzeciej.",
    "explanation": {
     "summary": "Współubezpieczeni w jednej polisie CAR/EAR nie są dla siebie osobami trzecimi, więc ich wzajemne roszczenia obejmuje Sekcja II dopiero po rozszerzeniu polisy o klauzulę odpowiedzialności wzajemnej (cross liability, w polskich OWU zwykle klauzula 002).",
-    "whyCorrect": "Sekcja II polisy CAR/EAR obejmuje odpowiedzialność cywilną ubezpieczonych wobec osób trzecich, czyli podmiotów spoza grona ubezpieczonych (np. OWU Chubb I/2026, § 3 ust. 3). W OWU InterRisk definicja poszkodowanego (§ 2 pkt 25) wprost wyklucza strony kontraktu i osoby, na rzecz których zawarto ubezpieczenie. Inwestor, generalny wykonawca i podwykonawcy objęci tą samą polisą są współubezpieczonymi, więc bez dodatkowego postanowienia szkoda wyrządzona jednemu z nich przez drugiego nie jest szkodą osoby trzeciej. Klauzula 002 „Odpowiedzialność wzajemna” rozszerza Sekcję II o takie roszczenia – w OWU InterRisk „tak jakby każdy z ubezpieczonych podmiotów podpisał indywidualną umowę ubezpieczenia”. Klauzula ta nadal nie obejmuje szkód w mieniu, które jest lub mogło być ubezpieczone w Sekcji I, ani szkód osobowych pracowników (klauzula 002 w OWU Chubb, ust. 2, i w OWU InterRisk).",
+    "whyCorrect": "Sekcja II polisy CAR/EAR obejmuje odpowiedzialność cywilną ubezpieczonych wobec osób trzecich, czyli podmiotów spoza grona ubezpieczonych (np. OWU Chubb I/2026, § 2 pkt 3 i § 3 ust. 3). W OWU InterRisk definicja poszkodowanego (§ 2 pkt 25) wprost wyklucza strony kontraktu i osoby, na rzecz których zawarto ubezpieczenie. Inwestor, generalny wykonawca i podwykonawcy objęci tą samą polisą są współubezpieczonymi, więc bez dodatkowego postanowienia szkoda wyrządzona jednemu z nich przez drugiego nie jest szkodą osoby trzeciej. Klauzula 002 „Odpowiedzialność wzajemna” rozszerza Sekcję II o takie roszczenia – w OWU InterRisk „tak jakby każdy z ubezpieczonych podmiotów podpisał indywidualną umowę ubezpieczenia”. Klauzula ta nadal nie obejmuje szkód w mieniu, które jest lub mogło być ubezpieczone w Sekcji I, ani szkód osobowych pracowników (klauzula 002 w OWU Chubb, ust. 2, i w OWU InterRisk).",
     "whyOthersWrong": {
      "o2": "Mechanizm ten nie działa automatycznie: standardowo Sekcja II obejmuje tylko szkody osób trzecich, a odpowiedzialność wzajemna jest rozszerzeniem włączanym osobną klauzulą, za dodatkową składką i z własnym limitem (np. klauzula 002 w OWU PZU i InterRisk).",
      "o3": "Odrębne polisy OC każdego uczestnika budowy to inne rozwiązanie, a nie warunek, by współubezpieczeni mogli dochodzić roszczeń w ramach wspólnej polisy CAR/EAR. Ten cel osiąga się jedną klauzulą odpowiedzialności wzajemnej w tej samej polisie.",
@@ -135,23 +135,23 @@
      {
       "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), dla umów zawieranych od 13 lutego 2026 r.",
       "slug": null,
-      "provision": "§ 3 ust. 3; Klauzula 002 Odpowiedzialność wzajemna",
+      "provision": "§ 2 pkt 3; § 3 ust. 3; Klauzula 002 Odpowiedzialność wzajemna",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia ryzyk budowlanych (CAR)/montażowych (EAR), uchwała Zarządu nr 05/06/07/2021 z 6 lipca 2021 r.",
       "slug": null,
       "provision": "§ 2 pkt 25 i 58; Klauzula nr 002 dotycząca Sekcji II – Odpowiedzialność za zobowiązania wzajemne",
       "url": "https://interrisk.pl/wp-content/uploads/2021/09/owu-ryzyka-budowlano-montazowe_od-01.08.2021.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), uchwała nr UZ/415/2008 ze zm. (ostatnia: UZ/430/2015, dla umów od 1 stycznia 2016 r.)",
       "slug": null,
       "provision": "Klauzula nr 002 Odpowiedzialność cywilna wzajemna",
       "url": "https://www.pzu.pl/_fileserver/item/1505235",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -549,14 +549,14 @@
    "currentOptionId": "o4",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Odpowiedź potwierdzona w OWU Warty, Chubb i PZU oraz wzorcowej klauzuli 100; usunięto ocenę i dopowiedzenie bez źródła.",
    "explanation": {
     "summary": "W typowej polisie EAR szkody podczas prób i rozruchu montowanych maszyn są objęte ochroną tylko przez ograniczony czas – zwykle do 4 tygodni od rozpoczęcia prób, które następują bezpośrednio po zakończeniu montażu – a dłuższy okres można uzgodnić za dodatkową składką.",
-    "whyCorrect": "Polisa EAR (Erection All Risks – ubezpieczenie montażu od wszystkich ryzyk) chroni montowane maszyny i instalacje, a najbardziej ryzykownym etapem są próby gorące, czyli rozruch i ruch próbny pod pełnym obciążeniem lub z użyciem mediów, prowadzone bezpośrednio po zakończeniu montażu (OWU Warty C8392, § 2 ust. 2 pkt 37, 42 i 44; OWU Chubb § 2 pkt 17). W OWU Warty zakres ubezpieczenia obejmuje szkody w obiekcie montażowym w okresie prób gorących „maksymalnie 4 tygodnie” (§ 5 ust. 4 pkt 3 i klauzula podstawowa 100), liczone od rozpoczęcia prób, a ochrona ustaje po przekroczeniu liczby tygodni wskazanej w polisie (§ 25 ust. 6 pkt 3). Wydłużenie tego okresu jest możliwe za opłatą dodatkowej składki (§ 5 ust. 8 pkt 1), a dla mienia używanego ochrona kończy się już z chwilą rozpoczęcia prób gorących (§ 25 ust. 6 pkt 4). Ten sam limit 4 tygodni od rozpoczęcia prób przewiduje wzorcowa klauzula 100 (Endorsement 100) udostępniana przez IMIA oraz klauzule 100 w OWU Chubb i PZU (w PZU – gdy umowa nie wskazuje innego okresu). W OWU Chubb i PZU okres prób trzeba jednak włączyć tą klauzulą: bez niej ochrona obiektu montażowego kończy się z chwilą rozpoczęcia prób gorących (Chubb § 19 ust. 10 pkt 2), a szkody powstałe podczas rozruchu gorącego, prób lub testów są wyłączone (PZU § 7 ust. 1 pkt 7). Określenie „do 4 tygodni od zakończenia montażu” jest uproszczeniem: formalnie okres liczy się od rozpoczęcia prób, ale próby zaczynają się zaraz po zakończeniu montażu.",
+    "whyCorrect": "Polisa EAR (Erection All Risks – ubezpieczenie montażu od wszystkich ryzyk) chroni montowane maszyny i instalacje, a próby gorące to rozruch i ruch próbny pod pełnym obciążeniem lub z użyciem mediów, prowadzone bezpośrednio po zakończeniu montażu (OWU Warty C8392, § 2 ust. 2 pkt 37, 42 i 44; OWU Chubb § 2 pkt 17). W OWU Warty zakres ubezpieczenia obejmuje szkody w obiekcie montażowym w okresie prób gorących „maksymalnie 4 tygodnie” (§ 5 ust. 4 pkt 3 i klauzula podstawowa 100), liczone od rozpoczęcia prób, a ochrona ustaje po przekroczeniu liczby tygodni wskazanej w polisie (§ 25 ust. 6 pkt 3). Wydłużenie tego okresu jest możliwe za opłatą dodatkowej składki (§ 5 ust. 8 pkt 1), a dla mienia używanego ochrona kończy się już z chwilą rozpoczęcia prób gorących (§ 25 ust. 6 pkt 4). Ten sam limit 4 tygodni od rozpoczęcia prób przewiduje wzorcowa klauzula 100 (Endorsement 100, do polisy CAR) udostępniana przez IMIA oraz klauzule 100 w OWU Chubb i PZU (w PZU – gdy umowa nie wskazuje innego okresu). W OWU Chubb i PZU okres prób trzeba jednak włączyć tą klauzulą: bez niej ochrona obiektu montażowego kończy się z chwilą rozpoczęcia prób gorących (Chubb § 19 ust. 10 pkt 2), a szkody powstałe podczas rozruchu gorącego, prób lub testów są wyłączone (PZU § 7 ust. 1 pkt 7). Określenie „do 4 tygodni od zakończenia montażu” jest uproszczeniem: formalnie okres liczy się od rozpoczęcia prób, ale próby zaczynają się zaraz po zakończeniu montażu.",
     "whyOthersWrong": {
      "o1": "Ochrona w okresie prób jest ograniczona w czasie – typowo do 4 tygodni od ich rozpoczęcia (OWU Warty § 5 ust. 4 pkt 3 i § 25 ust. 6 pkt 3; klauzule 100 w OWU Chubb i PZU) – i kończy się najpóźniej z odbiorem lub oddaniem obiektu do eksploatacji (OWU Warty § 25 ust. 6 pkt 1).",
      "o2": "Nie są zawsze wyłączone: typowa polisa EAR obejmuje okres prób do 4 tygodni (w OWU Warty w zakresie z § 5 ust. 4 pkt 3, a w OWU Chubb i PZU po włączeniu klauzuli 100). Wyłączone pozostają m.in. próby mienia używanego (OWU Warty § 25 ust. 6 pkt 4; OWU Chubb, klauzula 100 ust. 3).",
-     "o3": "Ochrona obejmuje także próby gorące – rozruch i ruch próbny pod pełnym obciążeniem lub z użyciem mediów – tyle że przez ograniczony czas (np. OWU Warty § 5 ust. 4 pkt 3, OWU Chubb klauzula 100). Do etapu sprzed prób gorących, czyli m.in. prób „na zimno” (bez obciążenia i bez mediów), ochrona sprowadza się tylko w polisie bez okresu prób, np. w OWU Chubb lub PZU bez klauzuli 100 (Chubb § 19 ust. 10 pkt 2; PZU § 7 ust. 1 pkt 7), a nie w typowej polisie EAR."
+     "o3": "Ochrona obejmuje także próby gorące – rozruch i ruch próbny pod pełnym obciążeniem lub z użyciem mediów – tyle że przez ograniczony czas (np. OWU Warty § 5 ust. 4 pkt 3, OWU Chubb klauzula 100). Do etapu sprzed prób gorących, czyli m.in. prób „na zimno”, ochrona sprowadza się tylko w polisie bez okresu prób, np. w OWU Chubb lub PZU bez klauzuli 100 (Chubb § 19 ust. 10 pkt 2; PZU § 7 ust. 1 pkt 7), a nie w typowej polisie EAR."
     },
     "sources": [
      {
@@ -564,28 +564,28 @@
       "slug": null,
       "provision": "§ 2 ust. 2 pkt 37, 42 i 44; § 5 ust. 4 pkt 3; § 5 ust. 8 pkt 1; § 25 ust. 6 pkt 1, 3 i 4; Klauzula 100 – Ubezpieczenie Prób gorących, ust. 1 i 4",
       "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Budowy/Montażu od Wszystkich Ryzyk (I/2026), dla umów zawieranych od 13 lutego 2026 r.",
       "slug": null,
       "provision": "§ 2 pkt 17; § 19 ust. 10 pkt 2; Klauzula 100 Ubezpieczenie prób gorących urządzeń mechanicznych i instalacji, ust. 1 i 3",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR), uchwała nr UZ/415/2008 ze zm. (ostatnia: UZ/430/2015 z 23 grudnia 2015 r.)",
       "slug": null,
       "provision": "§ 7 ust. 1 pkt 7; Klauzula nr 100 Ubezpieczenie szkód w pracach budowlano-montażowych w wyniku rozruchu gorącego, prób lub testów",
       "url": "https://www.pzu.pl/_fileserver/item/1505235",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Endorsement 100 – Cover for testing of machinery and installations (wzorcowa klauzula, formularz E 270.0-E) udostępniona przez IMIA (International Association of Engineering Insurers)",
       "slug": null,
       "provision": "Endorsement 100 (okres prób „not beyond four weeks from the date of commencement of the test”; mienie używane – koniec ochrony z rozpoczęciem prób)",
       "url": "https://www.imia.com/wp-content/uploads/2023/07/100-Testing-of-machinery-and-installations.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

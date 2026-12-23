@@ -7,10 +7,10 @@
    "currentOptionId": "o3",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Próg 80% potwierdzony art. 22a ust. 1 i art. 109 ust. 4 ustawy o ubezpieczeniach obowiązkowych; doprecyzowano podstawę roszczeń o rentę z UFG.",
    "explanation": {
     "summary": "Zakład ubezpieczeń musi uprzedzić poszkodowanego lub uprawnionego z OC rolników (a także z OC komunikacyjnego), że suma gwarancyjna może się wyczerpać, gdy łączne wypłaty przekroczą 80% tej sumy.",
-    "whyCorrect": "Zgodnie z art. 22a ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK zakład ubezpieczeń informuje poszkodowanego lub uprawnionego z umowy ubezpieczenia, o której mowa w art. 4 pkt 1 lub 2, że określona w umowie suma gwarancyjna może się wyczerpać. Obowiązek powstaje, gdy łączna kwota wypłaconych odszkodowań lub innych świadczeń przekroczy 80% tej sumy. Art. 4 pkt 2 tej ustawy to właśnie ubezpieczenie OC rolników z tytułu posiadania gospodarstwa rolnego (pkt 1 to OC posiadaczy pojazdów mechanicznych). Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela. Razem z tą informacją zakład musi pouczyć o możliwości pozwania na podstawie art. 357¹ Kodeksu cywilnego, czyli o prośbę do sądu o zmianę umowy z powodu nadzwyczajnej zmiany okoliczności, oraz o możliwości zgłoszenia do UFG roszczeń o rentę (art. 22a ust. 2). Taki sam obowiązek informacyjny z progiem 80% ma Ubezpieczeniowy Fundusz Gwarancyjny (art. 109 ust. 4).",
+    "whyCorrect": "Zgodnie z art. 22a ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK zakład ubezpieczeń informuje poszkodowanego lub uprawnionego, że suma gwarancyjna (górna granica odpowiedzialności ubezpieczyciela) może się wyczerpać, gdy łączna kwota wypłaconych odszkodowań lub innych świadczeń przekroczy 80% tej sumy. Obowiązek dotyczy umów, o których mowa w art. 4 pkt 1 i 2, czyli OC posiadaczy pojazdów mechanicznych i OC rolników. Zakład informuje też o możliwości wystąpienia do sądu o ukształtowanie stosunku prawnego z umowy na podstawie art. 357¹ Kodeksu cywilnego (nadzwyczajna zmiana stosunków). Informuje również o możliwości zgłoszenia do UFG roszczeń o rentę na podstawie ustawy z 19 lipca 2019 r., która dotyczy wyczerpania sum gwarancyjnych ustalonych według przepisów sprzed 1 stycznia 2006 r. (art. 22a ust. 2). Taki sam próg 80% obowiązuje Ubezpieczeniowy Fundusz Gwarancyjny (art. 109 ust. 4).",
     "whyOthersWrong": {
      "o1": "Art. 22a ust. 1 nie przewiduje progu 5%. Informacja byłaby wtedy wysyłana niemal przy każdej wypłacie, a ustawa wymaga jej dopiero po przekroczeniu 80% sumy gwarancyjnej.",
      "o2": "Ustawa nie zna progu 10% w tej sprawie. „Jedna dziesiąta” pojawia się w art. 88 ust. 2 pkt 2, ale chodzi tam o opłatę za brak OC rolników (jedna dziesiąta minimalnego wynagrodzenia), a nie o ostrzeżenie przed wyczerpaniem sumy gwarancyjnej.",
@@ -22,21 +22,35 @@
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
       "provision": "art. 22a ust. 1 i 2",
       "url": "https://eli.gov.pl/eli/DU/2003/1152",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
       "provision": "art. 4 pkt 1 i 2",
       "url": "https://eli.gov.pl/eli/DU/2003/1152",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
       "provision": "art. 109 ust. 4",
       "url": "https://eli.gov.pl/eli/DU/2003/1152",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 88 ust. 2 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 357[1]",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -101,14 +115,14 @@
    "currentOptionId": "o1",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Utrzymano odpowiedź zgodną z kluczem KNF; treść potwierdzona w OWU KUKE „Europolisa” i w załączniku do ustawy o działalności ubezpieczeniowej (dział II, grupa 14). W wyjaśnieniu doprecyzowano nazwę cytowanych OWU.",
    "explanation": {
     "summary": "Ubezpieczenie kredytu kupieckiego chroni sprzedawcę przed brakiem zapłaty za towary lub usługi sprzedane z odroczonym terminem płatności, gdy kupujący stanie się niewypłacalny, i co do zasady nie pokrywa jako odszkodowania kar umownych, odsetek ani dodatkowych kosztów sprzedawcy, np. transportu.",
     "whyCorrect": "Kredyt kupiecki to odroczony termin zapłaty, który sprzedawca daje kupującemu za dostarczony towar lub usługę. Jego ubezpieczenie (ubezpieczenie należności handlowych) należy do grupy 14 działu II, czyli ubezpieczeń kredytu, w tym ogólnej niewypłacalności (załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Przykładowo OWU KUKE „Europolisa” (OWU to ogólne warunki ubezpieczenia) obejmują ryzyko całkowitego lub częściowego braku zapłaty należności, jeśli wynika on z prawnie stwierdzonej niewypłacalności kontrahenta (np. ogłoszenia upadłości), z faktycznie stwierdzonej niewypłacalności (bezskutecznej egzekucji) albo z braku zapłaty przez 90 dni od zgłoszenia sprawy do windykacji (§ 3 ust. 2); w pytaniu słowo „niewypłacalność” obejmuje w uproszczeniu także taki przedłużający się brak zapłaty, który OWU nazywają „opóźnieniem”. Te same OWU wyłączają tzw. należności uboczne: kary umowne, odsetki ustawowe i za opóźnienie, odszkodowania za zwłokę, a także różnice kursowe i koszty przelewów (§ 4 pkt 3–5). Jako odszkodowanie ubezpieczyciel pokrywa więc stratę na samej należności z faktury za towar lub usługę, gdy dłużnik nie płaci z tych powodów, a kar i odsetek nie pokrywa (koszty windykacji, czyli dochodzenia długu, oraz koszty sądowe w razie sporu z dłużnikiem rozliczają osobne postanowienia tych OWU, w określonych granicach – § 12).",
     "whyOthersWrong": {
      "o2": "Kary umowne i odsetki to należności uboczne, które OWU ubezpieczenia należności wyłączają z ochrony (np. § 4 pkt 3 OWU KUKE „Europolisa”). Ubezpieczyciel pokrywa należność główną, a nie dodatkowe roszczenia sprzedawcy wobec dłużnika.",
-     "o3": "Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane.",
-     "o4": "To ten sam zbyt szeroki zakres, tylko bez słowa „wyłącznie”. Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane."
+     "o3": "Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1 OWU KUKE „Europolisa”, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane.",
+     "o4": "To ten sam zbyt szeroki zakres, tylko bez słowa „wyłącznie”. Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1 OWU KUKE „Europolisa”, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane."
     },
     "sources": [
      {
@@ -116,14 +130,14 @@
       "slug": null,
       "provision": "§ 1 (definicje „Należność”, „Szkoda”), § 2 ust. 1, § 3 ust. 1 i 2, § 4 pkt 3–5 i 15, § 12",
       "url": "https://api.kuke.com.pl/file/download/03671417-8d32-11ee-975e-00abcd082070",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "załącznik, dział II, grupa 14",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -148,9 +162,9 @@
    "currentOptionId": "o1",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Potwierdzono na podstawie § 2 rozporządzenia MF z 29 kwietnia 2019 r. Poprawiono nazwę ubezpieczonego podmiotu i uzupełniono jednostki redakcyjne w źródle.",
    "explanation": {
-    "summary": "Obowiązkowe OC podmiotu leczniczego obejmuje szkody po zabiegach chirurgii plastycznej lub kosmetycznych wykonanych z powodu wady wrodzonej, urazu, choroby lub jej leczenia, a nie obejmuje szkód w rzeczach.",
+    "summary": "Obowiązkowe OC podmiotu wykonującego działalność leczniczą obejmuje szkody po zabiegach chirurgii plastycznej lub kosmetycznych wykonanych z powodu wady wrodzonej, urazu, choroby lub jej leczenia, a nie obejmuje szkód w rzeczach.",
     "whyCorrect": "Ten zakres wynika z rozporządzenia Ministra Finansów z 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC podmiotu wykonującego działalność leczniczą. Jego § 2 ust. 3 wprost stanowi, że ubezpieczenie OC obejmuje szkody będące następstwem zabiegów chirurgii plastycznej lub zabiegów kosmetycznych, jeśli są udzielane w przypadkach będących następstwem wady wrodzonej, urazu, choroby lub jej leczenia. Chodzi więc o zabiegi z powodów medycznych, a nie czysto estetycznych. Co do zasady ubezpieczenie obejmuje szkody wynikające z udzielania świadczeń zdrowotnych albo z niezgodnego z prawem zaniechania ich udzielenia (§ 1 i § 2 ust. 1). Zakresu tego nie można ograniczyć w umowie (§ 2 ust. 4).",
     "whyOthersWrong": {
      "o2": "§ 2 ust. 2 pkt 2 rozporządzenia wyłącza z ubezpieczenia szkody polegające na uszkodzeniu, zniszczeniu lub utracie rzeczy, więc np. zgubienie rzeczy pacjenta nie jest objęte tym obowiązkowym OC.",
@@ -161,9 +175,9 @@
      {
       "act": "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą (t.j. Dz.U. 2025 poz. 272)",
       "slug": "rozp_2019_866",
-      "provision": "§ 2 ust. 2 pkt 1 i 2, § 2 ust. 3",
+      "provision": "§ 1, § 2 ust. 1, § 2 ust. 2 pkt 1 i 2, § 2 ust. 3 i 4",
       "url": "https://eli.gov.pl/eli/DU/2019/866",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

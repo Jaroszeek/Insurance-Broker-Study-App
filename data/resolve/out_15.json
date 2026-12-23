@@ -1,0 +1,363 @@
+{
+ "questions": [
+  {
+   "id": "q_000172",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Zasada proporcji polega na tym, że gdy mienie jest niedoubezpieczone, odszkodowanie za szkodę częściową obniża się w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia.",
+    "whyCorrect": "Niedoubezpieczenie oznacza, że suma ubezpieczenia (kwota z polisy, do której odpowiada ubezpieczyciel) jest niższa od faktycznej wartości mienia; zasada proporcji wynika wtedy z umowy i ogólnych warunków ubezpieczenia (OWU), czyli wzorca ustalanego przez ubezpieczyciela. Przy szkodzie częściowej wysokość szkody mnoży się przez iloraz sumy ubezpieczenia i wartości mienia: w przykładzie Rzecznika Finansowego budynek wart 2 mln zł ubezpieczono na 1 mln zł, szkoda wyniosła 500 000 zł, a wypłata 250 000 zł. Przy szkodzie całkowitej wypłatę i tak ogranicza suma ubezpieczenia, bo – jeżeli nie umówiono się inaczej – jest ona górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego), a np. OWU ryzyk budowy-montażu Warty C8392 wprost wyłączają wtedy zasadę proporcji (§ 8 ust. 11 pkt 2). KNF w kluczach do egzaminów brokerskich z 13.10.2020 r. i 26.09.2023 r. wskazała, że zasada proporcji ma zastosowanie przy ustalaniu odszkodowania za szkodę częściową. Część OWU (np. PZU i Chubb) formułuje proporcję bez podziału na rodzaje szkód, a w kluczu z 23.04.2024 r. KNF przyjęła też ogólne jej określenie bez takiego podziału, jednak spośród podanych tu odpowiedzi ta o szkodzie częściowej jest prawdziwa w obu ujęciach.",
+    "whyOthersWrong": {
+     "o1": "To ujęcie jest szersze niż stanowisko KNF: w kluczu do egzaminu z 13.10.2020 r. KNF odrzuciła odpowiedź, że zasada proporcji dotyczy zarówno szkody całkowitej, jak i częściowej, i wskazała tylko szkodę częściową. Część OWU (np. PZU, Chubb) formułuje wprawdzie proporcję bez rozróżnienia rodzaju szkody, ale gdy mienie zniszczono w całości (szkoda równa jego wartości), proporcja daje kwotę równą sumie ubezpieczenia, czyli to samo co limit z art. 824 § 1 k.c. (jeżeli nie umówiono się inaczej, suma ubezpieczenia jest górną granicą odpowiedzialności).",
+     "o3": "To opis zwrotu składki za okres niewykorzystanej ochrony, gdy umowa wygasa przed czasem (art. 813 § 1 k.c.), a nie skutków niedoubezpieczenia. Zasada proporcji dotyczy wysokości odszkodowania, nie składki.",
+     "o4": "Gdy niedoubezpieczone mienie zniszczono w całości, ubezpieczyciel wypłaca co do zasady sumę ubezpieczenia, bo – jeżeli nie umówiono się inaczej – jest ona górną granicą jego odpowiedzialności (art. 824 § 1 k.c.). Niektóre OWU, np. ryzyk budowy-montażu Warty C8392 (§ 8 ust. 11 pkt 2), wprost wyłączają wtedy zasadę proporcji, a tam, gdzie OWU nie rozróżniają rodzaju szkody, proporcja przy całkowitym zniszczeniu i tak daje kwotę równą sumie ubezpieczenia. Realne obniżenie odszkodowania następuje więc przy szkodach częściowych."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 813 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Rzecznik Finansowy – Oświadczenie Rzecznika Finansowego zawierające istotny pogląd dla sprawy (wzór; zasada proporcji przy niedoubezpieczeniu)",
+      "slug": null,
+      "provision": "część o systemie odpowiedzialności proporcjonalnej (szkoda całkowita a szkoda częściowa; proporcja dla obu rodzajów szkód)",
+      "url": "https://rf.gov.pl/wp-content/uploads/2024/04/zasada_proporcji_RF.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Rzecznik Finansowy – Ubezpieczenia w czasie inflacji (wrzesień 2023)",
+      "slug": null,
+      "provision": "pkt 12 „Zasada proporcji – czym jest i czy może być stosowana przez zakłady ubezpieczeń?” (przykład liczbowy)",
+      "url": "https://rf.gov.pl/wp-content/uploads/2024/04/Ubezpieczenia-w-czasie-inflacji.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (I/I-CAREAR/0526), obowiązujące od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 8 ust. 10 i ust. 11 pkt 2",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 11",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Chubb – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 20 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z kluczami odpowiedzi z zakresu ubezpieczenia, egzamin brokerski 13.10.2020 r., zestaw I",
+      "slug": null,
+      "provision": "pyt. 33 „Zasada proporcji ma zastosowanie w przypadku:” (odpowiedź wzorcowa: szkoda częściowa)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Pytania%20egzaminacyjne%20z%20kluczami%20odpowiedzi%20z%20zakresu%20ubezpieczenia%20zestaw%20I_71293.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z zakresu ubezpieczenia, egzamin brokerski 26.09.2023 r., zestaw I",
+      "slug": null,
+      "provision": "pyt. 45 „Zasada proporcji ma zastosowanie w przypadku:” (odpowiedź wzorcowa: szkoda częściowa w ubezpieczeniach majątkowych)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/26_09_2023_ubezpieczenia_zestaw_I_84163.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego – Pytania z kluczami odpowiedzi z zakresu ubezpieczenia, egzamin brokerski 23.04.2024 r., zestaw I",
+      "slug": null,
+      "provision": "pyt. 90 „Przy ustalaniu wysokości odszkodowania zasada proporcji:” (ogólne określenie bez podziału na rodzaje szkód)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Pytania_z_kluczami_odpowiedzi_z_zakresu_ubezpiezcen_zestaw_I_23_04_24_89123.pdf",
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
+     }
+    ]
+   },
+   "reason": "Klucze KNF z 2020 i 2023 r. do pytań o to samo wskazują szkodę częściową; potwierdzają to przykład Rzecznika Finansowego i OWU Warty C8392. Uwzględniono też klucz z 2024 r. i OWU bez rozróżnienia rodzaju szkody."
+  },
+  {
+   "id": "q_000399",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "W ogólnych warunkach ubezpieczenia mienia rabunek to zabór mienia z użyciem przemocy fizycznej wobec osoby albo groźby natychmiastowego jej użycia.",
+    "whyCorrect": "Ogólne warunki ubezpieczenia (OWU), czyli wzorce umów ustalane przez ubezpieczyciela, wyróżniają rabunek po tym, że sprawca działa przeciwko człowiekowi, a nie przeciwko zabezpieczeniom. Według § 2 pkt 24 OWU mienia od kradzieży z włamaniem i rabunku PZU rabunek to dokonanie albo usiłowanie zaboru mienia w celu przywłaszczenia z zastosowaniem przemocy fizycznej wobec ubezpieczonego lub jego pracowników bądź groźby natychmiastowego użycia przemocy fizycznej albo z doprowadzeniem tych osób do nieprzytomności lub bezbronności; rabunkiem jest też taki zabór dokonany przez sprawcę, który przemocą fizyczną lub groźbą jej natychmiastowego użycia zmusił osobę mającą klucze do otwarcia lokalu albo sam otworzył go zrabowanymi kluczami. Podobnie ust. 17.7 OWU kompleksowego ubezpieczenia mienia Generali (obowiązujących od 13 lutego 2026 r.) określa rabunek jako zabór mienia z miejsca ubezpieczenia przy użyciu siły lub groźby jej natychmiastowego użycia wobec ubezpieczającego (strony umowy ubezpieczenia) lub osób u niego zatrudnionych albo działających w jego imieniu lub na jego rzecz. Takie definicje są zbliżone do opisu rozboju z art. 280 § 1 Kodeksu karnego, czyli kradzieży z użyciem przemocy wobec osoby lub groźby natychmiastowego jej użycia albo z doprowadzeniem człowieka do stanu nieprzytomności lub bezbronności. O rabunku decyduje więc działanie skierowane przeciwko człowiekowi – przemoc, groźba jej natychmiastowego użycia albo (jak w OWU PZU) doprowadzenie do nieprzytomności lub bezbronności – a nie pokonanie zabezpieczeń ani wprowadzenie w błąd.",
+    "whyOthersWrong": {
+     "o2": "Kradzież po włamaniu do zamkniętego pomieszczenia to kradzież z włamaniem – odrębne ryzyko z własną definicją: zabór mienia z zamkniętego lokalu po usunięciu zabezpieczeń siłą lub narzędziami albo po ich otwarciu kluczem, który sprawca zdobył przez kradzież z włamaniem do innego lokalu albo w wyniku rabunku (w OWU Generali także po otwarciu kluczem podrobionym lub dopasowanym). Kradzieżą z włamaniem bywa też zabór dokonany przez sprawcę, który ukrył się w lokalu przed jego zamknięciem i zostawił ślady (§ 2 pkt 13 OWU PZU; ust. 17.3 OWU Generali, o ile ubezpieczający przy należytej staranności nie mógł tego wykryć, a ślady mogą służyć jako dowód). Cechą tego ryzyka jest pokonanie zabezpieczeń lub ukrycie się, a nie przemoc wobec osoby.",
+     "o3": "Oszustwo to doprowadzenie kogoś, w celu osiągnięcia korzyści majątkowej, do niekorzystnego rozporządzenia mieniem przez wprowadzenie w błąd albo wyzyskanie błędu lub niezdolności do należytego pojmowania działania (art. 286 § 1 k.k.), czyli bez użycia przemocy czy groźby, które wyróżniają rabunek. Oszustwo i wyłudzenie nie są rabunkiem i zwykle pozostają poza ochroną – np. ust. 10.2.1 pkt 8 OWU Generali wyłącza szkody spowodowane przez oszustwo i wyłudzenie.",
+     "o4": "Potajemne zabranie mienia bez przemocy i bez włamania to zwykła kradzież w rozumieniu art. 278 § 1 k.k. W ubezpieczeniach mienia nie jest ona ani rabunkiem, ani kradzieżą z włamaniem: OWU PZU wyłączają szkody z kradzieży bez włamania (§ 6 ust. 3 pkt 6), a w OWU Generali obejmuje ją dopiero dodatkowa Klauzula nr 6 o kradzieży zwykłej lub zuchwałej, czyli kradzieży bez sforsowania zabezpieczeń i bez przemocy lub groźby wobec osób. Rabunek wymaga działania przeciwko człowiekowi (przemocy, groźby albo doprowadzenia go do nieprzytomności lub bezbronności), więc samo niepostrzeżone zabranie rzeczy nim nie jest."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od kradzieży z włamaniem i rabunku PZU SA (uchwała nr UZ/9/2016 z 15.01.2016 r., ze zmianami z uchwały nr UZ/215/2018 z 6.07.2018 r.; do ofert od 15.09.2018 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 13 i 24; § 6 ust. 3 pkt 6",
+      "url": "https://www.pzu.pl/_fileserver/item/1513505",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ogólne warunki kompleksowego ubezpieczenia mienia Generali T.U. S.A. (obowiązujące od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "ust. 17.3 i 17.7; ust. 10.2.1 pkt 8; Załącznik nr 1 – Klauzula nr 6 (Ubezpieczenie kradzieży zwykłej i zuchwałej) ust. 1",
+      "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 6 czerwca 1997 r. – Kodeks karny",
+      "slug": "kodeks_karny",
+      "provision": "art. 278 § 1, art. 280 § 1, art. 286 § 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970880553",
+      "checkedOn": "2026-12-23"
+     }
+    ]
+   },
+   "reason": "Definicje w OWU PZU (§ 2 pkt 24) i Generali (ust. 17.7) są zgodne z odpowiedzią. Poprawiono opis oszustwa według art. 286 § 1 k.k. oraz opis kradzieży z włamaniem."
+  },
+  {
+   "id": "q_000633",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Przy szkodzie całkowitej niedoubezpieczonego budynku ubezpieczonego w wartości odtworzeniowej ubezpieczyciel wypłaca – jeżeli nie umówiono się inaczej – najwyżej sumę ubezpieczenia, tu 5 mln zł, bo szkoda liczona według kosztu odbudowy (8 mln zł) ją przekracza.",
+    "whyCorrect": "Budynek ubezpieczono w wartości odtworzeniowej, czyli według kosztu odbudowy nowego obiektu, więc szkodę liczy się bez potrącania zużycia (§ 18 ust. 1 pkt 1 OWU PZU; § 15 ust. 2 OWU Chubb) – przy szkodzie całkowitej wynosi ona 8 mln zł, a zużycie 20% nie wyklucza takiego ubezpieczenia (np. OWU Generali dopuszczają wartość odtworzeniową przy zużyciu do 50%, § 9 ust. 1 pkt 3). Jeżeli nie umówiono się inaczej, suma ubezpieczenia stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego; podobnie § 19 ust. 1 OWU PZU i § 27 ust. 2 OWU Generali), więc z 8 mln zł szkody ubezpieczyciel wypłaci najwyżej 5 mln zł. Budynek jest przy tym niedoubezpieczony (suma ubezpieczenia jest niższa od jego wartości), a OWU co do zasady przewidują wtedy zasadę proporcji, czyli obniżenie odszkodowania w stosunku sumy ubezpieczenia do wartości mienia (§ 19 ust. 11 OWU PZU; § 16 ust. 2 OWU Chubb; § 28 OWU Generali) – przy tej szkodzie całkowitej daje ona ten sam wynik: 8 mln × 5/8 = 5 mln zł. Przy szkodzie częściowej ta sama proporcja obniża odszkodowanie poniżej wysokości szkody (np. szkoda 2 mln zł × 5/8 = 1,25 mln zł), a w kluczu do pytania egzaminacyjnego z 13.10.2020 r. KNF jako przypadek zastosowania zasady proporcji wskazała właśnie szkodę częściową. Rachunek zakłada odbudowę budynku; przy rezygnacji z odbudowy niektóre OWU każą liczyć szkodę z potrąceniem zużycia, czyli według wartości rzeczywistej (§ 19 ust. 4 i 5 OWU PZU; § 15 ust. 2 OWU Chubb), ale pytanie tego nie zakłada.",
+    "whyOthersWrong": {
+     "o1": "4 mln zł wychodzi, gdy od wartości odtworzeniowej odejmie się zużycie (8 mln × 80% = 6,4 mln zł) i dopiero potem zastosuje proporcję 5/8. Przy ubezpieczeniu w wartości odtworzeniowej i odbudowie zużycia się nie potrąca, więc szkoda wynosi 8 mln zł, a skoro przekracza ona sumę ubezpieczenia, odszkodowanie to 5 mln zł. Tyle samo dałoby potrącenie 20% zużycia od sumy ubezpieczenia (5 mln × 80%), do czego również nie ma podstaw.",
+     "o2": "6,4 mln zł to wartość rzeczywista budynku (8 mln × 80%), a tu ubezpieczono go w wartości odtworzeniowej. Kwota ta przekracza też sumę ubezpieczenia 5 mln zł, która – jeżeli nie umówiono się inaczej – jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 KC).",
+     "o4": "8 mln zł to pełna wartość odtworzeniowa budynku. Jeżeli nie umówiono się inaczej, ubezpieczyciel odpowiada najwyżej do sumy ubezpieczenia, czyli 5 mln zł (art. 824 § 1 KC), a budynek był niedoubezpieczony."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami z uchwały nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 18 ust. 1 pkt 1; § 19 ust. 1, 4, 5 i 11",
+      "url": "https://pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026) – Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 15 ust. 2; § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 9 ust. 1 pkt 3; § 27 ust. 2; § 28",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z kluczami odpowiedzi z zakresu ubezpieczenia, egzamin brokerski 13.10.2020 r., zestaw I",
+      "slug": null,
+      "provision": "pyt. 33 „Zasada proporcji ma zastosowanie w przypadku:” (odpowiedź wzorcowa: szkoda częściowa)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Pytania%20egzaminacyjne%20z%20kluczami%20odpowiedzi%20z%20zakresu%20ubezpieczenia%20zestaw%20I_71293.pdf",
+      "checkedOn": "2026-12-23"
+     }
+    ]
+   },
+   "reason": "5 mln zł wynika z art. 824 § 1 k.c. i OWU dotyczących wartości odtworzeniowej. Poprawiono opis działania zasady proporcji."
+  },
+  {
+   "id": "q_000789",
+   "currentOptionId": "o1",
+   "status": "needs_review",
+   "statusNote": "KNF nie opublikowała klucza, a próg 17 m/s to przybliżenie: OWU podają najczęściej 17,5 m/s, niektóre 13,8 lub 15 m/s. Wskazana odpowiedź jest najbliższa praktyce.",
+   "lawChange": null,
+   "explanation": {
+    "summary": "Huragan definiują OWU, najczęściej w przeczytanych wzorcach jako wiatr o prędkości ok. 17–17,5 m/s (choć bywają progi od 13,8 m/s), a gdy brak pomiaru, zwykle można go wykazać rozmiarem szkód na miejscu lub w sąsiedztwie.",
+    "whyCorrect": "W ubezpieczeniach dobrowolnych próg wiatru ustalają ogólne warunki ubezpieczenia (OWU), czyli wzorce umów ubezpieczycieli; ustawowy próg 24 m/s dotyczy obowiązkowego ubezpieczenia budynków rolniczych (art. 67 ust. 2 pkt 2 ustawy o ubezpieczeniach obowiązkowych) i dotowanych ubezpieczeń upraw i zwierząt (art. 3 ust. 2 pkt 2 ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich). Próg 17,5 m/s przyjmują np. OWU InterRisk mienia od ognia (§ 2 ust. 1 pkt 10), WARTA DOM (§ 2 ust. 43) i Chubb (§ 6 ust. 6 pkt 5), a 17,2 m/s OWU ryzyk budowy – montażu Warty (§ 2 pkt 12). InterRisk i Chubb przy braku opinii lub potwierdzenia Instytutu Meteorologii i Gospodarki Wodnej (IMGW) pozwalają oprzeć się na stanie faktycznym i rozmiarze szkód. Progi nie są jednolite – np. PZU Dom przyjmuje 13,8 m/s (§ 2 pkt 17), a OWU nieruchomości UNIQA 15 m/s (§ 3 pkt 72 lit. j) – więc „17 m/s” należy rozumieć jako wartość przybliżoną. Spośród podanych odpowiedzi tylko ta z progiem 17 m/s (ok. 60 km/h) i dowodem z masowych szkód w okolicy odpowiada typowej konstrukcji tych definicji.",
+    "whyOthersWrong": {
+     "o2": "Tak wysokiego progu (30 m/s, ok. 108 km/h) nie ma w żadnym z przytoczonych OWU; jest on wyższy nawet od ustawowych 24 m/s dla budynków rolniczych. Przytoczone definicje nie wymagają też potwierdzenia akurat przez najbliższą stację, a część z nich przy braku danych pozwala oprzeć się na rozmiarze szkód.",
+     "o3": "5 m/s (ok. 18 km/h) to próg wielokrotnie niższy od przyjmowanych w przytoczonych OWU (13,8–17,5 m/s) i w ustawach (24 m/s), więc taki wiatr nie jest uznawany za huragan.",
+     "o4": "Przytoczone OWU nie zostawiają IMGW ustalania progu osobno dla każdego regionu, lecz same podają stałą prędkość wiatru. IMGW może jedynie dostarczyć danych lub potwierdzić, że taki wiatr wystąpił."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 67 ust. 2 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich",
+      "slug": "ustawa_ubezpieczenia_upraw",
+      "provision": "art. 3 ust. 2 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2005/1249",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych (uchwała nr 01/20/01/2026 z 20.01.2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 10",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia WARTA DOM, symbol C7177 (TUiR WARTA SA; obowiązują od 17.05.2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 43",
+      "url": "https://www.warta.pl/documents/oferta_dla_ciebie/OWU_Warta_Dom_C7177_int.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 6 ust. 6 pkt 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (stosowane do umów zawieranych od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 12",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia PZU Dom (uchwała nr UZ/218/2026 z 16.09.2026 r.; obowiązują od 1.10.2026 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 17",
+      "url": "https://www.pzu.pl/_fileserver/item/1576463",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia nieruchomości UNIQA Towarzystwo Ubezpieczeń S.A. (dla klientów mBanku), zatwierdzone uchwałą Zarządu nr 1/09/06/2026 z 9 czerwca 2026 r., stosowane od 19 czerwca 2026 r.",
+      "slug": null,
+      "provision": "§ 3 pkt 72 lit. j",
+      "url": "https://www.mbank.pl/pdf/ind/ubezpieczenia/nieruchomosci/owu-nieruchomosci-od-19-06-2026.pdf",
+      "checkedOn": "2026-12-23"
+     }
+    ]
+   },
+   "reason": "Żaden z przeczytanych OWU nie ma progu dokładnie 17 m/s (InterRisk 2026: 17,5 m/s; inne 13,8–17,5 m/s). Doprecyzowano wyjaśnienie i dodano źródło InterRisk."
+  },
+  {
+   "id": "q_000818",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Jeśli ubezpieczony nie zastosował wymaganych zabezpieczeń mienia, ubezpieczyciel może odmówić odszkodowania lub je zmniejszyć, ale tylko wtedy, gdy miało to wpływ na powstanie szkody lub jej rozmiar.",
+    "whyCorrect": "Kodeks cywilny nie reguluje wprost obowiązku zabezpieczenia mienia przed szkodą; wynika on z umowy i ogólnych warunków ubezpieczenia (OWU), które określają np. wymagane zamki, kraty czy alarmy. OWU Warty C0025 wyłączają odpowiedzialność za szkody w mieniu w obiektach zabezpieczonych niezgodnie z OWU, ale tylko gdy miało to wpływ na powstanie lub rozmiar szkody (§ 7 ust. 9). Gdy ubezpieczający nie dopełni obowiązków, Warta może odmówić odszkodowania w całości lub w części, jeśli miało to wpływ na powstanie szkody albo zwiększenie jej rozmiaru (§ 22 ust. 1 i 10). Podobnie OWU PZU mienia od wszystkich ryzyk: przy umyślnym lub rażąco niedbałym naruszeniu wymogów zabezpieczeń przeciwkradzieżowych PZU nie odpowiada za szkody powstałe „z tego powodu” (§ 13 ust. 2 pkt 2 i ust. 4). Kluczowy jest więc związek przyczynowy, czyli zależność między brakiem zabezpieczenia a szkodą. Jeśli złodziej wszedł np. przez wybitą ścianę, a brakujący zamek w drzwiach nie miał żadnego znaczenia, odmowa nie byłaby uzasadniona.",
+    "whyOthersWrong": {
+     "o1": "Wymagane zabezpieczenia są częścią warunków umowy i mają znaczenie dla odpowiedzialności ubezpieczyciela. Kradzież z włamaniem jest zwykle definiowana jako zabór po usunięciu zabezpieczeń wymaganych przez OWU (OWU Warty, § 6 ust. 1 pkt 1), a niezgodne zabezpieczenie może wyłączyć ochronę (§ 7 ust. 9).",
+     "o2": "Przytoczone postanowienia nie przewidują za brak zabezpieczeń doliczenia udziału własnego, czyli części szkody pokrywanej przez ubezpieczonego, lecz odmowę lub zmniejszenie odszkodowania, gdy naruszenie miało związek ze szkodą. OWU mogą przewidywać też inne skutki, np. według OWU Warty (§ 24 ust. 2) odszkodowanie pomniejsza się o udzieloną zniżkę w składce, gdy zabezpieczenia nie zadziałały wskutek umyślnie lub rażąco niedbale niewłaściwej eksploatacji.",
+     "o4": "Brak wymaganych zabezpieczeń nie powoduje nieważności umowy z mocy prawa. Kodeks cywilny przewiduje nieważność umowy ubezpieczenia np. wtedy, gdy zajście wypadku nie jest możliwe (art. 806 § 1 KC). Naruszenie obowiązków może najwyżej być ważnym powodem wypowiedzenia umowy przez ubezpieczyciela (art. 812 § 5 KC; OWU PZU, § 13 ust. 3) i wpływać na wypłatę odszkodowania."
+    },
+    "sources": [
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia od kradzieży z włamaniem i rabunku, symbol C0025 (tekst jednolity, obowiązuje od 1.03.2016 r.)",
+      "slug": null,
+      "provision": "§ 6 ust. 1 pkt 1; § 7 ust. 9; § 22 ust. 1 i 10; § 24 ust. 2",
+      "url": "https://warta.pl/documents/10157/11235493/WARTA%20OWU%20Mienie%20od%20kradziezy%20C0025_ipid.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r., druk PZU SA 6B10/IV)",
+      "slug": null,
+      "provision": "§ 13 ust. 2 pkt 2, ust. 3 i ust. 4",
+      "url": "https://www.pzu.pl/_fileserver/item/1549133",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 806 § 1; art. 812 § 5",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
+     }
+    ]
+   },
+   "reason": "Odpowiedź zgodna z OWU Warty C0025 i PZU. Zawężono twierdzenie o udziale własnym i dodano sankcję z § 24 ust. 2 OWU Warty."
+  },
+  {
+   "id": "q_000879",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Aby wyłączyć odpowiedzialność za przewidywalne straty, takie jak ubytki naturalne, stosuje się franszyzę redukcyjną, potrącaną z każdego odszkodowania.",
+    "whyCorrect": "Franszyza redukcyjna (bezwarunkowa) to określona w umowie lub ogólnych warunkach ubezpieczenia (OWU) kwota albo procent, o który pomniejsza się każde odszkodowanie (np. § 2 pkt 16 OWU PZU mienia od ognia i innych żywiołów). Ubytki naturalne, np. parowanie czy wysychanie towaru, są w dużej mierze przewidywalne, a więc nie mają pewnego charakteru losowego, czyli przypadkowego zdarzenia. Potrącenie stałej części z każdego odszkodowania usuwa tę przewidywalną część strat z odpowiedzialności ubezpieczyciela. KNF w kluczu do egzaminu brokerskiego (m.in. 5.12.2023 r.) wskazała, że franszyza redukcyjna w ubezpieczeniach transportowych ma na celu wyłączenie odpowiedzialności zakładu ubezpieczeń za ubytki naturalne i szkody wynikające z natury przewożonych rzeczy.",
+    "whyOthersWrong": {
+     "o2": "Franszyza integralna oznacza, że ubezpieczyciel nie płaci za szkody poniżej ustalonego progu, ale gdy szkoda go przekroczy, wypłaca ją w całości. Jej celem jest uniknięcie kosztownej likwidacji drobnych szkód. Nie usuwa więc ubytków naturalnych z większych szkód, bo powyżej progu są one pokrywane w pełni.",
+     "o3": "Franszyza warunkowa to tylko inna nazwa franszyzy integralnej: działa tak samo i ma ten sam cel, czyli wyeliminowanie drobnych szkód, a nie ubytków naturalnych.",
+     "o4": "Udział własny to część szkody (często procent), którą ubezpieczony pokrywa sam, by był bardziej zainteresowany zapobieganiem szkodom; w praktyce bywa do franszyzy redukcyjnej podobny. Dla wyłączenia ubytków naturalnych KNF w kluczu wskazuje jednak franszyzę redukcyjną."
+    },
+    "sources": [
+     {
+      "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z zakresu ubezpieczenia z kluczem, egzamin brokerski 5.12.2023 r., zestaw I",
+      "slug": null,
+      "provision": "pyt. 99 „Franszyza redukcyjna w ubezpieczeniach transportowych ma na celu:”",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Zestaw_I_ubezpieczenia_05_87163.12_87163.2024_87163.pdf",
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r., druk PZU SA 6C00/V)",
+      "slug": null,
+      "provision": "§ 2 pkt 16; § 19 ust. 2 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
+     },
+     {
+      "act": "Poradnik Przedsiębiorcy, G. Kocurek, „Franszyza integralna i redukcyjna a umowa ubezpieczenia” (sekcje „Franszyza redukcyjna” i „Franszyza integralna”)",
+      "slug": null,
+      "provision": "sekcja „Franszyza redukcyjna” (przykład ubytków naturalnych w transporcie)",
+      "url": "https://poradnikprzedsiebiorcy.pl/-franszyza-integralna-i-redukcyjna-a-umowa-ubezpieczenia",
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
+     },
+     {
+      "act": "Politechnika Gdańska, Wydział Zarządzania i Ekonomii – materiały dydaktyczne „Statystyka ubezpieczeniowa, część 4” (franszyza i jej rodzaje)",
+      "slug": null,
+      "provision": "„Franszyza i jej rodzaje” – franszyza integralna (warunkowa) i redukcyjna (bezwarunkowa); „Funkcje franszyz”",
+      "url": "https://zie.pg.edu.pl/documents/214262/41545113/Statystyka%20ubezpieczeniowa%20cz%C4%99%C5%9B%C4%87%204",
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
+     },
+     {
+      "act": "Infor.pl, A. Wiśniewska, „Czym jest franszyza redukcyjna i franszyza integralna?” (5.01.2012)",
+      "slug": null,
+      "provision": "cel franszyzy integralnej – wyeliminowanie likwidacji szkód drobnych",
+      "url": "https://www.infor.pl/prawo/ubezpieczenia/ubezpieczenia-majatkowe/298831,Czym-jest-franszyza-redukcyjna-i-franszyza-integralna.html",
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
+     }
+    ]
+   },
+   "reason": "Klucz KNF (m.in. 5.12.2023 r.) przypisuje wyłączenie odpowiedzialności za ubytki naturalne franszyzie redukcyjnej; franszyza integralna i warunkowa to to samo i tego celu nie realizują."
+  }
+ ]
+}

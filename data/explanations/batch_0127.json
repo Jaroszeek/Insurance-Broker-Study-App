@@ -7,7 +7,7 @@
    "currentOptionId": "o4",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": "Klucz KNF (ryzyko handlowe) odpowiada standardowej klasyfikacji w ubezpieczeniu kredytu kupieckiego: przewlekła zwłoka = niewypłacalność domniemana = ryzyko handlowe (poradnik PARP/Coface, s. 68–69: „Opisane w tej części zdarzenia zaliczamy do tzw. ryzyka handlowego z jednym wyłączeniem. Ryzykiem handlowym nie będzie zwłoka w zapłacie należności przez podmiot, który nie podlega prawu upadłościowemu”). Writer wybrał „handlowe i niehandlowe”, opierając się na tym, że rozporządzenie z 2024 r. (obowiązuje od 20.08.2024, sprawdzone w API ELI: IN_FORCE; zastąpiło rozporządzenie MF z 7.05.2010, t.j. Dz.U. 2020 poz. 2233, które miało ten sam podział) umieszcza opóźnienie dłużnika publicznego w ryzyku politycznym (§ 3 pkt 1–2). To trafna uwaga, ale dotyczy wyjątku zależnego od statusu dłużnika i tylko ubezpieczeń gwarantowanych przez Skarb Państwa; dlatego pewność średnia, a nie wysoka. Stan prawny w dniu egzaminu (2024-07-02, rozporządzenie z 2010 r.) i dziś jest w tym zakresie taki sam. Nowelizacja ustawy DU/2026/1668 (w życie 2026-12-26) nie zmienia definicji ryzyk, które są w rozporządzeniu. Rozporządzenia nie ma w bibliotece; przeczytano je w API ELI Sejmu.",
+   "reviewNote": "Klucz KNF (ryzyko handlowe) odpowiada standardowej klasyfikacji w ubezpieczeniu kredytu kupieckiego: przewlekła zwłoka = niewypłacalność domniemana = ryzyko handlowe (poradnik PARP/Coface, s. 68–69: „Opisane w tej części zdarzenia zaliczamy do tzw. ryzyka handlowego z jednym wyłączeniem. Ryzykiem handlowym nie będzie zwłoka w zapłacie należności przez podmiot, który nie podlega prawu upadłościowemu”). Writer wybrał „handlowe i niehandlowe”, opierając się na tym, że rozporządzenie z 2024 r. (obowiązuje od 20.08.2024, sprawdzone w API ELI: IN_FORCE; zastąpiło rozporządzenie MF z 7.05.2010, t.j. Dz.U. 2020 poz. 2233, które miało ten sam podział) umieszcza opóźnienie dłużnika publicznego w ryzyku politycznym (§ 3 pkt 1–2). To trafna uwaga, ale dotyczy wyjątku zależnego od statusu dłużnika i tylko ubezpieczeń gwarantowanych przez Skarb Państwa; dlatego pewność średnia, a nie wysoka. Stan prawny w dniu egzaminu (2024-07-02, rozporządzenie z 2010 r.) i dziś jest w tym zakresie taki sam. Nowelizacja ustawy DU/2026/1668 (w życie 2026-12-26) nie zmienia definicji ryzyk, które są w rozporządzeniu. Rozporządzenia nie ma w bibliotece; przeczytano je w API ELI Sejmu. Poprawka po kontroli końcowej: OWU KUKE GAP (§ 3 ust. 3) i rozporządzenie o definicjach ryzyk (§ 2 pkt 2) zaliczają przewlekłą zwłokę dłużnika prywatnego do ryzyka handlowego; wyjaśnienie bez zmian.",
    "explanation": {
     "summary": "Przewlekła zwłoka, czyli długotrwały brak zapłaty przez kontrahenta po terminie płatności, należy w ubezpieczeniach kredytu do ryzyka handlowego.",
     "whyCorrect": "W ubezpieczeniu należności od kontrahentów przewlekła zwłoka, czyli przedłużający się brak zapłaty po terminie, jest jednym ze zdarzeń, które wywołują szkodę. Ogólne warunki ubezpieczenia KUKE GAP (§ 3 ust. 3) wymieniają „opóźnienie (przewlekłą zwłokę) Kontrahenta w zapłacie Należności” wprost wśród zdarzeń określanych jako ryzyko handlowe, czyli związane z samym dłużnikiem. Podobnie rozporządzenie z 26 lipca 2024 r., wydane na potrzeby ubezpieczeń eksportowych gwarantowanych przez Skarb Państwa, zalicza do ryzyka handlowego opóźnienie w spełnieniu świadczenia przez dłużnika prywatnego i jego ewentualnego prywatnego poręczyciela lub gwaranta (§ 2 pkt 2). Ryzyko niehandlowe (polityczne) obejmuje natomiast m.in. decyzje władz, moratorium płatnicze, blokadę transferu pieniędzy czy wojnę.",
@@ -22,14 +22,14 @@
       "slug": null,
       "provision": "§ 3 ust. 3 i 4",
       "url": "https://api.kuke.com.pl/file/download/6e1b8da4-fbbd-11f0-9601-00abcd082070",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Rozporządzenie Ministra Rozwoju i Technologii z dnia 26 lipca 2024 r. w sprawie określenia definicji ryzyka handlowego, politycznego i nierynkowego (Dz.U. 2024 poz. 1174)",
       "slug": null,
       "provision": "§ 2 pkt 2, § 3 pkt 1, 2, 5, 6 i 9",
       "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1174/text.html",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -167,9 +167,9 @@
    "id": "q_001175",
    "officialOptionId": "o4",
    "currentOptionId": "o4",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": "Writer wybrał kary administracyjne, ale oba sprawdzone aktualne OWU cyber (Warta C8401 od 17.05.2026, Chubb 2.2 z 13.02.2026) obejmują kary administracyjne w granicach dopuszczalnych przez prawo (Warta § 3 ust. 2 pkt 6; Chubb pkt 3.16 i 3.31), więc nie są one elementem, którego polisa „co do zasady nie obejmuje”. Ubezpieczalność kar Prezesa UODO nie jest w Polsce wprost uregulowana. Zastrzeżenie: zgubienie lub kradzież laptopa z danymi osobowymi może być „Naruszeniem danych” (Warta § 2 ust. 21 obejmuje kradzież i utratę danych osobowych), więc polisa cyber pokryje wtedy koszty reakcji (powiadomienia, informatyka śledcza) i odpowiedzialność wobec osób trzecich. Nie pokrywa natomiast samego sprzętu ani odtworzenia danych utraconych wraz ze sprzętem (koszty odzyskania danych tylko po Naruszeniu bezpieczeństwa, wyłączenia szkód w mieniu). Odpowiedź KNF opiera się na tym rozróżnieniu; stąd pewność średnia. Pytanie nie zależy od zmian prawa.",
+   "status": "needs_review",
+   "statusNote": "Klucz jest trafny tylko częściowo: polisa cyber nie płaci za utracony sprzęt, ale skutki wycieku danych z takiego sprzętu (np. powiadomienia i roszczenia) mogą być objęte ochroną. Żadna inna odpowiedź nie jest wyraźnie lepsza.",
+   "reviewNote": "Writer wybrał kary administracyjne, ale oba sprawdzone aktualne OWU cyber (Warta C8401 od 17.05.2026, Chubb 2.2 z 13.02.2026) obejmują kary administracyjne w granicach dopuszczalnych przez prawo (Warta § 3 ust. 2 pkt 6; Chubb pkt 3.16 i 3.31), więc nie są one elementem, którego polisa „co do zasady nie obejmuje”. Ubezpieczalność kar Prezesa UODO nie jest w Polsce wprost uregulowana. Zastrzeżenie: zgubienie lub kradzież laptopa z danymi osobowymi może być „Naruszeniem danych” (Warta § 2 ust. 21 obejmuje kradzież i utratę danych osobowych), więc polisa cyber pokryje wtedy koszty reakcji (powiadomienia, informatyka śledcza) i odpowiedzialność wobec osób trzecich. Nie pokrywa natomiast samego sprzętu ani odtworzenia danych utraconych wraz ze sprzętem (koszty odzyskania danych tylko po Naruszeniu bezpieczeństwa, wyłączenia szkód w mieniu). Odpowiedź KNF opiera się na tym rozróżnieniu; stąd pewność średnia. Pytanie nie zależy od zmian prawa. Poprawka po kontroli końcowej: OWU Warty i Chubb: utrata danych osobowych jest naruszeniem danych, więc część skutków utraty sprzętu bywa pokryta, a kary administracyjne są objęte w granicach prawa.",
    "explanation": {
     "summary": "Typowe ubezpieczenie cyber chroni przed skutkami incydentów związanych z danymi i systemami, ale nie pokrywa samego utraconego sprzętu ani co do zasady odtworzenia danych przepadłych tylko dlatego, że zaginął lub uległ zniszczeniu nośnik.",
     "whyCorrect": "Koszty odzyskania danych są w polisie cyber powiązane z incydentem bezpieczeństwa, a nie z samą fizyczną utratą urządzenia. W OWU Warty C8401 są pokrywane, gdy poniesiono je w wyniku „Naruszenia bezpieczeństwa” (§ 3 ust. 2 pkt 4), czyli m.in. nieuprawnionego dostępu do systemu, ataku blokującego dostęp (DoS) lub złośliwego oprogramowania (§ 2 ust. 20). Te same OWU wyłączają utratę i kradzież rzeczy materialnych (§ 4), więc za sam laptop czy telefon polisa nie zapłaci. Trzeba jednak pamiętać, że skutki wycieku danych z utraconego sprzętu, np. powiadomienia i roszczenia osób trzecich, mogą być objęte, bo „Naruszenie danych” obejmuje także ich kradzież i utratę (§ 2 ust. 21), a dokładny zakres zależy od konkretnych OWU.",
@@ -184,21 +184,21 @@
       "slug": null,
       "provision": "§ 2 ust. 9, 18, 20, 21 i 51 pkt 4; § 3 ust. 2 pkt 4, 5 i 6; § 4 ust. 2 i 24",
       "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Cyber_C8401.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Chubb European Group SE Oddział w Polsce, Ogólne Warunki Ubezpieczenia Cyber Enterprise Risk Management, wersja 2.2 (OWUCYBMA202602131300, 13 lutego 2026 r.)",
       "slug": null,
       "provision": "pkt 1.5, pkt 3.19, pkt 3.20 lit. C, pkt 3.28 lit. B, pkt 3.31, pkt 4.8, pkt 4.10",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-cyber.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO)",
       "slug": "rodo",
       "provision": "art. 34 ust. 1",
       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -463,12 +463,12 @@
    "id": "q_001185",
    "officialOptionId": "o4",
    "currentOptionId": "o4",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "needs_review",
+   "statusNote": "Definicja z klucza jest uproszczona: kabotaż to przewóz między miejscami w tym samym obcym państwie, a nie każdy przewóz poza krajem siedziby przewoźnika. Mimo to tylko ta odpowiedź opisuje przewóz kabotażowy.",
+   "reviewNote": "Poprawka po kontroli końcowej: Rozporządzenie (WE) nr 1072/2009 i art. 4 pkt 12 ustawy o transporcie drogowym wymagają przewozu krajowego w obcym państwie, więc klucz jest trafny tylko częściowo.",
    "explanation": {
     "summary": "Kabotaż to przewóz między miejscami położonymi w jednym państwie, wykonywany przez przewoźnika z siedzibą w innym państwie.",
-    "whyCorrect": "Kabotaż to np. przewóz towaru przez polskiego przewoźnika między dwoma miastami w Niemczech. Ustawa o transporcie drogowym w art. 4 pkt 12 definiuje przewóz kabotażowy przez odesłanie do unijnych rozporządzeń nr 1072/2009 i 1073/2009, a w lit. c dodaje przewóz między miejscami w Polsce wykonywany przez przedsiębiorcę zagranicznego z siedzibą poza UE i EFTA. Spośród podanych możliwości tylko przewóz poza krajem siedziby przewoźnika opisuje kabotaż. Jego treść jest jednak uproszczona: oba punkty muszą leżeć w tym samym obcym państwie, a przewóz między dwoma różnymi obcymi państwami to nie kabotaż.",
+    "whyCorrect": "Kabotaż to np. przewóz towaru przez polskiego przewoźnika między dwoma miastami w Niemczech. Ustawa o transporcie drogowym w art. 4 pkt 12 definiuje przewóz kabotażowy przez odesłanie m.in. do rozporządzenia (WE) nr 1072/2009, które mówi o krajowym zarobkowym przewozie wykonywanym czasowo w państwie innym niż państwo siedziby przewoźnika (art. 2 pkt 3 i 6). Ustawa dodaje też przypadki przewozów między miejscami w Polsce wykonywanych przez przewoźników zagranicznych spoza UE i EFTA lub pojazdami zarejestrowanymi za granicą (lit. c i d). Spośród podanych możliwości tylko przewóz poza krajem siedziby przewoźnika opisuje kabotaż, ale w uproszczony sposób: przewóz między dwoma różnymi obcymi państwami to nie kabotaż.",
     "whyOthersWrong": {
      "o1": "Dokument upoważniający do odbioru przesyłki w porcie docelowym to dokument przewozowy, np. konosament. Kabotaż nie jest dokumentem, lecz rodzajem przewozu.",
      "o2": "Ustalenie wysokości strat awarii wspólnej i ich rozdzielenie to dyspasza, którą sporządza dyspaszer (art. 255 § 1 Kodeksu morskiego). Nie ma to związku z kabotażem.",
@@ -480,14 +480,21 @@
       "slug": "ustawa_transport_drogowy",
       "provision": "art. 4 pkt 12",
       "url": "https://eli.gov.pl/eli/DU/2001/1371",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
       "slug": "kodeks_morski",
       "provision": "art. 255 § 1",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (WE) nr 1072/2009 (dostęp do rynku międzynarodowych przewozów drogowych)",
+      "slug": null,
+      "provision": "art. 2 pkt 3 i 6",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32009R1072",
+      "checkedOn": "2026-12-23"
      }
     ]
    },

@@ -53,14 +53,14 @@
    "officialOptionId": null,
    "currentOptionId": "o2",
    "status": "needs_review",
-   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
-   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź o2 poprawna; art. 77², 78 § 1, 78¹, 79 i 921¹⁰ § 2 k.c. zgodne z tekstem. o3 jest mylące i pomija przepis kluczowy dla brokera: art. 43 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej pozwala mechanicznie odtworzyć podpis przedstawiciela zakładu ubezpieczeń na dokumencie potwierdzającym zawarcie umowy ubezpieczenia. Zdanie, że wyjątki nie dotyczą zwykłych umów, może sugerować, że na polisie taki podpis jest niedopuszczalny.",
+   "statusNote": "To wyjaśnienie wymagało więcej niż dwóch rund poprawek. Obecna wersja przeszła dodatkową niezależną kontrolę, ale w razie wątpliwości sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź o2 poprawna; art. 77², 78 § 1, 78¹, 79 i 921¹⁰ § 2 k.c. zgodne z tekstem. o3 jest mylące i pomija przepis kluczowy dla brokera: art. 43 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej pozwala mechanicznie odtworzyć podpis przedstawiciela zakładu ubezpieczeń na dokumencie potwierdzającym zawarcie umowy ubezpieczenia. Zdanie, że wyjątki nie dotyczą zwykłych umów, może sugerować, że na polisie taki podpis jest niedopuszczalny. Poprawka po kontroli końcowej: Art. 78 § 1 k.c. rozstrzyga, że forma pisemna wymaga własnoręcznego podpisu. Uzupełniono wyjątek z art. 43 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej (mechaniczny podpis na dokumencie ubezpieczenia).",
    "explanation": {
     "summary": "Do zachowania formy pisemnej czynności prawnej co do zasady potrzebny jest i wystarcza własnoręczny podpis na dokumencie obejmującym treść oświadczenia woli (art. 78 § 1 k.c.).",
     "whyCorrect": "Art. 78 § 1 Kodeksu cywilnego stanowi, że do zachowania pisemnej formy czynności prawnej wystarcza złożenie własnoręcznego podpisu na dokumencie obejmującym treść oświadczenia woli. Umowę w tej formie można też zawrzeć przez wymianę dokumentów, z których każdy podpisała jedna ze stron. Istotą formy pisemnej jest więc własnoręczny podpis, a nie sam papier ani sposób sporządzenia tekstu. Szczególny sposób przewiduje art. 79 k.c. dla osoby, która nie może pisać: zamiast podpisu stawia ona tuszowy odcisk palca, obok którego upoważniona osoba wpisuje jej imię i nazwisko i składa swój podpis, albo podpisuje się za nią osoba upoważniona, a jej podpis poświadcza np. notariusz. Odrębna forma elektroniczna (z kwalifikowanym podpisem elektronicznym) jest według art. 78¹ § 2 k.c. równoważna z pisemną, ale to inna forma, a nie sposób zachowania formy pisemnej.",
     "whyOthersWrong": {
      "o1": "Wydruk bez podpisu, przy którym tylko wiadomo, kto go sporządził, odpowiada co najwyżej formie dokumentowej (art. 77² k.c.: dokument pozwalający ustalić osobę składającą oświadczenie). Do formy pisemnej to nie wystarcza, bo brakuje własnoręcznego podpisu.",
-     "o3": "Do zachowania formy pisemnej umowy art. 78 § 1 k.c. wymaga podpisu własnoręcznego, więc mechanicznie odwzorowany podpis (np. faksymile, czyli odbitka podpisu z pieczątki) nie wystarcza. Podpis mechaniczny dopuszczają tylko wyjątkowe przepisy, np. art. 921¹⁰ § 2 k.c. dla podpisu dłużnika na dokumencie na okaziciela (czyli takim, który nie wskazuje uprawnionego z imienia i nazwiska), i nie dotyczy to zwykłych umów.",
+     "o3": "Do zachowania formy pisemnej umowy art. 78 § 1 k.c. wymaga podpisu własnoręcznego, więc samo mechaniczne odwzorowanie podpisu (np. faksymile, czyli odbitka podpisu z pieczątki) co do zasady nie wystarcza. Wyjątki muszą wynikać z przepisu szczególnego: ważny dla brokera jest art. 43 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, według którego podpis osoby reprezentującej zakład ubezpieczeń na dokumencie potwierdzającym zawarcie umowy ubezpieczenia (np. polisie) może być odtworzony mechanicznie.",
      "o4": "Przepisy nie wymagają parafowania (podpisywania skrótem) każdej strony ani podpisu akurat na ostatniej stronie. Wystarczy własnoręczny podpis na dokumencie obejmującym treść oświadczenia; parafowanie stron to tylko praktyka, która ułatwia udowodnienie treści umowy."
     },
     "sources": [
@@ -69,35 +69,42 @@
       "slug": "kodeks_cywilny",
       "provision": "art. 78 § 1",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
       "provision": "art. 79",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
       "provision": "art. 77²",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
       "provision": "art. 78¹ § 1 i 2",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
       "provision": "art. 921¹⁰ § 2",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 43 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-23"
      }
     ]
    },

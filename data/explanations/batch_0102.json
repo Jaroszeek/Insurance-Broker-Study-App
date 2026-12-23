@@ -106,15 +106,15 @@
    "id": "q_000954",
    "officialOptionId": null,
    "currentOptionId": "o4",
-   "status": "needs_review",
-   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
-   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – none (tekst zgodny z przepisami; answerUncertain: brak klucza KNF, pytanie ogólnikowe, żaden przepis nie odnosi się wprost do inwestycji finansowanych przez rząd).",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – none (tekst zgodny z przepisami; answerUncertain: brak klucza KNF, pytanie ogólnikowe, żaden przepis nie odnosi się wprost do inwestycji finansowanych przez rząd). Poprawka po kontroli końcowej: Prawo zamówień publicznych (art. 97 ust. 7 i art. 450 ust. 1) i ustawa o działalności ubezpieczeniowej nie zastrzegają gwarancji dla KUKE ani PZU; wystarczy uprawnienie do działalności w grupie 15.",
    "explanation": {
     "summary": "Gwarancję ubezpieczeniową może wystawić każdy zakład ubezpieczeń uprawniony do działalności w grupie 15 działu II (gwarancja ubezpieczeniowa); przepisy nie zastrzegają tego dla KUKE ani PZU.",
     "whyCorrect": "Gwarancja ubezpieczeniowa to zobowiązanie zakładu ubezpieczeń, że zapłaci beneficjentowi (np. zamawiającemu inwestycję) określoną kwotę, jeśli wykonawca nie wywiąże się z przetargu lub umowy; to osobna grupa 15 działu II w załączniku do ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Polski zakład potrzebuje na nią zezwolenia KNF, wydawanego dla wybranych grup ubezpieczeń (art. 165 ust. 1 tej ustawy). Zakład z innego państwa Unii Europejskiej może natomiast działać w Polsce na podstawie zezwolenia uzyskanego w państwie swojej siedziby (art. 204 ust. 1). Inwestycje finansowane ze środków publicznych zamawia się co do zasady według Prawa zamówień publicznych, które pozwala wnieść wadium (kwotę zabezpieczającą ofertę) i zabezpieczenie należytego wykonania umowy m.in. w „gwarancjach ubezpieczeniowych”, według wyboru wykonawcy (art. 97 ust. 7 pkt 3 i art. 450 ust. 1 pkt 4). Przepisy te nie wskazują konkretnych ubezpieczycieli.",
     "whyOthersWrong": {
      "o1": "Żaden z tych przepisów nie daje KUKE i PZU wyłączności na gwarancje dla inwestycji finansowanych przez państwo. Gwarancję może wystawić także każdy inny zakład uprawniony do działalności w grupie 15.",
-     "o2": "KUKE ma ustawowe zadanie prowadzenia ubezpieczeń gwarantowanych przez Skarb Państwa (art. 5 ust. 1 ustawy o ubezpieczeniach gwarantowanych przez Skarb Państwa), związanych głównie ze wspieraniem eksportu. Nie ma jednak monopolu na gwarancje ubezpieczeniowe: przy zamówieniach publicznych wystawiają je także inni ubezpieczyciele.",
+     "o2": "KUKE ma ustawowe zadanie prowadzenia ubezpieczeń gwarantowanych przez Skarb Państwa (art. 5 ust. 1 ustawy o ubezpieczeniach gwarantowanych przez Skarb Państwa), związanych głównie ze wspieraniem eksportu. Nie daje to jej monopolu na gwarancje ubezpieczeniowe: Prawo zamówień publicznych dopuszcza gwarancje ubezpieczeniowe bez wskazywania ubezpieczyciela.",
      "o3": "Kto może wystawiać gwarancje, nie zależy od decyzji finansującego, lecz od uprawnienia do działalności w grupie 15 (zezwolenia KNF albo, dla zakładu z innego państwa UE, zezwolenia z państwa siedziby). Prawo zamówień publicznych zostawia też wybór formy zabezpieczenia wykonawcy."
     },
     "sources": [
@@ -123,21 +123,21 @@
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "załącznik, dział II grupa 15; art. 165 ust. 1; art. 204 ust. 1",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 11 września 2019 r. – Prawo zamówień publicznych (t.j. Dz.U. 2026 poz. 793)",
       "slug": null,
       "provision": "art. 97 ust. 7 pkt 3; art. 450 ust. 1 pkt 4",
-      "url": "https://eli.gov.pl/eli/DU/2019/2019",
-      "checkedOn": "2026-12-16"
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/793/text.pdf",
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa",
       "slug": "ustawa_ubezpieczenia_eksportowe",
       "provision": "art. 1 ust. 2 i 3; art. 5 ust. 1",
       "url": "https://eli.gov.pl/eli/DU/1994/398",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -215,8 +215,8 @@
    "officialOptionId": null,
    "currentOptionId": "o1",
    "status": "needs_review",
-   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
-   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – none (tekst zgodny z art. 76; answerUncertain: brak klucza KNF, a wybrana odpowiedź ma brzmienie sprzed 10.09.2025 - od dnia wypowiedzenia).",
+   "statusNote": "Od 10 września 2025 r. termin 14 dni liczy się od dnia rozwiązania umowy, a nie od dnia jej wypowiedzenia, jak w tej odpowiedzi. To odpowiedź najbliższa przepisom, ale nie w pełni zgodna z ich obecnym brzmieniem; KNF nie opublikowała klucza.",
+   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – none (tekst zgodny z art. 76; answerUncertain: brak klucza KNF, a wybrana odpowiedź ma brzmienie sprzed 10.09.2025 - od dnia wypowiedzenia). Poprawka po kontroli końcowej: Sprawdzono art. 76 ust. 2 i ustawę zmieniającą Dz.U. 2025 poz. 1175: żadna odpowiedź nie oddaje w pełni obecnego brzmienia, wskazana jest najbliższa.",
    "explanation": {
     "summary": "Zwrot składki za niewykorzystany okres ubezpieczenia budynków rolniczych następuje niezwłocznie, najpóźniej w ciągu 14 dni, liczonych dziś co do zasady od dnia rozwiązania umowy, a nie – jak w treści odpowiedzi i w przepisie do 9 września 2025 r. – od dnia wypowiedzenia.",
     "whyCorrect": "Art. 76 ust. 1 ustawy o ubezpieczeniach obowiązkowych wymienia przypadki zwrotu składki w tym obowiązkowym ubezpieczeniu, m.in. utratę przez grunty charakteru gospodarstwa rolnego, wypowiedzenie umowy przez osobę obejmującą gospodarstwo w posiadanie i odstąpienie od umowy zawartej na odległość. Art. 76 ust. 2 nakazuje zwrócić składkę niezwłocznie, nie później niż w ciągu 14 dni. W dniu egzaminu (11 lutego 2025 r.) termin liczono „od dnia wypowiedzenia umowy ubezpieczenia”, dokładnie jak w tej odpowiedzi, a od 10 września 2025 r. liczy się go „od dnia rozwiązania umowy ubezpieczenia”, który może przypadać później niż dzień wypowiedzenia (art. 63 ust. 1). Przy odstąpieniu od umowy termin biegnie od dnia złożenia oświadczenia o odstąpieniu, a gdy umowa rozwiązała się przed czasem z innych przyczyn niż wypowiedzenie lub odstąpienie – od dnia, w którym zakład ubezpieczeń się o tym dowiedział. Zasada „niezwłocznie, najpóźniej w 14 dni” pozostała, więc ta odpowiedź jest najbliższa ustawie, choć dziś początek terminu określa się inaczej niż w jej treści.",
@@ -231,14 +231,14 @@
       "slug": "ustawa_ubezpieczenia_obowiazkowe",
       "provision": "art. 4 pkt 3; art. 63 ust. 1; art. 76 ust. 1 i 2",
       "url": "https://eli.gov.pl/eli/DU/2003/1152",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 5 sierpnia 2025 r. o zmianie ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (Dz.U. 2025 poz. 1175)",
       "slug": null,
       "provision": "art. 1 pkt 6; art. 2",
-      "url": "https://eli.gov.pl/eli/DU/2025/1175",
-      "checkedOn": "2026-12-16"
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/1175/text.pdf",
+      "checkedOn": "2026-12-23"
      }
     ]
    },

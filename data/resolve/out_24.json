@@ -1,0 +1,255 @@
+{
+ "questions": [
+  {
+   "id": "q_000649",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia wyższa od wartości kontraktu wyklucza niedoubezpieczenie, więc od szkody 3 mln zł odejmuje się tylko udział własny 10% (300 000 zł, bo przewyższa minimum 50 000 zł), co daje 2,7 mln zł.",
+    "whyCorrect": "W ubezpieczeniu CAR (wszystkich ryzyk budowy) suma ubezpieczenia robót nie powinna być niższa od pełnej wartości robót kontraktowych po zakończeniu budowy, w tym materiałów dostarczonych przez inwestora, bo inaczej odszkodowanie zmniejsza się proporcjonalnie (Memo 1 do sekcji 1 wzorcowej polisy Munich Re). Tu suma 22 mln zł przewyższa wartość kontraktu 20 mln zł, więc proporcji się nie stosuje, a szkoda 3 mln zł mieści się w sumie ubezpieczenia, która, jeżeli nie umówiono się inaczej, stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Ubezpieczyciel nie płaci natomiast udziału własnego, czyli części szkody, którą w każdym zdarzeniu ponosi sam ubezpieczony (wyłączenie „deductible” w sekcji 1). Udział własny to 10% szkody, czyli 300 000 zł, a ponieważ kwota ta przewyższa minimum 50 000 zł, stosuje się ją, a nie minimum. Odszkodowanie wynosi więc 3 000 000 – 300 000 = 2 700 000 zł.",
+    "whyOthersWrong": {
+     "o1": "Wypłata pełnych 3 mln zł pomija udział własny, którego ubezpieczyciel nie pokrywa w żadnym zdarzeniu.",
+     "o3": "Kwota 2,95 mln zł powstaje po odjęciu tylko minimalnych 50 000 zł. Minimum działa jednak wyłącznie wtedy, gdy 10% szkody jest mniejsze od 50 000 zł, a tu 10% wynosi 300 000 zł.",
+     "o4": "Kwota 2,5 mln zł oznaczałaby potrącenie 500 000 zł, czego nie uzasadnia ani udział własny (300 000 zł), ani proporcja: suma ubezpieczenia przewyższa wartość kontraktu, więc niedoubezpieczenia nie ma."
+    },
+    "sources": [
+     {
+      "act": "Munich Re, Contractors’ all risks policy (wzorcowe warunki CAR), publikacja IMIA",
+      "slug": null,
+      "provision": "Section 1 – „the deductible stated in the Schedule”; Provisions applying to Section 1, Memo 1 – Sums insured",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
+     }
+    ],
+    "nonLegal": true
+   },
+   "reason": "Wynik 2,7 mln zł potwierdzony wzorcową polisą CAR (Memo 1, udział własny) i art. 824 § 1 k.c.; skrócono uzasadnienie i usunięto nieużywane źródło."
+  },
+  {
+   "id": "q_000657",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu należności przewlekła zwłoka, czyli długotrwały brak zapłaty przez kontrahenta mimo upływu terminu płatności, należy do ryzyka handlowego, obok prawnie i faktycznie stwierdzonej niewypłacalności dłużnika.",
+    "whyCorrect": "W ubezpieczeniach finansowych, zwłaszcza w ubezpieczeniu należności (kredytu kupieckiego, czyli sprzedaży z odroczonym terminem płatności), odróżnia się ryzyko handlowe, związane z sytuacją i zachowaniem samego kontrahenta, od ryzyka niehandlowego (politycznego), związanego przede wszystkim z decyzjami państw i zdarzeniami, na które prywatny kontrahent nie ma wpływu. Przewlekła zwłoka oznacza, że kontrahent mimo upływu terminu płatności długo nie płaci, choć nie stwierdzono jego niewypłacalności; w ogólnych warunkach ubezpieczenia (OWU) KUKE i w rozporządzeniu o definicjach ryzyka odpowiada jej „opóźnienie” (samo określenie „przewlekła zwłoka” w tych dokumentach nie występuje). OWU KUKE „Europolisa” (z 10.12.2020 r., ze zmianami z 27.02.2023 r.) w § 3 ust. 2 pkt 3 wymieniają wśród zdarzeń „określonych jako ryzyko handlowe” opóźnienie, czyli brak zapłaty należności przez kontrahenta w ciągu 90 dni od otrzymania przez KUKE wniosku o windykację, jako odrębne zdarzenie obok prawnie i faktycznie stwierdzonej niewypłacalności. Tak samo rozporządzenie Ministra Rozwoju i Technologii z 26 lipca 2024 r., wydane na podstawie art. 2 ust. 9 ustawy o ubezpieczeniach gwarantowanych przez Skarb Państwa, zalicza do ryzyka handlowego opóźnienie w spełnieniu świadczenia przez dłużnika prywatnego (§ 2 pkt 2).",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie o definicjach ryzyka zalicza opóźnienie w zapłacie do ryzyka politycznego tylko w szczególnych przypadkach: gdy dłużnikiem jest podmiot publiczny (np. organ władzy) albo gdy opóźniają się zarówno dłużnik prywatny, jak i jego poręczyciel lub gwarant będący podmiotem publicznym (§ 3 pkt 1–2). Zwłoka zwykłego, prywatnego kontrahenta, o którą chodzi w typowym ubezpieczeniu należności, jest ryzykiem handlowym, a OWU KUKE „Europolisa” nie obejmują ani należności od instytucji rządowych, ani strat z ryzyka politycznego (§ 4 pkt 2 i 19).",
+     "o3": "To ryzyko istnieje i jest jednym z podstawowych zdarzeń w ubezpieczeniu należności: OWU KUKE „Europolisa” wymieniają opóźnienie w zapłacie wśród zdarzeń wywołujących szkodę (§ 3 ust. 2 pkt 3).",
+     "o4": "Ryzyko niehandlowe (polityczne) wiąże się przede wszystkim ze zdarzeniami, na które prywatny kontrahent nie ma wpływu, np. decyzjami rządu uniemożliwiającymi wykonanie umowy, moratorium płatniczym, blokadą transferu pieniędzy czy siłą wyższą (§ 3 pkt 4–6 i 9 rozporządzenia). Długotrwały brak zapłaty przez zwykłego, prywatnego kontrahenta do nich nie należy."
+    },
+    "sources": [
+     {
+      "act": "KUKE S.A., Ogólne warunki ubezpieczenia krótkoterminowych należności – Europolisa (Uchwała Nr 311/P/2020 z 10.12.2020 r., ze zmianami z Uchwały Nr 82/P/2023 z 27.02.2023 r.)",
+      "slug": null,
+      "provision": "§ 3 ust. 2 pkt 3; § 4 pkt 2 i 19",
+      "url": "https://kuke.com.pl/wp-content/uploads/2026/03/Ogolne-Warunki-Ubezpieczenia.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Technologii z dnia 26 lipca 2024 r. w sprawie określenia definicji ryzyka handlowego, politycznego i nierynkowego (Dz.U. 2024 poz. 1174)",
+      "slug": null,
+      "provision": "§ 2 pkt 2 oraz § 3 pkt 1, 2, 4–6 i 9",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1174/text.html",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa",
+      "slug": "ustawa_ubezpieczenia_eksportowe",
+      "provision": "art. 2 ust. 9",
+      "url": "https://eli.gov.pl/eli/DU/1994/398",
+      "checkedOn": "2026-12-23"
+     }
+    ]
+   },
+   "reason": "Klucz (ryzyko handlowe) zgodny z OWU KUKE (§ 3 ust. 2 pkt 3) i rozporządzeniem z 26.07.2024 (§ 2 pkt 2); poprawiono uogólnienia w uzasadnieniach błędnych opcji."
+  },
+  {
+   "id": "q_000671",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu utraty czynszu, czyli przychodu z najmu utraconego wskutek szkody w budynku, ubezpieczyciel płaci faktycznie utracony czynsz, nie więcej niż miesięczny limit, i tylko za miesiące mieszczące się w maksymalnym okresie odszkodowawczym, tu: 6 × 400 000 zł = 2,4 mln zł.",
+    "whyCorrect": "Jeżeli umowa nie stanowi inaczej, wypłata z ubezpieczenia nie może być wyższa od poniesionej szkody (art. 824¹ § 1 Kodeksu cywilnego), a miesięczny limit z klauzuli dodatkowo ogranicza to, co ubezpieczyciel płaci za jeden miesiąc. Utracony czynsz wynosi 400 000 zł miesięcznie, czyli mniej niż limit 500 000 zł, więc za każdy pokryty miesiąc należy się 400 000 zł. Maksymalny okres odszkodowawczy to najdłuższy okres, liczony od dnia szkody w mieniu, za który ubezpieczyciel odpowiada; tak działa on np. w ubezpieczeniu utraty zysku brutto w OWU (ogólnych warunkach ubezpieczenia) Warty C8182 (§ 15 ust. 2 pkt 5 lit. b), a w utracie czynszu stosuje się tę samą zasadę. Remont trwa 8 miesięcy, ale 2 ostatnie wykraczają poza 6-miesięczny okres odszkodowawczy, więc odszkodowanie wynosi 6 × 400 000 zł = 2 400 000 zł.",
+    "whyOthersWrong": {
+     "o2": "3 mln zł to 6 × 500 000 zł, czyli wypłata pełnego miesięcznego limitu zamiast faktycznie utraconego czynszu. Limit jest tylko górną granicą wypłaty za miesiąc, a jeśli umowa nie stanowi inaczej, odszkodowanie nie może przekroczyć rzeczywistej straty, która wynosi 400 000 zł miesięcznie (art. 824¹ § 1 Kodeksu cywilnego).",
+     "o3": "3,2 mln zł to 8 × 400 000 zł, czyli strata za cały okres remontu. Pomija się w ten sposób maksymalny okres odszkodowawczy, który wynosi 6 miesięcy liczonych od dnia szkody (por. § 15 ust. 2 pkt 5 lit. b OWU Warty C8182). Utraty czynszu w 7. i 8. miesiącu remontu ubezpieczyciel nie pokrywa.",
+     "o4": "2 mln zł nie wynika z danych zadania: odpowiadałoby 5 miesiącom po 400 000 zł albo 4 miesiącom po 500 000 zł. Żaden z tych wariantów nie zgadza się ani z 6-miesięcznym okresem odszkodowawczym, ani z rzeczywistą stratą 400 000 zł miesięcznie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182, obowiązują od 17 maja 2026 r. (definicja z ubezpieczenia utraty zysku brutto; analogia do utraty czynszu)",
+      "slug": null,
+      "provision": "§ 15 ust. 2 pkt 5 lit. b",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-23"
+     }
+    ],
+    "nonLegal": true
+   },
+   "reason": "Wynik 2,4 mln zł potwierdzony art. 824¹ § 1 k.c. i zasadą maksymalnego okresu odszkodowawczego; usunięto nieścisłe przypisanie OWU Warty pokrywania „przychodów”."
+  },
+  {
+   "id": "q_000672",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Ubezpieczenie EAR (Erection All Risks) chroni od wszystkich ryzyk przede wszystkim maszyny, urządzenia i instalacje w trakcie ich montażu.",
+    "whyCorrect": "EAR to ubezpieczenie montażu od wszystkich ryzyk, czyli od szkód ze zdarzeń, których warunki ubezpieczenia wyraźnie nie wyłączają. OWU (ogólne warunki ubezpieczenia) ryzyk budowy – montażu Warty C8392 obejmują roboty budowlano-montażowe, w tym wykonanie obiektu montażowego (§ 3 ust. 1 pkt 1, § 2 ust. 2 pkt 40), a obiekt montażowy to maszyny, urządzenia, instalacje i linie technologiczne przeznaczone do montażu (§ 2 ust. 2 pkt 23). O ile nie umówiono się inaczej, ochrona na okres realizacji robót kończy się najpóźniej w dniu odbioru końcowego albo rozpoczęcia użytkowania, zależnie od tego, co nastąpi wcześniej (§ 25 ust. 6 pkt 1). Po tym terminie działa już tylko ochrona dodatkowego okresu o węższym zakresie, np. za okres konserwacji, czyli wykonywania zobowiązań gwarancyjnych (Klauzula 003).",
+    "whyOthersWrong": {
+     "o1": "Budynki i budowle w normalnej eksploatacji nie są przedmiotem ubezpieczenia montażowego, bo ochrona na okres robót kończy się najpóźniej z odbiorem końcowym albo rozpoczęciem użytkowania (OWU Warty C8392, § 25 ust. 6 pkt 1). Takie mienie ubezpiecza się w ubezpieczeniach mienia.",
+     "o3": "Użytkowany budynek biurowy to zwykłe mienie w eksploatacji, które ubezpiecza się polisą majątkową, a nie montażową.",
+     "o4": "Utratę zysku wskutek szkody w mieniu obejmuje osobne ubezpieczenie utraty zysku (np. Sekcja II OWU Warty C8182, § 15 ust. 2 pkt 11). Polisa budowlano-montażowa może mieć dodatkową Sekcję III o utracie przyszłego zysku inwestora, ale jest ona tylko rozszerzeniem i nie może być zawarta samodzielnie (OWU Warty C8392, § 1 ust. 3 i 4)."
+    },
+    "sources": [
+     {
+      "act": "TUiR WARTA S.A. – Ogólne warunki ubezpieczenia ryzyk budowy – montażu, symbol C8392, obowiązują od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 1 ust. 3 i 4; § 2 ust. 2 pkt 23 i 40; § 3 ust. 1 pkt 1; § 25 ust. 6 pkt 1; Klauzula 003",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182, obowiązują od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 15 ust. 2 pkt 11",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-23"
+     }
+    ],
+    "nonLegal": true
+   },
+   "reason": "Odpowiedź potwierdzona OWU Warty C8392 (definicja obiektu montażowego); usunięto błędne określenie Klauzuli 003 jako dodatkowej i mylący zwrot o „podstawowej ochronie”."
+  },
+  {
+   "id": "q_000718",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Standardowa polisa montażowa EAR (ubezpieczenie montażu od wszystkich ryzyk) obejmuje szkody podczas testów i rozruchu tylko przez ograniczony czas, np. do 4 tygodni, a jego przedłużenie trzeba uzgodnić z ubezpieczycielem.",
+    "whyCorrect": "Testy i rozruch, zwłaszcza próby gorące (z paliwem, prądem lub innymi mediami i pod obciążeniem), to ryzykowny etap montażu, dlatego ochronę w tym czasie ogranicza się terminem. Wzór polisy CEAR (budowa i montaż od wszystkich ryzyk) opublikowany przez IMIA, stowarzyszenie ubezpieczycieli ryzyk inżynieryjnych, przewiduje okres testów o maksymalnej liczbie tygodni wpisanej do polisy, a przedłużenie ochrony wymaga uprzedniej pisemnej zgody ubezpieczyciela. Przykładowe warunki EAR firmy Etiqa kończą ochronę najpóźniej po czterech tygodniach od rozpoczęcia testu, chyba że uzgodniono inaczej na piśmie. Podobnie OWU (ogólne warunki ubezpieczenia) Warty obejmują w zakresie podstawowym próby gorące obiektu montażowego najwyżej przez 4 tygodnie (§ 5 ust. 4 pkt 3, Klauzula 100). Nie wszystkie polskie OWU są tak zbudowane: np. w PZU i Chubb próby gorące trzeba włączyć klauzulą.",
+    "whyOthersWrong": {
+     "o1": "Nieograniczonej w czasie ochrony testów te warunki nie przewidują: okres testów jest limitowany liczbą tygodni wskazaną w polisie lub w klauzuli (np. OWU Warty C8392, § 25 ust. 6 pkt 3).",
+     "o3": "Wzorcowe warunki EAR i OWU Warty obejmują testy w ramach podstawowej ochrony, tylko przez ograniczony czas. W części polskich OWU potrzebna jest jednak klauzula (PZU: za dodatkową składkę), więc nie jest to reguła bez wyjątków, ale nie opisuje ona standardowego zakresu EAR.",
+     "o4": "Ochrona testów obejmuje właśnie próby z obciążeniem i z użyciem mediów: we wzorze polisy CEAR opublikowanym przez IMIA okres testów zaczyna się od pierwszego obciążenia próbnego lub wprowadzenia paliwa albo surowców. Ograniczony jest czas tej ochrony, a nie rodzaj prób; wyłączone bywają natomiast próby gorące mienia używanego."
+    },
+    "sources": [
+     {
+      "act": "IMIA – CEAR, Construction and Erection All Risk Policy, wzór polisy, wersja 1.1 z lipca 2015 r.",
+      "slug": null,
+      "provision": "Okres ubezpieczenia – Testing Period; Extensions of Period of Insurance",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/MRe-CEAR-insurance-policy.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Erection All Risks Policy Wording – Etiqa Insurance Pte. Ltd. (przykładowe warunki EAR)",
+      "slug": null,
+      "provision": "Period of Cover",
+      "url": "https://www.etiqa.com.sg/wp-content/uploads/2023/02/Etiqa-Erection-All-Risks-Policy-Wording.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne warunki ubezpieczenia ryzyk budowy – montażu, symbol C8392, obowiązują od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 5 ust. 4 pkt 3; § 25 ust. 6 pkt 3; Klauzula 100",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne warunki ubezpieczenia budowy/montażu od wszystkich ryzyk",
+      "slug": null,
+      "provision": "Klauzula 100 (ubezpieczenie prób gorących); okres odpowiedzialności dla obiektów montażowych",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-budowymontazu-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR)",
+      "slug": null,
+      "provision": "wyłączenie szkód powstałych podczas rozruchu gorącego, prób lub testów; Klauzula nr 100",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-23"
+     }
+    ],
+    "nonLegal": true
+   },
+   "reason": "Rozstrzygnięto wzorem polisy CEAR z IMIA (ograniczony okres testów, przedłużenie za zgodą), warunkami Etiqa i OWU Warty; odrębną konstrukcję PZU i Chubb opisano w wyjaśnieniu."
+  },
+  {
+   "id": "q_000729",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "lawChange": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń musi uprzedzić poszkodowanego lub uprawnionego z OC rolników (a także z OC komunikacyjnego), że suma gwarancyjna może się wyczerpać, gdy łączne wypłaty przekroczą 80% tej sumy.",
+    "whyCorrect": "Zgodnie z art. 22a ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK zakład ubezpieczeń informuje poszkodowanego lub uprawnionego, że suma gwarancyjna (górna granica odpowiedzialności ubezpieczyciela) może się wyczerpać, gdy łączna kwota wypłaconych odszkodowań lub innych świadczeń przekroczy 80% tej sumy. Obowiązek dotyczy umów, o których mowa w art. 4 pkt 1 i 2, czyli OC posiadaczy pojazdów mechanicznych i OC rolników. Zakład informuje też o możliwości wystąpienia do sądu o ukształtowanie stosunku prawnego z umowy na podstawie art. 357¹ Kodeksu cywilnego (nadzwyczajna zmiana stosunków). Informuje również o możliwości zgłoszenia do UFG roszczeń o rentę na podstawie ustawy z 19 lipca 2019 r., która dotyczy wyczerpania sum gwarancyjnych ustalonych według przepisów sprzed 1 stycznia 2006 r. (art. 22a ust. 2). Taki sam próg 80% obowiązuje Ubezpieczeniowy Fundusz Gwarancyjny (art. 109 ust. 4).",
+    "whyOthersWrong": {
+     "o1": "Art. 22a ust. 1 nie przewiduje progu 5%. Informacja byłaby wtedy wysyłana niemal przy każdej wypłacie, a ustawa wymaga jej dopiero po przekroczeniu 80% sumy gwarancyjnej.",
+     "o2": "Ustawa nie zna progu 10% w tej sprawie. „Jedna dziesiąta” pojawia się w art. 88 ust. 2 pkt 2, ale chodzi tam o opłatę za brak OC rolników (jedna dziesiąta minimalnego wynagrodzenia), a nie o ostrzeżenie przed wyczerpaniem sumy gwarancyjnej.",
+     "o4": "Po przekroczeniu 100% suma gwarancyjna byłaby już wyczerpana, więc ostrzeżenie, że może się wyczerpać, przyszłoby za późno. Ustawa każe uprzedzić wcześniej, czyli po przekroczeniu 80% sumy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 22a ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 109 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 88 ust. 2 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 357[1]",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
+     }
+    ]
+   },
+   "reason": "Próg 80% potwierdzony art. 22a ust. 1 i art. 109 ust. 4 ustawy o ubezpieczeniach obowiązkowych; doprecyzowano podstawę roszczeń o rentę z UFG."
+  }
+ ]
+}

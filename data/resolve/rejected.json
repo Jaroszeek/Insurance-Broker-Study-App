@@ -1,0 +1,37 @@
+[
+ [
+  "q_000442",
+  "needs_review",
+  "Odpowiedź i status są poprawne (art. 13 ustawy o dystrybucji ubezpieczeń). Błąd w whyCorrect: „dystrybucji reasekuracji (czyli, w uproszczeniu, ubezpieczania ryzyk ubezpieczycieli)”. To opis samej reasekuracji, a nie jej dystrybucji. Według art. 5 ust. 1 dystrybucja reasekuracji to doradzanie, proponowanie i inne czynności przygotowawcze, zawieranie umów reasekuracji (w imieniu zakładu ubezpieczeń lub reasekuracji albo bezpośrednio przez ten zakład) oraz pomoc w administrowaniu tymi umowami i ich wykonywaniu; pośrednik sam niczego nie ubezpiecza. Poprawne brzmienie nawiasu: „(czyli czynności zmierzających do zawarcia umów reasekuracji, ich zawierania oraz pomocy przy ich wykonywaniu)”, albo usunąć nawias."
+ ],
+ [
+  "q_000166",
+  "confirmed",
+  "Odpowiedź (o2) i status są poprawne. Drobny błąd w summary: „przekazuje on (ceduje) reasekuratorowi część ryzyka z własnych umów”. Art. 4 ust. 7 pkt 2 mówi o „cedowaniu ryzyka”, bez ograniczenia do części. Zdanie zawęża definicję reasekuracji biernej i jest niezgodne z whyCorrect („części lub całości”). To ta sama usterka, którą poprawiono w q_000304 i q_001042. Poprawne brzmienie: „Zawieranie i wykonywanie przez zakład ubezpieczeń umów reasekuracji, w których przekazuje on (ceduje) reasekuratorowi ryzyko (całość lub część) z własnych umów ubezpieczenia lub gwarancji ubezpieczeniowych, ustawa nazywa reasekuracją bierną.”"
+ ],
+ [
+  "q_000734",
+  "needs_review",
+  "The answer o2 and the explanation are correct (GUS 1604/1605 and draft KSR pkt 3.4 checked). The status and statusNote are not. The sources settle the answer, so needs_review is wrong. In all 6 keyed sheets (data/questions_raw: 2020-02-04 I/II, 2020-10-13 I/II, 2023-02-07 I/II) the key is C = 'faktoring pełny, właściwy, bez regresu' = o2. officialOptionId=o1 is a mapping bug in map_options (scripts/merge_questions.py): the old option A has the typo 'z regresu', was greedily matched to o2, and pushed C onto o1. data/questions_merged.json and data/questions.json still hold o1, and their occurrences.optionOrder is [o2,o4,o1,o3] instead of [o3,o4,o2,o1]. The statusNote also talks to the learner about an error in the app's data, which is internal process talk. Correct final state: fix the mapping in the data pipeline so that officialOptionId=o2 (this repairs a derived value, it does not change the KNF key), then set currentOptionId=o2, status 'confirmed', statusNote null. The same fallback may mis-map other questions whose older sheets have typos in the options."
+ ],
+ [
+  "q_000818",
+  "confirmed",
+  "Odpowiedź i status są poprawne, ale whyOthersWrong.o2 błędnie oddaje § 24 ust. 2 OWU Warty C0025. Tekst mówi, że „odszkodowanie pomniejsza się o udzieloną zniżkę w składce”, co sugeruje potrącenie kwoty zniżki. Przepis mówi, że „odszkodowanie zostanie pomniejszone o procent udzielonej zniżki przez WARTĘ za ich zastosowanie”. Dotyczy to sytuacji, gdy systemy zabezpieczeń nie zadziałały z powodu niewłaściwej eksploatacji z winy umyślnej lub rażącego niedbalstwa Ubezpieczającego. Poprawne brzmienie: „...np. według OWU Warty (§ 24 ust. 2) odszkodowanie pomniejsza się o procent udzielonej zniżki w składce, gdy zabezpieczenia nie zadziałały wskutek niewłaściwej eksploatacji z winy umyślnej lub rażącego niedbalstwa ubezpieczającego.”"
+ ],
+ [
+  "q_000130",
+  "confirmed",
+  "Odpowiedź (o2) i status confirmed są poprawne, ale whyCorrect błędnie oddaje definicję z OWU Chubb I/2026, § 2 ust. 1 pkt 3. Tekst mówi: „zwiększone koszty działalności, czyli niezbędne dodatkowe wydatki poniesione po szkodzie, by utrzymać obrót”. Pomija, że w tych OWU termin ten obejmuje tylko nadwyżkę ponad kwotę równą wskaźnikowi zysku brutto pomnożonemu przez uniknięty spadek obrotu. Tę nadwyżkę pokrywa wyłącznie dodatkowy limit (§ 3 ust. 3, § 16 ust. 5); wydatki do tej kwoty wchodzą w ubezpieczenie zysku brutto jako „wzrost kosztów działalności” (§ 16 ust. 2 pkt 2). Jest to też sprzeczne z wyjaśnieniem q_000070. Poprawne brzmienie pierwszego zdania po dwukropku, np.: „chroni zysk brutto (...), którego firma nie osiągnie, a także niezbędne i uzasadnione dodatkowe wydatki poniesione, by uniknąć lub zmniejszyć spadek obrotu, do wysokości unikniętej dzięki nim straty zysku brutto (OWU Chubb I/2026, § 16 ust. 2 pkt 2); nadwyżkę ponad tę kwotę (w tych OWU: „zwiększone koszty działalności”, § 2 ust. 1 pkt 3) pokrywa tylko dodatkowy limit (§ 3 ust. 3)”."
+ ],
+ [
+  "q_001687",
+  "confirmed",
+  "Odpowiedź (o1), status obsolete i lawChange są poprawne (Dz.U. 2021 poz. 2140, art. 1 pkt 8 lit. c, od 10.12.2021; rozporządzenie 2020/487 § 4). W whyCorrect jest jednak błędna definicja: „ustalało minimalną sumę gwarancyjną (czyli najwyższą kwotę, do jakiej ubezpieczyciel odpowiada)”. Najwyższą kwotą odpowiedzialności jest suma gwarancyjna z umowy, a minimalna suma gwarancyjna to najniższa dopuszczalna jej wysokość (tak też poprawnie opisuje to q_001658). Poprawne brzmienie: „ustalało minimalną sumę gwarancyjną (czyli najniższą dopuszczalną górną granicę odpowiedzialności ubezpieczyciela) na równowartość w złotych 1 000 000 euro dla jednego zdarzenia i 1 500 000 euro dla wszystkich zdarzeń w okresie ubezpieczenia”."
+ ],
+ [
+  "q_002117",
+  "needs_review",
+  "Błędna odpowiedź i status (changed_by_law na o2 „wyłącznie udział własny”). Nowy art. 6 ust. 3 (pomniejszenie o 10–35% sumy ubezpieczenia, Dz.U. 2026 poz. 965) to franszyza redukcyjna, nie udział własny. Uzasadnienie rządowego projektu (druk sejmowy 2581) mówi o „wprowadzeniu franszyzy redukcyjnej w miejsce obowiązującej franszyzy integralnej” i o „widełkach franszyzy redukcyjnej na poziomie 10-35 % sumy ubezpieczenia” (https://api.sejm.gov.pl/sejm/term10/prints/2581/2581.pdf, https://api.sejm.gov.pl/sejm/term10/prints/2581/2581-uzasadnienie.docx). Żadna opcja nie brzmi „wyłącznie franszyza redukcyjna”, a o1, o3 i o4 zawierają dodatkowe ograniczenia, więc po zmianie prawa żadna nie jest prawidłowa. Poprawnie: status obsolete, currentOptionId = o1 (klucz), lawChange jak dotąd (ten sam akt i daty), a w description: „Franszyzę integralną (progi z art. 6 ust. 2, uchylone od 1 września 2026 r.) zastąpiła franszyza redukcyjna 10–35% sumy ubezpieczenia (art. 6 ust. 3, stosowany od ogłoszenia pozytywnej decyzji KE), więc żadna z opcji nie jest dziś prawidłowa”. Trzeba przepisać summary i whyCorrect, bo nazywają to pomniejszenie udziałem własnym. whyOthersWrong powinno obejmować o2, o3 i o4. W o3 obecny tekst przedstawia franszyzę redukcyjną jako coś, czego ustawa nie przewiduje jako jedynego ograniczenia obok udziału własnego, i trzeba to jasno sformułować: jest tylko franszyza redukcyjna, bez dodatkowego udziału własnego."
+ ]
+]

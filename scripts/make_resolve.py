@@ -1,6 +1,7 @@
 """Targeted pass after the first audit (3/150 = 2.0 %, threshold < 2 %): at-risk questions are re-examined.
 
 make_resolve.py items            -> data/resolve/in_XX.json (6 questions each)
+make_resolve.py more <remarks.json> -> further files from {id: [remarks]}
 make_resolve.py apply <run.json> -> adds verified proposals to data/explanations/corrections.json
 At risk: needs_review, key_disputed, audit findings, and confirmed questions whose text hedges about the key, whose
 writer suspected a law change, had low confidence against a key, or missed the key.
@@ -47,6 +48,24 @@ def items():
     print(len(pick), "questions", n, "files")
 
 
+def entry(i, remarks):
+    e, q = E[i], Q[i]
+    return {"id": i, "topic": q["topic"], "text": q["text"], "options": [{"id": o["id"], "text": o["text"]} for o in q["options"]],
+            "examDates": sorted({o["examDate"] for o in q["occurrences"]}),
+            **{k: e.get(k) for k in ("officialOptionId", "currentOptionId", "status", "statusNote", "lawChange", "explanation")},
+            "secondSolver": e["review"].get("solver2"), "openRemarks": [r for r in remarks if r]}
+
+
+def more(remarks):
+    """Next round: {id: [remarks]}; files are numbered after the existing ones."""
+    n = first = len(glob.glob("data/resolve/in_*.json")) + 1
+    ids = sorted(remarks, key=lambda i: (Q[i]["topic"], i))
+    for k in range(0, len(ids), 6):
+        json.dump({"questions": [entry(i, remarks[i]) for i in ids[k:k + 6]]}, open(f"data/resolve/in_{n:02d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        n += 1
+    print(len(ids), "questions, files", list(range(first, n)))
+
+
 def apply(path):
     cp = "data/explanations/corrections.json"
     C, stat, rejected = L(cp), {}, []
@@ -69,7 +88,7 @@ def apply(path):
                 st, note = "needs_review", "To wyjaśnienie wymagało więcej niż dwóch rund poprawek. Obecna wersja przeszła dodatkową niezależną kontrolę, ale w razie wątpliwości sprawdź wskazany przepis."
             stat[(q["status"], st)] = stat.get((q["status"], st), 0) + 1
             C[i] = {"reason": p["reason"], "explanation": p["explanation"], "currentOptionId": p["currentOptionId"], "status": st,
-                    "statusNote": None if st in ("confirmed", "changed_by_law") else note, "lawChange": p.get("lawChange")}
+                    "statusNote": None if st in ("confirmed", "changed_by_law") else note or (p["lawChange"]["description"] if st == "obsolete" else None), "lawChange": p.get("lawChange")}
     json.dump(C, open(cp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for k, v in sorted(stat.items()):
         print(k, v)
@@ -80,4 +99,9 @@ def apply(path):
 
 
 if __name__ == "__main__":
-    items() if sys.argv[1] == "items" else apply(sys.argv[2])
+    if sys.argv[1] == "items":
+        items()
+    elif sys.argv[1] == "more":
+        more(L(sys.argv[2]))
+    else:
+        apply(sys.argv[2])

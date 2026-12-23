@@ -187,8 +187,8 @@
    "officialOptionId": null,
    "currentOptionId": "o3",
    "status": "needs_review",
-   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
-   "reviewNote": "Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie.",
+   "statusNote": "Według raportu PIU składka w Dziale II spadła o ok. 4%, a 0,4 to spadek udziału kanału w punktach procentowych, więc żadna odpowiedź nie oddaje ściśle zmiany składki. KNF nie opublikowała klucza.",
+   "reviewNote": "Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie. Poprawka po kontroli końcowej: Sprawdzono raport PIU za 4 kw. 2025: składka spadła z 2 620 do 2 514 mln zł (ok. 4%), a 0,4 p.p. to spadek udziału w składce Działu II; bez klucza KNF pytania nie da się rozstrzygnąć ściśle.",
    "explanation": {
     "summary": "Według raportu PIU „Polski rynek bancassurance 4 kw. 2025” kanał bancassurance w Dziale II zanotował w 2025 r. spadek: składka przypisana brutto wyniosła 2,5 mld zł (dynamika 96% r/r), a udział kanału w składce Działu II zmalał o 0,4 punktu procentowego, do 3,8%.",
     "whyCorrect": "Bancassurance to sprzedaż ubezpieczeń klientom banków przez sieć dystrybucji banku, a Dział II obejmuje ubezpieczenia majątkowe i pozostałe ubezpieczenia osobowe (poza ubezpieczeniami na życie). W podsumowaniu raportu PIU z 6 marca 2026 r. (s. 3) dla Działu II podano, że składka przypisana brutto w kanale bancassurance wynosi 2,5 mld zł, „co odpowiada dynamice 96% r/r”, a udział składki bancassurance w Dziale II wynosi 3,8% („spadek o 0,4 p% w porównaniu do 2024”). Spośród wariantów tylko „spadek o 0,4%” zgadza się zarówno z kierunkiem zmiany, jak i z liczbą podaną w raporcie. Uwaga: 0,4 to spadek udziału kanału w składce Działu II, liczony w punktach procentowych. Sama składka bancassurance w Dziale II spadła o ok. 4% – z 2 620 mln zł w 2024 r. do 2 514 mln zł w 2025 r. (s. 25 raportu). Pytanie najpewniej utożsamia te dwie wielkości, dlatego odpowiedź jest niepewna.",
@@ -203,14 +203,14 @@
       "slug": null,
       "provision": "s. 3 „Podsumowanie” (Dział II) oraz s. 25 „Kanał bancassurance Dział II” (składka 2023–2025 w mln zł)",
       "url": "https://piu.org.pl/wp-content/uploads/2026/03/Raport_BA_4kw2025.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Polska Izba Ubezpieczeń, „Polski rynek bancassurance 4 kw. 2025. Podsumowanie roku” (komunikat z 6 marca 2026 r.)",
       "slug": null,
       "provision": "Dział II: „Składka przypisana brutto wynosi 2,5 mld zł, co odpowiada dynamice 96% r/r”; „Udział składki bancassurance w Dziale II wynosi 3,8% (spadek o 0,4 p% w porównaniu do 2024)”",
       "url": "https://piu.org.pl/polski-rynek-bancassurance-4-kw-2025-podsumowanie-roku/",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -335,58 +335,44 @@
    "officialOptionId": null,
    "currentOptionId": "o4",
    "status": "needs_review",
-   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
-   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź (osoba wykonująca czynności dystrybucyjne zakładu ubezpieczeń) jest poprawna i pewna: art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń (t.j. DU/2026/12) wymienia tylko agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające, brokera ubezpieczeniowego i brokera reasekuracyjnego; zamknięta definicja pośrednika (art. 3 ust. 1 pkt 15) nie obejmuje pracownika zakładu; art. 55 i 59 (zawartość rejestru agentów i rejestru brokerów) przewidują wykazy osób, przy pomocy których działają agenci i brokerzy, ale nie pracowników zakładu ubezpieczeń; zgodne z art. 3 ust. 1 akapit drugi dyrektywy IDD (zakłady i ich pracownicy nie mają obowiązku rejestracji). Żadnej z trzech pozostałych odpowiedzi nie da się obronić. Zgodne z tekstem: art. 52 ust. 1–3, art. 3 ust. 1 pkt 4, 5, 12, 15, 17, 18, art. 4 ust. 1, 3 i 5, art. 19 ust. 1 i 2, art. 12 ust. 2. Stan prawny: jedyna zmiana po tekście jednolitym (DU/2026/644, od 2030-01-10) dodaje tylko art. 3 ust. 1 pkt 18a i art. 87 ust. 5a–5b; API Sejmu nie wykazuje innych zmian ustawy o dystrybucji. Forma poprawna: streszczenie 1 zdanie, whyCorrect 5 zdań, trzy błędne odpowiedzi omówione, brak odwołań do liter i pozycji. Adresy ELI działają (oba HTTP 200; serwer eli.gov.pl chwilami zwraca 500 – to nie błąd linku). Błędy (major) – dwa nieścisłe objaśnienia pojęć dopisane w poprawce: (1) przy brokerze reasekuracyjnym: „reasekuracja to przyjmowanie ryzyka przekazanego (cedowanego) przez zakład ubezpieczeń lub zakład reasekuracji (art. 4 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej)”. Art. 4 ust. 2 nie definiuje „reasekuracji”, tylko „działalność reasekuracyjną”, i obejmuje także dalsze cedowanie przyjętego ryzyka (retrocesję), które pominięto. Ta sama ustawa nazywa cedowanie ryzyka przez zakład ubezpieczeń „reasekuracją bierną” i zalicza je do czynności ubezpieczeniowych (art. 4 ust. 7 pkt 2), więc zdanie utożsamia reasekurację wyłącznie z reasekuracją czynną – tymczasem broker reasekuracyjny działa w imieniu lub na rzecz zakładu ubezpieczeń albo zakładu reasekuracji (art. 5 ust. 2 ustawy o dystrybucji ubezpieczeń), czyli także po stronie cedenta. Objaśnienie może zmylić przy pytaniach o reasekurację czynną i bierną oraz o zakres działalności reasekuracyjnej. (2) przy agencie oferującym ubezpieczenia uzupełniające: zdanie „Ustawa definiuje go jako przedsiębiorcę działającego na podstawie umowy agencyjnej… dla którego dystrybucja ubezpieczeń uzupełniających jego towary lub usługi jest działalnością uboczną” podaje jako definicję ustawową skrót art. 3 ust. 1 pkt 1 bez elementów, które decydują o tym, kto może być takim agentem: „niebędącego instytucją kredytową … ani firmą inwestycyjną”, „za wynagrodzeniem” oraz warunku z lit. c (ubezpieczenie na życie lub OC tylko jako uzupełnienie towarów lub usług). Pominięcie wyłączenia instytucji kredytowych i firm inwestycyjnych wskazał już poprzedni recenzent i nie zostało usunięte; uczący się może uznać, że np. bank może być agentem oferującym ubezpieczenia uzupełniające. Drobne (redakcyjne, bez wpływu na poprawność): (3) drugie zdanie whyCorrect zmienia podmiot w środku („Rejestr ten prowadzi organ nadzoru … i składa się z…”); (4) zdania 3–5 whyCorrect są bardzo długie.",
+   "statusNote": "To wyjaśnienie wymagało więcej niż dwóch rund poprawek. Obecna wersja przeszła dodatkową niezależną kontrolę, ale w razie wątpliwości sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź (osoba wykonująca czynności dystrybucyjne zakładu ubezpieczeń) jest poprawna i pewna: art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń (t.j. DU/2026/12) wymienia tylko agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające, brokera ubezpieczeniowego i brokera reasekuracyjnego; zamknięta definicja pośrednika (art. 3 ust. 1 pkt 15) nie obejmuje pracownika zakładu; art. 55 i 59 (zawartość rejestru agentów i rejestru brokerów) przewidują wykazy osób, przy pomocy których działają agenci i brokerzy, ale nie pracowników zakładu ubezpieczeń; zgodne z art. 3 ust. 1 akapit drugi dyrektywy IDD (zakłady i ich pracownicy nie mają obowiązku rejestracji). Żadnej z trzech pozostałych odpowiedzi nie da się obronić. Zgodne z tekstem: art. 52 ust. 1–3, art. 3 ust. 1 pkt 4, 5, 12, 15, 17, 18, art. 4 ust. 1, 3 i 5, art. 19 ust. 1 i 2, art. 12 ust. 2. Stan prawny: jedyna zmiana po tekście jednolitym (DU/2026/644, od 2030-01-10) dodaje tylko art. 3 ust. 1 pkt 18a i art. 87 ust. 5a–5b; API Sejmu nie wykazuje innych zmian ustawy o dystrybucji. Forma poprawna: streszczenie 1 zdanie, whyCorrect 5 zdań, trzy błędne odpowiedzi omówione, brak odwołań do liter i pozycji. Adresy ELI działają (oba HTTP 200; serwer eli.gov.pl chwilami zwraca 500 – to nie błąd linku). Błędy (major) – dwa nieścisłe objaśnienia pojęć dopisane w poprawce: (1) przy brokerze reasekuracyjnym: „reasekuracja to przyjmowanie ryzyka przekazanego (cedowanego) przez zakład ubezpieczeń lub zakład reasekuracji (art. 4 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej)”. Art. 4 ust. 2 nie definiuje „reasekuracji”, tylko „działalność reasekuracyjną”, i obejmuje także dalsze cedowanie przyjętego ryzyka (retrocesję), które pominięto. Ta sama ustawa nazywa cedowanie ryzyka przez zakład ubezpieczeń „reasekuracją bierną” i zalicza je do czynności ubezpieczeniowych (art. 4 ust. 7 pkt 2), więc zdanie utożsamia reasekurację wyłącznie z reasekuracją czynną – tymczasem broker reasekuracyjny działa w imieniu lub na rzecz zakładu ubezpieczeń albo zakładu reasekuracji (art. 5 ust. 2 ustawy o dystrybucji ubezpieczeń), czyli także po stronie cedenta. Objaśnienie może zmylić przy pytaniach o reasekurację czynną i bierną oraz o zakres działalności reasekuracyjnej. (2) przy agencie oferującym ubezpieczenia uzupełniające: zdanie „Ustawa definiuje go jako przedsiębiorcę działającego na podstawie umowy agencyjnej… dla którego dystrybucja ubezpieczeń uzupełniających jego towary lub usługi jest działalnością uboczną” podaje jako definicję ustawową skrót art. 3 ust. 1 pkt 1 bez elementów, które decydują o tym, kto może być takim agentem: „niebędącego instytucją kredytową … ani firmą inwestycyjną”, „za wynagrodzeniem” oraz warunku z lit. c (ubezpieczenie na życie lub OC tylko jako uzupełnienie towarów lub usług). Pominięcie wyłączenia instytucji kredytowych i firm inwestycyjnych wskazał już poprzedni recenzent i nie zostało usunięte; uczący się może uznać, że np. bank może być agentem oferującym ubezpieczenia uzupełniające. Drobne (redakcyjne, bez wpływu na poprawność): (3) drugie zdanie whyCorrect zmienia podmiot w środku („Rejestr ten prowadzi organ nadzoru … i składa się z…”); (4) zdania 3–5 whyCorrect są bardzo długie. Poprawka po kontroli końcowej: Art. 52 ust. 1 i art. 3 ust. 1 pkt 15 ustawy o dystrybucji ubezpieczeń jednoznacznie rozstrzygają odpowiedź. Usunięto nieścisłe objaśnienia pojęć.",
    "explanation": {
-    "summary": "Wpisowi do rejestru pośredników ubezpieczeniowych podlegają agent ubezpieczeniowy, agent oferujący ubezpieczenia uzupełniające, broker ubezpieczeniowy i broker reasekuracyjny, a nie pracownik zakładu ubezpieczeń wykonujący czynności dystrybucyjne zakładu ubezpieczeń (art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń).",
-    "whyCorrect": "Art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń wymienia podmioty, które podlegają wpisowi do rejestru pośredników ubezpieczeniowych: agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające, brokera ubezpieczeniowego i brokera reasekuracyjnego. Rejestr ten prowadzi organ nadzoru, czyli Komisja Nadzoru Finansowego (KNF), w systemie rejestracji internetowej i składa się z rejestru agentów oraz rejestru brokerów (art. 52 ust. 2 i 3, art. 3 ust. 1 pkt 12). Czynności dystrybucyjne zakładu ubezpieczeń to czynności w zakresie dystrybucji ubezpieczeń (np. doradzanie, proponowanie i zawieranie umów ubezpieczenia), które zakład wykonuje bezpośrednio, bez pośrednika, przez uprawnionego przez siebie pracownika (art. 4 ust. 1 i 5); osoba wykonująca te czynności nie jest pośrednikiem ubezpieczeniowym, bo ustawa zalicza do pośredników tylko agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające, brokera ubezpieczeniowego i brokera reasekuracyjnego (art. 3 ust. 1 pkt 15). Musi ona spełniać warunki z art. 19 ust. 1 (m.in. pełna zdolność do czynności prawnych, brak prawomocnego skazania za wymienione w ustawie przestępstwa umyślne, np. przeciwko mieniu lub wiarygodności dokumentów, co najmniej wykształcenie średnie lub średnie branżowe i zdany egzamin przeprowadzony przez zakład), ale ustawa nie przewiduje jej wpisu do rejestru – inaczej niż w przypadku osoby fizycznej, przy pomocy której agent wykonuje czynności agencyjne (dystrybucję w imieniu lub na rzecz zakładu ubezpieczeń, art. 4 ust. 3), bo ta może je wykonywać dopiero po wpisaniu jej do rejestru agentów (art. 19 ust. 2). Potwierdza to art. 12 ust. 2: u osoby wykonującej czynności dystrybucyjne zakładu ubezpieczeń obowiązek szkolenia zawodowego powstaje z pierwszym dniem roku kalendarzowego następującego po roku, w którym faktycznie rozpoczęła te czynności, a u osób wykonujących czynności agencyjne lub czynności brokerskie – z pierwszym dniem roku kalendarzowego następującego po roku, w którym wpisano je do rejestru pośredników ubezpieczeniowych.",
+    "summary": "Do rejestru pośredników ubezpieczeniowych wpisuje się agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające, brokera ubezpieczeniowego i brokera reasekuracyjnego, a nie pracownika zakładu ubezpieczeń wykonującego czynności dystrybucyjne tego zakładu.",
+    "whyCorrect": "Art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń wymienia jako podlegających wpisowi tylko agenta ubezpieczeniowego, agenta oferującego ubezpieczenia uzupełniające, brokera ubezpieczeniowego i brokera reasekuracyjnego. Czynności dystrybucyjne zakładu ubezpieczeń (np. doradzanie czy zawieranie umów ubezpieczenia) to czynności, które zakład wykonuje bezpośrednio, przez uprawnionego przez siebie pracownika (art. 4 ust. 1 i 5). Taka osoba nie jest pośrednikiem ubezpieczeniowym, bo definicja pośrednika obejmuje wyłącznie cztery podmioty wymienione wyżej (art. 3 ust. 1 pkt 15). Musi ona spełniać warunki z art. 19 ust. 1 (m.in. wykształcenie co najmniej średnie lub średnie branżowe i zdany egzamin przeprowadzony przez zakład), ale ustawa nie przewiduje jej wpisu do rejestru.",
     "whyOthersWrong": {
-     "o1": "Agent oferujący ubezpieczenia uzupełniające jest wprost wymieniony w art. 52 ust. 1 ustawy o dystrybucji ubezpieczeń. Ustawa definiuje go jako przedsiębiorcę działającego na podstawie umowy agencyjnej z zakładem ubezpieczeń i wpisanego do rejestru agentów, dla którego dystrybucja ubezpieczeń uzupełniających jego towary lub usługi jest działalnością uboczną (art. 3 ust. 1 pkt 1 i 17).",
-     "o2": "Broker ubezpieczeniowy podlega wpisowi do rejestru pośredników ubezpieczeniowych (art. 52 ust. 1), a dokładnie do rejestru brokerów. Wpis do tego rejestru jest wręcz częścią ustawowej definicji brokera ubezpieczeniowego (art. 3 ust. 1 pkt 5 i 18).",
-     "o3": "Broker reasekuracyjny również jest wprost wymieniony w art. 52 ust. 1. To osoba fizyczna albo prawna z zezwoleniem KNF na wykonywanie działalności brokerskiej w zakresie reasekuracji, wpisana do rejestru brokerów (art. 3 ust. 1 pkt 4 i 18); reasekuracja to przyjmowanie ryzyka przekazanego (cedowanego) przez zakład ubezpieczeń lub zakład reasekuracji (art. 4 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej)."
+     "o1": "Agent oferujący ubezpieczenia uzupełniające jest wprost wymieniony w art. 52 ust. 1, więc podlega wpisowi (do rejestru agentów). To szczególny rodzaj agenta, dla którego dystrybucja ubezpieczeń jest działalnością uboczną i który musi spełniać warunki z art. 3 ust. 1 pkt 1.",
+     "o2": "Broker ubezpieczeniowy podlega wpisowi na podstawie art. 52 ust. 1, do rejestru brokerów. Wpis do tego rejestru jest częścią ustawowej definicji brokera ubezpieczeniowego (art. 3 ust. 1 pkt 5).",
+     "o3": "Broker reasekuracyjny (pośrednik działający przy reasekuracji, czyli w uproszczeniu przy ubezpieczaniu ryzyk przyjętych przez ubezpieczycieli) jest wprost wymieniony w art. 52 ust. 1. Wpisuje się go do rejestru brokerów (art. 3 ust. 1 pkt 4)."
     },
     "sources": [
      {
       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
       "slug": "ustawa_dystrybucja_ubezpieczen",
-      "provision": "art. 52 ust. 1–3",
+      "provision": "art. 52 ust. 1",
       "url": "https://eli.gov.pl/eli/DU/2017/2486",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
       "slug": "ustawa_dystrybucja_ubezpieczen",
-      "provision": "art. 3 ust. 1 pkt 1, 4, 5, 12, 15, 17 i 18",
+      "provision": "art. 3 ust. 1 pkt 1, 4, 5 i 15",
       "url": "https://eli.gov.pl/eli/DU/2017/2486",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
       "slug": "ustawa_dystrybucja_ubezpieczen",
-      "provision": "art. 4 ust. 1, 3 i 5",
+      "provision": "art. 4 ust. 1 i 5",
       "url": "https://eli.gov.pl/eli/DU/2017/2486",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
       "slug": "ustawa_dystrybucja_ubezpieczen",
-      "provision": "art. 19 ust. 1 i 2",
+      "provision": "art. 19 ust. 1",
       "url": "https://eli.gov.pl/eli/DU/2017/2486",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
-      "slug": "ustawa_dystrybucja_ubezpieczen",
-      "provision": "art. 12 ust. 2",
-      "url": "https://eli.gov.pl/eli/DU/2017/2486",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
-      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 4 ust. 2",
-      "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

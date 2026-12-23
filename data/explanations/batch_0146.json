@@ -283,15 +283,15 @@
    "officialOptionId": "o3",
    "currentOptionId": "o3",
    "status": "needs_review",
-   "statusNote": "Nie udało się jednoznacznie rozstrzygnąć, czy klucz KNF jest zgodny z obecnymi przepisami.",
-   "reviewNote": "needs_review. Klucz KNF (o3) zachowany, ale nie da się go potwierdzić jako reguły bezwzględnej: PZU Doradca (§ 32 ust. 6) ma w pakiecie firmowym „zakres pełny” dla mienia w transporcie krajowym (formuła wszystkich ryzyk), a archiwalne OWU Generali mienia od wszystkich ryzyk (30.07.2021–19.01.2022, klauzula 16) miały klauzulę transportową od wszystkich zdarzeń losowych poza wyłączonymi (https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_30_07_2021_do_19_01_2022_9a770c0ef1.pdf). Wybór o2 (tylko transport wewnętrzny) nie ma lepszego oparcia: OWU Generali dla MŚP obejmują także przewóz zagraniczny w Europie. Nie znaleziono podręcznikowego źródła klucza. Nie sprawdzono, czy po 22.03.2025 PZU wydał nowszą wersję OWU Doradca.",
+   "statusNote": "Żaden przepis nie rozstrzyga tej kwestii, a zdarzają się ubezpieczenia mienia w transporcie z ochroną od wszystkich ryzyk. Odpowiedzi z klucza KNF nie należy traktować jako reguły bezwzględnej.",
+   "reviewNote": "needs_review. Klucz KNF (o3) zachowany, ale nie da się go potwierdzić jako reguły bezwzględnej: PZU Doradca (§ 32 ust. 6) ma w pakiecie firmowym „zakres pełny” dla mienia w transporcie krajowym (formuła wszystkich ryzyk), a archiwalne OWU Generali mienia od wszystkich ryzyk (30.07.2021–19.01.2022, klauzula 16) miały klauzulę transportową od wszystkich zdarzeń losowych poza wyłączonymi (https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_30_07_2021_do_19_01_2022_9a770c0ef1.pdf). Wybór o2 (tylko transport wewnętrzny) nie ma lepszego oparcia: OWU Generali dla MŚP obejmują także przewóz zagraniczny w Europie. Nie znaleziono podręcznikowego źródła klucza. Nie sprawdzono, czy po 22.03.2025 PZU wydał nowszą wersję OWU Doradca. Poprawka po kontroli końcowej: OWU Generali obejmują tylko zdarzenia nazwane, ale PZU Doradca (§ 32 ust. 6) przewiduje zakres pełny, więc klucz jest prawdziwy tylko częściowo.",
    "explanation": {
     "summary": "Klauzula mienia w transporcie może zastąpić osobne ubezpieczenie cargo (ubezpieczenie ładunku), ale według klucza KNF nie daje ochrony od wszystkich ryzyk, czyli od każdego zdarzenia, którego umowa wprost nie wyłącza.",
-    "whyCorrect": "Żaden przepis nie określa treści takiej klauzuli, więc jest to kwestia praktyki rynkowej i warunków konkretnej umowy. Dodatek transportowy w polisie dla firm obejmuje zwykle tylko zdarzenia wymienione z nazwy. Na przykład w OWU (ogólnych warunkach ubezpieczenia) „Generali, z myślą o firmie” (§ 46) mienie w transporcie jest chronione m.in. od wypadku środka transportu, pożaru i innych wskazanych żywiołów, rabunku oraz kradzieży z włamaniem, bez wariantu od wszystkich ryzyk. Pełny zakres jest typowy dla rozbudowanych ubezpieczeń cargo, choć na rynku zdarzają się też rozwiązania w pakietach firmowych, które go przewidują, dlatego tej reguły nie należy traktować jako bezwzględnej.",
+    "whyCorrect": "Żaden przepis nie określa treści takiej klauzuli, więc decydują warunki konkretnej umowy. Część dodatków transportowych chroni tylko przed zdarzeniami wymienionymi z nazwy: np. w OWU (ogólnych warunkach ubezpieczenia) „Generali, z myślą o firmie” (§ 46) są to m.in. wypadek środka transportu, pożar, rabunek i kradzież z włamaniem, bez wariantu od wszystkich ryzyk. Odpowiada to kluczowi KNF. Reguła nie jest jednak bezwzględna, bo np. PZU Doradca w ubezpieczeniu mienia w transporcie krajowym przewiduje także zakres pełny, obejmujący również inne szkody poza wyraźnie wyłączonymi (§ 32 ust. 6).",
     "whyOthersWrong": {
      "o1": "Kradzież z włamaniem i rabunek można włączyć do ochrony mienia w transporcie; np. OWU „Generali, z myślą o firmie” wymienia je wprost wśród objętych zdarzeń (§ 46).",
      "o2": "Taka ochrona nie musi ograniczać się do transportu wewnętrznego; np. w OWU „Generali, z myślą o firmie” mienie w transporcie jest chronione w Unii Europejskiej oraz m.in. w Wielkiej Brytanii, Szwajcarii i Norwegii.",
-     "o4": "Korzystanie z zawodowego, zewnętrznego przewoźnika nie jest warunkiem: ochrona może dotyczyć także przewozu własnymi pojazdami, a w przytoczonych OWU Generali decyduje to, że mienie jest przewożone na ryzyko ubezpieczającego (§ 44)."
+     "o4": "Korzystanie z zawodowego, zewnętrznego przewoźnika nie jest warunkiem: np. PZU Doradca obejmuje mienie przewożone transportem obcym i własnym (§ 32 ust. 3)."
     },
     "sources": [
      {
@@ -299,16 +299,17 @@
       "slug": null,
       "url": "https://www.sgb.pl/wp-content/uploads/2026/05/OWU_Generali_z_mysla_o_firmie_obowiazujace_od_21_05_2026.pdf",
       "provision": "Ubezpieczenie mienia w transporcie, § 43–46 i § 48; § 23 ust. 7 (mienie w transporcie w granicach UE oraz Wielkiej Brytanii, Szwajcarii, Liechtensteinu, Islandii i Norwegii)",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "PZU SA – Ogólne warunki kompleksowego ubezpieczenia PZU Doradca (wersja od 22.03.2025)",
       "slug": null,
       "provision": "§ 31 i § 32 ust. 3–6",
       "url": "https://www.asist.pl/wp-content/uploads/2025/12/PZU-Doradca-OWU-od-22.03.2025.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {
@@ -491,15 +492,15 @@
    "id": "q_001365",
    "officialOptionId": "o1",
    "currentOptionId": "o1",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "needs_review",
+   "statusNote": "Pytanie jest niejednoznaczne: ICC (C) nie obejmują także zamoczenia ładunku deszczem. Klucz KNF wskazuje szkodę wyłączoną wprost w klauzulach, czyli rozmyślne uszkodzenie.",
+   "reviewNote": "Poprawka po kontroli końcowej: Tekst ICC (C) 2009 wyłącza rozmyślne uszkodzenie (klauzula 4.7), ale deszczu nie wymienia wśród ryzyk objętych, więc dwie odpowiedzi opisują szkody niepokrywane.",
    "explanation": {
     "summary": "Instytutowe Klauzule Ładunkowe (C) z 2009 r. wyłączają m.in. rozmyślne uszkodzenie lub zniszczenie ładunku wskutek bezprawnego czynu jakiejkolwiek osoby.",
     "whyCorrect": "Instytutowe Klauzule Ładunkowe (ICC, ang. Institute Cargo Clauses) to standardowe londyńskie warunki ubezpieczenia ładunków; wariant C ma najwęższy zakres i obejmuje tylko wymienione w nim ryzyka (tzw. ryzyka nazwane). Klauzula 4.7 ICC (C) z 1.1.2009 stanowi, że ubezpieczenie w żadnym razie nie obejmuje rozmyślnego uszkodzenia lub rozmyślnego zniszczenia przedmiotu ubezpieczenia lub jakiejkolwiek jego części wskutek bezprawnego czynu jakiejkolwiek osoby lub osób. Odpowiedź mówiąca o rozmyślnym działaniu osoby trzeciej w celu uszkodzenia lub zniszczenia przedmiotu odpowiada dokładnie temu wyłączeniu. Dla porównania najszerszy wariant A takiego wyłączenia nie zawiera (jego klauzula 4.7 dotyczy broni jądrowej).",
     "whyOthersWrong": {
      "o2": "Katastrofa środka przewozowego jest objęta ochroną: klauzula 1.1 ICC (C) obejmuje m.in. wejście statku na mieliznę, zatonięcie lub wywrócenie się, wywrócenie się lub wykolejenie pojazdu lądowego oraz zderzenie statku lub pojazdu z obiektem zewnętrznym.",
-     "o3": "Uwaga: ICC (C) w ogóle nie wymienia deszczu wśród ryzyk nazwanych, więc za zamoczenie ładunku deszczem odszkodowanie także się nie należy. Wynika to jednak z braku takiego ryzyka w zakresie, a nie z wyłączenia; pytanie wskazuje na wyłączenie opisane wprost w klauzulach, czyli rozmyślne uszkodzenie przez inną osobę (klauzula 4.7).",
+     "o3": "ICC (C) nie wymieniają deszczu wśród ryzyk nazwanych, więc za samo zamoczenie ładunku deszczem odszkodowanie także się nie należy. Wynika to jednak z braku tego ryzyka w zakresie, a nie z wyłączenia zapisanego w klauzulach, dlatego klucz KNF wskazuje rozmyślne uszkodzenie (klauzula 4.7).",
      "o4": "Poświęcenie awarii wspólnej (celowe poświęcenie części ładunku dla ratowania statku i pozostałego ładunku) jest objęte ochroną – wymienia je klauzula 1.2.1 ICC (C), a klauzula 2 obejmuje koszty awarii wspólnej i ratownictwa."
     },
     "sources": [
@@ -508,16 +509,17 @@
       "slug": null,
       "provision": "klauzula 1.1, 1.2.1, 2 i 4.7",
       "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/transport-i-komunikacja/mienie/PL-Institute-Cargo-Clauses-C-01012009-CL384.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Instytutowe Klauzule Ładunkowe (A) 1/1/09 (CL382) – polskie tłumaczenie udostępnione przez Allianz Polska",
       "slug": null,
       "provision": "klauzula 1 i 4.7",
       "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/transport-i-komunikacja/mienie/PL-Institute-Cargo-Clauses-A-01012009-CL382.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {

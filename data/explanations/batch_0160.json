@@ -258,14 +258,14 @@
    "currentOptionId": "o3",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": "Poprawka po kontroli końcowej: spójność opisu MPL z q_000003, q_000220 i q_000583",
+   "reviewNote": "Poprawka po kontroli końcowej: Ogólne warunki PZU, AXA XL i Generali każą ustalać sumę na pierwsze ryzyko według szacunku ubezpieczającego; wyjaśniono różnicę wobec wskaźnika PML.",
    "explanation": {
     "summary": "Sumę ubezpieczenia na pierwsze ryzyko ustala sam ubezpieczający, niezależnie od całkowitej wartości mienia, na poziomie straty, jaka według jego oceny może realnie powstać w wyniku zdarzenia.",
     "whyCorrect": "W systemie na pierwsze ryzyko suma ubezpieczenia nie musi odpowiadać wartości całego mienia: ustala ją ubezpieczający według szacowanej maksymalnej szkody, jaka może powstać w wyniku zdarzenia. Tak stanowią np. § 2 pkt 60 i § 7 ust. 8 OWU PZU mienia od wszystkich ryzyk („w oparciu o szacowaną maksymalną wysokość szkody”, „przewidywana możliwość maksymalnej straty”) oraz § 2 pkt 14 OWU Chubb. Według § 8 ust. 4 OWU AXA XL sumę „ustala we własnym zakresie Ubezpieczający, kierując się wysokością maksymalnej straty, jaką może ponieść w wyniku jednego ze zdarzeń”, a § 11 OWU Generali mówi o sumie „w wysokości prawdopodobnej maksymalnej szkody, jaka może powstać wskutek jednego zdarzenia”. Podstawą jest więc prawdopodobna, możliwa strata oszacowana przez samego ubezpieczającego. Z tego powodu przy ubezpieczeniu na pierwsze ryzyko nie stosuje się zasady proporcji (§ 19 ust. 13 pkt 1 OWU PZU).",
     "whyOthersWrong": {
-     "o1": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to wskaźnik z technicznej oceny ryzyka opisujący najgorszy scenariusz, w którym zakłada się, że zabezpieczenia czynne (np. tryskacze) nie zadziałają. Przeczytane OWU nie wiążą sumy na pierwsze ryzyko z tym wskaźnikiem, tylko z szacunkiem ubezpieczającego.",
-     "o2": "PML (Probable Maximum Loss, prawdopodobna maksymalna szkoda) to również wskaźnik z technicznej oceny ryzyka, zwykle wyliczany przez ubezpieczyciela lub inżyniera ryzyka dla całej lokalizacji. Choć brzmi podobnie, OWU każą ustalać sumę na pierwsze ryzyko według oceny samego ubezpieczającego, a nie według formalnie wyliczonego PML.",
-     "o4": "Żadne z przeczytanych OWU nie każe ustalać sumy na pierwsze ryzyko na poziomie połowy wartości mienia. Suma zależy od przewidywanej maksymalnej szkody, która może być znacznie niższa albo wyższa niż połowa wartości."
+     "o1": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to wskaźnik z technicznej oceny ryzyka opisujący najgorszy scenariusz, w którym zakłada się, że zabezpieczenia czynne (np. tryskacze) nie zadziałają. Ogólne warunki ubezpieczenia nie wiążą sumy na pierwsze ryzyko z tym wskaźnikiem, tylko z szacunkiem ubezpieczającego.",
+     "o2": "PML (Probable Maximum Loss, prawdopodobna maksymalna szkoda) to również wskaźnik z technicznej oceny ryzyka, zwykle wyliczany przez ubezpieczyciela lub inżyniera ryzyka. Niektóre ogólne warunki używają podobnie brzmiących słów „prawdopodobna maksymalna szkoda”, ale każą ją oszacować samemu ubezpieczającemu, a nie przyjmować formalnie wyliczony PML.",
+     "o4": "Zasady ubezpieczenia na pierwsze ryzyko nie każą przyjmować jako sumy połowy wartości mienia. Suma zależy od przewidywanej maksymalnej szkody, która może być znacznie niższa albo wyższa niż połowa wartości."
     },
     "sources": [
      {
@@ -273,28 +273,28 @@
       "slug": null,
       "provision": "§ 2 pkt 60, § 7 ust. 8, § 19 ust. 13 pkt 1",
       "url": "https://www.pzu.pl/_fileserver/item/1549134",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto od wszystkich ryzyk AXA XL (XL Insurance Company SE), wersja 10/2025",
       "slug": null,
       "provision": "§ 8 ust. 4",
       "url": "https://axaxl.com/-/media/axaxl/files/pdfs/About-Us/Our-Companies/AXA-XL_PD-BI-OWU_polish_GLS-10_2025.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk Chubb European Group SE (I/2026)",
       "slug": null,
       "provision": "§ 2 pkt 14",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
       "slug": null,
       "provision": "§ 11",
       "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

@@ -108,12 +108,12 @@
    "currentOptionId": "o2",
    "status": "key_disputed",
    "statusNote": "Sprawdzone źródła nie potwierdzają klucza KNF, ale żadna inna opcja też do nich nie pasuje – zaliczana jest odpowiedź z klucza.",
-   "reviewNote": "Pytanie statystyczne, nie prawne – prawo się nie zmieniło. Odczyt KNF (pobrane xlsx, 2026-12-19): tabl. A.1 (4/2021) – prowadzące działalność 25, SA 23, TUW 2 (tak samo „posiadające zezwolenie”); rocznik 2021 tabl. II.1 – prowadzące działalność SA 23, TUW 2; „posiadające zezwolenie” SA 24 + TUW 2 przy sumie 25 (wewnętrzna niespójność tablicy KNF), ale nadal nie 28. Dział II (tabl. A.12): 30 zakładów, SA 23, TUW 7. Żadna opcja (32/28/27/26) nie odpowiada danym KNF, więc klucz (28) wygląda na błędny. Skan/OCR: oba wystąpienia (2023-05-09 zestaw I nr 44, zestaw II nr 27) mają opcje 32/28/27/26 i klucz B – to nie błąd odczytu. finalOptionId pozostawiono przy kluczu KNF (o2), bo żadna opcja nie jest poprawna, a wybór 26 przez piszącego to tylko „wartość najbliższa”, bez źródła; aplikacja i tak zalicza klucz KNF przy statusie key_disputed, a wyjaśnienie podaje faktyczne dane (23). Możliwe źródło klucza (przypuszczenie): klucz q_001629 przyjmuje 30 zakładów na życie na koniec 2021 r. (faktycznie 30 to liczba zakładów działu II); 30 − 2 TUW = 28. Do decyzji użytkownika: rozważyć wyłączenie pytania z egzaminu losowego. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu.",
+   "reviewNote": "Pytanie statystyczne, nie prawne – prawo się nie zmieniło. Odczyt KNF (pobrane xlsx, 2026-12-19): tabl. A.1 (4/2021) – prowadzące działalność 25, SA 23, TUW 2 (tak samo „posiadające zezwolenie”); rocznik 2021 tabl. II.1 – prowadzące działalność SA 23, TUW 2; „posiadające zezwolenie” SA 24 + TUW 2 przy sumie 25 (wewnętrzna niespójność tablicy KNF), ale nadal nie 28. Dział II (tabl. A.12): 30 zakładów, SA 23, TUW 7. Żadna opcja (32/28/27/26) nie odpowiada danym KNF, więc klucz (28) wygląda na błędny. Skan/OCR: oba wystąpienia (2023-05-09 zestaw I nr 44, zestaw II nr 27) mają opcje 32/28/27/26 i klucz B – to nie błąd odczytu. finalOptionId pozostawiono przy kluczu KNF (o2), bo żadna opcja nie jest poprawna, a wybór 26 przez piszącego to tylko „wartość najbliższa”, bez źródła; aplikacja i tak zalicza klucz KNF przy statusie key_disputed, a wyjaśnienie podaje faktyczne dane (23). Możliwe źródło klucza (przypuszczenie): klucz q_001629 przyjmuje 30 zakładów na życie na koniec 2021 r. (faktycznie 30 to liczba zakładów działu II); 30 − 2 TUW = 28. Do decyzji użytkownika: rozważyć wyłączenie pytania z egzaminu losowego. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu. Poprawka po kontroli końcowej: Tablica A.1 Biuletynu KNF 4/2021 wykazuje 23 spółki akcyjne wśród 25 zakładów na życie, więc ani klucz, ani żadna inna opcja nie odpowiada danym. Usunięto niepopartą uwagę o przestawionych cyfrach.",
    "explanation": {
     "summary": "Według opublikowanych danych KNF na 31 grudnia 2021 r. w formie spółki akcyjnej działały 23 krajowe zakłady ubezpieczeń na życie (na 25 wszystkich), więc żadna z podanych liczb nie zgadza się z tymi danymi, choć klucz KNF wskazuje 28.",
     "whyCorrect": "Klucz KNF do egzaminu z 9 maja 2023 r. wskazuje liczbę 28 i tę odpowiedź aplikacja zalicza, ale opublikowane dane KNF jej nie potwierdzają. W Biuletynie Kwartalnym KNF „Rynek ubezpieczeń 4/2021” (tablica A.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2021) wykazano 25 zakładów ubezpieczeń na życie, czyli zakładów działu I, z czego 23 to spółki akcyjne, a 2 to towarzystwa ubezpieczeń wzajemnych (TUW – zakład, którego właścicielami są jego członkowie, a nie akcjonariusze): Polski Gaz TUW na Życie i TUW Rejent-Life. Biuletyn roczny KNF za 2021 r. (tablica II.1) podaje dla zakładów prowadzących działalność te same liczby: 25 zakładów, w tym 23 spółki akcyjne. Liczby 28 nie ma w żadnej z tych tablic; nie jest to też liczba spółek akcyjnych w dziale II (ubezpieczenia majątkowe i pozostałe osobowe), bo tam również było ich 23 (tablica A.12). Jeśli pytanie pojawi się na egzaminie w tym brzmieniu, klucz KNF uznaje 28, ale faktyczny stan rynku to 23 spółki akcyjne wśród 25 zakładów na życie.",
     "whyOthersWrong": {
-     "o1": "Liczba 32 przekracza nawet łączną liczbę wszystkich zakładów ubezpieczeń na życie na koniec 2021 r. (25 według tablicy A.1 KNF), więc spółek akcyjnych nie mogło być tyle. To odwrócone cyfry faktycznej liczby 23 – łatwo o taką pomyłkę.",
+     "o1": "Liczba 32 przekracza łączną liczbę wszystkich zakładów ubezpieczeń na życie na koniec 2021 r. (25 według tablicy A.1 KNF), więc spółek akcyjnych nie mogło być tyle.",
      "o3": "Liczba 27 jest większa niż łączna liczba 25 zakładów na życie na koniec 2021 r., a według KNF spółek akcyjnych było wśród nich 23. Tej liczby nie wskazuje też klucz KNF.",
      "o4": "Liczba 26 również przekracza liczbę wszystkich zakładów działu I na koniec 2021 r. (25) i nie zgadza się z danymi KNF (23 spółki akcyjne). Jest najbliżej faktycznych danych, ale klucz KNF jej nie uznaje."
     },
@@ -123,21 +123,21 @@
       "slug": null,
       "provision": "tablica A.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2021, wiersze „Zakłady prowadzące działalność” i „Zakłady posiadające zezwolenie”, kolumny „Spółka akcyjna” (23) i „TUW” (2)",
       "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, część A – Informacje o zakładach ubezpieczeń (plik A_informacje_IVQ2021.xlsx)",
       "slug": null,
       "provision": "tablica A.12 „Zakłady ubezpieczeń pozostałych osobowych i majątkowych według kryteriów agregacji”, stan na 31.12.2021, wiersz „Zakłady prowadzące działalność”, kolumny „Spółka akcyjna” (23) i „TUW” (7)",
       "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "KNF, Biuletyn roczny. Rynek ubezpieczeń 2021, część II – Informacje o krajowych zakładach ubezpieczeń (plik II_informacje_ZU_2021_79445.xlsx)",
       "slug": null,
       "provision": "tablica II.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2021, wiersz „Zakłady prowadzące działalność”, kolumna „Spółka akcyjna” (23)",
       "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/II_informacje_ZU_2021_79445.xlsx",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -322,16 +322,16 @@
    "id": "q_001703",
    "officialOptionId": "o2",
    "currentOptionId": "o2",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "obsolete",
+   "statusNote": "Od 1 stycznia 2023 r. Rzecznik Finansowy sporządza opinię tylko na wniosek strony postępowania (nowy art. 40), a przepis o załączaniu opinii do protokołu (art. 41 ust. 3) został uchylony.",
+   "reviewNote": "Poprawka po kontroli końcowej: Brzmienie z klucza odpowiada przepisom sprzed 1.01.2023 (art. 40 i art. 41 ust. 3 w t.j. Dz.U. 2022 poz. 187), zmienionym ustawą Dz.U. 2022 poz. 2640. Termin egzaminu z 7.02.2023 przypadał już po zmianie.",
    "explanation": {
-    "summary": "Gdy postępowanie przed Rzecznikiem Finansowym nie kończy się polubownie, z jego przebiegu sporządza się protokół, a Rzecznik sporządza opinię z oceną prawną stanu faktycznego (od 2023 r. na wniosek strony).",
-    "whyCorrect": "Pozasądowe postępowanie przed Rzecznikiem Finansowym służy polubownemu rozwiązaniu sporu klienta z podmiotem rynku finansowego (art. 35 i art. 39 ustawy o rozpatrywaniu reklamacji…), więc Rzecznik nie rozstrzyga sporu władczo. Z przebiegu postępowania sporządza się protokół z informacją m.in. o sposobie zakończenia sporu, którego odpis doręcza się stronom w ciągu 7 dni (art. 41 ust. 1). Według art. 40 ust. 1 w razie braku polubownego zakończenia postępowania Rzecznik na wniosek strony sporządza opinię, zawierającą w szczególności ocenę prawną stanu faktycznego (wymóg wniosku obowiązuje od 1 stycznia 2023 r.). Wniosek składa się w terminie 14 dni od doręczenia protokołu (art. 40 ust. 2), a opinia powstaje w ciągu 30 dni od wpływu wniosku, z możliwością przedłużenia o 30 dni w postępowaniach szczególnie skomplikowanych pod względem prawnym lub o obszernym materiale dowodowym (art. 40 ust. 4). Odpowiedź o protokole i opinii jest więc najbliższa ustawie, choć słowa o załączaniu opinii odpowiadają przepisom sprzed 2023 r. – dziś przepisy nie przewidują dołączania opinii do protokołu.",
+    "summary": "Gdy postępowanie przed Rzecznikiem Finansowym nie kończy się polubownie, sporządza się protokół z jego przebiegu, a opinię z oceną prawną Rzecznik sporządza od 2023 r. tylko na wniosek strony i nie dołącza jej do protokołu.",
+    "whyCorrect": "Klucz KNF wskazuje protokół z załączoną opinią, co odpowiada dawnym przepisom: art. 40 nakazywał sporządzić opinię w razie braku porozumienia, a art. 41 ust. 3 – załączyć ją do protokołu. Od 1 stycznia 2023 r. art. 40 ust. 1 przewiduje opinię wyłącznie na wniosek strony postępowania, a art. 41 ust. 3 uchylono. Wniosek o opinię składa się w terminie 14 dni od doręczenia protokołu (art. 40 ust. 2), a opinia powstaje w ciągu 30 dni od wpływu wniosku, z możliwością przedłużenia o 30 dni w sprawach szczególnie skomplikowanych prawnie lub z obszernym materiałem dowodowym (art. 40 ust. 4). Dlatego dziś żadna z odpowiedzi nie jest w pełni prawidłowa, a najbliższa przepisom pozostaje ta o protokole i opinii.",
     "whyOthersWrong": {
-     "o1": "Rzecznik Finansowy nie wydaje w tym postępowaniu decyzji administracyjnej rozstrzygającej spór – postępowanie ma charakter polubowny, a przy braku porozumienia kończy się protokołem i ewentualnie opinią (art. 40–41 ustawy).",
-     "o3": "Brak polubownego zakończenia sporu nie prowadzi do umorzenia postępowania: ustawa przewiduje wtedy sporządzenie protokołu z przebiegu postępowania (art. 41 ust. 1) i – na wniosek strony – opinii Rzecznika (art. 40 ust. 1).",
-     "o4": "Rzecznik nie przekazuje sprawy Komisji Nadzoru Finansowego; spór kończy się w ramach jego własnego postępowania protokołem, który jest dokumentem urzędowym (art. 41 ust. 2), oraz ewentualnie opinią (art. 40)."
+     "o1": "Ustawa nie przewiduje, by brak porozumienia w tym postępowaniu kończył się decyzją administracyjną rozstrzygającą spór. Z przebiegu postępowania sporządza się protokół (art. 41 ust. 1), a na wniosek strony opinię (art. 40 ust. 1).",
+     "o3": "Przepisy na wypadek braku polubownego zakończenia sporu nie mówią o umorzeniu, lecz o protokole z przebiegu postępowania (art. 41 ust. 1) i opinii na wniosek strony (art. 40 ust. 1).",
+     "o4": "Ustawa nie przewiduje przekazania nierozwiązanego sporu do Komisji Nadzoru Finansowego. Postępowanie dokumentuje się protokołem (art. 41 ust. 1), a strona może wnieść o opinię Rzecznika (art. 40 ust. 1)."
     },
     "sources": [
      {
@@ -339,39 +339,38 @@
       "slug": "ustawa_reklamacje_rzecznik_finansowy",
       "provision": "art. 40 ust. 1, 2 i 4",
       "url": "https://eli.gov.pl/eli/DU/2015/1348",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
       "slug": "ustawa_reklamacje_rzecznik_finansowy",
-      "provision": "art. 41 ust. 1 i 2",
+      "provision": "art. 41 ust. 1",
       "url": "https://eli.gov.pl/eli/DU/2015/1348",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
-      "slug": "ustawa_reklamacje_rzecznik_finansowy",
-      "provision": "art. 35 i art. 39",
-      "url": "https://eli.gov.pl/eli/DU/2015/1348",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 1 grudnia 2022 r. o zmianie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o Rzeczniku Finansowym oraz niektórych innych ustaw (Dz.U. 2022 poz. 2640)",
       "slug": null,
       "provision": "art. 1 pkt 18 i 19, art. 40",
       "url": "https://eli.gov.pl/eli/DU/2022/2640",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Obwieszczenie Marszałka Sejmu RP z dnia 17 listopada 2021 r. – tekst jednolity ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o Rzeczniku Finansowym (Dz.U. 2022 poz. 187), brzmienie sprzed 1.01.2023",
       "slug": null,
       "provision": "art. 40 oraz art. 41 ust. 3",
       "url": "https://eli.gov.pl/eli/DU/2022/187",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
-   "lawChange": null,
+   "lawChange": {
+    "amendingAct": "Ustawa z dnia 1 grudnia 2022 r. o zmianie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o Rzeczniku Finansowym oraz niektórych innych ustaw (Dz.U. 2022 poz. 2640)",
+    "reference": "art. 1 pkt 18 i 19 w związku z art. 40",
+    "effectiveDate": "2023-01-01",
+    "url": "https://eli.gov.pl/eli/DU/2022/2640",
+    "description": "Od 1 stycznia 2023 r. Rzecznik Finansowy sporządza opinię tylko na wniosek strony postępowania (nowy art. 40), a przepis o załączaniu opinii do protokołu (art. 41 ust. 3) został uchylony."
+   },
    "review": {
     "writer": "o2",
     "writerConfidence": "medium",

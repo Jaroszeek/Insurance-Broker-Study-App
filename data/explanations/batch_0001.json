@@ -61,13 +61,13 @@
    "currentOptionId": "o1",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Definicję potwierdzają OWU Chubb, Warty i PZU. Doprecyzowano, że przywołane OWU Warty dotyczą ryzyk budowy-montażu, i usunięto niepotwierdzone zdanie o obowiązku wezwania straży.",
    "explanation": {
     "summary": "W OWU mienia pożar to ogień, który wydostał się poza palenisko albo powstał bez paleniska i rozprzestrzenia się o własnej sile.",
-    "whyCorrect": "Taka definicja jest standardem rynkowym i występuje w aktualnych OWU różnych ubezpieczycieli. Chubb w OWU mienia od ognia i innych zdarzeń losowych (I/2026) w § 6 ust. 6 pkt 1 rozumie pożar jako ogień, „który przedostał się poza palenisko lub powstał bez paleniska i jest w stanie rozprzestrzeniać się samoistnie”. Prawie identycznie definiuje pożar Warta w OWU C8392 (§ 2 ust. 2 pkt 32), a PZU w ten sam sposób definiuje „ogień” (§ 2 pkt 36). Palenisko to miejsce przeznaczone do kontrolowanego palenia (piec, kominek, kocioł), więc ogień w palenisku pożarem nie jest. Kluczowe są dwa elementy: ogień poza paleniskiem (albo bez niego) i zdolność do samodzielnego rozprzestrzeniania się.",
+    "whyCorrect": "Taka definicja jest standardem rynkowym i występuje w aktualnych OWU różnych ubezpieczycieli. Chubb w OWU mienia od ognia i innych zdarzeń losowych (I/2026) w § 6 ust. 6 pkt 1 rozumie pożar jako ogień, „który przedostał się poza palenisko lub powstał bez paleniska i jest w stanie rozprzestrzeniać się samoistnie”. Prawie identycznie definiuje pożar Warta w OWU ryzyk budowy-montażu (C8392) (§ 2 ust. 2 pkt 32), a PZU w ten sam sposób definiuje „ogień” (§ 2 pkt 36). Palenisko to miejsce przeznaczone do kontrolowanego palenia (piec, kominek, kocioł), więc ogień w palenisku pożarem nie jest. Kluczowe są dwa elementy: ogień poza paleniskiem (albo bez niego) i zdolność do samodzielnego rozprzestrzeniania się.",
     "whyOthersWrong": {
      "o2": "Definicja pożaru wymaga ognia, który wydostał się poza palenisko i sam się rozprzestrzenia. Samo działanie wysokiej temperatury bez takiego ognia (np. nagrzanie lub stopienie od gorącego urządzenia) nie jest pożarem w rozumieniu OWU.",
-     "o3": "Wezwanie straży pożarnej nie jest elementem definicji pożaru; liczy się charakter ognia, a nie to, kto go gasił. Wezwanie straży bywa co najwyżej obowiązkiem ubezpieczonego po szkodzie, a nie warunkiem uznania zdarzenia za pożar.",
+     "o3": "Wezwanie straży pożarnej nie jest elementem definicji pożaru; liczy się to, gdzie powstał ogień i czy sam się rozprzestrzenia, a nie to, kto go gasił.",
      "o4": "Przypalenie lub osmalenie (powierzchowne opalenie mienia) bez rozprzestrzenienia się ognia to inne zdarzenie niż pożar. PZU w OWU mienia od ognia i innych żywiołów definiuje osmalenie osobno (§ 2 pkt 37) i traktuje je jako odrębne ryzyko obok ognia."
     },
     "sources": [
@@ -76,21 +76,21 @@
       "slug": null,
       "provision": "§ 6 ust. 6 pkt 1",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy-montażu, symbol C8392 (I/I-CAREAR/0526), dla umów zawieranych od 17.05.2026",
       "slug": null,
       "provision": "§ 2 ust. 2 pkt 32",
       "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
       "slug": null,
       "provision": "§ 2 pkt 36 (ogień) i pkt 37 (osmalenie); § 4 ust. 2 pkt 1 i 2",
       "url": "https://pzu.pl/_fileserver/item/1549138",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -397,12 +397,12 @@
    "id": "q_000172",
    "officialOptionId": null,
    "currentOptionId": "o2",
-   "status": "needs_review",
-   "statusNote": "Niezależne rozwiązania dały różne odpowiedzi, a KNF nie opublikowała klucza.",
-   "reviewNote": "Brak klucza KNF dla tego pytania; spór dwóch niezależnych rozwiązań (writer: szkoda częściowa, solver2: każda szkoda). Rozstrzyga własne stanowisko KNF w pokrewnych pytaniach z kluczem: q_001910 (egzamin 2020-10-13, zestaw I pyt. 33 i zestaw II pyt. 52) – spośród „szkoda całkowita”, „szkoda częściowa”, „podwójne ubezpieczenie” i „szkoda całkowita i częściowa” KNF uznała tylko szkodę częściową; q_001545 (egzaminy 2021-05-25, 2022-10-25, 2023-05-09, 2023-09-26) – klucz: szkoda częściowa w ubezpieczeniach majątkowych. Odpowiedź o „każdej szkodzie” to dokładnie wariant odrzucony przez KNF w 2020 r. Zgodne źródła: oświadczenie RF (typowy model – szkoda całkowita do sumy ubezpieczenia, częściowa proporcjonalnie; RF zaznacza, że na rynku spotyka się też OWU stosujące proporcję do obu rodzajów szkód) i OWU Warty C8392 § 8 ust. 11 pkt 2 (sprawdzone w pobranym PDF). Broszura RF „Ubezpieczenia w czasie inflacji” opisuje proporcję bez rozróżnienia rodzajów szkód, ale jej przykład dotyczy szkody częściowej. Według RF Sąd Najwyższy (m.in. III CSK 302/13) uznał stosowanie zasady proporcji wobec konsumentów za sprzeczne z dobrymi obyczajami – nie zmienia to definicji zasady; wyroków nie weryfikowano samodzielnie. Zasada proporcji nie wynika z ustawy, więc nie ma zmiany prawa; art. 824 § 1 i art. 813 § 1 k.c. odczytano w bibliotece (t.j. Dz.U. 2026 poz. 795). Pewność: średnia/wysoka (spójne klucze KNF). Dwa niezależne rozwiązania różnią się (KNF nie opublikowała klucza).",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Brak klucza KNF dla tego pytania; spór dwóch niezależnych rozwiązań (writer: szkoda częściowa, solver2: każda szkoda). Rozstrzyga własne stanowisko KNF w pokrewnych pytaniach z kluczem: q_001910 (egzamin 2020-10-13, zestaw I pyt. 33 i zestaw II pyt. 52) – spośród „szkoda całkowita”, „szkoda częściowa”, „podwójne ubezpieczenie” i „szkoda całkowita i częściowa” KNF uznała tylko szkodę częściową; q_001545 (egzaminy 2021-05-25, 2022-10-25, 2023-05-09, 2023-09-26) – klucz: szkoda częściowa w ubezpieczeniach majątkowych. Odpowiedź o „każdej szkodzie” to dokładnie wariant odrzucony przez KNF w 2020 r. Zgodne źródła: oświadczenie RF (typowy model – szkoda całkowita do sumy ubezpieczenia, częściowa proporcjonalnie; RF zaznacza, że na rynku spotyka się też OWU stosujące proporcję do obu rodzajów szkód) i OWU Warty C8392 § 8 ust. 11 pkt 2 (sprawdzone w pobranym PDF). Broszura RF „Ubezpieczenia w czasie inflacji” opisuje proporcję bez rozróżnienia rodzajów szkód, ale jej przykład dotyczy szkody częściowej. Według RF Sąd Najwyższy (m.in. III CSK 302/13) uznał stosowanie zasady proporcji wobec konsumentów za sprzeczne z dobrymi obyczajami – nie zmienia to definicji zasady; wyroków nie weryfikowano samodzielnie. Zasada proporcji nie wynika z ustawy, więc nie ma zmiany prawa; art. 824 § 1 i art. 813 § 1 k.c. odczytano w bibliotece (t.j. Dz.U. 2026 poz. 795). Pewność: średnia/wysoka (spójne klucze KNF). Dwa niezależne rozwiązania różnią się (KNF nie opublikowała klucza). Poprawka po kontroli końcowej: Klucze KNF z 2020 i 2023 r. do pytań o to samo wskazują szkodę częściową; potwierdzają to przykład Rzecznika Finansowego i OWU Warty C8392. Uwzględniono też klucz z 2024 r. i OWU bez rozróżnienia rodzaju szkody.",
    "explanation": {
     "summary": "Zasada proporcji polega na tym, że gdy mienie jest niedoubezpieczone, odszkodowanie za szkodę częściową obniża się w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia.",
-    "whyCorrect": "Niedoubezpieczenie oznacza, że suma ubezpieczenia (kwota z polisy, do której odpowiada ubezpieczyciel) jest niższa od faktycznej wartości mienia; zasady proporcji nie ma w Kodeksie cywilnym, wprowadzają ją ogólne warunki ubezpieczenia (OWU). Przy szkodzie częściowej ubezpieczyciel wypłaca wtedy szkodę pomnożoną przez iloraz sumy ubezpieczenia i wartości mienia: w przykładzie Rzecznika Finansowego budynek wart 2 mln zł ubezpieczono na 1 mln zł, szkoda wyniosła 500 000 zł, a wypłata 250 000 zł. Przy szkodzie całkowitej wypłatę ogranicza sama suma ubezpieczenia, bo zgodnie z art. 824 § 1 k.c. – jeżeli nie umówiono się inaczej – jest ona górną granicą odpowiedzialności ubezpieczyciela; Rzecznik Finansowy opisuje model, w którym przy szkodzie całkowitej odszkodowanie ogranicza się do sumy ubezpieczenia, a przy częściowej wypłaca się je proporcjonalnie, a np. OWU ryzyk budowy-montażu Warty C8392 wprost wyłączają zasadę proporcji przy szkodzie całkowitej (§ 8 ust. 11 pkt 2). KNF w kluczach do egzaminów brokerskich z 13.10.2020 r. i 26.09.2023 r. wskazała, że zasada proporcji ma zastosowanie przy ustalaniu odszkodowania za szkodę częściową. Nie wszystkie OWU robią jednak to rozróżnienie – np. PZU (§ 19 ust. 11 OWU mienia od ognia i innych żywiołów) i Chubb (§ 20 ust. 2 OWU mienia od ognia i innych zdarzeń losowych) formułują zasadę proporcji bez podziału na szkodę częściową i całkowitą, a Rzecznik Finansowy odnotowuje, że na rynku stosuje się proporcję także dla obu rodzajów szkód. Do tego pytania KNF nie opublikowała klucza, dlatego odpowiedź opiera się na jej wcześniejszych kluczach i wymaga potwierdzenia.",
+    "whyCorrect": "Niedoubezpieczenie oznacza, że suma ubezpieczenia (kwota z polisy, do której odpowiada ubezpieczyciel) jest niższa od faktycznej wartości mienia; zasada proporcji wynika wtedy z umowy i ogólnych warunków ubezpieczenia (OWU), czyli wzorca ustalanego przez ubezpieczyciela. Przy szkodzie częściowej wysokość szkody mnoży się przez iloraz sumy ubezpieczenia i wartości mienia: w przykładzie Rzecznika Finansowego budynek wart 2 mln zł ubezpieczono na 1 mln zł, szkoda wyniosła 500 000 zł, a wypłata 250 000 zł. Przy szkodzie całkowitej wypłatę i tak ogranicza suma ubezpieczenia, bo – jeżeli nie umówiono się inaczej – jest ona górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 Kodeksu cywilnego), a np. OWU ryzyk budowy-montażu Warty C8392 wprost wyłączają wtedy zasadę proporcji (§ 8 ust. 11 pkt 2). KNF w kluczach do egzaminów brokerskich z 13.10.2020 r. i 26.09.2023 r. wskazała, że zasada proporcji ma zastosowanie przy ustalaniu odszkodowania za szkodę częściową. Część OWU (np. PZU i Chubb) formułuje proporcję bez podziału na rodzaje szkód, a w kluczu z 23.04.2024 r. KNF przyjęła też ogólne jej określenie bez takiego podziału, jednak spośród podanych tu odpowiedzi ta o szkodzie częściowej jest prawdziwa w obu ujęciach.",
     "whyOthersWrong": {
      "o1": "To ujęcie jest szersze niż stanowisko KNF: w kluczu do egzaminu z 13.10.2020 r. KNF odrzuciła odpowiedź, że zasada proporcji dotyczy zarówno szkody całkowitej, jak i częściowej, i wskazała tylko szkodę częściową. Część OWU (np. PZU, Chubb) formułuje wprawdzie proporcję bez rozróżnienia rodzaju szkody, ale gdy mienie zniszczono w całości (szkoda równa jego wartości), proporcja daje kwotę równą sumie ubezpieczenia, czyli to samo co limit z art. 824 § 1 k.c. (jeżeli nie umówiono się inaczej, suma ubezpieczenia jest górną granicą odpowiedzialności).",
      "o3": "To opis zwrotu składki za okres niewykorzystanej ochrony, gdy umowa wygasa przed czasem (art. 813 § 1 k.c.), a nie skutków niedoubezpieczenia. Zasada proporcji dotyczy wysokości odszkodowania, nie składki.",
@@ -414,63 +414,71 @@
       "slug": "kodeks_cywilny",
       "provision": "art. 824 § 1",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
       "provision": "art. 813 § 1",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Rzecznik Finansowy – Oświadczenie Rzecznika Finansowego zawierające istotny pogląd dla sprawy (wzór; zasada proporcji przy niedoubezpieczeniu)",
       "slug": null,
       "provision": "część o systemie odpowiedzialności proporcjonalnej (szkoda całkowita a szkoda częściowa; proporcja dla obu rodzajów szkód)",
       "url": "https://rf.gov.pl/wp-content/uploads/2024/04/zasada_proporcji_RF.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Rzecznik Finansowy – Ubezpieczenia w czasie inflacji (wrzesień 2023)",
       "slug": null,
       "provision": "pkt 12 „Zasada proporcji – czym jest i czy może być stosowana przez zakłady ubezpieczeń?” (przykład liczbowy)",
       "url": "https://rf.gov.pl/wp-content/uploads/2024/04/Ubezpieczenia-w-czasie-inflacji.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "TUiR „WARTA” S.A. – Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu, symbol C8392 (I/I-CAREAR/0526), obowiązujące od 17 maja 2026 r.",
       "slug": null,
       "provision": "§ 8 ust. 10 i ust. 11 pkt 2",
       "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów (uchwała nr UZ/333/2020 z 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z 24 października 2023 r.)",
       "slug": null,
       "provision": "§ 19 ust. 11",
       "url": "https://pzu.pl/_fileserver/item/1549138",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Chubb – Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
       "slug": null,
       "provision": "§ 20 ust. 2",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z kluczami odpowiedzi z zakresu ubezpieczenia, egzamin brokerski 13.10.2020 r., zestaw I",
       "slug": null,
       "provision": "pyt. 33 „Zasada proporcji ma zastosowanie w przypadku:” (odpowiedź wzorcowa: szkoda częściowa)",
       "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Pytania%20egzaminacyjne%20z%20kluczami%20odpowiedzi%20z%20zakresu%20ubezpieczenia%20zestaw%20I_71293.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Komisja Nadzoru Finansowego – Pytania egzaminacyjne z zakresu ubezpieczenia, egzamin brokerski 26.09.2023 r., zestaw I",
       "slug": null,
       "provision": "pyt. 45 „Zasada proporcji ma zastosowanie w przypadku:” (odpowiedź wzorcowa: szkoda częściowa w ubezpieczeniach majątkowych)",
       "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/26_09_2023_ubezpieczenia_zestaw_I_84163.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego – Pytania z kluczami odpowiedzi z zakresu ubezpieczenia, egzamin brokerski 23.04.2024 r., zestaw I",
+      "slug": null,
+      "provision": "pyt. 90 „Przy ustalaniu wysokości odszkodowania zasada proporcji:” (ogólne określenie bez podziału na rodzaje szkód)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Pytania_z_kluczami_odpowiedzi_z_zakresu_ubezpiezcen_zestaw_I_23_04_24_89123.pdf",
+      "checkedOn": "2026-12-23",
+      "nonLegal": true
      }
     ]
    },

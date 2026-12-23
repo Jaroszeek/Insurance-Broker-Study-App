@@ -5,9 +5,9 @@
    "id": "q_001678",
    "officialOptionId": "o3",
    "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": "Klucz KNF (ICC typ B) jest merytorycznie poprawny: klauzula 2 ICC (B) CL 383 z 1.1.2009 wprost obejmuje 'general average and salvage charges', a klauzula 1.2.1 'general average sacrifice' (tekst odczytany z PDF TT Club, sekcja zakończona stopką CL383 01/01/2009). Pytanie jest jednak niejednoznaczne: casco statku również pokrywa udział statku w awarii wspólnej (ITC Hulls 1.10.83 kl. 11.1; ITC Hulls 1/11/95 kl. 10.1 – wzór PZU), a P&I pokrywa awarię wspólną pomocniczo (Gard Rule 41: udział ładunku nieodzyskiwalny z powodu naruszenia umowy przewozu; udział statku ponad sumę casco – według uznania klubu). Pisarz wybrał casco statku i sam ocenił oba warianty jako równie prawdopodobne; ponieważ klucz nie jest błędny, przyjęto klucz KNF. Brak zmiany prawa: jedyna późniejsza nowelizacja Kodeksu morskiego (Dz.U. 2026 poz. 1004, w życiu od 2026-08-27) dodaje tylko art. 37a i nie dotyczy art. 250, 252 ani 328. Rozstrzygają warunki rynkowe (ICC), stąd nonLegal = true; przepisy Kodeksu morskiego są pomocnicze. Rozważyć oznaczenie pytania jako wadliwego (więcej niż jedna odpowiedź merytorycznie prawdziwa).",
+   "status": "needs_review",
+   "statusNote": "Koszty awarii wspólnej pokrywa zarówno ubezpieczenie ładunku (np. klauzule B), jak i casco statku (udział przypadający na statek); klucz KNF wskazuje klauzule B.",
+   "reviewNote": "Klucz KNF (ICC typ B) jest merytorycznie poprawny: klauzula 2 ICC (B) CL 383 z 1.1.2009 wprost obejmuje 'general average and salvage charges', a klauzula 1.2.1 'general average sacrifice' (tekst odczytany z PDF TT Club, sekcja zakończona stopką CL383 01/01/2009). Pytanie jest jednak niejednoznaczne: casco statku również pokrywa udział statku w awarii wspólnej (ITC Hulls 1.10.83 kl. 11.1; ITC Hulls 1/11/95 kl. 10.1 – wzór PZU), a P&I pokrywa awarię wspólną pomocniczo (Gard Rule 41: udział ładunku nieodzyskiwalny z powodu naruszenia umowy przewozu; udział statku ponad sumę casco – według uznania klubu). Pisarz wybrał casco statku i sam ocenił oba warianty jako równie prawdopodobne; ponieważ klucz nie jest błędny, przyjęto klucz KNF. Brak zmiany prawa: jedyna późniejsza nowelizacja Kodeksu morskiego (Dz.U. 2026 poz. 1004, w życiu od 2026-08-27) dodaje tylko art. 37a i nie dotyczy art. 250, 252 ani 328. Rozstrzygają warunki rynkowe (ICC), stąd nonLegal = true; przepisy Kodeksu morskiego są pomocnicze. Rozważyć oznaczenie pytania jako wadliwego (więcej niż jedna odpowiedź merytorycznie prawdziwa). Poprawka po kontroli końcowej: ICC (B) kl. 2 potwierdza klucz, ale ITC Hulls kl. 11.1 pokazuje, że casco statku też pokrywa udział w awarii wspólnej, więc pytanie nie ma jednej poprawnej odpowiedzi.",
    "explanation": {
     "summary": "Przypadający na ładunek udział w awarii wspólnej, czyli w nadzwyczajnych poświęceniach i wydatkach poniesionych dla ratowania statku i ładunku ze wspólnego niebezpieczeństwa, pokrywa ubezpieczenie ładunku, a Instytutowe Klauzule Ładunkowe (B) wprost obejmują koszty awarii wspólnej i ratownictwa.",
     "whyCorrect": "Awarię wspólną stanowią nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa (art. 250 § 1 Kodeksu morskiego). Straty awarii wspólnej rozdziela się między statek, ładunek i fracht w stosunku do ich rzeczywistej wartości w miejscu i czasie zakończenia podróży (art. 252 § 1 Kodeksu morskiego), więc właściciel ładunku płaci swój udział nawet wtedy, gdy jego towar nie ucierpiał. Instytutowe Klauzule Ładunkowe (B) z 1.1.2009 (Institute Cargo Clauses (B), CL 383), czyli londyńskie wzorcowe warunki ubezpieczenia ładunku w transporcie morskim, w klauzuli 2 „General Average” stanowią, że ubezpieczenie pokrywa koszty awarii wspólnej i ratownictwa rozliczone według umowy przewozu lub właściwego prawa i praktyki, o ile poniesiono je, aby uniknąć straty z przyczyny niewyłączonej w klauzulach 4–7, albo w związku z jej unikaniem. Dodatkowo klauzula 1.2.1 obejmuje utratę lub uszkodzenie ładunku spowodowane poświęceniem w awarii wspólnej (np. wyrzuceniem towaru za burtę dla ratowania statku). Jest to zgodne z art. 328 § 1 Kodeksu morskiego, według którego ubezpieczyciel morski zwraca ubezpieczającemu przypadający na niego udział w stratach awarii wspólnej.",
@@ -22,58 +22,59 @@
       "slug": "kodeks_morski",
       "provision": "art. 250 § 1",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309 ze zm.)",
       "slug": "kodeks_morski",
       "provision": "art. 252 § 1",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309 ze zm.)",
       "slug": "kodeks_morski",
       "provision": "art. 252 § 2",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309 ze zm.)",
       "slug": "kodeks_morski",
       "provision": "art. 328 § 1",
       "url": "https://eli.gov.pl/eli/DU/2001/1545",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Institute Cargo Clauses (B) CL 383, 01/01/2009 (© LMA/IUA), w zbiorze „Institute Cargo Clauses” opublikowanym przez TT Club",
       "slug": null,
       "provision": "klauzula 2 (General Average); klauzula 1.2.1",
       "url": "https://www.ttclub.com/fileadmin/uploads/tt-club/Documents/ICC.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Institute Time Clauses (Hulls) 1.10.83, tekst opublikowany przez MAPFRE Sigorta",
       "slug": null,
       "provision": "klauzula 11.1 (General Average and Salvage)",
       "url": "https://www.mapfre.com.tr/insurance-en/media/institutetimeclauses.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Institute Time Clauses – Hulls 1/11/95 (wzór, specimen), opublikowany przez PZU SA",
       "slug": null,
       "provision": "klauzula 10.1 (General Average and Salvage)",
       "url": "https://pzu.pl/_fileserver/item/1508823",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Gard P&I – Rules for Ships, Rule 41: General average (Gard AS)",
       "slug": null,
       "provision": "Rule 41(a) i 41(b)",
       "url": "https://www.gard.no/rules-statutes-and-guidances/document/risks-covered-rule-41-general-average",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {

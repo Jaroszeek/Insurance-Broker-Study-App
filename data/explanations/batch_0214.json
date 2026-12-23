@@ -6,13 +6,13 @@
    "officialOptionId": "o1",
    "currentOptionId": "o2",
    "status": "key_disputed",
-   "statusNote": "Klucz KNF wygląda na błędny, choć przepisy się nie zmieniły. Wyjaśnienie opisuje odpowiedź zgodną z przepisami.",
-   "reviewNote": "Klucz KNF wskazuje 'wartości ustalonego odszkodowania'; OWU i poradniki ubezpieczycieli odnoszą franszyzę integralną do wartości szkody, więc klucz uznano za sporny. Nie jest to zmiana prawa (pojęcie umowne). Niektóre OWU mogą formułować franszyzę inaczej; nie znaleziono jednak źródła potwierdzającego ujęcie z klucza. Pytanie warto skierować do ręcznego przeglądu. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu.",
+   "statusNote": "Klucz KNF wskazuje wartość ustalonego odszkodowania, ale sprawdzone warunki ubezpieczenia odnoszą próg franszyzy integralnej do wartości szkody. Franszyzy nie definiują przepisy, więc zawsze sprawdź treść umowy.",
+   "reviewNote": "Klucz KNF wskazuje 'wartości ustalonego odszkodowania'; OWU i poradniki ubezpieczycieli odnoszą franszyzę integralną do wartości szkody, więc klucz uznano za sporny. Nie jest to zmiana prawa (pojęcie umowne). Niektóre OWU mogą formułować franszyzę inaczej; nie znaleziono jednak źródła potwierdzającego ujęcie z klucza. Pytanie warto skierować do ręcznego przeglądu. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu. Poprawka po kontroli końcowej: Utrzymano „wartość szkody” na podstawie OWU InterRisk (§ 2 ust. 1 pkt 6) i poradnika Allianz; doprecyzowano uzasadnienie i notę (franszyza jest pojęciem umownym, nie ustawowym).",
    "explanation": {
     "summary": "Franszyza integralna to próg porównywany z wartością szkody: szkody, która go nie przekracza, ubezpieczyciel nie pokrywa, a szkodę wyższą pokrywa bez potrącania franszyzy.",
     "whyCorrect": "Franszyza integralna (zwana też warunkową) wyłącza odpowiedzialność ubezpieczyciela za drobne szkody, więc jej wysokość zestawia się z wartością szkody. Ogólne warunki ubezpieczenia (OWU), czyli wzorzec umowy ubezpieczyciela, InterRisk dla mienia od ognia i innych zdarzeń losowych w § 2 ust. 1 pkt 6 definiują ją jako wyłączenie odpowiedzialności za szkody, których wartość nie przekracza wartości określonej w umowie. Jeżeli szkoda jest wyższa od progu, franszyza integralna niczego z odszkodowania nie odejmuje. Kodeks cywilny nie definiuje franszyzy, dlatego o szczegółach decyduje treść konkretnej umowy i OWU.",
     "whyOthersWrong": {
-     "o1": "Odszkodowanie ustala się dopiero wtedy, gdy wiadomo, że szkoda przekroczyła próg i ubezpieczyciel za nią odpowiada. Pomniejszanie obliczonego odszkodowania o ustaloną wartość to cecha franszyzy redukcyjnej, a nie integralnej.",
+     "o1": "Odszkodowanie to kwota, którą ubezpieczyciel dopiero wylicza, a definicje franszyzy integralnej w ogólnych warunkach ubezpieczenia porównują próg z wartością szkody, czyli poniesionej straty. Pomniejszanie wyliczonego odszkodowania o ustaloną wartość to natomiast cecha franszyzy redukcyjnej.",
      "o3": "Wartość ubezpieczonego mienia służy do ustalenia sumy ubezpieczenia i oceny niedoubezpieczenia. Z progiem franszyzy integralnej porównuje się wartość konkretnej szkody, a nie całego mienia.",
      "o4": "Jedna z podanych odpowiedzi jest prawidłowa: wysokość franszyzy integralnej odnosi się do wartości szkody."
     },
@@ -22,14 +22,14 @@
       "slug": null,
       "provision": "§ 2 ust. 1 pkt 6 (franszyza integralna), pkt 7 (franszyza redukcyjna)",
       "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Allianz Polska, poradnik: Franszyza integralna i redukcyjna - co oznaczają te pojęcia w OWU?",
       "slug": null,
       "provision": "definicja franszyzy integralnej",
       "url": "https://www.allianz.pl/pl_PL/poradnik-ubezpieczeniowy-dla-kierowcy/czym-jest-franszyza-integralna-i-redukcyjna.html",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ],
     "nonLegal": true

@@ -162,10 +162,10 @@
    "currentOptionId": "o2",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Wynik 2,7 mln zł potwierdzony wzorcową polisą CAR (Memo 1, udział własny) i art. 824 § 1 k.c.; skrócono uzasadnienie i usunięto nieużywane źródło.",
    "explanation": {
     "summary": "Suma ubezpieczenia wyższa od wartości kontraktu wyklucza niedoubezpieczenie, więc od szkody 3 mln zł odejmuje się tylko udział własny 10% (300 000 zł, bo przewyższa minimum 50 000 zł), co daje 2,7 mln zł.",
-    "whyCorrect": "W ubezpieczeniu CAR suma ubezpieczenia robót powinna odpowiadać pełnej wartości kontraktu po zakończeniu budowy. Jeśli jest niższa, odszkodowanie zmniejsza się proporcjonalnie (tzw. zasada proporcji, warunek Memo 1 do sekcji 1 wzorcowej polisy Munich Re). Tu suma 22 mln zł przewyższa wartość kontraktu 20 mln zł, więc proporcji się nie stosuje, a szkoda 3 mln zł mieści się w sumie ubezpieczenia (art. 824 § 1 k.c.). Ubezpieczyciel nie płaci natomiast udziału własnego, czyli części szkody, którą w każdym zdarzeniu ponosi sam ubezpieczony (wyłączenie „deductible” w sekcji 1). Udział własny to 10% szkody, czyli 300 000 zł. Ta kwota przewyższa minimum 50 000 zł, więc stosuje się ją, a nie minimum. Odszkodowanie wynosi 3 000 000 – 300 000 = 2 700 000 zł.",
+    "whyCorrect": "W ubezpieczeniu CAR (wszystkich ryzyk budowy) suma ubezpieczenia robót nie powinna być niższa od pełnej wartości robót kontraktowych po zakończeniu budowy, w tym materiałów dostarczonych przez inwestora, bo inaczej odszkodowanie zmniejsza się proporcjonalnie (Memo 1 do sekcji 1 wzorcowej polisy Munich Re). Tu suma 22 mln zł przewyższa wartość kontraktu 20 mln zł, więc proporcji się nie stosuje, a szkoda 3 mln zł mieści się w sumie ubezpieczenia, która, jeżeli nie umówiono się inaczej, stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Ubezpieczyciel nie płaci natomiast udziału własnego, czyli części szkody, którą w każdym zdarzeniu ponosi sam ubezpieczony (wyłączenie „deductible” w sekcji 1). Udział własny to 10% szkody, czyli 300 000 zł, a ponieważ kwota ta przewyższa minimum 50 000 zł, stosuje się ją, a nie minimum. Odszkodowanie wynosi więc 3 000 000 – 300 000 = 2 700 000 zł.",
     "whyOthersWrong": {
      "o1": "Wypłata pełnych 3 mln zł pomija udział własny, którego ubezpieczyciel nie pokrywa w żadnym zdarzeniu.",
      "o3": "Kwota 2,95 mln zł powstaje po odjęciu tylko minimalnych 50 000 zł. Minimum działa jednak wyłącznie wtedy, gdy 10% szkody jest mniejsze od 50 000 zł, a tu 10% wynosi 300 000 zł.",
@@ -175,25 +175,19 @@
      {
       "act": "Munich Re, Contractors’ all risks policy (wzorcowe warunki CAR), publikacja IMIA",
       "slug": null,
-      "provision": "Section 1 – Special exclusions: „the deductible stated in the Schedule” oraz Provisions applying to Section 1, Memo 1 – Sums insured",
+      "provision": "Section 1 – „the deductible stated in the Schedule”; Provisions applying to Section 1, Memo 1 – Sums insured",
       "url": "https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
       "slug": "kodeks_cywilny",
       "provision": "art. 824 § 1",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 824[1] § 1",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {
@@ -302,15 +296,15 @@
    "officialOptionId": "o2",
    "currentOptionId": "o2",
    "status": "needs_review",
-   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
-   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź (ryzyko handlowe) zgodna z kluczem KNF i z powołanymi źródłami. Sprawdzone: rozporządzenie MRiT z 26.07.2024 (Dz.U. 2024 poz. 1174, obowiązuje od 20.08.2024 r., status ELI: obowiązujący) – § 2 pkt 2, § 3 pkt 1, 2, 4, 5, 9 brzmią jak podano; art. 2 ust. 9 ustawy o ubezpieczeniach gwarantowanych przez Skarb Państwa (t.j. DU/2026/146) jest podstawą rozporządzenia, a zmiana DU/2026/1668 (od 26.12.2026 r.) nie dotyka ust. 9; OWU KUKE Europolisa (Uchwała 311/P/2020 z 10.12.2020 r., zm. Uchwałą 82/P/2023 z 27.02.2023 r.) – § 3 ust. 2 pkt 1–3 (prawnie i faktycznie stwierdzona niewypłacalność, opóźnienie = brak zapłaty w ciągu 90 dni od otrzymania przez KUKE wniosku o windykację) oraz § 4 pkt 2 i 19 zgodne z opisem; określenie „przewlekła zwłoka” rzeczywiście nie występuje w tych dokumentach; wszystkie 3 adresy URL działają (200); forma poprawna (summary 1 zdanie, whyCorrect 4 zdania, bez liter). Błędy: (1) uzasadnienie do opcji „do ryzyka handlowego jak i niehandlowego” zawęża powołany § 3 pkt 6: pisze, że ryzykiem politycznym jest niemożność lub opóźnienie transferu „spowodowane wydarzeniami politycznymi lub decyzjami władz”, a przepis obejmuje też przyczyny w postaci trudności gospodarczych (oraz środków prawnych lub administracyjnych), które wystąpiły poza granicami Polski – uczący się może uznać, że blokada transferu z powodu trudności gospodarczych (np. braku dewiz w kraju dłużnika) nie jest ryzykiem politycznym. (2) uzasadnienie do opcji „nie występuje tego rodzaju ryzyko”: „rozporządzenie zalicza je [opóźnienie] do ryzyka handlowego (§ 2 pkt 2)” – nieścisłe uogólnienie, sprzeczne z uzasadnieniem do opcji „do ryzyka handlowego jak i niehandlowego”: § 2 pkt 2 dotyczy tylko opóźnienia dłużnika prywatnego, a opóźnienie dłużnika publicznego rozporządzenie zalicza do ryzyka politycznego (§ 3 pkt 2). Drobne: (3) uzasadnienie do opcji „ryzyka niehandlowego”: „gdy za dłużnika prywatnego poręcza lub gwarantuje podmiot publiczny” – § 3 pkt 1 mówi o opóźnieniu zarówno dłużnika prywatnego, jak i jego publicznego poręczyciela lub gwaranta (poprawnie ujęte w uzasadnieniu do opcji „do ryzyka handlowego jak i niehandlowego”); warto ujednolicić.",
+   "statusNote": "To wyjaśnienie wymagało więcej niż dwóch rund poprawek. Obecna wersja przeszła dodatkową niezależną kontrolę, ale w razie wątpliwości sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź (ryzyko handlowe) zgodna z kluczem KNF i z powołanymi źródłami. Sprawdzone: rozporządzenie MRiT z 26.07.2024 (Dz.U. 2024 poz. 1174, obowiązuje od 20.08.2024 r., status ELI: obowiązujący) – § 2 pkt 2, § 3 pkt 1, 2, 4, 5, 9 brzmią jak podano; art. 2 ust. 9 ustawy o ubezpieczeniach gwarantowanych przez Skarb Państwa (t.j. DU/2026/146) jest podstawą rozporządzenia, a zmiana DU/2026/1668 (od 26.12.2026 r.) nie dotyka ust. 9; OWU KUKE Europolisa (Uchwała 311/P/2020 z 10.12.2020 r., zm. Uchwałą 82/P/2023 z 27.02.2023 r.) – § 3 ust. 2 pkt 1–3 (prawnie i faktycznie stwierdzona niewypłacalność, opóźnienie = brak zapłaty w ciągu 90 dni od otrzymania przez KUKE wniosku o windykację) oraz § 4 pkt 2 i 19 zgodne z opisem; określenie „przewlekła zwłoka” rzeczywiście nie występuje w tych dokumentach; wszystkie 3 adresy URL działają (200); forma poprawna (summary 1 zdanie, whyCorrect 4 zdania, bez liter). Błędy: (1) uzasadnienie do opcji „do ryzyka handlowego jak i niehandlowego” zawęża powołany § 3 pkt 6: pisze, że ryzykiem politycznym jest niemożność lub opóźnienie transferu „spowodowane wydarzeniami politycznymi lub decyzjami władz”, a przepis obejmuje też przyczyny w postaci trudności gospodarczych (oraz środków prawnych lub administracyjnych), które wystąpiły poza granicami Polski – uczący się może uznać, że blokada transferu z powodu trudności gospodarczych (np. braku dewiz w kraju dłużnika) nie jest ryzykiem politycznym. (2) uzasadnienie do opcji „nie występuje tego rodzaju ryzyko”: „rozporządzenie zalicza je [opóźnienie] do ryzyka handlowego (§ 2 pkt 2)” – nieścisłe uogólnienie, sprzeczne z uzasadnieniem do opcji „do ryzyka handlowego jak i niehandlowego”: § 2 pkt 2 dotyczy tylko opóźnienia dłużnika prywatnego, a opóźnienie dłużnika publicznego rozporządzenie zalicza do ryzyka politycznego (§ 3 pkt 2). Drobne: (3) uzasadnienie do opcji „ryzyka niehandlowego”: „gdy za dłużnika prywatnego poręcza lub gwarantuje podmiot publiczny” – § 3 pkt 1 mówi o opóźnieniu zarówno dłużnika prywatnego, jak i jego publicznego poręczyciela lub gwaranta (poprawnie ujęte w uzasadnieniu do opcji „do ryzyka handlowego jak i niehandlowego”); warto ujednolicić. Poprawka po kontroli końcowej: Klucz (ryzyko handlowe) zgodny z OWU KUKE (§ 3 ust. 2 pkt 3) i rozporządzeniem z 26.07.2024 (§ 2 pkt 2); poprawiono uogólnienia w uzasadnieniach błędnych opcji.",
    "explanation": {
     "summary": "W ubezpieczeniu należności przewlekła zwłoka, czyli długotrwały brak zapłaty przez kontrahenta mimo upływu terminu płatności, należy do ryzyka handlowego, obok prawnie i faktycznie stwierdzonej niewypłacalności dłużnika.",
     "whyCorrect": "W ubezpieczeniach finansowych, zwłaszcza w ubezpieczeniu należności (kredytu kupieckiego, czyli sprzedaży z odroczonym terminem płatności), odróżnia się ryzyko handlowe, związane z sytuacją i zachowaniem samego kontrahenta, od ryzyka niehandlowego (politycznego), związanego przede wszystkim z decyzjami państw i zdarzeniami, na które prywatny kontrahent nie ma wpływu. Przewlekła zwłoka oznacza, że kontrahent mimo upływu terminu płatności długo nie płaci, choć nie stwierdzono jego niewypłacalności; w ogólnych warunkach ubezpieczenia (OWU) KUKE i w rozporządzeniu o definicjach ryzyka odpowiada jej „opóźnienie” (samo określenie „przewlekła zwłoka” w tych dokumentach nie występuje). OWU KUKE „Europolisa” (z 10.12.2020 r., ze zmianami z 27.02.2023 r.) w § 3 ust. 2 pkt 3 wymieniają wśród zdarzeń „określonych jako ryzyko handlowe” opóźnienie, czyli brak zapłaty należności przez kontrahenta w ciągu 90 dni od otrzymania przez KUKE wniosku o windykację, jako odrębne zdarzenie obok prawnie i faktycznie stwierdzonej niewypłacalności. Tak samo rozporządzenie Ministra Rozwoju i Technologii z 26 lipca 2024 r., wydane na podstawie art. 2 ust. 9 ustawy o ubezpieczeniach gwarantowanych przez Skarb Państwa, zalicza do ryzyka handlowego opóźnienie w spełnieniu świadczenia przez dłużnika prywatnego (§ 2 pkt 2).",
     "whyOthersWrong": {
-     "o1": "Opóźnienie dłużnika w zapłacie przepisy o ubezpieczeniach gwarantowanych przez Skarb Państwa zaliczają do ryzyka politycznego tylko w szczególnej sytuacji: gdy dłużnikiem jest podmiot publiczny (np. instytucja państwowa) albo gdy nie płacą zarówno dłużnik prywatny, jak i jego poręczyciel lub gwarant będący podmiotem publicznym (§ 3 pkt 1–2 rozporządzenia). Ryzykiem politycznym jest też niemożność lub opóźnienie transferu pieniędzy, ale spowodowane wydarzeniami politycznymi lub decyzjami władz, a nie zwłoką kontrahenta (§ 3 pkt 6). Przewlekła zwłoka zwykłego, prywatnego kontrahenta handlowego jest ryzykiem handlowym (§ 2 pkt 2), a OWU KUKE „Europolisa” w ogóle nie obejmują należności od instytucji rządowych ani ryzyka politycznego (§ 4 pkt 2 i 19).",
-     "o3": "To ryzyko istnieje i jest jednym z podstawowych zdarzeń w ubezpieczeniu należności: OWU KUKE wymieniają opóźnienie wprost jako zdarzenie wywołujące szkodę (§ 3 ust. 2 pkt 3), a rozporządzenie zalicza je do ryzyka handlowego (§ 2 pkt 2).",
-     "o4": "Ryzyko niehandlowe (polityczne) obejmuje co do zasady zdarzenia, na które prywatny kontrahent nie ma wpływu, np. decyzje rządu uniemożliwiające wykonanie umowy, moratorium płatnicze, blokadę transferu pieniędzy czy siłę wyższą (§ 3 pkt 4–6 i 9 rozporządzenia); opóźnienie w zapłacie trafia tam tylko wtedy, gdy dłużnikiem jest podmiot publiczny albo gdy za dłużnika prywatnego poręcza lub gwarantuje podmiot publiczny (§ 3 pkt 1–2). Długotrwały brak zapłaty przez zwykłego, prywatnego kontrahenta jest ryzykiem handlowym (§ 2 pkt 2)."
+     "o1": "Rozporządzenie o definicjach ryzyka zalicza opóźnienie w zapłacie do ryzyka politycznego tylko w szczególnych przypadkach: gdy dłużnikiem jest podmiot publiczny (np. organ władzy) albo gdy opóźniają się zarówno dłużnik prywatny, jak i jego poręczyciel lub gwarant będący podmiotem publicznym (§ 3 pkt 1–2). Zwłoka zwykłego, prywatnego kontrahenta, o którą chodzi w typowym ubezpieczeniu należności, jest ryzykiem handlowym, a OWU KUKE „Europolisa” nie obejmują ani należności od instytucji rządowych, ani strat z ryzyka politycznego (§ 4 pkt 2 i 19).",
+     "o3": "To ryzyko istnieje i jest jednym z podstawowych zdarzeń w ubezpieczeniu należności: OWU KUKE „Europolisa” wymieniają opóźnienie w zapłacie wśród zdarzeń wywołujących szkodę (§ 3 ust. 2 pkt 3).",
+     "o4": "Ryzyko niehandlowe (polityczne) wiąże się przede wszystkim ze zdarzeniami, na które prywatny kontrahent nie ma wpływu, np. decyzjami rządu uniemożliwiającymi wykonanie umowy, moratorium płatniczym, blokadą transferu pieniędzy czy siłą wyższą (§ 3 pkt 4–6 i 9 rozporządzenia). Długotrwały brak zapłaty przez zwykłego, prywatnego kontrahenta do nich nie należy."
     },
     "sources": [
      {
@@ -318,21 +312,21 @@
       "slug": null,
       "provision": "§ 3 ust. 2 pkt 3; § 4 pkt 2 i 19",
       "url": "https://kuke.com.pl/wp-content/uploads/2026/03/Ogolne-Warunki-Ubezpieczenia.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Rozporządzenie Ministra Rozwoju i Technologii z dnia 26 lipca 2024 r. w sprawie określenia definicji ryzyka handlowego, politycznego i nierynkowego (Dz.U. 2024 poz. 1174)",
       "slug": null,
       "provision": "§ 2 pkt 2 oraz § 3 pkt 1, 2, 4–6 i 9",
       "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1174/text.html",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa",
       "slug": "ustawa_ubezpieczenia_eksportowe",
       "provision": "art. 2 ust. 9",
       "url": "https://eli.gov.pl/eli/DU/1994/398",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

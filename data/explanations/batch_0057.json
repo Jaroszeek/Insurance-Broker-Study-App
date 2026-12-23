@@ -181,12 +181,12 @@
    "id": "q_000543",
    "officialOptionId": null,
    "currentOptionId": "o2",
-   "status": "needs_review",
-   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
-   "reviewNote": "Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie.",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie. Poprawka po kontroli końcowej: Sprawozdanie UKNF i KNF za 2024 r. (tabela 45) podaje 28 365 agentów na 31.12.2024 r., co jednoznacznie daje 28 000; skrócono zbyt długie zdanie w wyjaśnieniu.",
    "explanation": {
     "summary": "Według KNF na 31 grudnia 2024 r. w rejestrze agentów ubezpieczeniowych było wpisanych 28 365 agentów, czyli w zaokrągleniu 28 tysięcy.",
-    "whyCorrect": "Dane podaje Sprawozdanie z działalności UKNF oraz KNF w 2024 roku (rozdz. 11.2.2.1 „Agenci ubezpieczeniowi”, tabela 45): według stanu na 31 grudnia 2024 r. w rejestrze wpisanych było ogółem 28 365 agentów, w tym 94 agentów oferujących ubezpieczenia uzupełniające (to przedsiębiorcy, dla których dystrybucja ubezpieczeń jest działalnością uboczną i którzy przy tym m.in. nie są instytucjami kredytowymi, np. bankami, ani firmami inwestycyjnymi oraz dystrybuują wyłącznie ubezpieczenia uzupełniające dostarczane towary lub świadczone usługi – art. 3 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń). Po zaokrągleniu do pełnych tysięcy daje to 28 000. Liczba ta dotyczy agentów, czyli podmiotów wpisanych do rejestru; nie należy jej mylić z liczbą osób fizycznych wykonujących czynności agencyjne (OFWCA), których we wpisach agentów ujawniono 174 512. Dla porównania KNF podaje 30 467 agentów w 2021 r., 29 092 w 2022 r. i 28 060 w 2023 r.",
+    "whyCorrect": "Dane podaje Sprawozdanie z działalności UKNF oraz KNF w 2024 roku (rozdz. 11.2.2.1 „Agenci ubezpieczeniowi”, tabela 45): według stanu na 31 grudnia 2024 r. w rejestrze wpisanych było ogółem 28 365 agentów, co po zaokrągleniu do pełnych tysięcy daje 28 000. W tej liczbie mieści się 94 agentów oferujących ubezpieczenia uzupełniające, czyli przedsiębiorców, którzy jako działalność uboczną sprzedają ubezpieczenia uzupełniające dostarczane towary lub świadczone usługi (art. 3 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń). Liczba ta dotyczy agentów, czyli podmiotów wpisanych do rejestru; nie należy jej mylić z liczbą osób fizycznych wykonujących czynności agencyjne (OFWCA), których we wpisach agentów ujawniono 174 512. Dla porównania KNF podaje 30 467 agentów w 2021 r., 29 092 w 2022 r. i 28 060 w 2023 r.",
     "whyOthersWrong": {
      "o1": "26 tysięcy nie odpowiada danym KNF – na koniec 2024 r. agentów było 28 365, a w latach 2021–2024 ich liczba ani razu nie spadła do ok. 26 tys.",
      "o3": "32 tysiące to za dużo – nawet w 2021 r. KNF wykazywała 30 467 agentów, a na koniec 2024 r. było ich 28 365.",
@@ -198,14 +198,14 @@
       "slug": null,
       "provision": "rozdz. 11.1 oraz rozdz. 11.2.2.1 „Agenci ubezpieczeniowi”, tabela 45",
       "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Sprawozdanie_UKNF_KNF_2024_94423.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
       "slug": "ustawa_dystrybucja_ubezpieczen",
       "provision": "art. 3 ust. 1 pkt 1",
       "url": "https://eli.gov.pl/eli/DU/2017/2486",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },
@@ -282,9 +282,9 @@
    "id": "q_000560",
    "officialOptionId": null,
    "currentOptionId": "o1",
-   "status": "needs_review",
-   "statusNote": "Niezależne rozwiązania dały różne odpowiedzi, a KNF nie opublikowała klucza.",
-   "reviewNote": "Rozstrzygnięcie między dwoma niezależnymi rozwiązującymi (brak klucza KNF). Zweryfikowano teksty źródłowe: art. 86 ustawy z 1990 r. w brzmieniu pierwotnym („Ubezpieczyciele mogą się zrzeszać w Izbie Ubezpieczeń”) oraz nowelizację z 1995 r. (art. 1 pkt 79 – art. 86 ust. 3 „Przynależność do Izby jest obowiązkowa”; art. 13 ust. 1 – przekształcenie dotychczasowej Polskiej Izby Ubezpieczeń działającej na podstawie art. 86-90). Nowelizacja ogłoszona 22.08.1995 r., weszła w życie po 60 dniach (ELI: 1995-10-20). Drugi rozwiązujący sam zaznaczył, że stanu sprzed 2003 r. nie zweryfikował. Obecne art. 420-422 ustawy z 2015 r. nie są zmieniane przez późniejsze nowelizacje z biblioteki (DU/2026/846, DU/2026/176, DU/2026/644). Odpowiedź taka sama w dniu egzaminu (2025-11-18) i dziś. Dwa niezależne rozwiązania różnią się (KNF nie opublikowała klucza).",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Rozstrzygnięcie między dwoma niezależnymi rozwiązującymi (brak klucza KNF). Zweryfikowano teksty źródłowe: art. 86 ustawy z 1990 r. w brzmieniu pierwotnym („Ubezpieczyciele mogą się zrzeszać w Izbie Ubezpieczeń”) oraz nowelizację z 1995 r. (art. 1 pkt 79 – art. 86 ust. 3 „Przynależność do Izby jest obowiązkowa”; art. 13 ust. 1 – przekształcenie dotychczasowej Polskiej Izby Ubezpieczeń działającej na podstawie art. 86-90). Nowelizacja ogłoszona 22.08.1995 r., weszła w życie po 60 dniach (ELI: 1995-10-20). Drugi rozwiązujący sam zaznaczył, że stanu sprzed 2003 r. nie zweryfikował. Obecne art. 420-422 ustawy z 2015 r. nie są zmieniane przez późniejsze nowelizacje z biblioteki (DU/2026/846, DU/2026/176, DU/2026/644). Odpowiedź taka sama w dniu egzaminu (2025-11-18) i dziś. Dwa niezależne rozwiązania różnią się (KNF nie opublikowała klucza). Poprawka po kontroli końcowej: Teksty ustaw z 1990 r. i 1995 r. oraz art. 422 ust. 1 ustawy z 2015 r. jednoznacznie pokazują przejście od członkostwa dobrowolnego do obowiązkowego.",
    "explanation": {
     "summary": "Przynależność zakładów ubezpieczeń do Polskiej Izby Ubezpieczeń początkowo była dobrowolna (ustawa z 1990 r.), a od nowelizacji z 1995 r. jest obowiązkowa i tak pozostało do dziś.",
     "whyCorrect": "W pierwotnym brzmieniu ustawy z 28 lipca 1990 r. o działalności ubezpieczeniowej art. 86 stanowił tylko, że „ubezpieczyciele mogą się zrzeszać w Izbie Ubezpieczeń”, czyli członkostwo było dobrowolne. Ustawa z 8 czerwca 1995 r. (Dz.U. 1995 nr 96 poz. 478, w mocy od października 1995 r.) nadała art. 86 nowe brzmienie: zakłady ubezpieczeń tworzą ubezpieczeniowy samorząd gospodarczy (organizację reprezentującą całą branżę z mocy ustawy), którego organizacją jest Polska Izba Ubezpieczeń, a „przynależność do Izby jest obowiązkowa” (art. 86 ust. 3). Ta sama nowelizacja w art. 13 ust. 1 przekształciła działającą dotąd dobrowolną Polską Izbę Ubezpieczeń w tę obowiązkową organizację. Obowiązkowe członkostwo utrzymał art. 217 ust. 1 ustawy z 2003 r. o działalności ubezpieczeniowej, a dziś przewiduje je art. 422 ust. 1 ustawy z 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej: członkostwo w Izbie jest obowiązkowe i powstaje z dniem podjęcia przez zakład ubezpieczeń działalności w Polsce. Najpierw dobrowolność, potem obowiązek – dokładnie to opisuje ta odpowiedź.",
@@ -299,28 +299,28 @@
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
       "provision": "art. 420 ust. 1 i 2, art. 422 ust. 1 i 3",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (t.j. Dz.U. 2015 poz. 1206; uchylona z dniem 1 stycznia 2016 r.)",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa_2003",
       "provision": "art. 217 ust. 1",
       "url": "https://eli.gov.pl/eli/DU/2003/1151",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 28 lipca 1990 r. o działalności ubezpieczeniowej (Dz.U. 1990 nr 59 poz. 344; uchylona z dniem 1 stycznia 2004 r.), brzmienie pierwotne",
       "slug": null,
       "provision": "art. 86",
       "url": "https://api.sejm.gov.pl/eli/acts/DU/1990/344/text.html",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 8 czerwca 1995 r. o zmianie ustawy o działalności ubezpieczeniowej, o zmianie rozporządzenia Prezydenta Rzeczypospolitej - Kodeks handlowy oraz o zmianie ustawy o podatku dochodowym od osób prawnych (Dz.U. 1995 nr 96 poz. 478)",
       "slug": null,
       "provision": "art. 1 pkt 79 (nowe brzmienie art. 86 ust. 1-3), art. 13 ust. 1, art. 17",
       "url": "https://api.sejm.gov.pl/eli/acts/DU/1995/478/text.html",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

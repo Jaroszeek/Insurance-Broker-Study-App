@@ -7,14 +7,14 @@
    "currentOptionId": "o3",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": "Pytanie nieprawne (praktyka rynkowa), prawo nie ma tu znaczenia. Klucz KNF jest zgodny z opracowaniem LEG/IMIA: udział własny DSU to „waiting period / time excess” stosowany do zsumowanego opóźnienia (pkt 8-9), czyli kumulatywny okres wyczekiwania. Wybór autora (franszyza czasowa) nie jest bezpodstawny: OWU Warty C8392 (od 17.05.2026) w § 2 ust. 2 pkt 10 lit. c nazywają udział własny w Sekcji III „czasową franszyzą redukcyjną (w dniach)”. Odpowiedź o franszyzie czasowej jest więc mniej precyzyjna, a nie całkowicie błędna; trzymamy się klucza KNF jako odpowiedzi bardziej szczegółowej. Nie znaleziono polskiego źródła używającego dosłownie zwrotu „kumulatywny okres wyczekiwania”. Poziom pewności: średni.",
+   "reviewNote": "Pytanie nieprawne (praktyka rynkowa), prawo nie ma tu znaczenia. Klucz KNF jest zgodny z opracowaniem LEG/IMIA: udział własny DSU to „waiting period / time excess” stosowany do zsumowanego opóźnienia (pkt 8-9), czyli kumulatywny okres wyczekiwania. Wybór autora (franszyza czasowa) nie jest bezpodstawny: OWU Warty C8392 (od 17.05.2026) w § 2 ust. 2 pkt 10 lit. c nazywają udział własny w Sekcji III „czasową franszyzą redukcyjną (w dniach)”. Odpowiedź o franszyzie czasowej jest więc mniej precyzyjna, a nie całkowicie błędna; trzymamy się klucza KNF jako odpowiedzi bardziej szczegółowej. Nie znaleziono polskiego źródła używającego dosłownie zwrotu „kumulatywny okres wyczekiwania”. Poziom pewności: średni. Poprawka po kontroli końcowej: Opracowanie LEG/IMIA (pkt 8–9) potwierdza, że udział własny w DSU to okres wyczekiwania stosowany do zsumowanego opóźnienia; usunięto odwołanie do niezweryfikowanego punktu wzoru polisy.",
    "explanation": {
     "summary": "W ubezpieczeniu DSU/ALOP udział własny ma zwykle postać okresu wyczekiwania wyrażonego w dniach, który stosuje się do łącznego (zsumowanego) opóźnienia całej inwestycji, a nie osobno do każdej szkody.",
     "whyCorrect": "DSU/ALOP (ang. Delay in Start-Up / Advance Loss of Profits) chroni inwestora przed utratą zysku i dodatkowymi kosztami, gdy szkoda w ubezpieczonych robotach budowlano-montażowych (CAR/EAR) opóźni rozpoczęcie działalności. Opracowanie London Market Working Party 2012, wydane przy wsparciu IMIA, w pkt 8 wyjaśnia, że udział własny w DSU bywa nazywany „okresem wyczekiwania” (ang. waiting period), czyli częścią opóźnienia, którą ubezpieczony pokrywa sam, że zwykle wyraża się go liczbą dni i że stosuje się go do zsumowanego opóźnienia. Pkt 9 tego opracowania dodaje, że opóźnienia z kilku szkód sumuje się w jeden łączny okres liczony od planowanej daty rozpoczęcia działalności. Udział własny działa więc zwykle jak kumulatywny okres wyczekiwania: ubezpieczyciel płaci dopiero za łączne opóźnienie ponad ustaloną liczbę dni. Potwierdza to wzór polisy CEAR Munich Re: w sekcji I udział własny dotyczy każdego zdarzenia osobno, a w sekcji III (DSU) „Time Excess” to liczba dni z harmonogramu, za które ubezpieczyciel nie odpowiada, liczona od straty z powodu opóźnienia rozpoczęcia działalności.",
     "whyOthersWrong": {
-     "o1": "Udział własny jest stałym elementem ubezpieczenia DSU/ALOP. Wzór polisy CEAR Munich Re przewiduje go w sekcji III jako określoną liczbę dni, a OWU Warty dla utraty zysku inwestora przewidują franszyzę redukcyjną, którą odejmuje się od odszkodowania.",
+     "o1": "Udział własny jest w ubezpieczeniu DSU/ALOP przewidywany: wzór polisy CEAR Munich Re określa go w sekcji III jako liczbę dni, a OWU Warty dla utraty zysku inwestora przewidują franszyzę redukcyjną, którą odejmuje się od odszkodowania.",
      "o2": "Franszyza integralna to próg: szkody poniżej niego nie są pokrywane, a szkody powyżej wypłaca się w całości, bez potrącenia. W DSU udział własny jest samodzielnie ponoszoną częścią opóźnienia, którą zawsze odlicza się od ochrony, więc nie jest to franszyza integralna.",
-     "o4": "Udział własny w DSU rzeczywiście zwykle wyraża się w dniach (choć np. OWU Warty dopuszczają też franszyzę kwotową lub procentową), a niektóre polskie OWU nazywają go czasową franszyzą redukcyjną. Samo określenie „franszyza czasowa” mówi jednak tylko, że udział własny liczy się w czasie, a pomija cechę, o którą chodzi w pytaniu: okres wyczekiwania stosuje się do łącznego opóźnienia całego projektu, sumowanego z wielu szkód. Dlatego klucz KNF wskazuje kumulatywny okres wyczekiwania jako trafniejsze określenie."
+     "o4": "Udział własny w DSU rzeczywiście zwykle wyraża się w dniach (choć np. OWU Warty dopuszczają też franszyzę kwotową lub procentową i nazywają wariant liczony w dniach czasową franszyzą redukcyjną). Samo określenie „franszyza czasowa” mówi jednak tylko, że udział własny liczy się w czasie, a pomija to, że okres wyczekiwania stosuje się do łącznego opóźnienia projektu, sumowanego z wielu szkód. Dlatego kumulatywny okres wyczekiwania jest określeniem trafniejszym i pełniejszym."
     },
     "sources": [
      {
@@ -22,23 +22,24 @@
       "slug": null,
       "provision": "pkt 8 Deductible; pkt 9 Aggregate delay (insured and uninsured)",
       "url": "https://www.imia.com/wp-content/uploads/2023/07/LEG-DSU-An-Overview-1358955726.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Munich Re – wzór polisy Construction and Erection All Risk (CEAR), udostępniony przez IMIA",
       "slug": null,
-      "provision": "pkt 2.12 (Section I i Section III – Time Excess); pkt 5.8 Time Excess; pkt 5.10 definicja „Time Excess”",
+      "provision": "pkt 2.12 (Section I i Section III – Time Excess); pkt 5.8 Time Excess",
       "url": "https://www.imia.com/wp-content/uploads/2023/07/MRe-CEAR-insurance-policy.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "TUiR WARTA S.A. – Ogólne warunki ubezpieczenia ryzyk budowy – montażu, symbol C8392 (obowiązują od 17 maja 2026 r.)",
       "slug": null,
       "provision": "§ 2 ust. 2 pkt 10 lit. c (Franszyza redukcyjna w Sekcji III); § 21 ust. 1",
       "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {
@@ -194,15 +195,15 @@
    "officialOptionId": "o4",
    "currentOptionId": "o4",
    "status": "needs_review",
-   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
-   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź (o4) i przepisy są poprawne. whyOthersWrong o2 i o3: sformułowanie „wnioskodawców/wnioskodawcy świadczący usługę inicjowania transakcji płatniczej” jest nieprecyzyjne. Art. 61b ust. 1 dotyczy wnioskodawcy, który dopiero ZAMIERZA świadczyć tę usługę (nie ma jeszcze zezwolenia i jej nie świadczy).",
+   "statusNote": "To wyjaśnienie wymagało więcej niż dwóch rund poprawek. Obecna wersja przeszła dodatkową niezależną kontrolę, ale w razie wątpliwości sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź (o4) i przepisy są poprawne. whyOthersWrong o2 i o3: sformułowanie „wnioskodawców/wnioskodawcy świadczący usługę inicjowania transakcji płatniczej” jest nieprecyzyjne. Art. 61b ust. 1 dotyczy wnioskodawcy, który dopiero ZAMIERZA świadczyć tę usługę (nie ma jeszcze zezwolenia i jej nie świadczy). Poprawka po kontroli końcowej: Potwierdzono klucz na podstawie art. 61b ust. 1, art. 117a ust. 3 i art. 125 ust. 1 i 2 ustawy o usługach płatniczych; doprecyzowano, że art. 61b dotyczy wnioskodawcy, który dopiero zamierza świadczyć usługę.",
    "explanation": {
     "summary": "Ustawa o usługach płatniczych wymaga zabezpieczenia od wnioskodawcy zamierzającego świadczyć usługę inicjowania transakcji płatniczej lub dostępu do informacji o rachunku i od dostawcy świadczącego wyłącznie usługę dostępu (ubezpieczenie OC, gwarancja lub inne zabezpieczenie roszczeń), a od biura usług płatniczych gwarancji albo ubezpieczenia chroniącego wpłaty użytkowników.",
     "whyCorrect": "Art. 61b ust. 1 ustawy o usługach płatniczych zobowiązuje wnioskodawcę, który zamierza świadczyć usługę inicjowania transakcji płatniczej (zainicjowanie zlecenia płatniczego, na wniosek użytkownika, z jego rachunku płatniczego prowadzonego przez innego dostawcę) lub usługę dostępu do informacji o rachunku, do zawarcia umowy ubezpieczenia OC albo posiadania gwarancji bankowej, gwarancji ubezpieczeniowej lub innego zabezpieczenia roszczeń użytkownika. Art. 117a ust. 3 nakłada taki sam obowiązek na dostawcę świadczącego wyłącznie usługę dostępu do informacji o rachunku. Z kolei art. 125 ust. 1 i 2 zobowiązuje biuro usług płatniczych do ochrony środków otrzymanych od użytkowników przez zawarcie umowy gwarancji bankowej albo ubezpieczeniowej albo umowy ubezpieczenia. Obowiązek zabezpieczenia dotyczy więc każdej z trzech wymienionych grup.",
     "whyOthersWrong": {
      "o1": "Wnioskodawca zamierzający świadczyć usługę inicjowania transakcji płatniczej rzeczywiście musi mieć zabezpieczenie (art. 61b ust. 1), ale błędne jest słowo „jedynie”. Ten sam obowiązek mają dostawcy świadczący wyłącznie usługę dostępu do informacji o rachunku (art. 117a ust. 3) i biura usług płatniczych (art. 125).",
-     "o2": "Dostawca świadczący wyłącznie usługę dostępu do informacji o rachunku musi mieć zabezpieczenie (art. 117a ust. 3), ale nie tylko on. Obowiązek dotyczy też wnioskodawców świadczących usługę inicjowania transakcji płatniczej (art. 61b ust. 1) i biur usług płatniczych (art. 125).",
-     "o3": "Biuro usług płatniczych musi zawrzeć umowę gwarancji lub ubezpieczenia (art. 125 ust. 2), ale nie jest jedynym takim podmiotem. Zabezpieczenie muszą mieć też wnioskodawcy świadczący usługę inicjowania transakcji płatniczej (art. 61b ust. 1) i dostawcy świadczący wyłącznie usługę dostępu do informacji o rachunku (art. 117a ust. 3)."
+     "o2": "Dostawca świadczący wyłącznie usługę dostępu do informacji o rachunku musi mieć zabezpieczenie (art. 117a ust. 3), ale nie tylko on. Obowiązek dotyczy też wnioskodawców, którzy dopiero zamierzają świadczyć usługę inicjowania transakcji płatniczej (art. 61b ust. 1) i biur usług płatniczych (art. 125).",
+     "o3": "Biuro usług płatniczych musi zawrzeć umowę gwarancji lub ubezpieczenia (art. 125 ust. 2), ale nie jest jedynym takim podmiotem. Zabezpieczenie muszą mieć też wnioskodawcy, którzy dopiero zamierzają świadczyć usługę inicjowania transakcji płatniczej, (art. 61b ust. 1) i dostawcy świadczący wyłącznie usługę dostępu do informacji o rachunku (art. 117a ust. 3)."
     },
     "sources": [
      {
@@ -210,28 +211,28 @@
       "slug": "ustawa_uslugi_platnicze",
       "provision": "art. 61b ust. 1",
       "url": "https://eli.gov.pl/eli/DU/2011/1175",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych (t.j. Dz.U. 2026 poz. 623)",
       "slug": "ustawa_uslugi_platnicze",
       "provision": "art. 117a ust. 3",
       "url": "https://eli.gov.pl/eli/DU/2011/1175",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych (t.j. Dz.U. 2026 poz. 623)",
       "slug": "ustawa_uslugi_platnicze",
       "provision": "art. 125 ust. 1 i 2",
       "url": "https://eli.gov.pl/eli/DU/2011/1175",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych (t.j. Dz.U. 2026 poz. 623)",
       "slug": "ustawa_uslugi_platnicze",
       "provision": "art. 3 ust. 5",
       "url": "https://eli.gov.pl/eli/DU/2011/1175",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

@@ -4,7 +4,7 @@ export const meta = {
   phases: [{ title: 'Resolve', detail: 'settle answer, status, corrected text' }, { title: 'Verify', detail: 'independent adversarial check' }],
 }
 
-// args: {count: number of data/resolve/in_XX.json files, today}
+// args: {count: number of data/resolve/in_XX.json files, today, only?: [file numbers]}
 const ROOT = 'C:/Users/jasio/Desktop/Claude Projects/Broker app'
 const TODAY = args.today
 const MODEL = args.model || 'claude-sonnet-5-6'  // user's choice, 2026-12-23
