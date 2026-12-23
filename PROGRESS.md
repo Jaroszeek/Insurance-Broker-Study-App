@@ -189,3 +189,8 @@ Przebudowa interfejsu (kafle, pływający pasek, panel wyniku, karty wyjaśnień
 ## Wersja 1.3.0 (2026-12-23) – pytania autorskie
 95 pytań dla działów bez pytań KNF (I.3, I.14, I.15, II.4, II.7), id `a_...`, plakietka „Pytanie autorskie”, tylko nauka i powtórki (egzamin losowy bierze `q_*`).
 Źródło: `scripts/workflows/authored.js` (Sonnet 5.6: autor → ślepy rozwiązujący → sprawdzający → poprawki) → `data/authored/run.json` → `make_authored.py` → `build_db.py`. QuestionDatabase.VERSION = 2.
+
+## Wersja 1.4.0 (2026-12-23) – po 50 pytań autorskich na dział
+500 pytań autorskich: po 50 w I.2, I.3, I.4, I.13, I.14, I.15, II.3, II.4, II.5, II.7 (95 z wersji 1.3.0 bez zmian, id stałe). QuestionDatabase.VERSION = 3.
+Przebiegi: `data/authored/run2.json`–`run5.json` (run5 = dogrywka przez `extra` w `authored.js`); w `remove` pozycje `sameAs: editor` to ręcznie usunięte powtórki i pytania oparte tylko na Wikipedii.
+Audyt 60 losowych nowych pytań z run2–run4 (`audit_01`–`audit_06`): 60/60 poprawnych odpowiedzi, 1 poprawka w wyjaśnieniu. Pytania z dogrywki przeszły ślepe rozwiązanie i sprawdzenie, ale nie ten audyt.

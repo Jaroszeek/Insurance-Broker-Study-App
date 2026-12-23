@@ -174,7 +174,7 @@ fun StatusNotices(q: QuestionView, modifier: Modifier = Modifier) {
 fun NoKeyNotice(q: QuestionView, modifier: Modifier = Modifier) {
     if (q.authored) Banner(
         Icons.Filled.Info, "Pytanie autorskie, nie z egzaminu KNF",
-        "KNF nie opublikowała pytań z tego działu, więc to pytanie przygotowała i sprawdziła AI na podstawie podanych źródeł. Nie pojawia się w egzaminie próbnym.",
+        "KNF zadaje z tego działu bardzo mało pytań albo żadnych, więc to pytanie przygotowała i sprawdziła AI na podstawie podanych źródeł. Nie pojawia się w egzaminie próbnym.",
         MaterialTheme.colorScheme.surfaceVariant, MaterialTheme.colorScheme.onSurfaceVariant, modifier,
     )
     else if (q.officialOptionId == null) Banner(

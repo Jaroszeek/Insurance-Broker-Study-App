@@ -32,7 +32,7 @@ def answer(nth, skip=2):
     opts = [x for x in ns[q + skip:] if x[1][1] < 2050 and x[0] not in ("Dalej", "Wstecz", "Oznacz")]
     b = opts[nth][1]; adb("shell", f"input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}"); time.sleep(1.2)
 
-start(); shot("01_start"); ok(has(r"z\s2199"), "start: 2199 pytania")
+start(); shot("01_start"); ok(has(r"z\s2604"), "start: 2604 pytania")
 tap("^Działy$"); shot("02_dzialy"); print(texts()[:8])
 tap("^Start$"); tap("^Zacznij naukę$"); shot("03_nauka_pytanie"); q1 = texts()[1]
 answer(0); shot("04_nauka_wynik"); print(texts()[:14])

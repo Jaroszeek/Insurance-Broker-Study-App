@@ -114,7 +114,7 @@ abstract class QuestionDatabase : RoomDatabase() {
 
     companion object {
         /** Bump together with a new questions.db asset; progress lives in ProgressDatabase and survives. */
-        const val VERSION = 2
+        const val VERSION = 3
         const val ASSET = "databases/questions.db"
 
         fun create(context: Context, name: String = "questions.db", asset: String = ASSET): QuestionDatabase =
