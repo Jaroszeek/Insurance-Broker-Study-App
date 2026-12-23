@@ -6,6 +6,7 @@ export const meta = {
 
 // args: {files: ["data/scancheck/items_01.json", ...]}
 const ROOT = 'C:/Users/jasio/Desktop/Claude Projects/Broker app'
+const MODEL = args.model || 'claude-sonnet-5-6'  // user's choice, 2026-12-23
 const SCHEMA = {
   type: 'object',
   properties: { results: { type: 'array', items: { type: 'object', properties: {
@@ -22,5 +23,5 @@ For each question and each listed occurrence (session, question number):
 2. Open the key images (keyCrops: the answer grid, one image per column/half; rows are question numbers, columns A–D, the marked cell has an X). Find the row for question "number" and read the marked letter. Compare with storedLetter.
 scanMatches = true only if the text, the options and the key letter all match the scan for every occurrence. scanLetter = the letter you read (if occurrences differ, list them "session:letter"). details: what you compared and any difference. Do not edit files.`
 
-return await pipeline(args.files, f => agent(prompt(f), { label: `scan ${f.split('/').pop()}`, phase: 'Scan', schema: SCHEMA })
+return await pipeline(args.files, f => agent(prompt(f), { label: `scan ${f.split('/').pop()}`, phase: 'Scan', schema: SCHEMA, model: MODEL })
   .then(r => ({ file: f, results: r && r.results })))

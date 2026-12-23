@@ -5,7 +5,7 @@ export const meta = {
     { title: 'Write', detail: 'blind writer per batch of 10 (no key in prompt)' },
     { title: 'Solve2', detail: 'independent blind solver for questions without a KNF key' },
     { title: 'Reconcile', detail: 'disagreements with the KNF key / second solver' },
-    { title: 'Check', detail: 'adversarial checker on the strongest available model' },
+    { title: 'Check', detail: 'adversarial checker (separate agent)' },
     { title: 'Fix', detail: 'writer fixes problems (max 2 rounds)' },
     { title: 'LawCheck', detail: 'second independent checker for changed_by_law' },
   ],
@@ -19,18 +19,10 @@ const V = args.variant ? '.' + args.variant : ''
 const p4 = n => String(n).padStart(4, '0')
 const IN = b => `${ROOT}/data/explanations/input/batch_${p4(b)}.json`
 const D = (b, kind) => `${ROOT}/data/explanations/drafts/batch_${p4(b)}${V}.${kind}.json`
-// Strongest AVAILABLE model: Fable 5.2 until its usage limit ran out (2026-12-16 04:04, resets 2026-12-18 15:00);
-// since then the session model (Opus 5.5). args.checkerModel can set it explicitly.
-const CHECKER_MODEL = args.checkerModel === undefined ? 'fable' : (args.checkerModel || undefined)
-// Checker/law checker: strongest model first; if that agent fails (e.g. its usage limit ran out), the session model.
-async function strongAgent(prompt, opts) {
-  if (CHECKER_MODEL) {
-    const r = await agent(prompt, { ...opts, model: CHECKER_MODEL })
-    if (r) return r
-    log(`${opts.label}: ${CHECKER_MODEL} unavailable, fallback to the session model`)
-  }
-  return agent(prompt, { ...opts, label: opts.label + ' (fallback)' })
-}
+// Model for every step, chosen by the user on 2026-12-23 (full id: the alias 'sonnet' resolves to 5.5).
+// Before that: writers/solvers/fixes on Opus 5.5, checkers on Fable 5.2 and, after its usage limit, Opus 5.5.
+const MODEL = args.model || 'claude-sonnet-5-6'
+const ask = (prompt, opts) => agent(prompt, { model: MODEL, ...opts })
 
 // Resume (after a usage limit): bt.r holds recorded results of finished steps (scripts/resume_state.py), replayed
 // instead of calling an agent; only missing steps run live. Compact encoding, ids in Object.keys(keys) order:
@@ -193,8 +185,8 @@ async function runBatch(bt) {
   const run = (kind, fn) => (kind in R0 ? Promise.resolve(R0[kind]) : fn())
   const solveIds = args.solveAll ? ids : ids.filter(id => !keys[id])
   const [W, S] = await Promise.all([
-    run('write', () => agent(writerPrompt(b), { label: `write ${b}`, phase: 'Write', schema: ANSWERS })),
-    solveIds.length ? run('solve2', () => agent(solver2Prompt(b, solveIds), { label: `solve2 ${b}`, phase: 'Solve2', schema: ANSWERS })) : Promise.resolve(null),
+    run('write', () => ask(writerPrompt(b), { label: `write ${b}`, phase: 'Write', schema: ANSWERS })),
+    solveIds.length ? run('solve2', () => ask(solver2Prompt(b, solveIds), { label: `solve2 ${b}`, phase: 'Solve2', schema: ANSWERS })) : Promise.resolve(null),
   ])
   if (!W) return { b, failed: 'writer' }
   const wa = Object.fromEntries(W.answers.map(a => [a.id, a.optionId]))
@@ -207,8 +199,9 @@ async function runBatch(bt) {
   }
   const final = { ...wa }, file = Object.fromEntries(ids.map(id => [id, D(b, 'writer')])), verdict = {}
   if (disputes.length) {
-    const R = await run('reconcile', () => agent(reconcilePrompt(b, disputes), { label: `reconcile ${b}`, phase: 'Reconcile', schema: DECISIONS }))
-    if (R) for (const d of R.decisions) { final[d.id] = d.finalOptionId; file[d.id] = D(b, 'reconcile'); verdict[d.id] = d.verdict }
+    const R = await run('reconcile', () => ask(reconcilePrompt(b, disputes), { label: `reconcile ${b}`, phase: 'Reconcile', schema: DECISIONS }))
+    if (!R) return { b, failed: 'reconcile' }  // never check an unsettled dispute
+    for (const d of R.decisions) { final[d.id] = d.finalOptionId; file[d.id] = D(b, 'reconcile'); verdict[d.id] = d.verdict }
   }
   const lowConf = Object.fromEntries(W.answers.filter(a => a.confidence === 'low').map(a => [a.id, true]))
   if (S) S.answers.filter(a => a.confidence === 'low').forEach(a => { lowConf[a.id] = true })
@@ -229,19 +222,20 @@ async function runBatch(bt) {
   const checkLog = {}
   while (pending.length && round <= 3) {
     const items = pending.map(id => ({ id, final: final[id], key: keys[id], status: statusOf(id), file: file[id] }))
-    const C = await run('check' + round, () => strongAgent(checkPrompt(b, items, round), { label: `check${round} ${b}`, phase: 'Check', schema: CHECKS }))
+    const C = await run('check' + round, () => ask(checkPrompt(b, items, round), { label: `check${round} ${b}`, phase: 'Check', schema: CHECKS }))
     if (!C) break
     const failed = C.results.filter(r => !r.ok).map(r => r.id).filter(id => pending.includes(id))
     for (const r of C.results) checkLog[r.id] = { round, ok: r.ok, severity: r.severity, answerUncertain: !!r.answerUncertain }
     if (!failed.length || round === 3) { pending = failed; break }
-    const F = await run('fix' + round, () => agent(fixPrompt(b, failed.map(id => ({ id, file: file[id] })), round), { label: `fix${round} ${b}`, phase: 'Fix', schema: ANSWERS }))
-    if (F) for (const a of F.answers) { if (failed.includes(a.id)) { final[a.id] = a.optionId; file[a.id] = D(b, 'fix' + round) } }
+    const F = await run('fix' + round, () => ask(fixPrompt(b, failed.map(id => ({ id, file: file[id] })), round), { label: `fix${round} ${b}`, phase: 'Fix', schema: ANSWERS }))
+    if (!F) { pending = failed; break }  // no fix, nothing new to check
+    for (const a of F.answers) { if (failed.includes(a.id)) { final[a.id] = a.optionId; file[a.id] = D(b, 'fix' + round) } }
     pending = failed; round++
   }
   const lawItems = ids.filter(id => ['law_changed', 'obsolete'].includes(verdict[id]) && !pending.includes(id))
     .map(id => ({ id, key: keys[id], final: final[id], verdict: verdict[id], dates: '' }))
   let law = null
-  if (lawItems.length) law = await run('lawcheck', () => strongAgent(lawPrompt(b, lawItems), { label: `lawcheck ${b}`, phase: 'LawCheck', schema: LAW }))
+  if (lawItems.length) law = await run('lawcheck', () => ask(lawPrompt(b, lawItems), { label: `lawcheck ${b}`, phase: 'LawCheck', schema: LAW }))
   return { b, final, verdict, unresolved: pending, checks: checkLog, law: law && law.results, solver2: s2all, writer: wa }
 }
 

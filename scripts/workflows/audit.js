@@ -9,6 +9,7 @@ export const meta = {
 
 // args: {files: ["data/audit/audit_01"...], today: "YYYY-MM-DD"}; each base has <base>_q.json (questions only) and <base>_full.json.
 const ROOT = 'C:/Users/jasio/Desktop/Claude Projects/Broker app'
+const MODEL = args.model || 'claude-sonnet-5-6'  // user's choice, 2026-12-23
 const BLIND = {
   type: 'object',
   properties: { answers: { type: 'array', items: { type: 'object', properties: {
@@ -43,7 +44,7 @@ Return results for every question, with concrete details (what is wrong and the 
 
 const files = args.files || []
 const out = await pipeline(files,
-  f => agent(blindPrompt(f), { label: `blind ${f.split('/').pop()}`, phase: 'Blind', schema: BLIND }),
-  (b, f) => agent(reviewPrompt(f, b ? b.answers.map(a => ({ id: a.id, optionId: a.optionId })) : []), { label: `review ${f.split('/').pop()}`, phase: 'Review', schema: REVIEW, model: args.model || undefined })
+  f => agent(blindPrompt(f), { label: `blind ${f.split('/').pop()}`, phase: 'Blind', schema: BLIND, model: MODEL }),
+  (b, f) => agent(reviewPrompt(f, b ? b.answers.map(a => ({ id: a.id, optionId: a.optionId })) : []), { label: `review ${f.split('/').pop()}`, phase: 'Review', schema: REVIEW, model: MODEL })
     .then(r => ({ file: f, blind: b && b.answers, results: r && r.results })))
 return out

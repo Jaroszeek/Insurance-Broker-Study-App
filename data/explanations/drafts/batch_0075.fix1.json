@@ -1,0 +1,87 @@
+{
+  "batch": 75,
+  "questions": [
+    {
+      "id": "q_000626",
+      "finalOptionId": "o2",
+      "confidence": "medium",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "Regres ubezpieczeniowy, czyli przejście na ubezpieczyciela po wypłacie odszkodowania roszczenia ubezpieczającego wobec sprawcy szkody (art. 828 § 1 k.c.), według uchwały Sądu Najwyższego nie przysługuje wobec pracownika ubezpieczonego, który nieumyślnie wyrządził szkodę swojemu pracodawcy, a jest możliwy dopiero przy umyślnym wyrządzeniu szkody.",
+        "whyCorrect": "Podstawą regresu jest art. 828 § 1 Kodeksu cywilnego: jeżeli nie umówiono się inaczej, z dniem zapłaty odszkodowania roszczenie ubezpieczającego przeciwko osobie trzeciej odpowiedzialnej za szkodę przechodzi z mocy prawa na ubezpieczyciela do wysokości zapłaconej kwoty (przy umowie na cudzy rachunek – roszczenie ubezpieczonego, art. 828 § 3 k.c.). Gdy szkodę w mieniu pracodawcy wyrządził jego pracownik przy wykonywaniu obowiązków, jego odpowiedzialność określa Kodeks pracy: co do zasady odszkodowanie nie może przekroczyć trzymiesięcznego wynagrodzenia (art. 119 k.p.), ale jeśli pracownik wyrządził szkodę umyślnie, odpowiada w pełnej wysokości (art. 122 k.p.). Przepisy Kodeksu cywilnego, w tym art. 828 k.c., stosuje się do stosunku pracy tylko wtedy, gdy nie są sprzeczne z zasadami prawa pracy (art. 300 k.p.). Między innymi z tego powodu Sąd Najwyższy w uchwale z 7 listopada 1977 r. (III CZP 80/77) przyjął, że wobec pracownika, który nieumyślnie wyrządził szkodę pracodawcy, ubezpieczycielowi regres w ogóle nie przysługuje – mimo że sam pracodawca mógłby żądać od pracownika odszkodowania do wysokości trzymiesięcznego wynagrodzenia. Uchwała dotyczy tylko szkody wyrządzonej nieumyślnie; przy umyślnym wyrządzeniu szkody pracownik odpowiada w pełni (art. 122 k.p.) i regres wobec niego jest możliwy, co oddaje zastrzeżenie „chyba że wyrządził szkodę umyślnie”.",
+        "whyOthersWrong": {
+          "o1": "Sprawca szkody niezwiązany z ubezpieczonym to typowy adresat regresu: z dniem zapłaty odszkodowania roszczenie wobec takiej osoby trzeciej odpowiedzialnej za szkodę przechodzi z mocy prawa na ubezpieczyciela (art. 828 § 1 k.c.).",
+          "o3": "Podwykonawca odpowiedzialny za szkodę jest osobą trzecią odpowiedzialną za szkodę w rozumieniu art. 828 § 1 k.c., więc roszczenie wobec niego przechodzi na ubezpieczyciela. Ustawa nie wyłącza regresu wobec podwykonawców; mogłaby to zrobić jedynie umowa ubezpieczenia, bo art. 828 § 1 k.c. stosuje się, „jeżeli nie umówiono się inaczej”.",
+          "o4": "Kontrahent związany z ubezpieczonym umową (np. partnerską) nie jest chroniony przed regresem z mocy ustawy – jeśli odpowiada za szkodę, roszczenie wobec niego przechodzi na ubezpieczyciela (art. 828 § 1 k.c.). Ustawowe wyłączenie z art. 828 § 2 k.c. dotyczy tylko osób, z którymi ubezpieczający pozostaje we wspólnym gospodarstwie domowym (chyba że sprawca wyrządził szkodę umyślnie)."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 828 § 1, § 2 i § 3",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 26 czerwca 1974 r. – Kodeks pracy (t.j. Dz.U. 2026 poz. 1245)",
+            "slug": "kodeks_pracy",
+            "provision": "art. 119, art. 122, art. 300",
+            "url": "https://eli.gov.pl/eli/DU/1974/141",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "P. Grzembka, „Regres ubezpieczeniowy – zagadnienia wybrane”, Wiadomości Ubezpieczeniowe nr 3/2020 (Polska Izba Ubezpieczeń)",
+            "slug": null,
+            "provision": "s. 75–76, podrozdział „Regres przeciwko pracownikowi” (przypisy 13–14: art. 300 k.p.; uchwała SN z 7 listopada 1977 r., III CZP 80/77, OSNCP 1978, nr 5–6, poz. 84)",
+            "url": "https://piu.org.pl/wp-content/uploads/2020/10/WU-2020-03_06-Grzembka.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Przebudowano uzasadnienie zgodnie z uwagami recenzenta. (1) Usunięto zdanie, że ubezpieczyciel nabywa roszczenie „w takim zakresie, w jakim ono istnieje” – w połączeniu z art. 119 k.p. sugerowało regres ograniczony do trzymiesięcznego wynagrodzenia, a nie jego brak; zamiast tego pokazano właściwy tok: art. 300 k.p. (przepisy k.c. stosuje się do stosunku pracy, jeśli nie są sprzeczne z zasadami prawa pracy) → uchwała SN z 7.11.1977 r., III CZP 80/77 (brak regresu wobec pracownika działającego nieumyślnie, mimo że pracodawca mógłby żądać do trzymiesięcznego wynagrodzenia) → wyjątek przy winie umyślnej (art. 122 k.p.). Brak regresu przypisano orzecznictwu SN, nie ustawie. (2) Usunięto uogólnione powołanie analizy Rzecznika Finansowego (dotyczy regresu z art. 43 u.u.o. wobec kierowcy-pracownika, czyli innego rodzaju regresu); jako źródło dla uchwały SN dodano artykuł P. Grzembki w Wiadomościach Ubezpieczeniowych 3/2020 (PIU), który omawia właśnie regres z art. 828 k.c. wobec pracownika. (3) W summary „roszczeń ubezpieczonego” zmieniono na „roszczenia ubezpieczającego”; w whyCorrect dodano art. 828 § 3 k.c. (umowa na cudzy rachunek). Dodano art. 300 k.p. do źródeł; usunięto art. 120 § 1 k.p., który nie jest już powoływany. Przy podwykonawcy doprecyzowano, że regres może wyłączyć tylko umowa („jeżeli nie umówiono się inaczej”).",
+      "notes": "Art. 828 k.c. (t.j. Dz.U. 2026 poz. 795) oraz art. 119, 122 i 300 k.p. (t.j. Dz.U. 2026 poz. 1245) odczytane w bibliotece; późniejsze zmiany (k.c.: Dz.U. 2026 poz. 507, wejście w życie 2028-11-01; k.p.: Dz.U. 2026 poz. 1046) tych przepisów nie dotyczą. Pełnego tekstu uchwały SN III CZP 80/77 nie odczytano, dlatego nie ma jej na liście źródeł; jej treść potwierdzają zgodnie: P. Grzembka, WU 3/2020, s. 75 (przyp. 14, OSNCP 1978, nr 5–6, poz. 84: „przeciwko pracownikowi, który wyrządził szkodę nieumyślnie, ubezpieczycielowi regres nie przysługuje”), artykuł Rzeczpospolitej z 6.07.2012 r. („Szkoda wyrządzona przez pracownika a zwrot ubezpieczenia wypłaconego pracodawcy”: ubezpieczyciel nie może dochodzić od pracownika na podstawie art. 828 § 1 k.c., i to także w granicach, w jakich mógłby to zrobić pracodawca) oraz analiza RF z czerwca 2020 r., s. 8–9 (w kontekście regresu z art. 43 u.u.o. wobec kierowcy-pracownika; przy umyślnym wyrządzeniu szkody zasadność regresu „nie budzi wątpliwości”). Grzembka odnotowuje pogląd przeciwny (J.M. Kondek: ubezpieczyciel nabywa roszczenie pracodawcy ograniczone do trzymiesięcznego wynagrodzenia), ale uznaje stanowisko SN za „zdaje się, dominujące” – stąd confidence „medium” co do podstawy prawnej. Wybór odpowiedzi jest jednak pewny: pozostałe trzy treści to zwykli adresaci regresu z art. 828 § 1 k.c., a jedyne ustawowe wyłączenie (art. 828 § 2 k.c., wspólne gospodarstwo domowe) nie pasuje do żadnej z nich."
+    },
+    {
+      "id": "q_000653",
+      "finalOptionId": "o4",
+      "confidence": "high",
+      "nonLegal": false,
+      "lawChangeSuspected": false,
+      "explanation": {
+        "summary": "Według Kodeksu cywilnego termin zawiadomienia ubezpieczyciela o wypadku wyznacza umowa ubezpieczenia lub ogólne warunki ubezpieczenia (art. 818 § 1 k.c.).",
+        "whyCorrect": "Art. 818 § 1 Kodeksu cywilnego stanowi, że umowa ubezpieczenia lub ogólne warunki ubezpieczenia (OWU, czyli wzorzec umowy przygotowany przez ubezpieczyciela) mogą przewidywać, że ubezpieczający ma obowiązek w określonym terminie powiadomić ubezpieczyciela o wypadku. Kodeks nie ustala więc sam jednego terminu na zgłoszenie wypadku – wyznaczają go umowa lub OWU. Jeżeli ubezpieczający naruszy ten obowiązek umyślnie lub z rażącego niedbalstwa, ubezpieczyciel może odpowiednio zmniejszyć świadczenie, ale tylko wtedy, gdy naruszenie przyczyniło się do zwiększenia szkody albo uniemożliwiło ustalenie okoliczności i skutków wypadku (art. 818 § 3 k.c.). Skutki te nie następują, jeśli ubezpieczyciel w terminie wyznaczonym do zawiadomienia i tak otrzymał wiadomość o tych okolicznościach (art. 818 § 4 k.c.). Odrębną regułę ustawa przewiduje dla ubezpieczeń obowiązkowych OC posiadaczy pojazdów mechanicznych, OC rolników i budynków rolniczych: tam osoba objęta ubezpieczeniem, która uczestniczyła w zdarzeniu, musi niezwłocznie powiadomić zakład ubezpieczeń (art. 16 ust. 2 pkt 2 w związku z art. 4 pkt 1–3 ustawy o ubezpieczeniach obowiązkowych), ale pytanie dotyczy ogólnej reguły z Kodeksu cywilnego.",
+        "whyOthersWrong": {
+          "o1": "Kodeks cywilny nie nakazuje zgłaszać wypadku „niezwłocznie” – to słowo występuje w art. 815 § 2 k.c., ale dotyczy zgłaszania zmian okoliczności w czasie trwania umowy, a termin zawiadomienia o wypadku wyznaczają umowa lub OWU (art. 818 § 1 k.c.). Niezwłoczne powiadomienie zakładu ubezpieczeń nakazuje wprawdzie ustawa o ubezpieczeniach obowiązkowych, ale tylko w OC posiadaczy pojazdów, OC rolników i ubezpieczeniu budynków rolniczych (art. 16 ust. 2 pkt 2), więc nie jest to ogólna reguła dla ubezpieczeń majątkowych.",
+          "o2": "Termin 7 dni nie wynika z przepisów o umowie ubezpieczenia – może go przewidywać konkretna umowa lub OWU, ale nie jest to reguła ustawowa. Według art. 818 § 1 k.c. termin zawiadomienia o wypadku wyznacza umowa lub OWU.",
+          "o3": "Ustawa nie ustanawia „terminu tygodniowego” na zgłoszenie wypadku. Art. 818 § 1 k.c. pozostawia określenie tego terminu umowie lub ogólnym warunkom ubezpieczenia."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 818 § 1, § 3 i § 4",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+            "slug": "kodeks_cywilny",
+            "provision": "art. 815 § 2",
+            "url": "https://eli.gov.pl/eli/DU/1964/93",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+            "slug": "ustawa_ubezpieczenia_obowiazkowe",
+            "provision": "art. 4 pkt 1–3, art. 16 ust. 2 pkt 2",
+            "url": "https://eli.gov.pl/eli/DU/2003/1152",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Zgodnie z uwagą recenzenta zawężono regułę do Kodeksu cywilnego: summary zaczyna się od „Według Kodeksu cywilnego”, a w whyCorrect i przy treści „niezwłocznie” dodano, że ustawa o ubezpieczeniach obowiązkowych nakazuje niezwłocznie powiadomić zakład ubezpieczeń w OC posiadaczy pojazdów, OC rolników i ubezpieczeniu budynków rolniczych (art. 16 ust. 2 pkt 2 w zw. z art. 4 pkt 1–3 u.u.o.). Obowiązanego określono tak jak w ustawie (osoba objęta ubezpieczeniem uczestnicząca w zdarzeniu), a nie jako ubezpieczającego. Wpis przy „niezwłocznie” skrócono do 2 zdań. Dodano u.u.o. do źródeł i krótko wyjaśniono skrót OWU.",
+      "notes": "Art. 815 § 2 i art. 818 k.c. (t.j. Dz.U. 2026 poz. 795) oraz art. 4 i 16 u.u.o. (t.j. Dz.U. 2026 poz. 783) odczytane w bibliotece; późniejsze zmiany (k.c.: Dz.U. 2026 poz. 507, wejście w życie 2028-11-01; u.u.o.: Dz.U. 2025 poz. 1843 – art. 2, 23, 27 i dalsze) tych przepisów nie dotyczą. Art. 818 § 1 k.c. mówi „mogą przewidywać” – obowiązek zawiadomienia w określonym terminie istnieje z mocy umowy lub OWU. Odpowiedzi „w terminie 7 dni” i „w terminie tygodniowym” znaczą to samo, co dodatkowo wskazuje, że żadna z nich nie jest prawidłowa."
+    }
+  ]
+}
