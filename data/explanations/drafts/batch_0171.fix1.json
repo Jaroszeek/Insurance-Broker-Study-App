@@ -1,0 +1,63 @@
+{
+ "batch": 171,
+ "questions": [
+  {
+   "id": "q_001622",
+   "finalOptionId": "o1",
+   "confidence": "low",
+   "nonLegal": true,
+   "explanation": {
+    "summary": "Według klucza KNF (wykazu poprawnych odpowiedzi do egzaminu) polisa elektroniczna w standardzie TELATRONIC obejmuje sprzęt mobilny, czyli przenośny, np. laptopy, tablety i telefony.",
+    "whyCorrect": "Sprzęt mobilny to urządzenia elektroniczne, które można przenosić i używać poza stałym miejscem ubezpieczenia. W przykładowych OWU (ogólnych warunkach ubezpieczenia) sprzętu elektronicznego dla firm taki sprzęt jest chroniony poza tym miejscem dopiero po włączeniu klauzuli, czyli dodatkowego postanowienia umowy: w InterRisk jest to klauzula 101/1 (§ 15 ust. 7 OWU), a w Chubb klauzula 101, za dodatkową składkę. Te przykłady pokazują praktykę rynkową, ale nie opisują samego standardu TELATRONIC. Nie udało się dotrzeć do jego opisu, dlatego wskazanie sprzętu mobilnego opiera się wyłącznie na kluczu KNF.",
+    "whyOthersWrong": {
+     "o2": "Klucz KNF nie wskazuje tej odpowiedzi jako zakresu standardu TELATRONIC, a źródła opisującego ten standard nie znaleziono. Sprzętu RTV (telewizorów, sprzętu audio i wideo) nie należy więc na potrzeby tego pytania uznawać za właściwą odpowiedź.",
+     "o3": "Klucz KNF nie wskazuje tej odpowiedzi jako zakresu standardu TELATRONIC, a źródła opisującego ten standard nie znaleziono. Dla orientacji: w typowych OWU dane mają odrębne zasady ochrony, a np. Chubb wyłącza szkody w nośnikach zamontowanych na stałe bez możliwości wymiany, takich jak niewymienialne twarde dyski.",
+     "o4": "Klucz KNF nie wskazuje tej odpowiedzi jako zakresu standardu TELATRONIC, a źródła opisującego ten standard nie znaleziono. Dla orientacji: w OWU InterRisk wynajęcie urządzeń zastępczych należy do tzw. dodatkowych kosztów, ubezpieczanych w osobnym dziale niż sam sprzęt."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia sprzętu elektronicznego InterRisk TU S.A. Vienna Insurance Group (uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r., wersja od 02.2026)",
+      "slug": null,
+      "provision": "§ 15 ust. 7; klauzula 101/1 „Ubezpieczenie sprzętu przenośnego”; § 25 ust. 2 pkt 1 lit. b",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-sprzetu-elektronicznego-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Sprzętu Elektronicznego Chubb European Group SE Oddział w Polsce (I/2026)",
+      "slug": null,
+      "provision": "§ 14 ust. 1 pkt 1; klauzula nr 101 „Ubezpieczenie sprzętu przenośnego”",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-sprzetu-elektronicznego.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "notes": "NEEDS_REVIEW. Brak źródła opisującego „standard TELATRONIC” (ponowne wyszukiwanie po polsku i niemiecku bez wyniku); odpowiedź wyłącznie z klucza KNF.",
+   "changes": "Usunięto niespójny wywód bez źródła i tezę o cesze wyróżniającej polisę; dodano jawne zastrzeżenie o braku opisu standardu; neutralne uzasadnienia błędnych odpowiedzi; dodano klauzulę 101 Chubb. Proponowany status: needs_review."
+  },
+  {
+   "id": "q_001637",
+   "finalOptionId": "o1",
+   "confidence": "high",
+   "nonLegal": true,
+   "explanation": {
+    "summary": "Ransomware to złośliwe oprogramowanie, które blokuje dostęp do danych lub systemów ofiary (zwykle je szyfruje), a przestępcy żądają okupu za ich odblokowanie.",
+    "whyCorrect": "Nazwa pochodzi od angielskich słów ransom (okup) i software (oprogramowanie). Amerykańska agencja ds. cyberbezpieczeństwa CISA opisuje ransomware jako stale rozwijającą się formę złośliwego oprogramowania, które szyfruje pliki na urządzeniu, po czym przestępcy żądają okupu w zamian za ich odszyfrowanie. Sprawcy często dodatkowo kradną dane i grożą ich sprzedażą lub ujawnieniem, co zwiększa presję na ofiarę. Istotą tego ataku jest więc połączenie złośliwego oprogramowania z wymuszeniem okupu.",
+    "whyOthersWrong": {
+     "o2": "Malware, czyli złośliwe oprogramowanie, to szeroka kategoria, do której należy też ransomware. Samo użycie złośliwego oprogramowania bez żądania okupu (np. wirusa czy programu szpiegującego) nie jest ransomware, bo brakuje jego istoty, czyli wymuszenia okupu.",
+     "o3": "Wyciek danych może być skutkiem ataku ransomware (gdy przestępcy grożą publikacją skradzionych danych), ale sam w sobie nim nie jest: może wynikać np. z błędu pracownika albo z włamania bez żądania okupu.",
+     "o4": "Fałszywe strony internetowe to narzędzie phishingu, czyli wyłudzania danych (np. loginów i haseł) przez podszywanie się pod zaufane instytucje, a nie ransomware."
+    },
+    "sources": [
+     {
+      "act": "Cybersecurity and Infrastructure Security Agency (CISA), #StopRansomware – Ransomware 101",
+      "slug": null,
+      "provision": "definicja ransomware (sekcja wprowadzająca)",
+      "url": "https://www.cisa.gov/stopransomware/ransomware-101",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Poprawiono uzasadnienie dla złośliwego oprogramowania bez okupu: malware to cała kategoria obejmująca także ransomware."
+  }
+ ]
+}

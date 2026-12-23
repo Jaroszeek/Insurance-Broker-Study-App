@@ -1,0 +1,706 @@
+{
+ "batch": 82,
+ "questions": [
+  {
+   "id": "q_000733",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zdolność prawną, czyli zdolność do bycia podmiotem praw i obowiązków, każdy człowiek ma od chwili urodzenia (art. 8 § 1 Kodeksu cywilnego).",
+    "whyCorrect": "Art. 8 § 1 Kodeksu cywilnego stanowi wprost: „Każdy człowiek od chwili urodzenia ma zdolność prawną”. Zdolność prawna to możliwość posiadania praw i obowiązków (np. bycia właścicielem, spadkobiercą czy ubezpieczonym) i nie zależy od wieku. Art. 9 KC dodaje domniemanie, że dziecko urodziło się żywe, a dziecko jeszcze nienarodzone, ale już poczęte, może dziedziczyć tylko pod warunkiem, że urodzi się żywe (art. 927 § 2 KC). Od wieku zależy co innego – zdolność do czynności prawnych, czyli możliwość samodzielnego zawierania umów i składania oświadczeń woli (art. 11, 12 i 15 KC). Na egzaminie trzeba odróżniać te dwa pojęcia.",
+    "whyOthersWrong": {
+     "o2": "Kodeks cywilny nie wiąże z ukończeniem 10 lat ani zdolności prawnej, ani zdolności do czynności prawnych. Granice wieku w KC to 13 lat (ograniczona zdolność do czynności prawnych) i 18 lat (pełnoletność), a zdolność prawna przysługuje już od urodzenia.",
+     "o3": "Ukończenie 13 lat daje ograniczoną zdolność do czynności prawnych (art. 15 KC); młodsze dziecko nie ma w ogóle zdolności do czynności prawnych (art. 12 KC). To inna zdolność niż zdolność prawna, którą człowiek ma od urodzenia.",
+     "o4": "Z ukończeniem 18 lat człowiek staje się pełnoletni (art. 10 § 1 KC) i nabywa pełną zdolność do czynności prawnych (art. 11 KC). Zdolność prawną ma jednak już od urodzenia, więc wiek 18 lat dotyczy innej zdolności."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 8 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 9",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 10 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 11",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 12",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 15",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 927 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000734",
+   "officialOptionId": "o1",
+   "currentOptionId": "o2",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "KLUCZ KNF NIE JEST BŁĘDNY – to błąd mapowania opcji przy scalaniu (scripts/merge_questions.py, map_options). We wszystkich 6 arkuszach z kluczem (2020-02-04 I nr 97 i II nr 87, 2020-10-13 I nr 8 i II nr 77, 2023-02-07 I nr 8 i II nr 21) klucz to C (piksele + 2 odczyty wizualne zgodne), a C na arkuszu to „faktoring pełny, właściwy, bez regresu,” (potwierdza też Tesseract, data/pages/2020-02-04_I/p22.tess.txt) – czyli treść o2. Zapisany optionOrder [o2,o4,o1,o3] jest błędny; według treści powinien brzmieć [o3,o4,o2,o1]. Przyczyna: stare arkusze mają literówkę „z regresu” (A), która nie pasuje dokładnie do „z regresem” z arkusza 2025; zachłanne dopasowanie po kolei liter przypisało A do o2, przez co C (dokładnie o2) trafiło do o1, a D do o3. Zapisany officialOptionId o1 powinien więc brzmieć o2 – poprawkę trzeba zrobić w danych źródłowych/scalaniu (nie nadpisuję officialOptionId tutaj); verdict key_disputed wybrano tylko dlatego, że kieruje pytanie do porównania ze skanem (make_scancheck.py), a automatyczna notatka „Klucz KNF wygląda na błędny” jest w tym przypadku nieprawdziwa. Ten sam błąd fallbacku w map_options może dotyczyć innych pytań, których starsze wersje mają literówki w opcjach. Merytorycznie: pytanie bliźniacze q_000840 (mapowanie poprawne) ma klucz „faktoring niepełny, niewłaściwy, z regresem”, a „faktoring niepełny, właściwy, bez regresu” jest tam dystraktorem – spójne z o2 tutaj. Faktoring nie jest uregulowany ustawowo; synonimy pełny/właściwy/bez regresu oraz niepełny/niewłaściwy/z regresem potwierdza projekt KSR pkt 3.4 (projekt nieprzyjęty – źródło terminologii), a GUS tylko definicje z regresem/bez regresu. KSR wymienia też trzeci, mieszany rodzaj faktoringu, ale pytanie dotyczy dwóch podstawowych. Nie było zmiany prawa. Ponowna weryfikacja (reconcile): surowe odczyty data/questions_raw/*.json (6 arkuszy z kluczem C = „faktoring pełny, właściwy, bez regresu”), Tesseract p22, KSR pkt 3.4 lit. a–b, hasła GUS 1604/1605 oraz art. 353¹, 509 § 1 i 516 KC w bibliotece – wszystko potwierdza o2. Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Tekst wyjaśnienia i odpowiedź o2 są poprawne i kompletne (art. 353¹, 509 § 1, 516 KC w bibliotece; projekt KSR pkt 3.4 lit. a i b oraz hasła GUS 1604/1605 pobrane i zgodne; adresy źródeł działają; brak odwołań do liter). Błędny jest proponowany status key_disputed i klucz o1: to błąd mapowania opcji w danych, nie błąd KNF. Skan 2020-02-04 zest. I pyt. 97: C = 'faktoring pełny, właściwy, bez regresu' = o2. Opcja A ma literówkę 'z regresu', a zachłanne dopasowanie w map_options (scripts/merge_questions.py) przypisało jej o2, więc C trafiło na o1. data/questions_merged.json nadal ma officialOptionId=o1. Przy obecnym statusie uczeń zobaczyłby nieprawdziwą informację, że klucz KNF jest błędny.",
+   "explanation": {
+    "summary": "Dwa podstawowe rodzaje faktoringu to faktoring pełny (właściwy, bez regresu), w którym faktor przejmuje ryzyko niewypłacalności dłużnika, oraz faktoring niepełny (niewłaściwy, z regresem), w którym to ryzyko zostaje u klienta.",
+    "whyCorrect": "Faktoring to umowa, w której przedsiębiorca (faktorant) przenosi na firmę faktoringową (faktora) swoje należności od odbiorców, zwykle w drodze przelewu wierzytelności (art. 509 § 1 Kodeksu cywilnego), w zamian za szybkie finansowanie. Przepisy nie regulują faktoringu jako osobnego typu umowy – to umowa nienazwana, zawierana w ramach swobody umów (art. 353¹ KC), dlatego jego rodzaje wynikają z praktyki i literatury. Podstawowym kryterium podziału jest to, kto ponosi ryzyko niewypłacalności dłużnika; zgodnie z art. 516 KC zbywca wierzytelności odpowiada za to, że wierzytelność mu przysługuje, a za wypłacalność dłużnika w chwili przelewu tylko o tyle, o ile tę odpowiedzialność na siebie przyjął. W faktoringu pełnym, zwanym też właściwym albo bez regresu, ryzyko to definitywnie przejmuje faktor – gdy dłużnik jest niewypłacalny, faktor nie może z tego powodu żądać zwrotu od klienta (regres to właśnie takie zwrotne dochodzenie pieniędzy od klienta). Projekt Krajowego Standardu Rachunkowości o faktoringu w pkt 3.4 lit. a używa dokładnie tej nazwy: „faktoring bez regresu (pełny, właściwy, prawidłowy)”, a słownik pojęć GUS opisuje faktoring bez regresu jako bezzwrotne przejęcie ryzyka wypłacalności dłużnika przez faktora. Odpowiedź „faktoring pełny, właściwy, bez regresu” zawiera więc trzy zgodne nazwy tego samego rodzaju faktoringu.",
+    "whyOthersWrong": {
+     "o1": "Łączy wzajemnie sprzeczne określenia: „niepełny” to inna nazwa faktoringu z regresem (niewłaściwego), a „właściwy” i „bez regresu” opisują faktoring, w którym ryzyko przejmuje faktor. Taki rodzaj faktoringu nie istnieje.",
+     "o3": "„Pełny” i „właściwy” oznaczają przejęcie ryzyka niewypłacalności dłużnika przez faktora, a „z regresem” – że faktor może żądać zwrotu pieniędzy od klienta, gdy dłużnik nie zapłaci z powodu niewypłacalności. Te określenia się wykluczają.",
+     "o4": "„Niewłaściwy” to inna nazwa faktoringu z regresem (niepełnego), więc nie da się go połączyć z określeniami „pełny” i „bez regresu”. Ta odpowiedź miesza cechy obu rodzajów faktoringu."
+    },
+    "sources": [
+     {
+      "act": "Komitet Standardów Rachunkowości (Ministerstwo Finansów) – projekt Krajowego Standardu Rachunkowości „Faktoring w księgach rachunkowych i sprawozdaniu finansowym faktoranta”, wersja do dyskusji publicznej",
+      "slug": null,
+      "provision": "pkt 3.4 lit. a i b",
+      "url": "https://www.gov.pl/attachment/19d9bffe-cafb-43f2-b487-e86ec059cc5d",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Główny Urząd Statystyczny – Słownik pojęć stosowanych w statystyce publicznej: „Faktoring bez regresu”",
+      "slug": null,
+      "provision": "hasło „Faktoring bez regresu”",
+      "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/1604,pojecie.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Główny Urząd Statystyczny – Słownik pojęć stosowanych w statystyce publicznej: „Faktoring z regresem”",
+      "slug": null,
+      "provision": "hasło „Faktoring z regresem”",
+      "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/1605,pojecie.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 509 § 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 516",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 353¹",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_disputed",
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Tekst wyjaśnienia i odpowiedź o2 są poprawne i kompletne (art. 353¹, 509 § 1, 516 KC w bibliotece; projekt KSR pkt 3.4 lit. a i b oraz hasła GUS 1604/1605 pobrane i zgodne; adresy źródeł działają; brak odwołań do liter). Błędny jest proponowany status key_disputed i klucz o1: to błąd mapowania opcji w danych, nie błąd KNF. Skan 2020-02-04 zest. I pyt. 97: C = 'faktoring pełny, właściwy, bez regresu' = o2. Opcja A ma literówkę 'z regresu', a zachłanne dopasowanie w map_options (scripts/merge_questions.py) przypisało jej o2, więc C trafiło na o1. data/questions_merged.json nadal ma officialOptionId=o1. Przy obecnym statusie uczeń zobaczyłby nieprawdziwą informację, że klucz KNF jest błędny."
+    }
+   }
+  },
+  {
+   "id": "q_000758",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W razie sprzeczności treści umowy z wzorcem umowy (np. ogólnymi warunkami) strony są związane umową (art. 385 § 1 Kodeksu cywilnego).",
+    "whyCorrect": "Art. 385 § 1 Kodeksu cywilnego stanowi: „W razie sprzeczności treści umowy z wzorcem umowy strony są związane umową”. Wzorzec umowy to tekst przygotowany z góry przez jedną stronę, np. ogólne warunki umów (w ubezpieczeniach – OWU), wzór umowy albo regulamin (art. 384 § 1 KC). Postanowienia uzgodnione w samej umowie mają więc pierwszeństwo przed wzorcem, a umowa pozostaje ważna. Reguła ta działa z mocy prawa, niezależnie od tego, czy kontrahentem jest konsument, czy przedsiębiorca. W ubezpieczeniach dochodzi do tego dodatkowy obowiązek z art. 812 § 8 KC: ubezpieczyciel musi przed zawarciem umowy przedstawić na piśmie różnice między umową a OWU (nie dotyczy umów negocjowanych).",
+    "whyOthersWrong": {
+     "o2": "Kodeks nie każe wybierać postanowień korzystniejszych dla konsumenta – rozstrzyga sama umowa. Zasada „na korzyść konsumenta” z art. 385 § 2 KC dotyczy tylko tłumaczenia niejednoznacznych postanowień wzorca, a nie sprzeczności między wzorcem a umową.",
+     "o3": "Sprzeczność między umową a wzorcem nie powoduje nieważności umowy. Art. 385 § 1 KC rozstrzyga ten konflikt, dając pierwszeństwo treści umowy, która nadal wiąże strony.",
+     "o4": "Ogólne przepisy KC o wzorcach nie przewidują obowiązku zwrócenia uwagi konsumentowi na sprzeczność i uzyskania jego potwierdzenia – skutek sprzeczności wynika wprost z art. 385 § 1 KC. Szczególne obowiązki informacyjne przewidują np. przepisy o umowie ubezpieczenia (art. 811 § 1 i art. 812 § 8 KC), ale nie polegają one na uzyskaniu potwierdzenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 385 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 385 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 811 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 8",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Drobne: adres https://eli.gov.pl/eli/DU/1964/93 zwraca dziś HTTP 500 (błąd serwera ELI; dotyczy całego projektu)."
+    }
+   }
+  },
+  {
+   "id": "q_000788",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wzorzec umowy wiąże drugą stronę co do zasady wtedy, gdy został jej doręczony przed zawarciem umowy (art. 384 § 1 Kodeksu cywilnego).",
+    "whyCorrect": "Art. 384 § 1 KC stanowi: „Ustalony przez jedną ze stron wzorzec umowy, w szczególności ogólne warunki umów, wzór umowy, regulamin, wiąże drugą stronę, jeżeli został jej doręczony przed zawarciem umowy”. Chodzi o to, by kontrahent (druga strona umowy) mógł poznać treść wzorca, zanim się zwiąże. Wyjątek z art. 384 § 2 KC pozwala uznać wzorzec za wiążący bez doręczenia, gdy posługiwanie się nim jest w danych stosunkach zwyczajowo przyjęte, a druga strona mogła łatwo poznać jego treść – nie dotyczy to jednak umów z konsumentami, poza umowami w drobnych, bieżących sprawach życia codziennego. Wzorzec w postaci elektronicznej trzeba udostępnić przed zawarciem umowy tak, by druga strona mogła go przechowywać i odtwarzać (art. 384 § 4 KC). Zasadą jest więc doręczenie wzorca przed zawarciem umowy.",
+    "whyOthersWrong": {
+     "o2": "Przepis nie wymaga wyraźnej zgody kontrahenta na zastosowanie wzorca. Wystarczy doręczenie wzorca przed zawarciem umowy; zawierając umowę, kontrahent jest związany jego postanowieniami.",
+     "o3": "Także wobec konsumenta wystarczy doręczenie wzorca przed zawarciem umowy (art. 384 § 1 KC) – Kodeks nie wymaga jego wyraźnej zgody. Ochrona konsumenta polega na czym innym: nie korzysta się wobec niego co do zasady z uproszczenia z art. 384 § 2 KC, a niedozwolone postanowienia umowne go nie wiążą (art. 385¹ § 1 KC).",
+     "o4": "Potwierdzenie otrzymania wzorca może ułatwić udowodnienie, że wzorzec doręczono, ale nie jest warunkiem związania wzorcem. Art. 384 § 1 KC wymaga samego doręczenia przed zawarciem umowy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 385¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000817",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Kodeks cywilny przewiduje m.in. formę pisemną, elektroniczną i dokumentową czynności prawnej, ale nie zna „formy mającej postać trwałego nośnika”.",
+    "whyCorrect": "Kodeks cywilny reguluje formę pisemną (art. 78 § 1 – własnoręczny podpis na dokumencie), formę elektroniczną (art. 78¹ § 1 – oświadczenie w postaci elektronicznej z kwalifikowanym podpisem elektronicznym) i formę dokumentową (art. 77² – oświadczenie w postaci dokumentu, pozwalające ustalić, kto je złożył), a także formy szczególne, np. z datą pewną (art. 81) czy z podpisami notarialnie poświadczonymi (art. 75¹ § 1). Art. 73 § 1 i art. 74 § 1 KC wymieniają wprost formę „pisemną, dokumentową albo elektroniczną”. „Trwały nośnik” nie jest formą czynności prawnej, tylko sposobem utrwalenia informacji – definiuje go np. art. 2 pkt 4 ustawy o prawach konsumenta jako materiał lub narzędzie umożliwiające konsumentowi lub przedsiębiorcy przechowywanie informacji kierowanych osobiście do niego, z dostępem do nich w przyszłości przez czas odpowiedni do ich celu i z możliwością odtworzenia w niezmienionej postaci. W KC pojęcie nośnika pojawia się w definicji dokumentu („nośnik informacji umożliwiający zapoznanie się z jej treścią”, art. 77³), ale to element formy dokumentowej, a nie osobna forma.",
+    "whyOthersWrong": {
+     "o1": "Forma pisemna jest uregulowana w art. 78 § 1 KC: wystarcza złożenie własnoręcznego podpisu na dokumencie obejmującym treść oświadczenia woli.",
+     "o2": "Forma elektroniczna jest uregulowana w art. 78¹ KC: wystarcza złożenie oświadczenia woli w postaci elektronicznej i opatrzenie go kwalifikowanym podpisem elektronicznym; jest ona równoważna formie pisemnej.",
+     "o4": "Forma dokumentowa jest uregulowana w art. 77² KC: wystarcza złożenie oświadczenia woli w postaci dokumentu w sposób umożliwiający ustalenie osoby, która je składa (np. e-mail z podpisem nadawcy)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 73 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 77²",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 77³",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 78 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 78¹ § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 81 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta (t.j. Dz.U. 2026 poz. 1244)",
+      "slug": "ustawa_prawa_konsumenta",
+      "provision": "art. 2 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2014/827",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Drobne: adres https://eli.gov.pl/eli/DU/1964/93 zwraca dziś HTTP 500 (błąd serwera ELI; dotyczy całego projektu)."
+    }
+   }
+  },
+  {
+   "id": "q_000822",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wierzyciel może przenieść wierzytelność na osobę trzecią (przelew) bez zgody dłużnika, chyba że sprzeciwia się temu ustawa, zastrzeżenie umowne albo właściwość zobowiązania (art. 509 § 1 KC).",
+    "whyCorrect": "Art. 509 § 1 KC stanowi: „Wierzyciel może bez zgody dłużnika przenieść wierzytelność na osobę trzecią (przelew), chyba że sprzeciwiałoby się to ustawie, zastrzeżeniu umownemu albo właściwości zobowiązania”. Przelew (cesja) to umowa między dotychczasowym wierzycielem (zbywcą) a nabywcą wierzytelności; dłużnik nie jest jej stroną. Dłużnika chronią inne przepisy: dopóki zbywca nie zawiadomił go o przelewie, zapłata dawnemu wierzycielowi jest skuteczna wobec nabywcy, chyba że płacąc dłużnik wiedział o przelewie (art. 512 KC), a wobec nabywcy zachowuje zarzuty, które miał wobec zbywcy w chwili, gdy dowiedział się o przelewie (art. 513 § 1 KC). Zgoda dłużnika jest potrzebna tylko wyjątkowo, np. gdy w umowie z dłużnikiem zastrzeżono, że wierzytelności nie można przenieść bez jego zgody.",
+    "whyOthersWrong": {
+     "o1": "Art. 509 § 1 KC wprost pozwala na przelew bez zgody dłużnika. Zgoda bywa potrzebna tylko wyjątkowo – gdy wynika to z ustawy, z zastrzeżenia umownego albo z właściwości zobowiązania.",
+     "o2": "Przedawnienie nie ma znaczenia dla potrzeby zgody dłużnika – ani przedawniona, ani nieprzedawniona wierzytelność jej nie wymaga. Przedawnienie wpływa tylko na możliwość dochodzenia zapłaty, także przez nabywcę: dłużnik może się od niej uchylić, a od konsumenta nie można się jej domagać (art. 117 § 2 i § 2¹ KC).",
+     "o3": "Gdy wierzytelność jest stwierdzona pismem, art. 511 KC wymaga jedynie, aby przelew też był stwierdzony pismem. To wymóg formy umowy przelewu, a nie zgody dłużnika."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 509 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 511",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 512",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 513 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 117 § 2 i § 2¹",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Drobne: adres https://eli.gov.pl/eli/DU/1964/93 zwraca dziś HTTP 500 (błąd serwera ELI; dotyczy całego projektu)."
+    }
+   }
+  },
+  {
+   "id": "q_000837",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przedawnieniu ulegają roszczenia majątkowe, z zastrzeżeniem wyjątków przewidzianych w ustawie (art. 117 § 1 KC), a roszczenia niemajątkowe się nie przedawniają.",
+    "whyCorrect": "Art. 117 § 1 KC stanowi: „Z zastrzeżeniem wyjątków w ustawie przewidzianych, roszczenia majątkowe ulegają przedawnieniu”. Przedawnienie oznacza, że po upływie określonego czasu dłużnik może uchylić się od spełnienia świadczenia (art. 117 § 2 KC), a wobec konsumenta wierzyciel nie może już domagać się zaspokojenia (art. 117 § 2¹ KC). Dotyczy ono wyłącznie roszczeń majątkowych, czyli mających wartość ekonomiczną – zarówno pieniężnych (np. o zapłatę), jak i niepieniężnych (np. o wydanie rzeczy). Roszczenia niemajątkowe, np. żądanie zaniechania działania zagrażającego dobrom osobistym (art. 24 § 1 KC), nie przedawniają się. Także wśród roszczeń majątkowych ustawa robi wyjątki, np. roszczenie właściciela o wydanie nieruchomości nie ulega przedawnieniu (art. 223 § 1 KC).",
+    "whyOthersWrong": {
+     "o1": "Nie wszystkie roszczenia się przedawniają – art. 117 § 1 KC obejmuje tylko roszczenia majątkowe, a i wśród nich ustawa przewiduje wyjątki (np. art. 223 § 1 KC dla roszczeń właściciela dotyczących nieruchomości).",
+     "o3": "Roszczenia niemajątkowe, np. o zaniechanie naruszania dóbr osobistych, nie ulegają przedawnieniu, bo art. 117 § 1 KC dotyczy wyłącznie roszczeń majątkowych.",
+     "o4": "Przedawniają się roszczenia majątkowe, nie tylko pieniężne. Na przykład roszczenie właściciela o wydanie rzeczy ruchomej (art. 222 § 1 KC) jest niepieniężne, a mimo to co do zasady ulega przedawnieniu – art. 223 KC wyłącza przedawnienie tylko dla nieruchomości i rzeczy wpisanych do krajowego rejestru utraconych dóbr kultury."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 117 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 117 § 2 i § 2¹",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 24 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 222 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 223 § 1 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000840",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Dwa podstawowe rodzaje faktoringu to faktoring pełny (właściwy, bez regresu), w którym faktor przejmuje ryzyko niewypłacalności dłużnika, oraz faktoring niepełny (niewłaściwy, z regresem), w którym to ryzyko zostaje przy kliencie.",
+    "whyCorrect": "Faktoring to umowa, w której przedsiębiorca (faktorant) przenosi na firmę faktoringową (faktora) swoje należności od odbiorców, zwykle w drodze przelewu wierzytelności (art. 509 § 1 KC), w zamian za szybkie finansowanie. Kodeks cywilny nie reguluje faktoringu jako osobnego typu umowy – to umowa nienazwana, zawierana na podstawie swobody umów (art. 353¹ KC), a jego rodzaje wynikają z praktyki i literatury. W faktoringu niepełnym, zwanym też niewłaściwym albo z regresem, ryzyko niewypłacalności dłużnika zostaje przy kliencie: gdy dłużnik nie zapłaci, faktor może żądać od klienta zwrotu wypłaconej kwoty (to jest właśnie regres, czyli zwrotne dochodzenie od klienta). Słownik pojęć GUS opisuje faktoring z regresem jako cesję wierzytelności, przy której klient odpowiada za wypłacalność odbiorcy, a faktor może wystąpić o zwrot wypłaconej zaliczki. Projekt Krajowego Standardu Rachunkowości o faktoringu w pkt 3.4 lit. b podaje synonimy: „faktoring z regresem (niepełny, niewłaściwy, nieprawidłowy)”. Opcja „faktoring niepełny, niewłaściwy, z regresem” zawiera więc trzy zgodne nazwy jednego rodzaju.",
+    "whyOthersWrong": {
+     "o2": "Łączy sprzeczne określenia: „niepełny” to synonim faktoringu z regresem, a „właściwy” i „bez regresu” opisują faktoring, w którym ryzyko przejmuje faktor. Taki rodzaj faktoringu nie istnieje.",
+     "o3": "„Niewłaściwy” to synonim faktoringu z regresem (niepełnego), więc nie da się go połączyć z określeniami „pełny” i „bez regresu”. Opcja miesza cechy obu rodzajów faktoringu.",
+     "o4": "„Niepełny” i „niewłaściwy” oznaczają faktoring z regresem, a „bez regresu” – faktoring, w którym ryzyko przejmuje faktor. Te cechy wzajemnie się wykluczają."
+    },
+    "sources": [
+     {
+      "act": "Komitet Standardów Rachunkowości (Ministerstwo Finansów) – projekt Krajowego Standardu Rachunkowości „Faktoring w księgach rachunkowych i sprawozdaniu finansowym faktoranta”, wersja do dyskusji publicznej (konsultacje od 6.08.2025)",
+      "slug": null,
+      "provision": "pkt 3.4 lit. a i b",
+      "url": "https://www.gov.pl/attachment/19d9bffe-cafb-43f2-b487-e86ec059cc5d",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Główny Urząd Statystyczny – Słownik pojęć stosowanych w statystyce publicznej: „Faktoring z regresem”",
+      "slug": null,
+      "provision": "hasło „Faktoring z regresem”",
+      "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/1605,pojecie.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Główny Urząd Statystyczny – Słownik pojęć stosowanych w statystyce publicznej: „Faktoring bez regresu”",
+      "slug": null,
+      "provision": "hasło „Faktoring bez regresu”",
+      "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/1604,pojecie.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 353¹",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 509 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000857",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Do umów o świadczenie usług, które nie są uregulowane innymi przepisami, stosuje się odpowiednio przepisy o zleceniu (art. 750 KC).",
+    "whyCorrect": "Art. 750 KC stanowi: „Do umów o świadczenie usług, które nie są uregulowane innymi przepisami, stosuje się odpowiednio przepisy o zleceniu”. Umowy o świadczenie usług to np. umowy o doradztwo, opiekę czy szkolenia, w których chodzi o staranne działanie, a nie o wydanie konkretnego wyniku. Samo zlecenie dotyczy dokonania czynności prawnej dla dającego zlecenie (art. 734 § 1 KC), a art. 750 rozciąga jego przepisy na inne usługi, w tym czynności faktyczne. „Odpowiednio” oznacza, że przepisy o zleceniu stosuje się z uwzględnieniem specyfiki danej usługi. Odesłanie działa tylko wtedy, gdy dana usługa nie ma własnej regulacji w innych przepisach.",
+    "whyOthersWrong": {
+     "o2": "Umowa o dzieło (art. 627 KC) dotyczy wykonania oznaczonego rezultatu – dzieła – a nie starannego świadczenia usług. Art. 750 KC odsyła do przepisów o zleceniu, a nie o dziele.",
+     "o3": "Umowa kontraktacji (art. 613 § 1 KC) dotyczy wytworzenia i dostarczenia produktów rolnych przez producenta rolnego. Nie ma związku z ogólną regulacją umów o świadczenie usług.",
+     "o4": "Prowadzenie cudzych spraw bez zlecenia (art. 752 KC) to sytuacja, w której ktoś działa w cudzej sprawie bez żadnej umowy. Nie jest to umowa, więc jej przepisy nie są ogólną regulacją dla umów o świadczenie usług."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 750",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 734 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 627",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 613 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 752",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000860",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W razie sprzeczności między wzorcem umowy a ustaloną treścią umowy strony są związane umową (art. 385 § 1 Kodeksu cywilnego).",
+    "whyCorrect": "Art. 385 § 1 Kodeksu cywilnego stanowi: „W razie sprzeczności treści umowy z wzorcem umowy strony są związane umową”. Wzorzec umowy to tekst przygotowany z góry przez jedną stronę, np. ogólne warunki umów (w ubezpieczeniach – OWU), wzór umowy albo regulamin (art. 384 § 1 KC). Gdy strony uzgodniły w umowie coś innego niż we wzorcu, wiąże je to, co uzgodniły. Pierwszeństwo umowy wynika z samego przepisu i nie wymaga żadnych dodatkowych zastrzeżeń. W ubezpieczeniach ubezpieczyciel musi ponadto przed zawarciem umowy przedstawić na piśmie różnice między umową a OWU, z wyjątkiem umów zawieranych w drodze negocjacji (art. 812 § 8 KC).",
+    "whyOthersWrong": {
+     "o1": "Jest dokładnie odwrotnie: art. 385 § 1 KC daje pierwszeństwo treści umowy, a nie postanowieniom wzorca.",
+     "o3": "Przepis nie wymaga, by w umowie wyraźnie zastrzeżono, że strony uznają odmienność od wzorca. Pierwszeństwo umowy przed wzorcem wynika wprost z art. 385 § 1 KC.",
+     "o4": "Kodeks nie każe wybierać postanowień korzystniejszych dla którejkolwiek ze stron – rozstrzyga ustalona treść umowy. Reguła tłumaczenia na korzyść konsumenta z art. 385 § 2 KC dotyczy tylko niejednoznacznych postanowień wzorca, a nie sprzeczności między wzorcem a umową."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 385 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 385 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 8",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Drobne: adres https://eli.gov.pl/eli/DU/1964/93 zwraca dziś HTTP 500 (błąd serwera ELI; dotyczy całego projektu)."
+    }
+   }
+  }
+ ]
+}

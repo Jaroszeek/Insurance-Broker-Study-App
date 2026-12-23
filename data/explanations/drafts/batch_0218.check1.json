@@ -1,0 +1,61 @@
+{
+ "batch": 218,
+ "results": [
+  {
+   "id": "q_002100",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "1) whyCorrect: 'Każdy z nich, jeśli tworzy produkt, musi stosować proces zatwierdzania' pomija wyjątek z art. 11 ust. 8 u.d.u. (produkty obejmujące duże ryzyka). 2) whyOthersWrong o1 i o3 ('Dzieje się tak wtedy, gdy...', 'Dotyczy to sytuacji, gdy...') przedstawiają przykład jako warunek konieczny; art. 3 ust. 1-2 rozp. 2017/2358: kryterium to decyzyjna rola oceniana całościowo, a samodzielne określanie cech to przypadek szczególny ('zwłaszcza gdy').",
+   "suggestedFix": "whyCorrect: po zdaniu o procesie dodać '(z wyjątkiem produktów obejmujących duże ryzyka, art. 11 ust. 8)'. o1: 'Dzieje się tak, gdy agent pełni decyzyjną rolę w tworzeniu produktu, zwłaszcza gdy samodzielnie określa jego najważniejsze cechy, których zakład istotnie nie zmienia (art. 3 ust. 1-2 rozporządzenia 2017/2358).' o3: analogicznie, 'zwłaszcza gdy' zamiast 'Dotyczy to sytuacji, gdy'."
+  },
+  {
+   "id": "q_002102",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Liczby zgodne z Tabelą 2 raportu KNF (32,94+14,38+13,55=60,87; pięć: 70,66). Definicja w whyCorrect 'składka należna z umów zawartych w danym okresie' jest błędna: przypis obejmuje też składki należne z umów zawartych wcześniej.",
+   "suggestedFix": "Zastąpić definicję: 'Składka przypisana brutto to kwoty składek należne w danym roku z tytułu umów ubezpieczenia (także zawartych we wcześniejszych latach), przed odjęciem części oddanej reasekuratorom.'"
+  },
+  {
+   "id": "q_002106",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Kwoty potwierdzone (KNF 62,35 mld; PIU 62 354 mln). Definicja 'składka należna z umów zawartych w danym roku' jest błędna, szczególnie dla Działu I (składki regularne z umów z lat wcześniejszych).",
+   "suggestedFix": "Zastąpić definicję: 'Składka przypisana brutto to kwoty składek należne w danym roku z tytułu umów ubezpieczenia (także zawartych we wcześniejszych latach), przed odjęciem części oddanej reasekuratorom.'"
+  },
+  {
+   "id": "q_002110",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i kwoty potwierdzone (PIU 2009, 2012, 2017; KNF 2017). Drobne: 'o 43,2% więcej' (tak w tekście PIU) nie zgadza się z podanymi kwotami: 27,72/19,33 daje ok. 43,4%.",
+   "suggestedFix": "Napisać 'o ponad 40% więcej niż w 2008 r.'."
+  },
+  {
+   "id": "q_002113",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Art. 98 ust. 2 pkt 2 potwierdzony, odpowiedź poprawna. whyCorrect: nawias 'art. 4 pkt 4, czyli wynikających z odrębnych ustaw' jest niepełną definicją; art. 4 pkt 4 obejmuje też ubezpieczenia wynikające z ratyfikowanych umów międzynarodowych.",
+   "suggestedFix": "'czyli wynikających z przepisów odrębnych ustaw lub ratyfikowanych umów międzynarodowych'."
+  },
+  {
+   "id": "q_002115",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź potwierdzona (2016 minimum). Definicja 'składka należna z umów zawartych w danym roku' jest błędna (Dział I to w dużej części składki regularne z umów wcześniejszych). Drobne: dla 2007 r. podano 29,8 mld w cenach z 2012 r. obok kwot nominalnych; nominalnie ok. 25,5 mld zł (PIU, analiza 2009).",
+   "suggestedFix": "Definicja: 'Składka przypisana brutto to kwoty składek należne w danym roku z tytułu umów ubezpieczenia (także zawartych we wcześniejszych latach), przed odjęciem części oddanej reasekuratorom.' 2007: 'Rok 2007 też był wyżej: ok. 25,5 mld zł (analiza PIU za 2009 r.)'."
+  },
+  {
+   "id": "q_002119",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (Tablica A.12: 34 podmioty, 14 krajowych, 20 zagranicznych, w tym PTR; wymienione przykłady zgodne z tablicą). Opcjonalnie można w whyCorrect dopisać, że 20 obejmuje zakład reasekuracji PTR.",
+   "suggestedFix": ""
+  }
+ ]
+}

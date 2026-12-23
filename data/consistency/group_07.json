@@ -26,11 +26,42 @@
     "examDates": [
      "2024-11-26"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o3",
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "W dyrektywie Wypłacalność II ryzyko koncentracji to każde ryzyko z możliwością poniesienia tak dużej straty, że zagrożona może być wypłacalność lub sytuacja finansowa zakładu.",
+     "whyCorrect": "Art. 13 pkt 35 dyrektywy 2009/138/WE (Wypłacalność II) stanowi, że „ryzyko koncentracji” oznacza każde ryzyko z możliwością poniesienia tak dużej straty, że zagrożona może być wypłacalność lub sytuacja finansowa zakładu ubezpieczeń lub zakładu reasekuracji. Chodzi o skupienie ekspozycji, np. duże zaangażowanie w jednego emitenta, jeden region lub jeden rodzaj ryzyka, przez które jedno niekorzystne zdarzenie może zagrozić całemu zakładowi. Polska ustawa o działalności ubezpieczeniowej i reasekuracyjnej przenosi to pojęcie w art. 3 ust. 1 pkt 38: ekspozycje na ryzyko, w przypadku których wysokość potencjalnej straty może zagrażać wypłacalności lub sytuacji finansowej zakładu. Dyrektywa (UE) 2025/2, stosowana od 30 stycznia 2027 r., nie zmienia tej definicji.",
+     "whyOthersWrong": {
+      "o1": "To definicja ryzyka ubezpieczeniowego z art. 13 pkt 30 dyrektywy. Dotyczy niewłaściwych założeń przy wycenie i tworzeniu rezerw, a nie skupienia ekspozycji, które zagraża wypłacalności.",
+      "o2": "To definicja ryzyka operacyjnego z art. 13 pkt 33 dyrektywy: strata z powodu błędnych procesów wewnętrznych, działań personelu, systemów lub zdarzeń zewnętrznych.",
+      "o4": "To definicja ryzyka płynności z art. 13 pkt 34 dyrektywy: niemożność spieniężenia lokat i innych aktywów na czas, aby uregulować wymagalne zobowiązania."
+     },
+     "sources": [
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+       "slug": "dyrektywa_solvency_ii",
+       "provision": "art. 13 pkt 30, 33, 34 i 35",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 3 ust. 1 pkt 38",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2025/2 z dnia 27 listopada 2024 r. w sprawie zmiany dyrektywy 2009/138/WE",
+       "slug": "dyrektywa_2025_2_solvency",
+       "provision": "art. 1 pkt 5 (zmiany art. 13 dyrektywy 2009/138/WE)",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32025L0002",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -58,11 +89,42 @@
     "examDates": [
      "2024-09-17"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o1",
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "W dyrektywie Wypłacalność II ryzyko ubezpieczeniowe to ryzyko straty lub niekorzystnej zmiany wartości zobowiązań ubezpieczeniowych w związku z niewłaściwymi założeniami dotyczącymi wyceny i tworzenia rezerw.",
+     "whyCorrect": "Art. 13 pkt 30 dyrektywy 2009/138/WE (Wypłacalność II) stanowi, że „ryzyko ubezpieczeniowe” oznacza ryzyko straty lub niekorzystnej zmiany wartości zobowiązań ubezpieczeniowych w związku z niewłaściwymi założeniami dotyczącymi wyceny i tworzenia rezerw. Chodzi o sytuację, w której składki lub rezerwy skalkulowano przy błędnych założeniach, np. co do częstotliwości i wysokości szkód, śmiertelności czy kosztów, przez co zobowiązania wobec klientów okazują się wyższe niż przewidywano. Ryzyko ubezpieczeniowe (osobno w ubezpieczeniach innych niż na życie, na życie i zdrowotnych) musi być pokryte kapitałowym wymogiem wypłacalności (art. 101 ust. 4 dyrektywy). W polskiej ustawie o działalności ubezpieczeniowej i reasekuracyjnej odpowiada mu ryzyko aktuarialne (art. 3 ust. 1 pkt 43).",
+     "whyOthersWrong": {
+      "o2": "To definicja ryzyka operacyjnego z art. 13 pkt 33 dyrektywy: strata z powodu błędnych procesów wewnętrznych, działań personelu, systemów lub zdarzeń zewnętrznych, a nie z powodu złych założeń taryfowych czy rezerwowych.",
+      "o3": "To definicja ryzyka koncentracji z art. 13 pkt 35 dyrektywy: ryzyko tak dużej straty, że zagrożona może być wypłacalność zakładu, wynikające ze skupienia ekspozycji.",
+      "o4": "To definicja ryzyka płynności z art. 13 pkt 34 dyrektywy: niemożność spieniężenia lokat i innych aktywów na czas, aby uregulować wymagalne zobowiązania."
+     },
+     "sources": [
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+       "slug": "dyrektywa_solvency_ii",
+       "provision": "art. 13 pkt 30, 33, 34 i 35",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+       "slug": "dyrektywa_solvency_ii",
+       "provision": "art. 101 ust. 4",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 3 ust. 1 pkt 43",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -90,11 +152,42 @@
     "examDates": [
      "2024-07-02"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o1",
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Według art. 13 pkt 33 dyrektywy Wypłacalność II ryzyko operacyjne to ryzyko straty wynikające z niewłaściwych lub błędnych procesów wewnętrznych, z działań personelu lub systemów albo ze zdarzeń zewnętrznych.",
+     "whyCorrect": "Dyrektywa 2009/138/WE (Wypłacalność II, czyli unijny system wymogów kapitałowych i nadzoru nad ubezpieczycielami) zawiera w art. 13 słowniczek pojęć. Punkt 33 definiuje „ryzyko operacyjne” dokładnie tak, jak wskazana odpowiedź: jako ryzyko straty wynikające z niewłaściwych lub błędnych procesów wewnętrznych, z działań personelu lub systemów, lub ze zdarzeń zewnętrznych. Chodzi więc o straty powstające wewnątrz organizacji (błędy pracowników, wadliwe procedury, awarie systemów informatycznych) albo wywołane zdarzeniami z zewnątrz (np. pożar siedziby, atak hakerski), a nie o ryzyka wynikające z samych umów ubezpieczenia czy z rynku finansowego. Art. 101 ust. 4 lit. f dyrektywy wymienia ryzyko operacyjne wśród ryzyk, które musi pokrywać kapitałowy wymóg wypłacalności, i wyjaśnia, że obejmuje ono ryzyko prawne, ale nie ryzyko decyzji strategicznych ani ryzyko reputacji. Polska ustawa o działalności ubezpieczeniowej i reasekuracyjnej powtarza tę definicję w art. 3 ust. 1 pkt 40.",
+     "whyOthersWrong": {
+      "o2": "Ryzyko straty lub niekorzystnej zmiany wartości zobowiązań ubezpieczeniowych z powodu niewłaściwych założeń co do wyceny i tworzenia rezerw to w dyrektywie „ryzyko ubezpieczeniowe” (art. 13 pkt 30). Dotyczy ono błędnej kalkulacji samego produktu ubezpieczeniowego, a nie błędów procesów, ludzi czy systemów.",
+      "o3": "Ryzyko z możliwością poniesienia tak dużej straty, że zagrożona może być wypłacalność lub sytuacja finansowa zakładu, to w dyrektywie „ryzyko koncentracji” (art. 13 pkt 35), a nie ryzyko operacyjne.",
+      "o4": "Ryzyko niemożności zrealizowania lokat i innych aktywów w celu uregulowania zobowiązań w chwili, gdy stają się wymagalne, to „ryzyko płynności” (art. 13 pkt 34 dyrektywy). Oznacza ono brak gotówki na czas, a nie straty z powodu błędów procesów, personelu czy systemów."
+     },
+     "sources": [
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II) – wersja skonsolidowana 02009L0138-20250117",
+       "slug": "dyrektywa_solvency_ii",
+       "provision": "art. 13 pkt 30, 33, 34 i 35",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II) – wersja skonsolidowana 02009L0138-20250117",
+       "slug": "dyrektywa_solvency_ii",
+       "provision": "art. 101 ust. 4 lit. f",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 3 ust. 1 pkt 40",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -122,11 +215,35 @@
     "examDates": [
      "2024-04-23"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o4",
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Według art. 13 pkt 34 dyrektywy Wypłacalność II ryzyko płynności to ryzyko niemożności zrealizowania lokat i innych aktywów w celu uregulowania zobowiązań finansowych w momencie, gdy stają się one wymagalne.",
+     "whyCorrect": "Art. 13 dyrektywy 2009/138/WE (Wypłacalność II, unijny system wymogów kapitałowych dla ubezpieczycieli) zawiera definicje, a jego pkt 34 określa „ryzyko płynności” jako ryzyko niemożności zrealizowania przez zakłady ubezpieczeń i zakłady reasekuracji lokat i innych aktywów w celu uregulowania swoich zobowiązań finansowych w momencie, gdy stają się one wymagalne. Lokaty to inwestycje zakładu (np. obligacje, akcje, nieruchomości), a „zrealizować” oznacza tu zamienić je na gotówkę. Ryzyko płynności nie polega więc na tym, że zakład ma za mało majątku, lecz na tym, że nie zdoła na czas sprzedać aktywów, by zapłacić wymagalne odszkodowania czy inne zobowiązania. Polska ustawa o działalności ubezpieczeniowej i reasekuracyjnej przyjmuje analogiczną definicję w art. 3 ust. 1 pkt 41.",
+     "whyOthersWrong": {
+      "o1": "Ryzyko straty lub niekorzystnej zmiany wartości zobowiązań ubezpieczeniowych z powodu niewłaściwych założeń co do wyceny i tworzenia rezerw to w dyrektywie „ryzyko ubezpieczeniowe” (art. 13 pkt 30), a nie ryzyko płynności.",
+      "o2": "Ryzyko straty wynikające z niewłaściwych lub błędnych procesów wewnętrznych, działań personelu lub systemów albo zdarzeń zewnętrznych to „ryzyko operacyjne” (art. 13 pkt 33 dyrektywy).",
+      "o3": "Ryzyko z możliwością poniesienia tak dużej straty, że zagrożona może być wypłacalność lub sytuacja finansowa zakładu, to „ryzyko koncentracji” (art. 13 pkt 35 dyrektywy), a nie ryzyko płynności."
+     },
+     "sources": [
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II) – wersja skonsolidowana 02009L0138-20250117",
+       "slug": "dyrektywa_solvency_ii",
+       "provision": "art. 13 pkt 30, 33, 34 i 35",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 3 ust. 1 pkt 41",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -159,11 +276,63 @@
      "2023-07-18",
      "2024-07-02"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o1",
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Kapitałowy wymóg wypłacalności (SCR) odpowiada takiej wysokości dopuszczonych środków własnych, która pozwala zakładowi pokryć znaczne, nieoczekiwane straty i daje ubezpieczonym wystarczającą pewność wypłaty świadczeń.",
+     "whyCorrect": "Opis z pytania odpowiada motywowi 62 dyrektywy Wypłacalność II: kapitałowy wymóg wypłacalności powinien odzwierciedlać taką wysokość dopuszczalnych środków własnych, jaka umożliwia zakładom pokrycie znacznych strat, a ubezpieczającym i beneficjentom daje wystarczającą pewność, że płatności zostaną zrealizowane, gdy staną się wymagalne. Zgodnie z art. 101 ust. 3 dyrektywy SCR pokrywa nieoczekiwane straty i odpowiada wartości narażonej na ryzyko (VaR) podstawowych środków własnych na poziomie ufności 99,5% w okresie jednego roku; w Polsce przenosi to art. 249 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Zakład musi posiadać dopuszczone środki własne co najmniej w wysokości SCR (art. 239 ust. 1 ustawy). W latach egzaminów (2021–2024) obowiązywał już ten sam system Wypłacalność II, stosowany w Polsce od 1 stycznia 2016 r.",
+     "whyOthersWrong": {
+      "o2": "Margines wypłacalności to pojęcie dawnego systemu (Wypłacalność I) z ustawy o działalności ubezpieczeniowej z 2003 r. (art. 146 ust. 1), uchylonej z dniem 1 stycznia 2016 r. Obecne przepisy, oparte na dyrektywie Wypłacalność II, zastąpiły go kapitałowym wymogiem wypłacalności.",
+      "o3": "Minimalny wymóg kapitałowy to niższy próg: kwota dopuszczonych podstawowych środków własnych, poniżej której ubezpieczeni byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy), kalibrowana na poziomie ufności tylko 85%. Wyznacza granicę bezpieczeństwa, a nie poziom pozwalający pokryć znaczne straty.",
+      "o4": "Kapitał gwarancyjny i jego minimalna wysokość to także pojęcia dawnego systemu z ustawy z 2003 r. (art. 146 ust. 2), uchylonej z dniem 1 stycznia 2016 r. W obecnym systemie wypłacalności nie występują."
+     },
+     "sources": [
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+       "slug": "dyrektywa_solvency_ii",
+       "provision": "motyw 62",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32009L0138",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+       "slug": "dyrektywa_solvency_ii",
+       "provision": "art. 101 ust. 3",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 249 ust. 5",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 239 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 271 ust. 2 i ust. 5",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (t.j. Dz.U. 2015 poz. 1206) – akt uchylony z dniem 1 stycznia 2016 r.",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa_2003",
+       "provision": "art. 146 ust. 1 i 2",
+       "url": "https://eli.gov.pl/eli/DU/2003/1151",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -192,11 +361,70 @@
      "2022-03-29",
      "2023-09-26"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o3",
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Minimalny wymóg kapitałowy to wielkość dopuszczonych podstawowych środków własnych, poniżej której dalsza działalność zakładu naraża klientów na niedopuszczalne ryzyko i która, jeśli nie zostanie szybko przywrócona, prowadzi do cofnięcia zezwolenia.",
+     "whyCorrect": "Zgodnie z art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej minimalny wymóg kapitałowy (MCR) odpowiada kwocie dopuszczonych podstawowych środków własnych, poniżej której – przy założeniu dalszego prowadzenia działalności – ubezpieczający, ubezpieczeni lub uprawnieni z umów ubezpieczenia byliby narażeni na niedopuszczalny poziom ryzyka. Do pokrycia MCR liczą się tylko podstawowe środki własne kategorii 1 i 2 (art. 248 ust. 3). Jeśli zakład nie spełnia MCR, w ciągu miesiąca przedkłada krótkoterminowy plan finansowy przywrócenia zgodności w terminie 3 miesięcy (art. 313 ust. 2). Gdy organ nadzoru nie zaakceptuje planu albo zakład nie zrealizuje go w ciągu 3 miesięcy, organ nadzoru cofa zezwolenie na wykonywanie działalności (art. 172 ust. 1). MCR jest więc ostatnim progiem, którego naruszenie prowadzi do utraty zezwolenia.",
+     "whyOthersWrong": {
+      "o1": "Samo naruszenie kapitałowego wymogu wypłacalności nie powoduje obowiązkowego cofnięcia zezwolenia: zakład przedkłada plan naprawczy (program przywrócenia zgodności) w ciągu 2 miesięcy i ma co do zasady 6 miesięcy na przywrócenie zgodności (art. 312 ust. 2 i 4). Ponadto ten wymóg pokrywa się dopuszczonymi środkami własnymi kategorii 1, 2 i 3 (art. 248 ust. 1), a nie wyłącznie podstawowymi.",
+      "o2": "Margines wypłacalności to miara z dawnego systemu (Solvency I), przewidziana w uchylonej ustawie o działalności ubezpieczeniowej z 2003 r. (art. 146 ust. 1). Od 1 stycznia 2016 r. wymogami są kapitałowy wymóg wypłacalności i minimalny wymóg kapitałowy, a margines pojawia się w obecnej ustawie tylko w przepisach przejściowych.",
+      "o4": "Kapitał gwarancyjny także był wymogiem dawnego systemu: art. 146 ust. 1 uchylonej ustawy z 2003 r. nakazywał posiadanie środków własnych nie niższych niż margines wypłacalności i kapitał gwarancyjny. Obecna ustawa nie posługuje się tym pojęciem; jego rolę przejął minimalny wymóg kapitałowy."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 271 ust. 2",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 172 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 172 ust. 2 pkt 1 lit. b",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 313 ust. 2",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 248 ust. 1 i 3",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 312 ust. 2 i 4",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (t.j. Dz.U. 2015 poz. 1206) – uchylona z dniem 1 stycznia 2016 r.",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa_2003",
+       "provision": "art. 146 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/2003/1151",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -226,11 +454,56 @@
     "examDates": [
      "2022-03-29"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o3",
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Ustawa wymienia dla zakładu działu II prowadzącego działalność choćby w jednej z grup 10–15 kwotę 3 700 000 euro, lecz po waloryzacji (podwyższeniu o inflację) ogłoszonej przez KNF obowiązujący dziś próg to równowartość w złotych 4 000 000 euro.",
+     "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 2 ustawy wymienia kwotę 3 700 000 euro dla zakładów działu II, które działają w co najmniej jednej z grup 10–15, i właśnie o tę ustawową kwotę chodzi w poprawnej odpowiedzi. Grupy 10–13, czyli ubezpieczenia odpowiedzialności cywilnej (OC), należą do tego przedziału. Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 4 000 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Odpowiedź o 3 700 000 euro to więc kwota sprzed waloryzacji, a w praktyce stosuje się dziś 4 000 000 euro.",
+     "whyOthersWrong": {
+      "o1": "Równowartość 3 600 000 euro to zapisana w ustawie kwota dla zakładów reasekuracji innych niż wewnętrzne (art. 272 ust. 1 pkt 4), po waloryzacji (podwyższeniu o inflację) 3 900 000 euro. Wewnętrzny zakład reasekuracji to taki, którego właścicielem (akcjonariuszem lub udziałowcem) jest firma spoza sektora finansowego albo podmiot finansowy niebędący ubezpieczycielem ani reasekuratorem lub niewchodzący w skład grupy z takimi zakładami, a jego celem jest reasekurowanie wyłącznie ryzyk właścicieli lub podmiotów z jego grupy (art. 3 ust. 1 pkt 53b). Kwota ta nie dotyczy zakładów ubezpieczeń działu II.",
+      "o2": "Równowartość 2 500 000 euro to zapisana w ustawie kwota dla zakładów działu II działających wyłącznie w grupach 1–9 i 16–18 (art. 272 ust. 1 pkt 1), dziś po waloryzacji 2 700 000 euro. Działalność w grupach 10–13 oznacza wyższy próg.",
+      "o4": "Ani ustawa, ani komunikat KNF nie przewiduje progu 3 000 000 euro. Próg określa się jako równowartość w złotych kwoty wyrażonej w euro, a dla tych grup jest to 3 700 000 euro w ustawie i 4 000 000 euro po waloryzacji."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 272 ust. 1 pkt 2",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 272 ust. 2–4 i 6",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "załącznik, dział II, grupy 10–15",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego (Dz. Urz. KNF 2022 poz. 23)",
+       "slug": null,
+       "provision": "pkt 1 i 2",
+       "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 3 ust. 1 pkt 53b",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -258,11 +531,56 @@
     "examDates": [
      "2019-06-04"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o1",
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Ustawa wymienia dla zakładu działu II działającego wyłącznie w grupach 1–9 i 16–18 kwotę 2 500 000 euro, lecz po waloryzacji (podwyższeniu o inflację) ogłoszonej przez KNF obowiązujący dziś próg to równowartość w złotych 2 700 000 euro.",
+     "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 1 ustawy wymienia dla zakładów działających wyłącznie w grupach 1–9 oraz 16–18 działu II kwotę 2 500 000 euro i właśnie o tę ustawową kwotę chodzi w poprawnej odpowiedzi. Grupy 1–9 to m.in. ubezpieczenia wypadku i choroby, casco pojazdów, ładunków w transporcie (cargo) oraz mienia od ognia, żywiołów i kradzieży. Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 2 700 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Odpowiedź o 2 500 000 euro to więc kwota sprzed waloryzacji, a w praktyce stosuje się dziś 2 700 000 euro.",
+     "whyOthersWrong": {
+      "o2": "Równowartość 3 600 000 euro to zapisana w ustawie kwota dla zakładów reasekuracji innych niż wewnętrzne (art. 272 ust. 1 pkt 4), po waloryzacji (podwyższeniu o inflację) 3 900 000 euro. Wewnętrzny zakład reasekuracji to taki, którego właścicielem (akcjonariuszem lub udziałowcem) jest firma spoza sektora finansowego albo podmiot finansowy niebędący ubezpieczycielem ani reasekuratorem lub niewchodzący w skład grupy z takimi zakładami, a jego celem jest reasekurowanie wyłącznie ryzyk właścicieli lub podmiotów z jego grupy (art. 3 ust. 1 pkt 53b). Kwota ta nie dotyczy zakładów ubezpieczeń działu II.",
+      "o3": "Równowartość 3 700 000 euro to zapisana w ustawie kwota dla zakładów działu II działających w którejkolwiek z grup 10–15 oraz dla zakładów działu I (art. 272 ust. 1 pkt 2 i 3), dziś po waloryzacji 4 000 000 euro. Grupy 1–9 do grup 10–15 nie należą.",
+      "o4": "Ani ustawa, ani komunikat KNF nie przewiduje progu 3 000 000 euro. Dla tych grup ustawa wymienia równowartość w złotych 2 500 000 euro, a po waloryzacji obowiązuje 2 700 000 euro."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 272 ust. 1 pkt 1",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 272 ust. 2–4",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "załącznik, dział II, grupy 1–9",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego (Dz. Urz. KNF 2022 poz. 23)",
+       "slug": null,
+       "provision": "pkt 1 i 2",
+       "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 3 ust. 1 pkt 53b",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -293,10 +611,34 @@
      "2026-12-01"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Gdy ubezpieczona nieruchomość jest obciążona hipoteką, ubezpieczyciel może bez zgody wierzyciela hipotecznego wypłacić ubezpieczającemu odszkodowanie tylko na pokrycie wydatków na przywrócenie nieruchomości do stanu poprzedniego.",
+     "whyCorrect": "Hipoteka to zabezpieczenie długu (np. kredytu bankowego) na nieruchomości, a wierzyciel hipoteczny to ten, czyja wierzytelność jest w ten sposób zabezpieczona. Art. 89 ust. 1 ustawy o księgach wieczystych i hipotece stanowi, że jeżeli nieruchomość obciążona hipoteką lub jej część składowa jest ubezpieczona, zakład ubezpieczeń może bez zgody wierzyciela hipotecznego zapłacić ubezpieczającemu odszkodowanie w celu pokrycia poniesionych przez niego wydatków na przywrócenie nieruchomości do stanu poprzedniego. Odszkodowanie może być wtedy wypłacane w ratach, w miarę przywracania nieruchomości do stanu poprzedniego. Według art. 89 ust. 2 tej ustawy wypłata na inne cele wymaga zgody wierzyciela hipotecznego. Dzięki temu pieniądze z ubezpieczenia odtwarzają wartość nieruchomości, która zabezpiecza dług.",
+     "whyOthersWrong": {
+      "o1": "Wypłata bez zgody wierzyciela hipotecznego jest dopuszczalna tylko w jednym celu – pokrycia wydatków na przywrócenie nieruchomości do stanu poprzedniego (art. 89 ust. 1). Wypłata na inne cele wymaga zgody wierzyciela (art. 89 ust. 2), więc nie można jej dokonywać zawsze.",
+      "o3": "Zgoda wierzyciela hipotecznego nie jest potrzebna, gdy odszkodowanie ma pokryć wydatki ubezpieczającego na przywrócenie nieruchomości do stanu poprzedniego (art. 89 ust. 1). Zgoda jest wymagana tylko przy wypłacie na inne cele (art. 89 ust. 2).",
+      "o4": "Tę sytuację wprost reguluje art. 89 ustawy z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (t.j. Dz.U. 2026 poz. 1066)",
+       "slug": null,
+       "provision": "art. 89 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/1982/147",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (t.j. Dz.U. 2026 poz. 1066)",
+       "slug": null,
+       "provision": "art. 89 ust. 2",
+       "url": "https://eli.gov.pl/eli/DU/2026/1066",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -324,11 +666,35 @@
     "examDates": [
      "2022-03-29"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o2",
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Zakład ubezpieczeń może bez zgody wierzyciela hipotecznego wypłacić ubezpieczającemu odszkodowanie za ubezpieczoną nieruchomość obciążoną hipoteką tylko na pokrycie wydatków poniesionych na przywrócenie nieruchomości do stanu poprzedniego.",
+     "whyCorrect": "Rozstrzyga to art. 89 ustawy o księgach wieczystych i hipotece. Zgodnie z ust. 1, jeżeli nieruchomość obciążona hipoteką (prawem zabezpieczającym wierzytelność, np. kredyt bankowy, na nieruchomości) lub jej część składowa jest ubezpieczona, zakład ubezpieczeń może bez zgody wierzyciela hipotecznego zapłacić ubezpieczającemu odszkodowanie w celu pokrycia poniesionych przez niego wydatków na przywrócenie nieruchomości do stanu poprzedniego. W takim wypadku odszkodowanie może być wypłacane w ratach, w miarę przywracania nieruchomości do stanu poprzedniego. Według art. 89 ust. 2 wypłata odszkodowania ubezpieczającemu na inne cele może nastąpić tylko za zgodą wierzyciela hipotecznego. Przepis chroni wierzyciela: pieniądze z odszkodowania albo odtwarzają wartość zabezpieczenia, albo są wypłacane za jego zgodą.",
+     "whyOthersWrong": {
+      "o1": "Swoboda wypłaty jest ograniczona: art. 89 ust. 2 ustawy o księgach wieczystych i hipotece wymaga zgody wierzyciela hipotecznego, gdy odszkodowanie ma być wypłacone ubezpieczającemu na inne cele niż przywrócenie nieruchomości do stanu poprzedniego.",
+      "o3": "Ustawa przewiduje wyjątek od wymogu zgody: wypłata na pokrycie poniesionych wydatków na przywrócenie nieruchomości do stanu poprzedniego jest dopuszczalna bez zgody wierzyciela (art. 89 ust. 1 ustawy o księgach wieczystych i hipotece). Zgoda jest potrzebna tylko przy wypłacie na inne cele (art. 89 ust. 2).",
+      "o4": "Sytuację tę reguluje wprost art. 89 ustawy o księgach wieczystych i hipotece, więc twierdzenie, że przepisy prawa jej nie regulują, jest błędne."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (t.j. Dz.U. 2026 poz. 1066)",
+       "slug": null,
+       "provision": "art. 89 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/1982/147",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (t.j. Dz.U. 2026 poz. 1066)",
+       "slug": null,
+       "provision": "art. 89 ust. 2",
+       "url": "https://eli.gov.pl/eli/DU/1982/147",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -358,11 +724,35 @@
     "examDates": [
      "2024-09-17"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o1",
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Zgodnie z art. 22 Konstytucji RP ograniczenie wolności działalności gospodarczej jest dopuszczalne tylko w drodze ustawy i tylko ze względu na ważny interes publiczny.",
+     "whyCorrect": "Art. 22 Konstytucji RP brzmi: „Ograniczenie wolności działalności gospodarczej jest dopuszczalne tylko w drodze ustawy i tylko ze względu na ważny interes publiczny”. Przepis stawia więc dwa warunki, które muszą być spełnione łącznie: formalny – ograniczenie musi wynikać z ustawy, czyli aktu uchwalonego przez parlament, oraz materialny – musi je uzasadniać ważny interes publiczny. Wolność działalności gospodarczej jest według art. 20 Konstytucji jedną z podstaw społecznej gospodarki rynkowej, dlatego jej ograniczenia są dopuszczalne tylko wyjątkowo i na tych warunkach.",
+     "whyOthersWrong": {
+      "o2": "Art. 22 Konstytucji wymaga, by ograniczenie wynikało z ustawy, a nie z samej decyzji administracyjnej organu. Decyzja administracyjna może jedynie stosować w konkretnej sprawie ograniczenia przewidziane wcześniej w ustawie.",
+      "o3": "Konstytucja mówi o „ważnym interesie publicznym”, a nie o „ważnym interesie społecznym” z przykładowym wskazaniem konsumentów i pracowników. To sformułowanie pomija też podstawowy wymóg, że ograniczenie może nastąpić tylko w drodze ustawy.",
+      "o4": "Konstytucja wymaga ustawy, a nie dowolnego aktu prawa powszechnie obowiązującego (np. rozporządzenia) w połączeniu z decyzją administracyjną. W tym sformułowaniu brakuje też warunku ważnego interesu publicznego."
+     },
+     "sources": [
+      {
+       "act": "Konstytucja Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. (Dz.U. 1997 nr 78 poz. 483)",
+       "slug": null,
+       "provision": "art. 22",
+       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970780483",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Konstytucja Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. (Dz.U. 1997 nr 78 poz. 483)",
+       "slug": null,
+       "provision": "art. 20",
+       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19970780483",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -394,11 +784,28 @@
      "2023-09-26",
      "2023-12-05"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o1",
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Zgodnie z art. 22 Konstytucji RP ograniczenie wolności działalności gospodarczej jest dopuszczalne tylko w drodze ustawy i tylko ze względu na ważny interes publiczny.",
+     "whyCorrect": "Art. 22 Konstytucji RP brzmi: „Ograniczenie wolności działalności gospodarczej jest dopuszczalne tylko w drodze ustawy i tylko ze względu na ważny interes publiczny”. Przepis stawia dwa warunki, które muszą być spełnione łącznie. Pierwszy jest formalny: ograniczenie musi wynikać z ustawy, a nie np. z samego rozporządzenia czy decyzji wydanej bez podstawy ustawowej. Drugi jest materialny: ograniczenie musi uzasadniać ważny interes publiczny. Treść tej odpowiedzi jest dosłownym powtórzeniem przepisu.",
+     "whyOthersWrong": {
+      "o2": "Konstytucja wymaga, by źródłem ograniczenia była ustawa; decyzja administracyjna może jedynie stosować ograniczenia wprowadzone ustawą, a nie sama je ustanawiać. Ta odpowiedź pomija też przesłankę ważnego interesu publicznego.",
+      "o3": "Art. 22 Konstytucji mówi o ważnym interesie publicznym, a nie społecznym, i nie wylicza interesu konsumentów, pracowników ani przeciwdziałania korupcji. Odpowiedź pomija ponadto wymóg, by ograniczenie wprowadzono w drodze ustawy.",
+      "o4": "Konstytucja nie poprzestaje na dowolnym akcie prawa powszechnie obowiązującego (np. rozporządzeniu) i nie wymaga decyzji administracyjnej. Wymaga ustawy oraz ważnego interesu publicznego, którego ta odpowiedź w ogóle nie wymienia."
+     },
+     "sources": [
+      {
+       "act": "Konstytucja Rzeczypospolitej Polskiej z dnia 2 kwietnia 1997 r. (Dz.U. 1997 nr 78 poz. 483)",
+       "slug": null,
+       "provision": "art. 22",
+       "url": "https://eli.gov.pl/eli/DU/1997/483",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ]

@@ -1,0 +1,21 @@
+{
+ "batch": 163,
+ "results": [
+  {
+   "id": "q_001538",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "(1) Błąd w whyOthersWrong o3: klauzule LEG nazwano „fakultatywnymi rozszerzeniami polisy”. Klauzule LEG to klauzule wyłączające wady (defects exclusion clauses), które różnią się zakresem wyłączenia; LEG 1 to całkowite wyłączenie szkód wynikających z wad, a więc żadne rozszerzenie. LEG 2 jest węższym wyłączeniem, nie dodatkiem. Żadne źródło we wpisie nie dotyczy LEG. Rozszerzeniem jest natomiast Klauzula 115 (potwierdzona w OWU PZU). (2) Drobne: summary mówi o polisie CAR/EAR „inwestora”, a źródła wskazują tylko, że ubezpieczonym w ALOP jest inwestor; lepiej „obejmującą interes inwestora”, jak w whyCorrect. IMIA, § 7 ust. 2 pkt 2 i Klauzula 115 sprawdzone, pozostałe treści zgodne.",
+   "suggestedFix": "o3: „Klauzula 115 (szkody wskutek błędów projektowych, np. w OWU CAR/EAR PZU) to fakultatywne rozszerzenie polisy budowlano-montażowej, a klauzule LEG (London Engineering Group) to klauzule wyłączające wady, różniące się tym, jak szeroko wyłączają szkody (LEG 2 wyłącza węziej niż LEG 1). Postanowienia te mogą wpływać na zakres ALOP, ale nie są warunkiem jego zawarcia.” Summary: „...zawiera się łącznie z polisą budowlano-montażową (CAR/EAR) obejmującą interes inwestora, bo...”."
+  },
+  {
+   "id": "q_001541",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź zgodna z kluczem KNF; § 2 ust. 1 pkt 2, 4, 18, § 3 ust. 1 i 4 oraz § 12 ust. 1 OWU utraty zysku PZU UZ/137/2026 sprawdzone w PDF. Drobne: § 3 ust. 4 obejmuje wszystkie koszty stałe z zastrzeżeniem ust. 5 i pozwala w umowie wyłączyć niektóre z nich, o czym whyCorrect nie wspomina.",
+   "suggestedFix": "Opcjonalnie w whyCorrect: „...obejmuje on co do zasady wszystkie rodzaje kosztów stałych (umowa może niektóre wyłączyć)”."
+  }
+ ]
+}

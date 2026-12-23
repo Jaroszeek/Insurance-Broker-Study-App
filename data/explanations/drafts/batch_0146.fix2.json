@@ -1,0 +1,42 @@
+{
+  "batch": 146,
+  "questions": [
+    {
+      "id": "q_001346",
+      "finalOptionId": "o2",
+      "explanation": {
+        "summary": "Model anglosaski i niemiecki różnią się tym, z jakiego okresu bierze się punkt odniesienia do ustalenia szkody: anglosaski opiera się na okresie poprzedzającym szkodę, a niemiecki na okresie bieżącym.",
+        "whyCorrect": "Ubezpieczenie przerw w działalności (BI, ang. Business Interruption) pokrywa utracony zysk razem z kosztami stałymi, gdy po szkodzie w mieniu firma nie może normalnie działać. W modelu anglosaskim, do którego nawiązują polskie OWU (ogólne warunki ubezpieczenia), obrót po szkodzie porównuje się z tzw. obrotem standardowym, czyli obrotem z analogicznego okresu poprzedzającego szkodę, skorygowanym o sezonowość, trendy i inne okoliczności, a różnicę mnoży się przez wskaźnik zysku brutto (udział zysku brutto w obrocie) z poprzedniego roku obrotowego, również odpowiednio skorygowany (np. Allianz, OWU zysku przedsiębiorstw, § 2 pkt 14, 19 i 36 oraz § 11 ust. 2; PZU, OWU utraty zysku, § 2 pkt 6 i 16). W modelu niemieckim punktem odniesienia jest okres bieżący: przy ustalaniu szkody bierze się pod uwagę, jak przebiegałaby działalność i jaki dałaby wynik w czasie przerwy, gdyby przerwa nie nastąpiła (wzorcowe warunki niemieckiego związku ubezpieczycieli GDV, FBUB 2010, część o obliczaniu odszkodowania). Różnica dotyczy więc sposobu określania szkody: oba modele zmierzają do ustalenia, co firma osiągnęłaby bez szkody, ale anglosaski wychodzi od skorygowanych danych z okresu poprzedniego, a niemiecki od przebiegu okresu bieżącego.",
+        "whyOthersWrong": {
+          "o1": "Sam sposób rozliczania zysku operacyjnego z okresu bieżącego nie opisuje, czym modele się różnią, czyli skąd każdy z nich bierze punkt odniesienia (okres poprzedni albo bieżący); ponadto ubezpieczenie BI obejmuje zysk razem z kosztami stałymi, a nie sam zysk operacyjny.",
+          "o3": "Kary umowne są w polskich OWU wprost wyłączone z odszkodowania (np. Allianz, OWU zysku przedsiębiorstw, § 9 ust. 4 pkt 1; PZU, OWU utraty zysku, § 5 ust. 2 pkt 2), a ich zaliczanie nie jest cechą, która odróżnia model anglosaski od niemieckiego.",
+          "o4": "W obu modelach w umowie ustala się maksymalny okres odszkodowawczy (w warunkach niemieckich 12 miesięcy, jeśli nie umówiono się inaczej; w polskich OWU wskazany w umowie, np. przez ubezpieczającego), a odszkodowanie należy się za czas, w którym szkoda wpływa na wyniki, nie dłużej niż to maksimum. Nie jest to więc cecha odróżniająca oba modele."
+        },
+        "sources": [
+          {
+            "act": "Allianz Polska – Ogólne warunki ubezpieczenia zysku przedsiębiorstw (OWUBI), zatwierdzone uchwałą Zarządu nr 70/2024, dla umów zawartych od 16.03.2024",
+            "slug": null,
+            "provision": "§ 2 pkt 14, 17, 19 i 36; § 9 ust. 4 pkt 1; § 11 ust. 2",
+            "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/duzy-biznes/zysk/owu-zysk-przedsiebiorstwa-16-03-24.pdf",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "PZU SA – Ogólne warunki ubezpieczenia utraty zysku, ustalone uchwałą nr UZ/137/2026 z 7.07.2026 (od 28.07.2026)",
+            "slug": null,
+            "provision": "§ 2 pkt 3, 6, 8 i 16; § 5 ust. 2 pkt 2",
+            "url": "https://www.pzu.pl/_fileserver/item/1573076",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "GDV – Allgemeine Feuer-Betriebsunterbrechungs-Versicherungs-Bedingungen (FBUB 2010), wersja 01.04.2014 (niewiążące warunki wzorcowe)",
+            "slug": null,
+            "provision": "§ 1 ust. 3 (Haftzeit); § 5 ust. 1 i 2; § 6 ust. 1 lit. a (Entschädigungsberechnung)",
+            "url": "https://www.gdv.de/resource/blob/6120/d2a8cb775954aeec493dffecbef9efad/01-allgemeine-feuer-betriebsunterbrechungs-versicherungs-bedingungen-fbub-2010--data.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "changes": "Dodano obowiązkową korektę obrotu standardowego i wskaźnika zysku brutto oraz zaznaczono, że oba modele dążą do ustalenia wyniku bez szkody; o4 rozróżnia maksymalny okres odszkodowawczy od faktycznego; o3 ograniczono do tego, co wynika z przeczytanych OWU; doprecyzowano jednostki redakcyjne w źródłach."
+    }
+  ]
+}

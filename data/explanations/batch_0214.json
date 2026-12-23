@@ -1,0 +1,121 @@
+{
+ "batch": 214,
+ "questions": [
+  {
+   "id": "q_002065",
+   "officialOptionId": "o1",
+   "currentOptionId": "o2",
+   "status": "key_disputed",
+   "statusNote": "Klucz KNF wygląda na błędny, choć przepisy się nie zmieniły. Wyjaśnienie opisuje odpowiedź zgodną z przepisami.",
+   "reviewNote": "Klucz KNF wskazuje 'wartości ustalonego odszkodowania'; OWU i poradniki ubezpieczycieli odnoszą franszyzę integralną do wartości szkody, więc klucz uznano za sporny. Nie jest to zmiana prawa (pojęcie umowne). Niektóre OWU mogą formułować franszyzę inaczej; nie znaleziono jednak źródła potwierdzającego ujęcie z klucza. Pytanie warto skierować do ręcznego przeglądu. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu.",
+   "explanation": {
+    "summary": "Franszyza integralna to próg porównywany z wartością szkody: szkody, która go nie przekracza, ubezpieczyciel nie pokrywa, a szkodę wyższą pokrywa bez potrącania franszyzy.",
+    "whyCorrect": "Franszyza integralna (zwana też warunkową) wyłącza odpowiedzialność ubezpieczyciela za drobne szkody, więc jej wysokość zestawia się z wartością szkody. Ogólne warunki ubezpieczenia (OWU), czyli wzorzec umowy ubezpieczyciela, InterRisk dla mienia od ognia i innych zdarzeń losowych w § 2 ust. 1 pkt 6 definiują ją jako wyłączenie odpowiedzialności za szkody, których wartość nie przekracza wartości określonej w umowie. Jeżeli szkoda jest wyższa od progu, franszyza integralna niczego z odszkodowania nie odejmuje. Kodeks cywilny nie definiuje franszyzy, dlatego o szczegółach decyduje treść konkretnej umowy i OWU.",
+    "whyOthersWrong": {
+     "o1": "Odszkodowanie ustala się dopiero wtedy, gdy wiadomo, że szkoda przekroczyła próg i ubezpieczyciel za nią odpowiada. Pomniejszanie obliczonego odszkodowania o ustaloną wartość to cecha franszyzy redukcyjnej, a nie integralnej.",
+     "o3": "Wartość ubezpieczonego mienia służy do ustalenia sumy ubezpieczenia i oceny niedoubezpieczenia. Z progiem franszyzy integralnej porównuje się wartość konkretnej szkody, a nie całego mienia.",
+     "o4": "Jedna z podanych odpowiedzi jest prawidłowa: wysokość franszyzy integralnej odnosi się do wartości szkody."
+    },
+    "sources": [
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych, uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 6 (franszyza integralna), pkt 7 (franszyza redukcyjna)",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Allianz Polska, poradnik: Franszyza integralna i redukcyjna - co oznaczają te pojęcia w OWU?",
+      "slug": null,
+      "provision": "definicja franszyzy integralnej",
+      "url": "https://www.allianz.pl/pl_PL/poradnik-ubezpieczeniowy-dla-kierowcy/czym-jest-franszyza-integralna-i-redukcyjna.html",
+      "checkedOn": "2026-12-16"
+     }
+    ],
+    "nonLegal": true
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_disputed",
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzone: InterRisk OWU § 2 ust. 1 pkt 6 i 7 (uchwała 01/20/01/2026) oraz poradnik Allianz istnieją i potwierdzają, że próg franszyzy integralnej porównuje się z wartością szkody. Klucz KNF (o1) przypisuje próg do ustalonego odszkodowania, czego źródła nie potwierdzają; status key_disputed jest uzasadniony."
+    }
+   }
+  },
+  {
+   "id": "q_002076",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy ubezpieczeniu na pierwsze ryzyko szkodę mieszczącą się w limicie pokrywa się w pełnej wysokości, bez pomniejszania jej z powodu niedoubezpieczenia.",
+    "whyCorrect": "Ubezpieczenie na pierwsze ryzyko oznacza, że sumę ubezpieczenia lub limit (tu limit na kradzież wyposażenia) ustala się niezależnie od całkowitej wartości mienia, a w razie szkody nie stosuje się zasady proporcji, czyli obniżania odszkodowania w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia (tak np. § 10 ust. 1 pkt 3 i § 9 ust. 2 pkt 1 OWU InterRisk). Limit 20% liczony od sumy ubezpieczenia 50 000 zł to 10 000 zł, a liczony od wartości wyposażenia wynoszącej co najmniej 40 000 zł to co najmniej 8 000 zł (20% × 40 000 zł), więc w obu odczytaniach szkoda 8 000 zł mieści się w limicie i jest pokrywana w całości. Jeżeli nie umówiono się inaczej, suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.), a umowa może ją dodatkowo ograniczyć limitem, jak tu dla kradzieży. O ile nie umówiono się inaczej, wypłata nie może też być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.), czyli w tym zadaniu od 8 000 zł. W treści pytania nie ma franszyzy ani udziału własnego (części szkody, którą poszkodowany ponosi sam), więc nic się nie potrąca.",
+    "whyOthersWrong": {
+     "o1": "Kwota 2 000 zł nie wynika z poprawnego wyliczenia: limit 20% sumy ubezpieczenia to 10 000 zł, więc szkoda 8 000 zł byłaby pokryta w całości. Nawet gdyby limit liczyć od wartości wyposażenia niższej niż 40 000 zł, wypłata zależałaby od tej wartości (20% wartości wyposażenia), a nie wynosiłaby stale 2 000 zł.",
+     "o2": "To 20% kwoty szkody (20% × 8 000 zł), czyli potraktowanie limitu jak procentu wypłaty. Limit jest tylko górną granicą odpowiedzialności; szkodę mieszczącą się w limicie pokrywa się w pełnej wysokości.",
+     "o3": "To szkoda pomniejszona o 20% (8 000 zł − 1 600 zł), czyli potraktowanie limitu jak franszyzy redukcyjnej (udziału własnego), która obniża odszkodowanie. W pytaniu nie ma udziału własnego, a przy pierwszym ryzyku nie stosuje się zasady proporcji, więc nie ma podstawy do obniżenia wypłaty."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych, uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.",
+      "slug": null,
+      "provision": "§ 10 ust. 1 pkt 3",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych, uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.",
+      "slug": null,
+      "provision": "§ 9 ust. 2 pkt 1",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych, uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 7",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

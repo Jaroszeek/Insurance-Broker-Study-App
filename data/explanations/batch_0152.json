@@ -1,0 +1,503 @@
+{
+ "batch": 152,
+ "questions": [
+  {
+   "id": "q_001467",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczeniowy Fundusz Gwarancyjny ma z mocy ustawy osobowość prawną i siedzibę w Warszawie, a nadzór nad nim sprawuje minister właściwy do spraw instytucji finansowych.",
+    "whyCorrect": "Art. 96 ust. 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi wprost: „Fundusz ma osobowość prawną. Siedzibą Funduszu jest miasto stołeczne Warszawa”. Osobowość prawna oznacza, że UFG jest samodzielnym podmiotem prawa: może we własnym imieniu nabywać prawa, zaciągać zobowiązania, pozywać i być pozywanym. Dzięki temu UFG sam wypłaca odszkodowania (np. gdy sprawca wypadku nie miał OC) i sam dochodzi potem zwrotu tych kwot od sprawców. Twierdzenie o posiadaniu osobowości prawnej jest więc jedynym w pełni zgodnym z ustawą.",
+    "whyOthersWrong": {
+     "o1": "UFG nie figuruje w katalogu jednostek sektora finansów publicznych z art. 9 ustawy o finansach publicznych – ustawa wymienia tam wprost Bankowy Fundusz Gwarancyjny, ale nie UFG. Ponadto UFG jest finansowany głównie ze składek i wpłat zakładów ubezpieczeń, które są jego członkami (art. 117 ust. 2 i 3 ustawy o ubezpieczeniach obowiązkowych), a nie z budżetu państwa; to, że nie mieści się on w ogólnej kategorii „innych państwowych osób prawnych”, wynika z interpretacji tych przepisów.",
+     "o3": "Ustawa określa jedynie siedzibę UFG – miasto stołeczne Warszawę (art. 96 ust. 3) – i nie przewiduje żadnych oddziałów regionalnych Funduszu. Zdanie o „centrali w Warszawie oraz oddziałach regionalnych” nie ma oparcia w przepisach.",
+     "o4": "Nadzór nad działalnością UFG sprawuje minister właściwy do spraw instytucji finansowych (minister finansów), a nie Prezes Rady Ministrów (art. 96 ust. 4). Nadzór ten obejmuje legalność i zgodność działań ze statutem, a minister może m.in. zażądać usunięcia nieprawidłowości (art. 96 ust. 5)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 96 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 96 ust. 4 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 117 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 27 sierpnia 2009 r. o finansach publicznych (t.j. Dz.U. 2026 poz. 1447)",
+      "slug": null,
+      "provision": "art. 9",
+      "url": "https://eli.gov.pl/eli/DU/2009/1240",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer correct and equal to the KNF key. Verified in research/law/ustawa_ubezpieczenia_obowiazkowe/text.txt (t.j. Dz.U. 2026 poz. 783; the only later amendment DU/2025/1843 does not touch art. 96 or 117): art. 96 ust. 3 – quotation „Fundusz ma osobowość prawną. Siedzibą Funduszu jest miasto stołeczne Warszawa” is verbatim; art. 96 ust. 4 (nadzór ministra właściwego do spraw instytucji finansowych, kryterium legalności i zgodności ze statutem) and ust. 5 (żądanie usunięcia nieprawidłowości) as described; art. 117 ust. 2 and 3 exist as described; the act contains no provision on branches of the Fund (no occurrence of „oddział” in the text). Art. 9 ustawy o finansach publicznych checked in the downloaded t.j. Dz.U. 2026 poz. 1447 (api.sejm.gov.pl): pkt 15 names Bankowy Fundusz Gwarancyjny, UFG is not listed, pkt 14 = „inne państwowe lub samorządowe osoby prawne utworzone na podstawie odrębnych ustaw w celu wykonywania zadań publicznych…”. All three other options addressed correctly; summary 1 sentence, whyCorrect 4 sentences, no letter references. Minor only: (1) in the entry for the public-finance-sector option the word „głównie” („finansowany głównie ze składek i wpłat zakładów ubezpieczeń”) is an empirical ranking that art. 117 ust. 2 does not state – the provision merely lists the sources (wpłaty zakładów, opłaty za brak OC, regresy, przychody z lokat itd.); the source of financing is also not the statutory criterion of art. 9 (BFG is financed by banks and is in the sector), but the text hedges this properly („wynika z interpretacji tych przepisów”). (2) Parenthetical „(minister finansów)” – the current title is Minister Finansów i Gospodarki; harmless as a generic description."
+    }
+   }
+  },
+  {
+   "id": "q_001470",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Do zadań KNF należy podejmowanie działań służących prawidłowemu funkcjonowaniu rynku finansowego, a w sektorze ubezpieczeń KNF jako organ nadzoru może w tym celu wydawać rekomendacje.",
+    "whyCorrect": "Zgodnie z art. 4 ust. 1 pkt 2 ustawy o nadzorze nad rynkiem finansowym do zadań Komisji należy „podejmowanie działań służących prawidłowemu funkcjonowaniu rynku finansowego”. Jednym z takich narzędzi w ubezpieczeniach są rekomendacje: art. 365 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej pozwala organowi nadzoru, czyli KNF (art. 3 ust. 1 pkt 23 tej ustawy), wydawać rekomendacje skierowane do zakładów ubezpieczeń i reasekuracji. Rekomendacja to dokument nadzorczy wskazujący oczekiwane dobre praktyki, wydawany m.in. w celu zapewnienia zgodności działalności z prawem, ochrony interesów klientów i ograniczenia ryzyka. Zakład, który nie stosuje się do rekomendacji, musi poinformować o tym KNF (art. 365 ust. 4 i 5).",
+    "whyOthersWrong": {
+     "o1": "KNF nie stanowi prawa w randze ustawy – ustawy uchwala parlament. Ustawa o nadzorze przyznaje Komisji jedynie „udział w przygotowywaniu projektów aktów prawnych w zakresie nadzoru nad rynkiem finansowym” (art. 4 ust. 1 pkt 5).",
+     "o2": "KNF nie wydaje rozporządzeń. W sprawach rynku ubezpieczeniowego rozporządzenia wydaje minister właściwy do spraw instytucji finansowych, często po zasięgnięciu opinii organu nadzoru (np. art. 117 ust. 5 ustawy o ubezpieczeniach obowiązkowych), a rola KNF ogranicza się do opiniowania i udziału w pracach nad projektami (art. 4 ust. 1 pkt 5 ustawy o nadzorze).",
+     "o3": "Zaspokajanie roszczeń uprawnionych w razie upadłości zakładu ubezpieczeń jest zadaniem Ubezpieczeniowego Funduszu Gwarancyjnego (art. 98 ust. 2 ustawy o ubezpieczeniach obowiązkowych), a nie KNF. Komisja sprawuje nadzór, ale nie wypłaca świadczeń ani odszkodowań."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (t.j. Dz.U. 2026 poz. 935)",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 4 ust. 1 pkt 2 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 365 ust. 1, 4 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 23",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 2; art. 117 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer correct and equal to the KNF key. Verified: ustawa o nadzorze nad rynkiem finansowym (t.j. Dz.U. 2026 poz. 935) art. 4 ust. 1 pkt 2 („podejmowanie działań służących prawidłowemu funkcjonowaniu rynku finansowego”) and pkt 5 („udział w przygotowywaniu projektów aktów prawnych w zakresie nadzoru nad rynkiem finansowym”) – both quotations verbatim; later amendments DU/2026/1003, 1098 (in force 2027-01-01) and 1206 do not change art. 4 ust. 1. Ustawa o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526): art. 365 ust. 1 (organ nadzoru może wydawać rekomendacje skierowane do zakładów ubezpieczeń i zakładów reasekuracji; cele z pkt 2 lit. a–d match the description), art. 3 ust. 1 pkt 23 (organ nadzoru – KNF); amendments DU/2026/846, 176, 644 do not touch art. 365. Ustawa o ubezpieczeniach obowiązkowych art. 98 ust. 2 (UFG zaspokaja roszczenia w razie upadłości zakładu) and art. 117 ust. 5 (rozporządzenie ministra po zasięgnięciu opinii organu nadzoru) – as described. All three other options refuted correctly; form OK (summary 1 sentence, whyCorrect 4 sentences, no letter references). Minor: the last sentence of whyCorrect compresses art. 365 ust. 4 and 5 – ust. 4 (rekomendacje realizujące wytyczne EIOPA) requires informing the organ nadzoru that the undertaking does not and will not comply, whereas ust. 5 (pozostałe rekomendacje) requires informing it how the undertaking intends to achieve the aims of the recommendation; the simplification does not create a false belief (comply-or-explain)."
+    }
+   }
+  },
+  {
+   "id": "q_001477",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Składkę, którą zakłady ubezpieczeń wnoszą na rzecz UFG, wylicza się od składki przypisanej brutto w obowiązkowych ubezpieczeniach OC posiadaczy pojazdów mechanicznych i OC rolników.",
+    "whyCorrect": "Art. 117 ust. 6 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że wysokość składki na rzecz Funduszu „jest wyliczana od składki przypisanej brutto w ubezpieczeniach obowiązkowych, o których mowa w art. 4 pkt 1 i 2”, czyli w OC posiadaczy pojazdów mechanicznych i OC rolników. Składka przypisana brutto to w uproszczeniu składka należna z zawartych umów, przed odjęciem części przypadającej reasekuratorom (ubezpieczycielom ubezpieczycieli). Sam procent tej składki określa w rozporządzeniu minister właściwy do spraw instytucji finansowych (art. 117 ust. 5). Od składki przypisanej brutto liczy się także składki na wyodrębniony w UFG fundusz do spraw niewypłacalności (art. 117 ust. 3a i 6a) oraz składki zagranicznych zakładów ubezpieczeń (art. 118).",
+    "whyOthersWrong": {
+     "o1": "Określenie „netto” oznaczałoby pomniejszenie składki o udział reasekuratorów, czego przepis nie przewiduje. Ustawa wskazuje jako podstawę składkę przypisaną brutto (art. 117 ust. 6).",
+     "o3": "Art. 117 ust. 6 nie posługuje się pojęciem „składki naliczonej” – podstawą jest składka przypisana. Błędne jest też określenie „netto”, bo przepis mówi o kwocie brutto.",
+     "o4": "Określenie „brutto” się zgadza, ale ustawa odwołuje się do składki przypisanej, a nie „naliczonej” – takiego pojęcia art. 117 ust. 6 nie używa."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 117 ust. 3, 3a, 3b, 5, 6 i 6a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 118",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001484",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zatwierdzone roczne sprawozdanie z działalności UFG trafia do kilku organów jednocześnie, w tym do ministra właściwego do spraw instytucji finansowych, ministra właściwego do spraw turystyki i do KNF.",
+    "whyCorrect": "Zgodnie z art. 119 ust. 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK sprawozdanie zatwierdzone przez Zgromadzenie Członków Funduszu Fundusz przedstawia: ministrowi właściwemu do spraw instytucji finansowych, ministrowi właściwemu do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa, ministrowi właściwemu do spraw turystyki, Prezesowi UOKiK oraz organowi nadzoru, czyli KNF. Wszystkie trzy podmioty wymienione w pytaniu znajdują się więc wśród adresatów sprawozdania. Ministra do spraw turystyki uwzględniono dlatego, że UFG wykonuje zadania z ustawy o imprezach turystycznych (art. 98a ust. 1) i w rocznym sprawozdaniu przedstawia wyodrębnioną informację o działalności Turystycznego Funduszu Gwarancyjnego (art. 119 ust. 1a). Spośród podanych wariantów prawidłowy jest więc ten, który wskazuje wszystkie trzy podmioty: KNF, ministra do spraw instytucji finansowych i ministra do spraw turystyki.",
+    "whyOthersWrong": {
+     "o1": "Słowo „wyłącznie” czyni to zdanie fałszywym: KNF (organ nadzoru) jest tylko jednym z adresatów sprawozdania, obok m.in. ministra do spraw instytucji finansowych i ministra do spraw turystyki (art. 119 ust. 3).",
+     "o2": "Minister właściwy do spraw instytucji finansowych otrzymuje sprawozdanie, ale nie jako jedyny – ustawa wymienia też m.in. KNF i ministra do spraw turystyki (art. 119 ust. 3).",
+     "o3": "Minister właściwy do spraw turystyki otrzymuje sprawozdanie (m.in. z uwagi na Turystyczny Fundusz Gwarancyjny), ale obok niego adresatami są m.in. KNF i minister do spraw instytucji finansowych, więc nie można mówić o przekazaniu „wyłącznie” temu ministrowi."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 119 ust. 1, 1a, 2 i 3; art. 98a ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 6 (definicja organu nadzoru – KNF)",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified in ustawa o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783): art. 119 ust. 3 lists exactly the five recipients named in whyCorrect (minister właściwy do spraw instytucji finansowych, minister właściwy do spraw budownictwa, planowania i zagospodarowania przestrzennego oraz mieszkalnictwa, minister właściwy do spraw turystyki, Prezes UOKiK, organ nadzoru); art. 119 ust. 1, 1a, 2, art. 98a ust. 1 and art. 2 ust. 1 pkt 6 (organ nadzoru = KNF) say what is claimed; DU/2025/1843 does not amend art. 119. The answer matches the KNF key and remains correct today (all three bodies named in the question receive the report; the text openly says the statutory list is longer). The three „wyłącznie” options are each refuted correctly. Form OK: summary 1 sentence, whyCorrect 4 sentences, no references to option letters (the explanation describes the correct variant by content, not by „lit. a–c”)."
+    }
+   }
+  },
+  {
+   "id": "q_001491",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Agent ubezpieczeniowy wykonujący czynności agencyjne na rzecz tylko jednego zakładu ubezpieczeń nie jest podmiotem rynku finansowego, więc nie ma obowiązku rozpatrywania reklamacji według ustawy o Rzeczniku Finansowym.",
+    "whyCorrect": "Art. 2 pkt 3 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej wylicza podmioty rynku finansowego, czyli instytucje, które muszą rozpatrywać reklamacje według tej ustawy. Obok brokera ubezpieczeniowego wymienia tylko takiego agenta ubezpieczeniowego (i agenta oferującego ubezpieczenia uzupełniające), który wykonuje czynności agencyjne na rzecz więcej niż jednego zakładu ubezpieczeń w zakresie tego samego działu ubezpieczeń, i to w zakresie niezwiązanym z udzielaną ochroną ubezpieczeniową (art. 2 pkt 3 lit. l). Agent pracujący dla jednego zakładu ubezpieczeń (tzw. agent wyłączny) nie spełnia tego warunku. Za szkodę, którą taki agent wyrządzi przy czynnościach agencyjnych, odpowiada zakład ubezpieczeń, na rzecz którego działa (art. 20 ust. 1 ustawy o dystrybucji ubezpieczeń), a zakład ubezpieczeń jest podmiotem rynku finansowego (art. 2 pkt 3 lit. f ustawy o Rzeczniku Finansowym).",
+    "whyOthersWrong": {
+     "o2": "Ubezpieczeniowy Fundusz Gwarancyjny jest wprost wymieniony wśród podmiotów rynku finansowego (art. 2 pkt 3 lit. i), więc musi rozpatrywać reklamacje zgodnie z ustawą, np. od osób dochodzących od niego roszczeń.",
+     "o3": "Polskie Biuro Ubezpieczycieli Komunikacyjnych jest wymienione razem z UFG w art. 2 pkt 3 lit. i, a więc jest podmiotem rynku finansowego zobowiązanym do rozpatrywania reklamacji.",
+     "o4": "Broker ubezpieczeniowy jest podmiotem rynku finansowego niezależnie od liczby zakładów, z którymi współpracuje (art. 2 pkt 3 lit. l), więc rozpatruje reklamacje swoich klientów w zakresie niezwiązanym z udzielaną ochroną ubezpieczeniową. Sprawy dotyczące samej ochrony ubezpieczeniowej należą do zakładu ubezpieczeń."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 2 pkt 3 lit. f, i oraz l",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 2 pkt 1 lit. e",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 16 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 20 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001492",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Klient, który składa do Rzecznika Finansowego wniosek o pozasądowe rozwiązanie sporu, uiszcza opłatę 50 zł, chyba że Rzecznik zwolni go z niej w szczególnie uzasadnionym przypadku.",
+    "whyCorrect": "Art. 38 ust. 1 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej stanowi, że w przypadku złożenia wniosku o wszczęcie postępowania klient „uiszcza opłatę w wysokości 50 zł na rachunek Rzecznika”. Postępowanie pozasądowe to polubowne rozwiązywanie sporu klienta z instytucją finansową (np. zakładem ubezpieczeń) przy udziale Rzecznika, bez sądu; wszczyna się je wyłącznie na wniosek klienta (art. 36 ust. 1). Opłata jest stała i nie zależy od wartości sporu ani od wyniku postępowania. Rzecznik może zwolnić klienta z opłaty tylko w szczególnie uzasadnionych przypadkach (art. 38 ust. 2).",
+    "whyOthersWrong": {
+     "o1": "Postępowanie nie jest bezpłatne: zasadą jest opłata 50 zł (art. 38 ust. 1). Jeżeli klient jej nie uiści i nie zostanie z niej zwolniony, Rzecznik odmawia rozpatrzenia sporu (art. 36 ust. 4 pkt 6).",
+     "o3": "Ustawa nie przewiduje opłaty procentowej zależnej od wartości przedmiotu sporu ani limitu 1000 zł; opłata jest stała i wynosi 50 zł (art. 38 ust. 1).",
+     "o4": "Opłata wynosi 50 zł, a nie 100 zł, i klient uiszcza ją w związku ze złożeniem wniosku, niezależnie od tego, czyje stanowisko Rzecznik ostatecznie podzieli (art. 38 ust. 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 38 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 36 ust. 1 i ust. 4 pkt 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified in ustawa o rozpatrywaniu reklamacji… (t.j. Dz.U. 2026 poz. 823): art. 38 ust. 1 – „klient uiszcza opłatę w wysokości 50 zł na rachunek Rzecznika” (quotation verbatim); art. 38 ust. 2 (zwolnienie w szczególnie uzasadnionych przypadkach); art. 36 ust. 1 (postępowanie wszczyna się na wniosek klienta); art. 36 ust. 4 pkt 6 (odmowa rozpatrzenia sporu, gdy klient nie uiścił opłaty i nie został z niej zwolniony). The later amendments DU/2026/1098 and DU/2026/1206 (both in force only from January 2027) change only art. 2 and do not touch art. 36–38. Answer equals the KNF key; no other option is defensible (no percentage fee, no 100 zł fee, no result-dependent fee in the act). All three other options addressed correctly; summary 1 sentence, whyCorrect 4 sentences, no letter references."
+    }
+   }
+  },
+  {
+   "id": "q_001500",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych KNF na koniec 2021 r. zezwolenie na prowadzenie działalności w dziale II (pozostałe ubezpieczenia osobowe i majątkowe) miało 30 krajowych zakładów ubezpieczeń.",
+    "whyCorrect": "W „Sprawozdaniu z działalności UKNF oraz KNF w 2021 roku” (rozdz. 9.1.1 „Podmioty rynku ubezpieczeniowego”) KNF podaje, że na koniec 2021 r. zezwolenie posiadało 56 krajowych zakładów: 25 zakładów działu I (ubezpieczenia na życie), 30 zakładów działu II (pozostałe ubezpieczenia osobowe i majątkowe) oraz 1 zakład reasekuracji. Dział II to ta część rynku, która obejmuje m.in. OC, autocasco, ubezpieczenia majątkowe i NNW. Tę samą liczbę 30 zakładów działu II na koniec 2021 r. podaje Raport roczny PIU 2021. Spadek wynikał m.in. z przejęcia AXA przez Uniqa, połączenia Concordii z Generali i likwidacji TU D.A.S.",
+    "whyOthersWrong": {
+     "o2": "Liczba 32 nie odpowiada danym za koniec 2021 r.: KNF wskazuje 30 zakładów działu II z zezwoleniem, a PIU – 30 zakładów działu II (rok wcześniej było ich 33).",
+     "o3": "Liczba 34 odpowiada stanowi rynku z lat 2016–2019 w statystyce PIU, a nie z końca 2021 r., gdy w dziale II działało 30 zakładów.",
+     "o4": "Liczba 36 nie ma oparcia w danych KNF ani PIU za 2021 r.; w żadnym roku 2012–2021 liczba zakładów działu II w statystyce PIU nie przekraczała 34."
+    },
+    "sources": [
+     {
+      "act": "Sprawozdanie z działalności Urzędu Komisji Nadzoru Finansowego oraz Komisji Nadzoru Finansowego w 2021 roku",
+      "slug": null,
+      "provision": "rozdz. 9.1.1 „Podmioty rynku ubezpieczeniowego”, s. 114, wraz z przypisem 49",
+      "url": "https://bip.knf.gov.pl/knf/pl/komponenty/img/Sprawozdanie_z_dzia%C5%82alnosci_UKNF_oraz_KNF_w_2021_roku_80597.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny PIU 2021",
+      "slug": null,
+      "provision": "rozdz. 3.6, Rysunek 19 „Liczba zakładów ubezpieczeń w Polsce w latach 2012-2021” oraz tabela 4.3.2 „Podstawowe wskaźniki opisujące rozwój rynku ubezpieczeń w latach 2012-2021” (wiersz: liczba zakładów ubezpieczeń, Dział II)",
+      "url": "https://piu.org.pl/wp-content/uploads/2023/01/Raport-roczny-PIU-2021.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer 30 equals the KNF key and is the only option consistent with the sources. Verified in the downloaded PDFs (both URLs return 200): Sprawozdanie z działalności UKNF oraz KNF w 2021 roku, s. 114, pkt 9.1.1 – „zezwolenie … posiadało 56 krajowych zakładów ubezpieczeń – 25 zakładów ubezpieczeń działu I … i 30 [przypis 49] zakładów ubezpieczeń działu II … oraz 1 zakład reasekuracji”; Raport roczny PIU 2021, rozdz. 3.6 (Rysunek 19) and table on p. 140 – Dział II: 31, 31, 30, 30, 34, 34, 34, 34, 33, 30 for 2012–2021, and „W 2021 r. liczba zakładów w Dziale II zmalała o trzy w wyniku: przejęcia AXA przez Uniqa, połączenia Concordii z Generali oraz decyzji grupy Ergo o likwidacji TU D.A.S.”. Every number in the explanation and in the three 'why wrong' entries is accurate; summary 1 sentence, whyCorrect 4 sentences, no letter references. Minor (transparency, no false statement): (1) the question asks about insurers „prowadzących działalność”, and the same KNF page states that „czynną działalność ubezpieczeniową prowadziło … 29 zakładów ubezpieczeń osobowych i majątkowych” (D.A.S. w likwidacji held a licence but was inactive – przypis 49). The explanation correctly speaks of the licence count but does not tell the learner about the 29/30 distinction, although the writer found it. (2) Because KNF's 30 still includes D.A.S. while PIU's 30 does not, the sentence „Spadek wynikał m.in. z … likwidacji TU D.A.S.” is true only for the PIU statistics (33 → 30); placed right after the KNF figure it may be read as explaining the KNF count too. (3) The entry for 32 could note that 32 appears in Table 1 of the same KNF report, but for a wider category („zakłady ubezpieczeń działu II oraz zakład reasekuracji”, incl. entities in liquidation)."
+    }
+   }
+  },
+  {
+   "id": "q_001503",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W grupowym ubezpieczeniu zawartym na rachunek pracowników nie obowiązuje zakaz pobierania przez ubezpieczającego i osoby działające w jego imieniu wynagrodzenia lub innych korzyści za oferowanie ochrony.",
+    "whyCorrect": "Art. 18 ust. 1 i 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej ustanawia zasadę, że w ubezpieczeniu na cudzy rachunek (czyli gdy umowę zawiera ubezpieczający, a chroniona jest inna osoba – ubezpieczony) ubezpieczający ani osoby działające na jego rzecz lub w jego imieniu nie mogą otrzymywać wynagrodzenia lub innych korzyści w związku z oferowaniem możliwości skorzystania z ochrony. Art. 18 ust. 3 wyłącza jednak ten zakaz dla umów ubezpieczenia grupowego zawartych na rachunek pracowników lub osób pracujących na podstawie umów cywilnoprawnych i członków ich rodzin, a także członków stowarzyszeń, samorządów zawodowych i związków zawodowych. W takich umowach osoby działające na rzecz lub w imieniu ubezpieczającego (np. pracodawcy) mogą więc otrzymywać wynagrodzenie lub inne korzyści. W zamian ustawa wymaga przejrzystości: przed przystąpieniem do umowy ubezpieczający informuje pracownika m.in. o charakterze otrzymywanego wynagrodzenia (art. 18 ust. 4 pkt 2).",
+    "whyOthersWrong": {
+     "o1": "Ten zakaz to ogólna reguła z art. 18 ust. 1 i 2 dla ubezpieczeń na cudzy rachunek, ale art. 18 ust. 3 wyłącza ją właśnie dla grupowych ubezpieczeń na rachunek pracowników.",
+     "o2": "Przepisy nie ograniczają dopuszczalnych korzyści do „innych niż wynagrodzenie”. Skoro zakaz w ogóle nie obowiązuje (art. 18 ust. 3), dozwolone jest zarówno wynagrodzenie, jak i inne korzyści, a ustawa wprost wymaga informowania o charakterze wynagrodzenia (art. 18 ust. 4 pkt 2).",
+     "o3": "Ustawa nie zawiera ograniczenia do wynagrodzenia w gotówce ani zakazu korzyści rzeczowych. Pojęcie wynagrodzenia w dystrybucji ubezpieczeń obejmuje zresztą każdą płatność lub korzyść, finansową i niefinansową (art. 3 ust. 1 pkt 22 ustawy o dystrybucji ubezpieczeń)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 18 ust. 1–4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 22",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified in ustawa o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526): art. 18 ust. 1 (zakaz wynagrodzenia lub innych korzyści dla ubezpieczającego w ubezpieczeniu na cudzy rachunek), ust. 2 (zakaz obejmuje osoby działające na rzecz lub w imieniu ubezpieczającego), ust. 3 („Przepisy ust. 1 zdanie pierwsze oraz ust. 2 nie dotyczą umów ubezpieczenia grupowego, zawartych na rachunek pracowników lub osób wykonujących pracę na podstawie umów cywilnoprawnych oraz członków ich rodzin, a także umów zawartych na rachunek członków stowarzyszeń, samorządów zawodowych lub związków zawodowych”), ust. 4 pkt 2 (informacja o charakterze wynagrodzenia). Later amendments DU/2026/846, DU/2026/176 and DU/2026/644 do not amend art. 18 (the „art. 18” hit in DU/2026/176 concerns a different act). Ustawa o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12) art. 3 ust. 1 pkt 22 – definition of wynagrodzenie covers „korzyść ekonomiczną jakiegokolwiek rodzaju lub inną korzyść lub zachętę finansową lub niefinansową”, as paraphrased. Answer equals the KNF key; the question omits the word „grupowego”, and the explanation correctly ties the exemption to group insurance (summary and whyCorrect), so it does not overstate. All three other options refuted correctly; summary 1 sentence, whyCorrect 4 sentences, no letter references."
+    }
+   }
+  },
+  {
+   "id": "q_001507",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "UFG ma ustawowy obowiązek udostępniać poszkodowanemu lub uprawnionemu informacje i dokumenty zgromadzone w celu ustalenia odpowiedzialności Funduszu lub wysokości świadczenia.",
+    "whyCorrect": "Art. 14 ust. 5 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi: „Ubezpieczeniowy Fundusz Gwarancyjny ma obowiązek udostępniać poszkodowanemu lub uprawnionemu informacje i dokumenty gromadzone w celu ustalenia odpowiedzialności Ubezpieczeniowego Funduszu Gwarancyjnego lub wysokości świadczenia”. Poszkodowany lub uprawniony może też żądać pisemnego potwierdzenia udostępnionych informacji oraz sporządzenia na swój koszt kserokopii dokumentów potwierdzonych za zgodność z oryginałem. Na żądanie UFG musi udostępnić te informacje i dokumenty w postaci elektronicznej. Sposób udostępniania nie może nadmiernie utrudniać dostępu, a koszty kopii nie mogą odbiegać od zwykłych stawek rynkowych.",
+    "whyOthersWrong": {
+     "o1": "Przepisy nie zakazują udostępniania tych informacji – przeciwnie, art. 14 ust. 5 nakłada na UFG obowiązek ich udostępnienia.",
+     "o2": "Ustawa nie pozostawia tego uznaniu Funduszu: używa sformułowania „ma obowiązek udostępniać”, więc jest to obowiązek, a nie tylko uprawnienie UFG (art. 14 ust. 5).",
+     "o4": "Ustawa nie uzależnia udostępnienia od zgody organu nadzoru (KNF); obowiązek UFG wobec poszkodowanego lub uprawnionego wynika bezpośrednio z art. 14 ust. 5."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 14 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer correct and equal to the KNF key. Verified in ustawa o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783) art. 14 ust. 5 – the quotation „Ubezpieczeniowy Fundusz Gwarancyjny ma obowiązek udostępniać poszkodowanemu lub uprawnionemu informacje i dokumenty gromadzone w celu ustalenia odpowiedzialności Ubezpieczeniowego Funduszu Gwarancyjnego lub wysokości świadczenia” is verbatim; the remaining sentences of whyCorrect (pisemne potwierdzenie, kserokopie na koszt osoby, postać elektroniczna na żądanie, brak nadmiernych utrudnień, zwykłe koszty) correctly render the rest of ust. 5; DU/2025/1843 does not amend art. 14. The three other options are refuted correctly (no ban, duty not discretion, no consent of the organ nadzoru required). Form OK: summary 1 sentence, whyCorrect 4 sentences, no letter references. Minor (wording only): the sentence „Na żądanie UFG musi udostępnić te informacje i dokumenty w postaci elektronicznej” is syntactically ambiguous – without a comma it can be read as „na żądanie UFG” (at the Fund's request), with the injured party from the preceding sentence as the subject. The statute says the Fund provides them „poszkodowanym i uprawnionym, na ich żądanie”."
+    }
+   }
+  },
+  {
+   "id": "q_001515",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych PIU składka przypisana brutto w ubezpieczeniach autocasco (grupa 3 działu II) wyniosła w 2021 r. około 9,7 mld zł.",
+    "whyCorrect": "Raport roczny PIU 2021 w tabeli „Składka przypisana brutto w tys. zł wg grup ryzyka w Dziale II” podaje dla grupy III „Ubezpieczenie casco pojazdów lądowych, z wyjątkiem pojazdów szynowych” (czyli autocasco, AC) kwotę 9 697 615 tys. zł za 2021 r., co po zaokrągleniu daje 9,7 mld zł. Składka przypisana brutto to składka należna z umów zawartych w danym roku, przed odliczeniem udziału reasekuratorów. Według tego samego raportu AC stanowiło 20,6% składki działu II, która wyniosła 47,1 mld zł, a składka AC wzrosła o 10,2% wobec 2020 r. (8 797 202 tys. zł).",
+    "whyOthersWrong": {
+     "o1": "Kwota 15,4 mld zł jest znacznie wyższa niż składka AC z 2021 r. podana przez PIU (9 697 615 tys. zł, czyli ok. 9,7 mld zł).",
+     "o2": "Kwota 12,7 mld zł nie odpowiada danym PIU dla grupy autocasco za 2021 r., które wynoszą ok. 9,7 mld zł.",
+     "o4": "Kwota 8,2 mld zł jest niższa nawet od składki AC z 2020 r. (ok. 8,8 mld zł), a w 2021 r. składka AC wzrosła do ok. 9,7 mld zł."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny PIU 2021",
+      "slug": null,
+      "provision": "tabela „Składka przypisana brutto w tys. zł wg grup ryzyka w Dziale II”, wiersz: Grupa III (2021: 9 697 615 tys. zł); rozdz. 3.6 i 3.7.1 (udział AC 20,6%, wzrost o 10,2%)",
+      "url": "https://piu.org.pl/wp-content/uploads/2023/01/Raport-roczny-PIU-2021.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified in the downloaded Raport roczny PIU 2021 (URL returns 200): table „Składka przypisana brutto w tys. zł wg grup ryzyka w Dziale II”, row „Grupa III Ubezpieczenie casco pojazdów lądowych, z wyjątkiem pojazdów szynowych” – 2020: 8 797 202, 2021: 9 697 615, dynamika 110,2%, udział 20,6%; rozdz. 3.7.1 – składka Działu II 47,1 mld PLN in 2021 and growth of AC by 10,2%; rozdz. 3.6 – AC 20,6% of Dział II. 9 697 615 tys. zł rounds to 9,7 mld zł, which matches the KNF key; none of the other amounts corresponds to the AC line (8,2 mld is below even the 2020 figure of ca. 8,8 mld, as stated). All three other options addressed with correct numbers; summary 1 sentence, whyCorrect 3 sentences, no letter references; the general definition of składka przypisana brutto is acceptable."
+    }
+   }
+  }
+ ]
+}

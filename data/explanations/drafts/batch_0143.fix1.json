@@ -1,0 +1,181 @@
+{
+ "batch": 143,
+ "questions": [
+  {
+   "id": "q_001354",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Przyrost rezerw na niewypłacone odszkodowania przy niezmienionej składce zarobionej podnosi wskaźnik szkodowości, bo zwiększa licznik tego wskaźnika.",
+    "whyCorrect": "Wskaźnik szkodowości pokazuje, jaką część składki zarobionej zakład przeznacza na odszkodowania i świadczenia. Według definicji KNF liczy się go jako (odszkodowania i świadczenia wypłacone ± zmiana stanu rezerw na niewypłacone odszkodowania i świadczenia) / składka zarobiona × 100%. Składka zarobiona to część składki przypadająca na okres ochrony, który już upłynął w danym okresie sprawozdawczym, a rezerwa na niewypłacone odszkodowania to kwota odłożona na szkody, które już zaszły, ale nie zostały jeszcze wypłacone. Przyrost tej rezerwy powiększa licznik wskaźnika, a skoro mianownik (składka zarobiona) się nie zmienia, wartość wskaźnika szkodowości rośnie.",
+    "whyOthersWrong": {
+     "o2": "Spadek szkodowości nastąpiłby, gdyby przy niezmienionych wypłatach rezerwy się zmniejszyły albo gdyby przy niezmienionych kosztach szkód wzrosła składka zarobiona. Przyrost rezerw działa odwrotnie, bo powiększa koszt szkód ujmowany w liczniku wskaźnika.",
+     "o3": "Wskaźnik mieszany (combined ratio) to suma wskaźnika szkodowości i wskaźnika kosztów. Skoro przyrost rezerw podnosi szkodowość przy tej samej składce zarobionej, wskaźnik mieszany także rośnie, a nie spada.",
+     "o4": "Zmiana stanu rezerw na niewypłacone odszkodowania jest wprost częścią licznika wskaźnika szkodowości w definicji KNF. Szkodowość zależy więc nie tylko od faktycznie wypłaconych kwot, ale też od zmian tych rezerw."
+    },
+    "sources": [
+     {
+      "act": "Urząd KNF, Raport o stanie sektora ubezpieczeń po IV kwartałach 2019 roku (21 kwietnia 2020 r.)",
+      "slug": null,
+      "provision": "rozdz. „Wskaźnik szkodowości na udziale własnym”, s. 14 (s. 15 pliku PDF)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_sektor_ubezpieczen_IV_kw_2019_69648.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, Ubezpieczenia komunikacyjne w Polsce w latach 2006–2010 (styczeń 2012), definicje wskaźników",
+      "slug": null,
+      "provision": "definicje: wskaźnik szkodowości brutto, wskaźnik kosztów, combined ratio – s. 5 pliku PDF",
+      "url": "https://piu.org.pl/public/upload/ibrowser/WU/Raport_komunikacyjny_PIU_2012.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "o2: dodano zastrzeżenie o niezmienionych wypłatach i kosztach szkód."
+  },
+  {
+   "id": "q_001404",
+   "finalOptionId": "o2",
+   "explanation": {
+    "summary": "Solvency II (Wypłacalność II) to unijny system wypłacalności zakładów ubezpieczeń i reasekuracji, stosowany w państwach Unii Europejskiej od 1 stycznia 2016 r.",
+    "whyCorrect": "Solvency II to system wprowadzony dyrektywą Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II), który określa m.in. wymogi kapitałowe, zasady zarządzania ryzykiem i ujawniania informacji przez zakłady ubezpieczeń i reasekuracji. Zgodnie z art. 309 ust. 1 i art. 311 tej dyrektywy krajowe przepisy wdrażające dyrektywę oraz zasadniczą część jej przepisów stosuje się od 1 stycznia 2016 r.; z tym samym dniem art. 310 uchylił wcześniejsze dyrektywy ubezpieczeniowe, na których opierał się poprzedni system (Solvency I). W Polsce nowy system wdrożyła ustawa o działalności ubezpieczeniowej i reasekuracyjnej, która zgodnie z art. 504 weszła w życie z dniem 1 stycznia 2016 r. i zastąpiła ustawę z 2003 r., opartą na marginesie wypłacalności. Dyrektywa jest skierowana do państw członkowskich (art. 312), więc jest to system unijny.",
+    "whyOthersWrong": {
+     "o1": "Solvency II nie jest systemem globalnym, lecz wynika z prawa Unii Europejskiej. Nie dotyczy też wyłącznie płynności, tylko przede wszystkim wypłacalności, czyli wymogów kapitałowych, a także systemu zarządzania i ujawniania informacji.",
+     "o3": "Solvency II to system ustanowiony dyrektywą unijną 2009/138/WE, skierowaną do państw członkowskich UE (art. 312), a Stany Zjednoczone do nich nie należą. Amerykańscy ubezpieczyciele podlegają własnym zasadom nadzoru, które nie wynikają z tej dyrektywy.",
+     "o4": "Solvency II nie obejmuje całego świata: to prawo Unii Europejskiej, stosowane także w pozostałych państwach Europejskiego Obszaru Gospodarczego (Norwegii, Islandii i Liechtensteinie). Inne państwa mają własne zasady wypłacalności."
+    },
+    "sources": [
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II) – wersja skonsolidowana 02009L0138-20250117",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 309 ust. 1, art. 310, art. 311, art. 312",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 504",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (t.j. Dz.U. 2015 poz. 1206) – uchylona z dniem 1 stycznia 2016 r.",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa_2003",
+      "provision": "art. 146 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1151",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "EFTA, EEA-Lex: dyrektywa 2009/138/WE w Porozumieniu o EOG (decyzja Wspólnego Komitetu EOG nr 78/2011)",
+      "slug": null,
+      "provision": "status aktu 32009L0138: obowiązuje w EOG (Islandia, Liechtenstein, Norwegia)",
+      "url": "https://www.efta.int/eea-lex/32009l0138",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "o1, o3, o4: usunięto twierdzenia, że poza UE Solvency II nie obowiązuje; wskazano EOG (Norwegia, Islandia, Liechtenstein) i dodano źródło EFTA."
+  },
+  {
+   "id": "q_001540",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Minimalny wymóg kapitałowy to wielkość dopuszczonych podstawowych środków własnych, poniżej której dalsza działalność zakładu naraża klientów na niedopuszczalne ryzyko i która, jeśli nie zostanie szybko przywrócona, prowadzi do cofnięcia zezwolenia.",
+    "whyCorrect": "Zgodnie z art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej minimalny wymóg kapitałowy (MCR) odpowiada kwocie dopuszczonych podstawowych środków własnych, poniżej której – przy założeniu dalszego prowadzenia działalności – ubezpieczający, ubezpieczeni lub uprawnieni z umów ubezpieczenia byliby narażeni na niedopuszczalny poziom ryzyka. Do pokrycia MCR liczą się tylko podstawowe środki własne kategorii 1 i 2 (art. 248 ust. 3). Jeśli zakład nie spełnia MCR, w ciągu miesiąca przedkłada krótkoterminowy plan finansowy przywrócenia zgodności w terminie 3 miesięcy (art. 313 ust. 2). Gdy organ nadzoru nie zaakceptuje planu albo zakład nie zrealizuje go w ciągu 3 miesięcy, organ nadzoru cofa zezwolenie na wykonywanie działalności (art. 172 ust. 1). MCR jest więc ostatnim progiem, którego naruszenie prowadzi do utraty zezwolenia.",
+    "whyOthersWrong": {
+     "o1": "Samo naruszenie kapitałowego wymogu wypłacalności nie powoduje obowiązkowego cofnięcia zezwolenia: zakład przedkłada plan naprawczy (program przywrócenia zgodności) w ciągu 2 miesięcy i ma co do zasady 6 miesięcy na przywrócenie zgodności (art. 312 ust. 2 i 4). Ponadto ten wymóg pokrywa się dopuszczonymi środkami własnymi kategorii 1, 2 i 3 (art. 248 ust. 1), a nie wyłącznie podstawowymi.",
+     "o2": "Margines wypłacalności to miara z dawnego systemu (Solvency I), przewidziana w uchylonej ustawie o działalności ubezpieczeniowej z 2003 r. (art. 146 ust. 1). Od 1 stycznia 2016 r. wymogami są kapitałowy wymóg wypłacalności i minimalny wymóg kapitałowy, a margines pojawia się w obecnej ustawie tylko w przepisach przejściowych.",
+     "o4": "Kapitał gwarancyjny także był wymogiem dawnego systemu: art. 146 ust. 1 uchylonej ustawy z 2003 r. nakazywał posiadanie środków własnych nie niższych niż margines wypłacalności i kapitał gwarancyjny. Obecna ustawa nie posługuje się tym pojęciem; jego rolę przejął minimalny wymóg kapitałowy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 271 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 172 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 172 ust. 2 pkt 1 lit. b",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 313 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 248 ust. 1 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 312 ust. 2 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (t.j. Dz.U. 2015 poz. 1206) – uchylona z dniem 1 stycznia 2016 r.",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa_2003",
+      "provision": "art. 146 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1151",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "o1: brak obowiązkowego (nie: żadnego) cofnięcia zezwolenia, 6 miesięcy co do zasady; dodano źródło art. 172 ust. 2 pkt 1 lit. b."
+  },
+  {
+   "id": "q_001570",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Wskaźnik mieszany (combined ratio), czyli suma wskaźnika szkodowości i wskaźnika kosztów, syntetycznie pokazuje rentowność działalności ubezpieczeniowej i pozwala ją porównywać między zakładami, rynkami i grupami produktów.",
+    "whyCorrect": "Wskaźnik mieszany (combined ratio) to suma wskaźnika szkodowości (odszkodowania i świadczenia wraz ze zmianą rezerw na niewypłacone odszkodowania w relacji do składki zarobionej) oraz wskaźnika kosztów (koszty akwizycji i koszty administracyjne w relacji do składki zarobionej); tak definiuje go raport Polskiej Izby Ubezpieczeń, powołując się na definicje KNF i europejskiego stowarzyszenia ubezpieczycieli CEA. Łączy więc w jednej liczbie koszty szkód i koszty prowadzenia działalności. Wynik poniżej 100% oznacza, że składka zarobiona wystarczyła na pokrycie szkód i kosztów, co co do zasady świadczy o rentowności działalności ubezpieczeniowej (bez wyniku z lokat); wynik powyżej 100% oznacza, że nie wystarczyła. Ponieważ jest to wskaźnik względny (procent składki), nadaje się do porównań między zakładami, rynkami krajowymi i grupami ubezpieczeń; w tym samym raporcie PIU porównuje się nim rentowność ubezpieczeń komunikacyjnych w krajach UE osobno dla autocasco (grupa 3) i OC komunikacyjnego (grupa 10).",
+    "whyOthersWrong": {
+     "o1": "Szkodowość jest tylko jednym ze składników wskaźnika mieszanego. Combined ratio dodaje do niej wskaźnik kosztów działalności, więc nie mierzy „wyłącznie” szkodowości.",
+     "o2": "Wskaźnik mieszany nie mierzy zależności od reasekuracji (przekazywania części ryzyka innemu zakładowi). Do tego służą inne miary, np. udział reasekuratorów w składce i odszkodowaniach albo wskaźnik udziału własnego (retencji), który pokazuje, jaką część składki zakład zatrzymuje dla siebie.",
+     "o4": "Koszty działalności (akwizycji i administracyjne) są tylko drugim składnikiem wskaźnika mieszanego, który obejmuje również szkodowość. Same koszty mierzy wskaźnik kosztów, a nie combined ratio."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, Ubezpieczenia komunikacyjne w Polsce w latach 2006–2010 (styczeń 2012)",
+      "slug": null,
+      "provision": "definicje: wskaźnik szkodowości brutto, wskaźnik kosztów, combined ratio – s. 5 pliku PDF; porównanie combined ratio w krajach UE dla grup 3 i 10 – s. 13 (s. 14 pliku PDF)",
+      "url": "https://piu.org.pl/public/upload/ibrowser/WU/Raport_komunikacyjny_PIU_2012.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Urząd KNF, Raport o stanie sektora ubezpieczeń po IV kwartałach 2019 roku (21 kwietnia 2020 r.)",
+      "slug": null,
+      "provision": "rozdz. „Wskaźnik szkodowości na udziale własnym”, s. 14 (s. 15 pliku PDF)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_sektor_ubezpieczen_IV_kw_2019_69648.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "E. Poprawska, P. Kowalczyk, Metody ustalania poziomu retencji w wybranych typach umów reasekuracyjnych, Prace Naukowe Akademii Ekonomicznej we Wrocławiu nr 1197, 2008",
+      "slug": null,
+      "provision": "wstęp (pojęcie retencji) i s. 379 (wskaźnik udziału własnego w składce)",
+      "url": "https://www.dbc.wroc.pl/Content/141938/Poprawska_Kowalczyk_Metody_ustalania_poziomu_retencji.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "o2: poprawiono błędny opis retencji i dodano źródło; whyCorrect: złagodzono twierdzenie o zysku przy wyniku poniżej 100%."
+  }
+ ]
+}

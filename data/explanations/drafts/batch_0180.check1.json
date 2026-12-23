@@ -1,0 +1,85 @@
+{
+ "batch": 180,
+ "results": [
+  {
+   "id": "q_001698",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Przepisy i odpowiedź poprawne (art. 34 ust. 1-2). Drobne: 'obejmuje ją obowiązkowe OC' bez zaznaczenia, że nadal działają warunki odpowiedzialności i wyłączenia z art. 38 ust. 1 (np. szkody w ładunku przewożonym za opłatą).",
+   "suggestedFix": "Dodać do whyCorrect: 'Nadal obowiązują jednak wyłączenia z art. 38 ust. 1, np. dotyczące ładunków przewożonych za opłatą.'"
+  },
+  {
+   "id": "q_001701",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Zbyt szerokie uogólnienia: (1) whyOthersWrong.o2: 'do ryzyka handlowego należy opóźnienie tylko wtedy, gdy także poręczyciel lub gwarant jest podmiotem prywatnym' - błąd: § 2 pkt 2 obejmuje także opóźnienie dłużnika prywatnego bez poręczyciela/gwaranta ('o ile występuje'). (2) whyCorrect i summary: 'gdy pojawia się podmiot publiczny, mamy do czynienia z ryzykiem politycznym' / 'sytuacje z udziałem podmiotu publicznego zalicza się do ryzyka politycznego' - § 3 pkt 1-3 wymieniają tylko opóźnienie (dłużnik prywatny z publicznym poręczycielem lub dłużnik publiczny) i niewykonanie umowy przez dłużnika publicznego; niewypłacalność dłużnika prywatnego z publicznym gwarantem nie jest tam wymieniona.",
+   "suggestedFix": "o2: '...do ryzyka handlowego należy opóźnienie dłużnika prywatnego tylko wtedy, gdy poręczyciel lub gwarant - o ile w ogóle występuje - również jest prywatny.' Summary: '..., a opóźnienie dłużnika publicznego albo dłużnika prywatnego z publicznym poręczycielem lub gwarantem to ryzyko polityczne.' Ostatnie zdanie whyCorrect: 'Kluczowe jest, że w wymienionych przypadkach ryzyka handlowego dłużnik i ewentualny poręczyciel lub gwarant są prywatni, a opóźnienie, w którym występuje dłużnik publiczny albo publiczny poręczyciel lub gwarant, to ryzyko polityczne.'"
+  },
+  {
+   "id": "q_001706",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "(1) Klauzule nr 001 i 003 OWU CAR/EAR PZU są opcjonalnymi rozszerzeniami za dodatkową składkę; tekst tego nie mówi ('klauzula nr 001 dodaje do ochrony'), więc uczący się uzna strajki i konserwację za objęte standardowo. Klauzula 003 to nie 'jedno opisane zdarzenie', tylko ograniczona okoliczność. (2) Odpowiedź sporna: OWU § 5 i literatura (Piątkowski s. 343-344) opisują CAR jako zwykłe all risks; 'elementy ryzyk nazwanych' wspiera głównie klucz KNF, a tekst przedstawia to jako pewne ('jest niepełne').",
+   "suggestedFix": "Dodać przy klauzulach 'opcjonalna, za dodatkową składkę'; w o2 poprawić 'ograniczoną do jednego, opisanego zdarzenia' na 'ograniczoną do szkód wyrządzonych przy pracach konserwacyjnych lub gwarancyjnych' i zaznaczyć: 'Opis ten trafnie oddaje podstawę CAR i często spotyka się go w literaturze; klucz KNF przyjmuje jednak wersję z elementami ryzyk nazwanych.'"
+  },
+  {
+   "id": "q_001707",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (PZU OWU § 5, § 6 ust. 2 pkt 2, 4, 6 i § 3 ust. 4 pkt 3 potwierdzone).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001708",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (CMR art. 17, 23, 24, 26, 29, 41 potwierdzone w tekście UN; art. 86 Prawa przewozowego potwierdzony).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001709",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Summary i whyCorrect twierdzą bezwarunkowo, że w pierwszym roku GAP fakturowy daje ten sam efekt co stała wartość w AC i 'właściciel odzyskuje wartość fakturową'. To prawda tylko dla auta fabrycznie nowego (dla używanego AC przyjmuje wartość rynkową, nie fakturową) i gdy różnica mieści się w sumie ubezpieczenia GAP (PZU § 7: 20-200 tys. zł) oraz bez potrąceń z § 5 pkt 3.",
+   "suggestedFix": "'W pierwszym roku po zakupie, w przypadku auta fabrycznie nowego, oba rozwiązania dają więc zasadniczo ten sam efekt - odzyskanie wartości fakturowej (o ile różnica mieści się w sumie ubezpieczenia GAP i nie ma potrąceń, np. udziału własnego).' Analogiczne zastrzeżenie w summary."
+  },
+  {
+   "id": "q_001712",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (art. 19a, 19c, 50, 51 § 1 Prawa o notariacie i § 3 rozporządzenia potwierdzone).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001713",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (§ 2 ust. 1-2 rozporządzenia Dz.U. 2016 poz. 47 potwierdzone).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001716",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (art. 13 ust. 1 i 4 ustawy oraz § 1 rozporządzenia potwierdzone).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001717",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (art. 25 ust. 1-3 i art. 2 ust. 1 pkt 1 i 15 potwierdzone).",
+   "suggestedFix": ""
+  }
+ ]
+}

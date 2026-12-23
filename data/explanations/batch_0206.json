@@ -1,0 +1,496 @@
+{
+ "batch": 206,
+ "questions": [
+  {
+   "id": "q_001959",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Pytanie nieprawne (praktyka rynkowa), prawo nie ma tu znaczenia. Klucz KNF jest zgodny z opracowaniem LEG/IMIA: udział własny DSU to „waiting period / time excess” stosowany do zsumowanego opóźnienia (pkt 8-9), czyli kumulatywny okres wyczekiwania. Wybór autora (franszyza czasowa) nie jest bezpodstawny: OWU Warty C8392 (od 17.05.2026) w § 2 ust. 2 pkt 10 lit. c nazywają udział własny w Sekcji III „czasową franszyzą redukcyjną (w dniach)”. Odpowiedź o franszyzie czasowej jest więc mniej precyzyjna, a nie całkowicie błędna; trzymamy się klucza KNF jako odpowiedzi bardziej szczegółowej. Nie znaleziono polskiego źródła używającego dosłownie zwrotu „kumulatywny okres wyczekiwania”. Poziom pewności: średni.",
+   "explanation": {
+    "summary": "W ubezpieczeniu DSU/ALOP udział własny ma zwykle postać okresu wyczekiwania wyrażonego w dniach, który stosuje się do łącznego (zsumowanego) opóźnienia całej inwestycji, a nie osobno do każdej szkody.",
+    "whyCorrect": "DSU/ALOP (ang. Delay in Start-Up / Advance Loss of Profits) chroni inwestora przed utratą zysku i dodatkowymi kosztami, gdy szkoda w ubezpieczonych robotach budowlano-montażowych (CAR/EAR) opóźni rozpoczęcie działalności. Opracowanie London Market Working Party 2012, wydane przy wsparciu IMIA, w pkt 8 wyjaśnia, że udział własny w DSU bywa nazywany „okresem wyczekiwania” (ang. waiting period), czyli częścią opóźnienia, którą ubezpieczony pokrywa sam, że zwykle wyraża się go liczbą dni i że stosuje się go do zsumowanego opóźnienia. Pkt 9 tego opracowania dodaje, że opóźnienia z kilku szkód sumuje się w jeden łączny okres liczony od planowanej daty rozpoczęcia działalności. Udział własny działa więc zwykle jak kumulatywny okres wyczekiwania: ubezpieczyciel płaci dopiero za łączne opóźnienie ponad ustaloną liczbę dni. Potwierdza to wzór polisy CEAR Munich Re: w sekcji I udział własny dotyczy każdego zdarzenia osobno, a w sekcji III (DSU) „Time Excess” to liczba dni z harmonogramu, za które ubezpieczyciel nie odpowiada, liczona od straty z powodu opóźnienia rozpoczęcia działalności.",
+    "whyOthersWrong": {
+     "o1": "Udział własny jest stałym elementem ubezpieczenia DSU/ALOP. Wzór polisy CEAR Munich Re przewiduje go w sekcji III jako określoną liczbę dni, a OWU Warty dla utraty zysku inwestora przewidują franszyzę redukcyjną, którą odejmuje się od odszkodowania.",
+     "o2": "Franszyza integralna to próg: szkody poniżej niego nie są pokrywane, a szkody powyżej wypłaca się w całości, bez potrącenia. W DSU udział własny jest samodzielnie ponoszoną częścią opóźnienia, którą zawsze odlicza się od ochrony, więc nie jest to franszyza integralna.",
+     "o4": "Udział własny w DSU rzeczywiście zwykle wyraża się w dniach (choć np. OWU Warty dopuszczają też franszyzę kwotową lub procentową), a niektóre polskie OWU nazywają go czasową franszyzą redukcyjną. Samo określenie „franszyza czasowa” mówi jednak tylko, że udział własny liczy się w czasie, a pomija cechę, o którą chodzi w pytaniu: okres wyczekiwania stosuje się do łącznego opóźnienia całego projektu, sumowanego z wielu szkód. Dlatego klucz KNF wskazuje kumulatywny okres wyczekiwania jako trafniejsze określenie."
+    },
+    "sources": [
+     {
+      "act": "London Market Working Party 2012 (wsparcie IMIA i The London Engineering Group) – Delay in Start Up Insurance: An overview",
+      "slug": null,
+      "provision": "pkt 8 Deductible; pkt 9 Aggregate delay (insured and uninsured)",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/LEG-DSU-An-Overview-1358955726.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Munich Re – wzór polisy Construction and Erection All Risk (CEAR), udostępniony przez IMIA",
+      "slug": null,
+      "provision": "pkt 2.12 (Section I i Section III – Time Excess); pkt 5.8 Time Excess; pkt 5.10 definicja „Time Excess”",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/MRe-CEAR-insurance-policy.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne warunki ubezpieczenia ryzyk budowy – montażu, symbol C8392 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 10 lit. c (Franszyza redukcyjna w Sekcji III); § 21 ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_correct",
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001963",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia w ubezpieczeniu przerw w działalności (BI) odpowiada zyskowi brutto, czyli kosztom stałym powiększonym o zysk netto, a jej przeważającą częścią są zwykle koszty stałe.",
+    "whyCorrect": "Ubezpieczenie przerw w działalności (Business Interruption, BI) chroni przed utratą dochodu, gdy szkoda materialna zatrzyma pracę firmy. Sumę ubezpieczenia ustala się według zysku brutto w rozumieniu ubezpieczeniowym. Wzory polis (Swiss Re MLOP i sekcja DSU polisy CEAR Munich Re, definicja „Gross Profit”) określają go jako obrót pomniejszony o koszty zmienne, czyli koszty zależne od obrotu, których firma w czasie przestoju nie ponosi (np. surowce, opakowania, transport). Pozostają więc koszty stałe (np. wynagrodzenia, czynsze, amortyzacja, odsetki), które trzeba płacić mimo przestoju, oraz zysk netto. W większości przedsiębiorstw zysk netto jest niewielki w porównaniu z kosztami stałymi, dlatego to koszty stałe przeważają w sumie ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Zysk netto jest składnikiem sumy ubezpieczenia (obok kosztów stałych), ale zwykle jej mniejszą częścią. Ubezpieczenie BI chroni przede wszystkim przed tym, że koszty stałe trzeba ponosić mimo braku przychodów.",
+     "o2": "Przychód (obrót) jest punktem wyjścia do obliczenia zysku brutto, a nie składnikiem sumy ubezpieczenia. Odejmuje się od niego koszty zmienne, których firma w czasie przestoju nie ponosi, więc ubezpieczenie całego przychodu prowadziłoby do nadubezpieczenia.",
+     "o3": "Nadwyżka bezpośrednia (przychód pomniejszony o koszty zmienne, czyli bezpośrednie) odpowiada sposobowi obliczenia całego zysku brutto, a więc całej sumy ubezpieczenia, a nie jednej z jej części. Pytanie dotyczy tego, który składnik tej sumy przeważa, a są nim koszty stałe."
+    },
+    "sources": [
+     {
+      "act": "Swiss Re Engineering – Machinery consequential loss (MLOP) policy (wzór udostępniony przez IMIA)",
+      "slug": null,
+      "provision": "Sums insured – Gross profit; definicje „Gross profit” i „Specified working expenses”",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/imiaref_mlop.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Munich Re – wzór polisy Construction and Erection All Risk (CEAR), sekcja III Delay in Start-up (dokument udostępniony przez IMIA)",
+      "slug": null,
+      "provision": "pkt 5.10 definicje „Gross Profit”, „Interest Insured”, „Specified Standing Charges”, „Specified Working Expenses”",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/MRe-CEAR-insurance-policy.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "London Market Working Party 2012 (IMIA, London Engineering Group) – Delay in Start Up Insurance: An overview",
+      "slug": null,
+      "provision": "pkt 5 Scope of cover",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/LEG-DSU-An-Overview-1358955726.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001965",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Straty z utraty lub likwidacji samochodów i koszty ich remontów powypadkowych nie mogą być kosztem podatkowym osoby prawnej, jeżeli samochody nie były objęte ubezpieczeniem dobrowolnym.",
+    "whyCorrect": "Koszty uzyskania przychodów, czyli wydatki, które obniżają podstawę opodatkowania, osoby prawne ustalają według ustawy o podatku dochodowym od osób prawnych (CIT). Według art. 16 ust. 1 pkt 50 tej ustawy nie są kosztami uzyskania przychodów straty powstałe w wyniku utraty lub likwidacji samochodów oraz koszty ich remontów powypadkowych, jeżeli samochody nie były objęte ubezpieczeniem dobrowolnym. Dobrowolne ubezpieczenie majątkowe pojazdu, w praktyce autocasco (AC), jest więc warunkiem koniecznym, choć nie jedynym, bo trzeba też spełnić ogólne zasady dotyczące kosztów podatkowych. Nie wystarcza obowiązkowe OC posiadacza pojazdu, bo nie jest to ubezpieczenie dobrowolne.",
+    "whyOthersWrong": {
+     "o2": "Przepis nie przewiduje limitu 6 000 zł. Uzależnia zaliczenie tych strat i kosztów od objęcia samochodu ubezpieczeniem dobrowolnym, a nie od ich kwoty.",
+     "o3": "Art. 16 ust. 1 pkt 50 ustawy o CIT nie uzależnia zaliczenia od miejsca zdarzenia, lecz od tego, czy samochód był objęty ubezpieczeniem dobrowolnym.",
+     "o4": "Ustawa wprost wyłącza z kosztów podatkowych takie straty i koszty remontów, gdy samochód nie był objęty ubezpieczeniem dobrowolnym, więc nie są one kosztem w każdej sytuacji."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 lutego 1992 r. o podatku dochodowym od osób prawnych (t.j. Dz.U. 2026 poz. 554)",
+      "slug": null,
+      "provision": "art. 16 ust. 1 pkt 50",
+      "url": "https://eli.gov.pl/eli/DU/1992/86",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001968",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Art. 20 ust. 1 ustawy o PPK wylicza, co określa umowa o prowadzenie PPK, i nie ma wśród tych elementów przewidywanej wysokości środków zgromadzonych w funduszach zdefiniowanej daty.",
+    "whyCorrect": "Umowa o prowadzenie PPK (pracowniczych planów kapitałowych) to umowa, na podstawie której instytucja finansowa prowadzi rachunek PPK uczestnika i inwestuje jego oszczędności w funduszach zdefiniowanej daty. Art. 20 ust. 1 ustawy o PPK wymienia, co ta umowa określa w szczególności, m.in.: strony umowy, dane uczestnika, sposób deklarowania wpłat dodatkowych i zmiany ich wysokości (pkt 3), nazwy funduszy zdefiniowanej daty (pkt 4), warunki gromadzenia środków i zarządzania nimi, zasady wypłat, zakres, częstotliwość i formę informowania uczestnika o środkach na rachunku (pkt 10) oraz maksymalne wynagrodzenie za zarządzanie i koszty (pkt 11). W tym katalogu nie ma przewidywanej wysokości środków, które zostaną zgromadzone w funduszach. To zrozumiałe, bo wartość oszczędności zależy od wyników inwestycyjnych funduszy i umowa nie może jej z góry ustalać.",
+    "whyOthersWrong": {
+     "o2": "Nazwy funduszy zdefiniowanej daty zarządzanych przez podmiot zarządzający instytucją finansową wymienia wprost art. 20 ust. 1 pkt 4 ustawy o PPK, więc umowa musi je określać.",
+     "o3": "Sposób deklarowania wpłat dodatkowych finansowanych przez uczestnika i sposób zmiany ich wysokości wymienia wprost art. 20 ust. 1 pkt 3 ustawy o PPK, więc jest to obowiązkowy element umowy.",
+     "o4": "Zakres, częstotliwość i formę informowania uczestnika o środkach na jego rachunku PPK wymienia wprost art. 20 ust. 1 pkt 10 ustawy o PPK, więc umowa musi to określać."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 4 października 2018 r. o pracowniczych planach kapitałowych (t.j. Dz.U. 2026 poz. 192)",
+      "slug": "ustawa_ppk",
+      "provision": "art. 20 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2018/2215",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001969",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź (o4) i przepisy są poprawne. whyOthersWrong o2 i o3: sformułowanie „wnioskodawców/wnioskodawcy świadczący usługę inicjowania transakcji płatniczej” jest nieprecyzyjne. Art. 61b ust. 1 dotyczy wnioskodawcy, który dopiero ZAMIERZA świadczyć tę usługę (nie ma jeszcze zezwolenia i jej nie świadczy).",
+   "explanation": {
+    "summary": "Ustawa o usługach płatniczych wymaga zabezpieczenia od wnioskodawcy zamierzającego świadczyć usługę inicjowania transakcji płatniczej lub dostępu do informacji o rachunku i od dostawcy świadczącego wyłącznie usługę dostępu (ubezpieczenie OC, gwarancja lub inne zabezpieczenie roszczeń), a od biura usług płatniczych gwarancji albo ubezpieczenia chroniącego wpłaty użytkowników.",
+    "whyCorrect": "Art. 61b ust. 1 ustawy o usługach płatniczych zobowiązuje wnioskodawcę, który zamierza świadczyć usługę inicjowania transakcji płatniczej (zainicjowanie zlecenia płatniczego, na wniosek użytkownika, z jego rachunku płatniczego prowadzonego przez innego dostawcę) lub usługę dostępu do informacji o rachunku, do zawarcia umowy ubezpieczenia OC albo posiadania gwarancji bankowej, gwarancji ubezpieczeniowej lub innego zabezpieczenia roszczeń użytkownika. Art. 117a ust. 3 nakłada taki sam obowiązek na dostawcę świadczącego wyłącznie usługę dostępu do informacji o rachunku. Z kolei art. 125 ust. 1 i 2 zobowiązuje biuro usług płatniczych do ochrony środków otrzymanych od użytkowników przez zawarcie umowy gwarancji bankowej albo ubezpieczeniowej albo umowy ubezpieczenia. Obowiązek zabezpieczenia dotyczy więc każdej z trzech wymienionych grup.",
+    "whyOthersWrong": {
+     "o1": "Wnioskodawca zamierzający świadczyć usługę inicjowania transakcji płatniczej rzeczywiście musi mieć zabezpieczenie (art. 61b ust. 1), ale błędne jest słowo „jedynie”. Ten sam obowiązek mają dostawcy świadczący wyłącznie usługę dostępu do informacji o rachunku (art. 117a ust. 3) i biura usług płatniczych (art. 125).",
+     "o2": "Dostawca świadczący wyłącznie usługę dostępu do informacji o rachunku musi mieć zabezpieczenie (art. 117a ust. 3), ale nie tylko on. Obowiązek dotyczy też wnioskodawców świadczących usługę inicjowania transakcji płatniczej (art. 61b ust. 1) i biur usług płatniczych (art. 125).",
+     "o3": "Biuro usług płatniczych musi zawrzeć umowę gwarancji lub ubezpieczenia (art. 125 ust. 2), ale nie jest jedynym takim podmiotem. Zabezpieczenie muszą mieć też wnioskodawcy świadczący usługę inicjowania transakcji płatniczej (art. 61b ust. 1) i dostawcy świadczący wyłącznie usługę dostępu do informacji o rachunku (art. 117a ust. 3)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych (t.j. Dz.U. 2026 poz. 623)",
+      "slug": "ustawa_uslugi_platnicze",
+      "provision": "art. 61b ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2011/1175",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych (t.j. Dz.U. 2026 poz. 623)",
+      "slug": "ustawa_uslugi_platnicze",
+      "provision": "art. 117a ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2011/1175",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych (t.j. Dz.U. 2026 poz. 623)",
+      "slug": "ustawa_uslugi_platnicze",
+      "provision": "art. 125 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2011/1175",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych (t.j. Dz.U. 2026 poz. 623)",
+      "slug": "ustawa_uslugi_platnicze",
+      "provision": "art. 3 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2011/1175",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Odpowiedź (o4) i przepisy są poprawne. whyOthersWrong o2 i o3: sformułowanie „wnioskodawców/wnioskodawcy świadczący usługę inicjowania transakcji płatniczej” jest nieprecyzyjne. Art. 61b ust. 1 dotyczy wnioskodawcy, który dopiero ZAMIERZA świadczyć tę usługę (nie ma jeszcze zezwolenia i jej nie świadczy)."
+    }
+   }
+  },
+  {
+   "id": "q_001979",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Utratę czynszu czarterowego (dochodu armatora z czarteru), gdy statek po szkodzie nie może pracować, obejmuje ubezpieczenie loss of hire, a jednym z typowych londyńskich wzorów jego warunków jest ABS 1/10/83 w wersji obejmującej ryzyka wojenne.",
+    "whyCorrect": "Pytanie dotyczy ubezpieczenia utraty czynszu czarterowego (ang. loss of hire, loss of charter hire), czyli ochrony armatora przed utratą dochodu, gdy statek wskutek szkody objętej ubezpieczeniem casco (hull & machinery) nie może pracować dla czarterującego. Jak opisuje The Swedish Club, ochrona ta działa po okresie wyczekiwania (najczęściej 14 dni) przez ustaloną liczbę dni na jedno zdarzenie (zwykle 60, 90 lub 180) i z rocznym limitem. Jednym z londyńskich wzorów warunków tego ubezpieczenia jest formularz ABS 1/10/83 w wersji „Loss of Charter Hire Insurance – Including War”, czyli obejmującej także ryzyka wojenne. Pozostałe wymienione klauzule dotyczą ubezpieczenia ładunku albo zakresu ochrony samego statku, a nie utraty czynszu czarterowego.",
+    "whyOthersWrong": {
+     "o1": "Institute Cargo Clauses z 1.1.2009 to warunki ubezpieczenia ładunku w transporcie. Chronią towar, a nie dochód armatora z czarteru statku.",
+     "o3": "Liner Negligence Clause to klauzula z ubezpieczeń casco statków, która rozszerza ochronę statku o szkody wynikłe z zaniedbania. Dotyczy szkód w samym statku, a nie utraty czynszu czarterowego.",
+     "o4": "Institute Cargo Clauses (B) z 1.1.2009 to węższe warunki ubezpieczenia ładunku, oparte na zamkniętej liście ryzyk. Również dotyczą towaru, a nie dochodu z czarteru statku."
+    },
+    "sources": [
+     {
+      "act": "The Swedish Club – Loss of Hire (opis produktu)",
+      "slug": null,
+      "provision": "opis zakresu ubezpieczenia loss of hire (okres wyczekiwania, okres odszkodowawczy, limit roczny)",
+      "url": "https://www.swedishclub.com/products/shipowners-and-operators/marine/loss-of-hire/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "J. J. Cooper i in., Weathering the Storm: International Loss of Hire Policies and the Problem of Unchartered Vessels and Stacked Rigs, Houston Journal of International Law, vol. 17 nr 2 (1994)",
+      "slug": null,
+      "provision": "Appendix C – London ABS Form, Form No. 1.23-2, Loss of Charter Hire Insurance – Including War (ABS 1/10/83 Wording)",
+      "url": "https://law.uh.edu/hjil/articles/hjil-17-2-cooper-lewis.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (uwaga bez wpływu na poprawność: zdanie o Liner Negligence Clause nie ma własnego źródła)"
+    }
+   }
+  },
+  {
+   "id": "q_001980",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma ubezpieczenia na rzecz podróżnych dla przedsiębiorcy ułatwiającego nabywanie powiązanych usług turystycznych to procent jego rocznego przychodu z tej działalności, z dolną granicą w euro, różny dla poszczególnych rodzajów działalności.",
+    "whyCorrect": "Przedsiębiorca ułatwiający nabywanie powiązanych usług turystycznych (np. pomagający podróżnemu kupić kilka usług na jedną podróż) musi zabezpieczyć podróżnych na wypadek swojej niewypłacalności, m.in. przez umowę ubezpieczenia na rzecz podróżnych (art. 7 ust. 2 pkt 2 ustawy o imprezach turystycznych i powiązanych usługach turystycznych). Minimalną sumę tego ubezpieczenia określa rozporządzenie wydane na podstawie art. 12 ust. 2 ustawy, który każe uwzględnić m.in. rodzaj usługi, przedpłaty i deklarowany roczny przychód. Rozporządzenie Ministra Rozwoju i Finansów z 27 grudnia 2017 r. ustala tę sumę jako procent rocznego przychodu z ułatwiania nabywania powiązanych usług turystycznych (§ 3 ust. 1 pkt 2), np. od 0,5% do 2,5% przychodu, gdy wpłaty są przyjmowane dopiero po wykonaniu usługi (§ 5 pkt 8–13), nie mniej niż określona kwota w euro. Stawki zależą od rodzaju działalności (kraje pozaeuropejskie, europejskie lub sąsiednie, z transportem lub bez) oraz od terminu i wysokości przedpłat (§ 2 i § 5–7). Wyjątkiem są przedsiębiorcy rozpoczynający działalność, dla których rozporządzenie podaje stałe kwoty w euro (§ 8 i § 9).",
+    "whyOthersWrong": {
+     "o1": "Strony umowy nie ustalają tej sumy dowolnie, bo minimum wyznacza rozporządzenie, a nie ma w nim progu 1 000 000 euro. Minimalne kwoty w euro są znacznie niższe (np. 600 euro w § 5 pkt 13).",
+     "o2": "Rozporządzenie nie przewiduje dwóch poziomów ani kryterium liczby pasażerów. Różnicuje sumy według kilkunastu rodzajów działalności (§ 2) i według przedpłat, a podstawą obliczenia jest roczny przychód.",
+     "o3": "Jest odwrotnie: suma jest wyrażona jako procent rocznego przychodu i zróżnicowana według przedmiotu działalności (§ 2 i § 5–7 rozporządzenia), a nie ustalona na jednym poziomie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (t.j. Dz.U. 2026 poz. 925)",
+      "slug": "ustawa_imprezy_turystyczne",
+      "provision": "art. 7 ust. 2 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2361",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (t.j. Dz.U. 2026 poz. 925)",
+      "slug": "ustawa_imprezy_turystyczne",
+      "provision": "art. 12 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2361",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 27 grudnia 2017 r. w sprawie minimalnej wysokości sumy ubezpieczenia na rzecz podróżnych związanej z działalnością wykonywaną przez organizatorów turystyki i przedsiębiorców ułatwiających nabywanie powiązanych usług turystycznych (t.j. Dz.U. 2021 poz. 1022)",
+      "slug": null,
+      "provision": "§ 2, § 3 ust. 1 pkt 2, § 5 pkt 8–13, § 8",
+      "url": "https://eli.gov.pl/eli/DU/2017/2508",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (rozporządzenie t.j. 2021 poz. 1022 i art. 7, 12 ustawy zweryfikowane; drobiazg: summary pomija stałe kwoty dla rozpoczynających działalność, ale whyCorrect je podaje)."
+    }
+   }
+  },
+  {
+   "id": "q_001981",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Klauzula 004 (rozszerzona ochrona w okresie konserwacji) obejmuje zarówno szkody wyrządzone przez ubezpieczonego wykonawcę przy czynnościach wykonywanych w ramach obowiązków konserwacyjnych z kontraktu, jak i szkody powstałe w okresie konserwacji z przyczyn mających miejsce na budowie przed odbiorem robót.",
+    "whyCorrect": "W ubezpieczeniu ryzyk budowy (CAR – Contractors' All Risks) ochrona robót zasadniczo kończy się z chwilą ich odbioru. Klauzule Munich Re 003 i 004 przedłużają ją na okres konserwacji, czyli okres po odbiorze, w którym wykonawca musi usuwać usterki zgodnie z kontraktem. Zgodnie z treścią klauzuli 004 („Extended maintenance cover”) ochrona obejmuje szkody w robotach kontraktowych: po pierwsze spowodowane przez ubezpieczonych wykonawców w trakcie czynności wykonywanych w celu wypełnienia obowiązków konserwacyjnych wynikających z kontraktu, a po drugie powstałe w okresie konserwacji, jeżeli zostały spowodowane na placu budowy w okresie budowy, przed wydaniem świadectwa zakończenia robót dla danej części. Klauzula 004 łączy więc oba zakresy, dlatego prawidłowa jest opcja wskazująca łącznie oba te elementy. Węższa klauzula 003 („Maintenance visits cover”) obejmuje wyłącznie pierwszy z nich.",
+    "whyOthersWrong": {
+     "o1": "Ograniczenie ochrony do czynności wykonywanych w celu wypełnienia obowiązków konserwacyjnych z kontraktu odpowiada węższej klauzuli 003, która obejmuje wyłącznie („solely”) takie szkody. Klauzula 004 obejmuje dodatkowo szkody z przyczyn powstałych w okresie budowy, więc ta opcja sama w sobie jest niepełna.",
+     "o2": "Klauzula 004 nie obejmuje wszelkich prac konserwatorskich, serwisowych i naprawczych. Dotyczy tylko czynności wykonywanych w celu wypełnienia obowiązków konserwacyjnych z kontraktu oraz szkód z przyczyn powstałych w okresie budowy.",
+     "o3": "To tylko druga część zakresu klauzuli 004 (szkody w okresie konserwacji z przyczyn z okresu budowy, przed wydaniem świadectwa zakończenia robót). Pomija szkody wyrządzone podczas czynności konserwacyjnych, które klauzula 004 również obejmuje."
+    },
+    "sources": [
+     {
+      "act": "Munich Re – klauzula 004 Extended maintenance cover do polisy CAR (dokument udostępniony przez IMIA)",
+      "slug": null,
+      "provision": "Endorsement 004",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/004-Extended-maintenance.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Munich Re – klauzula 003 Maintenance Visits Cover (dokument udostępniony przez IMIA)",
+      "slug": null,
+      "provision": "Endorsement 003",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/003-Maintenance-Visits-1.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001989",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Instytutowa klauzula CL370 z 10/11/03 to klauzula nadrzędna (paramount), dołączana obowiązkowo do ubezpieczeń ładunków na warunkach ICC i wyłączająca szkody spowodowane skażeniem radioaktywnym oraz bronią chemiczną, biologiczną, biochemiczną i elektromagnetyczną.",
+    "whyCorrect": "Klauzula CL370 z 10.11.2003 r. zaczyna się od zastrzeżenia, że jest nadrzędna (paramount) i ma pierwszeństwo przed wszelkimi niezgodnymi z nią postanowieniami ubezpieczenia. Wyłącza szkody, odpowiedzialność i koszty spowodowane m.in. promieniowaniem jonizującym lub skażeniem radioaktywnym z paliwa i odpadów jądrowych, bronią atomową oraz bronią chemiczną, biologiczną, biochemiczną lub elektromagnetyczną. W praktyce rynku (nie jest to wymóg ustawowy) dołącza się ją jako klauzulę nadrzędną do ubezpieczeń ładunków na warunkach Institute Cargo Clauses (ICC), niezależnie od rodzaju towaru, dlatego określa się ją jako obligatoryjną.",
+    "whyOthersWrong": {
+     "o2": "Klauzula nie dotyczy szczególnego rodzaju towaru. Jej wyłączenia stosuje się do wszystkich ładunków ubezpieczanych na warunkach ICC, a nie tylko do zwierząt żywych przewożonych morzem.",
+     "o3": "Klauzula nie jest przeznaczona dla ładunków żywności. Obejmuje wszystkie ładunki ubezpieczane na warunkach ICC, bez względu na rodzaj towaru.",
+     "o4": "Klauzula nie jest ograniczona do ubezpieczeń od ryzyk wojennych i strajkowych. W praktyce rynku dołącza się ją do ubezpieczeń ładunków na warunkach ICC także wtedy, gdy obejmują one tylko zwykłe ryzyka transportowe."
+    },
+    "sources": [
+     {
+      "act": "Marsh Denmark – zbiór Institute Clauses i Joint Cargo Clauses (Institute Radioactive Contamination, Chemical, Biological, Bio-Chemical and Electromagnetic Weapons Exclusion Clause)",
+      "slug": null,
+      "provision": "Cl. 370, 10.11.2003 (klauzula nadrzędna)",
+      "url": "https://www.marsh.com/content/dam/marsh/Documents/PDF/dk/da/Institute%20Clauses%20and%20Joint%20Cargo%20Clauses.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001992",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wynagrodzenie chorobowe członka załogi jest refundowane z ubezpieczenia P&I, przy czym zobowiązania wynikające tylko z umowy załogowej, np. układu zbiorowego (CBA), są objęte ochroną wyłącznie wtedy, gdy klub P&I wcześniej zatwierdził jej warunki.",
+    "whyCorrect": "Ubezpieczenie P&I (Protection & Indemnity) to ubezpieczenie odpowiedzialności armatora, udzielane zwykle przez wzajemne kluby armatorów. Reguły Gard na 2026 r. (Rule 27.1 lit. e) wprost obejmują odpowiedzialność armatora za wypłatę wynagrodzenia (wages) choremu lub poszkodowanemu członkowi załogi. Zastrzeżenie (i) do Rule 27.1 stanowi jednak, że jeżeli odpowiedzialność wynika z umowy załogowej (crew agreement) lub innej umowy o pracę i bez jej postanowień by nie powstała, klub pokrywa ją tylko wtedy, gdy wcześniej zatwierdził te warunki. Podobne zastrzeżenie zawierają reguły UK P&I Club na 2026 r. (Rule 2 sekcja 3 – choroba członków załogi). Układ zbiorowy pracy marynarzy (Collective Bargaining Agreement, CBA) jest właśnie taką umową, więc wynagrodzenie chorobowe w nim przewidziane jest refundowane z polisy P&I, jeżeli klub zaakceptował CBA.",
+    "whyOthersWrong": {
+     "o1": "Reguły klubów P&I wprost obejmują wynagrodzenie należne choremu lub poszkodowanemu członkowi załogi (np. Gard Rules 2026, Rule 27.1 lit. e), więc twierdzenie, że P&I takiej szkody nie obejmuje, jest fałszywe.",
+     "o2": "Podstawą nie jest statut Międzynarodowej Federacji Pracowników Transportu (ITF), czyli wewnętrzny dokument federacji związków zawodowych. Klub P&I pokrywa odpowiedzialność wynikającą z prawa lub z umowy załogowej, a obowiązki czysto umowne tylko wtedy, gdy wcześniej zatwierdził ich warunki.",
+     "o4": "Dyspaszer zajmuje się rozliczeniem awarii wspólnej, czyli sporządzeniem dyspaszy (art. 255 § 1 Kodeksu morskiego). Nie decyduje o zakresie ochrony P&I ani o refundacji wynagrodzenia chorobowego, o czym rozstrzygają reguły klubu."
+    },
+    "sources": [
+     {
+      "act": "Gard – Rules for Ships 2026",
+      "slug": null,
+      "provision": "Rule 27.1 lit. e i zastrzeżenie (i)",
+      "url": "https://assets.eu.ctfassets.net/jchk06tdml2i/2zouMnhcvNPFGXbup0VjY6/5805a4d10d370ae52cf73255d77a535a/Rules_2026_Ships_.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "UK P&I Club – Rules 2026",
+      "slug": null,
+      "provision": "Rule 2, Section 3 (Illness and death of Seafarers), proviso",
+      "url": "https://www.ukpandi.com/fileadmin/uploads/ukpandi/00_Documents/Rules_and_Terms_and_Conditions/2026/Rules_2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+      "slug": "kodeks_morski",
+      "provision": "art. 255 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (Gard Rule 27.1 lit. e i zastrzeżenie (i), proviso UK P&I, art. 255 § 1 k.m. zweryfikowane)."
+    }
+   }
+  }
+ ]
+}

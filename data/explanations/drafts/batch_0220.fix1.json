@@ -1,0 +1,168 @@
+{
+ "batch": 220,
+ "questions": [
+  {
+   "id": "q_002111",
+   "finalOptionId": "o2",
+   "confidence": "medium",
+   "nonLegal": false,
+   "explanation": {
+    "summary": "Przy podróżach do lub z USA przewoźnicy objęci systemem warszawskim przyjęli w specjalnej umowie (umowie montrealskiej z 1966 r.) wyższy limit odpowiedzialności za śmierć lub uszkodzenie ciała pasażera: udowodniona szkoda, nie więcej niż 75 000 USD na pasażera.",
+    "whyCorrect": "Sama Konwencja warszawska z 1929 r. w art. 22 ust. 1 ogranicza odpowiedzialność przewoźnika wobec każdego pasażera do 125 000 franków (franków francuskich w złocie), ale pozwala podróżnemu ustalić w specjalnej umowie z przewoźnikiem wyższą granicę odpowiedzialności. Z tej możliwości skorzystano w tzw. umowie montrealskiej z 1966 r. (Agreement 18900 – porozumieniu przewoźników zatwierdzonym przez władze lotnicze USA), stosowanej do przewozów, w których miejsce wylotu, przeznaczenia lub uzgodnionego lądowania znajduje się w USA. Przepisy amerykańskie (14 CFR § 203.4) stanowiły, że udział przewoźnika w tej umowie oznacza specjalną umowę z pasażerem, zgodnie z którą limit z art. 22 ust. 1 konwencji za śmierć i obrażenia pasażera wynosi nie mniej niż 75 000 USD, a przewoźnik rezygnuje z obrony polegającej na wykazaniu, że nie zawinił. Kwota 75 000 USD obejmuje koszty prawne (koszty sądowe i zastępstwa), i to do niej – udowodniona szkoda, nie więcej niż 75 000 USD na pasażera – odnosi się pytanie. Obecnie przewozy między Polską a USA podlegają już Konwencji montrealskiej z 1999 r., ale pytanie dotyczy systemu warszawskiego.",
+    "whyOthersWrong": {
+     "o1": "Kwota 58 000 USD występuje w tym samym porozumieniu z 1966 r., ale jako limit bez kosztów prawnych, stosowany tam, gdzie sąd zasądza je osobno. Podstawowy limit, obejmujący te koszty, o który chodzi w pytaniu, to 75 000 USD.",
+     "o3": "Limit z art. 22 ust. 1 Konwencji warszawskiej wyrażony jest we frankach w złocie (125 000 franków), a dla podróży do USA przewoźnicy przyjęli wyższy limit 75 000 USD. Kwota 10 000 SDR (specjalnych praw ciągnienia – jednostki rozrachunkowej MFW) nie jest limitem przewidzianym dla tych przewozów.",
+     "o4": "Limit nie był wyrażony w euro. Kwota 100 000 kojarzy się z Konwencją montrealską z 1999 r., ale tam chodzi o 100 000 SDR (w pierwotnym brzmieniu art. 21 ust. 1) jako granicę, do której przewoźnik nie może wyłączyć ani ograniczyć odpowiedzialności, a nie o limit z Konwencji warszawskiej."
+    },
+    "sources": [
+     {
+      "act": "Konwencja o ujednostajnieniu niektórych prawideł, dotyczących międzynarodowego przewozu lotniczego, podpisana w Warszawie dnia 12 października 1929 r. (Dz.U. 1933 nr 8 poz. 49)",
+      "slug": "konwencja_warszawska",
+      "provision": "art. 22 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1933/49",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Code of Federal Regulations, Title 14, Part 203 – Waiver of Warsaw Convention liability limits and defenses (wydanie z 1.01.1999)",
+      "slug": null,
+      "provision": "14 CFR § 203.4 (c)",
+      "url": "https://www.govinfo.gov/content/pkg/CFR-1999-title14-vol4/pdf/CFR-1999-title14-vol4-part203.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Konwencja o ujednoliceniu niektórych prawideł dotyczących międzynarodowego przewozu lotniczego, sporządzona w Montrealu dnia 28 maja 1999 r. (Dz.U. 2007 nr 37 poz. 235)",
+      "slug": "konwencja_montrealska",
+      "provision": "art. 21 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2007/235",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Agreement CAB 18900 (umowa montrealska z 1966 r.), zatwierdzona zarządzeniem CAB E-23680 z 13.05.1966",
+      "slug": null,
+      "provision": "klauzula o limicie odpowiedzialności (75 000 USD z kosztami / 58 000 USD bez kosztów)",
+      "url": "https://downloads.regulations.gov/DOT-OST-1995-236-0785/attachment_1.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "UK Parliament, Historic Hansard – Air Accidents (Compensation), odpowiedź pisemna z 16.05.1966",
+      "slug": null,
+      "provision": "limit 58 000 USD, do którego można doliczyć koszty prawne",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1966/may/16/air-accidents-compensation",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Dodano, że 75 000 USD obejmuje koszty prawne; poprawiono wyjaśnienie dla 58 000 USD (to limit z tego samego porozumienia, bez kosztów); dodano źródła (porozumienie CAB 18900 – serwer zwraca 403 przy bezpośrednim pobraniu, treść klauzuli potwierdzona przez wyszukiwarkę; odpowiedź w brytyjskim parlamencie z 1966 r. – odczytana)."
+  },
+  {
+   "id": "q_002116",
+   "finalOptionId": "o4",
+   "confidence": "medium",
+   "nonLegal": true,
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn budowlanych (CPM) stosuje się zasadę proporcji, potrącenia ponoszone przez ubezpieczonego i sumę ubezpieczenia według wartości odtworzeniowej, natomiast nie stosuje się okresu wyczekiwania.",
+    "whyCorrect": "Okres wyczekiwania (karencja) to czas, w którym ochrona jeszcze nie działa lub strata nie jest liczona; w podstawowym ubezpieczeniu maszyn budowlanych CPM się go nie stosuje. CPM (Contractors’ Plant and Machinery) to ubezpieczenie maszyn i urządzeń budowlanych od utraty lub uszkodzenia, w którym odszkodowanie ustala się według wartości szkody. Przykładowo Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń budowlanych TUiR WARTA (symbol C8032, obowiązujące od 17 maja 2026 r.) przewidują sumę ubezpieczenia m.in. według wartości odtworzeniowej (§ 7 ust. 3 pkt 1), zasadę proporcji przy niedoubezpieczeniu (§ 7 ust. 10) i potrącanie franszyzy redukcyjnej z każdego odszkodowania (§ 8 ust. 6 pkt 2). Dla podstawowego zakresu ochrony warunki te nie przewidują żadnego okresu wyczekiwania.",
+    "whyOthersWrong": {
+     "o1": "Zasada proporcji, czyli zmniejszenie odszkodowania, gdy suma ubezpieczenia jest niższa od wartości maszyny (niedoubezpieczenie), jest w CPM stosowana – np. OWU WARTA C8032 przewidują ją w § 7 ust. 10, z wyjątkami z § 7 ust. 11–12.",
+     "o2": "Potrącenie z odszkodowania części szkody, którą ponosi sam ubezpieczony, jest w CPM standardem. W OWU WARTA C8032 ma ono postać franszyzy redukcyjnej kwotowej lub procentowej, potrącanej z każdego odszkodowania (§ 2 pkt 5, § 8 ust. 6 pkt 2).",
+     "o3": "Maszyny budowlane ubezpiecza się zwykle właśnie według wartości odtworzeniowej, czyli kosztu nabycia nowej maszyny tego samego rodzaju i o zbliżonych parametrach – OWU WARTA C8032 przewidują to w § 7 ust. 3 pkt 1 i definiują w § 2 pkt 29."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń budowlanych TUiR WARTA S.A., symbol C8032, obowiązujące od 17.05.2026",
+      "slug": null,
+      "provision": "§ 2 pkt 5 i 29, § 7 ust. 3 i 10–12, § 8 ust. 6 pkt 2",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_budowlanych_C8032.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Usunięto nieprawdziwe uogólnienie, że karencji nie ma w ubezpieczeniach mienia."
+  },
+  {
+   "id": "q_002117",
+   "finalOptionId": "o1",
+   "confidence": "low",
+   "nonLegal": false,
+   "explanation": {
+    "summary": "Odpowiedź oparta na brzmieniu ustawy sprzed nowelizacji z 2018 r. wskazuje próg szkody, poniżej którego zakład nie płaci (franszyza integralna), oraz pomniejszenie odszkodowania o część szkody (udział własny), ale obecnie przepisy są już inne.",
+    "whyCorrect": "Franszyza integralna to próg szkody, poniżej którego ubezpieczyciel nic nie płaci, a udział własny to część szkody, którą ponosi sam ubezpieczony. Odpowiedź odpowiada brzmieniu art. 6 sprzed nowelizacji z 2018 r.: według ust. 2 zakład odpowiadał m.in. za grad czy przymrozki wiosenne przy szkodach w plonie głównym co najmniej 10%, a za suszę – co najmniej 25% (franszyza integralna), a ust. 3 pozwalał pomniejszyć odszkodowanie o nie więcej niż 10% wartości szkód (udział własny). W dniu egzaminu (26 lutego 2019 r.) nowelizacja z 2018 r. już weszła w życie, ale jej nowy ust. 3, przewidujący przy suszy pomniejszenie o 20, 25 lub 30% sumy ubezpieczenia, stosowało się dopiero od notyfikowania Polsce pozytywnej decyzji Komisji Europejskiej. Od 1 września 2026 r. progi z ust. 2 są uchylone, a nowe pomniejszenie o 10–35% sumy ubezpieczenia (ust. 3) stosuje się od dnia ogłoszenia pozytywnej decyzji Komisji Europejskiej, którą Komisja wydała 1 października 2026 r. Według obecnego prawa żadna z odpowiedzi nie jest więc w pełni trafna.",
+    "whyOthersWrong": {
+     "o2": "Ustawa nie ograniczała się do pomniejszenia odszkodowania – przewidywała też progi szkody (10%, a przy suszy 25% plonu głównego), poniżej których zakład nie odpowiadał, czyli franszyzę integralną.",
+     "o3": "W tym zestawieniu brakuje franszyzy integralnej, czyli progów szkody z art. 6 ust. 2, które w czasie egzaminu były podstawowym ustawowym ograniczeniem odpowiedzialności.",
+     "o4": "W brzmieniu sprzed nowelizacji z 2018 r. ustawa nie przewidywała potrącenia liczonego od sumy ubezpieczenia (franszyzy redukcyjnej), lecz pomniejszenie liczone od wartości szkody. Potrącenie od sumy ubezpieczenia przy suszy wprowadziła dopiero nowelizacja z 2018 r., której stosowanie zależało od decyzji Komisji Europejskiej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich",
+      "slug": "ustawa_ubezpieczenia_upraw",
+      "provision": "art. 6 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2005/1249",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Obwieszczenie Marszałka Sejmu – tekst jednolity ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (Dz.U. 2017 poz. 2047), brzmienie sprzed nowelizacji z 2018 r.",
+      "slug": null,
+      "provision": "art. 6 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2047",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Obwieszczenie Marszałka Sejmu z dnia 22 lutego 2019 r. – tekst jednolity ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (Dz.U. 2019 poz. 477)",
+      "slug": null,
+      "provision": "art. 6 ust. 2 i 3 wraz z odnośnikiem 2",
+      "url": "https://eli.gov.pl/eli/DU/2019/477",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (Dz.U. 2026 poz. 965)",
+      "slug": null,
+      "provision": "art. 1 pkt 4, art. 6, art. 7",
+      "url": "https://eli.gov.pl/eli/DU/2026/965",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ministerstwo Rolnictwa i Rozwoju Wsi – komunikat o akceptacji przez Komisję Europejską zmian w ubezpieczeniach rolniczych (5.10.2026)",
+      "slug": null,
+      "provision": "decyzja Komisji Europejskiej z 1.10.2026",
+      "url": "https://www.gov.pl/web/rolnictwo/bruksela-zaakceptowala-zmiany-w-ubezpieczeniach-rolniczych-jest-zgoda-na-nowe-zasady-wsparcia",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia PZU Uprawy (uchwała nr UZ/213/2026 Zarządu PZU SA z 11.09.2026, stosowane do umów od 19.09.2026)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 6, § 3 ust. 6",
+      "url": "https://www.pzu.pl/_fileserver/item/1576247",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Doprecyzowano stan prawny z dnia egzaminu (nowelizacja z 2018 r. już obowiązywała, ale nowy art. 6 ust. 3 stosowano dopiero od notyfikacji decyzji KE) i skutki nowelizacji z 2026 r. (progi uchylone od 1.09.2026; potrącenie 10-35% sumy ubezpieczenia od ogłoszenia decyzji KE, wydanej 1.10.2026). Żadna opcja nie pasuje do obecnego prawa – needs_review (lawChangeSuspected)."
+  },
+  {
+   "id": "q_002118",
+   "finalOptionId": "o2",
+   "confidence": "medium",
+   "nonLegal": true,
+   "explanation": {
+    "summary": "Polisę casco statku (Hull & Machinery) rozszerza się o odpowiedzialność cywilną za zderzenia z innymi statkami przez klauzulę odpowiedzialności kolizyjnej (Collision Liability, zwaną też Running Down Clause).",
+    "whyCorrect": "Ubezpieczenie casco kadłuba i maszyn chroni sam statek przed utratą lub uszkodzeniem, czyli jest ubezpieczeniem mienia i co do zasady nie obejmuje odpowiedzialności cywilnej. Element odpowiedzialności cywilnej wprowadza do niego klauzula odpowiedzialności kolizyjnej (Collision Liability), na podstawie której ubezpieczyciel casco pokrywa odszkodowania należne właścicielom innego statku za szkody z kolizji, za którą odpowiada ubezpieczony statek. Zasady klubu P&I Gard (Rule 36 „Collision with other ships”) zakładają wprost, że taka odpowiedzialność jest przede wszystkim objęta polisami kadłubowymi (Hull Policies), a klub ochrony i odszkodowań (P&I – wzajemne ubezpieczenie OC armatorów) pokrywa tylko część nieobjętą tymi polisami, standardowo jedną czwartą, oraz nadwyżkę ponad sumę ubezpieczenia casco. Dlatego to włączenie klauzuli Collision Liability uzupełnia polisę H&M o pokrycie odpowiedzialności cywilnej.",
+    "whyOthersWrong": {
+     "o1": "Liner Negligence Clause to klauzula kadłubowa poszerzająca katalog przyczyn szkód w samym statku (m.in. szkód wynikłych z zaniedbań), więc dotyczy szkód własnych, a nie odpowiedzialności wobec osób trzecich.",
+     "o3": "Udział własny to część szkody pokrywana przez samego ubezpieczonego – zmniejsza ochronę i zwykle obniża składkę, a nie dodaje pokrycia odpowiedzialności cywilnej.",
+     "o4": "Jak wskazuje nazwa, to klauzula wyłączająca (exclusion), która ogranicza ochronę o szkody wyrządzone złośliwymi działaniami, a nie rozszerza polisy o odpowiedzialność cywilną."
+    },
+    "sources": [
+     {
+      "act": "Gard P&I – Rules, Rule 36 „Collision with other ships”",
+      "slug": null,
+      "provision": "Rule 36.2, 36.2.1, 36.2.2",
+      "url": "https://gard.no/rules-statutes-and-guidances/document/rule-36-collision-with-other-ships/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Usunięto błędne przeciwstawienie ubezpieczenia majątkowego i OC (w polskim prawie OC też jest ubezpieczeniem majątkowym)."
+  }
+ ]
+}

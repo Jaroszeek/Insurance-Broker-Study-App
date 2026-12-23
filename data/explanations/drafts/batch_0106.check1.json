@@ -1,0 +1,85 @@
+{
+ "batch": 106,
+ "results": [
+  {
+   "id": "q_001026",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: zadanie PBUK opisane jako 'likwidacja szkód spowodowanych w Polsce przez pojazdy zarejestrowane za granicą' - zbyt szeroko. Art. 122 ust. 1 pkt 3-4 obejmuje pojazdy z ważnymi dokumentami ubezpieczeniowymi zagranicznych biur oraz pojazdy z państw z art. 25 ust. 2, i chodzi o organizowanie likwidacji lub bezpośrednią likwidację.",
+   "suggestedFix": "'...i organizowanie likwidacji lub bezpośrednia likwidacja szkód spowodowanych w Polsce przez pojazdy zarejestrowane za granicą, objęte systemem Zielonej Karty lub porozumieniem między biurami (art. 122 ust. 1 pkt 3-4).'"
+  },
+  {
+   "id": "q_001037",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "(1) Błędna definicja składki przypisanej brutto: 'suma składek należnych z umów zawartych w danym okresie'. Obejmuje ona składki należne za okres także z umów zawartych wcześniej (składki regularne w ubezpieczeniach na życie). (2) 'Banki sprzedające ubezpieczenia (bancassurance) działają prawnie jako agenci' - uogólnienie; bancassurance wg PIU obejmuje też sprzedaż w formie grupowej (9% składki życiowej tego kanału w 2023 r.), gdzie bank nie działa jako agent. Odpowiedź o2 poprawna (dane za 2018 i 2021 r. potwierdzone; 2023 r. bez bezpośredniej tabeli).",
+   "suggestedFix": "(1) 'Składka przypisana brutto to składki należne zakładowi ubezpieczeń za dany okres z tytułu umów ubezpieczenia, przed odliczeniem udziału reasekuratorów.' (2) 'Kanał agencyjny jest tak duży m.in. dlatego, że banki pośredniczące w sprzedaży ubezpieczeń działają jako agenci ubezpieczeniowi; cały kanał bancassurance (obejmujący także sprzedaż grupową) odpowiadał wg PIU w 2023 r. za 15,9% składki na życie.'"
+  },
+  {
+   "id": "q_001071",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Pominięty warunek z art. 98 ust. 2: UFG zaspokaja te roszczenia, 'jeżeli roszczenia osób uprawnionych nie mogą być pokryte z aktywów stanowiących pokrycie rezerw techniczno-ubezpieczeniowych'. Tekst sugeruje, że wypłata 50% następuje po każdej upadłości.",
+   "suggestedFix": "Dodać do whyCorrect (i zaznaczyć w summary): 'Fundusz płaci, jeżeli roszczeń nie da się pokryć z aktywów stanowiących pokrycie rezerw techniczno-ubezpieczeniowych.' Zachować limit 6 zdań. Do sources dodać art. 117 ust. 2 pkt 2."
+  },
+  {
+   "id": "q_001072",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001075",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Drobne: źródło opisane polskim tytułem komunikatu PIU, a piu.org.pl/?p=15705 przekierowuje na wersję angielską. Liczby (44,2 / 16,2 / 28 mld zł; 17,9 + 10,1) potwierdzone.",
+   "suggestedFix": "Opcjonalnie podać polski URL komunikatu albo oznaczyć, że to wersja angielska."
+  },
+  {
+   "id": "q_001088",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001089",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: nieprecyzyjna definicja 'Immunitet dyplomatyczny to wyłączenie spod władzy państwa przyjmującego'. Immunitet to wyłączenie spod jurysdykcji w określonym zakresie, nie spod władzy; dyplomaci muszą przestrzegać prawa państwa przyjmującego (art. 95 nie znosi obowiązku OC). Odpowiedź o4 poprawna.",
+   "suggestedFix": "Zastąpić: 'Immunitet dyplomatyczny wyłącza w określonym zakresie jurysdykcję państwa przyjmującego, ale nie zwalnia z obowiązku przestrzegania jego prawa; tu ustawa wyłącza jedynie kontrolę i opłatę z rozdziału 6.' (pilnować limitu 6 zdań)."
+  },
+  {
+   "id": "q_001091",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Niepełna definicja wskaźnika kosztów dystrybucji (art. 3 ust. 1 pkt 21): pominięto, że to koszty akwizycji 'przyjęte przy tworzeniu produktu' (planowane, nie faktycznie poniesione) oraz że dotyczą danej umowy.",
+   "suggestedFix": "'Wskaźnik kosztów dystrybucji to wyrażony procentowo stosunek kosztów akwizycji przyjętych przy tworzeniu produktu dla danej umowy do sumy składek należnych z tej umowy w rekomendowanym minimalnym okresie jej trwania (art. 3 ust. 1 pkt 21).'"
+  },
+  {
+   "id": "q_001092",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001093",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'szkód z art. 123, czyli szkód spowodowanych w Polsce przez pojazdy zarejestrowane za granicą' - zbyt szeroko. Art. 123 ust. 1 obejmuje tylko pojazdy z państw, których biura są sygnatariuszami Porozumienia Wielostronnego, oraz z państw, których biura zawarły umowy z PBUK, pod warunkiem ważnej Zielonej Karty.",
+   "suggestedFix": "'...w zakresie szkód z art. 123, czyli wypadków w Polsce z udziałem pojazdów z państw objętych Porozumieniem Wielostronnym albo - przy ważnej Zielonej Karcie - z państw, których biura mają z PBUK umowy o wzajemnym uznawaniu dokumentów.'"
+  }
+ ]
+}

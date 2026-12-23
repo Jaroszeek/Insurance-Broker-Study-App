@@ -1,0 +1,45 @@
+{
+ "batch": 120,
+ "results": [
+  {
+   "id": "q_001117",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Drobne: summary mówi kategorycznie 'nie pokrywa fizycznych szkód w sprzęcie', a o3 (słusznie) dopuszcza wyjątki (Hiscox: naprawa/wymiana bezużytecznych części, bricking); Hiscox to brytyjski produkt, a tekst wymienia go zaraz po 'polskich OWU'.",
+   "suggestedFix": "W summary 'zasadniczo nie pokrywa'; pisać 'brytyjska strona Hiscox'."
+  },
+  {
+   "id": "q_001118",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001119",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect i sources powołują art. 5 ust. 7a, który od 1 września 2026 r. jest uchylony (Dz.U. 2026 poz. 965, art. 1 pkt 3 lit. e: 'uchyla się ust. 6–7b', art. 7). Odroczenie z art. 6 noweli obejmuje tylko art. 5 ust. 2, 5 i 5a, nie uchylenie ust. 7a. Ust. 5 w dawnym brzmieniu nadal się stosuje.",
+   "suggestedFix": "Zmienić '(art. 5 ust. 5 i 7a)' na '(art. 5 ust. 5)'; w sources 'art. 5 ust. 5 i 10' (ewentualnie zaznaczyć, że ust. 7a uchylono od 1.09.2026)."
+  },
+  {
+   "id": "q_001126",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "whyOthersWrong o2 nie obala opcji: pytanie dotyczy ubezpieczenia kredytu EKSPORTOWEGO, a ryzyko kredytu krajowego z definicji do niego nie należy. Argument o polisach obejmujących odbiorców krajowych i zagranicznych dotyczy ubezpieczenia należności (KUKE 'Pakiet'/Europolisa), nie ubezpieczenia kredytu eksportowego, i może sugerować uczniowi, że kredyt krajowy jest w nim chroniony. Odpowiedź wg klucza jest sporna (też źródło KE wymienia ryzyko polityczne jako objęte), więc needs_review.",
+   "suggestedFix": "o2: 'Kredyt krajowy z nazwy nie należy do ubezpieczenia kredytu eksportowego, więc i ta odpowiedź może budzić wątpliwości. W praktyce jedna polisa należności może jednak obejmować odbiorców krajowych i zagranicznych, a pytanie dotyczy podziału na ryzyko handlowe i polityczne, dlatego egzamin wskazuje ryzyka polityczne.'"
+  },
+  {
+   "id": "q_001129",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

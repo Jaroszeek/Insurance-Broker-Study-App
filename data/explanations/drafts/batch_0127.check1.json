@@ -1,0 +1,85 @@
+{
+ "batch": 127,
+ "results": [
+  {
+   "id": "q_001166",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o2 twierdzi, że do ryzyka politycznego zalicza się TYLKO zwłokę dłużnika publicznego. To fałsz: § 3 pkt 1 rozp. DU/2024/1174 obejmuje też opóźnienie dłużnika prywatnego z publicznym poręczycielem lub gwarantem (a pkt 6 opóźnienie w transferze należności). Tekst nie mówi, że rozporządzenie definiuje ryzyka tylko dla ubezpieczeń gwarantowanych przez Skarb Państwa i nie używa pojęcia 'przewlekła zwłoka', tylko 'opóźnienie w spełnieniu świadczenia'. Poradnika PARP nie udało się otworzyć (blokada antybotowa), więc nie zweryfikowano go niezależnie.",
+   "suggestedFix": "o2: '...Do ryzyka politycznego trafiają szczególne przypadki, np. opóźnienie dłużnika publicznego albo dłużnika z publicznym poręczycielem lub gwarantem (§ 3 pkt 1 i 2).' W whyCorrect dodać, że rozporządzenie dotyczy ubezpieczeń eksportowych gwarantowanych przez Skarb Państwa i mówi o 'opóźnieniu w spełnieniu świadczenia'."
+  },
+  {
+   "id": "q_001169",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (odpowiedź oparta na OWU i karcie produktu Chubb; zapisy zweryfikowane w PDF).",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001170",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "o4 stwierdza jako fakt, że 'Krajowe Stowarzyszenie Biur Rachunkowych to organizacja branżowa'. Nie znaleziono takiej organizacji (wyszukiwanie), to najpewniej wymyślony dystraktor; wyjaśnienie potwierdza jej istnienie. Pozostała treść zgodna z przepisami.",
+   "suggestedFix": "o4: 'Przepisy nie przyznają żadnemu stowarzyszeniu biur rachunkowych prawa do ustalania taryf. W ubezpieczeniach obowiązkowych ustala je zakład ubezpieczeń (art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych).'"
+  },
+  {
+   "id": "q_001175",
+   "ok": false,
+   "severity": "critical",
+   "answerUncertain": true,
+   "problems": "Błędne uzasadnienie. Summary: utrata danych przy utracie sprzętu nie jest objęta, 'bo szkody w rzeczach materialnych są wyłączone'. OWU Warty § 4 ust. 2 wprost mówią, że dane elektroniczne nie są dobrami materialnymi, a § 2 ust. 21 'Naruszenie danych' obejmuje kradzież i utratę danych osobowych lub informacji osób trzecich. Zgubiony lub skradziony laptop może więc uruchomić ochronę (powiadomienia, odpowiedzialność). Zdanie, że to 'ryzyko ubezpieczeń majątkowych, a nie polisy cyber', wprowadza w błąd i przedstawia sporną odpowiedź jako pewną (przyznają to notatki).",
+   "suggestedFix": "Napisać: typowa polisa cyber nie pokrywa samego sprzętu ani (co do zasady) odtworzenia danych utraconych wskutek jego fizycznej utraty, bo koszty odzyskania danych są związane z incydentem bezpieczeństwa (Warta § 3 ust. 2 pkt 4). Zaznaczyć, że skutki wycieku danych z utraconego laptopa (powiadomienia, roszczenia osób trzecich) mogą być objęte (Warta § 2 ust. 21) i że zakres zależy od OWU. Usunąć uzasadnienie wyłączeniem rzeczy materialnych jako przyczyną utraty danych. Status needs_review."
+  },
+  {
+   "id": "q_001176",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Stwierdzenie, że compliance officer 'pełni funkcję kierowniczą lub nadzorczą, więc należy do ubezpieczonych', jest podane jako pewnik. Żadne ze sprawdzonych OWU go nie wymienia, a zwykły pracownik jest u Chubb (pkt 3.35) i Colonnade (§ 8 pkt 30, tylko funkcja kierownicza lub określone roszczenia) ubezpieczony warunkowo. Interpretacja słowa 'wyłącznie' jest też podana jako fakt, choć pytanie jest po prostu niezręcznie sformułowane.",
+   "suggestedFix": "'Compliance officer jest zwykle ubezpieczony, jeżeli pełni w spółce funkcję kierowniczą (lub, zależnie od OWU, nadzorczą).' Ostatnie zdanie: 'Pytanie jest sformułowane niezręcznie: słowo „wyłącznie” należy rozumieć tak, że do ochrony może wystarczyć pełnienie jednej z tych ról.' Analogicznie doprecyzować o1."
+  },
+  {
+   "id": "q_001178",
+   "ok": false,
+   "severity": "critical",
+   "answerUncertain": false,
+   "problems": "Pytanie dotyczy UTRATY rzeczy, a cytowana klauzula 7 OWU OC Chubb (pkt 1) rozszerza ochronę tylko o szkody polegające na uszkodzeniu lub zniszczeniu mienia; utraty (np. kradzieży) nie obejmuje. Wyjaśnienie przedstawia ją jako dowód, że utratę można w ten sposób ubezpieczyć.",
+   "suggestedFix": "Napisać, że standardowy zakres wyłącza mienie w pieczy lub pod kontrolą (§ 4 ust. 2 pkt 7), a rozszerzenie może je włączyć. Dodać, że zakres klauzuli trzeba sprawdzić: np. klauzula 7 Chubb obejmuje tylko uszkodzenie i zniszczenie, więc dla utraty (zaginięcia, kradzieży) potrzebne jest rozszerzenie, które wprost obejmuje utratę (np. klauzula OC hotelu za rzeczy wniesione). Poprawić też o4."
+  },
+  {
+   "id": "q_001181",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "o3: cytowane wyłączenie § 7 ust. 1 pkt 6 (zapadanie/osuwanie ziemi, uderzenie pojazdu) nie obejmuje wpadnięcia maszyny do wykopu. OWU Chubb § 5 ust. 1 obejmują 'wszelkie szkody' ze zdarzeń losowych, zdefiniowanych jako zewnętrzne i nagłe (§ 2 ust. 8), z zastrzeżeniem wyłączeń. Sugestia, że te OWU wyłączają taki wypadek, jest nieuprawniona, a opis 'tylko przyczyny tkwiące w maszynie lub obsłudze' nie zgadza się z cytowanym wzorcem.",
+   "suggestedFix": "o3: 'Wpadnięcie do wykopu to wypadek z przyczyny zewnętrznej. W typowym podziale rynkowym takie ryzyko maszyn na placu budowy pokrywa ubezpieczenie sprzętu i maszyn budowlanych (CPM), a ubezpieczenie od awarii skupia się na przyczynach wewnętrznych i błędach obsługi. Niektóre OWU są sformułowane szerzej.' Usunąć powołanie na § 7 ust. 1 pkt 6 jako wyłączenie tego zdarzenia; w whyCorrect napisać 'przede wszystkim' przed przyczynami wewnętrznymi."
+  },
+  {
+   "id": "q_001182",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001183",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001185",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Summary utożsamia kabotaż z przewozem 'między punktami położonymi poza jego krajem'. To fałszywa równoważność: obejmuje też przewóz między dwoma różnymi państwami obcymi (cross-trade), który kabotażem nie jest. Wyjaśnienie nie ostrzega, że treść prawidłowej odpowiedzi jest uproszczona (jest to tylko w notatkach).",
+   "suggestedFix": "Summary: 'Kabotaż to przewóz między miejscami położonymi w jednym państwie, wykonywany przez przewoźnika z siedzibą w innym państwie.' W whyCorrect dodać: 'Treść odpowiedzi jest uproszczona: oba punkty muszą leżeć w tym samym obcym państwie, a przewóz między dwoma różnymi obcymi państwami to nie kabotaż.'"
+  }
+ ]
+}

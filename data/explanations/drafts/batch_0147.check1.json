@@ -1,0 +1,85 @@
+{
+ "batch": 147,
+ "results": [
+  {
+   "id": "q_001368",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o3: '§ 4 ust. 23 wyłącza „wszelkie straty handlowe”' to błędne odczytanie OWU Warty C8401. Pkt 23 (nagłówek 'Straty handlowe, utrata Wartości pieniężnych i rabaty') wyłącza 'wszelkich strat handlowych, zobowiązań handlowych lub zmiany wartości rachunków', czyli straty z obrotu/transakcji na rachunkach, a nie spadek sprzedaży. Uczący się uzna, że polisa cyber nie pokrywa utraconej sprzedaży z mocy tego wyłączenia.",
+   "suggestedFix": "Usunąć z o3 fragment o § 4 ust. 23 (i z sources 'ust. 23'). Zostawić: utracony dochód tylko jako przerwa w działalności po okresie wyczekiwania (§ 2 ust. 41), bez strat z niekorzystnych warunków biznesowych i utraty rynku."
+  },
+  {
+   "id": "q_001370",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: zdanie 'Te wyłączenia stoją w § 7, a nie w § 8, który zawiera wyłączenia możliwe do zniesienia klauzulami dodatkowymi' sugeruje, że wyłączeń z § 7 nie można znieść klauzulą. Fałsz: Klauzula nr 6 ust. 7 tych samych OWU wyłącza stosowanie wyłączenia z rękojmi/gwarancji (§ 7 pkt 33, wymienionego w whyCorrect); także Klauzula nr 9 ust. 3 znosi § 7 pkt 11.",
+   "suggestedFix": "Usunąć to zdanie."
+  },
+  {
+   "id": "q_001371",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o4: 'Ryzyko przechodzi więc na kupującego najpóźniej ze wszystkich reguł' - nieprawda. W DPU dostawa (i przejście ryzyka) następuje dopiero po rozładunku w miejscu przeznaczenia, a w DDP (i DAP) przed rozładunkiem, więc w DPU ryzyko przechodzi później.",
+   "suggestedFix": "'W regule Delivered Duty Paid sprzedający ponosi koszty i ryzyka aż do postawienia towaru do dyspozycji kupującego w miejscu przeznaczenia, łącznie z odprawą importową i cłem. Ryzyko przechodzi więc na kupującego dopiero na końcu drogi, czyli dużo później niż w Ex Works.'"
+  },
+  {
+   "id": "q_001372",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001374",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "1) Tekst przedstawia relację 'szerszy' jako pewną, choć żaden przepis jej nie określa, a pojęcia się krzyżują (przewoźnik umowny/czarterujący nie musi być armatorem); klucz KNF to 'tożsame'. 2) whyCorrect definiuje przewoźnika morskiego tylko jako przewożącego rzeczy (art. 103), pomijając przewoźnika pasażerów (art. 172 § 1), a summary mówi tylko o przewozie ładunku. 3) 'Żegluga handlowa obejmuje...' przypisane art. 3 § 2, który definiuje morski statek handlowy, nie żeglugę. 4) 'Ustawa ... oddaje tę relację w grupie 12' - przesada: ta sama formuła 'łącznie z ubezpieczeniem odpowiedzialności przewoźnika' jest w grupach 10 i 11 i nie definiuje relacji armator/przewoźnik.",
+   "suggestedFix": "Napisać, że to najlepsza z dostępnych odpowiedzi (uproszczenie): przewoźnik może nie być armatorem. Definicja przewoźnika: strona umowy przewozu ładunku (art. 103) albo pasażera (art. 172 § 1). 'Morskim statkiem handlowym jest statek używany m.in. do przewozu, rybołówstwa, holowania, ratownictwa (art. 3 § 2)'. Grupę 12 opisać tylko jako zgodną z takim ujęciem: OC przewoźnika mieści się w grupie OC za żeglugę."
+  },
+  {
+   "id": "q_001375",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o4: 'Szkody doznane bez związku z pracą nie rodzą odpowiedzialności pracodawcy' - fałszywe uogólnienie. Pracodawca może odpowiadać wobec pracownika na zasadach ogólnych (jak wobec osoby trzeciej) także za szkody niezwiązane z obowiązkami; klauzula OC pracodawcy ich po prostu nie dotyczy.",
+   "suggestedFix": "'Klauzula obejmuje tylko szkody osobowe w następstwie wypadku przy pracy. Szkody bez związku z wykonywaniem obowiązków nie są takim wypadkiem, więc klauzula ich nie dotyczy; ewentualną odpowiedzialność pracodawcy za nie ocenia się na zasadach ogólnych, a własne skutki wypadków pracownik może ubezpieczyć np. w NNW.'"
+  },
+  {
+   "id": "q_001376",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001378",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001380",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001382",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

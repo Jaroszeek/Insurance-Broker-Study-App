@@ -1,0 +1,58 @@
+{
+ "batch": 89,
+ "questions": [
+  {
+   "id": "q_000824",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn od awarii sumę ubezpieczenia ustala się co do zasady według wartości odtworzeniowej (nowej), czyli kosztu zakupu nowej maszyny tego samego typu i o zbliżonych parametrach.",
+    "whyCorrect": "W ubezpieczeniu maszyn od awarii suma ubezpieczenia ma odpowiadać temu, ile kosztowałaby dzisiaj nowa maszyna tego samego rodzaju. Na przykład OWU Chubb (I/2026) w § 8 ust. 2 stanowią, że suma ubezpieczenia jest określona według wartości odtworzeniowej (nowej). § 2 ust. 7 pkt 1 definiuje tę wartość jako koszt zakupu lub wytworzenia nowego przedmiotu tego samego rodzaju i typu, o tych samych lub najbardziej zbliżonych parametrach, powiększony o koszty transportu, montażu i opłat (np. cła). Jeśli suma jest niższa niż ta wartość, odszkodowanie zmniejsza się proporcjonalnie, z tolerancją 10% (§ 16 ust. 2). Zaniżona suma oznacza więc niedoubezpieczenie, czyli sumę ubezpieczenia niższą od wartości mienia przyjętej w umowie (tu od wartości odtworzeniowej). Suma w wartości nowej nie gwarantuje jednak wypłaty na zakup nowej maszyny, bo według tych OWU przy szkodzie całkowitej wysokość szkody ustala się jako wartość rzeczywistą, czyli z uwzględnieniem zużycia (§ 15 ust. 2).",
+    "whyOthersWrong": {
+     "o1": "Wartość rynkowa używanej maszyny jest zwykle niższa od wartości nowej, więc nie jest właściwą podstawą sumy ubezpieczenia. Według OWU Chubb suma niższa od wartości odtworzeniowej (nowej) o więcej niż 10% powoduje proporcjonalne obniżenie odszkodowania.",
+     "o2": "Wartość księgowa brutto z definicji nie uwzględnia amortyzacji (rozłożonego w czasie odpisywania kosztu maszyny). Po odjęciu odpisów amortyzacyjnych otrzymuje się wartość księgową netto, zwykle znacznie niższą od kosztu nowej maszyny, więc suma ustalona w ten sposób prowadziłaby do niedoubezpieczenia.",
+     "o4": "Wartość księgowa brutto (cena nabycia bez odpisów amortyzacyjnych) bywa w niektórych OWU dopuszczana jako zamienna podstawa, ale odpowiada historycznej cenie zakupu, a nie obecnemu kosztowi nowej maszyny. Przy wzroście cen lub dla starszych maszyn może być za niska. Wzorcową podstawą jest wartość odtworzeniowa (nowa), czyli aktualny koszt nowej maszyny o podobnych parametrach."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 8 ust. 2; § 2 ust. 7 pkt 1; § 16 ust. 2; § 15 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Dokument zawierający informacje o produkcie ubezpieczeniowym: Ubezpieczenie maszyn od awarii (do OWU Maszyn od Awarii przyjętych uchwałą nr GNL/ob./7/12/2021 z 17.12.2021, obowiązujących od 20.01.2022)",
+      "slug": null,
+      "provision": "sekcja o sumie ubezpieczenia",
+      "url": "https://www.generali.pl/media/karta_produktu_generali_ubezpieczenie_maszyn_od_awarii_1012021_58269df78d.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Dodano zastrzeżenie, że przy szkodzie całkowitej OWU Chubb liczą wartość rzeczywistą (§ 15 ust. 2); usunięto sugestię, że suma w wartości nowej zapewnia zakup nowej maszyny; poprawiono nazwę Chubb (Spółka Europejska, nie sp. z o.o.). Zweryfikowano w PDF OWU."
+  },
+  {
+   "id": "q_000835",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Ubezpieczenie utraty zysku (Business Interruption) w standardowym ujęciu działa tylko wtedy, gdy przerwę w działalności i utratę zysku lub wzrost kosztów spowodowała szkoda materialna w mieniu objęta ubezpieczeniem mienia.",
+    "whyCorrect": "Ubezpieczenie utraty zysku jest dodatkiem do ubezpieczenia mienia i zakłada wcześniejszą szkodę fizyczną w majątku firmy (tzw. warunek szkody materialnej, ang. material damage proviso). Na przykład OWU Chubb (I/2026) w § 5 ust. 2 wymieniają warunki konieczne, które muszą być spełnione łącznie. Przerwa lub zakłócenie działalności musi powstać na skutek szkody w mieniu, spowodowanej zdarzeniem losowym w miejscu i okresie ubezpieczenia (pkt 1). Ubezpieczający musi też mieć w dniu szkody ważną umowę ubezpieczenia mienia, która tę szkodę obejmuje (pkt 2). Sama strata jest zdefiniowana jako nieosiągnięty zysk brutto albo zwiększone koszty działalności powstałe na skutek szkody w mieniu (§ 2 ust. 1 pkt 14).",
+    "whyOthersWrong": {
+     "o1": "Czysta strata finansowa to strata, która nie wynika ani ze szkody na osobie, ani ze szkody w mieniu. Ubezpieczenie utraty zysku jej nie pokrywa, bo wymaga szkody materialnej objętej ubezpieczeniem mienia (§ 5 ust. 2 pkt 1 i 2 OWU Chubb).",
+     "o2": "Ten opis jest niepełny: mówi o dowolnej szkodzie, a pomija kluczowy warunek. Musi to być szkoda materialna w mieniu, objęta ważną umową ubezpieczenia mienia (§ 5 ust. 2 pkt 2 OWU Chubb). Przerwa z innej przyczyny, np. z powodu szkody nieobjętej ubezpieczeniem mienia, nie uruchamia ochrony.",
+     "o4": "Samo zdarzenie losowe, które podnosi koszty działalności, nie wystarcza. Zdarzenie musi wywołać szkodę w ubezpieczonym mieniu, a ta szkoda musi spowodować przerwę lub zakłócenie działalności (§ 5 ust. 2 pkt 1 OWU Chubb)."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Utraty Zysku (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 5 ust. 2 pkt 1 i 2; § 2 ust. 1 pkt 3 i 14; § 3 ust. 1",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Poprawiono nazwę Chubb w źródle (Spółka Europejska, nie sp. z o.o.); w summary dodano „w standardowym ujęciu”."
+  }
+ ]
+}

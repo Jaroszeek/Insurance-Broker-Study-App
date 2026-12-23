@@ -1,0 +1,85 @@
+{
+ "batch": 130,
+ "results": [
+  {
+   "id": "q_001228",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001229",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001230",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001235",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001238",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001239",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001241",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001247",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Zbyt szerokie uogólnienie limitu 2000 zł. Wg § 28 ust. 2 OWU PZU Wojażer limit dotyczy tylko leczenia stomatologicznego przy nagłych ostrych stanach zapalnych i bólowych i nie obejmuje leczenia wymagającego hospitalizacji; leczenie po nieszczęśliwym wypadku (§ 25 ust. 1 pkt 4) nie ma tego limitu. Tymczasem summary (leczenie w nagłych przypadkach do osobnego limitu), o1 (leczenie stomatologiczne ma osobny limit, więc nie jest pokrywane do pełnej sumy) i o4 (działa do limitu) obejmują limitem całą stomatologię.",
+   "suggestedFix": "summary: 'W typowym ubezpieczeniu podróżnym leczenie stomatologiczne jest pokrywane tylko w nagłych przypadkach, a przy ostrym stanie bólowym zwykle do osobnego limitu w ramach sumy ubezpieczenia kosztów leczenia.' o1: 'Leczenie ostrych stanów zapalnych i bólowych ma w OWU osobny, niski limit w ramach sumy ubezpieczenia (w PZU Wojażer maks. 2000 zł, chyba że potrzebna jest hospitalizacja – § 28 ust. 2), więc stomatologia nie jest co do zasady pokrywana do pełnej sumy.' o4: zamienić 'i działa do limitu' na 'a przy ostrych stanach bólowych działa zwykle do limitu'."
+  },
+  {
+   "id": "q_001250",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Błędna definicja w nawiasie: 'Spółki niemające osobowości prawnej to spółki osobowe, np. jawna, partnerska czy komandytowa'. Kategoria ta obejmuje także spółkę cywilną, która nie jest spółką osobową w rozumieniu KSH (spółkami osobowymi są jawna, partnerska, komandytowa i komandytowo-akcyjna). Reszta zgodna z art. 44 ust. 3.",
+   "suggestedFix": "Zastąpić zdanie: 'Spółki niemające osobowości prawnej to spółka cywilna oraz spółki osobowe, np. jawna, partnerska czy komandytowa.'"
+  },
+  {
+   "id": "q_001259",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'Poza tymi wyłączeniami ubezpieczenie obejmuje wszystkie szkody' – 'te' wyłączenia to trzy wymienione (pkt 1, 3, 4), a § 2 ust. 2 ma jeszcze pkt 2 (szkody wyrządzone po skreśleniu z listy rzeczników lub w okresie zawieszenia prawa do wykonywania zawodu). § 2 ust. 3 mówi też o wszystkich szkodach 'w zakresie, o którym mowa w ust. 1', a to zastrzeżenie pominięto. Uczący się uzna, że poza trzema wyłączeniami nie ma innych.",
+   "suggestedFix": "Ostatnie zdanie: 'Rozporządzenie wyłącza też szkody wyrządzone po skreśleniu z listy rzeczników patentowych lub w okresie zawieszenia prawa do wykonywania zawodu (pkt 2, z wyjątkiem następstw wcześniejszego wykonywania zawodu), a poza wyłączeniami z § 2 ust. 2 ubezpieczenie obejmuje wszystkie szkody w swoim zakresie, bez możliwości umownego ograniczenia odpowiedzialności ubezpieczyciela (§ 2 ust. 3).' Aby zmieścić się w 6 zdaniach, można dodać to jako jedno zdanie (razem będzie 5)."
+  }
+ ]
+}

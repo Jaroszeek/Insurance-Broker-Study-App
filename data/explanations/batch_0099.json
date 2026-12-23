@@ -1,0 +1,531 @@
+{
+ "batch": 99,
+ "questions": [
+  {
+   "id": "q_000868",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Podstawowym składnikiem odszkodowania z ubezpieczenia utraty zysku (BI) jest iloczyn wskaźnika zysku brutto i spadku obrotu w okresie odszkodowawczym, tu: 20% × (25% × 20 mln zł) = 1 mln zł.",
+    "whyCorrect": "Ubezpieczenie BI (business interruption, utraty zysku) chroni zysk brutto, czyli zysk wraz z kosztami stałymi, który firma traci przez przerwę w działalności po szkodzie w mieniu. Według OWU ubezpieczenia utraty zysku PZU (§ 12 ust. 1 pkt 1) podstawowy składnik szkody to iloczyn wskaźnika zysku brutto i kwoty, o jaką obrót w okresie odszkodowawczym spadł w stosunku do obrotu standardowego, czyli obrotu z analogicznego okresu przed szkodą; tak samo liczy go § 17 ust. 1 pkt 1 OWU Compensy. Obrót standardowy za 12 miesięcy wynosi 20 mln zł, więc spadek o 25% oznacza utratę 5 mln zł obrotu. Wskaźnik zysku brutto (procentowy udział zysku brutto w obrocie) wynosi 20%, zatem przy założeniu, że szkoda z trzęsienia ziemi jest objęta ochroną, odszkodowanie to 5 mln zł × 20% = 1 mln zł. Do tej kwoty mogą dojść uzasadnione koszty ograniczania spadku obrotu i zwiększone koszty działalności (§ 12 ust. 1 pkt 2 i ust. 2 OWU PZU), a odejmuje się koszty zaoszczędzone dzięki przerwie (§ 12 ust. 3), ale pytanie nie podaje żadnych takich kwot. Spadek obrotu trwał 12 miesięcy, więc mieści się w całości w 12-miesięcznym okresie odszkodowawczym.",
+    "whyOthersWrong": {
+     "o2": "Kwota 2 mln zł nie wynika z formuły BI dla danych z pytania: wymagałaby spadku obrotu o 10 mln zł (czyli o 50%) albo wskaźnika zysku brutto 40%. Przy spadku obrotu o 25% i wskaźniku 20% wynik wynosi 1 mln zł.",
+     "o3": "4 mln zł to zysk brutto z całego rocznego obrotu (20 mln zł × 20%), który należałby się dopiero przy całkowitym wstrzymaniu sprzedaży przez 12 miesięcy. Obrót spadł tylko o 25%, więc odszkodowanie stanowi jedną czwartą tej kwoty.",
+     "o4": "5 mln zł to sam spadek obrotu (25% × 20 mln zł), a nie utracony zysk. Ubezpieczenie BI nie pokrywa utraconych przychodów, tylko utracony zysk brutto, dlatego spadek obrotu trzeba jeszcze pomnożyć przez wskaźnik zysku brutto 20%."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 Zarządu PZU SA z dnia 7 lipca 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 16 (wskaźnik zysku brutto); § 12 ust. 1–3",
+      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia oraz utraty zysku Compensa TU S.A. Vienna Insurance Group (uchwała nr 14/03/2025, w życie od 01.04.2025; plik oznaczony na wiener.pl jako aktualny)",
+      "slug": null,
+      "provision": "§ 17 ust. 1 pkt 1",
+      "url": "https://wiener.pl/sites/default/files/files-ubezpieczenia-korpo-majatkowe/mienia-i-utraty-zysku/owu_mienie_i_utrata_zysku_01_04_2026.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Rachunek poprawny; § 2 ust. 1 i § 12 ust. 1-3 OWU utraty zysku PZU (UZ/137/2026) oraz § 17 ust. 1 pkt 1 OWU Compensy sprawdzone w PDF."
+    }
+   }
+  },
+  {
+   "id": "q_000871",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe OC firmy audytorskiej nie obejmuje szkód w rzeczach (uszkodzenie, zniszczenie, utrata) wyrządzonych osobom bliskim ubezpieczonego, w tym małżonkowi, powinowatemu w tej samej linii lub stopniu i osobie w stosunku przysposobienia, więc wszystkie trzy opisane szkody są wyłączone.",
+    "whyCorrect": "Zgodnie z § 2 ust. 2 pkt 1 rozporządzenia Ministra Rozwoju i Finansów z 7 listopada 2017 r. ubezpieczenie OC firmy audytorskiej nie obejmuje szkód polegających na uszkodzeniu, zniszczeniu lub utracie rzeczy, wyrządzonych przez ubezpieczonego małżonkowi, wstępnemu (np. rodzicom), zstępnemu (np. dzieciom), rodzeństwu, powinowatemu w tej samej linii lub stopniu (powinowactwo to więź z krewnymi małżonka, np. z teściami), osobie pozostającej w stosunku przysposobienia (adopcji) oraz jej małżonkowi, a także osobie we wspólnym pożyciu. Wyłączenie dotyczy każdej z trzech postaci szkody rzeczowej: uszkodzenia, zniszczenia i utraty. Zniszczenie rzeczy małżonka, utrata rzeczy powinowatego w tej samej linii oraz utrata rzeczy osoby w stosunku przysposobienia mieszczą się więc w tym samym wyłączeniu. Dlatego prawidłowa jest odpowiedź, że wszystkie wymienione szkody zostały wyłączone z ochrony.",
+    "whyOthersWrong": {
+     "o1": "Zniszczenie rzeczy małżonka rzeczywiście jest wyłączone, ale słowo „jedynie” czyni tę odpowiedź błędną. Ten sam § 2 ust. 2 pkt 1 wyłącza także utratę rzeczy powinowatego w tej samej linii i osoby pozostającej w stosunku przysposobienia.",
+     "o2": "Utrata rzeczy powinowatego w tej samej linii jest wyłączona, ale nie „wyłącznie” ona. Tym samym przepisem wyłączone są także szkody w rzeczach małżonka i osoby pozostającej w stosunku przysposobienia.",
+     "o3": "Utrata rzeczy osoby pozostającej w stosunku przysposobienia jest wyłączona, ale nie „jedynie” ona. § 2 ust. 2 pkt 1 wyłącza również zniszczenie rzeczy małżonka i utratę rzeczy powinowatego w tej samej linii."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej (Dz.U. 2017 poz. 2074)",
+      "slug": "rozp_2017_2074",
+      "provision": "§ 2 ust. 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2074",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 2 ust. 2 pkt 1 rozporządzenia MRiF z 7.11.2017 (Dz.U. 2017 poz. 2074) jest w mocy, bez zmian, i brzmi tak, jak podano. Wyjaśnienie nie odwołuje się do liter odpowiedzi."
+    }
+   }
+  },
+  {
+   "id": "q_000872",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na życie i dożycie umowa może przewidywać dla ubezpieczonego udział w zysku z inwestowania rezerw techniczno-ubezpieczeniowych, o czym wprost mówi ustawa o działalności ubezpieczeniowej i reasekuracyjnej.",
+    "whyCorrect": "Ubezpieczenie na życie i dożycie ma element oszczędnościowy: zakład gromadzi rezerwy techniczno-ubezpieczeniowe (środki na przyszłe świadczenia) i inwestuje je. Art. 20 ust. 1 pkt 3 ustawy o działalności ubezpieczeniowej i reasekuracyjnej wymaga, by w ubezpieczeniach na życie (dział I załącznika do ustawy) umowa określała zasady ustalania świadczeń, w szczególności sposób kalkulacji i przyznawania premii, rabatów i udziału w zyskach ubezpieczonego. Art. 20 ust. 4 nakazuje zakładowi informować ubezpieczającego co najmniej raz w roku o wartości premii, „jeżeli umowa ubezpieczenia uwzględnia udział w zysku z inwestowania rezerw techniczno-ubezpieczeniowych dla celów rachunkowości”. Taki udział w zysku jest więc dodatkową korzyścią ponad gwarantowaną sumę ubezpieczenia, przewidzianą wprost w ustawie.",
+    "whyOthersWrong": {
+     "o2": "Dywidendę wypłaca zakład ubezpieczeń działający jako spółka akcyjna swoim akcjonariuszom z podziału zysku spółki, a nie klientom z tytułu umowy. Ustawa przewiduje dla ubezpieczonego udział w zysku z inwestowania rezerw, a nie w dywidendzie.",
+     "o3": "Combined ratio (wskaźnik mieszany) to miara rentowności działalności ubezpieczeniowej, głównie majątkowej: stosunek odszkodowań i kosztów do składki. Jest to wskaźnik, a nie kwota do podziału, więc nie może być przedmiotem „udziału” ubezpieczonego.",
+     "o4": "Zwrot nadpłaconego podatku dochodowego dotyczy rozliczeń samego zakładu ubezpieczeń z urzędem skarbowym i nie jest elementem umowy ubezpieczenia na życie. Żaden przepis nie przewiduje takiej korzyści dla ubezpieczonego."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 20 ust. 1 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 20 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Art. 20 ust. 1 pkt 3 i ust. 4 UDUiR zacytowano wiernie. Nowelizacje DU/2026/176, DU/2026/644 i DU/2026/846 nie zmieniają art. 20. Drobne: końcowe „dodatkową korzyścią …, przewidzianą wprost w ustawie” może sugerować, że ustawa przyznaje udział w zysku. Ustawa tylko wymienia go jako możliwy element umowy (wymóg, by umowa określała zasady jego ustalania, i obowiązek informacyjny)."
+    }
+   }
+  },
+  {
+   "id": "q_000874",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu CAR/EAR sumę ubezpieczenia wznoszonego obiektu ustala się według całkowitej (pełnej) wartości prac określonej w kontrakcie.",
+    "whyCorrect": "Ubezpieczenie CAR/EAR (ubezpieczenie wszystkich ryzyk budowy i montażu) chroni obiekt w trakcie jego wznoszenia, więc jego wartość wyznacza umowa o roboty, czyli kontrakt, a nie wycena gotowego budynku. Według § 8 ust. 2 pkt 1 OWU CAR/EAR PZU suma ubezpieczenia prac budowlano-montażowych ustalana jest według całkowitej wartości tych prac określonej w kontrakcie, powiększonej o wartość materiałów i urządzeń dostarczonych przez inwestora do wbudowania. Podobnie § 8 ust. 2 pkt 1 OWU robót budowlano-montażowych Compensy (dawniej Wiener) wymaga, by suma odpowiadała pełnej wartości kontraktu przewidywanej na dzień zakończenia jego realizacji, wraz z materiałami dostarczonymi przez zamawiającego. Dzięki temu suma odpowiada temu, ile kosztowałoby ponowne wykonanie zniszczonych robót na warunkach kontraktu.",
+    "whyOthersWrong": {
+     "o1": "Wartość odtworzeniowa (koszt odbudowy lub zakupu nowego przedmiotu) to typowa podstawa sumy ubezpieczenia istniejących budynków i maszyn w ubezpieczeniu mienia. W CAR/EAR obiekt dopiero powstaje, więc OWU każą przyjąć wartość kontraktu; wartość odtworzeniową nową stosują one np. do maszyn budowlanych.",
+     "o2": "Wartość rzeczywista to wartość nowego przedmiotu pomniejszona o zużycie, stosowana do mienia używanego. Wznoszony obiekt nie ma zużycia, a OWU CAR/EAR wiążą sumę ubezpieczenia z wartością kontraktu, a nie z wartością rzeczywistą.",
+     "o3": "Wartość rynkowa to cena możliwa do uzyskania przy sprzedaży, zależna m.in. od lokalizacji i popytu. Nie odpowiada kosztowi ponownego wykonania zniszczonych robót, dlatego OWU CAR/EAR jej nie stosują."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 ze zm., ostatnia zmiana uchwałą nr UZ/430/2015 z dnia 23 grudnia 2015 r.)",
+      "slug": null,
+      "provision": "§ 8 ust. 2 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1505235",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia robót budowlano-montażowych Compensa TU S.A. Vienna Insurance Group (uchwała Zarządu Compensy nr 01/07/2024, w życie od 1 lipca 2024 r.)",
+      "slug": null,
+      "provision": "§ 8 ust. 2 pkt 1",
+      "url": "https://wiener.pl/sites/default/files/files-ubezpieczenia-korpo-majatkowe/budowlanomontazowe/owu_robot_budowlano_montazowych_01072024.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzone w PDF-ach: § 8 ust. 2 pkt 1 OWU CAR/EAR PZU (całkowita wartość prac określona w kontrakcie wraz z materiałami inwestora) i § 8 ust. 2 pkt 1 OWU Compensy nr 01/07/2024 (pełna wartość kontraktu na dzień zakończenia realizacji). Wartość nowa odtworzeniowa dla maszyn budowlanych jest w § 8 ust. 2 pkt 3 OWU PZU."
+    }
+   }
+  },
+  {
+   "id": "q_000876",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Maszyny i urządzenia ubezpiecza się od kradzieży z włamaniem i rabunku zazwyczaj w systemie na pierwsze ryzyko, bo jedna kradzież rzadko obejmuje całe mienie.",
+    "whyCorrect": "W systemie na pierwsze ryzyko suma ubezpieczenia odpowiada przewidywanej maksymalnej szkodzie z jednego zdarzenia, a nie pełnej wartości mienia, i nie stosuje się zasady proporcji (zmniejszenia odszkodowania przy niedoubezpieczeniu). Przy kradzieży sprawca zwykle zabiera tylko część maszyn i wyposażenia, więc opłacanie składki od pełnej ich wartości byłoby nieuzasadnione. Tak ujmują to OWU: § 7 ust. 1 pkt 2 lit. a OWU mienia od wszystkich ryzyk PZU pozwala ubezpieczyć maszyny, urządzenia i wyposażenie na pierwsze ryzyko wyłącznie w odniesieniu do ryzyka kradzieży z włamaniem i rabunku, a od pozostałych zdarzeń ubezpiecza się je na sumy stałe. Podobnie OWU mienia oraz utraty zysku Compensy (§ 6 ust. 7–8 i § 9 ust. 4 pkt 2) obejmują kradzież z włamaniem, rozbój i wandalizm limitami ustalanymi w systemie na pierwsze ryzyko.",
+    "whyOthersWrong": {
+     "o2": "System sum stałych (suma równa pełnej wartości mienia, z zasadą proporcji przy niedoubezpieczeniu) jest typowy dla ubezpieczenia maszyn od ognia i innych żywiołów. Niektóre OWU kradzieżowe (np. § 7 ust. 1 OWU PZU) dopuszczają go także przy kradzieży, ale nie jest to rozwiązanie zwyczajowe, bo wymaga ubezpieczenia pełnej wartości mienia, którego złodziej zwykle nie wyniesie w całości.",
+     "o3": "OWU przewidują trzy systemy ustalania sum: sumy stałe, sumy zmienne i pierwsze ryzyko (np. § 9 ust. 1 OWU Compensy). „Solidarnych sum stałych” wśród nich nie ma, więc ta odpowiedź łączy pojęcia w sposób mylący.",
+     "o4": "System sum zmiennych stosuje się do mienia, którego wartość w ciągu roku się waha, przede wszystkim do środków obrotowych (zapasów), z deklarowaniem ich wartości w okresie ubezpieczenia. Maszyny i urządzenia to środki trwałe o stosunkowo stałej wartości, więc tego systemu się do nich nie stosuje (§ 9 ust. 3 OWU Compensy wymienia tu środki obrotowe i ruchomości osób trzecich)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/9/2016 z dnia 15 stycznia 2016 r., ze zm. uchwałą nr UZ/215/2018 z dnia 6 lipca 2018 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 2 lit. a",
+      "url": "https://www.pzu.pl/_fileserver/item/1513494",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia oraz utraty zysku Compensa TU S.A. Vienna Insurance Group (uchwała nr 14/03/2025, w życie od 01.04.2025; plik oznaczony na wiener.pl jako aktualny)",
+      "slug": null,
+      "provision": "§ 6 ust. 7–8; § 9 ust. 1, 3 i 4 pkt 2",
+      "url": "https://wiener.pl/sites/default/files/files-ubezpieczenia-korpo-majatkowe/mienia-i-utraty-zysku/owu_mienie_i_utrata_zysku_01_04_2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od kradzieży z włamaniem i rabunku PZU SA (uchwała nr UZ/9/2016 z dnia 15 stycznia 2016 r., ze zm. uchwałą nr UZ/215/2018 z dnia 6 lipca 2018 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1513505",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Cytaty sprawdzone w PDF-ach. § 7 ust. 1 pkt 2 lit. a OWU mienia od wszystkich ryzyk PZU: maszyny, urządzenia i wyposażenie na pierwsze ryzyko wyłącznie od kradzieży z włamaniem i rabunku. OWU Compensy: § 6 ust. 7–8 (limity na kradzież w systemie na pierwsze ryzyko), § 9 ust. 1 (trzy systemy), § 9 ust. 3 (sumy zmienne dla środków obrotowych i ruchomości osób trzecich). § 7 ust. 1 OWU kradzieżowych PZU dopuszcza też sumy stałe, co wyjaśnienie uczciwie przyznaje. Odpowiedź jest dobrze ugruntowana. Drobne: suma na pierwsze ryzyko jest wyczerpywana wypłatami w okresie ubezpieczenia (konsumpcja sumy, § 7 ust. 8–9 OWU PZU), czego opis „maksymalna szkoda z jednego zdarzenia” nie oddaje."
+    }
+   }
+  },
+  {
+   "id": "q_000884",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustalenia spełnienia lub nieistnienia obowiązku ubezpieczenia, także OC zarządcy nieruchomości, można dochodzić przed sądem powszechnym (art. 10 ust. 2 ustawy o ubezpieczeniach obowiązkowych).",
+    "whyCorrect": "Obowiązek OC zarządcy nieruchomości wynika z art. 186 ust. 3 ustawy o gospodarce nieruchomościami, a jego szczegółowy zakres określa rozporządzenie Ministra Finansów z 26 kwietnia 2019 r. Jest to więc ubezpieczenie obowiązkowe wynikające z odrębnej ustawy, o którym mowa w art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, i stosuje się do niego jej przepisy ogólne. Art. 10 ust. 1 tej ustawy stanowi, że obowiązek jest spełniony, gdy zawarto umowę, której czas trwania i zakres odpowiadają przepisom wprowadzającym obowiązek. Zgodnie z art. 10 ust. 2 „ustalenia spełnienia lub nieistnienia obowiązku ubezpieczenia można dochodzić przed sądem powszechnym”, czyli w drodze powództwa o ustalenie.",
+    "whyOthersWrong": {
+     "o2": "Polska Izba Ubezpieczeń to organizacja samorządu gospodarczego zakładów ubezpieczeń, a nie organ rozstrzygający spory. Przy OC zarządcy ustawa przewiduje jedynie zasięgnięcie jej opinii przed wydaniem rozporządzenia (art. 186 ust. 4 ustawy o gospodarce nieruchomościami).",
+     "o3": "Organizacja branżowa zarządców nieruchomości, taka jak wymieniona federacja, nie ma uprawnień do wiążącego ustalania, czy obowiązek ubezpieczenia istnieje lub został spełniony. Art. 10 ust. 2 ustawy o ubezpieczeniach obowiązkowych wskazuje w tej sprawie sąd powszechny.",
+     "o4": "Komisja Nadzoru Finansowego nadzoruje rynek finansowy, w tym zakłady ubezpieczeń, ale nie rozstrzyga sporów o istnienie obowiązku ubezpieczenia. Ustawa przekazuje tę kwestię sądowi powszechnemu, a nie KNF."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 10 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 sierpnia 1997 r. o gospodarce nieruchomościami (t.j. Dz.U. 2026 poz. 399)",
+      "slug": "ustawa_gospodarka_nieruchomosciami",
+      "provision": "art. 186 ust. 3 i 4",
+      "url": "https://eli.gov.pl/eli/DU/1997/741",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej zarządcy nieruchomości (Dz.U. 2019 poz. 802)",
+      "slug": "rozp_2019_802",
+      "provision": "§ 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/802",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 10 ust. 1 i 2 oraz art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783) brzmią tak, jak podano. Zmiana DU/2025/1843 nie dotyczy art. 10. Art. 186 ust. 3 i 4 UGN brzmi tak, jak podano: obowiązek OC, opinia PIU przed wydaniem rozporządzenia. Późniejsze nowelizacje UGN nie zmieniają art. 186. Rozporządzenie z 2019 r. (poz. 802) jest w mocy."
+    }
+   }
+  },
+  {
+   "id": "q_000887",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sposób przeliczania na złote minimalnej sumy gwarancyjnej wyrażonej w euro określa rozporządzenie ministra właściwego do spraw instytucji finansowych (obecnie Ministra Finansów i Gospodarki) w sprawie obowiązkowego OC podmiotów wykonujących doradztwo podatkowe: według średniego kursu euro NBP ogłoszonego po raz pierwszy w roku zawarcia umowy.",
+    "whyCorrect": "Szczegółowy zakres obowiązkowego OC doradztwa podatkowego, termin powstania obowiązku i minimalną sumę gwarancyjną (najniższą dopuszczalną wysokość sumy gwarancyjnej, czyli górnej granicy odpowiedzialności zakładu) określa rozporządzenie wydane na podstawie art. 46 ustawy o doradztwie podatkowym. Obecnie jest to rozporządzenie Ministra Finansów i Gospodarki z 25 lutego 2026 r., obowiązujące od 1 marca 2026 r. Jego § 4 ust. 1 określa minimalne sumy gwarancyjne w euro (50 000, 60 000 albo 75 000 euro na jedno zdarzenie, zależnie od rodzaju podmiotu; przejściowo, w okresie ubezpieczenia od 1 marca do 31 grudnia 2026 r., w każdym z tych przypadków 10 000 euro – § 6 ust. 1), a § 4 ust. 2 stanowi, że ich równowartość w złotych przelicza się według średniego kursu euro ogłoszonego przez Narodowy Bank Polski po raz pierwszy w roku, w którym umowa ubezpieczenia OC została zawarta. Odpowiedź wskazuje więc właściwy akt: rozporządzenie ministra kierującego działem instytucje finansowe w sprawie obowiązkowego OC doradztwa podatkowego; do 28 lutego 2026 r. było to rozporządzenie Ministra Finansów z 4 grudnia 2003 r. z tą samą zasadą przeliczania (§ 4 ust. 2), a obecnie ten minister nosi nazwę Minister Finansów i Gospodarki.",
+    "whyOthersWrong": {
+     "o2": "Nie istnieje rozporządzenie Prezesa Rady Ministrów w sprawie minimalnej sumy gwarancyjnej doradców podatkowych. Minimalną sumę i zasadę jej przeliczania zawiera rozporządzenie ministra (obecnie Ministra Finansów i Gospodarki) w sprawie obowiązkowego OC podmiotów wykonujących doradztwo podatkowe.",
+     "o3": "Ustawa o podatku dochodowym od osób fizycznych reguluje opodatkowanie dochodów, a nie zakres ani sumy gwarancyjne obowiązkowych ubezpieczeń OC. Kurs przeliczenia określa § 4 ust. 2 rozporządzenia w sprawie OC doradztwa podatkowego.",
+     "o4": "Konstytucja RP określa ustrój państwa i źródła prawa, ale nie zawiera szczegółowych zasad przeliczania kwot w euro dla ubezpieczeń obowiązkowych. Te techniczne kwestie reguluje rozporządzenie wykonawcze."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 lutego 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotów wykonujących doradztwo podatkowe (Dz.U. 2026 poz. 239)",
+      "slug": "rozp_2026_239",
+      "provision": "§ 4 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2026/239",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 lutego 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotów wykonujących doradztwo podatkowe (Dz.U. 2026 poz. 239)",
+      "slug": "rozp_2026_239",
+      "provision": "§ 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2026/239",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 lipca 1996 r. o doradztwie podatkowym (t.j. Dz.U. 2026 poz. 1274)",
+      "slug": "ustawa_doradztwo_podatkowe",
+      "provision": "art. 46",
+      "url": "https://eli.gov.pl/eli/DU/1996/475",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 lutego 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotów wykonujących doradztwo podatkowe (Dz.U. 2026 poz. 239)",
+      "slug": "rozp_2026_239",
+      "provision": "§ 6 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2026/239",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 4 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotów wykonujących doradztwo podatkowe (Dz.U. 2003 nr 211 poz. 2065; nie obowiązuje od 1 marca 2026 r.)",
+      "slug": null,
+      "provision": "§ 4 ust. 2",
+      "url": "https://eli.gov.pl/api/acts/DU/2003/2065/text.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 4 i § 6 rozp. Dz.U. 2026 poz. 239, art. 46 ustawy o doradztwie podatkowym i § 4 ust. 2 rozp. z 2003 r. (PDF z ELI) zgodne z tekstem."
+    }
+   }
+  },
+  {
+   "id": "q_000889",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Refundację grzywien i kar pieniężnych nałożonych na samego ubezpieczonego w sprawach karno-skarbowych zapewnia ubezpieczenie karno-skarbowe (ochrony prawnej), a nie ubezpieczenia OC, które pokrywają szkody wyrządzone innym.",
+    "whyCorrect": "Ubezpieczenie karno-skarbowe to rodzaj ubezpieczenia ochrony prawnej, przeznaczony głównie dla księgowych i osób odpowiedzialnych za rozliczenia finansowe firmy, które mogą osobiście odpowiadać na podstawie Kodeksu karnego skarbowego. Przykładowo OWU Allianz Skarbowy definiują wypadek ubezpieczeniowy w części ochrony prawnej (zwrotu kosztów związanych ze sprawą) jako koszty postępowania karnoskarbowego wynikające z wykonywania przez ubezpieczonego czynności księgowych lub czynności zarządczych i nadzorczych (§ 2 ust. 21). Zgodnie z § 6 ust. 3 tych OWU przedmiotem ubezpieczenia są koszty adwokata, koszty sądowe oraz – w pkt 3 – koszty grzywien, kar sądowych oraz innych kar pieniężnych. Produkt ten służy więc właśnie zwrotowi sankcji finansowych nałożonych na ubezpieczonego.",
+    "whyOthersWrong": {
+     "o1": "OC biura rachunkowego obejmuje odpowiedzialność cywilną za szkody wyrządzone w związku z prowadzeniem ksiąg (§ 2 ust. 1 rozporządzenia MF z 6 listopada 2014 r.), czyli odszkodowanie dla osób trzecich (art. 822 § 1 Kodeksu cywilnego). Grzywna lub mandat nałożone na samego ubezpieczonego nie są szkodą osoby trzeciej, więc co do zasady nie są tu objęte.",
+     "o2": "Obowiązkowe OC doradcy podatkowego obejmuje odpowiedzialność za szkody wyrządzone osobom trzecim, głównie klientom, przy wykonywaniu czynności doradztwa podatkowego (§ 2 ust. 1 rozporządzenia z 25 lutego 2026 r.). Nie służy ono zwrotowi kar nałożonych osobiście na doradcę.",
+     "o3": "Ubezpieczenie D&O (OC członków zarządu i rady nadzorczej) chroni przed roszczeniami odszkodowawczymi wobec menedżerów i pokrywa koszty obrony, a w części OWU także kary administracyjne, o ile wolno je ubezpieczyć. Grzywny i kary z prawa karnego, wykroczeń, podatkowego i Kodeksu karnego skarbowego są jednak z tej ochrony wyłączone (np. OWU D&O Warty, pkt 2.6), więc nie służy ono refundacji kar za wykroczenia skarbowe."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia Allianz Skarbowy, TUiR Allianz Polska S.A. (oznaczenie OCAS-O04 12/18; kopia archiwalna udostępniona na stronie pośrednika)",
+      "slug": null,
+      "provision": "§ 2 ust. 21; § 6 ust. 3 pkt 3",
+      "url": "https://prosteubezpieczenia.pl/ubezpieczenia/ochrona-prawna-dla-firm/dokumenty/OWU_Allianz%20Skarbowy%202019.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 6 listopada 2014 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorców wykonujących działalność z zakresu usługowego prowadzenia ksiąg rachunkowych (Dz.U. 2014 poz. 1616)",
+      "slug": "rozp_2014_1616",
+      "provision": "§ 2 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2014/1616",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 25 lutego 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotów wykonujących doradztwo podatkowe (Dz.U. 2026 poz. 239)",
+      "slug": "rozp_2026_239",
+      "provision": "§ 2 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2026/239",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia odpowiedzialności członków władz (D&O) TUiR „WARTA” S.A. (symbol C8212)",
+      "slug": null,
+      "provision": "pkt 2.6; pkt 3.1.3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Odpowiedzialnosci_Czlonkow_Wladz_C8212.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzone: OWU Allianz Skarbowy § 2 ust. 21 i § 6 ust. 3 pkt 3 (PDF pobrany z podanego URL), § 2 ust. 1 rozp. Dz.U. 2014 poz. 1616 i Dz.U. 2026 poz. 239, art. 822 § 1 KC, OWU D&O Warty C8212 pkt 2.6 i 3.1.3. Treść zgodna ze źródłami, poprzednie uwagi poprawione."
+    }
+   }
+  },
+  {
+   "id": "q_000893",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie o obowiązkowym OC komorników sądowych nie pozwala zakładowi ubezpieczeń umownie ograniczyć odpowiedzialności; jedynymi wyjątkami są szkody wyłączone w samym rozporządzeniu.",
+    "whyCorrect": "§ 2 ust. 5 rozporządzenia Ministra Finansów z 25 czerwca 2019 r. stanowi, że ubezpieczenie OC obejmuje wszystkie szkody w zakresie określonym w ust. 1–3, z zastrzeżeniem ust. 4, bez możliwości umownego ograniczenia odpowiedzialności przez zakład ubezpieczeń. Zastrzeżenie odsyła do katalogu w § 2 ust. 4, czyli do szkód w mieniu wyrządzonych osobom bliskim, pracownikowi lub asesorowi, szkód wyrządzonych po odwołaniu komornika (chyba że wynikają z czynności sprzed odwołania) oraz szkód wskutek działań wojennych, rozruchów, zamieszek i aktów terroru. Poza tym katalogiem zakład nie może zawęzić ochrony, np. przez franszyzę, udział własny czy dodatkowe wyłączenia w OWU. Ma to chronić osoby poszkodowane działaniami komornika.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie wprost wyklucza umowne ograniczenie odpowiedzialności zakładu (§ 2 ust. 5). Tym bardziej zakład nie może sam, dowolnie ustalać kwoty takiego ograniczenia.",
+     "o2": "Rozporządzenie nie przewiduje żadnego dopuszczalnego ograniczenia procentowego, np. do 10% należnego odszkodowania, co byłoby w istocie udziałem własnym, czyli procentowym potrąceniem z odszkodowania. § 2 ust. 5 wyklucza każde umowne ograniczenie odpowiedzialności zakładu.",
+     "o4": "Także ubezpieczający, czyli komornik, nie może wskazać kwoty, o którą zmniejszy się odpowiedzialność zakładu. Zakaz z § 2 ust. 5 ma charakter bezwzględny i chroni poszkodowanych."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 25 czerwca 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej komorników sądowych (Dz.U. 2019 poz. 1321)",
+      "slug": "rozp_2019_1321",
+      "provision": "§ 2 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2019/1321",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 25 czerwca 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej komorników sądowych (Dz.U. 2019 poz. 1321)",
+      "slug": "rozp_2019_1321",
+      "provision": "§ 2 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2019/1321",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. § 2 ust. 4 i 5 rozp. Dz.U. 2019 poz. 1321 zgodne z tekstem, akt obowiązuje."
+    }
+   }
+  },
+  {
+   "id": "q_000896",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Klauzula drobnych prac remontowo-budowlanych rozszerza ochronę na szkody związane z takimi pracami tylko wtedy, gdy nie wymagają one pozwolenia na budowę i nie naruszają konstrukcji nośnej ani konstrukcji dachu.",
+    "whyCorrect": "Klauzula drobnych prac remontowo-budowlanych rozszerza zakres ubezpieczenia mienia o szkody w ubezpieczonym mieniu powstałe w związku z drobnymi pracami ziemnymi i remontowo-budowlanymi prowadzonymi w miejscu ubezpieczenia przez ubezpieczającego lub na jego zlecenie. Zgodnie z pkt 1 tej klauzuli w OWU mienia od wszystkich ryzyk PZU rozszerzenie działa pod warunkiem, że prace prowadzone są w obiektach oddanych do użytkowania, nie wymagają pozwolenia na budowę i nie wiążą się z naruszeniem konstrukcji nośnej budynku lub budowli ani konstrukcji dachu. Identyczne warunki zawiera ta klauzula w OWU mienia od ognia i innych żywiołów PZU. Większe roboty, które wymagają pozwolenia lub ingerują w konstrukcję, ubezpiecza się odrębnie, np. w ubezpieczeniu CAR/EAR.",
+    "whyOthersWrong": {
+     "o1": "Klauzula nie rozszerza ochrony o katastrofę budowlaną. Przeciwnie, jej pkt 2 lit. e wprost wyłącza szkody powstałe wskutek katastrofy budowlanej, czyli samoistnego, niezamierzonego i gwałtownego zawalenia się obiektu lub jego części.",
+     "o3": "Klauzula daje ograniczoną ochronę: szkody w mieniu, na którym prowadzi się prace, pokrywa tylko do odrębnego limitu odpowiedzialności (pkt 3 lit. a i pkt 4), a wyłącza szkody typowe dla budowy, np. wskutek prac niezgodnych ze sztuką budowlaną, awarii urządzeń spowodowanych wadliwym montażem, rozruchu niezgodnego z instrukcją producenta lub dostawcy czy katastrofy budowlanej (pkt 2). Nie zastępuje więc ubezpieczenia CAR/EAR (ryzyk budowy i montażu), które obejmuje cały przedmiot kontraktu do jego pełnej wartości.",
+     "o4": "W typowym brzmieniu (np. w OWU PZU) klauzula nie uzależnia ochrony od tego, kto wykonuje prace, ani od posiadania przez wykonawcę ubezpieczenia OC: obejmuje prace prowadzone przez ubezpieczającego lub na jego zlecenie. Warunki dotyczą charakteru prac, czyli braku wymogu pozwolenia na budowę i nienaruszania konstrukcji nośnej oraz dachu."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/9/2016 z dnia 15 stycznia 2016 r., ze zm. uchwałą nr UZ/215/2018 z dnia 6 lipca 2018 r.) – Załącznik, klauzula drobnych prac remontowo-budowlanych",
+      "slug": null,
+      "provision": "klauzula drobnych prac remontowo-budowlanych, pkt 1 lit. a–b, pkt 2 lit. b–e, pkt 3–4",
+      "url": "https://www.pzu.pl/_fileserver/item/1513494",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/9/2016 z dnia 15 stycznia 2016 r., ze zm. uchwałą nr UZ/215/2018 z dnia 6 lipca 2018 r.) – Załącznik, klauzula drobnych prac remontowo-budowlanych",
+      "slug": null,
+      "provision": "klauzula drobnych prac remontowo-budowlanych, pkt 1 lit. a–b",
+      "url": "https://www.pzu.pl/_fileserver/item/1513496",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o2",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Klauzula (pkt 1-4) w obu OWU PZU sprawdzona w PDF i zgodna z wyjaśnieniem."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "batch": 198,
+ "results": [
+  {
+   "id": "q_001876",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary: „nie przekracza sumy ubezpieczenia o więcej niż ustalony w klauzuli procent (np. 130% sumy)” to błąd: przekroczenie sumy O 130% oznaczałoby próg 230%. Poprawnie (jak w whyCorrect): wartość nie przekracza 130% sumy, czyli nadwyżka najwyżej 30%. Reszta zgodna ze słownikiem PIU i § 20 ust. 2 OWU Chubb.",
+   "suggestedFix": "summary: „Klauzula leeway wyłącza stosowanie zasady proporcji przy niedoubezpieczeniu, dopóki wartość mienia w dniu szkody nie przekracza ustalonego w klauzuli procentu sumy ubezpieczenia (np. 130%).”"
+  },
+  {
+   "id": "q_001899",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001910",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Tekst przedstawia jako pewne, że przy szkodzie całkowitej proporcja niczego nie zmienia i daje sumę ubezpieczenia. To nieprawda, gdy od szkody całkowitej odejmuje się pozostałości (W=10, SU=4, pozostałości 1: proporcja 3,6 mln, bez proporcji 4 mln). Cytowane stanowisko RF mówi też, że na rynku spotyka się proporcję dla obu rodzajów szkód (i uznaje samą zasadę za niezgodną z prawem), co pominięto. § 20 ust. 2 OWU Chubb i art. 302 § 4 KM nie ograniczają proporcji do szkód częściowych, więc odpowiedź „a i b” jest broniona; o2 to ujęcie podręcznikowe.",
+   "suggestedFix": "summary/whyCorrect: proporcja może formalnie obejmować także szkodę całkowitą (tak np. OWU Chubb, art. 302 § 4 KM), ale przy całkowitym zniszczeniu bez pozostałości daje wynik równy sumie ubezpieczenia; RF wskazuje, że zależy to od OWU i że część OWU stosuje proporcję do obu rodzajów szkód. o1 i o4: zamiast „proporcja dałaby ten sam wynik” napisać „przy zniszczeniu bez pozostałości daje ten sam wynik; w ujęciu podręcznikowym praktyczne znaczenie ma przy szkodach częściowych”. Status needs_review."
+  },
+  {
+   "id": "q_001923",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": true,
+   "problems": "Tekst uczciwie zaznacza niejednoznaczność; odpowiedź opiera się wyłącznie na pisowni „franczyza”.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001973",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (klucz 7,49 mln przekracza szkodę i sumę ubezpieczenia; 7 mln poprawne)",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001988",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002012",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

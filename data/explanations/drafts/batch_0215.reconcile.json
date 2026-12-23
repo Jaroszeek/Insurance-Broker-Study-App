@@ -1,0 +1,32 @@
+{"batch": 215, "questions": [
+{"id": "q_002058", "finalOptionId": "o1", "verdict": "key_disputed", "lawChange": null,
+"explanation": {
+"summary": "Ubezpieczenie maszyn od awarii (MB) chroni przed nagłymi szkodami m.in. z błędów projektu, montażu i obsługi, natomiast szkody pożarowe są z niego standardowo wyłączone.",
+"whyCorrect": "Ogień to podstawowe wyłączenie MB: klasyczne warunki (Berjaya Sompo EMB0324, wyłączenie 3) nie obejmują pożaru ani jego gaszenia. Tak samo stanowią polskie OWU (ogólne warunki ubezpieczenia): Chubb I/2026 w § 7 ust. 1 pkt 5 i InterRisk 02.2026 w § 7 ust. 1 pkt 1. Pożar ubezpiecza się osobno, w ubezpieczeniu mienia. Uwaga: oficjalny klucz KNF wskazuje wyciek z instalacji tryskaczowej, który w polskich OWU rzeczywiście też bywa wyłączony jako zalanie, więc pytanie dopuszcza dwie odpowiedzi i na egzaminie warto znać wersję z klucza.",
+"whyOthersWrong": {
+"o2": "Błędy konstrukcyjne i montażowe to typowe ryzyka objęte MB (Chubb § 5 ust. 1; Berjaya Sompo wymienia wady projektu i błędy montażu). Wyłączenia dotyczą m.in. wad znanych już przy zawieraniu umowy.",
+"o3": "To odpowiedź uznana w kluczu KNF i nie można jej nazwać całkiem błędną: InterRisk wyłącza zalanie (§ 7 ust. 1 pkt 1), a jego definicja obejmuje samoczynne uruchomienie tryskaczy (§ 2 pkt 24). Klasyczne warunki MB nie wymieniają jednak tryskaczy wprost, podczas gdy ogień wyłączają jednoznacznie.",
+"o4": "Błąd operatora, nieostrożność i niewłaściwa obsługa to podstawowe ryzyka objęte MB (InterRisk § 4 ust. 2 pkt 1; Chubb § 5 ust. 1 pkt 1)."
+},
+"sources": [
+{"act": "Berjaya Sompo Insurance, Machinery Breakdown Policy (wording EMB0324)", "slug": null, "provision": "operative clause; Exclusions pkt 3", "url": "https://www.berjayasompo.com.my/sites/default/files/download-library/EMB0324.pdf", "checkedOn": "2026-12-16"},
+{"act": "Chubb European Group SE, Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026)", "slug": null, "provision": "§ 5 ust. 1; § 7 ust. 1 pkt 5 i 6", "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf", "checkedOn": "2026-12-16"},
+{"act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne Warunki Ubezpieczenia Maszyn od Uszkodzeń (obowiązujące od 02.2026)", "slug": null, "provision": "§ 2 pkt 24; § 4 ust. 2 pkt 1; § 7 ust. 1 pkt 1", "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-maszyn-od-uszkodzen-od-02.2026.pdf", "checkedOn": "2026-12-16"}
+],
+"nonLegal": true},
+"notes": "Pytanie wadliwe: dwie odpowiedzi opisują szkody niepokryte. Ogień jest wyłączony we wszystkich sprawdzonych warunkach, tryskacze (klucz KNF, o3) w polskich OWU jako zalanie. Klucz sugerowałby, że MB obejmuje pożar, co przeczy sprawdzonym warunkom. Warto oznaczyć do przeglądu."},
+{"id": "q_002070", "finalOptionId": "o3", "verdict": "key_disputed", "lawChange": null,
+"explanation": {
+"summary": "Institute Cargo Clauses C z 2009 r. (najwęższe z angielskich klauzul ubezpieczenia ładunku) obejmują tylko zamknięty katalog zdarzeń, na którym nie ma deszczu.",
+"whyCorrect": "Klauzula 1 ICC C wymienia m.in. pożar i eksplozję, mieliznę i zatonięcie statku, wywrócenie lub wykolejenie pojazdu lądowego, zderzenie, wyładunek w porcie schronienia, poświęcenie ładunku przy awarii wspólnej i wyrzucenie za burtę. Opad deszczu, także nawalnego, nie należy do tych ryzyk, więc za zamoczony nim ładunek ubezpieczyciel nie płaci. Uwaga: oficjalny klucz KNF wskazuje działanie osób trzecich, co można wiązać z wyłączeniem rozmyślnego bezprawnego uszkodzenia (klauzula 4.7), ale nie każde działanie osoby trzeciej jest poza ochroną.",
+"whyOthersWrong": {
+"o1": "Katastrofa środka przewozowego, np. zatonięcie statku, wywrócenie lub wykolejenie pojazdu czy zderzenie, to właśnie ryzyka objęte klauzulą 1.1.",
+"o2": "To odpowiedź z klucza KNF, lecz jest zbyt szeroka: klauzula 4.7 wyłącza rozmyślne uszkodzenie lub zniszczenie ładunku wskutek bezprawnego czynu, a jeśli np. inny kierowca spowoduje zderzenie z pojazdem wiozącym ładunek, szkoda jest objęta ochroną.",
+"o4": "Pożar jest wymienionym ryzykiem (klauzula 1.1.1), także gdy wywołała go awaria pojazdu."
+},
+"sources": [
+{"act": "UNIQA TU S.A., Ogólne warunki ubezpieczenia ładunków w transporcie Cargo (dla umów od 1.01.2026), załącznik: Instytutowe Klauzule Ładunkowe (C) 1/1/09 CL384", "slug": null, "provision": "ICC C, klauzula 1 (1.1, 1.2), klauzula 4.7", "url": "https://www.uniqa.pl/files/user_upload/Uniqa_OWU_CARGO_01.01.2026.pdf", "checkedOn": "2026-12-16"}
+],
+"nonLegal": true},
+"notes": "Klucz KNF (o2) wydaje się błędny lub co najmniej nieprecyzyjny: deszcz nie jest ryzykiem objętym w ogóle, a działanie osób trzecich jest poza ochroną tylko częściowo (4.7, kradzież). Warto oznaczyć do przeglądu."}
+]}

@@ -1,0 +1,552 @@
+{
+ "batch": 112,
+ "questions": [
+  {
+   "id": "q_001009",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy odszkodowanie lub świadczenie nie przysługuje albo przysługuje w innej wysokości, niż żądała osoba zgłaszająca roszczenie, zakład ubezpieczeń musi ją o tym poinformować na piśmie.",
+    "whyCorrect": "Obowiązek ten wynika z art. 29 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: zakład ubezpieczeń informuje o tym „na piśmie” osobę występującą z roszczeniem, a przy umowie na cudzy rachunek (np. ubezpieczeniu grupowym) także ubezpieczonego, jeżeli to nie on zgłosił roszczenie. W piśmie trzeba wskazać okoliczności oraz podstawę prawną uzasadniające całkowitą lub częściową odmowę wypłaty. Pismo musi też zawierać pouczenie o możliwości dochodzenia roszczeń przed sądem. Przepis nie daje tu do wyboru żadnej innej formy, dlatego prawidłowa jest forma pisemna. Tak samo przy odmowie odszkodowania z ubezpieczenia obowiązkowego stanowi art. 14 ust. 3 ustawy o ubezpieczeniach obowiązkowych.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie zostawia zakładowi ubezpieczeń swobody wyboru formy, tylko wyraźnie wymaga formy pisemnej. Informacja przekazana „w dowolny sposób”, np. telefonicznie, nie spełnia tego obowiązku.",
+     "o2": "Formuła „na piśmie lub w inny sposób, na który osoba ta wyraziła zgodę” występuje w art. 29 ust. 1 tej ustawy, ale dotyczy tylko informowania, jakie dokumenty są potrzebne do ustalenia odpowiedzialności lub wysokości świadczenia. Przy odmowie lub zaniżeniu świadczenia (art. 29 ust. 5) ustawa takiej możliwości nie przewiduje.",
+     "o4": "Przepis o odmowie wypłaty mówi wyłącznie o informacji „na piśmie” i nie wymienia postaci elektronicznej. Postać elektroniczna pojawia się w art. 29 ust. 7, ale dotyczy udostępniania na żądanie informacji i dokumentów z akt szkody, a nie zawiadomienia o odmowie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 29 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 29 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 29 ust. 7",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 14 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Answer o3 matches the KNF key. Art. 29 ust. 5 u.d.u.r. (t.j. Dz.U. 2025 poz. 1526) says 'informuje o tym na piśmie'. The explanation correctly states that the insurer must give the circumstances and the legal basis, must include the notice about court proceedings, and must also inform the insured under a contract on another's account. Art. 29 ust. 1 does contain 'na piśmie lub w inny sposób, na który osoba ta wyraziła zgodę', but only for telling the claimant which documents are needed (o2 explained correctly). Art. 29 ust. 7 covers electronic access on request to the claim-file information and documents (o4 explained correctly). Art. 14 ust. 3 u.u.o. matches the cited wording. Later amendments do not touch art. 29 u.d.u.r.: DU/2026/176 changes art. 81, DU/2026/644 changes art. 3, 174, 222b-222e, 287 and 317, and DU/2026/846 changes art. 35. DU/2025/1843 does not touch art. 14 u.u.o. The form is correct: whyCorrect has 5 sentences and there are no letter references."
+    }
+   }
+  },
+  {
+   "id": "q_001015",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według Kodeksu cywilnego ubezpieczenie na życie może dotyczyć śmierci osoby ubezpieczonej lub dożycia przez nią oznaczonego wieku.",
+    "whyCorrect": "Art. 829 § 1 pkt 1 Kodeksu cywilnego stanowi, że ubezpieczenie osobowe może w szczególności dotyczyć, przy ubezpieczeniu na życie, „śmierci osoby ubezpieczonej lub dożycia przez nią oznaczonego wieku”. Spójnik „lub” oznacza, że każde z tych zdarzeń może samodzielnie być wypadkiem ubezpieczeniowym, czyli zdarzeniem, po którym ubezpieczyciel wypłaca świadczenie. Można więc zawrzeć umowę tylko na wypadek śmierci, tylko na dożycie albo obejmującą oba ryzyka (tzw. ubezpieczenie na życie i dożycie). Przepis nie stawia przy tym żadnych dodatkowych warunków dla ubezpieczenia na dożycie.",
+    "whyOthersWrong": {
+     "o2": "Kodeks wprost wymienia obok śmierci także dożycie oznaczonego wieku, więc ograniczenie ubezpieczenia na życie wyłącznie do śmierci jest sprzeczne z art. 829 § 1 pkt 1.",
+     "o3": "Przepis łączy oba zdarzenia spójnikiem „lub”, a nie „i”, więc ubezpieczenie na dożycie nie musi być połączone z ochroną na wypadek śmierci. Połączenie obu ryzyk w jednej umowie jest możliwe, ale nie jest obowiązkowe.",
+     "o4": "Kodeks cywilny nie uzależnia ubezpieczenia na dożycie od wieku emerytalnego. Mówi jedynie o „oznaczonym wieku”, czyli wieku wskazanym w umowie przez strony."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 829 § 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 829 § 1 pkt 1 k.c. is quoted exactly ('śmierci osoby ubezpieczonej lub dożycia przez nią oznaczonego wieku'). Answer o1 matches the KNF key. All three explanations for the other options are correct ('lub' rather than 'i'; no retirement-age condition; dożycie is listed). The form is correct, and the typo in the question is kept as written."
+    }
+   }
+  },
+  {
+   "id": "q_001020",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Prawo odstąpienia od umowy ubezpieczenia zawartej na okres dłuższy niż 6 miesięcy przysługuje każdemu ubezpieczającemu – co do zasady w terminie 30 dni, a gdy ubezpieczający jest przedsiębiorcą, w terminie 7 dni od zawarcia umowy.",
+    "whyCorrect": "Zgodnie z art. 812 § 4 Kodeksu cywilnego, jeżeli umowa ubezpieczenia jest zawarta na okres dłuższy niż 6 miesięcy, ubezpieczający ma prawo odstąpienia od niej w terminie 30 dni, a gdy ubezpieczający jest przedsiębiorcą – w terminie 7 dni od dnia zawarcia umowy. Przepis mówi ogólnie o „ubezpieczającym”, czyli o tym, kto zawiera umowę z ubezpieczycielem i płaci składkę, bez względu na to, czy jest to osoba fizyczna, czy np. spółka. Skoro wprost przewiduje osobny, krótszy termin dla przedsiębiorców, prawo to mają także spółki i inne jednostki organizacyjne prowadzące działalność. Różni się więc tylko termin, a nie krąg uprawnionych. Odstąpienie nie zwalnia jednak z zapłaty składki za okres, w którym ubezpieczyciel udzielał ochrony.",
+    "whyOthersWrong": {
+     "o1": "Konsument korzysta z 30-dniowego terminu i dodatkowej ochrony (jeśli ubezpieczyciel nie poinformował go o prawie odstąpienia, termin liczy się od dnia, w którym się o nim dowiedział), ale nie jest jedynym uprawnionym. Art. 812 § 4 daje prawo odstąpienia także przedsiębiorcy, w terminie 7 dni.",
+     "o2": "Przepis nie ogranicza prawa odstąpienia do osób fizycznych. Przedsiębiorcą, któremu przysługuje 7-dniowy termin, może być także osoba prawna, np. spółka z o.o.",
+     "o3": "To odwrócenie treści przepisu: art. 812 § 4 wprost przyznaje prawo odstąpienia ubezpieczającemu będącemu przedsiębiorcą, tylko w krótszym, 7-dniowym terminie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o4 matches the KNF key. Art. 812 § 4 k.c. is quoted correctly: 6 months, 30 days, 7 days for an entrepreneur, the consumer rule when the insurer gave no information, and premium due for the period of cover. Minor: the sentence 'prawo to mają także spółki i inne jednostki organizacyjne prowadzące działalność' covers only organisations that are entrepreneurs (7 days). The option names organisations in general. It would be clearer to add that an organisation that is not an entrepreneur, e.g. an association, foundation or municipality (gmina), may also withdraw, within the 30-day term. This is not wrong, since the earlier sentence already says the provision covers every 'ubezpieczający'."
+    }
+   }
+  },
+  {
+   "id": "q_001036",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Roszczenia z umowy ubezpieczenia przedawniają się z upływem trzech lat.",
+    "whyCorrect": "Art. 819 § 1 Kodeksu cywilnego stanowi: „Roszczenia z umowy ubezpieczenia przedawniają się z upływem lat trzech”. Przedawnienie oznacza, że po upływie tego terminu ten, przeciwko komu przysługuje roszczenie, może uchylić się od jego zaspokojenia (art. 117 § 2 KC). Trzyletni termin dotyczy roszczeń wynikających z samej umowy, np. o wypłatę odszkodowania lub świadczenia, ale też o zapłatę składki. Odrębną regułę zawiera art. 819 § 3: roszczenie poszkodowanego do ubezpieczyciela w ubezpieczeniu OC przedawnia się w terminie właściwym dla roszczenia wobec sprawcy szkody.",
+    "whyOthersWrong": {
+     "o1": "Przepisy Kodeksu cywilnego o umowie ubezpieczenia nie przewidują rocznego terminu przedawnienia. Art. 819 § 1 mówi wprost o trzech latach.",
+     "o2": "Kodeks nie przewiduje dwuletniego przedawnienia roszczeń z umowy ubezpieczenia. Art. 819 § 1 ustala termin trzyletni.",
+     "o4": "Pięć lat nie jest terminem z art. 819 § 1. Dla roszczeń z umowy ubezpieczenia Kodeks cywilny przewiduje szczególny, trzyletni termin przedawnienia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 117 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o3 (3 years, art. 819 § 1 k.c.) matches the KNF key. Art. 117 § 2 k.c. is cited correctly. The explanations for o1, o2 and o4 are correct. Minor: art. 819 § 3 is paraphrased as 'w terminie właściwym dla roszczenia wobec sprawcy szkody'. The statute refers to the limitation period under the rules on tort liability or on non-performance of an obligation. The person liable is not always the 'sprawca' (contractual liability, or liability for another person's act), so 'osoby odpowiedzialnej za szkodę' is more precise. This is a side remark and does not affect the answer."
+    }
+   }
+  },
+  {
+   "id": "q_001049",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zgłoszenie ubezpieczycielowi roszczenia lub zdarzenia przerywa bieg przedawnienia, który rozpoczyna się na nowo od dnia otrzymania przez zgłaszającego pisemnego oświadczenia ubezpieczyciela o przyznaniu lub odmowie świadczenia.",
+    "whyCorrect": "Art. 819 § 4 Kodeksu cywilnego stanowi, że bieg przedawnienia roszczenia o świadczenie do ubezpieczyciela przerywa się także przez zgłoszenie ubezpieczycielowi tego roszczenia lub zdarzenia objętego ubezpieczeniem. Przerwanie oznacza, że czas, który już upłynął, przestaje się liczyć, a termin po przerwie biegnie od początku. Zgodnie ze zdaniem drugim tego przepisu bieg przedawnienia rozpoczyna się na nowo od dnia, w którym zgłaszający roszczenie lub zdarzenie otrzymał na piśmie oświadczenie ubezpieczyciela o przyznaniu lub odmowie świadczenia. Dopóki ubezpieczyciel nie zajmie pisemnego stanowiska, nowy termin nie zaczyna biec, co chroni zgłaszającego przed przedawnieniem w czasie przewlekłej likwidacji szkody.",
+    "whyOthersWrong": {
+     "o1": "Przepis nie wiąże ponownego biegu przedawnienia z upływem 90 dni od zgłoszenia. Termin 90 dni pojawia się w art. 14 ust. 2 ustawy o ubezpieczeniach obowiązkowych jako co do zasady najdłuższy termin wypłaty odszkodowania w sprawach wymagających wyjaśnień, a nie przy przedawnieniu.",
+     "o2": "To sformułowanie pochodzi z art. 817 § 2 Kodeksu cywilnego i określa termin spełnienia świadczenia, gdy wyjaśnienie okoliczności w ciągu 30 dni było niemożliwe. Nie dotyczy ono ponownego rozpoczęcia biegu przedawnienia.",
+     "o4": "Kodeks nie przewiduje takiej reguły. Termin 30 dni z art. 817 § 1 dotyczy wypłaty świadczenia i liczy się od otrzymania zawiadomienia o wypadku, a nie od zdarzenia, a przedawnienie biegnie na nowo dopiero od otrzymania pisemnego stanowiska ubezpieczyciela."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 817 § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 14 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 819 § 4 k.c. (both sentences) is quoted correctly, and answer o3 matches the KNF key. The description of interruption (the period runs again from the start) is correct. The distractors are traced correctly to their sources: o2 to art. 817 § 2 k.c. (14 days from when the circumstances could be clarified); o4 to art. 817 § 1 k.c. (30 days, counted from receipt of the notice, not from the event); o1 to the 90-day limit in art. 14 ust. 2 u.u.o., where 'co do zasady' correctly covers the criminal and civil proceedings exception. The form is correct."
+    }
+   }
+  },
+  {
+   "id": "q_001050",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu.",
+    "whyCorrect": "Stwierdzenie, że chodzi o każdy interes majątkowy niesprzeczny z prawem i dający się ocenić w pieniądzu, powtarza dosłownie art. 821 Kodeksu cywilnego. Przepis stawia trzy warunki: interes musi być majątkowy, niesprzeczny z prawem i dający się ocenić w pieniądzu. Interes ubezpieczeniowy to związek ubezpieczonego z dobrem lub sytuacją, z której może wyniknąć dla niego szkoda majątkowa, np. własność budynku albo odpowiedzialność za szkody wyrządzone innym. Wymóg wyceny w pieniądzu wynika z tego, że w ubezpieczeniu majątkowym ubezpieczyciel płaci odszkodowanie za szkodę (art. 805 § 2 pkt 1 KC).",
+    "whyOthersWrong": {
+     "o2": "Kodeks nie odwołuje się do subiektywnej oceny ubezpieczonego, lecz wymaga, by interes był majątkowy, niesprzeczny z prawem i dał się ocenić w pieniądzu. To sformułowanie pomija w szczególności warunek zgodności z prawem.",
+     "o3": "Dobra osobiste, np. życie czy zdrowie, nie są interesem majątkowym. Zdarzenia w życiu osoby ubezpieczonej obejmuje ubezpieczenie osobowe, uregulowane odrębnie w art. 829 i następnych Kodeksu cywilnego.",
+     "o4": "To ujęcie jest zbyt wąskie i nie pochodzi z Kodeksu: przedmiotem ubezpieczenia majątkowego może być nie tylko mienie i prawa majątkowe, ale np. także odpowiedzialność cywilna (art. 822 KC). Kodeks posługuje się szerszym pojęciem „interesu majątkowego”."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 821",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 821 k.c. is quoted exactly as in the library text, and answer o1 matches the KNF key. The references to art. 805 § 2 pkt 1 and 822 § 1 k.c. are accurate. The explanations for o2 (subjective value, no legality condition), o3 (personal goods are not a property interest, art. 829 ff.) and o4 ('mienie' in the sense of art. 44 is narrower: OC insurance covers a liability, not a right) are correct. The definition of 'interes ubezpieczeniowy' is a fair doctrinal paraphrase and is not presented as statutory text."
+    }
+   }
+  },
+  {
+   "id": "q_001064",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na życie brak zapłaty składki mimo wezwania co do zasady oznacza wypowiedzenie umowy przez ubezpieczającego, ale umowa może przewidywać inny skutek, np. przekształcenie w ubezpieczenie bezskładkowe.",
+    "whyCorrect": "Art. 830 § 2 Kodeksu cywilnego stanowi, że „w braku odmiennego zastrzeżenia” umowę uważa się za wypowiedzianą przez ubezpieczającego, jeżeli składka lub jej rata nie została zapłacona w terminie mimo wcześniejszego wezwania do zapłaty w dodatkowym terminie, w którym trzeba podać skutki niezapłacenia. Słowa „w braku odmiennego zastrzeżenia” oznaczają, że umowa lub ogólne warunki ubezpieczenia mogą przewidzieć inny skutek braku składki. Takim skutkiem może być przekształcenie umowy w ubezpieczenie bezskładkowe: ochrona trwa dalej bez opłacania kolejnych składek, zwykle przy niższej sumie ubezpieczenia. Ustawa o działalności ubezpieczeniowej i reasekuracyjnej wprost zakłada taką możliwość – art. 20 ust. 1 pkt 3 każe w umowie ubezpieczenia na życie wskazać wysokość sumy ubezpieczenia „w przypadku zmiany umowy ubezpieczenia na bezskładkową”, o ile jest ona gwarantowana. Dlatego trafne jest stwierdzenie, że brak składki może prowadzić do takiego przekształcenia, jeżeli umowa tak stanowi.",
+    "whyOthersWrong": {
+     "o1": "Jest odwrotnie: według art. 830 § 2 KC brak zapłaty składki mimo wezwania co do zasady powoduje, że umowę uważa się za wypowiedzianą przez ubezpieczającego, a więc ochrona się kończy. Przepisy nie gwarantują ciągłości ochrony mimo braku składki.",
+     "o2": "To zdanie przedstawia jako zawsze występujący skutek coś, co jest jedynie regułą stosowaną „w braku odmiennego zastrzeżenia” i dopiero po bezskutecznym wezwaniu do zapłaty w dodatkowym terminie. Poza tym, gdy umowa nie określa terminu wypowiedzenia, wypowiedzenie działa ze skutkiem natychmiastowym (art. 830 § 1 KC).",
+     "o4": "To odwraca regułę z art. 830 § 2 KC: uznanie umowy za wypowiedzianą następuje z mocy samej ustawy, bez potrzeby zastrzegania tego w umowie, a umowa może jedynie przewidzieć inne rozwiązanie. Wymóg zastrzeżenia takiego skutku w umowie lub ogólnych warunkach zawiera ogólny przepis art. 814 § 3 KC o niezapłaceniu kolejnej raty składki, a dla ubezpieczeń osobowych pierwszeństwo ma szczególna reguła z art. 830 § 2."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 830 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 830 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 814 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 20 ust. 1 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o3 matches the KNF key and is the only option fully consistent with art. 830 § 2 k.c. ('w braku odmiennego zastrzeżenia'). Art. 20 ust. 1 pkt 3 u.d.u.r. is quoted correctly ('wysokości sumy ubezpieczenia w przypadku zmiany umowy ubezpieczenia na bezskładkową, o ile są one gwarantowane', Dział I = life insurance), and no amendment affects it. Art. 830 § 1 and 814 § 3 are cited accurately. The explanations for the other options are correct. The view that art. 830 § 2 is a special rule taking precedence over art. 814 § 3 is the prevailing view in legal commentary. Minor: (1) In 'wezwania do zapłaty w dodatkowym terminie, w którym trzeba podać skutki niezapłacenia', 'w którym' reads as referring to the term. Art. 830 § 2 says the consequences must be stated in the demand ('w wezwaniu'). The statute also says the additional term is set in the OWU. (2) The explanation for o2 says 'gdy umowa nie określa terminu wypowiedzenia'. Art. 830 § 1 says 'w umowie lub ogólnych warunkach ubezpieczenia'."
+    }
+   }
+  },
+  {
+   "id": "q_001074",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy odszkodowanie lub świadczenie nie przysługuje albo przysługuje w innej wysokości, niż żądała osoba zgłaszająca roszczenie, zakład ubezpieczeń musi ją o tym poinformować na piśmie.",
+    "whyCorrect": "Obowiązek ten wynika z art. 29 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: zakład ubezpieczeń informuje o tym „na piśmie” osobę występującą z roszczeniem, a przy umowie na cudzy rachunek (np. ubezpieczeniu grupowym) także ubezpieczonego, jeżeli to nie on zgłosił roszczenie. W piśmie trzeba wskazać okoliczności oraz podstawę prawną uzasadniające całkowitą lub częściową odmowę wypłaty. Pismo musi też zawierać pouczenie o możliwości dochodzenia roszczeń przed sądem. Przepis nie daje tu do wyboru żadnej innej formy, dlatego prawidłowa jest forma pisemna. Tak samo przy odmowie odszkodowania z ubezpieczenia obowiązkowego stanowi art. 14 ust. 3 ustawy o ubezpieczeniach obowiązkowych.",
+    "whyOthersWrong": {
+     "o1": "Informacja przekazana ustnie nie spełnia wymogu ustawy, która wyraźnie żąda formy pisemnej. Pisemność daje osobie zgłaszającej roszczenie trwały dowód stanowiska ubezpieczyciela i jego uzasadnienia, potrzebny np. do reklamacji lub pozwu.",
+     "o2": "Przepis o odmowie wypłaty mówi wyłącznie o informacji „na piśmie” i nie wymienia postaci elektronicznej. Postać elektroniczna pojawia się w art. 29 ust. 7, ale dotyczy udostępniania na żądanie informacji i dokumentów z akt szkody, a nie zawiadomienia o odmowie.",
+     "o4": "Ustawa nie zostawia zakładowi ubezpieczeń swobody wyboru formy, tylko wyraźnie wymaga formy pisemnej. Informacja przekazana „w dowolny sposób”, np. telefonicznie, nie spełnia tego obowiązku."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 29 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 29 ust. 7",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 14 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. The question is the same as q_001009 with a different option set. Answer o3 ('na piśmie') matches the KNF key and art. 29 ust. 5 u.d.u.r. (library text checked, no later amendment to art. 29). The explanations for o1 (orally), o2 (electronic form: art. 29 ust. 7 covers access on request to claim-file documents) and o4 ('w dowolny sposób') are correct. Art. 14 ust. 3 u.u.o. is cited correctly. The form is correct."
+    }
+   }
+  },
+  {
+   "id": "q_001079",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu majątkowym ubezpieczyciel jest wolny od odpowiedzialności za szkodę wyrządzoną umyślnie przez ubezpieczającego, a inne zasady można ustalić tylko w ubezpieczeniu odpowiedzialności cywilnej.",
+    "whyCorrect": "Art. 827 § 1 Kodeksu cywilnego stanowi, że ubezpieczyciel jest wolny od odpowiedzialności, jeżeli ubezpieczający wyrządził szkodę umyślnie. Wyjątek przewiduje art. 827 § 2: w ubezpieczeniu odpowiedzialności cywilnej (OC, czyli ubezpieczeniu, w którym ubezpieczyciel płaci za szkody wyrządzone osobom trzecim spoza umowy, gdy odpowiada za nie ubezpieczający albo ubezpieczony – art. 822 § 1 KC) można ustalić inne zasady odpowiedzialności ubezpieczyciela niż określone w § 1. W pozostałych ubezpieczeniach majątkowych uregulowanych w Kodeksie cywilnym (nie obejmuje on tu ubezpieczeń morskich ani reasekuracji, czyli ubezpieczenia samych ubezpieczycieli – art. 820 KC) takiej możliwości nie ma, bo postanowienia umowy i ogólnych warunków sprzeczne z przepisami kodeksu o ubezpieczeniu są nieważne, chyba że dalsze przepisy przewidują wyjątki (art. 807 § 1 KC). Prawidłowe stwierdzenie łączy więc zasadę (brak odszkodowania przy szkodzie umyślnej) z wyjątkiem ograniczonym do OC. Przykładem odmiennej regulacji, wynikającej z ustawy, a nie z umówienia się stron, jest obowiązkowe OC posiadaczy pojazdów: obejmuje ono także szkody wyrządzone umyślnie (art. 9 ust. 2 ustawy o ubezpieczeniach obowiązkowych), a ubezpieczyciel po wypłacie odszkodowania może dochodzić jego zwrotu od kierującego, który wyrządził szkodę umyślnie (art. 43 pkt 1 tej ustawy).",
+    "whyOthersWrong": {
+     "o1": "Słowo „nigdy” jest błędne, bo art. 827 § 2 KC pozwala w ubezpieczeniu OC ustalić inne zasady. Na przykład w obowiązkowym OC komunikacyjnym ubezpieczyciel z mocy ustawy płaci poszkodowanemu także za szkodę umyślną (art. 9 ust. 2 ustawy o ubezpieczeniach obowiązkowych), a potem może dochodzić zwrotu od kierującego pojazdem.",
+     "o2": "Wyjątek dotyczący „względów słuszności” (oraz odmiennych postanowień umowy lub ogólnych warunków) art. 827 § 1 KC odnosi tylko do szkody wyrządzonej wskutek rażącego niedbalstwa, czyli skrajnego braku ostrożności. Przy szkodzie wyrządzonej umyślnie ubezpieczyciel jest wolny od odpowiedzialności bez takiego wyjątku.",
+     "o3": "Kodeks nie przewiduje żadnego wyjątku dla ubezpieczeń mienia konsumentów. Możliwość odmiennego ułożenia zasad odpowiedzialności przy szkodzie umyślnej dotyczy wyłącznie ubezpieczenia odpowiedzialności cywilnej (art. 827 § 2 KC)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 807 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 9 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 43 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 820",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001085",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Jeżeli ubezpieczyciel zawarł umowę ubezpieczenia obowiązkowego mimo braku odpowiedzi na poszczególne pytania, pominięte okoliczności uważa się za nieistotne.",
+    "whyCorrect": "Art. 8a ust. 2 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych stanowi, że w razie zawarcia przez zakład ubezpieczeń umowy ubezpieczenia obowiązkowego mimo braku odpowiedzi na poszczególne pytania pominięte okoliczności uważa się za nieistotne. Taką samą zasadę zawiera też art. 815 § 1 zdanie trzecie Kodeksu cywilnego. Ryzyko niepełnej ankiety obciąża więc ubezpieczyciela: skoro zawarł umowę bez odpowiedzi, nie może później powoływać się na te okoliczności na niekorzyść ubezpieczającego. Ustawa nie przewiduje ani obowiązku późniejszego uzupełnienia odpowiedzi, ani prawa wypowiedzenia umowy z tego powodu.",
+    "whyOthersWrong": {
+     "o2": "Żaden przepis nie nakłada obowiązku wyjaśnienia pominiętych okoliczności w terminie 7 dni od zawarcia umowy. Ustawa rozstrzyga sprawę inaczej – uznaje te okoliczności za nieistotne.",
+     "o3": "Skoro pominięte okoliczności uważa się za nieistotne, nie mogą one uzasadniać wypowiedzenia umowy przez ubezpieczyciela. Ubezpieczyciel, który zawarł umowę bez odpowiedzi, sam ponosi skutki swojego zaniechania.",
+     "o4": "Brak odpowiedzi na pytania nie daje ubezpieczającemu żadnego szczególnego prawa wypowiedzenia umowy. Ustawa przewiduje tylko jeden skutek – pominięte okoliczności traktuje się jako nieistotne."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 8a ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 815 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

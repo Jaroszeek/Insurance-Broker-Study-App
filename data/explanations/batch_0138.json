@@ -1,0 +1,503 @@
+{
+ "batch": 138,
+ "questions": [
+  {
+   "id": "q_001261",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W typowym ubezpieczeniu CAR/EAR można dokupić ubezpieczenie OC (zwykle Sekcja II), ale obejmuje ono odpowiedzialność deliktową wobec osób trzecich, a odpowiedzialność wzajemną między ubezpieczonymi uczestnikami budowy (cross liability) trzeba włączyć osobnym rozszerzeniem.",
+    "whyCorrect": "Ubezpieczenie CAR (Contractors' All Risks, ryzyka budowlane) i EAR (Erection All Risks, ryzyka montażowe) składa się zwykle z sekcji mienia (roboty, maszyny i urządzenia budowlane) oraz opcjonalnej sekcji OC wobec osób trzecich. Przykładowo w aktualnych OWU ryzyk budowy – montażu Warty (symbol C8392) Sekcja II obejmuje odpowiedzialność cywilną deliktową, czyli za czyn niedozwolony, związaną z realizacją robót (§ 9 ust. 1). Jedna polisa chroni kilku ubezpieczonych naraz (inwestora, wykonawcę, podwykonawców), a szkody, które wyrządzają sobie nawzajem, są – o ile nie umówiono się inaczej – wyłączone (§ 12 ust. 3 pkt 1). Odpowiedzialność wzajemna (cross liability) wchodzi do umowy dopiero przez klauzulę dodatkową 002 „Odpowiedzialność wzajemna”, która rozszerza zakres o szkody powodujące roszczenia wzajemne pomiędzy ubezpieczonymi. Dlatego stwierdzenie, że OC można objąć ochroną, a cross liability wymaga dodatkowego rozszerzenia, opisuje typową konstrukcję tego ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Typowa sekcja OC w ubezpieczeniu CAR/EAR obejmuje tylko odpowiedzialność deliktową. W OWU Warty wyłączona jest odpowiedzialność za niewykonanie lub nienależyte wykonanie zobowiązania (kontraktowa) oraz za czyste szkody majątkowe, czyli straty finansowe niezwiązane ze szkodą na osobie ani w mieniu (§ 12 ust. 1 pkt 4 i 5).",
+     "o3": "To stwierdzenie jest bliskie praktyce, bo OWU Warty określają sumę ubezpieczenia robót jako wartość odtworzeniową (czyli odpowiadającą kosztom odtworzenia mienia), ale „ustaloną na podstawie Kontraktu” i obejmującą materiały, maszyny i urządzenia do zamontowania, robociznę, transport, uruchomienie oraz cła i podatki (§ 7 ust. 2 pkt 1). Punktem odniesienia jest więc pełna wartość kontraktu, a nie sam koszt odtworzenia obiektu, i dlatego za najtrafniejsze uznaje się stwierdzenie o odpowiedzialności wzajemnej.",
+     "o4": "Okres ubezpieczenia CAR/EAR nie jest z góry roczny, lecz odpowiada czasowi trwania robót: odpowiedzialność zaczyna się z rozpoczęciem robót lub rozładunkiem mienia na budowie i kończy z odbiorem końcowym albo rozpoczęciem eksploatacji obiektu (OWU Warty § 25 ust. 1, 3 i 6), z możliwością przedłużenia o okres konserwacji. Okres 12 miesięcy dotyczy tylko umowy generalnej obejmującej wiele budów (§ 25 ust. 2)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 9 ust. 1; § 12 ust. 1 pkt 4 i 5; § 12 ust. 3 pkt 1; Załącznik nr 1 – Klauzula 002 Odpowiedzialność wzajemna",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 2 pkt 1; § 25 ust. 1, 2, 3 i 6",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "Przepisy OWU Warty C8392 potwierdzone (§ 7 ust. 2 pkt 1, § 9 ust. 1, § 12 ust. 1 pkt 4-5 i ust. 3 pkt 1, § 25, klauzula dodatkowa 002). Tekst poprawny i nie zawyża pewności. Odpowiedź sporna w części o sumie ubezpieczenia: OWU określa sumę robót jako wartość odtworzeniową, więc opcja o kosztach odtworzenia jest bliska prawdy; do sprawdzenia."
+    }
+   }
+  },
+  {
+   "id": "q_001262",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Utratę zysku brutto po awarii maszyny, także spowodowanej błędem w jej obsłudze, pokrywa ubezpieczenie utraty zysku wskutek szkody w maszynach – MLoP (Machinery Loss of Profit).",
+    "whyCorrect": "MLoP (ang. Machinery Loss of Profit) to ubezpieczenie utraty zysku brutto, czyli straty finansowej z przerwy w działalności, wywołanej szkodą w maszynach objętą ubezpieczeniem maszyn od awarii (MB, Machinery Breakdown). Na przykład w OWU Maszyn i Urządzeń Warty (symbol C8042) Sekcja II „Ubezpieczenie Utraty zysku brutto wskutek Szkody w Maszynach i Urządzeniach” jest rozszerzeniem ubezpieczenia maszyn z Sekcji I i obejmuje utratę zysku brutto poniesioną w okresie odszkodowawczym wskutek szkody w maszynach (§ 1 ust. 3, § 11 ust. 1 i 3). Sekcja I obejmuje szkody wskutek awarii mechanicznej (§ 5 ust. 1), a definicja awarii mechanicznej wprost wymienia uszkodzenie wskutek „niewłaściwej obsługi” (§ 2 ust. 2 pkt 3). Okres odszkodowawczy to czas, w którym działalność odczuwa skutki szkody, ograniczony umownym maksymalnym okresem odszkodowawczym.",
+    "whyOthersWrong": {
+     "o2": "Klasyczne BI (Business Interruption) jest rozszerzeniem ubezpieczenia mienia i pokrywa utratę zysku tylko w takim zakresie, w jakim zawarto ubezpieczenie mienia (OWU Mienia i utraty zysku brutto Warty, § 17 ust. 3). Ubezpieczenie mienia co do zasady wyłącza szkody polegające na awarii mechanicznej (§ 8 ust. 2 pkt 18), więc awaria maszyny nie uruchamia standardowego BI.",
+     "o3": "ALoP (Advance Loss of Profit) to ubezpieczenie przyszłego zysku inwestora na wypadek opóźnienia uruchomienia inwestycji wskutek szkody w trakcie robót budowlano-montażowych, np. Sekcja III OWU ryzyk budowy – montażu Warty (§ 16 ust. 1). Nie dotyczy maszyny już eksploatowanej, która uległa awarii.",
+     "o4": "ELoP (Electronic Loss of Profit) to utrata zysku wskutek szkody w sprzęcie elektronicznym, np. Sekcja II OWU Sprzętu elektronicznego Warty (§ 10 ust. 1, § 11 ust. 1). Pytanie dotyczy awarii maszyny, a nie sprzętu elektronicznego."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń TUiR WARTA S.A., symbol C8042 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 1 ust. 3; § 2 ust. 2 pkt 3; § 5 ust. 1; § 11 ust. 1 i 3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_C8042.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto TUiR WARTA S.A., symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 8 ust. 2 pkt 18; § 17 ust. 3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 16 ust. 1 (Sekcja III)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego TUiR WARTA S.A., symbol C8052 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 10 ust. 1; § 11 ust. 1 (Sekcja II)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001265",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Umowa obowiązkowego ubezpieczenia OC posiadaczy pojazdów mechanicznych rozwiązuje się z mocy prawa z chwilą zarejestrowania pojazdu za granicą.",
+    "whyCorrect": "Art. 33 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK wylicza sytuacje, w których umowa OC posiadacza pojazdu ulega rozwiązaniu; pkt 7 wymienia wprost chwilę zarejestrowania pojazdu mechanicznego za granicą. Rozwiązanie następuje automatycznie, bez wypowiedzenia przez którąkolwiek stronę. Od tej chwili dotychczasowa umowa przestaje chronić, więc nie trzeba jej wypowiadać. Pojazd zarejestrowany za granicą, dopóki przebywa w Polsce, nadal musi być objęty ubezpieczeniem OC (art. 23 ust. 1a), ale nie na podstawie rozwiązanej umowy.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie przewiduje zawieszenia umowy OC na czas rejestracji pojazdu za granicą. Art. 33 pkt 7 stanowi, że umowa w takim przypadku ulega rozwiązaniu, a więc wygasa definitywnie.",
+     "o2": "Ustawa nie przekształca obowiązkowego OC w dobrowolną umowę ubezpieczenia. Z chwilą rejestracji za granicą umowa po prostu się rozwiązuje (art. 33 pkt 7).",
+     "o3": "Umowa krótkoterminowa (zawierana na mniej niż 12 miesięcy) to odrębna umowa, którą można zawrzeć tylko w przypadkach z art. 27 ust. 1, a nie automatyczna kontynuacja dotychczasowej umowy. Dotychczasowa umowa OC z chwilą rejestracji pojazdu za granicą ulega rozwiązaniu (art. 33 pkt 7)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 33 pkt 7",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 23 ust. 1a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001267",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ryzyko lokaty (inwestycyjne) ponosi ubezpieczający w ubezpieczeniu na życie z ubezpieczeniowym funduszem kapitałowym (UFK).",
+    "whyCorrect": "W ubezpieczeniu na życie z UFK część składki trafia do wydzielonego funduszu inwestowanego według umowy, a wartość świadczenia zależy od wyników tych inwestycji – zysk lub stratę z lokat odczuwa klient, a nie zakład ubezpieczeń. Ustawa o działalności ubezpieczeniowej i reasekuracyjnej definiuje UFK jako wydzielony fundusz aktywów stanowiący rezerwę tworzoną ze składek, inwestowany w sposób określony w umowie ubezpieczenia (art. 3 ust. 1 pkt 50), a ubezpieczenia te tworzą osobną grupę 3 działu I załącznika do ustawy. Ta sama ustawa mówi wprost o „umowach ubezpieczenia na życie, w których ryzyko lokaty ponosi ubezpieczający” i wymaga, by rezerwy dla nich jak najdokładniej odzwierciedlały jednostki uczestnictwa lub odpowiednie aktywa (art. 276 ust. 7). Ubezpieczenie z UFK jest więc typowym przykładem przeniesienia ryzyka inwestycyjnego na ubezpieczającego.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczenie posagowe (zaopatrzenia dzieci, grupa 2 działu I załącznika do ustawy) jest ubezpieczeniem tradycyjnym, w którym zakład ubezpieczeń zobowiązuje się wypłacić umówioną sumę. Spadek realnej wartości świadczenia przez inflację to ryzyko inflacji, a nie ryzyko lokaty – wynik inwestowania składek obciąża tu ubezpieczyciela.",
+     "o2": "Brak indeksacji składki nie przenosi ryzyka inwestycyjnego na klienta. W tradycyjnym ubezpieczeniu na życie i dożycie zakład ubezpieczeń wypłaca umówioną sumę ubezpieczenia niezależnie od tego, jak zainwestował składki.",
+     "o3": "Brak indeksacji sumy ubezpieczenia oznacza jedynie, że świadczenie nominalnie się nie zmienia i może tracić realną wartość przez inflację. Umówioną sumę nadal wypłaca zakład ubezpieczeń, więc to on ponosi ryzyko lokaty."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 50",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 276 ust. 7",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I, grupy 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001270",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Typowe auto assistance organizuje i opłaca usługi pomocy drogowej w limitach zależnych od wariantu, ale nie pokrywa kosztu części zamiennych ani samego paliwa – płaci tylko za jego dowóz.",
+    "whyCorrect": "Ubezpieczenie assistance polega na zorganizowaniu i opłaceniu określonych usług pomocy (holowanie, naprawa na miejscu, dowóz paliwa itp.) w limitach i wariantach z OWU. Na przykładzie aktualnych OWU PZU Auto (ubezpieczenie PZU Pomoc w Drodze): dowóz paliwa oznacza dostarczenie paliwa w ilości niezbędnej do dojazdu do najbliższej stacji, ale „nie dotyczy kosztów samego paliwa” (§ 16 ust. 1 pkt 2 lit. a OWU). Naprawa na miejscu nie obejmuje kosztów części i materiałów, a przy usłudze auto serwis koszt części pokrywa ubezpieczony (§ 16 ust. 1 pkt 1 i 6). Holowanie jest ograniczone odległością (np. do 150 km w wariantach Mini i Super), a dostępność usług zależy od wariantu (§ 15 ust. 2, § 16 ust. 1 pkt 4, § 17). Skoro każde z trzech opisanych świadczeń wykracza poza typowy zakres assistance, prawidłowe jest stwierdzenie, że wszystkie odpowiedzi są nieprawidłowe.",
+    "whyOthersWrong": {
+     "o1": "Holowanie po zdarzeniu drogowym, np. kolizji ze zwierzęciem, jest typową usługą assistance, ale nie „zawsze bez limitu kilometrów bez względu na wariant”. W OWU PZU Auto holowanie w wariantach Mini i Super jest ograniczone do 150 km od miejsca zdarzenia (§ 16 ust. 1 pkt 4), a zakres usług zależy od wariantu (§ 15 ust. 2).",
+     "o2": "Assistance to ubezpieczenie pomocy w drodze, a nie ubezpieczenie kosztów naprawy pojazdu. Części zamienne do auta uszkodzonego w kolizji pokrywa autocasco (AC) albo OC sprawcy, a w OWU PZU Auto koszty części są wprost wyłączone z usług assistance (§ 16 ust. 1 pkt 1 i 6).",
+     "o3": "Typowe assistance organizuje i opłaca dowóz paliwa, ale nie jego zakup – koszt samego paliwa ponosi kierowca. OWU PZU Auto stanowią, że dowóz paliwa „nie dotyczy kosztów samego paliwa” (§ 16 ust. 1 pkt 2 lit. a OWU), a w wariancie Mini tej usługi w ogóle nie ma (§ 17)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczeń PZU Auto (uchwała Zarządu PZU SA nr UZ/5/2026 z 20 stycznia 2026 r., do ofert od 21.03.2026 r.) – ubezpieczenie PZU Pomoc w Drodze",
+      "slug": null,
+      "provision": "§ 15 ust. 1–2; § 16 ust. 1 pkt 1, 2 lit. a, 4 i 6; § 17",
+      "url": "https://www.pzu.pl/_fileserver/item/1568389",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU Pomoc w Drodze – strona produktu PZU SA",
+      "slug": null,
+      "provision": "opis wariantów i usług",
+      "url": "https://www.pzu.pl/dla-ciebie-i-rodziny/majatek-podroze-oc/pojazdy/pzu-pomoc-w-drodze",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001272",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Utratę zysku z powodu szkody w mieniu odbiorcy (lub dostawcy) ubezpieczonego można objąć ubezpieczeniem od przerw w działalności (BI) tylko przez specjalne rozszerzenie – klauzulę dostawców i odbiorców.",
+    "whyCorrect": "Standardowe ubezpieczenie utraty zysku (BI, Business Interruption) pokrywa stratę z przerwy w działalności spowodowanej szkodą w mieniu samego ubezpieczonego, objętą jego ubezpieczeniem mienia. W OWU Mienia i utraty zysku brutto Warty (symbol C8182) „Szkoda w mieniu” to szkoda, za którą Warta odpowiada w ubezpieczeniu mienia (Sekcja I), a ubezpieczenie utraty zysku obejmuje utratę zysku powstałą wskutek takiej szkody (§ 15 ust. 2 pkt 10, § 17 ust. 1). Zakres BI można za dodatkową składką rozszerzyć o klauzule dodatkowe (§ 17 ust. 4); jedną z nich jest Klauzula A – dostawców i odbiorców, obejmująca utratę zysku brutto wskutek szkody w mieniu dostawcy lub odbiorcy wskazanego w dokumencie ubezpieczenia. Na rynku takie rozszerzenie nazywa się Contingent Business Interruption (CBI).",
+    "whyOthersWrong": {
+     "o1": "Takie ryzyko da się ubezpieczyć – w ramach BI, przez klauzulę dodatkową (np. Klauzula A – dostawców i odbiorców w OWU Warty). Twierdzenie, że nie można go objąć ochroną, jest więc błędne.",
+     "o3": "Polisa majątkowa All Risks obejmuje szkody fizyczne w mieniu samego ubezpieczonego, a nie jego utracony zysk. OWU Warty w części mienia wyłączają utratę zysku i inne straty pośrednie, odsyłając w tym zakresie do ubezpieczenia utraty zysku (§ 8 ust. 3); ponadto mienie odbiorcy nie jest mieniem ubezpieczonego.",
+     "o4": "Standardowy zakres BI obejmuje tylko utratę zysku po szkodzie w mieniu ubezpieczonego, objętej ubezpieczeniem mienia (§ 15 ust. 2 pkt 10, § 17 ust. 1 OWU Warty). Szkoda u odbiorcy wymaga włączenia klauzuli dodatkowej, a Warta nie odpowiada nawet za szkody u dostawców i odbiorców niewskazanych w dokumencie ubezpieczenia (Klauzula A ust. 4)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto TUiR WARTA S.A., symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 15 ust. 2 pkt 10; § 17 ust. 1 i 4; Załącznik nr 1 – Klauzula A – dostawców i odbiorców (ust. 1–4)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto TUiR WARTA S.A., symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 8 ust. 3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001274",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie o obowiązkowym OC rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych określa zakres ubezpieczenia z wyłączeniami, termin powstania obowiązku i minimalną sumę gwarancyjną z zasadą przeliczania euro, ale nie reguluje wypowiedzenia umowy.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z 4 stycznia 2016 r., wydane na podstawie art. 11m ust. 3 ustawy o ochronie przeciwpożarowej, zgodnie ze swoim § 1 określa tylko trzy kwestie: szczegółowy zakres obowiązkowego ubezpieczenia OC, termin powstania obowiązku ubezpieczenia i minimalną sumę gwarancyjną. W całej treści aktu (§ 1–5) nie ma żadnego przepisu o wypowiedzeniu umowy ubezpieczenia. Zasady wypowiadania umów nie należą do materii tego rozporządzenia; wynikają z przepisów ogólnych o umowie ubezpieczenia i z samej umowy.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie zawiera taką regulację: minimalna suma gwarancyjna to równowartość w złotych 50 000 euro na jedno zdarzenie, a kwotę ustala się według średniego kursu euro ogłoszonego przez NBP po raz pierwszy w roku, w którym zawarto umowę (§ 4 ust. 1 i 2).",
+     "o2": "Termin powstania obowiązku jest uregulowany w § 3: obowiązek ubezpieczenia powstaje najpóźniej w dniu poprzedzającym dzień rozpoczęcia czynności rzeczoznawcy, czyli uzgadniania projektów albo wykonywania ekspertyz i opracowań technicznych.",
+     "o4": "Rozporządzenie zawiera katalog wyłączeń (§ 2 ust. 2): szkody wyrządzone po cofnięciu prawa do wykonywania zawodu lub w okresie jego zawieszenia, szkody polegające na zapłacie kar umownych oraz szkody powstałe wskutek działań wojennych, rozruchów, zamieszek i aktów terroru."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 4 stycznia 2016 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych (Dz.U. 2016 poz. 47)",
+      "slug": "rozp_2016_47",
+      "provision": "§ 1",
+      "url": "https://eli.gov.pl/eli/DU/2016/47",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 4 stycznia 2016 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych (Dz.U. 2016 poz. 47)",
+      "slug": "rozp_2016_47",
+      "provision": "§ 2 ust. 2; § 3; § 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2016/47",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001281",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe OC „zawodowe” (wprowadzone odrębną ustawą) obejmuje z mocy ustawy również szkody wyrządzone wskutek rażącego niedbalstwa, a szkód wyrządzonych umyślnie co do zasady nie obejmuje.",
+    "whyCorrect": "Ubezpieczenia OC nakładane odrębnymi ustawami, np. OC adwokatów, lekarzy czy brokerów, to ubezpieczenia obowiązkowe z art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK. Art. 11 ust. 2 tej ustawy stanowi, że umowa takiego ubezpieczenia obejmuje również szkody wyrządzone w wyniku rażącego niedbalstwa (skrajnego niedochowania podstawowych zasad ostrożności) ubezpieczonego lub osób, za które ponosi on odpowiedzialność. Przepis ten odchodzi od ogólnej reguły art. 827 § 1 Kodeksu cywilnego, według której przy rażącym niedbalstwie odszkodowanie co do zasady się nie należy. Szkód umyślnych art. 11 ust. 2 nie wymienia, więc co do zasady stosuje się art. 827 § 1 k.c.: ubezpieczyciel nie odpowiada za szkodę wyrządzoną umyślnie (art. 827 § 2 k.c. pozwala w ubezpieczeniu OC ustalić inne zasady).",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie rozciąga z mocy prawa obowiązkowego OC zawodowego na szkody umyślne; takie rozszerzenie przewiduje art. 9 ust. 2 wyłącznie dla OC posiadaczy pojazdów mechanicznych i OC rolników (art. 4 pkt 1 i 2). Do OC zawodowego co do zasady stosuje się art. 827 § 1 k.c., który zwalnia ubezpieczyciela przy szkodzie umyślnej.",
+     "o3": "To stwierdzenie jest prawdziwe tylko w połowie: rażące niedbalstwo jest objęte ochroną z mocy ustawy (art. 11 ust. 2), ale wina umyślna co do zasady nie. Ochronę obu postaci winy ustawa zapewnia tylko w OC komunikacyjnym i OC rolników (art. 9 ust. 2).",
+     "o4": "Twierdzenie, że żadna z pozostałych opcji nie jest prawidłowa, jest błędne, bo opcja o szkodach wyrządzonych w wyniku rażącego niedbalstwa wprost odpowiada treści art. 11 ust. 2 ustawy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 11 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 1, 2 i 4; art. 9 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001283",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie od ryzyk nazwanych chroni tylko przed zdarzeniami wymienionymi w umowie (np. ogień, piorun, upadek statku powietrznego), więc nietypowa szkoda, jak pogryzienie instalacji elektrycznej przez kuny, mieści się zwykle tylko w formule od wszystkich ryzyk.",
+    "whyCorrect": "W formule ryzyk nazwanych ubezpieczyciel odpowiada wyłącznie za szkody wskutek zdarzeń wyliczonych w umowie, a w formule od wszystkich ryzyk – za każde nagłe i nieprzewidziane zdarzenie, którego nie wyłączono. Na przykład w OWU Mienia i utraty zysku brutto Warty (symbol C8182) zdarzenie losowe to każde nagłe, nieprzewidziane i niezależne od woli ubezpieczonego zdarzenie powodujące szkodę (§ 2 ust. 2 pkt 61), a zakres można ograniczyć do ryzyk nazwanych (§ 6 ust. 1 i 2). Klauzula ryzyk nazwanych zawiera zamknięty katalog zdarzeń, m.in. pożar, uderzenie pioruna, upadek statku powietrznego, powódź, wiatr czy kradzież z włamaniem; nie ma w nim szkód wyrządzonych przez zwierzęta, np. kuny przegryzające przewody. Taka szkoda może więc być objęta ochroną w formule od wszystkich ryzyk (jeśli OWU jej nie wyłączają), ale nie w formule ryzyk nazwanych.",
+    "whyOthersWrong": {
+     "o1": "Ogień (pożar) to podstawowe ryzyko nazwane, obecne w każdym katalogu ryzyk nazwanych, także w klauzuli ryzyk nazwanych OWU Warty. Szkody od ognia są więc objęte ochroną w obu formułach.",
+     "o2": "Uderzenie pioruna należy do klasycznych ryzyk nazwanych (obok pożaru, wybuchu i upadku statku powietrznego) i jest wymienione w klauzuli ryzyk nazwanych OWU Warty.",
+     "o3": "Upadek statku powietrznego to również typowe ryzyko nazwane, wymienione w klauzuli ryzyk nazwanych OWU Warty; ochrona przed nim nie wymaga formuły od wszystkich ryzyk."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto TUiR WARTA S.A., symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 61; § 6 ust. 1 i 2; Załącznik nr 1 – Klauzula ubezpieczenia mienia od ryzyk nazwanych (ust. 1 i 2)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001290",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Doradca podatkowy, który nie dopełnił obowiązku ubezpieczenia OC, nie może wykonywać czynności doradztwa podatkowego przez cały okres braku ochrony ubezpieczeniowej.",
+    "whyCorrect": "Art. 44 ust. 1 ustawy o doradztwie podatkowym nakłada na doradcę podatkowego obowiązkowe ubezpieczenie OC za szkody wyrządzone przy wykonywaniu czynności doradztwa podatkowego wymienionych w art. 2 ust. 1. Skutek niedopełnienia tego obowiązku określa art. 44b ust. 1: w okresie braku ochrony ubezpieczeniowej wynikającej z niedopełnienia obowiązku doradca podatkowy nie może wykonywać czynności doradztwa podatkowego, o których mowa w art. 2 ust. 1. Zakaz dotyczy doradcy, na którym taki obowiązek ciąży (art. 44 ust. 3 lub art. 44a) i który go nie dopełnił, a ustawa nie przewiduje tu wyjątków zależnych od przychodu ani od rodzaju czynności. Podobny zakaz dotyczy podmiotów, które zatrudniają doradców i nie dopełniły swojego obowiązku ubezpieczenia (art. 44b ust. 2).",
+    "whyOthersWrong": {
+     "o2": "Jest to sprzeczne z art. 44b ust. 1 ustawy o doradztwie podatkowym, który wprost zakazuje wykonywania czynności doradztwa podatkowego w okresie braku ochrony ubezpieczeniowej.",
+     "o3": "Ustawa nie przewiduje żadnego progu przychodu (np. 100 tys. zł): doradca, który nie dopełnił ciążącego na nim obowiązku ubezpieczenia, nie może wykonywać czynności doradztwa podatkowego w okresie braku ochrony (art. 44b ust. 1).",
+     "o4": "Udzielanie podatnikom porad z zakresu ich obowiązków podatkowych to jedna z czynności doradztwa podatkowego (art. 2 ust. 1 pkt 1), a zakaz z art. 44b ust. 1 obejmuje wszystkie czynności z art. 2 ust. 1, bez wyjątku dla porad."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 lipca 1996 r. o doradztwie podatkowym",
+      "slug": "ustawa_doradztwo_podatkowe",
+      "provision": "art. 44b ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1996/475",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 lipca 1996 r. o doradztwie podatkowym",
+      "slug": "ustawa_doradztwo_podatkowe",
+      "provision": "art. 44 ust. 1 i 3; art. 44a; art. 44b ust. 2; art. 2 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/1996/475",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

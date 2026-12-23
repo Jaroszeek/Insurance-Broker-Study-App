@@ -1,0 +1,25 @@
+{"batch": 220, "questions": [
+ {
+  "id": "q_002122",
+  "finalOptionId": "o4",
+  "verdict": "key_correct",
+  "lawChange": null,
+  "explanation": {
+   "summary": "W ujęciu przyjętym w tym pytaniu standardowe cyber-ubezpieczenie nie obejmuje roszczeń wynikających z tego, że osobom trzecim odmówiono dostępu do usług, które świadczy im ubezpieczony.",
+   "whyCorrect": "Takie wyłączenie zawierają OWU (ogólne warunki ubezpieczenia) od Ryzyk Cybernetycznych ERGO Hestii: w § 31 ust. 3 pkt 3 ochrona odpowiedzialności cywilnej nie obejmuje szkód powstałych w wyniku odmowy dostępu do usług ubezpieczonego świadczonych na rzecz osób trzecich. Chodzi o sytuację, w której klient ubezpieczonego ponosi stratę, bo nie może skorzystać z jego usługi, np. po ataku na systemy. Nie jest to jednak reguła dla całego rynku: np. OWU Cyber WARTY obejmują odpowiedzialność za naruszenie bezpieczeństwa, w tym za atak typu „odmowa dostępu” (DoS, czyli zablokowanie dostępu do systemu), dlatego zawsze trzeba sprawdzić warunki konkretnej polisy.",
+   "whyOthersWrong": {
+    "o1": "Utracony zysk z powodu przestoju wywołanego atakiem należy do typowego zakresu polis cyber, np. ERGO Hestia obejmuje go w ubezpieczeniu utraty zysku (§ 37 ust. 1), a WARTA jako stratę z tytułu przerwy w działalności (§ 3 ust. 2 pkt 2).",
+    "o2": "Roszczenia o ujawnienie danych osobowych to trzon odpowiedzialności cywilnej w polisie cyber: obejmuje ona odszkodowania dla poszkodowanych oraz koszty obrony, np. w OWU ERGO Hestii (§ 30) i WARTY (§ 3 ust. 2 pkt 5).",
+    "o3": "Zapłacony okup można objąć ochroną: WARTA uwzględnia go w stracie z tytułu cyberwymuszenia, a ERGO Hestia pozwala dodać go klauzulą kosztów okupu, w obu przypadkach za uprzednią zgodą ubezpieczyciela. Bez takiego postanowienia umowy okup bywa jednak wyłączony (ERGO Hestia, § 31 ust. 4)."
+   },
+   "sources": [
+    {"act": "Ogólne warunki ubezpieczenia od Ryzyk Cybernetycznych STU ERGO Hestia SA, kod MP/OW172/2503, z 1 kwietnia 2025 r.", "slug": null, "provision": "§ 30; § 31 ust. 3 pkt 3 i ust. 4; § 37 ust. 1; klauzula nr 2001 (koszty okupu)", "url": "https://cdn.bsbox.pl/files/hestia/NjM7MDA_/ce2a666450f1ef48b44d5695c814f50d_documents.pdf", "checkedOn": "2026-12-16"},
+    {"act": "Ogólne warunki ubezpieczenia od zagrożeń w cyberprzestrzeni (cyber) TUiR WARTA S.A., symbol C8401, obowiązujące od 17 maja 2026 r.", "slug": null, "provision": "§ 2 ust. 20 i 42; § 3 ust. 2 pkt 2, 3 i 5", "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Cyber_C8401.pdf", "checkedOn": "2026-12-16"}
+   ],
+   "nonLegal": true
+  },
+  "nonLegal": true,
+  "confidence": "low",
+  "notes": "Klucz KNF potwierdzony: treść poprawnej opcji odpowiada niemal dosłownie wyłączeniu z OWU ERGO Hestii MP/OW172/2503 (§ 31 ust. 3 pkt 3). Praktyka rynkowa nie jest jednolita: WARTA C8401 obejmuje odpowiedzialność za atak DoS, a okup w ERGO Hestii jest bez klauzuli także wyłączony. Dlatego pewność niska. Nie sprawdzono, czy ERGO Hestia wydała wersję OWU nowszą niż MP/OW172/2503; plik pochodzi z serwera dystrybutora (cdn.bsbox.pl), nie z ergohestia.pl."
+ }
+]}

@@ -27,10 +27,41 @@
      "2026-05-05"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Rejestr agentów jest jawny w zakresie aktualnych danych, ale u osób fizycznych z jawności wyłączono numer PESEL (oraz numer paszportu, dowodu osobistego lub innego dokumentu tożsamości) i miejsce zamieszkania, więc jawne pozostaje m.in. imię lub imiona i nazwisko.",
+     "whyCorrect": "Art. 52 ust. 4 ustawy o dystrybucji ubezpieczeń stanowi, że rejestr agentów jest jawny w zakresie aktualnych danych, o których mowa w art. 55 ust. 1–3, z wyłączeniem informacji o osobach fizycznych obejmujących numer PESEL, numer paszportu, numer dowodu osobistego lub innego dokumentu potwierdzającego tożsamość oraz miejsce zamieszkania. Imię lub imiona i nazwisko są wpisywane do rejestru (art. 55 ust. 1 pkt 2 lit. a dla agenta będącego osobą fizyczną, a art. 55 ust. 1 pkt 5 lit. a i ust. 2 pkt 5 lit. a dla osób, przy pomocy których agent wykonuje czynności agencyjne). Nie objęto ich wyłączeniem, więc są jawne. Dzięki temu klient może sprawdzić w prowadzonym przez KNF rejestrze internetowym, czy osoba oferująca mu ubezpieczenie jest do niego wpisana.",
+     "whyOthersWrong": {
+      "o2": "Numer PESEL, paszportu, dowodu osobistego lub innego dokumentu tożsamości jest wpisywany do rejestru zgodnie z art. 55 ust. 1 pkt 2 lit. b ustawy o dystrybucji ubezpieczeń, ale art. 52 ust. 4 tej ustawy wprost wyłącza go z jawności.",
+      "o3": "Miejsce zamieszkania także jest wpisywane do rejestru zgodnie z art. 55 ust. 1 pkt 2 lit. c ustawy o dystrybucji ubezpieczeń, ale art. 52 ust. 4 tej ustawy wyłącza je z jawności.",
+      "o4": "Jawność obejmuje tylko dane aktualne. Informacje z rejestru agentów o danych historycznych udziela się wyłącznie na wniosek agenta albo innej osoby, której te informacje dotyczą (art. 52 ust. 5 ustawy o dystrybucji ubezpieczeń)."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 52 ust. 4",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 52 ust. 5",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 55 ust. 1 pkt 2 lit. a–c",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -59,10 +90,34 @@
      "2025-09-09"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Rejestr brokerów jest jawny co do aktualnych danych, ale bez numeru PESEL (paszportu, dowodu) i miejsca zamieszkania osób fizycznych – jawne pozostają m.in. imię lub imiona i nazwisko.",
+     "whyCorrect": "Art. 52 ust. 8 ustawy o dystrybucji ubezpieczeń stanowi, że rejestr brokerów jest jawny w zakresie aktualnych danych, o których mowa w art. 59 ust. 1, 2 i ust. 3 pkt 1, z wyłączeniem informacji o osobach fizycznych obejmujących numer PESEL, numer paszportu, numer dowodu osobistego lub innego dokumentu potwierdzającego tożsamość oraz miejsce zamieszkania. Art. 59 ust. 1 pkt 2 wymienia wśród danych osobowych brokera będącego osobą fizyczną imię lub imiona i nazwisko, a te dane nie są objęte wyłączeniem – są więc jawne. To samo dotyczy imion i nazwisk członków zarządu brokera będącego osobą prawną oraz osób wykonujących czynności brokerskie. Dzięki temu każdy klient może sprawdzić w rejestrze, czy dana osoba jest brokerem lub wykonuje czynności brokerskie.",
+     "whyOthersWrong": {
+      "o2": "Numer PESEL oraz numer paszportu, dowodu osobistego czy innego dokumentu tożsamości są wpisywane do rejestru, ale art. 52 ust. 8 wprost wyłącza je z jawności.",
+      "o3": "Miejsce zamieszkania osoby fizycznej jest wpisywane do rejestru, ale art. 52 ust. 8 również wyłącza je z jawności rejestru brokerów.",
+      "o4": "Jawność rejestru obejmuje tylko dane aktualne. Informacje dotyczące danych historycznych udziela się wyłącznie na wniosek brokera albo innej osoby, której te informacje dotyczą (art. 52 ust. 9)."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 52 ust. 8 i 9",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 59 ust. 1 pkt 2",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -94,11 +149,49 @@
      "2023-09-26",
      "2024-04-23"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o1",
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Rejestr pośredników ubezpieczeniowych jest jawny w zakresie aktualnych danych, ale bez numeru PESEL lub dokumentu tożsamości i bez miejsca zamieszkania osób fizycznych, a dane historyczne udostępnia się tylko na wniosek.",
+     "whyCorrect": "Art. 52 ust. 8 ustawy o dystrybucji ubezpieczeń stanowi, że rejestr brokerów jest jawny w zakresie aktualnych danych z art. 59, z wyłączeniem informacji o osobach fizycznych obejmujących numer PESEL, numer paszportu, numer dowodu osobistego lub innego dokumentu tożsamości oraz miejsce zamieszkania; tak samo art. 52 ust. 4 reguluje rejestr agentów. Imię lub imiona i nazwisko należą do danych wpisywanych do rejestru (art. 59 ust. 1 pkt 2 lit. a dla brokerów, art. 55 ust. 1 pkt 2 lit. a dla agentów) i nie zostały wyłączone z jawności. Każdy może więc sprawdzić w rejestrze, jak nazywa się pośrednik będący osobą fizyczną.",
+     "whyOthersWrong": {
+      "o2": "Numer PESEL, paszportu, dowodu osobistego lub innego dokumentu tożsamości są wpisywane do rejestru, ale art. 52 ust. 4 i 8 wprost wyłączają je z jawności.",
+      "o3": "Miejsce zamieszkania osoby fizycznej jest wpisywane do rejestru, ale art. 52 ust. 4 i 8 wyłączają je z jawności.",
+      "o4": "Jawność obejmuje tylko dane aktualne; informacje o danych historycznych są udzielane wyłącznie na wniosek pośrednika lub osoby, której dotyczą (art. 52 ust. 5 i 9)."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 52 ust. 4",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 52 ust. 8",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 52 ust. 5 i 9",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 59 ust. 1 pkt 2",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -129,10 +222,48 @@
      "2025-09-09"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Każdy dystrybutor ubezpieczeń, w tym agent ubezpieczeniowy, postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów.",
+     "whyCorrect": "Zasadę tę wyraża art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń: dystrybutor ubezpieczeń, wykonując dystrybucję ubezpieczeń, postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów. Agent ubezpieczeniowy jest dystrybutorem ubezpieczeń (art. 3 ust. 1 pkt 8 tej ustawy), więc obowiązek ten dotyczy go tak samo jak brokera czy zakładu ubezpieczeń, choć działa on w imieniu lub na rzecz zakładu ubezpieczeń. Klientem jest m.in. osoba poszukująca ochrony ubezpieczeniowej, ubezpieczający lub ubezpieczony (art. 3 ust. 1 pkt 10). Art. 7 ust. 2 dodaje, że sposób wynagradzania dystrybutora nie może być sprzeczny z obowiązkiem działania w najlepiej pojętym interesie klientów. Przepis wdraża art. 17 ust. 1 dyrektywy IDD (unijnej dyrektywy w sprawie dystrybucji ubezpieczeń).",
+     "whyOthersWrong": {
+      "o1": "Ustawa nie pozwala agentowi kierować się przede wszystkim własnym interesem. Art. 7 ust. 2 ustawy o dystrybucji ubezpieczeń zakazuje nawet takich ustaleń dotyczących wynagrodzenia czy celów sprzedaży, które zachęcałyby do proponowania umowy gorzej odpowiadającej potrzebom klienta.",
+      "o2": "Interes osobisty agenta to w praktyce jego własny interes. Art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń wskazuje wyłącznie najlepiej pojęty interes klientów.",
+      "o4": "Choć agent działa w imieniu lub na rzecz zakładu ubezpieczeń (art. 4 ust. 3 ustawy o dystrybucji ubezpieczeń), art. 7 ust. 1 nakazuje mu przy dystrybucji kierować się najlepiej pojętym interesem klientów, a nie zakładu. Ten sam obowiązek ciąży zresztą na samym zakładzie ubezpieczeń jako dystrybutorze."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 7 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 7 ust. 2",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 3 ust. 1 pkt 8 i 10",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (IDD)",
+       "slug": "dyrektywa_idd",
+       "provision": "art. 17 ust. 1",
+       "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -160,11 +291,42 @@
     "examDates": [
      "2024-07-02"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o2",
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Każdy dystrybutor ubezpieczeń, w tym agent ubezpieczeniowy, wykonując dystrybucję ubezpieczeń postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów.",
+     "whyCorrect": "Art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń stanowi, że dystrybutor ubezpieczeń, wykonując dystrybucję ubezpieczeń, postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów. Agent ubezpieczeniowy jest dystrybutorem ubezpieczeń w rozumieniu art. 3 ust. 1 pkt 8, więc ten obowiązek dotyczy go bezpośrednio, mimo że działa w imieniu lub na rzecz zakładu ubezpieczeń. Klientem jest osoba poszukująca ochrony ubezpieczeniowej, ubezpieczający lub ubezpieczony (art. 3 ust. 1 pkt 10). Art. 7 ust. 2 wzmacnia tę zasadę: sposób wynagradzania dystrybutora nie może być sprzeczny z obowiązkiem działania w najlepiej pojętym interesie klientów.",
+     "whyOthersWrong": {
+      "o1": "Agent działa w imieniu lub na rzecz zakładu ubezpieczeń (art. 4 ust. 3), ale ustawa jako miarę jego postępowania przy dystrybucji wskazuje interes klientów, a nie zakładu ubezpieczeń (art. 7 ust. 1).",
+      "o3": "Ustawa nie pozwala agentowi kierować się własnym interesem – wręcz zakazuje takich ustaleń dotyczących wynagrodzeń czy celów sprzedaży, które zachęcałyby do proponowania klientowi umowy gorzej odpowiadającej jego potrzebom (art. 7 ust. 2).",
+      "o4": "Art. 7 ust. 1 nie odwołuje się do interesu publicznego; wskazuje najlepiej pojęty interes klientów."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 7 ust. 1 i 2",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 3 ust. 1 pkt 8 i 10",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 4 ust. 3",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -192,11 +354,42 @@
     "examDates": [
      "2021-10-26"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o2",
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Każdy dystrybutor ubezpieczeń, w tym agent ubezpieczeniowy, przy dystrybucji ubezpieczeń postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów.",
+     "whyCorrect": "Art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń stanowi, że dystrybutor ubezpieczeń, wykonując dystrybucję ubezpieczeń, postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów. Według art. 3 ust. 1 pkt 8 tej ustawy dystrybutorem ubezpieczeń jest zakład ubezpieczeń, agent ubezpieczeniowy, agent oferujący ubezpieczenia uzupełniające lub broker ubezpieczeniowy, więc ten obowiązek dotyczy agenta wprost. Klientem jest w przypadku umów ubezpieczenia osoba poszukująca ochrony ubezpieczeniowej, ubezpieczający lub ubezpieczony (art. 3 ust. 1 pkt 10). Art. 7 ust. 2 dodaje, że nawet sposób wynagradzania dystrybutora nie może być sprzeczny z obowiązkiem działania w najlepiej pojętym interesie klientów.",
+     "whyOthersWrong": {
+      "o1": "Agent działa w imieniu lub na rzecz zakładu ubezpieczeń, ale ustawa nie każe mu kierować się najlepiej pojętym interesem zakładu. Art. 7 ust. 1 wskazuje wyłącznie interes klientów.",
+      "o3": "Ustawa nie pozwala agentowi stawiać na pierwszym miejscu własnego interesu. Art. 7 ust. 2 zabrania wręcz ustaleń dotyczących wynagrodzenia, które zachęcałyby do proponowania umowy gorzej dopasowanej do potrzeb klienta.",
+      "o4": "Art. 7 ust. 1 nie mówi o interesie publicznym. Wzorcem postępowania dystrybutora ubezpieczeń jest najlepiej pojęty interes klientów."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 7 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 7 ust. 2",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+       "slug": "ustawa_dystrybucja_ubezpieczen",
+       "provision": "art. 3 ust. 1 pkt 8 i pkt 10",
+       "url": "https://eli.gov.pl/eli/DU/2017/2486",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -227,10 +420,41 @@
      "2026-02-24"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Przy umowie na cudzy rachunek ubezpieczony może sam zgłosić zdarzenie do zakładu ubezpieczeń i musi być pisemnie informowany o przyczynach niewypłacenia świadczenia w terminie oraz o odmowie wypłaty (art. 29 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
+     "whyCorrect": "Art. 29 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej pozwala ubezpieczonemu (albo jego spadkobiercom) samodzielnie zgłosić zawiadomienie o zdarzeniu losowym, jeżeli umowę zawarto na cudzy rachunek, w szczególności w ubezpieczeniu grupowym. Według art. 29 ust. 4 pkt 2, gdy zakład nie wypłaci świadczenia w terminie, zawiadamia na piśmie także ubezpieczonego, jeżeli nie on zgłosił roszczenie, o przyczynach niemożności zaspokojenia roszczeń w całości lub w części. Z kolei art. 29 ust. 5 pkt 2 nakazuje poinformować na piśmie ubezpieczonego, że świadczenie nie przysługuje lub przysługuje w innej wysokości, ze wskazaniem okoliczności i podstawy prawnej odmowy. Każde z trzech zdań zaprzeczających tym uprawnieniom jest więc fałszywe, a prawidłowa jest odpowiedź, że ubezpieczony ma wszystkie te prawa.",
+     "whyOthersWrong": {
+      "o1": "Twierdzenie, że ubezpieczony nie może sam zgłosić zdarzenia, jest sprzeczne z art. 29 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, który wprost pozwala mu (lub jego spadkobiercom) złożyć takie zawiadomienie.",
+      "o2": "Twierdzenie, że ubezpieczony nie jest informowany o przyczynach niewypłacenia świadczenia w terminie, jest sprzeczne z art. 29 ust. 4 pkt 2 tej ustawy, który nakazuje zawiadomić go na piśmie, jeżeli nie on zgłosił roszczenie.",
+      "o3": "Twierdzenie, że ubezpieczony nie jest informowany o odmowie lub obniżeniu świadczenia oraz o jej okolicznościach i podstawie prawnej, jest sprzeczne z art. 29 ust. 5 pkt 2 tej ustawy."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 29 ust. 2",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 29 ust. 4 pkt 2",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 29 ust. 5 pkt 2",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -258,11 +482,49 @@
     "examDates": [
      "2023-12-05"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o4",
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "W ubezpieczeniu na cudzy rachunek ubezpieczony może sam zgłosić zdarzenie, a zakład ubezpieczeń musi go informować o opóźnieniu wypłaty oraz o odmowie lub obniżeniu świadczenia.",
+     "whyCorrect": "Umowę na cudzy rachunek ubezpieczający zawiera na rzecz innej osoby, ubezpieczonego (art. 808 KC), np. pracodawca dla pracowników w ubezpieczeniu grupowym. Ustawa o działalności ubezpieczeniowej i reasekuracyjnej wyraźnie chroni ubezpieczonego. Według art. 29 ust. 2 zawiadomienie o zdarzeniu losowym może zgłosić również ubezpieczony albo jego spadkobiercy. Według art. 29 ust. 4 pkt 2, gdy zakład nie wypłaci świadczenia w terminie, zawiadamia na piśmie także ubezpieczonego, który nie zgłaszał roszczenia, o przyczynach niemożności zaspokojenia roszczeń. Według art. 29 ust. 5 pkt 2 taki ubezpieczony dostaje też pisemną informację, że świadczenie nie przysługuje lub przysługuje w innej wysokości, ze wskazaniem okoliczności i podstawy prawnej. Wszystkie trzy pozostałe stwierdzenia są sprzeczne z tymi przepisami, więc prawidłowe jest to, że żadne z nich nie jest prawdziwe.",
+     "whyOthersWrong": {
+      "o1": "Art. 29 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej wprost pozwala ubezpieczonemu (albo jego spadkobiercom) zgłosić zakładowi ubezpieczeń zdarzenie losowe przy umowie na cudzy rachunek.",
+      "o2": "Art. 29 ust. 4 pkt 2 ustawy nakazuje zakładowi zawiadomić na piśmie także ubezpieczonego, który nie zgłaszał roszczenia, o przyczynach, dla których nie może zaspokoić roszczeń w terminie w całości lub w części.",
+      "o3": "Art. 29 ust. 5 pkt 2 ustawy nakazuje poinformować na piśmie również ubezpieczonego, który nie zgłaszał roszczenia, że świadczenie nie przysługuje lub przysługuje w innej wysokości. Zakład musi przy tym wskazać okoliczności i podstawę prawną odmowy."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 29 ust. 2",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 29 ust. 4 pkt 2",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+       "provision": "art. 29 ust. 5 pkt 2",
+       "url": "https://eli.gov.pl/eli/DU/2015/1844",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 808 § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -293,10 +555,41 @@
      "2025-02-11"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Ubezpieczający może odstąpić od umowy ubezpieczenia zawartej na okres dłuższy niż 6 miesięcy w terminie 30 dni od dnia jej zawarcia, a przedsiębiorca – w terminie 7 dni.",
+     "whyCorrect": "Zgodnie z art. 812 § 4 Kodeksu cywilnego, jeżeli umowa ubezpieczenia jest zawarta na okres dłuższy niż 6 miesięcy, ubezpieczający ma prawo odstąpić od niej w terminie 30 dni od dnia zawarcia umowy. Umowa roczna spełnia ten warunek, a rodzaj ubezpieczenia (tu: mienia od wszystkich ryzyk, czyli z ochroną od każdego zdarzenia, którego umowa nie wyłącza) nie ma znaczenia. Krótszy, 7-dniowy termin dotyczy ubezpieczającego będącego przedsiębiorcą, także osoby fizycznej prowadzącej we własnym imieniu działalność gospodarczą lub zawodową (art. 43[1] KC), ale pytanie nie wskazuje, by ubezpieczający był przedsiębiorcą. Jeżeli ubezpieczyciel najpóźniej przy zawarciu umowy nie poinformował konsumenta o prawie odstąpienia, 30 dni liczy się od dnia, w którym konsument dowiedział się o tym prawie. Odstąpienie nie zwalnia z zapłaty składki za okres, w którym ubezpieczyciel udzielał ochrony.",
+     "whyOthersWrong": {
+      "o1": "Kodeks cywilny nie przewiduje 3-dniowego terminu odstąpienia od umowy ubezpieczenia. Art. 812 § 4 KC daje 30 dni, a przedsiębiorcy 7 dni.",
+      "o2": "Termin 7 dni od zawarcia umowy z art. 812 § 4 KC dotyczy wyłącznie ubezpieczającego będącego przedsiębiorcą. Sam fakt, że ubezpieczający jest osobą fizyczną, nie czyni go przedsiębiorcą, a klient prywatny ma 30 dni.",
+      "o3": "Termin odstąpienia z art. 812 § 4 KC liczy się od dnia zawarcia umowy (wyjątkowo od dnia, w którym konsument dowiedział się o prawie odstąpienia), a nie od zapłaty składki. 14 dni to ogólny termin odstąpienia od umowy o usługi finansowe zawartej na odległość (art. 40 ust. 1 ustawy o prawach konsumenta), ale dla umów ubezpieczenia ta sama ustawa przewiduje 30 dni (art. 40 ust. 2)."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 812 § 4",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta",
+       "slug": "ustawa_prawa_konsumenta",
+       "provision": "art. 40 ust. 1 i 2",
+       "url": "https://eli.gov.pl/eli/DU/2014/827",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 43[1]",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -324,11 +617,28 @@
     "examDates": [
      "2024-07-02"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o2",
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Przedsiębiorca może odstąpić od umowy ubezpieczenia zawartej na okres dłuższy niż 6 miesięcy w terminie 7 dni od dnia jej zawarcia.",
+     "whyCorrect": "Art. 812 § 4 Kodeksu cywilnego daje ubezpieczającemu prawo odstąpienia od umowy ubezpieczenia zawartej na okres dłuższy niż 6 miesięcy. Termin wynosi 30 dni, a gdy ubezpieczającym jest przedsiębiorca – 7 dni od dnia zawarcia umowy. Umowa roczna spełnia warunek okresu dłuższego niż 6 miesięcy, a ubezpieczającym jest przedsiębiorca, więc ma on 7 dni od dnia zawarcia umowy. Rodzaj ubezpieczenia (tu mienia od wszystkich ryzyk) nie ma znaczenia. Odstąpienie nie zwalnia z obowiązku zapłaty składki za okres, w którym ubezpieczyciel udzielał ochrony.",
+     "whyOthersWrong": {
+      "o1": "Kodeks nie przewiduje 3-dniowego terminu odstąpienia od umowy ubezpieczenia. Dla przedsiębiorcy art. 812 § 4 przewiduje 7 dni od dnia zawarcia umowy.",
+      "o3": "Termin z art. 812 § 4 biegnie od dnia zawarcia umowy, a nie od dnia opłacenia składki, i nie wynosi 14 dni. Dla przedsiębiorcy to 7 dni.",
+      "o4": "Termin 30 dni dotyczy ubezpieczających, którzy nie są przedsiębiorcami (np. konsumentów). Dla przedsiębiorcy art. 812 § 4 skraca go do 7 dni."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 812 § 4",
+       "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -359,10 +669,41 @@
      "2025-02-11"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Roszczenia z umowy ubezpieczenia przedawniają się z upływem 3 lat (art. 819 § 1 KC).",
+     "whyCorrect": "Art. 819 § 1 Kodeksu cywilnego stanowi, że roszczenia z umowy ubezpieczenia przedawniają się z upływem lat trzech. Przedawnienie oznacza, że po upływie tego terminu zobowiązany może uchylić się od zapłaty (art. 117 § 2 KC), a od konsumenta co do zasady w ogóle nie można już domagać się zaspokojenia roszczenia, np. o zapłatę składki, nawet gdy sam nie powoła się na przedawnienie (art. 117 § 2[1] KC). Jest to przepis szczególny wobec art. 118 KC, który jako zasadę ogólną przewiduje 6 lat (a 3 lata dla świadczeń okresowych i roszczeń związanych z działalnością gospodarczą). Bieg przedawnienia roszczenia o świadczenie do ubezpieczyciela przerywa się także przez zgłoszenie roszczenia lub zdarzenia i biegnie na nowo od dnia, w którym zgłaszający otrzymał na piśmie oświadczenie ubezpieczyciela o przyznaniu lub odmowie świadczenia (art. 819 § 4 KC).",
+     "whyOthersWrong": {
+      "o1": "Kodeks cywilny nie przewiduje 2-letniego terminu dla roszczeń z umowy ubezpieczenia; art. 819 § 1 KC mówi o trzech latach.",
+      "o3": "Termin 5 lat nie wynika z przepisów o umowie ubezpieczenia. Art. 819 § 1 KC ustala 3 lata, a ogólny termin z art. 118 KC to 6 lat, nie 5.",
+      "o4": "Siedmioletni termin nie ma podstawy w przepisach o umowie ubezpieczenia; obowiązuje termin 3 lat z art. 819 § 1 KC. Wyjątek dotyczy roszczenia poszkodowanego do ubezpieczyciela OC, które przedawnia się w terminie przewidzianym dla roszczenia wobec sprawcy szkody (art. 819 § 3 KC), a nie w stałym terminie 7 lat."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 819 § 1, § 3 i § 4",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 118",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 117 § 2 i § 2[1]",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -390,11 +731,42 @@
     "examDates": [
      "2024-11-26"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o3",
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Roszczenia z umowy ubezpieczenia przedawniają się z upływem trzech lat.",
+     "whyCorrect": "Art. 819 § 1 Kodeksu cywilnego stanowi: „Roszczenia z umowy ubezpieczenia przedawniają się z upływem lat trzech”. Przedawnienie oznacza, że po upływie tego terminu ten, przeciwko komu przysługuje roszczenie, może uchylić się od jego zaspokojenia (art. 117 § 2 KC). Trzyletni termin dotyczy roszczeń wynikających z samej umowy, np. o wypłatę odszkodowania lub świadczenia, ale też o zapłatę składki. Odrębną regułę zawiera art. 819 § 3: roszczenie poszkodowanego do ubezpieczyciela w ubezpieczeniu OC przedawnia się w terminie właściwym dla roszczenia wobec sprawcy szkody.",
+     "whyOthersWrong": {
+      "o1": "Przepisy Kodeksu cywilnego o umowie ubezpieczenia nie przewidują rocznego terminu przedawnienia. Art. 819 § 1 mówi wprost o trzech latach.",
+      "o2": "Kodeks nie przewiduje dwuletniego przedawnienia roszczeń z umowy ubezpieczenia. Art. 819 § 1 ustala termin trzyletni.",
+      "o4": "Pięć lat nie jest terminem z art. 819 § 1. Dla roszczeń z umowy ubezpieczenia Kodeks cywilny przewiduje szczególny, trzyletni termin przedawnienia."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 819 § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 819 § 3",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 117 § 2",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ]

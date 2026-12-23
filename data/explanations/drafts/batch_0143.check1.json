@@ -1,0 +1,85 @@
+{
+ "batch": 143,
+ "results": [
+  {
+   "id": "q_001321",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Teksty zgodne z art. 272 ust. 1 i 273 ust. 2. Jedynie brak uwagi, że obowiązujące kwoty bazowe są indeksowane i mogą być wyższe niż 2,5 i 3,7 mln euro (art. 272 ust. 2–4); sformułowania „nie niższy od” są poprawne.",
+   "suggestedFix": "Opcjonalnie dodać: „Obowiązujące kwoty bazowe są co 5 lat indeksowane i ogłaszane przez KNF, więc mogą być wyższe od ustawowych minimów (art. 272 ust. 2–4).”"
+  },
+  {
+   "id": "q_001349",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001353",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001354",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o2: „Spadek szkodowości nastąpiłby, gdyby rezerwy się zmniejszyły” jest nieprawdziwe bez zastrzeżenia: gdy rezerwa maleje dlatego, że szkodę wypłacono, rosną o tyle wypłaty i licznik się nie zmienia.",
+   "suggestedFix": "o2: „Spadek szkodowości nastąpiłby, gdyby przy niezmienionych wypłatach rezerwy się zmniejszyły albo gdyby przy niezmienionych kosztach szkód wzrosła składka zarobiona. Przyrost rezerw działa odwrotnie, bo powiększa koszt szkód ujmowany w liczniku wskaźnika.”"
+  },
+  {
+   "id": "q_001404",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o4: „Poza UE ubezpieczycieli obowiązują inne, krajowe lub regionalne regulacje” jest błędne, bo Solvency II stosują także państwa EOG spoza UE (Norwegia, Islandia, Liechtenstein); dyrektywa ma znaczenie dla EOG.",
+   "suggestedFix": "o4: „Solvency II nie obejmuje całego świata: to prawo Unii Europejskiej, stosowane także w pozostałych państwach Europejskiego Obszaru Gospodarczego (Norwegii, Islandii i Liechtensteinie). Inne państwa mają własne zasady wypłacalności.” Analogicznie nie pisać w o1, że stosowanie ogranicza się wyłącznie do UE."
+  },
+  {
+   "id": "q_001480",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001540",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o1: „Naruszenie kapitałowego wymogu wypłacalności nie prowadzi do cofnięcia zezwolenia” jest zbyt kategoryczne. Nie ma obligatoryjnego cofnięcia, ale organ nadzoru może cofnąć zezwolenie, gdy zakład działa z naruszeniem przepisów lub nie zapewnia zdolności do wykonywania zobowiązań (art. 172 ust. 2 pkt 1 lit. b).",
+   "suggestedFix": "o1: „Samo naruszenie kapitałowego wymogu wypłacalności nie powoduje obowiązkowego cofnięcia zezwolenia: zakład przedkłada plan naprawczy w ciągu 2 miesięcy i ma co do zasady 6 miesięcy na przywrócenie zgodności (art. 312 ust. 2 i 4). Ponadto ten wymóg pokrywa się dopuszczonymi środkami własnymi kategorii 1, 2 i 3 (art. 248 ust. 1), a nie wyłącznie podstawowymi.” Dodać do źródeł art. 172 ust. 2 opcjonalnie."
+  },
+  {
+   "id": "q_001570",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "1) whyOthersWrong o2: „udział reasekuratorów w składce i odszkodowaniach, czyli poziom retencji” jest błędne: retencja (udział własny) to część zatrzymana przez zakład, czyli dopełnienie udziału reasekuratorów. 2) whyCorrect: „poniżej 100% ... działalność ubezpieczeniowa przyniosła zysk” jest zbyt kategoryczne (przy cytowanej wersji brutto pomija reasekurację, a także inne pozycje rachunku technicznego).",
+   "suggestedFix": "o2: „Wskaźnik mieszany nie mierzy zależności od reasekuracji. Do tego służą inne miary, np. udział reasekuratorów w składce i odszkodowaniach albo wskaźnik retencji, który pokazuje, jaką część składki zakład zatrzymuje na udziale własnym.” whyCorrect: „Wynik poniżej 100% oznacza, że składka zarobiona wystarczyła na pokrycie szkód i kosztów, co co do zasady świadczy o rentowności działalności ubezpieczeniowej (bez wyniku z lokat); wynik powyżej 100% oznacza, że nie wystarczyła.”"
+  },
+  {
+   "id": "q_001683",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001702",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

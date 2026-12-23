@@ -1,0 +1,85 @@
+{
+ "batch": 162,
+ "results": [
+  {
+   "id": "q_001509",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001511",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001513",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o4: zdanie „Ustawa (art. 13 ust. 2 i 3) przewiduje tylko, że dostawca przekazuje kopię umowy…” jest nieprawdziwe. Ustawa o usługach zaufania przewiduje też karę pieniężną do 50 000 zł dla kwalifikowanego dostawcy, który nie wykona obowiązku z art. 13 ust. 1 (art. 46 pkt 12, art. 47 ust. 2 pkt 1).",
+   "suggestedFix": "o4: „Rozporządzenie nie zawiera zasad kontroli spełnienia obowiązku ubezpieczenia. Sprawy z tym związane reguluje ustawa: dostawca przekazuje ministrowi właściwemu do spraw informatyzacji kopię umowy i kolejnych umów (art. 13 ust. 2 i 3), a za niezawarcie umowy grozi mu kara pieniężna do 50 000 zł (art. 46 pkt 12 i art. 47 ust. 2 pkt 1).” Dodać art. 46 i 47 do sources."
+  },
+  {
+   "id": "q_001514",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001517",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001520",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect i summary przedstawiają BLS jako dostępną bezwarunkowo („Poszkodowany zgłasza szkodę i dostaje odszkodowanie od swojego ubezpieczyciela OC”). Pominięto warunek, że BLS PIU działa tylko, gdy ubezpieczyciele uczestniczą w porozumieniu (system dobrowolny).",
+   "suggestedFix": "W whyCorrect: „Jeżeli ubezpieczyciele poszkodowanego i sprawcy przystąpili do porozumienia, poszkodowany zgłasza szkodę własnemu ubezpieczycielowi OC…” (połączyć ze zdaniem, aby nie przekroczyć 6 zdań). Warunek udziału obu zakładów potwierdzić na piu.org.pl."
+  },
+  {
+   "id": "q_001525",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": true,
+   "problems": "Tekst poprawny i uczciwie opisuje zmianę (pkt 9 zał. 7: 3 000 SDR; od 13.11.2025 50 000 SDR, sprawdzone). Według obecnego prawa żadna opcja nie jest poprawna, więc pytanie powinno mieć status needs_review.",
+   "suggestedFix": "Zmienić proponowany status na needs_review."
+  },
+  {
+   "id": "q_001526",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001527",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: (1) „Ta sama zasada wynika z art. 548 § 1 k.c.” – nieprawda: art. 548 § 1 wiąże przejście ryzyka z wydaniem rzeczy, a przy EXW ryzyko przechodzi już z postawieniem towaru do dyspozycji, także gdy kupujący go jeszcze nie odebrał. (2) „do chwili dostawy interes ubezpieczeniowy w towarze ma sprzedający, a od tej chwili kupujący” – zbyt kategoryczne: interes ubezpieczeniowy nie zależy tylko od ryzyka (kupujący może być właścicielem przed dostawą, sprzedawca może mieć interes po niej, np. przed zapłatą).",
+   "suggestedFix": "Zdanie o k.c.: „Kodeks cywilny ma inną regułę domyślną: ryzyko przechodzi z chwilą wydania rzeczy (art. 548 § 1), a strony mogą umówić inną chwilę, np. przez regułę EXW (art. 548 § 2 mówi o zastrzeżeniu innej chwili).” Ostatnie zdanie: „Dla brokera oznacza to, że do chwili dostawy ryzyko transportowe obciąża sprzedającego, a od niej kupującego, co wskazuje, kto przede wszystkim powinien ubezpieczyć towar.” Zmniejszyć liczbę zdań tak, by było najwyżej 6."
+  },
+  {
+   "id": "q_001530",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

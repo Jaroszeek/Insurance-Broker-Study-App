@@ -1,0 +1,85 @@
+{
+ "batch": 94,
+ "results": [
+  {
+   "id": "q_000776",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001017",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001167",
+   "ok": false,
+   "severity": "critical",
+   "answerUncertain": true,
+   "problems": "Streszczenie, o1 i o2 podają jako pewny fakt przejęcie portfeli przez towarzystwa niemieckie I WŁOSKIE. Żadne cytowane źródło tego nie mówi: raport o stratach (pkt 6.2.3, tab. 6.10-6.11) i Allianz wymieniają wyłącznie zakłady niemieckie. Wniosek 'Raport traktuje ubezpieczycieli włoskich osobno (składka bez włoskich zakładów) ... dlatego klucz KNF mówi o przejęciu przez towarzystwa niemieckie i włoskie' jest nieuprawniony: wyłączenie dotyczy strat z zakazu ubezpieczeń na życie, nie przejęcia portfeli. whyCorrect jest też zawiłe i pełne pobocznych szczegółów (Florjanka, Generali, Munich Re), które nie dowodzą odpowiedzi. Odpowiedź sporna: należy ją oznaczyć needs_review.",
+   "suggestedFix": "Summary: 'Według klucza KNF portfele polskich zakładów na ziemiach wcielonych do Rzeszy przejęły towarzystwa niemieckie i włoskie; dostępne źródła potwierdzają wprost tylko przejęcie przez zakłady niemieckie.' whyCorrect (3-4 zdania): raport o stratach (przejęcie portfeli przez niemieckie zakłady), Allianz (polisy polskie i brytyjskie w zarząd powierniczy), jawne zastrzeżenie, że udział towarzystw włoskich wynika tylko z klucza KNF. Usunąć zdanie 'Raport traktuje ... dlatego klucz KNF...' i szczegóły o Florjance. W o4 napisać, że to odpowiedź zgodna z dostępnymi źródłami, ale węższa od klucza; w o1/o2 nie podawać udziału Włochów jako faktu."
+  },
+  {
+   "id": "q_001184",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Pytanie mówi o organie powołanym ustawą z 1961 r., a wyjaśnienie powołuje ustawę z 1958 r. i ani słowem nie tłumaczy rozbieżności (jest tylko w notes), więc uczący się może uznać, że istniała ustawa z 1961 r. albo że wyjaśnienie dotyczy innego organu. Dodatkowo o2: 'uchwalała taryfy i ogólne warunki' - rada uchwalała taryfy tylko dla ubezpieczeń dobrowolnych; obowiązkowe jedynie opiniowała (art. 19 ust. 1 pkt 2 i 6).",
+   "suggestedFix": "Dodać w whyCorrect: 'Uwaga: pytanie podaje rok 1961, ale radę powołała ustawa z 2 grudnia 1958 r.; z 1961 r. pochodzi rozporządzenie, w którym rada opiniuje taryfy PZU.' (scalić inne zdanie, by nie przekroczyć 6). W o2: 'np. uchwalała taryfy i ogólne warunki ubezpieczeń dobrowolnych'."
+  },
+  {
+   "id": "q_001263",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: ustawa z 1990 r. 'pozwoliła prowadzić działalność ubezpieczeniową i reasekuracyjną każdemu podmiotowi, który uzyskał zezwolenie' - nieprawda: art. 11 ust. 1 tej ustawy dopuszczał wyłącznie spółkę akcyjną lub towarzystwo ubezpieczeń wzajemnych (art. 2 ust. 1 mówi tylko o wymogu zezwolenia).",
+   "suggestedFix": "'...pozwoliła prowadzić działalność ubezpieczeniową i reasekuracyjną po uzyskaniu zezwolenia Ministra Finansów, w formie spółki akcyjnej lub towarzystwa ubezpieczeń wzajemnych (art. 2 ust. 1 i art. 11 ust. 1).' Dodać art. 11 ust. 1 do sources."
+  },
+  {
+   "id": "q_001295",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "o1: nazwę 'Dyrekcja Ubezpieczeń' nosiła przede wszystkim instytucja publiczna w Królestwie Polskim (1843-1867), a nie Dyrekcja Ubezpieczeń Wzajemnych; obecne sformułowanie 'kojarzy się' nie wpływa na odpowiedź.",
+   "suggestedFix": "o1: 'Tak nazywał się m.in. publiczny ubezpieczyciel w Królestwie Polskim (od 1843 r.), a nie organ nadzoru z rozporządzenia z 1928 r.'"
+  },
+  {
+   "id": "q_001384",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Cytowany materiał PIU mówi o pierwszej polskiej instytucji tylko w zaborze austriackim; uogólnienie na 'pierwszy polski zakład prywatny' nie ma w sources bezpośredniego oparcia. Potwierdza je J. Bähr, Abschlussbericht (Hamann), s. 24-25: Florjanka 'den ältesten privaten Versicherer auf dem Gebiet Polens'.",
+   "suggestedFix": "Dodać do sources: https://www.uni-mannheim.de/media/Universitaet/Dokumente/C_Abschlussbericht_Projekt_Hamann.pdf (s. 24-25)."
+  },
+  {
+   "id": "q_001393",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "o2 (i podobnie whyCorrect): 'Wyspecjalizowane przedsiębiorstwa ubezpieczeniowe ... pojawiły się dopiero w XVIII w.' - fałsz jako twierdzenie ogólne: zakłady ogniowe (np. socjety w Niemczech od końca XVII w., wg tego samego materiału PIU; londyński Fire Office 1680) istniały już w XVII w. Zdanie PIU 'od początku XVIII w. specjalne przedsiębiorstwa' dotyczy ubezpieczycieli w ubezpieczeniach morskich. Odpowiedź pozostaje sporna (needs_review).",
+   "suggestedFix": "o2: 'W XVII w. ubezpieczyciele morscy w Anglii tworzyli dopiero luźną, niezorganizowaną grupę spotykającą się w kawiarni Lloyda; w zorganizowane zrzeszenie przekształciła się ona w XVIII w.' whyCorrect: 'w ubezpieczeniach morskich wyspecjalizowane przedsiębiorstwa pojawiają się od początku XVIII w.' Analogicznie poprawić summary ('obok pierwszych wyspecjalizowanych zakładów')."
+  },
+  {
+   "id": "q_001411",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001433",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

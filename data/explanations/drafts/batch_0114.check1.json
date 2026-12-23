@@ -1,0 +1,85 @@
+{
+ "batch": 114,
+ "results": [
+  {
+   "id": "q_001099",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001105",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001125",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001131",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect definiuje udział własny ogólnie jako „wyrażoną procentowo kwotę”. To definicja z OWU PZU (§ 2 pkt 65), nie reguła: udział własny bywa też kwotowy (np. OWU Chubb PI Brokerzy pkt 3.18: pierwsza kwota każdego roszczenia).",
+   "suggestedFix": "„Udział własny to część szkody, którą ubezpieczony pokrywa sam; określa się go w umowie najczęściej procentowo (tak w OWU mienia PZU, § 2 pkt 65), czasem z kwotą minimalną albo kwotowo.”"
+  },
+  {
+   "id": "q_001141",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o4: „Udział własny to procent każdej szkody... Drobne szkody są nadal wypłacane... nie ogranicza liczby zgłoszeń” jest zbyt kategoryczne i fałszywe jako reguła. Udział własny bywa kwotowy lub z kwotą minimalną (np. 5%, nie mniej niż 1 000 zł, q_001131) i wtedy drobne szkody nie są wypłacane. o1 pomija, że franszyza redukcyjna także eliminuje szkody nie wyższe od jej kwoty.",
+   "suggestedFix": "o4: „Udział własny to część każdej szkody pokrywana przez ubezpieczonego, zwykle określana procentowo. Jego zasadniczą funkcją jest współuczestnictwo ubezpieczonego w szkodzie, a przy udziale procentowym drobne szkody są nadal wypłacane (w mniejszej kwocie); narzędziem przeznaczonym do odcinania drobnych szkód jest franszyza integralna.” o1: dodać „Wprawdzie szkody nie wyższe od jej kwoty też nie są wypłacane, ale franszyza redukcyjna obniża ponadto każde większe odszkodowanie”."
+  },
+  {
+   "id": "q_001172",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001180",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o3: „OWU Chubb wyłączają z zasady braku redukcji tylko system na pierwsze ryzyko (§ 17 ust. 2)” jest nieprawdą. § 17 ust. 2 wyłącza też koszty, dla których ustalono limit odpowiedzialności w okresie ubezpieczenia; whyCorrect również pomija ten wyjątek. o4: „np. jako jedna wspólna suma dla kilku składników mienia” to niepotwierdzona definicja określenia „solidarnie” (brak w OWU).",
+   "suggestedFix": "whyCorrect: dopisać „(a także kosztów, dla których ustalono limit w okresie ubezpieczenia)”. o3: „Spośród systemów ustalania sumy OWU Chubb przewidują zmniejszanie po wypłacie tylko dla pierwszego ryzyka (§ 17 ust. 2; osobno także dla limitów kosztów), sum zmiennych ten wyjątek nie obejmuje.” o4: „Dopisek „solidarnie” nie zmienia tego, że chodzi o sumy stałe, a do sum stałych zasada redukcji nie ma zastosowania (§ 7 ust. 11 OWU PZU).”"
+  },
+  {
+   "id": "q_001210",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "o2: „szkodę mieszczącą się w limicie pokrywa się w całości, bez żadnego pomniejszania” oraz summary są fałszywe jako reguła: w systemie na pierwsze ryzyko nadal działają franszyza i udział własny (OWU PZU § 6 ust. 8: domyślna franszyza redukcyjna 300 zł). o4: art. 824¹ § 1 k.c. przytoczony bez zastrzeżenia „O ile nie umówiono się inaczej”.",
+   "suggestedFix": "summary: „W systemie na pierwsze ryzyko nie stosuje się zasady proporcji, więc przy braku franszyzy i udziału własnego kradzież za 10 000 zł przy limicie 50 000 zł daje 10 000 zł.” o2: „...szkody mieszczącej się w limicie nie pomniejsza się proporcjonalnie, a franszyzy ani udziału własnego w pytaniu nie ma.” o4: „O ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.)...”"
+  },
+  {
+   "id": "q_001237",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001276",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "o4: „odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 k.c.)” pomija ustawowe zastrzeżenie „O ile nie umówiono się inaczej”. Drobne: tolerancja 10% z § 16 ust. 2 OWU Chubb dotyczy tylko mienia w wartości odtworzeniowej.",
+   "suggestedFix": "o4: „...a o ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.).” whyCorrect: „10% przy wartości odtworzeniowej w § 16 ust. 2 OWU Chubb”."
+  }
+ ]
+}

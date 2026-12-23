@@ -1,0 +1,517 @@
+{
+ "batch": 135,
+ "questions": [
+  {
+   "id": "q_001319",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Klucz KNF potwierdzony w źródle pierwotnym; pisarz nie miał dostępu do raportu za 2022 r. i zgadywał kierunek zmiany na podstawie trendu. Odczytano tekst obu raportów UKNF (PDF przez pdftotext). Raport za 2022 r., „Liczba brokerów w Polsce”: „Ogólna liczba zarejestrowanych brokerów na dzień 31 grudnia 2022 roku wyniosła 1478, z czego 1420 podmioty wykonywały działalność w zakresie ubezpieczeń, a jedynie 58 w zakresie reasekuracji. Liczba zarejestrowanych brokerów zmalała o 0,34% w stosunku do 2021 roku.” Raport za 2021 r.: 1483 ogółem, 1426 w zakresie ubezpieczeń, 57 w zakresie reasekuracji. Spadek dotyczy zarówno brokerów ubezpieczeniowych (1426 → 1420), jak i ogółu brokerów (1483 → 1478). Pytanie statystyczne o stan na konkretną datę – zmiany prawa go nie dotyczą.",
+   "explanation": {
+    "summary": "Według raportu Urzędu KNF na dzień 31 grudnia 2022 r. działalność brokerską w zakresie ubezpieczeń wykonywało 1 420 brokerów, czyli o 6 mniej niż na koniec 2021 r. (1 426).",
+    "whyCorrect": "To pytanie o statystykę rynku, a nie o przepis prawa: dane podaje Urząd Komisji Nadzoru Finansowego, który prowadzi rejestr brokerów (publiczny wykaz osób i spółek z zezwoleniem KNF na działalność brokerską) i co roku publikuje „Raport o stanie rynku brokerskiego”. W raporcie za 2022 r. (rozdział „Liczba brokerów w Polsce”) podano, że na dzień 31 grudnia 2022 r. zarejestrowanych było 1 478 brokerów, z czego 1 420 wykonywało działalność w zakresie ubezpieczeń, a 58 w zakresie reasekuracji. Raport za 2021 r. podaje dla 31 grudnia 2021 r. 1 483 brokerów, w tym 1 426 brokerów ubezpieczeniowych i 57 reasekuracyjnych. Liczba brokerów ubezpieczeniowych spadła więc z 1 426 do 1 420, a ogólna liczba zarejestrowanych brokerów zmalała o 5 (o 0,34%), co raport za 2022 r. wprost odnotowuje. Prawidłowe jest zatem stwierdzenie, że brokerów było 1 420 i było ich mniej niż na koniec 2021 r.",
+    "whyOthersWrong": {
+     "o1": "Liczba 1 320 jest błędna: na koniec 2022 r. brokerów ubezpieczeniowych było 1 420. Błędny jest też kierunek zmiany, bo w 2022 r. ich liczba spadła (z 1 426 do 1 420), a nie wzrosła.",
+     "o2": "Kierunek zmiany (spadek) się zgadza, ale liczba 1 320 jest o 100 za niska: według raportu Urzędu KNF za 2022 r. działalność w zakresie ubezpieczeń wykonywało 1 420 brokerów.",
+     "o4": "Liczba 1 420 jest właściwa, ale nie była to wartość większa niż rok wcześniej: na koniec 2021 r. brokerów ubezpieczeniowych było 1 426, więc w 2022 r. ich liczba się zmniejszyła."
+    },
+    "sources": [
+     {
+      "act": "Urząd Komisji Nadzoru Finansowego, „Raport o stanie rynku brokerskiego w 2022 roku” (opublikowany 8 grudnia 2023 r.)",
+      "slug": null,
+      "provision": "rozdział 1, podrozdział „Liczba brokerów w Polsce”, s. 6, oraz podsumowanie, s. 2",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_z_dzialalnosci_%20brokerskiej_2022_87143.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Urząd Komisji Nadzoru Finansowego, „Raport o stanie rynku brokerskiego w 2021 roku” (opublikowany 30 grudnia 2022 r.)",
+      "slug": null,
+      "provision": "rozdział 1, podrozdział „Liczba brokerów w Polsce”, s. 6",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_z_dzialalnosci_%20brokerskiej_2021.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego, strona publikacji „Raport o stanie rynku brokerskiego w 2022 roku”",
+      "slug": null,
+      "provision": "strona publikacji",
+      "url": "https://www.knf.gov.pl/dane_i_opracowania/raporty_i_opracowania?articleId=87144&p_id=18",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_correct",
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001320",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustandaryzowany dokument z informacjami o produkcie ubezpieczeniowym (tzw. karta produktu, IPID) jest wymagany dla produktów obejmujących ryzyka z działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, czyli dla ubezpieczeń innych niż na życie.",
+    "whyCorrect": "Art. 8 ust. 4 ustawy o dystrybucji ubezpieczeń stanowi, że informacje o produkcie ubezpieczeniowym obejmującym ryzyka z działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej przekazuje się w postaci ustandaryzowanego dokumentu. Sporządza go twórca produktu: zakład ubezpieczeń, broker albo agent ubezpieczeniowy. Art. 8 ust. 5 i 6 tej ustawy określają formę dokumentu (krótki i odrębny, z nagłówkiem „Dokument zawierający informacje o produkcie ubezpieczeniowym”) i jego treść, np. zakres ochrony, główne wyłączenia, obowiązki klienta, okres umowy. Jednolity wzór, czyli układ, strukturę, długość i ikony, określa rozporządzenie wykonawcze Komisji (UE) 2017/1469 ustanawiające ustandaryzowany format prezentacji tego dokumentu. Dział II załącznika to „Pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe”, czyli wszystkie ubezpieczenia inne niż na życie.",
+    "whyOthersWrong": {
+     "o1": "Kodeks cywilny reguluje samą umowę ubezpieczenia, ale nie zawiera katalogu ryzyk, do którego odsyłają przepisy o tym dokumencie. Art. 8 ust. 4 ustawy o dystrybucji ubezpieczeń odsyła do działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej.",
+     "o2": "Dział I załącznika obejmuje ubezpieczenia na życie. Art. 8 ust. 4 ustawy o dystrybucji ubezpieczeń nie wymaga dla nich ustandaryzowanego dokumentu, bo dotyczy wyłącznie ryzyk z działu II.",
+     "o4": "Taki dokument przewidują wprost art. 8 ust. 4–6 ustawy o dystrybucji ubezpieczeń i rozporządzenie wykonawcze (UE) 2017/1469, także dla ubezpieczeń majątkowych przedsiębiorców (z działu II). Wyjątek z art. 9 ust. 8 tej ustawy dotyczy tylko dużych ryzyk i polega na tym, że przy nich nie trzeba przekazywać klientowi tych informacji. Nie oznacza to, że przepisy w ogóle nie znają takiego dokumentu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 8 ust. 4–6",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 9 ust. 8",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie wykonawcze Komisji (UE) 2017/1469 z dnia 11 sierpnia 2017 r. ustanawiające ustandaryzowany format prezentacji dokumentu zawierającego informacje o produkcie ubezpieczeniowym",
+      "slug": "rozporzadzenie_ipid",
+      "provision": "art. 1 i załącznik",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32017R1469",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I i dział II",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001326",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Umowę o uczestnictwo w informatycznej bazie danych służącej przeciwdziałaniu naruszeniom interesów uczestników rynku ubezpieczeniowego (m.in. wyłudzeniom) zakład ubezpieczeń zawiera z Ubezpieczeniowym Funduszem Gwarancyjnym.",
+    "whyCorrect": "Art. 102a ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK zalicza do zadań Ubezpieczeniowego Funduszu Gwarancyjnego tworzenie i prowadzenie informatycznej bazy danych w zakresie niezbędnym do identyfikacji, weryfikacji i przeciwdziałania naruszeniu interesów uczestników rynku ubezpieczeniowego. Baza zawiera m.in. informacje o wypłaconych odszkodowaniach i świadczeniach z ubezpieczeń działu I i II. Zgodnie z art. 97a ust. 1 tej ustawy zakład ubezpieczeń może zawrzeć z Funduszem umowę o uczestnictwo w tej bazie. Przez czas obowiązywania umowy jest jej uczestnikiem (art. 97a ust. 2), przekazuje do niej dane i otrzymuje z niej informacje (art. 102a ust. 3 i 4). Uczestnicy, którzy nie są członkami UFG, wnoszą za to opłatę (art. 117 ust. 7).",
+    "whyOthersWrong": {
+     "o1": "Polska Izba Ubezpieczeń to organizacja samorządu gospodarczego zakładów ubezpieczeń (art. 420 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Dawne bazy danych PIU zostały przekazane Ubezpieczeniowemu Funduszowi Gwarancyjnemu (art. 486 ust. 3 tej ustawy), więc umowy o uczestnictwo w bazie nie zawiera się z PIU.",
+     "o2": "Komisja Nadzoru Finansowego jest organem nadzoru nad rynkiem finansowym i nie prowadzi tej bazy. Ustawa powierza ją Ubezpieczeniowemu Funduszowi Gwarancyjnemu.",
+     "o3": "Polskie Biuro Ubezpieczycieli Komunikacyjnych zajmuje się sprawami międzynarodowymi w ubezpieczeniach komunikacyjnych (m.in. systemem Zielonej Karty). Ustawa nie przewiduje zawierania z nim umowy o uczestnictwo w tej bazie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 97a ust. 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 102a ust. 1–4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 420 ust. 2; art. 486 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001337",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczeniowy Fundusz Gwarancyjny ma 30 dni na zaspokojenie roszczenia, licząc od dnia otrzymania akt szkody od zakładu ubezpieczeń (lub syndyka).",
+    "whyCorrect": "Art. 109 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że Fundusz jest obowiązany zaspokoić roszczenie, o którym mowa w art. 98 ust. 1–2, w terminie 30 dni od dnia otrzymania akt szkody od zakładu ubezpieczeń lub syndyka upadłości. Chodzi m.in. o szkody spowodowane przez nieznanego sprawcę lub przez nieubezpieczonego posiadacza pojazdu. Poszkodowany zgłasza takie roszczenie przez którykolwiek zakład ubezpieczeń działający w grupach obejmujących obowiązkowe OC posiadaczy pojazdów mechanicznych lub OC rolników, a ten przekazuje akta do Funduszu (art. 108 ust. 1 i 2). Jeśli w tym terminie nie da się wyjaśnić okoliczności, świadczenie wypłaca się w ciągu 14 dni od ich wyjaśnienia, a bezsporną część i tak w terminie 30 dni (art. 109 ust. 2). Podstawowy termin to więc 30 dni.",
+    "whyOthersWrong": {
+     "o1": "Termin 7 dni ustawa przewiduje dla innych obowiązków, np. dla przekazywania i aktualizacji danych w UFG przez zakłady ubezpieczeń (art. 105 ust. 2 i 4), a nie dla wypłaty świadczenia przez Fundusz.",
+     "o3": "Trzy miesiące (ok. 90 dni) pojawiają się w szczególnym przypadku z art. 109 ust. 1a i 1b (upadłość lub likwidacja zakładu z siedzibą w UE, art. 98 ust. 2a): Fundusz ma 3 miesiące od zgłoszenia roszczenia do zakładu ubezpieczeń na złożenie oświadczenia o wysokości uznanego świadczenia albo udzielenie odpowiedzi, a po przyjęciu oświadczenia do 3 miesięcy na wypłatę. Nie jest to termin liczony od otrzymania akt szkody.",
+     "o4": "Ustawa nie przewiduje 180 dni jako podstawowego terminu zaspokojenia roszczeń przez UFG. Podstawowy termin z art. 109 ust. 1 wynosi 30 dni."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 109 ust. 1, 1a, 1b i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 108 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź i przepisy zgodne z art. 108, 109 i 105 (DU/2025/1843 ich nie zmienia). Drobiazg: art. 105 ust. 2 i 4 przywołany w treści, ale brak go na liście źródeł."
+    }
+   }
+  },
+  {
+   "id": "q_001339",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Po upadłości zakładu ubezpieczeń UFG zaspokaja roszczenia z obowiązkowego OC posiadaczy pojazdów mechanicznych zarówno za szkody na osobie, jak i za szkody w mieniu, w granicach przepisów o tym ubezpieczeniu.",
+    "whyCorrect": "Art. 111 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że po ogłoszeniu upadłości zakładu prowadzącego ubezpieczenia OC posiadaczy pojazdów mechanicznych syndyk przekazuje akta szkodowe do Funduszu. Fundusz wypłaca poszkodowanym świadczenia z umów tego ubezpieczenia po ustaleniu odpowiedzialności i wysokości świadczenia. Art. 98 ust. 2a obejmuje tym zadaniem poszkodowanych mających miejsce zamieszkania lub siedzibę w Polsce i zdarzenia w Polsce, gdy upadający zakład ma siedzibę w państwie UE (także w Polsce), w granicach przepisów rozdziału 2 o OC komunikacyjnym. Zgodnie z art. 34 ust. 1 tej ustawy OC komunikacyjne obejmuje szkody wynikające ze śmierci, uszkodzenia ciała i rozstroju zdrowia (szkody na osobie) oraz z utraty, zniszczenia lub uszkodzenia mienia (szkody w mieniu). UFG pokrywa więc oba rodzaje szkód, do wysokości sum gwarancyjnych z art. 36.",
+    "whyOthersWrong": {
+     "o1": "Ograniczenie co do zasady do szkód na osobie dotyczy innej sytuacji: szkody wyrządzonej przez nieustalonego sprawcę (art. 98 ust. 1 pkt 1, z wyjątkiem z pkt 2). Przy upadłości zakładu ubezpieczeń takiego ograniczenia nie ma.",
+     "o2": "Żaden przepis nie ogranicza ochrony po upadłości zakładu do szkód w mieniu. Fundusz wypłaca świadczenia z OC komunikacyjnego w pełnym zakresie tego ubezpieczenia, a więc także za szkody na osobie.",
+     "o4": "Zaspokajanie roszczeń z OC komunikacyjnego po upadłości zakładu ubezpieczeń jest wprost zadaniem UFG (art. 98 ust. 2a i art. 111 ust. 1). Funduszowi przysługuje potem roszczenie do masy upadłości (art. 111 ust. 5)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 111 ust. 1, 2 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 1 pkt 1–2, ust. 2a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 34 ust. 1; art. 36 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź i przepisy zgodne z art. 34, 36, 98 i 111. Drobiazg: art. 36 ust. 1 określa minimalne sumy gwarancyjne, a granicą wypłaty jest suma z umowy; skrót 'sum gwarancyjnych z art. 36' można doprecyzować."
+    }
+   }
+  },
+  {
+   "id": "q_001344",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Nadwyżka bilansowa UFG w danym roku powiększa fundusz statutowy tworzony na finansowanie zadań Funduszu.",
+    "whyCorrect": "Art. 117 ust. 2a ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi dosłownie, że nadwyżka bilansowa Funduszu w danym roku powiększa fundusz statutowy tworzony w celu zapewnienia środków na finansowanie zadań Funduszu. Nadwyżka bilansowa to w uproszczeniu dodatni wynik finansowy roku. Zostaje ona w UFG i wzmacnia jego kapitał na przyszłe wypłaty, a nie jest oddawana na zewnątrz. Art. 117 ust. 2b i 2c pozwalają też przekazać nadwyżkę na fundusz statutowy na pokrycie ewentualnych strat bilansowych albo, do 75% jej wysokości, na fundusz do spraw niewypłacalności. Te środki również pozostają w UFG.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie przewiduje przekazywania nadwyżki bilansowej UFG do budżetu państwa. Zgodnie z art. 117 ust. 2a–2c nadwyżka zostaje w Funduszu.",
+     "o3": "Przychodem Funduszu – Centralna Ewidencja Pojazdów i Kierowców jest opłata ewidencyjna, którą zakład ubezpieczeń uiszcza od każdej umowy OC komunikacyjnego (art. 30 ust. 2). Nie jest nim nadwyżka bilansowa UFG.",
+     "o4": "Zwrot zakładom ubezpieczeń proporcjonalnie do wniesionych kwot przewiduje art. 112 ust. 5, ale tylko dla środków ze składek nadzwyczajnych wnoszonych po upadłości zakładu (np. życiowego) i pozostałych po zaspokojeniu roszczeń. Nie dotyczy rocznej nadwyżki bilansowej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 117 ust. 2a–2c",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 30 ust. 2; art. 112 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001347",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rzecznik Finansowy może w drodze decyzji nałożyć na podmiot rynku finansowego, który narusza obowiązki z ustawy, karę pieniężną do 1 000 000 zł.",
+    "whyCorrect": "Art. 32 ust. 1 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej stanowi, że na podmiot rynku finansowego naruszający obowiązki z art. 4, 6–10, 30 i 31 Rzecznik może, w drodze decyzji, nałożyć karę pieniężną do wysokości 1 000 000 zł. Chodzi m.in. o obowiązki dotyczące rozpatrywania reklamacji, przekazywania wzorców umów i odpowiadania na wystąpienia Rzecznika. Podmiotem rynku finansowego jest m.in. zakład ubezpieczeń. Przy ustalaniu wysokości kary uwzględnia się stopień i okoliczności naruszenia oraz możliwości finansowe podmiotu (art. 32 ust. 2). Od decyzji przysługuje wniosek o ponowne rozpatrzenie sprawy (art. 32 ust. 5).",
+    "whyOthersWrong": {
+     "o1": "Rzecznik ma wprost przyznane uprawnienie do nakładania kar pieniężnych w drodze decyzji (art. 32 ust. 1–1b). Twierdzenie, że nie może tego robić, jest więc błędne.",
+     "o3": "Art. 32 nie przewiduje kary liczonej jako procent rocznych przychodów netto. Górną granicę określa kwotowo: do 1 000 000 zł, a za naruszenie obowiązku udziału w postępowaniu pozasądowym (art. 37) do 100 000 zł.",
+     "o4": "Ustawa nie wiąże kary nakładanej przez Rzecznika z dwukrotnością uzyskanych korzyści lub unikniętych strat. Maksymalna kara za naruszenie obowiązków ustawowych to stała kwota 1 000 000 zł."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 32 ust. 1, 1b, 2 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (tekst jednolity Dz.U. 2024 poz. 1109)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 32 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2024/1109",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001351",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń aktualizuje dane przekazane do UFG niezwłocznie, nie później niż w ciągu 7 dni od uzyskania informacji o zdarzeniu będącym przyczyną aktualizacji.",
+    "whyCorrect": "Art. 105 ust. 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że zakłady ubezpieczeń przekazujące dane do Funduszu są obowiązane do ich aktualizacji niezwłocznie, nie później jednak niż w terminie 7 dni od dnia uzyskania informacji o zdarzeniu będącym przyczyną aktualizacji. Dane o umowach OC posiadaczy pojazdów mechanicznych trafiają do rejestru, który UFG prowadzi jako ośrodek informacji (art. 102 ust. 1 i 2). Zakład przekazuje je w chwili wykonania czynności, która tego wymaga (art. 105 ust. 2). Rejestr musi być aktualny, bo korzystają z niego m.in. poszkodowani i organy kontrolujące obowiązek ubezpieczenia. Dlatego ustawa wyznacza krótki, 7-dniowy termin na aktualizację.",
+    "whyOthersWrong": {
+     "o2": "Ustawa wymaga aktualizacji szybciej: w ciągu 7 dni, a nie 30 dni od uzyskania informacji o zdarzeniu (art. 105 ust. 4).",
+     "o3": "Obowiązek aktualizacji nie zależy od decyzji organu nadzoru. Termin liczy się od dnia, w którym zakład ubezpieczeń uzyskał informację o zdarzeniu będącym przyczyną aktualizacji.",
+     "o4": "Odpowiedź twierdząca, że żaden z podanych terminów nie jest prawidłowy, bo zakłady nie muszą aktualizować danych, jest błędna. Art. 105 ust. 4 wprost nakłada na nie obowiązek aktualizacji w terminie 7 dni."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 105 ust. 2 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 102 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001355",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Komisja Nadzoru Finansowego jest organem Urzędu KNF właściwym w sprawach nadzoru nad rynkiem finansowym.",
+    "whyCorrect": "Art. 3 ust. 4 pkt 1 ustawy o nadzorze nad rynkiem finansowym stanowi, że organami Urzędu Komisji są Komisja Nadzoru Finansowego, która jest właściwa w sprawach nadzoru nad rynkiem finansowym, oraz Przewodniczący Komisji. Sam Urząd Komisji jest państwową osobą prawną, czyli odrębnym podmiotem utworzonym przez państwo, który obsługuje Komisję i jej Przewodniczącego (art. 3 ust. 1). Nadzór nad Urzędem sprawuje Prezes Rady Ministrów (art. 3 ust. 3). Komisja wykonuje zadania z art. 4, m.in. sprawuje nadzór nad rynkiem finansowym, w tym nad rynkiem ubezpieczeniowym. To brzmienie obowiązuje od 1 stycznia 2019 r., więc było aktualne we wszystkich terminach egzaminu.",
+    "whyOthersWrong": {
+     "o1": "Komisja nie jest ciałem opiniodawczo-doradczym Przewodniczącego. Jest samodzielnym organem właściwym w sprawach nadzoru, a Przewodniczący kieruje jej pracami (art. 3 ust. 4 i 5).",
+     "o3": "Ustawa nie nazywa Komisji centralnym organem administracji rządowej. Komisja jest organem Urzędu KNF, który ma status państwowej osoby prawnej nadzorowanej przez Prezesa Rady Ministrów (art. 3 ust. 1, 3 i 4).",
+     "o4": "Komisja nie rozpatruje odwołań od decyzji Przewodniczącego. Sama wydaje uchwały, w tym decyzje administracyjne (art. 11 ust. 1), a od jej decyzji przysługuje wniosek o ponowne rozpatrzenie sprawy, rozpatrywany przez samą Komisję (art. 11 ust. 6 w zw. z art. 127 § 3 Kodeksu postępowania administracyjnego)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 3 ust. 1, 3, 4 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 11 ust. 1 i 6",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (tekst jednolity Dz.U. 2019 poz. 298)",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 3 ust. 4 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/298",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001359",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Dystrybucja ubezpieczeń obejmuje także organizowanie i nadzorowanie czynności brokerskich w zakresie ubezpieczeń u brokera ubezpieczeniowego.",
+    "whyCorrect": "Art. 4 ust. 1 ustawy o dystrybucji ubezpieczeń określa podstawowe czynności dystrybucji ubezpieczeń: doradzanie, proponowanie i inne czynności przygotowawcze do zawarcia umów ubezpieczenia, zawieranie tych umów oraz pomoc w ich administrowaniu i wykonywaniu. Art. 4 ust. 6 stanowi wprost, że dystrybucja ubezpieczeń polega również na organizowaniu i nadzorowaniu czynności agencyjnych u agenta oraz czynności brokerskich w zakresie ubezpieczeń u brokera ubezpieczeniowego. Dystrybucją jest więc także praca osób, które w firmie brokerskiej organizują i nadzorują wykonywanie czynności brokerskich, nawet jeśli same nie zawierają umów z klientami. Tylko opcja o organizowaniu i nadzorowaniu czynności brokerskich odpowiada treści ustawy.",
+    "whyOthersWrong": {
+     "o1": "Art. 6 pkt 2 ustawy wprost stanowi, że za dystrybucję ubezpieczeń nie uznaje się obsługi roszczeń kierowanych do zakładu ubezpieczeń, wyceny szkód ani sporządzania ekspertyz związanych z tymi szkodami.",
+     "o2": "Zgodnie z art. 6 pkt 3 przekazywanie brokerom danych i informacji o potencjalnych klientach nie jest dystrybucją ubezpieczeń, jeżeli przekazujący nie podejmuje dodatkowych działań mających pomóc w zawarciu umowy.",
+     "o3": "Doradzanie, proponowanie i czynności przygotowawcze do zawarcia umów reasekuracji to dystrybucja reasekuracji (art. 5 ust. 1 pkt 1), a nie dystrybucja ubezpieczeń. Dystrybucja ubezpieczeń dotyczy umów ubezpieczenia i umów gwarancji ubezpieczeniowej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 4 ust. 1 i 6",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 5 ust. 1 pkt 1; art. 6 pkt 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

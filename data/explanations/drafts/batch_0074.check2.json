@@ -1,0 +1,53 @@
+{
+ "batch": 74,
+ "results": [
+  {
+   "id": "q_000671",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 2,4 mln zł, źródła (art. 824 § 1, 824[1] § 1 KC, C8182 § 15 ust. 2 pkt 5 lit. b i pkt 9) i rachunki poprawne. Błąd pojęciowy w whyCorrect: „suma ubezpieczenia, tu miesięczny limit” utożsamia miesięczny limit odpowiedzialności z sumą ubezpieczenia (art. 824 § 1 KC mówi o sumie ubezpieczenia). To samo przy opcji 3 mln zł, gdzie art. 824 § 1 uzasadnia rolę limitu.",
+   "suggestedFix": "W whyCorrect: „O ile umowa nie stanowi inaczej, wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 Kodeksu cywilnego), a miesięczny limit z klauzuli dodatkowo ogranicza to, co ubezpieczyciel płaci za jeden miesiąc.” W o2: „Limit jest tylko górną granicą wypłaty za miesiąc, a jeśli umowa nie stanowi inaczej...” (bez powołania art. 824 § 1). Usunąć art. 824 § 1 ze źródeł."
+  },
+  {
+   "id": "q_000672",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna, przywołane jednostki C8392, InterRisk i C8182 istnieją. Zbyt kategoryczne: „kończy się najpóźniej w dniu odbioru końcowego” (whyCorrect, o1, o3 pośrednio) oraz „chronią roboty tylko do końcowego odbioru” (InterRisk). Po odbiorze ochrona może trwać w okresie konserwacji/gwarancji (C8392 § 25 ust. 5 i 6 pkt 2, Klauzule 003, 004, 201; InterRisk Klauzule 003 i 004), co same wyjaśnienia q_000683 i q_000685 podkreślają.",
+   "suggestedFix": "Pisać o podstawowej ochronie: „Podstawowa ochrona trwa w czasie robót i kończy się najpóźniej w dniu odbioru końcowego albo rozpoczęcia użytkowania (§ 25 ust. 6 pkt 1); po nim możliwy jest tylko dodatkowy okres konserwacji lub gwarancji o węższym zakresie.” W zdaniu o InterRisk i w o1/o3 zmienić na „podstawowa ochrona”, bez „tylko do”."
+  },
+  {
+   "id": "q_000683",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Zweryfikowane w C8392 (§ 5 ust. 4, § 25, Klauzule) i OWU InterRisk 02.2026 (§ 5). Drobiazgi: pominięte „o ile nie umówiono się inaczej” z § 25 ust. 6; „12 miesięcy dotyczy w OWU Warty tylko umowy generalnej” jest za szerokie (12 miesięcy ma też okres konserwacji, § 5 ust. 4 pkt 7).",
+   "suggestedFix": "Opcjonalnie: „Jako okres ubezpieczenia 12 miesięcy pojawia się w OWU Warty przy umowie generalnej...”."
+  },
+  {
+   "id": "q_000685",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Zweryfikowane w C8392 (§ 25, § 5 ust. 4 pkt 7, Klauzule 003, 004, 201) i InterRisk (§ 5, Klauzule 003, 004). Drobiazg: początek i koniec odpowiedzialności z § 25 ust. 3 i 6 są domyślne (można umówić się inaczej).",
+   "suggestedFix": "Opcjonalnie dodać „o ile w polisie nie wskazano inaczej”."
+  },
+  {
+   "id": "q_000689",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000698",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "batch": 142,
+ "results": [
+  {
+   "id": "q_001258",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001273",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001311",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001325",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001399",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Treść i kwoty zweryfikowane (Dz.U. 2018 poz. 1085, 2021 poz. 1294 od 12.06.2020, 2024 poz. 1431 od 9.10.2024, t.j. 2025 poz. 1466). Problem: odpowiedź o3 nie jest poprawna wg prawa obowiązującego dziś (§ 4 ust. 1: 1 564 610 / 2 315 610 euro), a żadna inna opcja też nie. Status 'confirmed' pokazałby ją jako aktualnie poprawną; batch nie ma rozstrzygnięcia (reconcile) ani lawcheck, więc skrypt sam nie nada 'obsolete'.",
+   "suggestedFix": "Status 'obsolete' (currentOptionId = o3 wg klucza, officialOptionId bez zmian): dodać reconcile z verdict 'obsolete' i lawChange (opis: od 9.10.2024, Dz.U. 2024 poz. 1431, minimalne sumy to 1 564 610 i 2 315 610 euro) oraz lawcheck ze statusem 'obsolete'. Tekst wyjaśnienia bez zmian."
+  }
+ ]
+}

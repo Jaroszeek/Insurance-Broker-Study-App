@@ -1,0 +1,8 @@
+{"batch": 83, "results": [
+{"id": "q_000749", "ok": true, "severity": "none", "answerUncertain": false,
+ "problems": "none. Verified in t.j. Dz.U. 2026 poz. 12: art. 4 ust. 1, 3, 4, 5, art. 5 ust. 2, art. 3 ust. 1 pkt 8 i 15; later amendment DU/2026/644 takes effect 2030-01-10. The check1 error about broker reasekuracyjny is fixed; all three whyOthersWrong entries are correct.",
+ "suggestedFix": ""},
+{"id": "q_001789", "ok": true, "severity": "minor", "answerUncertain": true,
+ "problems": "ACTION REQUIRED (status, not text): the status must be 'obsolete', not 'confirmed'. § 4 ust. 1 as amended by Dz.U. 2024 poz. 1415 (in force 2024-10-09; t.j. Dz.U. 2025 poz. 1438) sets 1 564 610 / 2 315 610 euro, so no option is correct today; o1 is only the archival KNF key (1 300 380 euro, verified in Dz.U. 2021 poz. 1268). scripts/assemble_explanations.py does not downgrade a question with a KNF key on answerUncertain, and with writer = key it would output 'confirmed'; set obsolete (with a lawChange description) through the reconcile/lawcheck route or by hand. The explanation text is accurate and says the question is outdated; no text fix needed.",
+ "suggestedFix": "Status: obsolete (officialOptionId i currentOptionId o1 bez zmian jako odpowiedź archiwalna). lawChange.description: „Od 9 października 2024 r. minimalna suma gwarancyjna OC agenta to 1 564 610 euro na jedno zdarzenie i 2 315 610 euro na wszystkie zdarzenia (Dz.U. 2024 poz. 1415); żadna z odpowiedzi nie jest dziś poprawna.”"}
+]}

@@ -27,10 +27,48 @@
      "2026-12-01"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "MPL nie jest z założenia równy wartości całej lokalizacji, bo nawet w najczarniejszym scenariuszu pożar zatrzymuje się na skutecznym oddzieleniu (ścianie oddzielenia przeciwpożarowego albo wystarczającej odległości między budynkami), więc MPL to największa strata w obrębie jednego takiego obszaru.",
+     "whyCorrect": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to najbardziej pesymistyczny scenariusz oceny ryzyka: zakłada się w nim, że zabezpieczenia aktywne, takie jak tryskacze czy interwencja straży pożarnej, nie zadziałają. M. Korn (Risk & Insurance, 2018) opisuje taki scenariusz tak, że tryskacze nie działają, a rozprzestrzenianie się ognia zatrzyma tylko istotna ściana ogniowa albo odległość między obiektami; dodaje, że Maximum Possible Loss jest bliski właśnie temu scenariuszowi. Podobnie polskie przepisy budowlane traktują strefę pożarową jako budynek lub jego część oddzieloną elementami oddzielenia przeciwpożarowego albo pasem wolnego terenu (§ 238 ust. 1 rozporządzenia w sprawie warunków technicznych z 2026 r.), a PZU w poradniku „Ryzyko pożaru” wskazuje, że budynki oddalone od siebie o ponad 20 m stanowią odrębne strefy pożarowe. Jeśli więc lokalizacja dzieli się na kilka skutecznie oddzielonych części, MPL odpowiada wartości największej z nich, a nie sumie wartości całej lokalizacji; pełna wartość lokalizacji wychodzi tylko wtedy, gdy takich oddzieleń nie ma.",
+     "whyOthersWrong": {
+      "o1": "Stwierdzenie, że MPL zawsze równa się pełnej wartości lokalizacji, pomija ściany oddzielenia przeciwpożarowego i odległości między budynkami, które ograniczają zasięg pożaru nawet w najgorszym scenariuszu. Pełna wartość lokalizacji jest wynikiem tylko w szczególnym przypadku, gdy cały zakład stanowi jeden obszar bez skutecznych oddzieleń.",
+      "o2": "W scenariuszu MPL nie uwzględnia się działania zabezpieczeń aktywnych, więc obecność tryskaczy nie zmienia wielkości MPL. Tryskacze nie są też powodem, by MPL obejmował całą lokalizację – o zasięgu straty decydują oddzielenia i odległości.",
+      "o4": "Nie ma ogólnego wymogu reasekuracyjnego, który nakazywałby przyjmować MPL równy wartości całej lokalizacji. Jak pokazuje opracowanie LEA Risk, jedni ubezpieczyciele opierają program reasekuracji na łącznej wartości ubezpieczonego mienia (TIV), a inni na szacunkach EML lub PML – to wybór metody przez ubezpieczyciela, a nie definicja MPL."
+     },
+     "sources": [
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "opis scenariuszy MFL oraz Maximum Possible Loss",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+       "slug": null,
+       "provision": "§ 238 ust. 1",
+       "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "PZU, „Ryzyko pożaru – poradnik dla przedsiębiorców” (materiał marketingowy, 2024)",
+       "slug": null,
+       "provision": "rozdz. I „Konstrukcja obiektów i wydzielenia pożarowe” – wydzielenia pożarowe przestrzenne",
+       "url": "https://pzu.pl/_fileserver/item/1548185",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "LEA Risk, „03.25 Understanding PML & EML – Selecting the appropriate loss metric for underwriting decisions”",
+       "slug": null,
+       "provision": "część „Which metric is the best”",
+       "url": "https://www.learisk.com/uploads/circulares/2026/09/03_25_Selecting_the_Appropriate_Insurance_Metric.pdf",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -59,10 +97,90 @@
      "2026-07-14"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o2",
+    "status": "needs_review",
+    "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
+    "explanation": {
+     "summary": "Przy kryterium, które pytanie najpewniej zakłada (budynki są oddzielone, gdy odstęp między nimi jest co najmniej równy wysokości wyższego z nich), i z pominięciem tryskaczy budynki A i B (12 m od siebie) tworzą jeden obszar pożarowy wart 100 mln zł, a budynek C, oddalony o 60–65 m, jest odrębny – dlatego uproszczony MPL wynosi 100 mln zł.",
+     "whyCorrect": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to scenariusz najgorszego przypadku: według M. Korna (Risk & Insurance) jest zbliżony do scenariusza MFL (Maximum Foreseeable Loss, maksymalna przewidywalna szkoda), w którym tryskacze nie działają, a pożar zatrzymuje dopiero znacząca ściana ogniowa lub odstęp między budynkami, a według artykułu WTW ogień pali się, dopóki nie wyczerpie materiału palnego albo nie zatrzymają go przeszkody nie do przejścia. Tryskacze w budynku A nie zmniejszają więc szacunku (także serwis TestyNaBrokera przyjmuje dla MPL, że nie działa żadne zabezpieczenie aktywne, np. tryskacze, a pasywne, np. ściany ogniowe i odstępy między budynkami, działają w ograniczony sposób), a o wyniku decyduje to, które budynki są skutecznie oddzielone – przy czym przepisy nie określają, jak liczyć MPL, a kryteria oddzielenia nie są jednolite. Warunki techniczne (§ 238 ust. 1 w związku z § 283 ust. 1–7 rozporządzenia z 20 listopada 2026 r., Dz.U. 2026 poz. 1579) uznają budynek za odrębną strefę pożarową (część zabudowy wydzieloną tak, by pożar nie przeszedł dalej), jeśli od sąsiedniego dzieli go pas wolnego terenu nie węższy niż wymagana odległość, która nie zależy od wysokości budynków: według tabeli wynosi od 8 do 20 m, zależnie od rodzaju budynków (np. mieszkalne, produkcyjno-magazynowe) i gęstości obciążenia ogniowego (ilości ciepła, jaką mogą wydzielić materiały palne na 1 m² powierzchni), rośnie przy ścianach lub dachach słabiej chroniących przed ogniem i maleje o 25%, gdy stałe samoczynne urządzenia gaśnicze wodne (np. tryskacze) ma jeden z budynków, albo o 50%, gdy mają je oba – tego skrócenia w MPL się nie uwzględnia, bo zakłada się, że tryskacze zawiodą. Pytanie nie podaje rodzaju budynków ani obciążenia ogniowego, podaje natomiast ich wysokości, co wskazuje na regułę taką jak w wytycznych niemieckich ubezpieczycieli VdS 2234 (pkt 3.3, gdzie służy ona do wyznaczania kompleksów, czyli grup budynków oddzielonych od innych, przy ocenie prawdopodobnej szkody maksymalnej): budynki o wysokości od 5 do 20 m są oddzielone przestrzennie, jeśli odstęp między nimi jest co najmniej równy wysokości wyższego z nich. Odstęp między A i B (12 m) jest mniejszy od wysokości budynku A (20 m), więc przy tym kryterium pożar może przenieść się między nimi i trzeba je liczyć łącznie: 60 + 40 = 100 mln zł. Budynek C, oddalony o 65 m od A i 60 m od B, jest oddzielony także według poradnika PZU „Ryzyko pożaru” (odrębne strefy pożarowe przy odległości ponad 20 m) i tworzy osobny obszar wart 25 mln zł, więc MPL to wartość największego obszaru, czyli 100 mln zł – wynik zależy jednak od przyjętej definicji MPL i kryterium oddzielenia, a KNF nie opublikowała klucza do tego pytania.",
+     "whyOthersWrong": {
+      "o1": "Kwota 60 mln zł to wartość samego budynku A, czyli założenie, że A jest oddzielony od B. Przy odstępie 12 m i wysokości A wynoszącej 20 m kryterium VdS nie jest spełnione – 60 mln zł wyszłoby tylko przy łagodniejszym kryterium, np. stałym odstępie 10 m, o którym wspomina dr P. Sikora, albo podstawowej odległości 8 m z tabeli w § 283 ust. 1 warunków technicznych (m.in. między budynkami mieszkalnymi, inwentarskimi i produkcyjno-magazynowymi, jeśli w tych ostatnich gęstość obciążenia ogniowego nie przekracza 1000 MJ/m²), do której zastosowania pytanie nie daje danych. Tryskacze w A nie mogą tu pomóc – ani same, ani przez skrócenie wymaganej odległości o 25% z § 283 ust. 6 (np. z 15 m do 11,25 m, czyli poniżej 12 m) – bo w MPL nie uwzględnia się zabezpieczeń aktywnych.",
+      "o3": "Kwota 125 mln zł to suma wartości wszystkich trzech budynków, czyli założenie, że spłonie cała lokalizacja. Pomija ona to, że budynek C jest oddalony od pozostałych o 60–65 m; taki wynik dałoby tylko założenie, że w MPL zawodzą także odległości między budynkami (tak MPL opisuje dr P. Sikora), tymczasem podanie w pytaniu odległości i wysokości budynków wskazuje, że mają one znaczenie dla wyniku.",
+      "o4": "Kwota 40 mln zł to wartość samego budynku B. Nie jest to największy obszar – budynek B nie jest oddzielony od A, więc trzeba je liczyć razem, a nawet sam budynek A jest od niego droższy."
+     },
+     "sources": [
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "opis scenariuszy MFL oraz MPL (Maximum Possible Loss „more akin to the MFL”; tryskacze nie działają, pożar zatrzymuje ściana ogniowa lub odstęp)",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+       "slug": null,
+       "provision": "Appendix 1 – Definitions: „Possible Maximum Loss (PML)” / Maximum Possible Loss (MPL)",
+       "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+       "slug": null,
+       "provision": "tabela „Hierarchia EML/PML/MPL” (wiersz MPL)",
+       "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+       "slug": null,
+       "provision": "§ 238 ust. 1",
+       "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+       "slug": null,
+       "provision": "§ 283 ust. 1–7",
+       "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+       "slug": null,
+       "provision": "§ 220 ust. 1",
+       "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VdS 2234:2012-07 (06) „Brand- und Komplextrennwände – Merkblatt für die Anordnung und Ausführung” (z uzupełnieniem VdS 2234-S1:2018-01), VdS Schadenverhütung",
+       "slug": null,
+       "provision": "pkt 3.3 „Komplex” – räumliche Komplextrennung (odstęp równy wysokości wyższego budynku dla budynków 5–20 m; kompleks jako podstawa oceny „wahrscheinlicher Höchstschaden”)",
+       "url": "https://vds.de/fileadmin/Website_Content_Images/VdS_Publikationen/vds_2234_web.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "PZU, „Ryzyko pożaru – poradnik dla przedsiębiorców” (materiał marketingowy)",
+       "slug": null,
+       "provision": "rozdz. I – „Wydzielenia pożarowe przestrzenne” (odległość ponad 20 m; poniżej 20 m ocena indywidualna)",
+       "url": "https://pzu.pl/_fileserver/item/1548185",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+       "slug": null,
+       "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (MPL – całkowita zawodność zabezpieczeń aktywnych i pasywnych, w tym odległości między budynkami)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Test egzaminacyjny z dnia 22 kwietnia 2025 r. – część I – wskaźnik PML i EML”, blog.drpawelsikora.pl, 06.05.2025",
+       "slug": null,
+       "provision": "omówienie pytania nr 23 („sakramentalne” 10 m odległości między budynkami)",
+       "url": "https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -91,10 +209,55 @@
      "2026-07-14"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o3",
+    "status": "needs_review",
+    "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+    "explanation": {
+     "summary": "Scenariusz, w którym jedyne zabezpieczenie aktywne – instalacja tryskaczowa – w ogóle nie zadziała, a pożar ograniczają już tylko oddzielenia budowlane i odległości, najpewniej odpowiada standardowi MPL (Maximum Possible Loss), choć pytanie jest sporne, bo część źródeł nazywa taki scenariusz PML.",
+     "whyCorrect": "Scenariusze szkody maksymalnej różnią się tym, jak pesymistycznie zakłada się działanie zabezpieczeń aktywnych (urządzeń, które muszą zadziałać w chwili pożaru, np. tryskaczy) i pasywnych (elementów budynku, które same ograniczają pożar, np. ścian oddzielenia przeciwpożarowego): im mniej z nich „działa”, tym wyższa szacowana strata. Według M. Korna (Risk & Insurance, 2018) PML to strata przy częściowym upośledzeniu ochrony – zwykle tylko jednej instalacji tryskaczowej, np. przy zamkniętym zaworze – ale nie przy całkowitym wyłączeniu wszystkich systemów ochrony; w scenariuszu najgorszym (MFL) tryskacze nie działają wcale, a pożar zatrzymuje dopiero istotna ściana ogniowa albo odległość, i temu scenariuszowi najbliższy jest Maximum Possible Loss. W pytaniu tryskacze są jedynym zabezpieczeniem aktywnym i nie działają w ogóle, więc nie zostaje żadna ochrona aktywna – to całkowita, a nie częściowa awaria. Serwis TestyNaBrokera (1.05.2026) podaje – na podstawie odpowiedzi KNF na odwołanie przekazanej przez zdających – że opis z niemal identycznych pytań (egzaminy z lipca 2025 r. i lutego 2026 r.) należy rozumieć jako całkowitą awarię instalacji tryskaczowej, i dlatego przyjmuje odpowiedź MPL; zastrzega jednak, że w lipcu 2025 r. mogła być uznawana także odpowiedź PML, a do żadnego z tych pytań KNF nie opublikowała klucza. W roboczej tabeli tego serwisu PML oznacza, że większość zabezpieczeń aktywnych działa, a część zawodzi, a MPL – że nie działa żadne zabezpieczenie aktywne, a pasywne działają w ograniczony sposób.",
+     "whyOthersWrong": {
+      "o1": "EML (Estimated Maximum Loss) w ujęciu polskich omówień egzaminu (dr P. Sikora, TestyNaBrokera) i austriackiej encyklopedii VersicherungsWiki zakłada działanie zabezpieczeń, w tym tryskaczy, więc nie pasuje do scenariusza, w którym instalacja tryskaczowa w ogóle nie działa. Część definicji zagranicznych (londyńska definicja ROA opisana w artykule WTW) zakłada co prawda w EML awarię tryskaczy, ale omówienia egzaminu z niej nie korzystają.",
+      "o2": "PML (Probable Maximum Loss) według M. Korna i tabeli TestyNaBrokera zakłada tylko częściowe upośledzenie ochrony aktywnej, np. niesprawność jednej z instalacji tryskaczowych, a nie całkowitą utratę jedynego zabezpieczenia aktywnego. Część źródeł definiuje jednak PML jako scenariusz, w którym nie działają zabezpieczenia aktywne, a działają pasywne (dr P. Sikora; podobnie artykuł WTW, według którego w PML nieskuteczne są podstawowe zabezpieczenia, takie jak tryskacze i sygnalizacja pożaru) – przy takim podejściu tę odpowiedź dałoby się bronić, dlatego pytanie jest sporne.",
+      "o4": "NLE (Normal Loss Expectancy) to strata oczekiwana w normalnych warunkach, gdy wszystkie zabezpieczenia są sprawne i działają zgodnie z założeniami (tak M. Korn i artykuł WTW). To przeciwieństwo scenariusza, w którym tryskacze w ogóle nie działają."
+     },
+     "sources": [
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "opis scenariuszy NLE, PML, MFL, EML i MPL",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+       "slug": null,
+       "provision": "omówienie pytań 2025_7_id13 i 2026_02_id46 (tryskacze na połowie powierzchni), część „Ważny niuans: niespójność między 2025 a 2026” oraz tabela „Hierarchia EML/PML/MPL”",
+       "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+       "slug": null,
+       "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” – omówienie pytania nr 46 (definicje EML, PML, MPL)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+       "slug": null,
+       "provision": "Appendix 1 – Definitions: „Normal Loss Expectancy (NLE)”, „Estimated Maximum Loss (EML)”, „Probable Maximum Loss (PML)”",
+       "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+       "slug": null,
+       "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami)",
+       "url": "https://www.versicherungswiki.at/eml/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -123,10 +286,62 @@
      "2026-07-14"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o4",
+    "status": "needs_review",
+    "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+    "explanation": {
+     "summary": "W ujęciu przyjmowanym w omówieniach egzaminu brokerskiego EML (Estimated Maximum Loss, szacowana maksymalna szkoda) to najłagodniejszy ze scenariuszy szkody maksymalnej: zabezpieczenia aktywne i pasywne działają zgodnie z projektem, a szacuje się największą szkodę, jakiej można realnie oczekiwać – choć część definicji zagranicznych ujmuje EML ostrzej.",
+     "whyCorrect": "W ocenie ryzyka pożarowego stosuje się kilka scenariuszy szkody maksymalnej, które różnią się założeniami co do zadziałania zabezpieczeń aktywnych (urządzeń, które muszą zadziałać w chwili pożaru, np. tryskaczy i sygnalizacji pożaru) i pasywnych (elementów budynku, które same ograniczają pożar, np. ścian oddzielenia przeciwpożarowego). Austriacka encyklopedia ubezpieczeniowa VersicherungsWiki określa EML jako prawdopodobną maksymalną szkodę przy normalnych okolicznościach i działających środkach ograniczających szkodę – np. gdy tryskacze w czasie pożaru spełniają swoje zadanie – z pominięciem nadzwyczajnych okoliczności, a inżynier Allianz Global Corporate & Specialty w opracowaniu z konferencji IChemE Hazards 29 (2019) – jako największą szkodę w normalnych warunkach, z uwzględnieniem czynników ograniczających, takich jak urządzenia zabezpieczające i fizyczne systemy ochrony. Tak samo ujmują EML polskie omówienia egzaminu: dr P. Sikora przyjmuje, że w EML działają wszystkie zabezpieczenia, a serwis TestyNaBrokera w tabeli scenariuszy – że działają wszystkie zabezpieczenia aktywne i pasywne. EML nie jest przy tym szkodą przeciętną, lecz maksymalną, ale realistyczną, czyli z pominięciem skrajnie mało prawdopodobnych zbiegów okoliczności – dlatego opis o zabezpieczeniach działających zgodnie z projektem i o maksymalnej szkodzie racjonalnie oczekiwanej najlepiej oddaje EML. Definicje rynkowe nie są jednak jednolite: według londyńskiej definicji Reinsurance Offices' Association (ROA), opisanej w artykule WTW, przy liczeniu EML zakłada się awarię tryskaczy, a szczelne ściany oddzielenia pożarowego wytrzymują, M. Korn (Risk & Insurance) stawia EML tuż poniżej najgorszego scenariusza, a do tego pytania nie ma klucza KNF.",
+     "whyOthersWrong": {
+      "o1": "Założenie, że nie zadziała żadne zabezpieczenie, ani aktywne, ani pasywne, to skrajnie pesymistyczny scenariusz – przeciwieństwo EML, z którego VersicherungsWiki, definicja ROA i M. Korn wyłączają nadzwyczajne lub rzadkie zbiegi okoliczności, a nawet według ostrej definicji ROA szczelne ściany oddzielenia pożarowego przy EML wytrzymują. Część autorów (dr P. Sikora) tak opisuje MPL, choć w innych ujęciach nawet w MPL pożar zatrzymują skuteczne oddzielenia i odległości.",
+      "o2": "Założenie, że zawodzą zabezpieczenia aktywne, a działają tylko pasywne, jest bardziej pesymistyczne niż EML w ujęciu VersicherungsWiki, Allianz i polskich omówień egzaminu: zależnie od konwencji nazywa się je PML (tak dr P. Sikora) albo MFL lub MPL (tak w tabeli serwisu TestyNaBrokera). Zbliżona do niego jest jednak londyńska definicja EML (ROA), według której przy liczeniu EML zakłada się awarię tryskaczy przy wytrzymujących ścianach oddzielenia pożarowego, dlatego pytanie pozostaje sporne.",
+      "o3": "Założenie, że zadziałają zabezpieczenia aktywne, a zawiodą pasywne, nie odpowiada żadnemu z opisywanych scenariuszy: nie zakłada tego żadna z ośmiu miar szkody zestawionych w artykule WTW. Kolejne, coraz bardziej pesymistyczne scenariusze zakładają najpierw awarię zabezpieczeń aktywnych (tryskaczy), a pożar zatrzymują dopiero oddzielenia budowlane i odległości."
+     },
+     "sources": [
+      {
+       "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+       "slug": null,
+       "provision": "hasło „EML – Estimated Maximum Loss” (definicja, przykład z tryskaczami, pominięcie nadzwyczajnych okoliczności – „Normalschaden”)",
+       "url": "https://www.versicherungswiki.at/eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "M. Grammatika (Allianz Global Corporate & Specialty SE), How does the Insurance Industry use the Principles of Management of Process Safety?, IChemE Hazards 29, Symposium Series No 166, 2019",
+       "slug": null,
+       "provision": "s. 1 – definicje MFL, EML i NLE („The EML is defined as the largest loss to occur under normal conditions where limiting factors… are taken into account”)",
+       "url": "https://www.icheme.org/media/19459/hazards-29-poster-11.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+       "slug": null,
+       "provision": "część „PML – po raz drugi” (EML – działają wszystkie zabezpieczenia; PML – działają bierne; Possible Maximum Loss – nie działa żadne)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+       "slug": null,
+       "provision": "tabela „Hierarchia EML/PML/MPL” (wiersze EML, MFL, MPL)",
+       "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+       "slug": null,
+       "provision": "Appendix 1 – Definitions (osiem miar szkody, w tym „Estimated Maximum Loss (EML)” według ROA)",
+       "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "opis scenariuszy MFL, EML i MPL",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -155,10 +370,62 @@
      "2026-07-14"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Dla tego samego obiektu MPL jest nie niższy niż PML, a PML nie niższy niż EML, bo każdy kolejny scenariusz zakłada bardziej pesymistycznie działanie zabezpieczeń, a im mniej zabezpieczeń działa, tym większa strata.",
+     "whyCorrect": "Scenariusze różnią się stopniem pesymizmu założeń, choć ich definicje nie są jednolite: według dr. P. Sikory EML zakłada działanie wszystkich zabezpieczeń, PML – zawodność zabezpieczeń aktywnych (np. tryskaczy) przy działających pasywnych (np. ścianach oddzielenia przeciwpożarowego), a MPL – zawodność wszystkich; w innych ujęciach (M. Korn, tabela serwisu TestyNaBrokera) PML to awaria tylko części zabezpieczeń aktywnych, a w MPL nie działa żadne zabezpieczenie aktywne i pożar ograniczają już tylko oddzielenia i odległości. W obu ujęciach EML zakłada najwięcej działających zabezpieczeń, PML mniej, a MPL najmniej, a im mniej zabezpieczeń „zalicza się” w scenariuszu, tym większy obszar może objąć pożar i tym wyższa szacowana strata. Także M. Korn (Risk & Insurance, 2018) stawia najwyżej scenariusz, w którym tryskacze nie działają, a pożar zatrzymuje tylko ściana ogniowa lub odległość (MFL, do którego zbliżony jest Maximum Possible Loss), a PML – niżej; EML umieszcza jednak tuż poniżej MFL, a londyńska definicja ROA (opisana w artykule WTW) zakłada w EML awarię tryskaczy, więc kolejność EML i PML zależy od konwencji. Relacja jest opisana jako „nie niższa”, a nie „wyższa”, bo w szczególnych przypadkach wartości mogą być równe – Korn podaje, że w drewnianym obiekcie bez tryskaczy NLE, PML i MFL mogą wynosić 100% wartości narażonej na szkodę.",
+     "whyOthersWrong": {
+      "o1": "Teza, że EML jest zawsze najwyższa, bo uwzględnia pełną zawodność zabezpieczeń, odwraca pojęcia: najbardziej pesymistyczne założenia (zawodność co najmniej wszystkich zabezpieczeń aktywnych) przyjmuje MPL, więc EML nie może być od niego wyższa. Nawet definicje, które ujmują EML ostrzej (ROA, Korn), wyłączają z niej rzadkie zbiegi okoliczności; według opracowania Allianz scenariusz najgorszy (MFL) jest zawsze nie niższy niż EML, a według Korna EML jest zwykle nieco niższy od MFL.",
+      "o3": "Scenariusze szkody maksymalnej szacuje się na podstawie układu obiektu, oddzieleń i zabezpieczeń, a nie przyjmuje z definicji jako sumę ubezpieczenia; suma ubezpieczenia to – jeżeli nie umówiono się inaczej – górna granica odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.), którą strony ustalają w umowie. W zakładzie z oddzielonymi budynkami nawet MPL bywa niższy od łącznej wartości mienia, bo pożar zatrzymują skuteczne oddzielenia lub odległości.",
+      "o4": "Teza, że MPL jest zawsze niższa od EML, bo uwzględnia oddzielenia ogniowe, jest błędna: oddzielenia ogniowe uwzględnia się także w EML, który zakłada działanie wszystkich zabezpieczeń, więc nie one decydują o różnicy. MPL to scenariusz najbardziej pesymistyczny, więc nie może być niższy od EML."
+     },
+     "sources": [
+      {
+       "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+       "slug": null,
+       "provision": "część „PML – po raz drugi” (definicje EML, PML, MPL)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "opis scenariuszy NLE, PML, MFL, EML i MPL oraz przykład obiektu drewnianego bez tryskaczy",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+       "slug": null,
+       "provision": "tabela „Hierarchia EML/PML/MPL”",
+       "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+       "slug": null,
+       "provision": "Appendix 1 – Definitions: „Estimated Maximum Loss (EML)”, „Possible Maximum Loss (PML)”",
+       "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "M. Grammatika (Allianz Global Corporate & Specialty SE), How does the Insurance Industry use the Principles of Management of Process Safety?, IChemE Hazards 29, Symposium Series No 166, 2019",
+       "slug": null,
+       "provision": "s. 1 – definicje MFL i EML („MFL always exceeding or equalling the EML”)",
+       "url": "https://www.icheme.org/media/19459/hazards-29-poster-11.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 824 § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -187,10 +454,76 @@
      "2026-07-14"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o3",
+    "status": "needs_review",
+    "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+    "explanation": {
+     "summary": "PML (Probable Maximum Loss, prawdopodobna maksymalna szkoda) to szacunek szkody w niekorzystnych, ale nie skrajnych warunkach – w ujęciu przyjętym tu za Risk & Insurance zabezpieczenia bierne działają, a z czynnych zawodzi tylko część, np. jedna instalacja tryskaczowa.",
+     "whyCorrect": "Zabezpieczenia czynne (aktywne) to urządzenia, które muszą zadziałać w chwili pożaru, np. tryskacze (automatyczna instalacja gaśnicza), sygnalizacja pożarowa czy interwencja straży, a bierne (pasywne) to rozwiązania budowlane, które ograniczają pożar samą konstrukcją, np. ściany oddzielenia przeciwpożarowego i odstępy między budynkami. M. Korn w „Risk & Insurance” definiuje PML jako szkodę przy niesprawności zwykle tylko jednej instalacji tryskaczowej (np. przy zamkniętym zaworze), ale nie przy wyłączeniu wszystkich systemów ochrony, a austriacka VersicherungsWiki – jako szkodę przy niekorzystnych, ale nie najbardziej skrajnych okolicznościach. Scenariusz, w którym ochrona czynna nie działa wcale, a pożar zatrzymuje dopiero ściana oddzielenia lub odstęp między budynkami, Risk & Insurance przypisuje MFL (Maximum Foreseeable Loss, maksymalnej przewidywalnej szkodzie), do której przyrównuje maksymalną możliwą szkodę (MPL), a polisoteka.pl opisuje MPL/MFL jako całkowitą niesprawność zabezpieczeń, przy której zostają tylko bariery bierne. Opis „większość zabezpieczeń aktywnych zadziała prawidłowo (część może zawieść), a zabezpieczenia pasywne pozostaną skuteczne” najlepiej oddaje więc ten pośredni scenariusz – łagodniejszy od MPL, a surowszy od szacunku przy w pełni sprawnej ochronie. Inaczej ujmuje PML słownik Polskiej Izby Ubezpieczeń: jako najwyższą prawdopodobną szkodę przy normalnym funkcjonowaniu zainstalowanych zabezpieczeń (ścian ogniowych, tryskaczy, czasu reakcji straży pożarnej), bez zakładania jakiejkolwiek awarii – to odrębna, łagodniejsza definicja, ale i ona nie zakłada zawiedzenia zabezpieczeń biernych.",
+     "whyOthersWrong": {
+      "o1": "Brak działania jakiejkolwiek ochrony czynnej przy skutecznych barierach biernych to według Risk & Insurance i polisoteka.pl opis MFL/MPL, czyli scenariusza najgorszego, a nie prawdopodobnego. Ta odpowiedź jest jednak sporna: VersicherungsWiki i Risk & Insurance Education Alliance podają jako przykład PML awarię instalacji tryskaczowej, a dr P. Sikora w komentarzu do egzaminu z 9.09.2025 r. odtworzył z wcześniejszych egzaminów konwencję, w której w PML działają tylko zabezpieczenia bierne, a czynne nie.",
+      "o2": "Awaria także zabezpieczeń biernych, czyli ścian oddzielenia i odstępów między budynkami, to skrajny scenariusz, który dr P. Sikora w komentarzach do egzaminów przypisuje maksymalnej możliwej szkodzie (MPL, Maximum Possible Loss). Żadne z cytowanych źródeł nie wiąże go z prawdopodobną maksymalną szkodą (Probable Maximum Loss), która pomija okoliczności najbardziej skrajne.",
+      "o4": "To scenariusz wyidealizowany: nawet słownik PIU mówi o normalnym, a nie natychmiastowym i w pełni skutecznym działaniu zabezpieczeń i reakcji straży, a pozostałe cytowane definicje PML uwzględniają dodatkowo niekorzystne okoliczności, np. awarię tryskaczy. Scenariusz z działaniem wszystkich zabezpieczeń Risk & Insurance nazywa NLE (Normal Loss Expectancy, szkoda w normalnych warunkach), a VersicherungsWiki i komentarze dr. P. Sikory do egzaminu – EML (Estimated Maximum Loss, szacowana maksymalna szkoda)."
+     },
+     "sources": [
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "definicje NLE, PML, MFL, EML i MPL",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VersicherungsWIKI – Plattform für Versicherungswissen (Austria)",
+       "slug": null,
+       "provision": "hasło „PML – Probable Maximum Loss”",
+       "url": "https://www.versicherungswiki.at/pml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VersicherungsWIKI – Plattform für Versicherungswissen (Austria)",
+       "slug": null,
+       "provision": "hasło „EML – Estimated Maximum Loss”",
+       "url": "https://www.versicherungswiki.at/eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Risk & Insurance Education Alliance – Insurance Glossary",
+       "slug": null,
+       "provision": "hasło „Probable Maximum Loss (PML)”",
+       "url": "https://www.riskeducation.org/insurance-glossary/probable-maximum-loss-pml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polska Izba Ubezpieczeń – Słownik pojęć",
+       "slug": null,
+       "provision": "hasło „PML (Probable Maximum Loss)”",
+       "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polisoteka – Słownik ubezpieczeniowy",
+       "slug": null,
+       "provision": "hasło „Possible Maximum Loss” – tabela „PML vs EML vs NLE” (wiersz MPL/MFL)",
+       "url": "https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+       "slug": null,
+       "provision": "część „PML – po raz drugi” (konwencja EML/PML/MPL odtworzona z wcześniejszych egzaminów)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+       "slug": null,
+       "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (MPL, EML, PML; zabezpieczenia aktywne i pasywne)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -219,10 +552,41 @@
      "2025-11-18"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "W MPL pomija się działanie tryskaczy, a budynki stojące bliżej siebie, niż wynosi ich wysokość, tworzą jeden kompleks ogniowy, więc maksymalna możliwa szkoda obejmuje wszystkie trzy budynki – 30 mln zł.",
+     "whyCorrect": "Maximum Possible Loss (maksymalna możliwa szkoda) to scenariusz najgorszego przypadku, w którym zakłada się nieskuteczność zabezpieczeń czynnych – tryskacze w jednym z budynków nie zmieniają więc wyniku. Pożar może zatrzymać jedynie skuteczne zabezpieczenie bierne: ściana oddzielenia przeciwpożarowego albo wystarczająco duża odległość między budynkami (tak opisuje ten scenariusz Risk & Insurance). W praktyce oceny ryzyka za skuteczne oddzielenie przestrzenne uznaje się odstęp większy niż wysokość budynków; tutaj budynki mają po 15 m wysokości i stoją nie dalej niż 10 m od siebie, więc ogień może przejść z jednego na drugi, np. przez promieniowanie cieplne lub zawalenie się płonącego budynku. Wszystkie trzy budynki tworzą zatem jeden kompleks ogniowy (obszar, który może spłonąć w jednym pożarze) i mogą zostać zniszczone w jednym zdarzeniu: 3 × 10 mln zł = 30 mln zł.",
+     "whyOthersWrong": {
+      "o2": "20 mln zł to wynik pominięcia budynku z tryskaczami – byłby uzasadniony tylko wtedy, gdyby uwzględniać skuteczne działanie tryskaczy, czego w MPL się nie robi.",
+      "o3": "25 mln zł zakłada częściową szkodę w budynku z tryskaczami (np. połowę jego wartości), czyli częściowe działanie ochrony czynnej – to logika szkody prawdopodobnej (PML), a nie maksymalnej możliwej.",
+      "o4": "10 mln zł, czyli wartość jednego budynku, byłoby właściwe tylko wtedy, gdyby budynki były od siebie skutecznie oddzielone; przy odstępie do 10 m i wysokości 15 m pożar może objąć wszystkie trzy."
+     },
+     "sources": [
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "definicje MFL i MPL (Maximum Possible Loss)",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polisoteka – Słownik ubezpieczeniowy",
+       "slug": null,
+       "provision": "hasło „Possible Maximum Loss” – tabela PML/MPL/EML",
+       "url": "https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.” (blog – komentarz do egzaminu brokerskiego)",
+       "slug": null,
+       "provision": "fragment o zabezpieczeniach pasywnych („odległości między budynkami większe niż ich wysokość”)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -251,10 +615,48 @@
      "2025-11-18"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o4",
+    "status": "needs_review",
+    "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+    "explanation": {
+     "summary": "Założenie, że tryskacze zadziałają tylko częściowo (np. awaria w części obiektu), jest typowe dla scenariusza PML – najwyższej prawdopodobnej szkody przy niekorzystnych, ale nie skrajnych okolicznościach.",
+     "whyCorrect": "PML (Probable Maximum Loss, najwyższa prawdopodobna szkoda) szacuje szkodę przy niekorzystnym, ale realistycznym przebiegu pożaru. Risk & Insurance opisuje PML jako szkodę przy niesprawności zwykle tylko jednej instalacji tryskaczowej (np. zamknięty zawór), ale nie przy całkowitym wyłączeniu wszystkich zabezpieczeń. Podobnie Risk & Insurance Education Alliance wskazuje, że PML uwzględnia m.in. upośledzenie działania lub awarię instalacji tryskaczowej, opóźniony alarm czy niewystarczające zaopatrzenie w wodę. Założenie, że tryskacze zadziałają tylko w części obiektu, mieści się dokładnie w tym pośrednim scenariuszu. Dla porównania: maksymalna możliwa szkoda (MPL) zakłada, że ochrona czynna nie zadziała w ogóle, a szacowana maksymalna szkoda (EML) – że zabezpieczenia działają normalnie.",
+     "whyOthersWrong": {
+      "o1": "MPL to scenariusz najgorszego przypadku, w którym przyjmuje się, że zabezpieczenia czynne w ogóle nie zadziałają; częściowe działanie tryskaczy to założenie łagodniejsze.",
+      "o2": "EML według VersicherungsWiki zakłada normalne okoliczności i działające środki ograniczania szkód (np. tryskacze wykonujące swoje zadanie), a nie ich częściową awarię. Niektóre źródła definiują jednak EML inaczej, co czyni to pytanie spornym.",
+      "o3": "Prawdopodobieństwo (częstość) wystąpienia pożaru to inna miara ryzyka – mówi, jak często pożar może się zdarzyć, a nie jak duża będzie szkoda; nie jest scenariuszem z założeniami co do działania tryskaczy."
+     },
+     "sources": [
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "definicje PML, MFL, EML i MPL",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Risk & Insurance Education Alliance – Insurance Glossary",
+       "slug": null,
+       "provision": "hasło „Probable Maximum Loss (PML)”",
+       "url": "https://www.riskeducation.org/insurance-glossary/probable-maximum-loss-pml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VersicherungsWIKI – Plattform für Versicherungswissen (Austria)",
+       "slug": null,
+       "provision": "hasło „EML”",
+       "url": "https://www.versicherungswiki.at/eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polska Izba Ubezpieczeń – Słownik pojęć",
+       "slug": null,
+       "provision": "hasło „PML (Probable Maximum Loss)”",
+       "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -283,10 +685,41 @@
      "2025-11-18"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "MPL (Maximum Possible Loss) to największa teoretycznie możliwa szkoda z jednego zdarzenia, liczona dla scenariusza najgorszego przypadku, zwykle przy założeniu, że żadne zabezpieczenie czynne nie zadziała.",
+     "whyCorrect": "Maximum Possible Loss (maksymalna możliwa szkoda) opisuje najgorszy przebieg pożaru: tryskacze i inne systemy czynne nie działają, straż nie zapobiega rozprzestrzenieniu, a ogień zatrzymują dopiero ściany oddzielenia przeciwpożarowego, odpowiednia odległość albo wyczerpanie materiału palnego. Risk & Insurance zestawia MPL w znaczeniu „possible” z MFL jako scenariusz bez ochrony, a polisoteka.pl opisuje MPL/MFL jako całkowitą niesprawność zabezpieczeń, przy której pozostają tylko bariery bierne. Tak rozumiana MPL jest górną granicą ekspozycji, czyli mówi, ile ubezpieczyciel może maksymalnie stracić w jednym zdarzeniu na danym obiekcie. Opis „największa teoretycznie możliwa strata (scenariusz najgorszego przypadku), zazwyczaj przy założeniu nieskuteczności wszystkich aktywnych zabezpieczeń” oddaje tę definicję; słowo „zazwyczaj” trafnie sygnalizuje, że niektóre źródła idą dalej i zakładają także zawiedzenie zabezpieczeń biernych.",
+     "whyOthersWrong": {
+      "o1": "Najbardziej prawdopodobna wielkość szkody przy częściowym działaniu zabezpieczeń to opis PML (Probable Maximum Loss – najwyższej prawdopodobnej szkody), a nie maksymalnej możliwej.",
+      "o2": "Średnia oczekiwana wartość szkody w danym okresie to wartość oczekiwana (np. podstawa kalkulacji składki), a nie maksymalna szkoda z jednego zdarzenia.",
+      "o4": "Suma szkód, które już wystąpiły w obiekcie, to jego historia szkodowa; MPL jest prognozą jednego najgorszego możliwego zdarzenia, a nie podsumowaniem przeszłości."
+     },
+     "sources": [
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "definicje MFL, MPL i PML",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polisoteka – Słownik ubezpieczeniowy",
+       "slug": null,
+       "provision": "hasło „Possible Maximum Loss” – tabela PML/MPL/EML",
+       "url": "https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polska Izba Ubezpieczeń – Słownik pojęć",
+       "slug": null,
+       "provision": "hasło „PML (Probable Maximum Loss)”",
+       "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -315,10 +748,55 @@
      "2025-09-09"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "W ujęciu słownika Polskiej Izby Ubezpieczeń PML (Probable Maximum Loss) to najwyższa prawdopodobna szkoda przy normalnym funkcjonowaniu zainstalowanych zabezpieczeń, a nie wartość całego mienia ani szkoda przy awarii wszystkich zabezpieczeń.",
+     "whyCorrect": "Słownik pojęć Polskiej Izby Ubezpieczeń (PIU) definiuje PML jako najwyższą prawdopodobną szkodę, która może zaistnieć, uwzględniając normalne funkcjonowanie zainstalowanych zabezpieczeń: ścian ogniowych, tryskaczy (automatycznej instalacji gaśniczej) i czasu reakcji straży pożarnej. Tej definicji niemal dosłownie odpowiada opis prawdopodobnej maksymalnej szkody przy założeniu prawidłowego działania systemów zabezpieczeń. Definicje PML nie są jednak jednolite: austriacka encyklopedia VersicherungsWiki i M. Korn („Risk & Insurance”, 2018) wiążą PML z niekorzystnymi okolicznościami, np. awarią instalacji tryskaczowej, a scenariusz z działającymi zabezpieczeniami nazywają odpowiednio EML (Estimated Maximum Loss) i NLE (Normal Loss Expectancy). Dr P. Sikora, omawiając to pytanie (egzamin z 9.09.2025 r.), zauważył, że wcześniejsze pytania egzaminacyjne zakładały w PML awarię zabezpieczeń aktywnych, takich jak tryskacze, a opis z działającymi wszystkimi zabezpieczeniami pasowałby raczej do EML, choć brzmi jak definicja PIU. W innych pytaniach, zwłaszcza rachunkowych, trzeba więc sprawdzać, którego ujęcia PML wymaga treść, ale tutaj ta odpowiedź jest najlepiej uzasadniona, bo pozostałe trzy opisy nie pasują do PML przy żadnej z tych definicji.",
+     "whyOthersWrong": {
+      "o1": "Całkowita wartość mienia narażonego na pożar to ekspozycja, którą M. Korn nazywa sumą narażoną (Amount Subject), a nie szacunek szkody. PML może być od niej niższy, bo uwzględnia zabezpieczenia i oddzielenia pożarowe; równa się jej tylko wtedy, gdy nic nie ogranicza pożaru.",
+      "o3": "Ten opis sam nazywa się „maksymalną możliwą szkodą”, czyli tłumaczeniem Maximum Possible Loss (MPL) – scenariusza najgorszego, a nie prawdopodobnego. PML, jak wskazuje jego nazwa i definicja PIU, dotyczy szkody prawdopodobnej, przy uwzględnieniu istniejących zabezpieczeń.",
+      "o4": "Opis optymalnych warunków i pełnej sprawności zabezpieczeń, które wykluczają powstanie szkody, nie jest żadną miarą szkody. PML szacuje wielkość szkody, która może się zdarzyć, a nie zakłada, że szkody w ogóle nie będzie."
+     },
+     "sources": [
+      {
+       "act": "Polska Izba Ubezpieczeń, Słownik pojęć, hasło „PML (Probable Maximum Loss)”",
+       "slug": null,
+       "provision": "hasło „PML (Probable Maximum Loss)”",
+       "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „PML – Probable Maximum Loss”",
+       "slug": null,
+       "provision": "hasło „PML – Probable Maximum Loss” (niekorzystne, ale nie skrajne okoliczności; przykład awarii instalacji tryskaczowej)",
+       "url": "https://www.versicherungswiki.at/pml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+       "slug": null,
+       "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami, „Normalschaden”)",
+       "url": "https://www.versicherungswiki.at/eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "definicje NLE, PML, MFL, EML, MPL i AS",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+       "slug": null,
+       "provision": "część „PML – po raz drugi” (omówienie pytania nr 35)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -347,10 +825,62 @@
      "2025-04-22"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o2",
+    "status": "needs_review",
+    "statusNote": "Odpowiedź zmieniono po kontroli, a KNF nie opublikowała klucza – źródła nie rozstrzygają jej jednoznacznie.",
+    "explanation": {
+     "summary": "W przyjętym tu ujęciu EML (Estimated Maximum Loss, szacowana maksymalna szkoda) to największa szkoda przy normalnych okolicznościach i działających zabezpieczeniach, czyli scenariusz najbardziej prawdopodobny, a nie najgorszy – z zastrzeżeniem, że KNF nie opublikowała klucza, a definicje rynkowe są sprzeczne.",
+     "whyCorrect": "Austriacka encyklopedia ubezpieczeniowa VersicherungsWiki określa EML jako prawdopodobną maksymalną szkodę przy normalnych okolicznościach i działających środkach ograniczających szkodę – np. gdy tryskacze w czasie pożaru spełniają swoje zadanie – z pominięciem nadzwyczajnych okoliczności („szkoda normalna”). Podobnie referat inżyniera Allianz Global Corporate & Specialty (AGCS) z konferencji IChemE Hazards 29 (2019) opisuje EML jako największą szkodę w normalnych warunkach, z uwzględnieniem urządzeń zabezpieczających i fizycznych systemów ochrony, a scenariusz najgorszy przypisuje odrębnej mierze MFL (Maximum Foreseeable Loss). Tak samo ujmują EML omówienia egzaminu: dr P. Sikora, komentując to pytanie, i tabela serwisu TestyNaBrokera zakładają w EML działanie wszystkich zabezpieczeń, aktywnych i pasywnych. Spośród podanych opisów oddaje to tylko najbardziej prawdopodobny scenariusz, w którym zadziałają zabezpieczenia aktywne (urządzenia, które muszą zadziałać, np. tryskacze) i wszystkie pasywne (elementy budynku, które same ograniczają pożar, np. drzwi ogniotrwałe). Definicje rynkowe są jednak sprzeczne: według artykułu WTW rynek na ogół opiera się na londyńskiej definicji ROA (Reinsurance Offices' Association), która zakłada w EML awarię tryskaczy przy szczelnych ścianach oddzielenia, a M. Korn („Risk & Insurance”, 2018) uznaje EML za podobne do scenariusza najgorszego. Ponadto WTW, AGCS i M. Korn scenariusz z prawidłowo działającymi wszystkimi zabezpieczeniami przypisują osobnej, najłagodniejszej mierze NLE (Normal Loss Expectancy), dlatego wskazaną odpowiedź należy traktować jako roboczą.",
+     "whyOthersWrong": {
+      "o1": "Określenie „maksymalnie najmniej korzystny scenariusz” nie pasuje do EML w ujęciu VersicherungsWiki i AGCS, które wyłączają z EML nadzwyczajne okoliczności, a scenariusz najgorszy przypisują innym miarom (AGCS – MFL, WTW – Possible Maximum Loss, możliwej maksymalnej szkodzie). Bliskie tej treści jest jednak ujęcie londyńskiej definicji ROA (awaria tryskaczy przy wytrzymujących szczelnych ścianach oddzielenia) i M. Korna, według którego EML jest podobne do MFL, czyli scenariusza z niedziałającymi tryskaczami – dlatego to pytanie pozostaje sporne.",
+      "o3": "Żadna z miar zestawionych w artykule WTW ani opisanych przez VersicherungsWiki i AGCS nie zakłada, że zabezpieczenia aktywne, takie jak tryskacze, zadziałają, a zawiodą pasywne. W tych scenariuszach jako pierwsze zawodzą zabezpieczenia aktywne, a pożar najdłużej ograniczają elementy pasywne, np. ściany oddzielenia i odległości.",
+      "o4": "Scenariusz, w którym nie działa żadne zabezpieczenie, ani aktywne, ani pasywne, to najgorszy możliwy przypadek, a cytowane definicje EML wyłączają skrajne zbiegi okoliczności (VersicherungsWiki – nadzwyczajne okoliczności, ROA – katastrofy i rzadkie zbiegi okoliczności). Nawet według ostrzejszej definicji ROA przy liczeniu EML szczelne ściany oddzielenia pożarowego co do zasady wytrzymują pożar."
+     },
+     "sources": [
+      {
+       "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+       "slug": null,
+       "provision": "hasło „EML – Estimated Maximum Loss” (definicja, przykład z tryskaczami, pominięcie nadzwyczajnych okoliczności – „Normalschaden”)",
+       "url": "https://www.versicherungswiki.at/eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "M. Grammatika (Allianz Global Corporate & Specialty SE), How does the Insurance Industry use the Principles of Management of Process Safety?, IChemE Hazards 29, Symposium Series No 166, 2019",
+       "slug": null,
+       "provision": "s. 1 – definicje MFL, EML i NLE („The EML is defined as the largest loss to occur under normal conditions where limiting factors… are taken into account”)",
+       "url": "https://www.icheme.org/media/19459/hazards-29-poster-11.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Test egzaminacyjny z dnia 22 kwietnia 2025 r. – część I – wskaźnik PML i EML”, blog.drpawelsikora.pl, 06.05.2025",
+       "slug": null,
+       "provision": "fragment o pytaniu nr 31 (EML – zadziałanie wszystkich zabezpieczeń, czynnych i biernych)",
+       "url": "https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+       "slug": null,
+       "provision": "tabela „Hierarchia EML/PML/MPL” (EML: aktywne – wszystkie działają, pasywne – działają)",
+       "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+       "slug": null,
+       "provision": "Appendix 1 – Definitions: „Normal Loss Expectancy (NLE)”, „Maximum Foreseeable Loss (MFL)”, „Estimated Maximum Loss (EML)”, „Probable Maximum Loss (PML)”, „Possible Maximum Loss (PML)”",
+       "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "definicje NLE, MFL i EML",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -379,10 +909,76 @@
      "2025-04-22"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o3",
+    "status": "needs_review",
+    "statusNote": "Odpowiedź zmieniono po kontroli, a KNF nie opublikowała klucza – źródła nie rozstrzygają jej jednoznacznie.",
+    "explanation": {
+     "summary": "W tym pytaniu PML rozwinięto jako Possible Maximum Loss (możliwa maksymalna szkoda), czyli scenariusz najbardziej niekorzystny, w którym zabezpieczenia aktywne nie działają, a pożar zatrzymują dopiero zabezpieczenia pasywne – z zastrzeżeniem, że KNF nie opublikowała klucza, a definicje są rozbieżne.",
+     "whyCorrect": "Skrót PML ma dwa rozwinięcia: Probable Maximum Loss (prawdopodobna maksymalna szkoda) i Possible Maximum Loss (możliwa maksymalna szkoda), na co zwraca uwagę austriacka encyklopedia ubezpieczeniowa VersicherungsWiki; pytanie wskazuje wprost to drugie. W pytaniu z kluczem KNF (egzaminy z lat 2019–2024) „PML – możliwa maksymalna szkoda” to największa szkoda, jaka może powstać na skutek splotu najbardziej niekorzystnych okoliczności, więc pasują tu tylko opisy „maksymalnie najmniej korzystnego scenariusza”, a nie scenariusza najbardziej prawdopodobnego. Niemiecki słownik „Versicherungsalphabet” (cytowany w niemieckiej Wikipedii) i artykuł WTW opisują możliwą maksymalną szkodę jako taką, przy której pożar trwa, dopóki nie zabraknie materiału palnego albo nie zatrzymają go przeszkody nie do pokonania. M. Korn („Risk & Insurance”, 2018) przyrównuje zaś Maximum Possible Loss (MPL – inny skrót tej samej możliwej maksymalnej szkody) do scenariusza, w którym tryskacze nie działają, a ogień zatrzymuje dopiero znacząca ściana ogniowa lub odległość. Odpowiada temu opis, w którym zabezpieczenia aktywne (urządzenia, które muszą zadziałać, np. tryskacze) nie działają, a działają jedynie pasywne (elementy budynku, np. drzwi ogniotrwałe); podobnie tabela serwisu TestyNaBrokera zakłada w MPL, że żadne zabezpieczenie aktywne nie działa, a pasywne działają w ograniczony sposób. Wybór między dwoma najgorszymi opisami jest jednak sporny: dr P. Sikora, omawiając to pytanie, wskazał opis, w którym nie działają ani zabezpieczenia aktywne, ani pasywne, a według niezweryfikowanej relacji zdającego za tamten wybór nie przyznano punktu, dlatego odpowiedź jest robocza.",
+     "whyOthersWrong": {
+      "o1": "To scenariusz normalny, a nie najbardziej niekorzystny, więc nie pasuje do możliwej maksymalnej szkody. VersicherungsWiki i omówienia egzaminu (dr P. Sikora, TestyNaBrokera) przypisują go EML (Estimated Maximum Loss, szacowanej maksymalnej szkodzie), a M. Korn – szkodzie w normalnych warunkach (NLE, Normal Loss Expectancy).",
+      "o2": "Częściowe działanie ochrony aktywnej przy sprawnych zabezpieczeniach pasywnych to według M. Korna i tabeli TestyNaBrokera opis prawdopodobnej maksymalnej szkody (Probable Maximum Loss), która zakłada niesprawność zwykle tylko jednej instalacji tryskaczowej. Pytanie dotyczy jednak szkody możliwej (Possible), czyli scenariusza najgorszego, a nie najbardziej prawdopodobnego.",
+      "o4": "Awarię wszystkich zabezpieczeń, także pasywnych, dr P. Sikora uznaje za opis możliwej maksymalnej szkody, a M. Korn pisze skrótowo, że ten scenariusz zakłada brak ochrony, dlatego pytanie jest sporne. Definicje mówiące o zatrzymaniu pożaru przez przeszkody nie do pokonania zakładają jednak, że oddzielenia pożarowe spełniają swoją rolę, a według niezweryfikowanej relacji zdającego ta odpowiedź nie została uznana."
+     },
+     "sources": [
+      {
+       "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „PML – Probable Maximum Loss”",
+       "slug": null,
+       "provision": "uwaga, że pod skrótem PML rozumie się także Possible Maximum Loss (największą możliwą szkodę)",
+       "url": "https://www.versicherungswiki.at/pml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+       "slug": null,
+       "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami, „Normalschaden”)",
+       "url": "https://www.versicherungswiki.at/eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "KNF, pytania egzaminacyjne dla brokerów (ubezpieczenia), egzamin 13.02.2024, zestaw II (z kluczem odpowiedzi na ostatnich stronach pliku)",
+       "slug": null,
+       "provision": "pyt. 12 „PML – możliwa maksymalna szkoda to:” i klucz odpowiedzi",
+       "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Ubezpieczenia_zestaw_II_13022024_88032.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Wikipedia (de), hasło „Wahrscheinlicher Höchstschaden”; definicja MPL za J. von Fürstenwerth, A. Weiß, Versicherungsalphabet (VA), 2001, s. 430",
+       "slug": null,
+       "provision": "sekcja „Arten” (definicja möglicher Höchstschaden, MPL)",
+       "url": "https://de.wikipedia.org/wiki/Wahrscheinlicher_H%C3%B6chstschaden",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+       "slug": null,
+       "provision": "Appendix 1 – Definitions: „Possible Maximum Loss (PML)”, „Probable Maximum Loss (PML)”, „Estimated Maximum Loss (EML)”",
+       "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "definicje NLE, PML, MFL, EML i MPL",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "TestyNaBrokera (Bartosz Szuber), „Aktualizujemy interpretację pytań PML/MPL w materiałach TnB”, 1.05.2026",
+       "slug": null,
+       "provision": "tabela „Hierarchia EML/PML/MPL”",
+       "url": "https://bartoszszuber.substack.com/p/aktualizujemy-interpretacje-pytan",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Test egzaminacyjny z dnia 22 kwietnia 2025 r. – część I – wskaźnik PML i EML”, blog.drpawelsikora.pl, 06.05.2025, wraz z komentarzami z 07.05.2025",
+       "slug": null,
+       "provision": "fragment o pytaniu nr 85 oraz komentarz zdającego z 07.05.2025",
+       "url": "https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -411,10 +1007,69 @@
      "2025-04-22"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o2",
+    "status": "needs_review",
+    "statusNote": "Niezależne rozwiązania dały różne odpowiedzi, a KNF nie opublikowała klucza.",
+    "explanation": {
+     "summary": "Przy najbardziej prawdopodobnym odczytaniu zadania uproszczony PML liczy się bez działania tryskaczy, a jeden pożar obejmuje budynki stojące bliżej siebie, niż wynosi wysokość wyższego z nich, więc wynik to 150 mln zł – choć KNF nie opublikowała klucza, a pytanie jest sporne.",
+     "whyCorrect": "W ujęciu przyjętym tu za austriacką encyklopedią VersicherungsWiki, artykułem WTW i dr. P. Sikorą PML zakłada awarię tryskaczy (automatycznej instalacji gaśniczej) przy działających zabezpieczeniach pasywnych, takich jak odległości między budynkami, więc budynek A może spłonąć w całości. Ten sam wynik daje odczytanie skrótu jako Possible Maximum Loss (tak rozwinięto PML w innym pytaniu z tego egzaminu), o ile odstępy między budynkami nadal zatrzymują pożar. Według wytycznych niemieckich ubezpieczycieli VdS 2234 (pkt 3.3) podstawą oceny prawdopodobnej maksymalnej szkody jest kompleks, czyli budynki bez skutecznego oddzielenia. Budynki o wysokości od 5 do 20 m są według tych wytycznych oddzielone, gdy odstęp między nimi jest co najmniej równy wysokości wyższego budynku. Budynek A (18 m) stoi tylko 15 m od budynku B, więc oba tworzą jeden kompleks wart 100 + 50 = 150 mln zł, a budynek C stoi od obu dalej, niż wynosi wysokość wyższego budynku, więc jest osobnym kompleksem (30 mln zł). Przy definicji PML ze słownika Polskiej Izby Ubezpieczeń (PIU), zakładającej normalne działanie tryskaczy, wyszłoby jednak 50 mln zł, a dr P. Sikora uznał pytanie za wieloznaczne i skłaniał się ku 100 mln zł; za 150 mln zł przemawia konstrukcja zadania i niezweryfikowana relacja zdającego.",
+     "whyOthersWrong": {
+      "o1": "Kwota 50 mln zł to wartość samego budynku B, czyli wynik przy założeniu, że tryskacze w budynku A zadziałają i ten budynek nie spłonie. Tak wyszłoby przy definicji, w której zabezpieczenia działają normalnie (słownik Polskiej Izby Ubezpieczeń dla PML; VersicherungsWiki i dr P. Sikora nazywają taki scenariusz EML, Estimated Maximum Loss) – to główna alternatywa, ale przyjęte tu ujęcie PML zakłada awarię tryskaczy.",
+      "o3": "Kwota 180 mln zł to suma wartości wszystkich trzech budynków, czyli założenie, że pożar przeniesie się także przez odstępy między budynkami. Budynek C stoi 25 m od budynku A i 35 m od budynku B, czyli dalej niż wysokość wyższego budynku w każdej z tych par, więc jest odrębnym kompleksem; podanie w zadaniu odległości i wysokości wskazuje, że mają one znaczenie.",
+      "o4": "Kwota 100 mln zł to wartość samego budynku A: słusznie pomija działanie tryskaczy, ale traktuje każdy budynek jako osobne ryzyko, tak jak przy założeniu, że wystarcza odstęp 10 m (tak liczył dr P. Sikora). Odstęp 15 m między budynkiem A o wysokości 18 m a budynkiem B jest jednak mniejszy niż wysokość budynku A, więc według VdS 2234 nie stanowi oddzielenia i oba budynki trzeba liczyć razem."
+     },
+     "sources": [
+      {
+       "act": "VdS Schadenverhütung, VdS 2234 „Brand- und Komplextrennwände. Merkblatt für die Anordnung und Ausführung”, wyd. 2012-07 (06), z uzupełnieniem VdS 2234-S1:2018-01",
+       "slug": null,
+       "provision": "pkt 3.3 „Komplex” (kompleks jako podstawa oceny prawdopodobnej maksymalnej szkody; oddzielenie przestrzenne budynków o wysokości 5–20 m przy odstępie równym wysokości wyższego budynku) oraz pkt 3.4",
+       "url": "https://vds.de/fileadmin/Website_Content_Images/VdS_Publikationen/vds_2234_web.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „PML – Probable Maximum Loss”",
+       "slug": null,
+       "provision": "definicja PML (przykład: awaria instalacji tryskaczowej w czasie pożaru; uwaga o Possible Maximum Loss)",
+       "url": "https://www.versicherungswiki.at/pml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
+       "slug": null,
+       "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami, „Normalschaden”)",
+       "url": "https://www.versicherungswiki.at/eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "WTW (S. Sølvsten, K. Herwig), The great confusion in loss estimation, 11 marca 2022 (kopia w Internet Archive)",
+       "slug": null,
+       "provision": "Appendix 1 – Definitions: „Probable Maximum Loss (PML)” (nieskuteczne tryskacze i sygnalizacja pożaru)",
+       "url": "https://web.archive.org/web/20250209174911/https://www.wtwco.com/en-gb/insights/2022/03/the-great-confusion-in-loss-estimation",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+       "slug": null,
+       "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (PML a awaria zabezpieczeń aktywnych; zabezpieczenia pasywne, w tym odległości między budynkami większe niż ich wysokość)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Test egzaminacyjny z dnia 22 kwietnia 2025 r. – część I – wskaźnik PML i EML”, blog.drpawelsikora.pl, 06.05.2025, wraz z komentarzami z 07.05.2025",
+       "slug": null,
+       "provision": "omówienie pytania nr 23 z zestawu I (to samo pytanie), warianty jego odczytania i komentarz zdającego",
+       "url": "https://blog.drpawelsikora.pl/test-egzaminacyjny-z-dnia-22-kwietnia-2025-r-czesc-i-wskaznik-pml-i-eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polska Izba Ubezpieczeń, Słownik pojęć, hasło „PML (Probable Maximum Loss)”",
+       "slug": null,
+       "provision": "hasło „PML (Probable Maximum Loss)” (normalne funkcjonowanie zabezpieczeń, w tym tryskaczy)",
+       "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -442,11 +1097,42 @@
     "examDates": [
      "2024-04-23"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o2",
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Mapa ryzyka (często nazywana mapą cieplną) to wykres, na którym poszczególne ryzyka umieszcza się według prawdopodobieństwa wystąpienia i wielkości skutków.",
+     "whyCorrect": "W zarządzaniu ryzykiem mapa ryzyka to zwykle dwuwymiarowy wykres: na jednej osi jest prawdopodobieństwo zdarzenia, a na drugiej wielkość jego skutków. Dokument COSO „Risk Assessment in Practice” opisuje ją jako mapę cieplną (heat map), czyli dwuwymiarowe przedstawienie skutków w zestawieniu z prawdopodobieństwem. Obszary wykresu oznacza się poziomami ryzyka (np. bardzo wysokie, wysokie, średnie, niskie), co pozwala uszeregować ryzyka i zdecydować, którymi zająć się najpierw. Granice tych obszarów zależą od apetytu na ryzyko danej organizacji.",
+     "whyOthersWrong": {
+      "o1": "W zarządzaniu ryzykiem, o które tu chodzi, mapa ryzyka porządkuje zdarzenia według prawdopodobieństwa i skutków, a nie według położenia na planie obiektu. Podobnej nazwy używa się też dla map geograficznych (np. map ryzyka powodziowego z art. 170 Prawa wodnego), ale to inne narzędzie niż mapa ryzyka przedsiębiorstwa.",
+      "o3": "PML (prawdopodobna maksymalna szkoda) szacuje się na podstawie analizy scenariuszy szkodowych, np. rozprzestrzeniania się pożaru, odległości między budynkami i działania zabezpieczeń. Mapa ryzyka służy do porządkowania i hierarchizowania ryzyk, a nie do wyznaczania miejsc o najwyższym PML.",
+      "o4": "Mapę ryzyka sporządza zwykle zarząd lub zespół zarządzania ryzykiem na podstawie warsztatów i ankiet wśród pracowników; dokument COSO opisuje ją jako prosty sposób przedstawienia portfela ryzyk. Nie wymaga to uprawnień wykwalifikowanego inżyniera ryzyka."
+     },
+     "sources": [
+      {
+       "act": "COSO – „Risk Assessment in Practice” (Deloitte & Touche LLP, P. Curtis, M. Carey, 2012)",
+       "slug": null,
+       "provision": "rozdział „Risk Maps” (s. 15) i przykład z mapą cieplną (Exhibit 7)",
+       "url": "https://www.coso.org/_files/ugd/3059fc_cdb2016e5bf64213a5ca726b7846856d.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "FERMA – A Risk Management Standard (AIRMIC, ALARM, IRM 2002, tłumaczenie FERMA 2003)",
+       "slug": null,
+       "provision": "pkt 4.3 „Risk Estimation” i 4.5 „Risk Profile”",
+       "url": "https://www.ferma.eu/app/uploads/2011/11/a-risk-management-standard-english-version.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 20 lipca 2017 r. – Prawo wodne (t.j. Dz.U. 2026 poz. 1335)",
+       "slug": null,
+       "provision": "art. 170 ust. 1 i 2",
+       "url": "https://eli.gov.pl/eli/DU/2026/1335",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -477,11 +1163,42 @@
      "2023-05-09",
      "2024-02-13"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o2",
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "PML w rozumieniu przyjętym w pytaniu to szacunek największej szkody, jaka może powstać w ubezpieczonym mieniu w jednym zdarzeniu – zwykle pożarze lub innym dominującym ryzyku – przy splocie najbardziej niekorzystnych okoliczności.",
+     "whyCorrect": "Wskaźnik PML (z ang. possible lub probable maximum loss) ustala się przed zawarciem umowy ubezpieczenia mienia, aby ocenić, jak duża może być największa szkoda z jednego zdarzenia w danej lokalizacji – najczęściej dla ryzyka dominującego, jakim jest pożar. Słownik ubezpieczeniowy CUK opisuje PML jako maksymalną szkodę na mieniu, która może powstać podczas jednego zdarzenia, ustalaną z uwzględnieniem splotu najbardziej niekorzystnych okoliczności; przy pożarze zakłada się, że ogień rozprzestrzenia się, dopóki nie napotka przeszkody lub nie skończy się materiał palny. Trzeba jednak pamiętać, że skrót PML bywa rozwijany jako „possible” albo „probable” maximum loss i nie ma jednolitej definicji: CUK przyjmuje, że nawet alarmy przeciwpożarowe nie obniżają PML, a według części opracowań anglojęzycznych przy PML zabezpieczenia częściowo działają, natomiast ich całkowitą awarię zakłada dopiero MFL (maximum foreseeable loss – maksymalna przewidywalna szkoda). Obok funkcjonują też pojęcia MPL (maximum possible/probable loss) i EML (estimated maximum loss – szacowana maksymalna szkoda), dlatego w praktyce należy sprawdzić definicję przyjętą przez danego ubezpieczyciela.",
+     "whyOthersWrong": {
+      "o1": "Górną granicę odpowiedzialności zakładu ubezpieczeń wyznacza suma ubezpieczenia lub limit odpowiedzialności zapisany w umowie; PML jest technicznym szacunkiem możliwej szkody i sam w sobie nie jest granicą odpowiedzialności, choć może być podstawą ustalenia limitu w umowie.",
+      "o3": "PML dotyczy największej szkody w ubezpieczonym mieniu z jednego zdarzenia, a nie wyłącznie ubezpieczenia przerwy w działalności (utraty zysku); zawężenie pojęcia do tego jednego ubezpieczenia nie oddaje jego istoty.",
+      "o4": "Klub P&I (wzajemne ubezpieczenie odpowiedzialności armatorów) i awaria wspólna (nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa, art. 250 § 1 Kodeksu morskiego) to pojęcia ubezpieczeń morskich; PML nie jest limitem odpowiedzialności żadnego ubezpieczyciela ani klubu."
+     },
+     "sources": [
+      {
+       "act": "CUK Ubezpieczenia – Słownik ubezpieczeniowy, hasło „PML (possible maximum loss)”",
+       "slug": null,
+       "provision": "hasło „PML (possible maximum loss) – co to jest?”",
+       "url": "https://cuk.pl/slownik/pml-possible-maximum-loss",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Wikipedia (ang.), hasło „Probable maximum loss” (z powołaniem na G. Woo, CAS 2002, oraz Rupp 1991)",
+       "slug": null,
+       "provision": "definicja PML i porównanie z MFL",
+       "url": "https://en.wikipedia.org/wiki/Probable_maximum_loss",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+       "slug": "kodeks_morski",
+       "provision": "art. 250 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -510,11 +1227,49 @@
      "2019-10-15",
      "2023-07-18"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o3",
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Sumę ubezpieczenia na pierwsze ryzyko ustala sam ubezpieczający, niezależnie od całkowitej wartości mienia, na poziomie straty, jaka według jego oceny może realnie powstać w wyniku zdarzenia.",
+     "whyCorrect": "W systemie na pierwsze ryzyko suma ubezpieczenia nie musi odpowiadać wartości całego mienia: ustala ją ubezpieczający według szacowanej maksymalnej szkody, jaka może powstać w wyniku zdarzenia. Tak stanowią np. § 2 pkt 60 i § 7 ust. 8 OWU PZU mienia od wszystkich ryzyk („w oparciu o szacowaną maksymalną wysokość szkody”, „przewidywana możliwość maksymalnej straty”) oraz § 2 pkt 14 OWU Chubb. Według § 8 ust. 4 OWU AXA XL sumę „ustala we własnym zakresie Ubezpieczający, kierując się wysokością maksymalnej straty, jaką może ponieść w wyniku jednego ze zdarzeń”, a § 11 OWU Generali mówi o sumie „w wysokości prawdopodobnej maksymalnej szkody, jaka może powstać wskutek jednego zdarzenia”. Podstawą jest więc prawdopodobna, możliwa strata oszacowana przez samego ubezpieczającego. Z tego powodu przy ubezpieczeniu na pierwsze ryzyko nie stosuje się zasady proporcji (§ 19 ust. 13 pkt 1 OWU PZU).",
+     "whyOthersWrong": {
+      "o1": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to wskaźnik z technicznej oceny ryzyka opisujący najgorszy scenariusz, gdy zawiodą wszystkie zabezpieczenia. Przeczytane OWU nie wiążą sumy na pierwsze ryzyko z tym wskaźnikiem, tylko z szacunkiem ubezpieczającego.",
+      "o2": "PML (Probable Maximum Loss, prawdopodobna maksymalna szkoda) to również wskaźnik z technicznej oceny ryzyka, zwykle wyliczany przez ubezpieczyciela lub inżyniera ryzyka dla całej lokalizacji. Choć brzmi podobnie, OWU każą ustalać sumę na pierwsze ryzyko według oceny samego ubezpieczającego, a nie według formalnie wyliczonego PML.",
+      "o4": "Żadne z przeczytanych OWU nie każe ustalać sumy na pierwsze ryzyko na poziomie połowy wartości mienia. Suma zależy od przewidywanej maksymalnej szkody, która może być znacznie niższa albo wyższa niż połowa wartości."
+     },
+     "sources": [
+      {
+       "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023; do ofert od 18.11.2023)",
+       "slug": null,
+       "provision": "§ 2 pkt 60, § 7 ust. 8, § 19 ust. 13 pkt 1",
+       "url": "https://www.pzu.pl/_fileserver/item/1549134",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto od wszystkich ryzyk AXA XL (XL Insurance Company SE), wersja 10/2025",
+       "slug": null,
+       "provision": "§ 8 ust. 4",
+       "url": "https://axaxl.com/-/media/axaxl/files/pdfs/About-Us/Our-Companies/AXA-XL_PD-BI-OWU_polish_GLS-10_2025.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk Chubb European Group SE (I/2026)",
+       "slug": null,
+       "provision": "§ 2 pkt 14",
+       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+       "slug": null,
+       "provision": "§ 11",
+       "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ]

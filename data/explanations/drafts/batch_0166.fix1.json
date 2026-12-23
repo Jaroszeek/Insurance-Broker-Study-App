@@ -1,0 +1,42 @@
+{
+ "batch": 166,
+ "questions": [
+  {
+   "id": "q_001629",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Według danych KNF na 31.12.2021 r. zezwolenie posiadało 25 krajowych zakładów ubezpieczeń na życie (dział I) i 30 zakładów pozostałych ubezpieczeń osobowych i majątkowych (dział II), więc żadna z podanych liczb nie opisuje zakładów ubezpieczeń na życie.",
+    "whyCorrect": "Klucz egzaminacyjny wskazuje liczbę 30, ale nie potwierdzają tego dane KNF o zakładach ubezpieczeń na życie. Zarówno tablica A.1 Biuletynu Kwartalnego KNF 4/2021, jak i pkt 9.1.1 Sprawozdania z działalności UKNF oraz KNF w 2021 roku podają 25 takich zakładów, zarówno z zezwoleniem, jak i prowadzących działalność. Liczba 30 to liczba zakładów działu II posiadających zezwolenie (tablica A.12; według Sprawozdania 29 z nich prowadziło czynną działalność). Prawdopodobnie autor pytania pomylił działy, ale to tylko przypuszczenie. Zapamiętaj stan faktyczny: 25 zakładów na życie i 30 zakładów działu II z zezwoleniem.",
+    "whyOthersWrong": {
+     "o1": "Liczba 27 nie jest liczbą zakładów ubezpieczeń na życie na koniec 2021 r., których według KNF było 25.",
+     "o2": "Liczba 29 nie jest liczbą zakładów ubezpieczeń na życie (25). W danych KNF pojawia się przy dziale II: według Sprawozdania za 2021 r. czynną działalność prowadziło 29 zakładów pozostałych ubezpieczeń osobowych i majątkowych.",
+     "o4": "Liczba 32 nie jest liczbą zakładów ubezpieczeń na życie na koniec 2021 r., których według KNF było 25."
+    },
+    "sources": [
+     {
+      "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, Część A – Informacje o zakładach ubezpieczeń (opublikowano 18.03.2022)",
+      "slug": null,
+      "provision": "Tablica A.1. Zakłady ubezpieczeń na życie według kryteriów agregacji (stan na 31.12.2021)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, Część A – Informacje o zakładach ubezpieczeń (opublikowano 18.03.2022)",
+      "slug": null,
+      "provision": "Tablica A.12. Zakłady ubezpieczeń pozostałych osobowych i majątkowych według kryteriów agregacji (stan na 31.12.2021)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Sprawozdanie z działalności Urzędu Komisji Nadzoru Finansowego oraz Komisji Nadzoru Finansowego w 2021 roku",
+      "slug": null,
+      "provision": "pkt 9.1.1. Podmioty rynku ubezpieczeniowego",
+      "url": "https://bip.knf.gov.pl/knf/pl/komponenty/img/Sprawozdanie_z_dzia%C5%82alnosci_UKNF_oraz_KNF_w_2021_roku_80597.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "needs_review: żadna odpowiedź nie zgadza się z danymi KNF o zakładach na życie (25); zachowano o3 z klucza. Poprawiono uzasadnienie dla 29 (tyle zakładów działu II prowadziło czynną działalność wg Sprawozdania za 2021 r.), rozróżniono 30 z zezwoleniem i 29 czynnych, dodano Sprawozdanie UKNF jako źródło. Zweryfikowano w pobranym XLSX i PDF."
+  }
+ ]
+}

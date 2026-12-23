@@ -1,0 +1,79 @@
+{
+ "batch": 198,
+ "questions": [
+  {
+   "id": "q_001876",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Klauzula leeway wyłącza stosowanie zasady proporcji przy niedoubezpieczeniu, dopóki wartość mienia w dniu szkody nie przekracza ustalonego w klauzuli procentu sumy ubezpieczenia (np. 130%).",
+    "whyCorrect": "Zasada proporcji oznacza, że przy niedoubezpieczeniu (gdy suma ubezpieczenia jest niższa od faktycznej wartości mienia) ubezpieczyciel zmniejsza odszkodowanie w takiej proporcji, w jakiej suma ubezpieczenia pozostaje do wartości mienia w dniu szkody (tak np. § 20 ust. 2 OWU Chubb (I/2026)). Klauzula leeway to dodatkowe postanowienie umowy, w którym ubezpieczyciel rezygnuje z tej redukcji, jeżeli niedoubezpieczenie nie przekracza ustalonego poziomu. Polska Izba Ubezpieczeń w swoim słowniku opisuje ją jako postanowienie umowy zawartej w systemie odpowiedzialności proporcjonalnej, które zwalnia ze stosowania zasady proporcji, jeśli niedoubezpieczenie nie przekracza z góry określonego poziomu, i które chroni klienta przed drobnymi błędami w oszacowaniu wartości mienia. Stąd dopisek „w określonych warunkach”: przy klauzuli leeway 130% proporcji nie stosuje się, dopóki wartość mienia nie przekracza 130% sumy ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Osoby i organy, których zachowanie uznaje się za zachowanie ubezpieczającego, określa odrębne postanowienie umowy, tzw. klauzula reprezentantów. Klauzula leeway dotyczy czegoś innego: liczenia odszkodowania przy niedoubezpieczeniu.",
+     "o2": "Wzrost wartości mienia w trakcie umowy to typowa przyczyna niedoubezpieczenia, które klauzula łagodzi, ale istotą klauzuli leeway jest rezygnacja z zasady proporcji do określonego progu. Działa ona tak samo, gdy niedoubezpieczenie wynika z błędnego oszacowania wartości już przy zawarciu umowy.",
+     "o4": "Klauzula leeway nie wybiera rodzaju wartości (odtworzeniowej, rzeczywistej, księgowej), według której ustala się sumę ubezpieczenia i odszkodowanie – to określają umowa i OWU. Jej jedyną rolą jest złagodzenie skutków niedoubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń – słownik pojęć, hasło „Leeway clause”",
+      "slug": null,
+      "provision": "hasło „Leeway clause”",
+      "url": "https://piu.org.pl/?p=11733",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+      "slug": null,
+      "provision": "§ 20 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "summary: poprawiono błędne sformułowanie progu (130% sumy ubezpieczenia, a nie przekroczenie o 130%)."
+  },
+  {
+   "id": "q_001910",
+   "finalOptionId": "o2",
+   "explanation": {
+    "summary": "W ujęciu podręcznikowym zasada proporcji (obniżenie odszkodowania przy niedoubezpieczeniu) ma praktyczne znaczenie przy szkodach częściowych, choć przepisy i ogólne warunki ubezpieczenia (OWU) mogą formalnie obejmować nią także szkodę całkowitą.",
+    "whyCorrect": "Zasada proporcji oznacza, że gdy suma ubezpieczenia jest niższa od wartości mienia (niedoubezpieczenie), odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia (np. § 20 ust. 2 OWU Chubb (I/2026), a w ubezpieczeniach morskich art. 302 § 4 Kodeksu morskiego). Rzecznik Finansowy opisuje, że przy szkodzie całkowitej odszkodowanie ogranicza się do sumy ubezpieczenia, a przy częściowej wypłaca się je proporcjonalnie, zaznacza jednak, że zależy to od OWU i że na rynku spotyka się proporcję stosowaną do obu rodzajów szkód. Przy całkowitym zniszczeniu bez pozostałości (resztek mających jeszcze wartość) proporcja daje wynik równy sumie ubezpieczenia, która i tak jest górną granicą odpowiedzialności, jeżeli nie umówiono się inaczej (art. 824 § 1 KC). Widoczny skutek ma więc przede wszystkim przy szkodzie częściowej: jeśli mienie warte 10 mln zł ubezpieczono na 4 mln zł, szkoda 300 000 zł zostanie przy pełnej proporcji pokryta w 40%, czyli kwotą 120 000 zł.",
+    "whyOthersWrong": {
+     "o1": "Przy całkowitym zniszczeniu bez pozostałości proporcja daje ten sam wynik co samo ograniczenie odszkodowania do sumy ubezpieczenia (art. 824 § 1 KC), dlatego w ujęciu podręcznikowym nie wiąże się jej ze szkodą całkowitą. Niektóre OWU stosują ją jednak formalnie także do takiej szkody.",
+     "o3": "Przy podwójnym ubezpieczeniu ubezpieczający co do zasady nie może żądać więcej, niż wynosi szkoda (art. 824¹ § 2 KC), chyba że w którejś z umów uzgodniono inaczej (art. 824¹ § 3 KC), a ubezpieczyciele odpowiadają między sobą w stosunku przyjętych sum ubezpieczenia. To podział odpowiedzialności między ubezpieczycieli, a nie obniżenie odszkodowania z powodu niedoubezpieczenia.",
+     "o4": "Odpowiedź łącząca szkodę całkowitą i częściową pomija to, że przy całkowitym zniszczeniu bez pozostałości proporcja niczego w wypłacie nie zmienia, a realnie obniża odszkodowanie przy szkodach częściowych. Jest to ujęcie podręcznikowe, bo formalnie część OWU obejmuje proporcją obie szkody."
+    },
+    "sources": [
+     {
+      "act": "Rzecznik Finansowy – Oświadczenie Rzecznika Finansowego zawierające istotny pogląd dla sprawy (zasada proporcji w ubezpieczeniu mienia)",
+      "slug": null,
+      "provision": "część dotycząca systemu odpowiedzialności proporcjonalnej (szkoda całkowita a częściowa)",
+      "url": "https://rf.gov.pl/wp-content/uploads/2024/04/zasada_proporcji_RF.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+      "slug": null,
+      "provision": "§ 20 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1, art. 824¹ § 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 302 § 4",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Usunięto kategoryczne twierdzenie, że proporcja przy szkodzie całkowitej nigdy nic nie zmienia (zastrzeżenie o pozostałościach); dodano, że wg RF i OWU proporcja bywa stosowana do obu rodzajów szkód. Usunięto źródło Wolak (zbędne, nieweryfikowane ponownie). Odpowiedź bez zmian; zalecany status needs_review: brzmienie „a i b” da się bronić. Stanowisko RF (które uznaje zasadę proporcji za niezgodną z prawem) zweryfikowano z kopii w web.archive.org."
+  }
+ ]
+}

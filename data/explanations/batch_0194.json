@@ -1,0 +1,496 @@
+{
+ "batch": 194,
+ "questions": [
+  {
+   "id": "q_001825",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Kontrolę spełnienia obowiązku ubezpieczenia OC komornika i skutki jego niespełnienia reguluje sama ustawa o komornikach sądowych, a rozporządzenie określa tylko zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną.",
+    "whyCorrect": "Zgodnie z art. 37 ust. 2 ustawy o komornikach sądowych spełnienie obowiązku ubezpieczenia kontroluje prezes właściwego sądu rejonowego w ramach kontroli kancelarii, na podstawie polisy lub innego dokumentu ubezpieczenia okazanego przez komornika. Art. 37 ust. 3 stanowi, że po stwierdzeniu braku ubezpieczenia prezes sądu rejonowego niezwłocznie informuje o tym Ministra Sprawiedliwości. Konsekwencję wskazuje art. 19 ust. 1 pkt 4: Minister Sprawiedliwości z urzędu odwołuje komornika, jeżeli nie zawarł umowy ubezpieczenia OC albo utracił je z zawinionych przez siebie przyczyn. Zasady kontroli i sankcje są więc zapisane w przepisach rangi ustawowej.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie Ministra Finansów z 25 czerwca 2019 r. w sprawie obowiązkowego ubezpieczenia OC komorników sądowych istnieje, ale zgodnie z § 1 określa tylko szczegółowy zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną. Nie zawiera przepisów o kontroli ani o skutkach braku ubezpieczenia.",
+     "o3": "Rozporządzenie w tej sprawie nie jest wydawane przez Ministra Sprawiedliwości. Według art. 37 ust. 4 ustawy wydaje je minister właściwy do spraw instytucji finansowych w porozumieniu z Ministrem Sprawiedliwości, a jego treść i tak nie obejmuje kontroli ani sankcji.",
+     "o4": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej reguluje działalność zakładów ubezpieczeń, a nie obowiązki komorników. Kontrolę ubezpieczenia komornika i skutki jego braku określa ustawa o komornikach sądowych."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 marca 2018 r. o komornikach sądowych",
+      "slug": "ustawa_komornicy_sadowi",
+      "provision": "art. 37 ust. 1-4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000771",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 marca 2018 r. o komornikach sądowych",
+      "slug": "ustawa_komornicy_sadowi",
+      "provision": "art. 19 ust. 1 pkt 4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000771",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 25 czerwca 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej komorników sądowych",
+      "slug": "rozp_2019_1321",
+      "provision": "§ 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190001321",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: art. 37 ust. 1-4 (control by prezes sądu rejonowego within the art. 176 ust. 1 kancelaria inspection, duty to inform the Minister of Justice, regulation issued by the finance minister in agreement with the Minister of Justice), art. 19 ust. 1 pkt 4 (dismissal, unchanged by DU/2026/26, which only changes pkt 1), rozp. MF 2019/1321 § 1 (scope, start date, minimum sum only). The answer matches the KNF key."
+    }
+   }
+  },
+  {
+   "id": "q_001827",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sumą ubezpieczenia utraty zysku jest przewidywany zysk brutto (obrót pomniejszony o koszty zmienne) w okresie odszkodowawczym, liczony z danych ostatniego zamkniętego roku i skorygowany o przewidywany wzrost działalności.",
+    "whyCorrect": "W ubezpieczeniu utraty zysku chroni się zysk brutto, czyli obrót pomniejszony o koszty zmienne (koszty, które spadają razem z obrotem). Przykładowo OWU utraty zysku PZU (§ 3 ust. 1 i § 6 ust. 2) każą ustalić sumę ubezpieczenia jako przewidywany zysk brutto w maksymalnym okresie odszkodowawczym, liczony z danych ostatniego zamkniętego roku i skorygowany o tendencje rozwojowe firmy. Ostatni znany rok to 2020 z obrotem 10 mln zł. Przy wzroście o 10% rocznie obrót w 2021 r. wyniesie 11 mln zł, a w 2022 r., czyli w roku ochrony, 12,1 mln zł. Po odjęciu 20% kosztów zmiennych zysk brutto wynosi 12,1 mln zł × 0,8 = 9,68 mln zł, czyli w zaokrągleniu 9,7 mln zł przy 12-miesięcznym okresie odszkodowawczym.",
+    "whyOthersWrong": {
+     "o1": "8,8 mln zł to 80% obrotu powiększonego o wzrost tylko za jeden rok (11 mln zł × 0,8). Pomija drugi rok wzrostu, czyli rok 2022, w którym trwa ochrona.",
+     "o3": "10 mln zł to po prostu obrót z 2020 r. Nie odjęto kosztów zmiennych, które nie wchodzą do zysku brutto, i nie uwzględniono szacowanego wzrostu sprzedaży.",
+     "o4": "12,1 mln zł to prognozowany obrót na 2022 r., a nie zysk brutto. Suma ubezpieczenia nie obejmuje kosztów zmiennych, które przy przerwie w działalności nie są ponoszone, więc trzeba je odjąć."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 Zarządu PZU SA z dnia 7 lipca 2026 r., dla umów od 28.07.2026)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 4 i pkt 18, § 3 ust. 1, § 6 ust. 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU – strona produktu: Ubezpieczenie utraty zysku",
+      "slug": null,
+      "provision": "opis produktu i dokumenty do pobrania",
+      "url": "https://www.pzu.pl/dla-firm-i-pracownikow/majatek-firmy-i-oc/majatek/ubezpieczenie-utraty-zysku",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Arithmetic checked: 10 × 1,1² × 0,8 = 9,68 ≈ 9,7; 8,8 = 11 × 0,8; 12,1 = 10 × 1,1². PZU OWU utraty zysku (UZ/137/2026 of 7.07.2026) checked in the PDF: § 2 ust. 1 pkt 4 (nieubezpieczone koszty = koszty zmienne), pkt 18 (zysk brutto), § 3 ust. 1 (przewidywany zysk brutto w maks. okresie odszkodowawczym), § 6 ust. 2 (dane z ostatniego zakończonego roku, skorygowane o tendencje rozwojowe). These say what the explanation claims. The answer matches the KNF key. The source's 'dla umów od 28.07.2026' date is not in the PDF text; it probably comes from the PZU page."
+    }
+   }
+  },
+  {
+   "id": "q_001831",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Polisa wszystkich ryzyk budowy (CAR, Contractors' All Risks) obejmuje szkody w mieniu na budowie (roboty, sprzęt, zaplecze, maszyny, koszty uprzątnięcia gruzu, istniejące mienie zleceniodawcy) oraz odpowiedzialność cywilną wobec osób trzecich, ale nie szkody w środowisku.",
+    "whyCorrect": "Ubezpieczenie CAR ma dwie części: ubezpieczenie mienia (szkód rzeczowych) i ubezpieczenie odpowiedzialności cywilnej. Przykładowo OWU CAR/EAR PZU w § 3 ust. 1 wymieniają jako przedmiot ubezpieczenia prace budowlano-montażowe (roboty kontraktowe), sprzęt, narzędzia, wyposażenie i zaplecze budowy, maszyny budowlane oraz inne mienie wskazane w umowie. Rozdział II (§ 12) obejmuje OC ubezpieczonego wobec osób trzecich za szkody związane z realizacją robót. Koszty uprzątnięcia pozostałości po szkodzie (gruzu) można włączyć klauzulą pokrycia kosztów usunięcia pozostałości po szkodzie, a istniejące mienie zleceniodawcy (inwestora) klauzulą nr 119. Zestaw robót kontraktowych, sprzętu, wyposażenia zaplecza, usunięcia gruzu, mienia zleceniodawcy i OC najpełniej opisuje więc zakres polisy CAR.",
+    "whyOthersWrong": {
+     "o2": "Roboty kontraktowe, sprzęt, wyposażenie i ciężki sprzęt (maszyny budowlane) rzeczywiście można objąć polisą CAR, ale ta lista jest niepełna. Brakuje typowych elementów CAR: kosztów usunięcia gruzu, mienia zleceniodawcy i odpowiedzialności cywilnej wobec osób trzecich.",
+     "o3": "Same roboty kontraktowe i zaplecze budowy to tylko fragment ochrony. Polisa CAR obejmuje też m.in. sprzęt, maszyny budowlane, koszty uprzątnięcia gruzu i OC wobec osób trzecich.",
+     "o4": "Ta lista dodaje ubezpieczenie szkód środowiskowych, które nie należy do typowego zakresu CAR. OWU CAR/EAR PZU (§ 17 ust. 1 pkt 7) wyłączają szkody powstałe wskutek skażenia lub zanieczyszczenia środowiska, a klauzula o usunięciu pozostałości po szkodzie nie obejmuje kosztów oczyszczenia gleby lub wody."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (uchwała nr UZ/415/2008 z dnia 21 sierpnia 2008 r. ze zmianami, ostatnio uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; wersja od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 3 ust. 1, § 12 ust. 1, § 17 ust. 1 pkt 7, Klauzula pokrycia kosztów usunięcia pozostałości po szkodzie, Klauzula nr 119",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU – strona produktu: Ubezpieczenie wszystkich ryzyk budowlano-montażowych CAR/EAR",
+      "slug": null,
+      "provision": "opis zakresu i dokumenty do pobrania",
+      "url": "https://www.pzu.pl/dla-firm-i-pracownikow/majatek-firmy-i-oc/majatek/ubezpieczenie-wszystkich-ryzyk-budowlano-montazowych-car-ear",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Content verified in the PZU CAR/EAR OWU PDF: § 3 ust. 1 (prace, sprzęt/narzędzia/wyposażenie/zaplecze, maszyny budowlane), Rozdział II § 12 (OC wobec osób trzecich), § 17 ust. 1 pkt 7 (wyłączenie skażenia/zanieczyszczenia środowiska), 'Klauzula pokrycia kosztów usunięcia pozostałości po szkodzie' (excludes soil/water clean-up), Klauzula nr 119 (mienie istniejące zleceniodawcy). The answer matches the KNF key. Style only: the summary states flatly that CAR covers debris removal and the principal's existing property 'ale nie szkody w środowisku'. whyCorrect correctly says that in PZU the first two are clause extensions for an extra premium, and some markets offer sudden-pollution extensions to the CAR liability section. 'Standardowo' would be more precise."
+    }
+   }
+  },
+  {
+   "id": "q_001833",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W polskich ogólnych warunkach dobrowolnego ubezpieczenia OC przedsiębiorstw dominuje trigger (zasada przypisania szkody do okresu ubezpieczenia) loss occurrence: ochronę daje polisa obowiązująca w chwili powstania szkody.",
+    "whyCorrect": "Trigger czasowy to reguła, która przypisuje szkodę do konkretnej polisy, czyli rozstrzyga, który okres ubezpieczenia odpowiada za daną szkodę. Przy zasadzie loss occurrence decyduje chwila powstania szkody. Tak działają typowe polskie OWU OC działalności, np. OWU OC ogólnej PZU: § 6 pkt 30 definiuje wypadek ubezpieczeniowy jako „powstanie szkody”, a § 8 ust. 3 wymaga, by wypadek zaszedł w okresie ubezpieczenia, a roszczenie zostało zgłoszone przed upływem terminu przedawnienia. Warunek zgłoszenia roszczenia przed przedawnieniem nie oznacza claims made, bo roszczenie może zostać zgłoszone także po zakończeniu polisy. Ta sama konstrukcja występuje w części OC w OWU CAR/EAR PZU (§ 12 ust. 2 w związku z § 2 pkt 34).",
+    "whyOthersWrong": {
+     "o1": "Claims made (o tym, która polisa odpowiada, decyduje zgłoszenie roszczenia w okresie ubezpieczenia) spotyka się raczej w niektórych ubezpieczeniach specjalistycznych. Nie jest to wiodący trigger w ogólnym OC przedsiębiorstw; tam ochronę daje polisa obowiązująca w chwili powstania szkody.",
+     "o2": "Twierdzenie, że nie ma wiodącego triggera, nie odpowiada praktyce. Polskie OWU OC działalności zwykle wprost przyjmują zasadę powstania szkody w okresie ubezpieczenia (loss occurrence).",
+     "o4": "Loss manifestation (decyduje chwila ujawnienia się szkody) nie jest zasadą wiodącą. W OWU PZU datę stwierdzenia szkody przyjmuje się tylko pomocniczo, gdy nie da się ustalić dnia jej powstania (§ 8 ust. 4), a podstawową regułą pozostaje powstanie szkody w okresie ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia odpowiedzialności cywilnej ogólnej PZU SA (uchwała nr UZ/31/2025 Zarządu PZU SA z dnia 11 marca 2025 r., dla ofert od 22.03.2025)",
+      "slug": null,
+      "provision": "§ 6 pkt 30, § 8 ust. 3 i 4",
+      "url": "https://www.pzu.pl/_fileserver/item/1558937",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU SA (wersja od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 2 pkt 34, § 12 ust. 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU – strona produktu: OC ogólne",
+      "slug": null,
+      "provision": "dokumenty do pobrania",
+      "url": "https://www.pzu.pl/dla-firm-i-pracownikow/majatek-firmy-i-oc/odpowiedzialnosc-cywilna/oc-ogolne",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Checked in the PZU OWU OC ogólnej (UZ/31/2025) PDF: § 6 pkt 30 ('wypadek ubezpieczeniowy – powstanie szkody'), § 8 ust. 3 (wypadek w okresie ubezpieczenia + zgłoszenie przed przedawnieniem), § 8 ust. 4 (dzień stwierdzenia only as a fallback). Also PZU CAR/EAR § 12 ust. 2 with § 2 pkt 34. All say what is claimed. The answer matches the KNF key. Note: 'zwykle' in the o2 rebuttal rests on PZU wordings only. Other insurers' OWU could not be checked (web search budget exhausted). Not a defect given the KNF key."
+    }
+   }
+  },
+  {
+   "id": "q_001834",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Kontrolę obowiązkowego ubezpieczenia upraw (co najmniej 50% powierzchni od co najmniej jednego ryzyka) ma obowiązek przeprowadzać wójt (burmistrz, prezydent miasta), na tych samych zasadach co kontrolę ubezpieczenia budynków rolniczych.",
+    "whyCorrect": "Art. 10c ust. 1 i 2 ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich nakłada na rolnika, który otrzymał płatności bezpośrednie, obowiązek ubezpieczenia co najmniej 50% powierzchni upraw od co najmniej jednego z ryzyk: powodzi, suszy, gradu, ujemnych skutków przezimowania lub przymrozków wiosennych. Art. 10c ust. 11 stanowi, że do kontroli tego obowiązku stosuje się odpowiednio przepisy ustawy o ubezpieczeniach obowiązkowych dotyczące ubezpieczenia budynków rolniczych. Według art. 84 ust. 4 pkt 1 tej ustawy do kontroli jest obowiązany wójt (burmistrz, prezydent miasta) właściwy ze względu na miejsce położenia gospodarstwa rolnego lub miejsce zamieszkania rolnika. Także opłata za niespełnienie obowiązku trafia do gminy (art. 10c ust. 9).",
+    "whyOthersWrong": {
+     "o2": "Starosta jest wprawdzie uprawniony do takiej kontroli (art. 84 ust. 4 pkt 2 ustawy o ubezpieczeniach obowiązkowych), ale jego właściwość zależy od położenia gospodarstwa lub miejsca zamieszkania rolnika. Przepisy nie wiążą jej z przynależnością rolnika do organizacji samorządowej rolników.",
+     "o3": "Ubezpieczeniowy Fundusz Gwarancyjny jest uprawniony do kontroli tylko w ubezpieczeniu OC posiadaczy pojazdów i OC rolników (art. 84 ust. 2 i 3). Przy budynkach rolniczych, do których odsyła ustawa o ubezpieczeniach upraw, nie ma go wśród organów kontrolujących (art. 84 ust. 4).",
+     "o4": "Policja jest obowiązana do kontroli ubezpieczenia OC posiadaczy pojazdów mechanicznych (art. 84 ust. 2 pkt 1). Nie kontroluje obowiązkowego ubezpieczenia upraw."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich",
+      "slug": "ustawa_ubezpieczenia_upraw",
+      "provision": "art. 10c ust. 1, 2, 9 i 11",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20051501249",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 84 ust. 2-4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: art. 10c ust. 1, 2, 9, 11 of the crop insurance act (unchanged by DU/2026/965, which amends art. 3, 4, 5, 6 and 9), and art. 84 ust. 2-4 of the compulsory insurance act (wójt obowiązany, starosta uprawniony for budynki rolnicze; UFG only in ust. 2-3; Policja in ust. 2 pkt 1 lit. a). DU/2025/1843 does not touch art. 84. The answer matches the KNF key."
+    }
+   }
+  },
+  {
+   "id": "q_001835",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustalenia, że obowiązek ubezpieczenia obowiązkowego, w tym OC komornika, został spełniony albo nie istnieje, można dochodzić przed sądem powszechnym.",
+    "whyCorrect": "Ubezpieczenie OC komornika jest ubezpieczeniem obowiązkowym wprowadzonym odrębną ustawą (art. 37 ust. 1 ustawy o komornikach sądowych). Takie ubezpieczenia zalicza do ubezpieczeń obowiązkowych art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK. Art. 10 ust. 2 tej ustawy stanowi wprost: „Ustalenia spełnienia lub nieistnienia obowiązku ubezpieczenia można dochodzić przed sądem powszechnym”. Według art. 10 ust. 1 obowiązek jest spełniony, gdy zawarto umowę, której czas trwania i zakres ochrony odpowiadają przepisom.",
+    "whyOthersWrong": {
+     "o1": "Przepisy nie przewidują rozstrzygania takich spraw przez samorząd komorniczy; w ustawie o komornikach sądowych występuje Krajowa Rada Komornicza, a nie „Ogólnopolska Rada Komornicza”. Ustalenia spełnienia obowiązku ubezpieczenia dochodzi się przed sądem powszechnym (art. 10 ust. 2), a nie „jedynie” przed organem samorządu.",
+     "o3": "Komisja Nadzoru Finansowego nadzoruje rynek ubezpieczeń, ale nie rozstrzyga sporów o to, czy konkretna osoba spełniła obowiązek ubezpieczenia. Ustawa wskazuje do tego sąd powszechny.",
+     "o4": "Przepisy nie przewidują żadnej „Krajowej Izby do spraw Ubezpieczeń Zawodowych” właściwej w tych sprawach. Właściwy jest sąd powszechny."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 10 ust. 1 i 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 marca 2018 r. o komornikach sądowych",
+      "slug": "ustawa_komornicy_sadowi",
+      "provision": "art. 37 ust. 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20180000771",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: art. 10 ust. 1 and 2 (quoted verbatim), art. 4 pkt 4 of the compulsory insurance act, art. 37 ust. 1 of the court bailiffs act; Krajowa Rada Komornicza is named in art. 37 ust. 4. DU/2025/1843 does not change art. 4 or art. 10. The answer matches the KNF key."
+    }
+   }
+  },
+  {
+   "id": "q_001836",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie ochrony prawnej to odrębna grupa ubezpieczeń (grupa 17 działu II), która obejmuje poniesienie kosztów postępowania sądowego i inne usługi związane z ochroną ubezpieczeniową, także przy dochodzeniu własnych roszczeń ubezpieczonego, więc może zwiększyć skuteczność likwidacji szkód w innych ubezpieczeniach.",
+    "whyCorrect": "Według art. 27 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej w ubezpieczeniu ochrony prawnej zakład zobowiązuje się ponieść koszty postępowania sądowego oraz wykonać inne usługi związane bezpośrednio z ochroną ubezpieczeniową, w szczególności po to, aby zapewnić ubezpieczonemu odszkodowanie za poniesioną stratę, szkodę lub uszkodzenie ciała (przez ugodę pozasądową albo w postępowaniu cywilnym lub karnym, pkt 1). Obejmuje też obronę i reprezentowanie ubezpieczonego w różnych postępowaniach (pkt 2). W zakresie obrony, reprezentowania lub wspierania interesów w postępowaniu sądowym lub administracyjnym ubezpieczony ma prawo swobodnego wyboru adwokata lub radcy prawnego (art. 27 ust. 3). Dzięki takiej pomocy prawnej może skuteczniej dochodzić świadczeń, także od zakładów ubezpieczeń w innych rodzajach ubezpieczeń (np. od ubezpieczyciela OC sprawcy). Dlatego stwierdzenie, że ochrona prawna może zwiększyć skuteczność postępowania likwidacyjnego w innych ubezpieczeniach, jest prawdziwe.",
+    "whyOthersWrong": {
+     "o1": "Ochrona prawna nie jest synonimem ubezpieczenia OC (odpowiedzialności cywilnej). W OC ubezpieczyciel płaci odszkodowanie za szkody wyrządzone osobom trzecim, wobec których odpowiada ubezpieczający albo ubezpieczony (art. 822 § 1 k.c.; OC to grupy 10–13 działu II, w tym OC ogólna w grupie 13), a ochrona prawna to osobna grupa 17, finansująca koszty prawne samego ubezpieczonego. Art. 27 ust. 7 pkt 2 ustawy odróżnia obronę prowadzoną przez ubezpieczyciela OC także we własnym interesie od ubezpieczenia ochrony prawnej.",
+     "o2": "Ochrona prawna nie ogranicza się do roszczeń, które ubezpieczony kieruje do innych. Art. 27 ust. 1 pkt 2 obejmuje też obronę w postępowaniu karnym i reprezentowanie ubezpieczonego, w tym w związku z roszczeniem zgłoszonym przeciwko niemu.",
+     "o4": "Ochrona prawna nie jest sprzedawana wyłącznie jako dodatek do innego ubezpieczenia majątkowego. To samodzielna grupa 17 działu II załącznika do ustawy, a art. 27 ust. 2 przewiduje, że inne grupy można dołączyć do umowy ochrony prawnej tylko w odrębnej części i z odrębną składką."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 27 ust. 1-3 i ust. 7 pkt 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupy 10–13 i 17",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001837",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Składka dodatkowa (additional/supplementary call) w klubie P&I nie ma stałej daty w roku polisowym: zarząd klubu ustala ją dla danego roku polisowego dopiero po jego zakończeniu, gdy znane są wyniki szkodowe, przy rozliczaniu i zamykaniu tego roku.",
+    "whyCorrect": "Kluby P&I (wzajemne towarzystwa armatorów ubezpieczające odpowiedzialność wobec osób trzecich, ang. Protection & Indemnity) pobierają od członków składkę wstępną (advance call). Jeżeli w danym roku polisowym odszkodowania przekroczą zebrane środki, zarząd klubu nakłada składkę dodatkową. Decyzje zapadają po zakończeniu roku, w trakcie jego rozliczania. Przykładowo zarząd Swedish Club w marcu 2026 r. zamknął rok polisowy 2023/24 bez składki dodatkowej. American Club ogłosił we wrześniu 2024 r. składkę dodatkową za rok 2022/23, płatną w dwóch ratach: 20 stycznia i 20 kwietnia 2025 r. Składka dodatkowa jest więc płatna po zakończeniu i rozliczeniu roku polisowego, a nie w stałym dniu tego roku.",
+    "whyOthersWrong": {
+     "o1": "Składkę dodatkową płaci członek klubu P&I (armator, czarterujący lub operator statku) za swój wpis w klubie. Pytanie dotyczy terminu płatności, a określenie „przewoźnik” nie opisuje ani terminu, ani zasady naliczania tej składki.",
+     "o3": "Składka dodatkowa nie ma stałego terminu w trakcie roku polisowego. Zarząd ustala ją dla danego roku dopiero po jego zakończeniu, a raty mogą przypadać nawet dwa lata później (np. w 2025 r. za rok 2022/23).",
+     "o4": "Stała data w trakcie roku polisowego nie dotyczy składki dodatkowej. Jej wysokość i terminy zależą od wyników szkodowych zamkniętego roku i decyzji zarządu klubu."
+    },
+    "sources": [
+     {
+      "act": "The Swedish Club, P&I Circular No 2742/2026 (26 March 2026): P&I Insurance: policy years 2023/24, 2024/25, 2025/26 and 2026/27 – Supplementary and Release Calls",
+      "slug": null,
+      "provision": "decyzje zarządu dla otwartych lat polisowych",
+      "url": "https://www.swedishclub.com/news/circulars/pi-insurance-policy-years-2023-24-2024-25-2025-26-and-2026-27-supplementary-and-release-calls/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "The Swedish Club, P&I Insurance: Supplementary and Release Calls – Policy years 2016-2019 (decyzje zarządu z 28 marca 2019 r.)",
+      "slug": null,
+      "provision": "decyzje dla lat 2016/17-2019/20",
+      "url": "https://www.swedishclub.com/news/circulars/pi-insurance-supplementary-and-release-calls-policy-years-2016-2019/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Gallagher Specialty: American Club supplementary call (24 September 2024)",
+      "slug": null,
+      "provision": "35% excess supplementary call na rok 2022-23, raty 20.01.2025 i 20.04.2025",
+      "url": "https://specialty.ajg.com/marine-cargo/american-club-supplementary-call",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sources verified: Swedish Club circular 2742/2026 of 26.03.2026 (2023/24 closed with no supplementary call). Gallagher page of 24.09.2024 (American Club, 35% excess supplementary call for 2022/23, instalments 20.01.2025 and 20.04.2025). The answer matches the KNF key. Style only: the o3 rebuttal could say that 20 lutego is the usual start/renewal date of the P&I policy year, which explains why that date is a distractor. The 'przewoźnik' rebuttal is acceptable but thin, since a shipowner-member is often a carrier too."
+    }
+   }
+  },
+  {
+   "id": "q_001838",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy czasowym wycofaniu pojazdu z ruchu zakład ubezpieczeń musi proporcjonalnie obniżyć składkę OC posiadacza pojazdu na okres wycofania, ale tylko na wniosek posiadacza.",
+    "whyCorrect": "Art. 8 ust. 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że w razie czasowego wycofania pojazdu z ruchu (w rozumieniu art. 78a Prawa o ruchu drogowym) zakład ubezpieczeń, na wniosek posiadacza pojazdu mechanicznego, jest obowiązany proporcjonalnie obniżyć składkę na okres wycofania. Warunkiem jest, by wycofanie zmniejszało prawdopodobieństwo wypadku w okresie ubezpieczenia. Według art. 8 ust. 5 składka po uwzględnieniu zniżek ulega wtedy obniżeniu nie mniej niż o 95%. Posiadacz musi niezwłocznie powiadomić ubezpieczyciela o ustaniu wycofania (art. 8 ust. 6).",
+    "whyOthersWrong": {
+     "o1": "Obniżenie nie następuje z mocy prawa, czyli automatycznie. Art. 8 ust. 4 wymaga wniosku posiadacza pojazdu.",
+     "o2": "Przepis nie przewiduje żadnej opinii Komisji Nadzoru Finansowego. Obniżenie zależy wyłącznie od wniosku posiadacza pojazdu.",
+     "o4": "Wniosek posiadacza pojazdu jest wymagany, ale dodatkowy warunek w postaci pozytywnej opinii KNF nie wynika z art. 8 ust. 4. KNF nie zatwierdza obniżek składki w indywidualnych umowach."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 8 ust. 4-6",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: art. 8 ust. 4 ('na wniosek posiadacza pojazdu mechanicznego'), ust. 5 (obniżenie nie mniej niż o 95%), ust. 6 of the compulsory insurance act. DU/2025/1843 does not amend art. 8. Art. 78a Prawo o ruchu drogowym exists. The answer matches the KNF key."
+    }
+   }
+  },
+  {
+   "id": "q_001840",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Pośrednik kredytu hipotecznego może wybrać jedną z trzech form zabezpieczenia: umowę ubezpieczenia OC, gwarancję bankową albo gwarancję ubezpieczeniową.",
+    "whyCorrect": "Art. 55 ust. 1 ustawy o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami nakłada na pośrednika obowiązek zawarcia umowy ubezpieczenia OC za szkody wyrządzone w związku z pośrednictwem kredytu hipotecznego lub umowy gwarancji bankowej lub ubezpieczeniowej na wypadek odpowiedzialności za niedochowanie należytej staranności. Spójnik „lub” oznacza, że ustawa dopuszcza każdą z trzech form zamiennie. Według art. 55 ust. 2 każda z nich obejmuje również szkody wyrządzone przez agenta pośrednika. Prawdziwe jest więc stwierdzenie, że jako wariantowe zabezpieczenie dopuszczono wszystkie trzy formy: ubezpieczenie OC, gwarancję bankową i gwarancję ubezpieczeniową.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczenie OC jest dopuszczalną formą, ale nie jedyną. Art. 55 ust. 1 pozwala zamiast niego przedstawić gwarancję bankową lub ubezpieczeniową, więc słowo „wyłącznie” jest błędne.",
+     "o2": "Gwarancja bankowa jest jedną z dopuszczalnych form, ale ustawa nie ogranicza się do niej. Pośrednik może też zawrzeć umowę ubezpieczenia OC albo uzyskać gwarancję ubezpieczeniową.",
+     "o3": "Gwarancja ubezpieczeniowa jest dopuszczalna, ale nie jest jedyną możliwością. Art. 55 ust. 1 równorzędnie wymienia ubezpieczenie OC i gwarancję bankową."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 marca 2017 r. o kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami",
+      "slug": "ustawa_kredyt_hipoteczny",
+      "provision": "art. 55 ust. 1 i 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20170000819",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: art. 55 ust. 1 and 2 of the mortgage credit act (OC 'lub' gwarancja bankowa 'lub' ubezpieczeniowa; ust. 2 also covers damage caused by the agent). DU/2026/1206 (art. 31) changes only art. 4 pkt 8 lit. b. There are no letter references in the explanation. The answer matches the KNF key."
+    }
+   }
+  }
+ ]
+}

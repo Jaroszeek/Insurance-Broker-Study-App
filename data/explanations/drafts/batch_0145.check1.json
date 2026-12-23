@@ -1,0 +1,85 @@
+{
+ "batch": 145,
+ "results": [
+  {
+   "id": "q_001377",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001381",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001394",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: definicja 'składka przypisana brutto to suma składek z umów zawartych w danym okresie' jest błędna dla działu I. § 2 pkt 15 lit. a rozp. MF z 12.04.2016 (Dz.U. 2016 poz. 562): w dziale I to składki należne w okresie sprawozdawczym (także z umów zawartych wcześniej), niezależnie od opłacenia; tylko w dziale II to składki za cały okres odpowiedzialności z umów zawartych w okresie. Kwota 72,4 mld zł potwierdzona.",
+   "suggestedFix": "Zastąpić zdanie: 'Składka przypisana brutto to składki należne zakładom ubezpieczeń, niezależnie od tego, czy już je opłacono, przed odliczeniem udziału reasekuratorów (w dziale I – należne w danym roku, w dziale II – co do zasady z umów zawartych w tym roku).' Ewentualnie dodać źródło https://eli.gov.pl/eli/DU/2016/562 (§ 2 pkt 15 i 17)."
+  },
+  {
+   "id": "q_001415",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001418",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "PIU 'Ubezpieczenia w liczbach 2022' (rozdz. IX) podaje dokładnie 4 221,1 tys. osób – autor tego źródła nie znalazł. Obecny tekst sugeruje, że liczba jest tylko przybliżeniem ('blisko 4,23 mln', które zaokrągla się do 4 230 tys.), a zdanie 'około 4,2 mln osób, czyli w zaokrągleniu około 4 221 tys.' jest nielogiczne. Odpowiedź poprawna i pewna.",
+   "suggestedFix": "summary: 'Według PIU na koniec 2022 roku prywatne ubezpieczenie zdrowotne miało w Polsce około 4 221 tys. osób.' whyCorrect: zacząć od 'Zestawienie PIU „Ubezpieczenia w liczbach 2022” podaje 4 221,1 tys. osób posiadających prywatne ubezpieczenie zdrowotne.' Komunikat z 28.03.2023 ('blisko 4,23 mln') opisać jako wstępne, zbliżone dane albo pominąć; usunąć 'Tylko kwota około 4,2 mln...'. W whyOthersWrong odnosić się do 4 221 tys. Dodać źródło https://piu.org.pl/wp-content/uploads/2023/05/ubezpieczenia-w-liczbach-2022.pdf; confidence high, zaktualizować notes."
+  },
+  {
+   "id": "q_001425",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001441",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: definicja brokera reasekuracyjnego ('na zlecenie zakładu ubezpieczeń organizuje dla niego ochronę reasekuracyjną') jest niepełna. Art. 5 ust. 2 ustawy o dystrybucji ubezpieczeń: działa w imieniu lub na rzecz zakładu ubezpieczeń albo zakładu reasekuracji. Liczby (58; 57 w 2021) potwierdzone w tabeli 49 sprawozdania.",
+   "suggestedFix": "Zastąpić: 'Broker reasekuracyjny to pośrednik z zezwoleniem KNF, który w dystrybucji reasekuracji działa w imieniu lub na rzecz zakładu ubezpieczeń albo zakładu reasekuracji (art. 5 ust. 2 ustawy o dystrybucji ubezpieczeń).' Dodać to źródło (https://eli.gov.pl/eli/DU/2017/2486)."
+  },
+  {
+   "id": "q_001442",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001448",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Art. 2 pkt 3 lit. l obejmuje oprócz brokera ubezpieczeniowego także agenta ubezpieczeniowego i agenta oferującego ubezpieczenia uzupełniające, działających na rzecz więcej niż jednego zakładu w tym samym dziale (w zakresie niezwiązanym z udzielaną ochroną). Wyjaśnienie pomija ich całkowicie, a zdanie 'wymienia wszystkie te podmioty ubezpieczeniowe naraz' sugeruje, że lista z odpowiedzi jest pełna w części ubezpieczeniowej.",
+   "suggestedFix": "Zdanie o lit. l: 'Lit. l obejmuje brokera ubezpieczeniowego, a także agenta ubezpieczeniowego i agenta oferującego ubezpieczenia uzupełniające, którzy działają na rzecz więcej niż jednego zakładu w tym samym dziale ubezpieczeń (w zakresie niezwiązanym z udzielaną ochroną).' Zdanie o 'm.in.': 'Dlatego prawidłowa jest odpowiedź z zastrzeżeniem „m.in.”, bo wymienia te podmioty ubezpieczeniowe, nie zamykając listy.' Zachować limit 3-6 zdań (usunąć ostatnie zdanie lub połączyć)."
+  },
+  {
+   "id": "q_001451",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

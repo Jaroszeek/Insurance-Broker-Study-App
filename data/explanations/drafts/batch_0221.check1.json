@@ -1,0 +1,45 @@
+{
+ "batch": 221,
+ "results": [
+  {
+   "id": "q_002104",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o1: przykład 'termin kończący się w sobotę upływa w poniedziałek' bez zastrzeżenia, że poniedziałek może być dniem wolnym (np. Poniedziałek Wielkanocny). Ogólna reguła w tekście jest podana poprawnie. Art. 115 k.c. zweryfikowany.",
+   "suggestedFix": "o1: '...lecz w poniedziałek (o ile nie jest on dniem ustawowo wolnym od pracy)'."
+  },
+  {
+   "id": "q_002108",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002109",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect, zdanie 1: definicja przedawnienia (dłużnik może odmówić świadczenia, podnosząc zarzut, art. 117 § 2 k.c.) pomija art. 117 § 2[1] k.c.: po upływie terminu nie można domagać się zaspokojenia roszczenia przeciwko konsumentowi (bez potrzeby podnoszenia zarzutu). Uczący się uznałby, że zarzut jest zawsze konieczny.",
+   "suggestedFix": "'Po upływie terminu przedawnienia dłużnik może co do zasady uchylić się od zaspokojenia roszczenia (art. 117 § 2 Kodeksu cywilnego), a przeciwko konsumentowi przedawnionego roszczenia w ogóle nie można dochodzić (art. 117 § 2[1]).'"
+  },
+  {
+   "id": "q_002120",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "whyCorrect przywołuje art. 24 k.c., którego brak w sources. Treść i art. 23, 43 zweryfikowane.",
+   "suggestedFix": "Dodać art. 24 k.c. do sources."
+  },
+  {
+   "id": "q_002121",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "summary: błąd gramatyczny 'Prokurę może udzielić' (powinno być 'Prokury może udzielić'). Przepisy (art. 109[1] § 1 k.c., art. 3 ust. 1 pkt 5 i art. 39 ust. 5 u.d.u.) zweryfikowane.",
+   "suggestedFix": "summary: 'Prokury może udzielić każdy przedsiębiorca...'"
+  }
+ ]
+}

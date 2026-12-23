@@ -1,0 +1,79 @@
+{
+ "batch": 114,
+ "questions": [
+  {
+   "id": "q_001210",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "W systemie na pierwsze ryzyko nie stosuje się zasady proporcji, więc przy braku franszyzy i udziału własnego kradzież za 10 000 zł przy limicie 50 000 zł daje odszkodowanie 10 000 zł.",
+    "whyCorrect": "System na pierwsze ryzyko polega na ustaleniu sumy ubezpieczenia (limitu) niezależnie od całkowitej wartości mienia, według szacowanej maksymalnej szkody (§ 2 pkt 14 OWU mienia od wszystkich ryzyk Chubb I/2026; § 2 pkt 60 OWU PZU). Dlatego limitu 50 000 zł nie porównuje się z wartością zapasów 500 000 zł – OWU wprost wyłączają zasadę proporcji (obniżenia odszkodowania przy niedoubezpieczeniu) dla mienia i ryzyk ubezpieczonych na pierwsze ryzyko (§ 16 ust. 2 OWU Chubb; § 19 ust. 13 pkt 1 OWU PZU). Kradzież z włamaniem to typowe ryzyko, dla którego ustala się limity na pierwsze ryzyko, także dla środków obrotowych, czyli zapasów (§ 7 ust. 5 OWU Chubb; § 7 ust. 1 pkt 2 lit. a OWU PZU). Szkoda 10 000 zł mieści się w limicie, więc odszkodowanie wynosi 10 000 zł (pytanie nie przewiduje franszyzy ani udziału własnego, choć w praktyce można je stosować także przy pierwszym ryzyku, np. § 4 ust. 8 OWU PZU przewiduje franszyzę redukcyjną 300 zł, o ile nie umówiono się inaczej).",
+    "whyOthersWrong": {
+     "o1": "1 000 zł to wynik błędnego zastosowania proporcji 50 000 / 500 000 (10%) do szkody; w systemie na pierwsze ryzyko proporcji się nie stosuje.",
+     "o2": "Kwota 5 000 zł nie wynika z danych pytania: w systemie na pierwsze ryzyko szkody mieszczącej się w limicie nie pomniejsza się proporcjonalnie, a franszyzy ani udziału własnego w pytaniu nie ma.",
+     "o4": "50 000 zł to cały limit odpowiedzialności, czyli górna granica wypłaty, a nie kwota należna za każdą szkodę. O ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.), która wynosi 10 000 zł."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 14; § 7 ust. 5; § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 60; § 4 ust. 8; § 7 ust. 1 pkt 2 lit. a; § 19 ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Poprawiono jednostkę redakcyjną OWU PZU dla franszyzy redukcyjnej 300 zł: § 4 ust. 8 zamiast § 6 ust. 8 (§ 6 to wyłączenia); sprawdzono w PDF."
+  },
+  {
+   "id": "q_001276",
+   "finalOptionId": "o2",
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu w systemie sum stałych szkodę mnoży się przez stosunek sumy ubezpieczenia do wartości mienia, a potem odejmuje udział własny: 1,3 mln zł × 18/26 = 0,9 mln zł, minus 10% = 810 000 zł.",
+    "whyCorrect": "Hala była ubezpieczona na sumy stałe na 18 mln zł, a jej faktyczna wartość wynosiła 26 mln zł, więc wystąpiło niedoubezpieczenie, czyli suma ubezpieczenia niższa od wartości mienia. W takim przypadku odszkodowanie zmniejsza się w proporcji, w jakiej suma ubezpieczenia pozostaje do wartości mienia (§ 16 ust. 2 OWU mienia od wszystkich ryzyk Chubb I/2026; § 19 ust. 11 OWU PZU): 1,3 mln zł × 18/26 = 0,9 mln zł. Następnie potrąca się udział własny 10%, czyli część szkody pokrywaną przez samego ubezpieczonego: 0,9 mln zł × 90% = 810 tys. zł. Niedoubezpieczenie (ok. 31% wartości hali) przekracza tolerancje z OWU, przy których proporcji się nie stosuje (10% przy mieniu ubezpieczonym w wartości odtworzeniowej, § 16 ust. 2 OWU Chubb; w OWU PZU wartość w dniu zawarcia umowy nieprzekraczająca 120% sumy ubezpieczenia, § 19 ust. 13 pkt 3), więc przy założeniu, że wartość hali w dniu zawarcia umowy była taka sama, proporcja ma zastosowanie.",
+    "whyOthersWrong": {
+     "o1": "Niedoubezpieczenie nie wyłącza odpowiedzialności ubezpieczyciela, tylko proporcjonalnie zmniejsza odszkodowanie. Szkoda od huraganu w ubezpieczeniu od wszystkich ryzyk jest objęta ochroną, więc odszkodowanie się należy.",
+     "o3": "1 170 tys. zł to szkoda pomniejszona tylko o udział własny (1,3 mln zł × 90%), z pominięciem proporcji wynikającej z niedoubezpieczenia (suma 18 mln zł wobec wartości 26 mln zł).",
+     "o4": "1 690 tys. zł powstaje po odwróceniu proporcji (1,3 mln zł × 26/18 × 90%). Taki wynik przekracza samą szkodę, a o ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 15; § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 65; § 19 ust. 11 i ust. 13 pkt 3",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "whyCorrect: próg 120% z § 19 ust. 13 pkt 3 OWU PZU odnosi się do wartości w dniu zawarcia umowy; dodano ten warunek i jawne założenie co do wartości hali."
+  }
+ ]
+}

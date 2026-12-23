@@ -1,0 +1,113 @@
+{
+ "batch": 213,
+ "questions": [
+  {
+   "id": "q_001985",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Po II wojnie światowej poprzednik dzisiejszego PZU działał jako Powszechny Zakład Ubezpieczeń Wzajemnych (PZUW), czyli zakład ubezpieczeń wzajemnych; zakładem państwowym stał się dopiero w 1952 r.",
+    "whyCorrect": "Dzisiejszy PZU wywodzi się z Powszechnego Zakładu Ubezpieczeń Wzajemnych (PZUW), który istniał już przed wojną: dekret z 1947 r. o PZUW w art. 24 ust. 2 powołuje się na rozporządzenie Prezydenta RP z 27 maja 1927 r. o przymusie ubezpieczenia od ognia i o Powszechnym Zakładzie Ubezpieczeń Wzajemnych. Po wojnie PZUW nadal prowadził działalność: dekret z 3 stycznia 1947 r. o uregulowaniu ubezpieczeń rzeczowych i osobowych w art. 1 ust. 3 lit. b przyznał mu z mocy samego dekretu zezwolenie „na dalszą działalność ubezpieczeniową”. Drugi dekret z tego samego dnia, o Powszechnym Zakładzie Ubezpieczeń Wzajemnych, w art. 3 ust. 1 określał PZUW jako „instytucję prawno-publiczną, opartą na wzajemności”. Wzajemność oznacza, że ubezpieczeni wspólnie dzielą ryzyko i wyniki zakładu, a nie działają na rzecz akcjonariuszy. Dopiero ustawa z 28 marca 1952 r. o ubezpieczeniach państwowych (art. 13 ust. 1) przekształciła PZUW w Państwowy Zakład Ubezpieczeń, dlatego po zakończeniu wojny PZU działał jako zakład ubezpieczeń wzajemnych.",
+    "whyOthersWrong": {
+     "o1": "Po wojnie PZU nie był spółką akcyjną z większościowym udziałem Skarbu Państwa. W 1952 r. stał się instytucją państwową (Państwowy Zakład Ubezpieczeń, art. 13 ust. 2 ustawy o ubezpieczeniach państwowych), a w spółkę akcyjną przekształcono go dopiero po przemianach ustrojowych, na początku lat 90. XX wieku.",
+     "o3": "Państwowym zakładem ubezpieczeń PZU stał się dopiero na mocy ustawy z 28 marca 1952 r. o ubezpieczeniach państwowych: jej art. 13 ust. 1 stanowił, że „Powszechny Zakład Ubezpieczeń Wzajemnych przekształca się na Państwowy Zakład Ubezpieczeń”. Nie było to więc bezpośrednio po wojnie, tylko kilka lat później.",
+     "o4": "PZU nigdy nie był spółdzielczym zakładem ubezpieczeń. Dekret z 1947 r. dopuszczał wprawdzie zakłady spółdzielcze, ale sam PZUW był instytucją prawnopubliczną opartą na wzajemności (art. 3 ust. 1 dekretu o PZUW), a nie spółdzielnią."
+    },
+    "sources": [
+     {
+      "act": "Dekret z dnia 3 stycznia 1947 r. o Powszechnym Zakładzie Ubezpieczeń Wzajemnych (Dz.U. 1947 nr 19 poz. 72)",
+      "slug": null,
+      "provision": "art. 3 ust. 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/1947/72/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dekret z dnia 3 stycznia 1947 r. o Powszechnym Zakładzie Ubezpieczeń Wzajemnych (Dz.U. 1947 nr 19 poz. 72)",
+      "slug": null,
+      "provision": "art. 24 ust. 2",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/1947/72/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dekret z dnia 3 stycznia 1947 r. o uregulowaniu ubezpieczeń rzeczowych i osobowych (Dz.U. 1947 nr 5 poz. 23)",
+      "slug": null,
+      "provision": "art. 1 ust. 3 lit. b",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/1947/23/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 28 marca 1952 r. o ubezpieczeniach państwowych (Dz.U. 1952 nr 20 poz. 130)",
+      "slug": null,
+      "provision": "art. 13 ust. 1 i 2",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/1952/130/text.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Cytowane przepisy sprawdzone na skanach z api.sejm.gov.pl (1947/72 art. 3 ust. 1 i art. 24 ust. 2, 1947/23 art. 1 ust. 3 lit. b, 1952/130 art. 13) i zgodne. Jedynie styl: w zdaniu o wzajemności fragment „ubezpieczeni ... nie działają na rzecz akcjonariuszy” jest niezgrabny (chodzi o zakład, nie o ubezpieczonych)."
+    }
+   }
+  },
+  {
+   "id": "q_002049",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Klucz KNF potwierdzony skanem dekretu (api.sejm.gov.pl). Wariant bez zgody Ministra Skarbu nie jest fałszywy, lecz niepełny; wariant z dopiskiem oddaje łącznie art. 1 ust. 1, 2 i 4. Zastrzeżenie: PZUW i „Warta” otrzymały zezwolenie z mocy samego dekretu (art. 1 ust. 3). Pytanie historyczne, źródło poza biblioteką research/law.",
+   "explanation": {
+    "summary": "Według dekretu z 3 stycznia 1947 r. działalność ubezpieczeniową można było prowadzić tylko za zezwoleniem władzy nadzorczej, którą był Minister Skarbu, a zezwolenie mogły dostać wyłącznie zakłady państwowe, prawnopubliczne lub spółdzielcze.",
+    "whyCorrect": "Art. 1 ust. 1 dekretu stanowił, że wykonywanie działalności ubezpieczeniowej w zakresie ubezpieczeń rzeczowych i osobowych wymaga zezwolenia władzy nadzorczej, a art. 1 ust. 4 wskazywał, że tą władzą jest Minister Skarbu. Art. 1 ust. 2 pozwalał udzielić zezwolenia jedynie państwowym, prawnopublicznym (czyli utworzonym na podstawie prawa publicznego) bądź spółdzielczym zakładom ubezpieczeń. Krajowe i zagraniczne zakłady prywatne traciły prawo do dalszej działalności (art. 2 ust. 1), z wyjątkiem Towarzystwa Reasekuracyjnego „Warta” (art. 2 ust. 2). Pełny opis nowych zasad obejmuje więc zarówno trzy dopuszczone rodzaje zakładów, jak i zgodę ministra Skarbu.",
+    "whyOthersWrong": {
+     "o1": "To ujęcie pomija zakłady spółdzielcze, które art. 1 ust. 2 dekretu wymieniał obok państwowych i prawnopublicznych, a także nie wspomina o zezwoleniu Ministra Skarbu.",
+     "o2": "Dekret nie ograniczał działalności wyłącznie do zakładów państwowych, ponieważ art. 1 ust. 2 dopuszczał również zakłady prawnopubliczne i spółdzielcze.",
+     "o3": "Trzy rodzaje zakładów są tu wymienione prawidłowo, ale opis jest niepełny: sama przynależność do jednego z nich nie wystarczała, bo art. 1 ust. 1 i 4 dekretu wymagały jeszcze zezwolenia Ministra Skarbu."
+    },
+    "sources": [
+     {
+      "act": "Dekret z dnia 3 stycznia 1947 r. o uregulowaniu ubezpieczeń rzeczowych i osobowych (Dz.U. 1947 nr 5 poz. 23)",
+      "slug": null,
+      "provision": "art. 1 ust. 1, 2 i 4",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/1947/23/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dekret z dnia 3 stycznia 1947 r. o uregulowaniu ubezpieczeń rzeczowych i osobowych (Dz.U. 1947 nr 5 poz. 23)",
+      "slug": null,
+      "provision": "art. 2 ust. 1 i 2",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/1947/23/text.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_correct",
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Cytowane przepisy sprawdzone na skanie Dz.U. 1947 nr 5 poz. 23 (art. 1 ust. 1-4, art. 2 ust. 1-2) i zgodne; klucz o4 uzasadniony. Drobne: wyjaśnienie nie wspomina, że PZUW i „Warta” otrzymały zezwolenie z mocy samego dekretu (art. 1 ust. 3)."
+    }
+   }
+  }
+ ]
+}

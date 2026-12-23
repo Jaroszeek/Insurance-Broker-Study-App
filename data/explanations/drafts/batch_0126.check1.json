@@ -1,0 +1,85 @@
+{
+ "batch": 126,
+ "results": [
+  {
+   "id": "q_001222",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: nawias definiuje rezerwy techniczno-ubezpieczeniowe jako „środki odkładane na przyszłe wypłaty”. To nieprecyzyjne: rezerwy to wycena (pozycja pasywów) zobowiązań, a środki to osobne aktywa je pokrywające (art. 276 ust. 3-4). Drobne: summary „na potrzeby danych statystycznych służących ustalaniu składek” jest niezgrabne. Odpowiedź (12 lat, art. 41 ust. 1c) poprawna.",
+   "suggestedFix": "Zmienić nawias na „(wykazywana w bilansie wartość przyszłych zobowiązań zakładu)”. Summary: „...może bez zgody ubezpieczonego przetwarzać dane o stanie jego zdrowia w celu ustalania składek na podstawie danych statystycznych najdłużej przez 12 lat od dnia rozwiązania umowy.”"
+  },
+  {
+   "id": "q_001227",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001244",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o3: „Obowiązek ciąży na zakładzie przy każdej umowie z grupy 3 działu I” jest fałszywe. Art. 21 ust. 7 wyłącza stosowanie ust. 1-5 do pracowniczych programów emerytalnych w formie grupowego ubezpieczenia na życie oraz do PPK. whyCorrect: przy umowie na cudzy rachunek ustawa każe uzyskać informacje dotyczące ubezpieczonego przed wyrażeniem przez niego zgody na objęcie ochroną (art. 21 ust. 2), a nie „od ubezpieczonego przed objęciem go ochroną”.",
+   "suggestedFix": "o3: „Przepis nie zależy od kanału sprzedaży: obowiązek ciąży na zakładzie ubezpieczeń niezależnie od tego, czy umowę z grupy 3 oferuje bank, pośrednik czy sam zakład (wyjątki w art. 21 ust. 7 dotyczą PPE i PPK, a nie kanału sprzedaży).” whyCorrect, ostatnie zdanie: „Przy ubezpieczeniu z grupy 3 na cudzy rachunek, np. grupowym, zakład uzyskuje ankietę z informacjami dotyczącymi ubezpieczonego, zanim wyrazi on zgodę na objęcie ochroną (art. 21 ust. 2).” Dodać art. 21 ust. 7 do sources."
+  },
+  {
+   "id": "q_001252",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001260",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: nawias „TUW - zakładu ubezpieczeń, którego członkami są ubezpieczeni” jest nieprecyzyjny. Ustawa definiuje TUW jako zakład, który ubezpiecza swoich członków na zasadzie wzajemności (art. 102), a statut może dopuszczać ubezpieczanie osób niebędących członkami (art. 111 ust. 2), więc nie każdy ubezpieczony jest członkiem.",
+   "suggestedFix": "„(TUW - zakładu ubezpieczeń, który ubezpiecza swoich członków na zasadzie wzajemności, art. 102)”. Dodać art. 102 do sources."
+  },
+  {
+   "id": "q_001294",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary: ograniczenie opisane tylko jako reguły „o różnicowaniu i rozproszeniu aktywów”, a art. 276 ust. 7 wyłącza cały ust. 4 pkt 3-6 (także lokaty nienotowane i instrumenty pochodne). whyOthersWrong.o1: kategoryczne „endowment to produkt, w którym ryzyko lokaty ponosi zakład” - ubezpieczenie na życie i dożycie może być też związane z UFK (ryzyko po stronie ubezpieczającego); twierdzenie prawdziwe tylko dla klasycznego endowment. Odpowiedź poprawna.",
+   "suggestedFix": "summary: „...część reguł zasady ostrożnego inwestora (art. 276 ust. 4 pkt 3-6, m.in. o różnicowaniu aktywów, lokatach nienotowanych i instrumentach pochodnych) nie ma zastosowania.” o1: „Klasyczne ubezpieczenie endowment (na życie i dożycie, tzw. mieszane) z sumą ubezpieczenia gwarantowaną przez zakład nie przenosi ryzyka lokaty na ubezpieczającego, więc art. 276 ust. 7 go nie obejmuje.”"
+  },
+  {
+   "id": "q_001304",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001312",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001322",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary, whyCorrect, o2 i o3 dzielą zakłady na „z UE” i „spoza UE” bez zastrzeżenia, że w tej ustawie „państwa członkowskie UE” obejmują także państwa EFTA-EOG (art. 3 ust. 2). Uczący się uzna, że np. zakład norweski (spoza UE) musi działać przez główny oddział. o4: „Członkostwo w UFG dotyczy zakładów prowadzących OC ppm lub OC rolników” jest nieprawdziwe jako pełny opis: zakłady z działu I także stają się członkami UFG w przypadkach z art. 98 ust. 2 ustawy o ubezpieczeniach obowiązkowych (upadłość lub likwidacja przymusowa), a UFG zaspokaja wtedy 50% wierzytelności z ubezpieczeń na życie do 30 000 euro (art. 97 ust. 3, art. 98 ust. 2 pkt 2).",
+   "suggestedFix": "W summary, whyCorrect, o2 i o3 pisać „z UE/EOG (EFTA)” i „spoza UE i EOG” oraz dodać art. 3 ust. 2 do sources. o4: „Przystąpienie do UFG nie jest warunkiem oferowania ubezpieczeń na życie. Obowiązkowe członkostwo od pierwszej umowy dotyczy zakładów zawierających OC ppm lub OC rolników, a zakłady działu I stają się członkami dopiero w przypadkach z art. 98 ust. 2 ustawy o ubezpieczeniach obowiązkowych (np. upadłość zakładu).” Dodać art. 97 ust. 1 i 3 oraz art. 98 ust. 2 tej ustawy do sources."
+  },
+  {
+   "id": "q_001327",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

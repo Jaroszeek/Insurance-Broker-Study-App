@@ -1,0 +1,517 @@
+{
+ "batch": 114,
+ "questions": [
+  {
+   "id": "q_001099",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Franszyza redukcyjna pomniejsza każde odszkodowanie o swoją kwotę, więc szkoda przepięciowa 7 500 zł, mieszcząca się w limicie 40 000 zł, daje odszkodowanie 7 500 zł − 1 000 zł = 6 500 zł.",
+    "whyCorrect": "Franszyza redukcyjna to ustalona w umowie kwota, o którą ubezpieczyciel pomniejsza każde odszkodowanie (§ 2 pkt 16 OWU mienia od wszystkich ryzyk PZU; § 2 pkt 18 OWU mienia od wszystkich ryzyk Chubb I/2026). Szkoda 7 500 zł mieści się w limicie 40 000 zł ustalonym dla klauzuli przepięć, a limit ten jest górną granicą odpowiedzialności za szkody przepięciowe (pkt 2 klauzuli przepięć w OWU PZU). Limit dla klauzuli ustala się według przewidywanej maksymalnej straty, a nie według wartości całego mienia (§ 7 ust. 9 pkt 1 OWU PZU), więc nie porównuje się go z wartością 400 000 zł i nie stosuje zasady proporcji, czyli obniżenia odszkodowania przy niedoubezpieczeniu; OWU PZU nie stosują proporcji także do szkód nieprzekraczających 10 000 zł (§ 19 ust. 13 pkt 2). Od ustalonej kwoty szkody potrąca się franszyzę redukcyjną, również przy szkodach z klauzul dodatkowych (§ 19 ust. 14 i 15 OWU PZU). Wynik: 7 500 zł − 1 000 zł = 6 500 zł.",
+    "whyOthersWrong": {
+     "o1": "750 zł to 10% szkody, czyli wynik błędnego zastosowania proporcji między limitem a wartością mienia (40 000 / 400 000). Limit klauzuli przepięć nie jest sumą ubezpieczenia na sumy stałe, więc proporcji się nie stosuje, a franszyza redukcyjna zmniejsza odszkodowanie o kwotę 1 000 zł, a nie procentowo.",
+     "o2": "Kwota 2 000 zł nie wynika z poprawnego rachunku: franszyza redukcyjna 1 000 zł zmniejsza odszkodowanie o 1 000 zł, a szkoda mieści się w limicie, więc nic więcej się nie potrąca.",
+     "o4": "Pełna kwota szkody pomija franszyzę redukcyjną, którą potrąca się z każdego odszkodowania. Wypłata całej szkody byłaby właściwa dopiero bez franszyzy albo przy franszyzie integralnej (warunkowej) niższej od szkody."
+    },
+    "sources": [
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 16; § 7 ust. 9 pkt 1; § 19 ust. 13 pkt 2, ust. 14 i 15; Załącznik nr 1 – klauzula przepięć pkt 1 i 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 18; § 16 ust. 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001105",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy ubezpieczony rezygnuje z odtworzenia mienia ubezpieczonego w wartości odtworzeniowej, odszkodowanie ustala się według wartości rzeczywistej, czyli z potrąceniem zużycia technicznego.",
+    "whyCorrect": "Wartość odtworzeniowa to koszt przywrócenia mienia do stanu nowego (odbudowy, naprawy lub zakupu nowej rzeczy tego samego rodzaju), a wartość rzeczywista to wartość odtworzeniowa pomniejszona o stopień zużycia technicznego (§ 2 pkt 73 i 74 OWU mienia od wszystkich ryzyk PZU). Typowe OWU uzależniają rozliczenie w wartości odtworzeniowej od przystąpienia w określonym terminie do odbudowy, remontu, naprawy lub zakupu nowego mienia (12 miesięcy w § 19 ust. 4 OWU PZU, 36 miesięcy w § 17 ust. 2 OWU InterRisk). Jeżeli ubezpieczony odstąpi od odtworzenia, podstawą ustalenia odszkodowania jest wartość rzeczywista (§ 19 ust. 5 OWU PZU; § 17 ust. 2 OWU InterRisk: „odszkodowanie zostanie wypłacone w wartości rzeczywistej”). Podobnie OWU Chubb (I/2026) każą w razie zaniechania odtworzenia uwzględnić faktyczne zużycie mienia w dniu szkody (§ 15 ust. 2). Ubezpieczony nie traci więc odszkodowania, lecz otrzymuje kwotę niższą o zużycie.",
+    "whyOthersWrong": {
+     "o1": "Rezygnacja z odtworzenia nie pozbawia prawa do odszkodowania – zmienia tylko podstawę jego wyliczenia z wartości odtworzeniowej na wartość rzeczywistą. Szkoda w mieniu nadal powstała i jest objęta ochroną.",
+     "o3": "Rozliczenie według wartości odtworzeniowej, czyli bez potrącania zużycia, przysługuje tylko wtedy, gdy ubezpieczony w terminie przystąpi do odbudowy, naprawy lub zakupu nowego mienia; ma to zapobiec wzbogaceniu się na szkodzie.",
+     "o4": "Typowe OWU nie przewidują stałego potrącenia 20% odszkodowania. Różnicę stanowi faktyczny stopień zużycia technicznego danego mienia, który w każdym przypadku może być inny."
+    },
+    "sources": [
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 73 i 74; § 19 ust. 4 i 5",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU SA Vienna Insurance Group – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr 01/20/01/2026 z 20.01.2026 r., obowiązujące od 02.2026)",
+      "slug": null,
+      "provision": "§ 17 ust. 2",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-wszystkich-ryzyk-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "§ 15 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001125",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Data retroaktywna (wsteczna) jest elementem ubezpieczenia OC opartego na triggerze claims made, czyli na zasadzie zgłoszenia roszczenia w okresie ubezpieczenia.",
+    "whyCorrect": "Trigger to zdarzenie, które „uruchamia” ochronę w ubezpieczeniu OC i rozstrzyga, z której polisy (z którego okresu ubezpieczenia) pokrywa się szkodę. Przy triggerze claims made (zasada zgłoszenia roszczenia) decyduje to, że roszczenie zostało po raz pierwszy podniesione wobec ubezpieczonego i zgłoszone ubezpieczycielowi w okresie ubezpieczenia, a błąd, z którego wynika, mógł zostać popełniony wcześniej. Dlatego taka polisa obejmuje wstecz błędy sprzed jej zawarcia (pokrycie retroaktywne), a granicę tego pokrycia wyznacza data retroaktywna: błędy popełnione przed nią nie są chronione. Przykładowo OWU Chubb dla brokerów (PI Brokerzy) obejmują szkody z roszczeń po raz pierwszy podniesionych i zgłoszonych w okresie ubezpieczenia, wynikających z uchybień, które miały miejsce „w dacie wstecznej lub po tej dacie” (Część A zakresu ochrony; definicja daty wstecznej w pkt 3.19).",
+    "whyOthersWrong": {
+     "o1": "Przy triggerze act committed (zasada działania lub zaniechania) ochrona obejmuje czyny popełnione w okresie ubezpieczenia – tak skonstruowane jest np. obowiązkowe OC brokera (§ 2 ust. 1 rozporządzenia w sprawie OC brokerów: szkody wyrządzone w następstwie działania lub zaniechania w okresie ubezpieczenia). Skoro czyn musi nastąpić w okresie ubezpieczenia, data retroaktywna nie jest tu potrzebna.",
+     "o2": "Przy triggerze loss occurrence (zasada powstania szkody) liczy się to, że szkoda powstała w okresie ubezpieczenia. Ochrona jest przypisana do okresu, w którym szkoda się wydarzyła, więc nie wymaga daty retroaktywnej ograniczającej pokrycie wsteczne.",
+     "o3": "Przy triggerze loss manifestation (zasada ujawnienia szkody) decyduje ujawnienie się szkody w okresie ubezpieczenia. To odrębna konstrukcja; pojęcia pokrycia retroaktywnego i daty retroaktywnej są klasycznie związane z zasadą zgłoszenia roszczenia (claims made)."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ubezpieczenie odpowiedzialności cywilnej z tytułu wykonywanego zawodu dla brokerów i konsultantów ubezpieczeniowych (OWU PI Brokerzy, PIBROKMD202309151158)",
+      "slug": null,
+      "provision": "pkt 1 Zakres ochrony ubezpieczeniowej – Część A; pkt 3.19 (Data wsteczna)",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/owu-pl-brokerzy-202309.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 18 maja 2018 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej z tytułu wykonywania działalności brokerskiej (t.j. Dz.U. 2025 poz. 1466)",
+      "slug": "rozp_2018_1085",
+      "provision": "§ 2 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2018/1085",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001131",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Udział własny 5%, nie mniej niż 1 000 zł, oznacza potrącenie wyższej z dwóch kwot (5% szkody albo 1 000 zł), więc przy szkodzie 10 000 zł potrąca się 1 000 zł i odszkodowanie wynosi 9 000 zł.",
+    "whyCorrect": "Udział własny to część szkody, którą ubezpieczony pokrywa sam, a sposób jej obliczenia wynika z umowy; często jest to procent (tak definiują go OWU mienia od wszystkich ryzyk PZU, § 2 pkt 65, oraz słownik ubezpieczeniowy Warty, hasło „Udział własny”, z przykładem z AC). Zastrzeżenie „nie mniej niż 1 000 zł” ustala minimalną kwotę tego potrącenia. 5% z 10 000 zł to 500 zł, czyli mniej niż minimum, dlatego potrąca się 1 000 zł. Odszkodowanie wynosi więc 10 000 zł − 1 000 zł = 9 000 zł.",
+    "whyOthersWrong": {
+     "o1": "1 000 zł to kwota udziału własnego, którą ponosi sam ubezpieczony, a nie odszkodowanie wypłacane przez ubezpieczyciela.",
+     "o3": "9 500 zł to wynik potrącenia samych 5% (500 zł) z pominięciem zastrzeżenia, że udział własny nie może być niższy niż 1 000 zł.",
+     "o4": "Wypłata pełnej kwoty szkody pomija udział własny, który zgodnie z umową pomniejsza każde odszkodowanie."
+    },
+    "sources": [
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 65 (definicja udziału własnego)",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR Warta SA – Słownik ubezpieczeniowy, hasło „Udział własny” (z przykładem z AC)",
+      "slug": null,
+      "provision": "hasło „Udział własny”",
+      "url": "https://www.warta.pl/slownik/udzial-wlasny/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001141",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Franszyza integralna (warunkowa) wyłącza odpowiedzialność za szkody nieprzekraczające ustalonej kwoty, dzięki czemu drobne szkody nie są zgłaszane, a ubezpieczyciel nie ponosi kosztów ich likwidacji.",
+    "whyCorrect": "Franszyza integralna oznacza wyłączenie odpowiedzialności ubezpieczyciela za szkody, których wartość nie przekracza kwoty określonej w umowie (§ 2 ust. 1 pkt 6 OWU mienia od wszystkich ryzyk InterRisk z 2026 r.). Szkody powyżej tego progu są pokrywane bez pomniejszania, bo OWU przewidują potrącanie z odszkodowania tylko franszyzy redukcyjnej (§ 18 ust. 4 tych OWU). Próg odcina więc wyłącznie drobne szkody: ubezpieczony nie ma powodu ich zgłaszać, a zakład ubezpieczeń nie ponosi kosztów likwidacji (obsługi) szkód, przy których koszt obsługi byłby niewspółmierny do odszkodowania. Przy większych szkodach ubezpieczony nadal może dostać pełne odszkodowanie, dlatego – jak ujmuje to słownik ubezpieczeniowy Warty – franszyza integralna „działa jak filtr eliminujący drobne szkody”.",
+    "whyOthersWrong": {
+     "o1": "Franszyza redukcyjna pomniejsza o ustaloną wartość każde odszkodowanie, także przy dużych szkodach (§ 2 pkt 16 OWU PZU; § 2 ust. 1 pkt 7 OWU InterRisk). Wprawdzie przy franszyzie kwotowej szkody nie wyższe od jej kwoty też nie są wypłacane, ale obniża ona ponadto każde większe odszkodowanie. To ta sama konstrukcja, którą nazywa się franszyzą bezwarunkową, więc nie jest mechanizmem przeznaczonym tylko do odcinania drobnych szkód.",
+     "o3": "Franszyza bezwarunkowa to inna nazwa franszyzy redukcyjnej: potrąca się ją z każdego odszkodowania „bez warunku”, czyli niezależnie od wysokości szkody. Mechanizmem warunkowym, który działa tylko do progu i służy eliminacji drobnych szkód, jest franszyza integralna.",
+     "o4": "Udział własny to część każdej szkody pokrywana przez ubezpieczonego, często określana procentowo (tak w OWU PZU, § 2 pkt 65). Jego zasadniczą funkcją jest współuczestnictwo ubezpieczonego w szkodzie, a przy udziale czysto procentowym drobne szkody są nadal wypłacane, tylko w mniejszej kwocie. Narzędziem przeznaczonym do odcinania drobnych szkód jest franszyza integralna."
+    },
+    "sources": [
+     {
+      "act": "InterRisk TU SA Vienna Insurance Group – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr 01/20/01/2026 z 20.01.2026 r., obowiązujące od 02.2026)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 6 i 7; § 18 ust. 4",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-wszystkich-ryzyk-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 16 i 65",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR Warta SA – Słownik ubezpieczeniowy, hasło „Franszyza integralna”",
+      "slug": null,
+      "provision": "hasło „Franszyza integralna”",
+      "url": "https://www.warta.pl/slownik/franszyza-integralna/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR Warta SA – Słownik ubezpieczeniowy, hasło „Franszyza redukcyjna”",
+      "slug": null,
+      "provision": "hasło „Franszyza redukcyjna”",
+      "url": "https://www.warta.pl/slownik/franszyza-redukcyjna/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia (pl) – hasło „Franszyza” (powołuje: J. Handschke, J. Monkiewicz (red.), Ubezpieczenia. Podręcznik akademicki, Poltext 2010)",
+      "slug": null,
+      "provision": "franszyza integralna (warunkowa) i franszyza redukcyjna (bezwarunkowa)",
+      "url": "https://pl.wikipedia.org/wiki/Franszyza",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001172",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu odszkodowanie zmniejsza się w proporcji sumy ubezpieczenia do wartości mienia, a potem potrąca się udział własny: 9 mln zł × 21/27 = 7 mln zł, minus 10% = 6,3 mln zł.",
+    "whyCorrect": "Niedoubezpieczenie występuje, gdy suma ubezpieczenia (21 mln zł) jest niższa od faktycznej wartości mienia (27 mln zł). Stosuje się wtedy zasadę proporcji: odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia (§ 16 ust. 2 OWU mienia od wszystkich ryzyk Chubb I/2026 – wartość w dniu powstania szkody; § 19 ust. 11 OWU PZU), czyli 9 mln zł × 21/27 = 7 mln zł. Następnie odejmuje się udział własny 10%, czyli część szkody ponoszoną przez samego ubezpieczonego: 7 mln zł × 90% = 6,3 mln zł. Przy udziale procentowym kolejność działań nie zmienia wyniku (9 mln zł × 90% × 21/27 = 6,3 mln zł). Niedoubezpieczenie wynosi tu ok. 22% wartości budynku, więc przekracza typowe tolerancje OWU, przy których proporcji się nie stosuje (10% w § 16 ust. 2 OWU Chubb; wartość do 120% sumy ubezpieczenia w § 19 ust. 13 pkt 3 OWU PZU).",
+    "whyOthersWrong": {
+     "o2": "7 mln zł to wynik samej zasady proporcji (9 mln × 21/27) bez potrącenia udziału własnego 10%, który zgodnie z umową pomniejsza odszkodowanie.",
+     "o3": "8,1 mln zł to szkoda pomniejszona tylko o udział własny (9 mln × 90%), z pominięciem niedoubezpieczenia – suma ubezpieczenia 21 mln zł jest niższa od wartości budynku 27 mln zł, więc trzeba zastosować proporcję.",
+     "o4": "Pełna kwota szkody pomija zarówno niedoubezpieczenie (proporcję 21/27), jak i udział własny 10%."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "§ 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 65; § 19 ust. 11 i ust. 13 pkt 3",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001180",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W typowym ubezpieczeniu mienia od wszystkich ryzyk wypłata odszkodowania nie zmniejsza sumy ubezpieczenia, z wyjątkiem przede wszystkim sum i limitów ustalonych w systemie na pierwsze ryzyko.",
+    "whyCorrect": "Redukcja (tzw. konsumpcja) sumy ubezpieczenia oznacza, że po każdej wypłacie suma dostępna na resztę okresu ubezpieczenia maleje o wypłaconą kwotę. OWU Chubb (I/2026) stanowią, że wypłata odszkodowania nie powoduje zmniejszenia sumy ubezpieczenia, z wyjątkiem mienia ubezpieczonego w systemie na pierwsze ryzyko i zdarzeń, dla których ustalono limit na pierwsze ryzyko (a także kosztów, dla których ustalono limit w okresie ubezpieczenia) (§ 17 ust. 2). Podobnie OWU PZU: przy ubezpieczeniu na pierwsze ryzyko suma ubezpieczenia i limity ulegają obniżeniu o wypłacone odszkodowania (z możliwością uzupełnienia za dopłatą składki), a zasada ta nie dotyczy ubezpieczenia na sumy stałe (§ 7 ust. 11). System na pierwsze ryzyko polega na ustaleniu sumy niezależnie od całkowitej wartości mienia, według szacowanej maksymalnej szkody (§ 2 pkt 14 OWU Chubb), dlatego działa jak limit wyczerpywany kolejnymi wypłatami.",
+    "whyOthersWrong": {
+     "o2": "System sum stałych (suma ustalana według całkowitej wartości mienia) jest właśnie objęty zasadą, że wypłata nie zmniejsza sumy ubezpieczenia – OWU PZU wprost stwierdzają, że redukcja nie dotyczy ubezpieczenia na sumy stałe (§ 7 ust. 11).",
+     "o3": "W systemie sum zmiennych suma odpowiada przewidywanej maksymalnej wartości mienia (np. zapasów) w okresie ubezpieczenia (§ 2 pkt 16 OWU Chubb). Spośród systemów ustalania sumy OWU Chubb przewidują zmniejszanie po wypłacie tylko dla pierwszego ryzyka (§ 17 ust. 2; osobno także dla limitów kosztów), więc sum zmiennych ten wyjątek nie obejmuje.",
+     "o4": "Dopisek „solidarnie” nie zmienia tego, że chodzi o sumy stałe, czyli ustalane według całkowitej wartości mienia. Do sum stałych zasada zmniejszania sumy po wypłacie nie ma zastosowania (§ 7 ust. 11 OWU PZU)."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 14–16; § 17 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 11",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001210",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W systemie na pierwsze ryzyko nie stosuje się zasady proporcji, więc przy braku franszyzy i udziału własnego kradzież za 10 000 zł przy limicie 50 000 zł daje odszkodowanie 10 000 zł.",
+    "whyCorrect": "System na pierwsze ryzyko polega na ustaleniu sumy ubezpieczenia (limitu) niezależnie od całkowitej wartości mienia, według szacowanej maksymalnej szkody (§ 2 pkt 14 OWU mienia od wszystkich ryzyk Chubb I/2026; § 2 pkt 60 OWU PZU). Dlatego limitu 50 000 zł nie porównuje się z wartością zapasów 500 000 zł – OWU wprost wyłączają zasadę proporcji (obniżenia odszkodowania przy niedoubezpieczeniu) dla mienia i ryzyk ubezpieczonych na pierwsze ryzyko (§ 16 ust. 2 OWU Chubb; § 19 ust. 13 pkt 1 OWU PZU). Kradzież z włamaniem to typowe ryzyko, dla którego ustala się limity na pierwsze ryzyko, także dla środków obrotowych, czyli zapasów (§ 7 ust. 5 OWU Chubb; § 7 ust. 1 pkt 2 lit. a OWU PZU). Szkoda 10 000 zł mieści się w limicie, więc odszkodowanie wynosi 10 000 zł (pytanie nie przewiduje franszyzy ani udziału własnego, choć w praktyce można je stosować także przy pierwszym ryzyku, np. § 4 ust. 8 OWU PZU przewiduje franszyzę redukcyjną 300 zł, o ile nie umówiono się inaczej).",
+    "whyOthersWrong": {
+     "o1": "1 000 zł to wynik błędnego zastosowania proporcji 50 000 / 500 000 (10%) do szkody; w systemie na pierwsze ryzyko proporcji się nie stosuje.",
+     "o2": "Kwota 5 000 zł nie wynika z danych pytania: w systemie na pierwsze ryzyko szkody mieszczącej się w limicie nie pomniejsza się proporcjonalnie, a franszyzy ani udziału własnego w pytaniu nie ma.",
+     "o4": "50 000 zł to cały limit odpowiedzialności, czyli górna granica wypłaty, a nie kwota należna za każdą szkodę. O ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.), która wynosi 10 000 zł."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 14; § 7 ust. 5; § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 60; § 4 ust. 8; § 7 ust. 1 pkt 2 lit. a; § 19 ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001237",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Franszyza integralna wyłącza tylko szkody nieprzekraczające jej kwoty, więc szkoda większa od progu (5 000 zł przy franszyzie 2 000 zł) jest pokrywana w całości.",
+    "whyCorrect": "Franszyza integralna (warunkowa) oznacza wyłączenie odpowiedzialności ubezpieczyciela za szkody, których wartość nie przekracza kwoty określonej w umowie (§ 2 ust. 1 pkt 6 OWU mienia od wszystkich ryzyk InterRisk z 2026 r.). Szkoda 5 000 zł przekracza próg 2 000 zł, więc ubezpieczyciel za nią odpowiada, a szkoda wyższa od progu może być wypłacona w pełnej wysokości (słownik ubezpieczeniowy Warty, hasło „Franszyza integralna”). Franszyzy integralnej nie potrąca się z odszkodowania – OWU przewidują potrącenie tylko franszyzy redukcyjnej (§ 18 ust. 4 tych OWU), której w pytaniu nie ma. Dlatego w ubezpieczeniu maszyn od awarii (MB, machinery breakdown) odszkodowanie wyniesie pełne 5 000 zł.",
+    "whyOthersWrong": {
+     "o1": "2 000 zł to wysokość progu franszyzy integralnej, a nie kwota odszkodowania; po przekroczeniu progu ubezpieczyciel pokrywa całą szkodę.",
+     "o2": "3 000 zł (5 000 zł − 2 000 zł) to wynik potrącenia franszyzy, właściwy dla franszyzy redukcyjnej (bezwarunkowej), a nie integralnej.",
+     "o4": "Twierdzenie, że żadna z podanych kwot nie jest poprawna, jest błędne, bo wśród nich jest prawidłowe odszkodowanie w pełnej wysokości szkody, czyli 5 000 zł."
+    },
+    "sources": [
+     {
+      "act": "InterRisk TU SA Vienna Insurance Group – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr 01/20/01/2026 z 20.01.2026 r., obowiązujące od 02.2026)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 6 i 7; § 18 ust. 4",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-wszystkich-ryzyk-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR Warta SA – Słownik ubezpieczeniowy, hasło „Franszyza integralna”",
+      "slug": null,
+      "provision": "hasło „Franszyza integralna”",
+      "url": "https://www.warta.pl/slownik/franszyza-integralna/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001276",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu w systemie sum stałych szkodę mnoży się przez stosunek sumy ubezpieczenia do wartości mienia, a potem odejmuje udział własny: 1,3 mln zł × 18/26 = 0,9 mln zł, minus 10% = 810 000 zł.",
+    "whyCorrect": "Hala była ubezpieczona na sumy stałe na 18 mln zł, a jej faktyczna wartość wynosiła 26 mln zł, więc wystąpiło niedoubezpieczenie, czyli suma ubezpieczenia niższa od wartości mienia. W takim przypadku odszkodowanie zmniejsza się w proporcji, w jakiej suma ubezpieczenia pozostaje do wartości mienia (§ 16 ust. 2 OWU mienia od wszystkich ryzyk Chubb I/2026; § 19 ust. 11 OWU PZU): 1,3 mln zł × 18/26 = 0,9 mln zł. Następnie potrąca się udział własny 10%, czyli część szkody pokrywaną przez samego ubezpieczonego: 0,9 mln zł × 90% = 810 tys. zł. Niedoubezpieczenie (ok. 31% wartości hali) przekracza tolerancje z OWU, przy których proporcji się nie stosuje (10% przy mieniu ubezpieczonym w wartości odtworzeniowej, § 16 ust. 2 OWU Chubb; w OWU PZU wartość w dniu zawarcia umowy nieprzekraczająca 120% sumy ubezpieczenia, § 19 ust. 13 pkt 3), więc przy założeniu, że wartość hali w dniu zawarcia umowy była taka sama, proporcja ma zastosowanie.",
+    "whyOthersWrong": {
+     "o1": "Niedoubezpieczenie nie wyłącza odpowiedzialności ubezpieczyciela, tylko proporcjonalnie zmniejsza odszkodowanie. Szkoda od huraganu w ubezpieczeniu od wszystkich ryzyk jest objęta ochroną, więc odszkodowanie się należy.",
+     "o3": "1 170 tys. zł to szkoda pomniejszona tylko o udział własny (1,3 mln zł × 90%), z pominięciem proporcji wynikającej z niedoubezpieczenia (suma 18 mln zł wobec wartości 26 mln zł).",
+     "o4": "1 690 tys. zł powstaje po odwróceniu proporcji (1,3 mln zł × 26/18 × 90%). Taki wynik przekracza samą szkodę, a o ile nie umówiono się inaczej, wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Spółka Europejska Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 15; § 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk, do ofert od 18.11.2023 r. (uchwała nr UZ/333/2020 z 1.12.2020 r., ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 65; § 19 ust. 11 i ust. 13 pkt 3",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

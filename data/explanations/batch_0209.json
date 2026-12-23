@@ -1,0 +1,622 @@
+{
+ "batch": 209,
+ "questions": [
+  {
+   "id": "q_002001",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu OC członków władz spółki (D&O) podstawowym triggerem, czyli zdarzeniem, które w czasie uruchamia ochronę, jest zgłoszenie roszczenia w okresie ubezpieczenia (claims made).",
+    "whyCorrect": "Trigger to kryterium, które rozstrzyga, z której polisy (z którego okresu ubezpieczenia) pokrywa się daną szkodę. W D&O ochronę uruchamia roszczenie po raz pierwszy zgłoszone wobec ubezpieczonego członka władz lub spółki w okresie ubezpieczenia, czyli formuła claims made. Prawo na to pozwala: art. 822 § 2 Kodeksu cywilnego jako zasadę przyjmuje zdarzenie w okresie ubezpieczenia, ale art. 822 § 3 k.c. pozwala stronom umówić się, że umowa obejmuje szkody zgłoszone w okresie ubezpieczenia. Rynkowe OWU D&O stosują właśnie tę formułę: OWU Odpowiedzialności Członków Władz WARTA (symbol C8212, obowiązujące od 17.05.2026) dotyczą roszczeń „po raz pierwszy zgłoszonych w trakcie trwania Okresu Ubezpieczenia”, a Colonnade opisuje swoje D&O jako zawierane „w oparciu o trigger claims made”. Formułę tę często uzupełniają data retroaktywna (ochrona dla błędów popełnionych od wskazanej w polisie daty, choć bywa też pełne pokrycie wsteczne) oraz dodatkowy okres zgłaszania roszczeń po wygaśnięciu polisy.",
+    "whyOthersWrong": {
+     "o1": "„Loss manifestation” (ujawnienie się szkody w okresie ubezpieczenia) to formuła używana przy szkodach ujawniających się z opóźnieniem, np. w niektórych ubezpieczeniach OC produktu; w D&O nie jest to podstawowy trigger, bo ochronę uruchamia zgłoszenie roszczenia.",
+     "o3": "„Loss occurrence” oznacza, że ochronę uruchamia powstanie szkody w okresie ubezpieczenia (formuła dopuszczona przez art. 822 § 3 k.c.), stosowana np. w części ubezpieczeń OC ogólnej. W D&O, gdzie skutki błędów w zarządzaniu ujawniają się często po latach, podstawową formułą jest claims made, czyli zgłoszenie roszczenia w okresie ubezpieczenia.",
+     "o4": "Trigger w ubezpieczeniu OC zawsze występuje: jeżeli strony nie umówią się inaczej, z mocy art. 822 § 2 k.c. liczy się zdarzenie, z którego wynikła szkoda, mające miejsce w okresie ubezpieczenia. OWU D&O umawiają się właśnie inaczej i stosują formułę claims made (art. 822 § 3 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Odpowiedzialności Członków Władz TUiR WARTA S.A., symbol C8212 (obowiązujące od 17.05.2026)",
+      "slug": null,
+      "provision": "postanowienia wstępne (roszczenia po raz pierwszy zgłoszone w Okresie Ubezpieczenia); pkt 2.3 Data Retroaktywna; pkt 3.7 Data Retroaktywna",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Odpowiedzialnosci_Czlonkow_Wladz_C8212.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "D&O Protect – Ogólne warunki ubezpieczenia odpowiedzialności władz spółki, Colonnade Insurance S.A. Oddział w Polsce (zatwierdzone 18.06.2024, do umów od 24.06.2024)",
+      "slug": null,
+      "provision": "§ 1 (czasowy zakres ochrony) w zw. z § 8 pkt 56 (definicja Wypadku Ubezpieczeniowego – m.in. podniesienie Roszczenia)",
+      "url": "https://www.colonnade.pl/cdn/65b2eb68-cf8e-0106-94e7-7fcbfbaa6c5e/52f65087-cb5e-4247-923d-8cabb6896210/004_OWU_D_O_0502_2026_z.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Colonnade – strona produktu Ubezpieczenie D&O Protect",
+      "slug": null,
+      "provision": "opis zakresu czasowego („trigger claims made”)",
+      "url": "https://www.colonnade.pl/ubezpieczenie-d&o-protect",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002002",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Dokument potwierdzający zawarcie obowiązkowego ubezpieczenia OC wynikającego z odrębnej ustawy (np. OC rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych) musi wskazywać m.in. strony umowy, serię i numer dokumentu oraz wysokość składki, ale nie datę uzyskania uprawnień zawodowych.",
+    "whyCorrect": "Treść dokumentu ubezpieczenia określa rozporządzenie Ministra Finansów z 13 lipca 2012 r. w sprawie rodzaju i zakresu dokumentu potwierdzającego zawarcie umowy ubezpieczenia obowiązkowego, wydane na podstawie art. 5 ust. 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK. OC rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych jest ubezpieczeniem obowiązkowym z art. 4 pkt 4 tej ustawy, bo obowiązek wynika z odrębnej ustawy (o ochronie przeciwpożarowej), a szczegóły – zakres, termin powstania obowiązku i minimalną sumę gwarancyjną – określa rozporządzenie MF z 4 stycznia 2016 r. Dla ubezpieczeń z art. 4 pkt 4 § 2 ust. 4 rozporządzenia z 2012 r. wymaga, aby dokument określał: rodzaj ubezpieczenia, strony umowy, przedmiot umowy, oznaczenie serii i numeru dokumentu, okres ubezpieczenia, sumę gwarancyjną lub sumę ubezpieczenia oraz wysokość składki. Data uzyskania uprawnień do sporządzania ekspertyz z zakresu ochrony przeciwpożarowej nie znajduje się na tej liście, więc nie jest wymagana.",
+    "whyOthersWrong": {
+     "o1": "Strony umowy (nazwa zakładu ubezpieczeń oraz imię, nazwisko i adres albo nazwa i siedziba ubezpieczonego) są obowiązkowym elementem dokumentu – § 2 ust. 4 pkt 2 rozporządzenia z 2012 r.",
+     "o2": "Wysokość składki ubezpieczeniowej musi być podana w dokumencie – § 2 ust. 4 pkt 7 rozporządzenia z 2012 r.",
+     "o4": "Oznaczenie serii oraz numeru dokumentu ubezpieczenia jest wprost wymagane przez § 2 ust. 4 pkt 4 rozporządzenia z 2012 r."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 13 lipca 2012 r. w sprawie rodzaju i zakresu dokumentu potwierdzającego zawarcie umowy ubezpieczenia obowiązkowego (Dz.U. 2012 poz. 838)",
+      "slug": null,
+      "provision": "§ 2 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2012/838",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 5 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 4 stycznia 2016 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych (Dz.U. 2016 poz. 47)",
+      "slug": "rozp_2016_47",
+      "provision": "§ 1",
+      "url": "https://eli.gov.pl/eli/DU/2016/47",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002003",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie ochrony prawnej to odrębna grupa ubezpieczeń, w której zakład ubezpieczeń pokrywa koszty postępowania sądowego i wykonuje inne usługi związane z ochroną ubezpieczeniową – zarówno przy dochodzeniu roszczeń ubezpieczonego, jak i przy jego obronie – co pomaga mu m.in. skutecznie dochodzić świadczeń także z innych ubezpieczeń.",
+    "whyCorrect": "Zgodnie z art. 27 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej ubezpieczenie ochrony prawnej (grupa 17 działu II załącznika) polega na zobowiązaniu się zakładu ubezpieczeń, w zamian za składkę, do poniesienia kosztów postępowania sądowego oraz wykonania innych usług związanych bezpośrednio z ochroną ubezpieczeniową, w szczególności po to, by zapewnić ubezpieczonemu odszkodowanie za poniesioną szkodę (ugodą pozasądową lub w postępowaniu cywilnym albo karnym) oraz by bronić go lub reprezentować w postępowaniach i w związku z roszczeniem zgłoszonym wobec niego. Ubezpieczony ma przy tym prawo swobodnego wyboru adwokata lub radcy prawnego w zakresie obrony, reprezentowania lub wspierania jego interesów w postępowaniu sądowym lub administracyjnym (art. 27 ust. 3). W praktyce oznacza to profesjonalne wsparcie prawne przy dochodzeniu należnych świadczeń, także od innych ubezpieczycieli, np. w sporze o wysokość odszkodowania z OC sprawcy czy z autocasco, co zwiększa skuteczność postępowania likwidacyjnego (procedury ustalania i wypłaty odszkodowania) w tych innych ubezpieczeniach. Spośród podanych opisów tylko ten nie jest sprzeczny z ustawą; pozostałe zawierają ograniczenia („wyłącznie”) albo utożsamienia, których przepisy nie przewidują.",
+    "whyOthersWrong": {
+     "o1": "Ochrona prawna nie jest synonimem ubezpieczenia OC: to odrębna grupa 17 działu II załącznika do ustawy, a OC ogólna to grupa 13. OC pokrywa odszkodowania za szkody wyrządzone osobom trzecim, a ochrona prawna – koszty prawne samego ubezpieczonego; ustawa osobno traktuje też obronę prawną prowadzoną przez ubezpieczyciela OC we własnym interesie (art. 27 ust. 7 pkt 2).",
+     "o2": "Nie jest prawdą, że ochrona działa wyłącznie przy roszczeniach ubezpieczonego wobec osób trzecich: art. 27 ust. 1 pkt 2 obejmuje także obronę w postępowaniu karnym i reprezentowanie ubezpieczonego w związku z roszczeniem zgłoszonym wobec niego.",
+     "o4": "Ochrona prawna nie jest oferowana wyłącznie jako dodatek do innego ubezpieczenia majątkowego. Ustawa traktuje ją jako samodzielną grupę, a jeżeli umowa obejmuje też inne grupy, muszą być one ujęte w odrębnej części umowy z odrębną składką (art. 27 ust. 2) – można ją więc kupić jako samodzielny produkt."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 27 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 27 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 27 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 27 ust. 7 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupy 13 i 17",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002006",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Komisarz awaryjny to przedstawiciel ubezpieczyciela za granicą, który prowadzi wstępne etapy likwidacji albo całą likwidację szkód powstałych za granicą, np. w ubezpieczeniu cargo lub autocasco.",
+    "whyCorrect": "Według słownika Polskiej Izby Ubezpieczeń komisarz awaryjny to przedstawiciel ubezpieczyciela na terenie, na którym ubezpieczyciel nie prowadzi normalnie działalności – w polskich warunkach jego przedstawiciel za granicą. Odpowiada on za wstępne etapy likwidacji szkód lub za samą likwidację szkód z ubezpieczeń, gdy zdarzenie miało miejsce za granicą, np. w ubezpieczeniu ładunków w transporcie (cargo) czy autocasco. Likwidacja szkody to postępowanie, w którym ustala się okoliczności, przyczynę i rozmiar szkody oraz wysokość odszkodowania; komisarz wykonuje te czynności na miejscu, np. ogląda uszkodzony ładunek w porcie docelowym. W praktyce morskiej podobną rolę pełnią agenci sieci Lloyd's Agency, którzy świadczą niezależne usługi oględzin (surveying) i likwidacji szkód (claims adjusting) w portach i ośrodkach handlowych na całym świecie.",
+    "whyOthersWrong": {
+     "o1": "Komisarz awaryjny nie zajmuje się szkodami z ubezpieczenia maszyn od zniszczenia i awarii. Słowo „awaryjny” wiąże się z dawnym określeniem szkody w transporcie morskim (awaria), a nie z awarią maszyn; jego zadaniem jest reprezentowanie ubezpieczyciela przy szkodach powstałych za granicą.",
+     "o3": "Interpretacja ogólnych warunków ubezpieczenia nie należy do komisarza awaryjnego. Jest on przedstawicielem ubezpieczyciela do oględzin i likwidacji szkód za granicą, a spory o treść OWU rozstrzyga się np. w trybie reklamacji, przy udziale Rzecznika Finansowego lub przed sądem.",
+     "o4": "Taka instytucja istnieje: definiuje ją m.in. słownik Polskiej Izby Ubezpieczeń, a funkcję tę w praktyce pełnią wyspecjalizowani przedstawiciele, np. agenci sieci Lloyd's Agency."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń – słownik pojęć, hasło „Komisarz awaryjny”",
+      "slug": null,
+      "provision": "hasło „Komisarz awaryjny”",
+      "url": "https://piu.org.pl/glossary/komisarz-awaryjny/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Lloyd's – Lloyd's Agency Network",
+      "slug": null,
+      "provision": "opis usług sieci (marine surveying, claims adjusting)",
+      "url": "https://www.lloyds.com/resources-and-services/lloyds-agency-network",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002016",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W klasycznym układzie ubezpieczenia sprzętu elektronicznego od wszystkich ryzyk dział (sekcja) III obejmuje zwiększone (dodatkowe) koszty działalności poniesione po szkodzie w ubezpieczonym sprzęcie.",
+    "whyCorrect": "Ubezpieczenie sprzętu elektronicznego tradycyjnie dzieli się na trzy części: I – szkody materialne (rzeczowe) w samym sprzęcie, II – koszty odtworzenia danych, oprogramowania i wymiennych (zewnętrznych) nośników danych, III – zwiększone koszty działalności. Tak zbudowane są aktualne OWU kilku ubezpieczycieli: InterRisk (Dział III „Ubezpieczenie podwyższonych kosztów działalności”, § 25 – dodatkowe koszty konieczne do niezakłóconego prowadzenia działalności po szkodzie w sprzęcie objętym Działem I), Compensa (Rozdział III, § 9 – dodatkowe koszty działalności wskutek szkody materialnej w sprzęcie elektronicznym) i Allianz (Rozdział III „Ubezpieczenie kosztów dodatkowych”, § 20 – koszty użytkowania urządzeń zastępczych). Zwiększone koszty działalności to wydatki ponad zwykłe koszty, np. wynajem sprzętu zastępczego, praca w nadgodzinach czy korzystanie z zewnętrznego centrum przetwarzania danych, ponoszone po to, by firma mogła działać mimo uszkodzenia sprzętu.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczenie utraty zysku (BI – business interruption, czyli utracony zysk z powodu przerwy w działalności) nie jest standardowym działem III ubezpieczenia sprzętu elektronicznego; to odrębne ubezpieczenie lub rozszerzenie (np. w OWU WARTA C8052 występuje jako Sekcja II, a nie III).",
+     "o2": "Szkody materialne (rzeczowe) w samym sprzęcie elektronicznym to podstawowy dział I tego ubezpieczenia, a nie dział III (Dział I w OWU InterRisk, Rozdział I w OWU Compensy i Allianz).",
+     "o3": "Koszty odtworzenia danych i zewnętrznych nośników danych to dział II (Dział II OWU InterRisk „Ubezpieczenie danych, programów i nośników danych”, Rozdział II OWU Compensy i Allianz), a nie dział III."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Sprzętu Elektronicznego InterRisk TU S.A. Vienna Insurance Group (zatwierdzone uchwałą Zarządu z 6.07.2021, stosowane od 01.08.2021)",
+      "slug": null,
+      "provision": "Dział I, Dział II, Dział III (§ 25)",
+      "url": "https://interrisk.pl/wp-content/uploads/2021/09/SPRZET-ELEKTRONICZNY_od-01.08.2021.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia sprzętu elektronicznego Compensa TU S.A. VIG (zatwierdzone uchwałą Zarządu nr 14/03/2025 z 31.03.2025, w życie od 01.04.2025)",
+      "slug": null,
+      "provision": "Rozdział III, § 9 ust. 1",
+      "url": "https://www.compensa.pl/app/uploads/2025/07/ubezpieczenie_sprzetu_elektronicznego_owu_01042025.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia sprzętu elektronicznego TUiR Allianz Polska S.A. (uchwała Zarządu nr 71/2024, do umów od 16.03.2024)",
+      "slug": null,
+      "provision": "Rozdział III, § 20 ust. 1",
+      "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/duzy-biznes/sprzet-elektroniczny/owu-sprzet-elektroniczny-16-03-24.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego TUiR WARTA S.A., symbol C8052 (obowiązujące od 17.05.2026)",
+      "slug": null,
+      "provision": "Sekcja I i Sekcja II (karta produktu na początku dokumentu)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002020",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy formule CIF sprzedający organizuje i opłaca przewóz morski do portu przeznaczenia oraz musi kupić ubezpieczenie ładunku, które chroni kupującego, bo ryzyko przechodzi na kupującego już w chwili załadunku towaru na statek.",
+    "whyCorrect": "Incoterms to reguły Międzynarodowej Izby Handlowej (ICC), które w umowie sprzedaży dzielą koszty, ryzyko i obowiązki między sprzedającego a kupującego. Według ICC przy CIF – tak jak przy CFR – sprzedający płaci fracht do wskazanego portu przeznaczenia, czyli to on zawiera umowę przewozu i wybiera przewoźnika, a ryzyko przechodzi na kupującego, gdy towar znajdzie się na pokładzie statku w porcie załadunku. Dodatkowo sprzedający musi kupić ubezpieczenie ładunku co najmniej w minimalnym zakresie londyńskich klauzul ładunkowych Institute Cargo Clauses w wariancie C, chyba że strony uzgodnią szerszy zakres. Ponieważ w czasie przewozu ryzyko ponosi już kupujący, ubezpieczenie zawarte i opłacone przez sprzedającego działa na rzecz kupującego. CIF stosuje się wyłącznie w transporcie morskim i śródlądowym.",
+    "whyOthersWrong": {
+     "o2": "Opis, w którym to kupujący zawiera i opłaca ubezpieczenie na swoją rzecz, pasuje do formuł bez obowiązku ubezpieczenia po stronie sprzedającego (np. CFR czy FOB), a nie do CIF, w której ubezpieczenie kupuje sprzedający.",
+     "o3": "Przewoźnik nie jest stroną umowy sprzedaży, a reguły Incoterms nie nakładają na niego obowiązku ubezpieczenia ładunku; przy CIF ubezpieczenie zawiera i opłaca sprzedający.",
+     "o4": "CIF nie przewiduje, że każda ze stron ubezpiecza ładunek w ramach własnego interesu: obowiązek kupienia ubezpieczenia ładunku na przewóz główny spoczywa na sprzedającym. Poza tym Incoterms dotyczą umowy sprzedaży, a nie umowy przewozu."
+    },
+    "sources": [
+     {
+      "act": "ICC – Incoterms® 2020 (Międzynarodowa Izba Handlowa), opis reguł CFR i CIF",
+      "slug": null,
+      "provision": "CFR i CIF (tabela reguł Incoterms 2020)",
+      "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "U.S. International Trade Administration – Know Your Incoterms",
+      "slug": null,
+      "provision": "CIF w grupie reguł dla transportu morskiego i śródlądowego",
+      "url": "https://www.trade.gov/know-your-incoterms",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002024",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Nabywca zarejestrowanego pojazdu, którego poprzedni posiadacz nie miał OC, musi zawrzeć umowę OC już w dniu nabycia pojazdu, a jeżeli chce go tego dnia wprowadzić do ruchu – jeszcze przed wyjazdem.",
+    "whyCorrect": "Reguluje to art. 31 ust. 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK. W razie przejścia lub przeniesienia prawa własności zarejestrowanego pojazdu mechanicznego, którego posiadacz wbrew obowiązkowi nie zawarł umowy OC, nowy posiadacz jest obowiązany zawrzeć umowę OC „w dniu przejścia lub przeniesienia prawa własności pojazdu mechanicznego, ale nie później niż z chwilą wprowadzenia pojazdu mechanicznego do ruchu”. Przepis nie daje żadnego dodatkowego terminu – inaczej niż wtedy, gdy poprzedni posiadacz miał ważną umowę OC, bo ta przechodzi na nabywcę (art. 31 ust. 1). Gdy przenoszone jest samo posiadanie pojazdu (bez własności), ta sama zasada dotyczy dnia wejścia w posiadanie.",
+    "whyOthersWrong": {
+     "o2": "Ustawa nie daje nabywcy 3 dni roboczych; zgodnie z art. 31 ust. 3 umowę OC trzeba zawrzeć w dniu nabycia pojazdu, a jeżeli pojazd ma wcześniej wyjechać na drogę – najpóźniej z chwilą wprowadzenia go do ruchu.",
+     "o3": "Termin 7 dni roboczych nie występuje w art. 31 ust. 3; umowę OC trzeba zawrzeć w dniu nabycia pojazdu.",
+     "o4": "Twierdzenie, że obowiązek nadal ciąży na dotychczasowym posiadaczu (a żaden z podanych terminów nie jest właściwy), jest błędne: art. 31 ust. 3 wprost nakłada obowiązek zawarcia umowy OC na nabywcę i wyznacza mu termin – dzień nabycia pojazdu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 31 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 31 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002025",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu statku od ryzyk wojennych i strajkowych według klauzul Institute War and Strikes Clauses nie stosuje się udziału własnego – ochrona działa od pierwszej złotówki (first dollar coverage).",
+    "whyCorrect": "Institute War and Strikes Clauses Hulls-Time to londyńskie klauzule instytutowe dla ubezpieczenia statku (kadłuba) od ryzyk wojennych i strajkowych. Nie zawierają pełnej własnej treści, lecz w klauzuli 2 (Incorporation) włączają postanowienia Institute Time Clauses-Hulls 1/10/83 – z wyjątkiem wymienionych klauzul, wśród których jest klauzula 12. Klauzula 12 Institute Time Clauses-Hulls to właśnie „Deductible”, czyli udział własny (kwota potrącana z każdej szkody). Skoro postanowienie o udziale własnym nie zostało włączone do ubezpieczenia ryzyk wojennych i strajkowych, szkody z tych ryzyk pokrywa się bez potrącenia – stąd określenie first dollar coverage (pokrycie od pierwszego dolara). W zwykłym ubezpieczeniu kadłuba od ryzyk morskich udział własny natomiast obowiązuje.",
+    "whyOthersWrong": {
+     "o2": "Wspólna (wzajemna) odpowiedzialność armatora i właściciela ładunku kojarzy się z awarią wspólną (general average), czyli rozłożeniem nadzwyczajnych ofiar i kosztów poniesionych dla wspólnego ratunku na statek, ładunek i fracht; nie jest to zasada klauzul wojennych i strajkowych.",
+     "o3": "Klauzule wojenne i strajkowe nie wyłączają odpowiedzialności za zatonięcie statku: obejmują utratę lub uszkodzenie statku spowodowane m.in. wojną, porzuconymi minami i torpedami, strajkującymi czy terrorystami, a więc także jego zatonięcie z tych przyczyn.",
+     "o4": "Relatywnie wysoki udział własny to odwrotność zasady obowiązującej w tych klauzulach: postanowienie o udziale własnym (Deductible) z Institute Time Clauses-Hulls nie jest do nich włączone, więc udziału własnego się nie stosuje."
+    },
+    "sources": [
+     {
+      "act": "Institute War and Strikes Clauses – Hulls-Time (reprodukcja tekstu klauzul)",
+      "slug": null,
+      "provision": "klauzula 1 (Perils), klauzula 2 (Incorporation)",
+      "url": "https://masterasuransi.blogspot.com/2025/07/institute-war-and-strikes-clauses.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Institute Time Clauses (Hulls) 1.10.83 – tekst udostępniony przez MAPFRE Sigorta",
+      "slug": null,
+      "provision": "klauzula 12 (Deductible)",
+      "url": "https://www.mapfre.com.tr/insurance-en/media/institutetimeclauses.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Institute Time Clauses – Hulls 1/11/95, klauzule wzorcowe udostępnione przez PZU S.A.",
+      "slug": null,
+      "provision": "klauzula 12 (Deductible)",
+      "url": "https://pzu.pl/_fileserver/item/1508823",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002026",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ciężki sprzęt budowlany (maszyny budowlane) ubezpiecza się przede wszystkim w dedykowanej polisie maszyn i sprzętu budowlanego (CPM – Contractor's Plant and Machinery), niezależnie od konkretnej budowy.",
+    "whyCorrect": "CPM (Contractor's Plant and Machinery) to ubezpieczenie maszyn i urządzeń budowlanych wykonawcy od szkód, które chroni je w miejscu pracy, w tym na placu budowy, bez względu na to, przy jakiej inwestycji są używane. Przykładowo OWU Maszyn i Urządzeń budowlanych WARTA (symbol C8032, obowiązujące od 17.05.2026) w § 3 ust. 1 wskazują jako przedmiot ubezpieczenia maszyny budowlane i urządzenia budowlane, a OWU ubezpieczenia maszyn i sprzętu budowlanego od uszkodzeń PZU (§ 2 pkt 1) definiują maszyny budowlane jako ciężkie urządzenia techniczne wykorzystywane do prac budowlanych, np. koparki, ładowarki, żurawie. To jedyna z wymienionych polis, której podstawowym przedmiotem jest sam sprzęt budowlany. Polisy budowlano-montażowe (CAR i EAR) mogą wprawdzie objąć maszyny budowlane, ale tylko jako mienie dodatkowe, pod warunkiem ubezpieczenia samych robót (w OWU WARTA C8392 § 3 ust. 2 – jednocześnie, w OWU CAR/EAR PZU § 3 ust. 2 – jednocześnie lub wcześniej).",
+    "whyOthersWrong": {
+     "o1": "Polisa ryzyk montażowych (EAR – Erection All Risks) chroni przede wszystkim montowane maszyny, urządzenia i instalacje; maszyny budowlane wykonawcy można do niej dołączyć tylko jako mienie dodatkowe, pod warunkiem ubezpieczenia także prac montażowych, więc nie jest to właściwa podstawowa polisa dla ciężkiego sprzętu.",
+     "o2": "Ubezpieczenie opóźnienia oddania inwestycji (DSU – Delay in Start-Up) chroni inwestora przed utratą przyszłego zysku z powodu opóźnienia uruchomienia obiektu wskutek szkody w robotach (np. Sekcja III OWU WARTA C8392); nie obejmuje szkód rzeczowych w sprzęcie budowlanym.",
+     "o3": "Polisa ryzyk budowlanych (CAR – Contractors' All Risks) obejmuje przede wszystkim roboty budowlane; maszyny budowlane mogą być do niej dołączone wyłącznie jako dodatkowy przedmiot ubezpieczenia, pod warunkiem ubezpieczenia także robót (np. § 3 ust. 2 OWU WARTA C8392). Produktem przeznaczonym dla ciężkiego sprzętu jest CPM."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń budowlanych TUiR WARTA S.A., symbol C8032 (obowiązujące od 17.05.2026)",
+      "slug": null,
+      "provision": "§ 3 ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Maszyn_i_urzadzen_budowlanych_C8032.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia maszyn i sprzętu budowlanego od uszkodzeń PZU S.A. (wersja do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 2 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1513653",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia ryzyk budowy – montażu TUiR WARTA S.A., symbol C8392 (obowiązujące od 17.05.2026)",
+      "slug": null,
+      "provision": "Sekcja I, § 3 ust. 1 pkt 3 i ust. 2; Sekcja III (utrata przyszłego zysku inwestora)",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Ryzyk_budowu-montazu_C8392.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia wszystkich ryzyk budowlano-montażowych (CAR/EAR) PZU S.A. (wersja do ofert od 15.09.2018)",
+      "slug": null,
+      "provision": "§ 3 ust. 1 pkt 3 i ust. 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1513636",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002030",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Automatyczne zawarcie następnej umowy na kolejne 12 miesięcy, gdy ubezpieczający nie wypowie umowy najpóźniej dzień przed upływem jej okresu, dotyczy wszystkich trzech ubezpieczeń obowiązkowych: OC posiadaczy pojazdów mechanicznych, OC rolników i ubezpieczenia budynków rolniczych.",
+    "whyCorrect": "Ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK zawiera tę samą konstrukcję w trzech przepisach: art. 28 ust. 1 (OC posiadaczy pojazdów mechanicznych), art. 46 ust. 1 (OC rolników) i art. 62 ust. 1 (ubezpieczenie budynków rolniczych). Jeżeli posiadacz pojazdu albo rolnik nie powiadomi na piśmie zakładu ubezpieczeń o wypowiedzeniu umowy najpóźniej na jeden dzień przed upływem okresu 12 miesięcy, na który ją zawarto, uważa się, że została zawarta następna umowa na kolejne 12 miesięcy. Od tej zasady są wyjątki, np. gdy nie zapłacono w całości składki za mijający okres (art. 28 ust. 2). Zakład ubezpieczeń potwierdza zawarcie następnej umowy dokumentem ubezpieczenia w ciągu 14 dni (ust. 1a tych artykułów), z wyjątkiem umów zawieranych w trybie negocjacji z przedsiębiorcą (ust. 1f).",
+    "whyOthersWrong": {
+     "o1": "Zasada nie dotyczy wyłącznie OC posiadaczy pojazdów mechanicznych (art. 28 ust. 1) – identyczne przepisy obejmują OC rolników (art. 46 ust. 1) i ubezpieczenie budynków rolniczych (art. 62 ust. 1).",
+     "o2": "Zasada nie dotyczy wyłącznie OC rolników (art. 46 ust. 1) – stosuje się ją również do OC posiadaczy pojazdów mechanicznych (art. 28 ust. 1) i do ubezpieczenia budynków rolniczych (art. 62 ust. 1).",
+     "o3": "Ubezpieczenie budynków rolniczych (art. 62 ust. 1) nie jest jedynym przypadkiem – automatyczne zawarcie następnej umowy obejmuje też OC posiadaczy pojazdów mechanicznych (art. 28 ust. 1) i OC rolników (art. 46 ust. 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 28 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 28 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 46 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 62 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 28 ust. 1a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 28 ust. 1f",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 46 ust. 1a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 46 ust. 1f",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 62 ust. 1a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 62 ust. 1f",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

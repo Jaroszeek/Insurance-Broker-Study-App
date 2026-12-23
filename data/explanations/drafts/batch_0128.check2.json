@@ -1,0 +1,37 @@
+{
+ "batch": 128,
+ "results": [
+  {
+   "id": "q_001194",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o1 poprawna. whyCorrect: (1) 'niedoubezpieczeniem, czyli proporcjonalnym zmniejszeniem odszkodowania' to błędna definicja: niedoubezpieczenie to suma ubezpieczenia niższa od wartości, a proporcjonalna redukcja następuje tylko, gdy przewidują ją warunki (IMIA WGP 105 (17), s. 5: 'some policy wordings contain such provisions'). (2) 'jest wyjątkiem, na który muszą się zgodzić m.in. finansujący' zawyża źródło (s. 3: 'often dependent upon approval').",
+   "suggestedFix": "Zdanie o limicie: 'Umowy o roboty budowlane zwykle wymagają ubezpieczenia pełnej wartości kontraktu, a ubezpieczenie na pierwsze ryzyko lub z limitem często wymaga zgody m.in. finansujących.' Ostatnie zdanie: 'Zaniżenie sumy grozi niedoubezpieczeniem, a jeśli warunki przewidują zasadę proporcji, także proporcjonalnym zmniejszeniem odszkodowania.'"
+  },
+  {
+   "id": "q_001198",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001199",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o1 obroniona, ale: (1) przesłankę 'koszt ratunku przewyższa wartość uratowanego statku' przypisano do s. 60(1) MIA; wynika ona z s. 60(2)(i)(b) i dotyczy przypadku, gdy ubezpieczony został pozbawiony posiadania statku. whyCorrect tego przepisu w ogóle nie omawia. (2) whyOthersWrong o2 twierdzi bez zastrzeżeń, że to szkoda konstrukcyjna, a w ITC Hulls kl. 19.2 koszt ratunku i/lub naprawy musi przekroczyć wartość ubezpieczoną, więc sama nadwyżka ponad wartość uratowanego statku nie wystarcza.",
+   "suggestedFix": "W whyCorrect wskazać s. 60(2)(i)(b): 'gdy ubezpieczony został pozbawiony posiadania statku, a koszt jego odzyskania przewyższyłby wartość po odzyskaniu' i zaznaczyć, że warianty z pytania to uproszczone ujęcie przesłanek MIA, a według ITC Hulls (kl. 19.2) koszt ratunku i/lub naprawy musi przekroczyć wartość ubezpieczoną. W whyOthersWrong o2: '...jest przesłanką z MIA 1906 (sekcja 60 ust. 2 pkt (i)); w klauzulach ITC Hulls próg stanowi jednak wartość ubezpieczona. Nie jest to jedyna przesłanka...'. W o4 sekcja 60 ust. 1 zostaje."
+  },
+  {
+   "id": "q_001203",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "batch": 144,
+ "results": [
+  {
+   "id": "q_001397",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Odpowiedź i cytaty (Warta C8182 § 13 ust. 8–9, C8052 § 7 ust. 11, PZU § 19 ust. 13) potwierdzone. Drobiazgi: w o1 zdanie 'Leeway nie wskazuje kwoty szkody' jest zbyt kategoryczne (wg notatek autora część klauzul Leeway łączy tolerancję wartości z progiem szkody); zasada proporcji w Warcie dotyczy też sum zmiennych.",
+   "suggestedFix": "o1: 'W typowym ujęciu Leeway nie określa wysokości szkody, tylko...'."
+  },
+  {
+   "id": "q_001398",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect podaje OWU Warty C8182 § 13 ust. 8 i Generali ust. 6.2.1 jako podstawę wyniku 10 000 zł, a według tych samych OWU (Warta § 13 ust. 9 pkt 3; Generali ust. 6.2.2 pkt 4) szkoda 15 000 zł (do 50 000 zł) nie podlega proporcji i wypłata wyniosłaby 15 000 zł. Tekst (o2 wspomina tylko ogólnie o 'drobnych szkodach', bez progu) tego nie ujawnia.",
+   "suggestedFix": "Dodać wprost: zadanie sprawdza ogólną zasadę proporcji przy braku wyłączeń; w obecnych OWU Warty C8182 i Generali szkód do 50 000 zł się nie redukuje, więc przy takiej umowie należałoby się 15 000 zł."
+  },
+  {
+   "id": "q_001402",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "o3: reprezentant do spraw roszczeń przedstawiony bez ograniczenia zakresu; art. 3 ust. 1 pkt 36 udu i art. 81 ustawy o ubezpieczeniach obowiązkowych dotyczą wyłącznie OC posiadaczy pojazdów mechanicznych (bez OC przewoźnika). o2: nawias '(wspólne poniesienie strat poświęconych dla ratowania statku i ładunku)' zniekształca definicję z art. 250 § 1 k.m.",
+   "suggestedFix": "o3: '...np. reprezentant do spraw roszczeń w ubezpieczeniu OC posiadaczy pojazdów mechanicznych'. o2: awaria wspólna to nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie dla ratowania statku, ładunku i frachtu ze wspólnego niebezpieczeństwa (art. 250 § 1 k.m.)."
+  },
+  {
+   "id": "q_001406",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "whyCorrect uzasadnia pominięcie pozostałości tym, że szkoda 29 mln przekracza 24 mln, i podaje 24 mln jako pewne. PZU § 19 ust. 2 pkt 2 i Warta § 13 ust. 7 pkt 1 każą pomniejszyć odszkodowanie o pozostałości (24 − 1 = 23 mln, brak takiej opcji); tylko Generali ust. 8.8 ma próg 10%. Rozumowanie jest błędne, a zależność od OWU ukryta przed uczącym się.",
+   "suggestedFix": "Usunąć uzasadnienie z porównaniem 29 mln > 24 mln. Napisać: 24 mln to wartość rzeczywista; część OWU (PZU, Warta) dodatkowo potrąca pozostałości (dałoby 23 mln, takiej odpowiedzi nie ma), inne (Generali) tylko gdy przekraczają 10% wartości mienia; spośród podanych wariantów najbliższy zasadom jest 24 mln."
+  },
+  {
+   "id": "q_001440",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001446",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001459",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Sporna odpowiedź przedstawiona jako pewna: summary i o1 ('przypisuje się przede wszystkim wyeliminowanie ubytków') nie mają oparcia poza jednym artykułem poradnikowym, który nie odnosi tego do ubezpieczeń transportowych jako takich; OWU cargo wyłączają ubytki naturalne odrębnym wyłączeniem. Błędny cytat: Generali cargo § 2 pkt 10 definiuje franszyzę redukcyjną tylko jako kwotę (nie 'kwotę lub procent').",
+   "suggestedFix": "Napisać, że franszyza redukcyjna to ogólny mechanizm pomniejszania odszkodowania; wg klucza KNF w transporcie ma odsiewać ubytki naturalne i szkody z natury ładunku (dziś OWU cargo wyłączają je także wprost). Usunąć 'przypisuje się przede wszystkim'. Definicję 'kwota lub procent' przypisać tylko Warcie."
+  },
+  {
+   "id": "q_001469",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001473",
+   "ok": false,
+   "severity": "critical",
+   "answerUncertain": true,
+   "problems": "Fałszywa reguła ogólna: 'Bez dodatkowej klauzuli OWU ograniczają odszkodowanie' do części WKB odpowiadającej stopniowi uszkodzenia, a w o2 'odszkodowanie za szkodę częściową nie może przekroczyć' 100 000 zł. To reguła z OWU Chubb § 19 ust. 3. Warta C8182 § 13 ust. 2 i ust. 9 pkt 4 oraz C8052 § 7 ust. 11 pkt 1 płacą przy WKB pełny koszt naprawy bez proporcji, jeśli suma = wartość ewidencyjna (350 000 zł bez klauzuli); także cytowany webinar Warty wskazuje brak zasady proporcji przy szkodach częściowych w WKB.",
+   "suggestedFix": "Napisać, że bez klauzuli wynik zależy od OWU (np. Chubb ogranicza do części WKB odpowiadającej stopniowi uszkodzenia: 90 000 zł; Warta przy sumie równej wartości ewidencyjnej płaci pełny koszt: 350 000 zł; starsze OWU stosowały proporcję WKB/WO: 170 000 zł), a wariant z klauzulą likwidacyjną daje 350 000 zł niezależnie od tych różnic. W o2 i o1 przypisać reguły konkretnym OWU."
+  },
+  {
+   "id": "q_001481",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "'łączna wartość, a więc i suma ubezpieczenia wyposażenia' to założenie (wyposażenie ubezpieczone na pełną wartość), sformułowane jak wynikanie.",
+   "suggestedFix": "'Przy założeniu, że wyposażenie ubezpieczono na pełną wartość co najmniej 40 000 zł...'."
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "batch": 122,
+ "questions": [
+  {
+   "id": "q_001098",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczyciel zwraca celowe koszty ratowania przedmiotu ubezpieczenia w granicach sumy ubezpieczenia, nawet gdy ratowanie okazało się bezskuteczne.",
+    "whyCorrect": "Art. 826 § 1 Kodeksu cywilnego nakłada na ubezpieczającego obowiązek użycia dostępnych mu środków w celu ratowania przedmiotu ubezpieczenia oraz zapobieżenia szkodzie lub zmniejszenia jej rozmiarów. W zamian art. 826 § 4 zobowiązuje ubezpieczyciela do zwrotu kosztów zastosowania tych środków „w granicach sumy ubezpieczenia”, jeżeli środki były celowe, czyli rozsądne i zmierzające do ograniczenia szkody, chociażby okazały się bezskuteczne. Suma ubezpieczenia to kwota w umowie, która co do zasady stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1). Umowa lub ogólne warunki ubezpieczenia (OWU) mogą przewidywać rozwiązanie korzystniejsze dla ubezpieczającego, ale regułą ustawową jest właśnie granica sumy ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Kodeks nie każe zwracać tych kosztów bez względu na sumę ubezpieczenia: art. 826 § 4 wprost ogranicza zwrot do granic sumy ubezpieczenia. Wyższy zwrot jest możliwy tylko wtedy, gdy przewiduje go umowa lub OWU jako postanowienie korzystniejsze dla ubezpieczającego.",
+     "o3": "Kodeks cywilny nie przewiduje limitu 10% sumy ubezpieczenia. Takie ograniczenie byłoby mniej korzystne dla ubezpieczającego niż art. 826 § 4, a od tego przepisu umowa może odbiegać tylko na korzyść ubezpieczającego (art. 826 § 4 zd. 2, art. 807 § 1).",
+     "o4": "Limit 20% sumy ubezpieczenia nie wynika z Kodeksu cywilnego. Ustawową granicą zwrotu jest cała suma ubezpieczenia, a umowa nie może jej zawęzić na niekorzyść ubezpieczającego (art. 826 § 4, art. 807 § 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 826 § 1 i § 4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 807 § 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 826 § 1, § 4 (zd. 1 i 2), art. 824 § 1 i art. 807 § 1 KC (t.j. Dz.U. 2026 poz. 795) brzmią tak, jak podano. Są w mocy, bo jedyna późniejsza zmiana KC (Dz.U. 2026 poz. 507, od 2028-11-01) dotyczy tylko art. 860. Odpowiedź zgodna z kluczem KNF. Drobna kosmetyka: „celowe koszty” w summary to skrót; przepis mówi o kosztach celowych środków."
+    }
+   }
+  },
+  {
+   "id": "q_001100",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wskazanie uprawnionego (uposażonego) staje się bezskuteczne, jeżeli zmarł on przed śmiercią ubezpieczonego.",
+    "whyCorrect": "Art. 832 § 1 Kodeksu cywilnego stanowi, że wskazanie uprawnionego do otrzymania sumy ubezpieczenia staje się bezskuteczne, jeżeli uprawniony zmarł przed śmiercią ubezpieczonego albo umyślnie przyczynił się do jego śmierci. Uprawniony, potocznie uposażony, to osoba wskazana w umowie ubezpieczenia na życie do odebrania świadczenia po śmierci ubezpieczonego. Jeżeli w chwili śmierci ubezpieczonego nie ma żadnej osoby uprawnionej, suma ubezpieczenia przypada najbliższej rodzinie ubezpieczonego w kolejności ustalonej w OWU, chyba że umówiono się inaczej (art. 832 § 2). Ubezpieczający może też w każdej chwili wskazać nowego uprawnionego (art. 831 § 1).",
+    "whyOthersWrong": {
+     "o2": "Wskazanie nie pozostaje skuteczne, lecz staje się bezskuteczne (art. 832 § 1), więc spadkobiercy zmarłego uposażonego nie wchodzą w jego miejsce. Prawo do sumy ubezpieczenia nie przechodzi w drodze dziedziczenia po uposażonym.",
+     "o3": "Wskazanie zmarłego uposażonego jest bezskuteczne, a nie skuteczne. Najbliższa rodzina ubezpieczonego otrzymuje sumę na podstawie art. 832 § 2 tylko wtedy, gdy w chwili śmierci ubezpieczonego nie ma żadnej osoby uprawnionej, i to w kolejności z OWU, a nie jako „następca” zmarłego uposażonego.",
+     "o4": "Śmierć uposażonego nie powoduje wygaśnięcia ochrony ubezpieczeniowej, bo ubezpieczony nadal żyje i umowa trwa. Skutek dotyczy wyłącznie wskazania uprawnionego (art. 832 § 1), które ubezpieczający może zmienić w każdym czasie (art. 831 § 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 832 § 1 i § 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 831 § 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź i art. 832 § 1–2 KC są poprawne. Nieścisłość 1: zdanie „Ubezpieczający może też w każdej chwili wskazać nowego uprawnionego (art. 831 § 1)” i analogiczne zdanie w o4 powtarzają art. 831 § 1, ale pomijają § 1[1]. Przy umowie na cudzy rachunek (np. grupowe ubezpieczenie na życie) wymaga to uprzedniej zgody ubezpieczonego, a OWU mogą przyznać to uprawnienie samemu ubezpieczonemu. Ta reguła jest osobnym pytaniem egzaminacyjnym (q_001161). Nieścisłość 2: definicja „osoba wskazana w umowie” jest za wąska, bo wskazania można dokonać także później, jednostronnym oświadczeniem."
+    }
+   }
+  },
+  {
+   "id": "q_001120",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na cudzy rachunek roszczenie o zapłatę składki przysługuje ubezpieczycielowi wyłącznie przeciwko ubezpieczającemu.",
+    "whyCorrect": "Umowa na cudzy rachunek to umowa, którą ubezpieczający zawiera w interesie innej osoby, czyli ubezpieczonego (art. 808 § 1 Kodeksu cywilnego). Art. 808 § 2 zd. 1 stanowi wprost, że roszczenie o zapłatę składki przysługuje ubezpieczycielowi „wyłącznie przeciwko ubezpieczającemu”. Ubezpieczony nie jest stroną umowy, więc nie odpowiada za składkę, choć ubezpieczyciel może podnosić wobec niego zarzuty mające wpływ na swoją odpowiedzialność (art. 808 § 2 zd. 2). Ubezpieczony ma natomiast prawo żądać świadczenia bezpośrednio od ubezpieczyciela (art. 808 § 3).",
+    "whyOthersWrong": {
+     "o2": "Przepisy nie przewidują solidarnej odpowiedzialności ubezpieczonego za składkę, a słowo „wyłącznie” w art. 808 § 2 ją wyklucza. Odpowiedzialność solidarna, czyli taka, w której wierzyciel może żądać całości od każdego z dłużników, musi wynikać z ustawy lub umowy, a tu ustawa stanowi odwrotnie.",
+     "o3": "To, że ubezpieczony jest znany co do tożsamości lub musi być imiennie wskazany, bo jest to konieczne do określenia przedmiotu ubezpieczenia (art. 808 § 1 zd. 2), nie czyni go dłużnikiem składki. Również w takim wypadku zapłaty składki można żądać wyłącznie od ubezpieczającego.",
+     "o4": "Zgoda ubezpieczonego na objęcie go ochroną nie powoduje, że odpowiada on za składkę. Art. 808 § 2 nie zawiera takiego wyjątku, a roszczenie o składkę zawsze przysługuje wyłącznie przeciwko ubezpieczającemu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1–3",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 808 § 1–3 KC zgadza się co do słowa („wyłącznie przeciwko ubezpieczającemu”). Opis solidarności zgadza się z art. 369 KC („z ustawy lub z czynności prawnej”; w tekście „z ustawy lub umowy” – wystarczające uproszczenie). Uzasadnienia dla wszystkich trzech błędnych odpowiedzi są poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_001122",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Objęcie ubezpieczeniem okresu sprzed zawarcia umowy jest bezskuteczne, jeżeli którakolwiek ze stron wiedziała (lub mogła się dowiedzieć), że wypadek zaszedł albo że odpadła możliwość jego zajścia w tym okresie.",
+    "whyCorrect": "Art. 806 § 2 Kodeksu cywilnego dotyczy tzw. ochrony wstecznej, czyli objęcia ubezpieczeniem okresu poprzedzającego zawarcie umowy. Takie objęcie jest bezskuteczne, jeżeli w chwili zawarcia umowy którakolwiek ze stron wiedziała lub przy zachowaniu należytej staranności mogła się dowiedzieć, że wypadek zaszedł lub że odpadła możliwość jego zajścia w tym okresie. Wiedza ubezpieczającego, że wypadek w okresie wstecznym nie mógł się zdarzyć, mieści się w tej hipotezie. Sankcja dotyczy tylko okresu sprzed zawarcia umowy: umowa w pozostałym zakresie, czyli na okres po jej zawarciu, pozostaje ważna i skuteczna.",
+    "whyOthersWrong": {
+     "o1": "Nieważność całej umowy przewiduje art. 806 § 1 tylko wtedy, gdy zajście przewidzianego w umowie wypadku w ogóle nie jest możliwe. Tu niemożliwy był wypadek jedynie w okresie wstecznym, więc art. 806 § 2 przewiduje łagodniejszą sankcję: bezskuteczność objęcia ochroną tego okresu.",
+     "o2": "Umowa nie jest nieważna, a przepisy o umowie ubezpieczenia nie przewidują tu jej „konwalidacji”, czyli uzdrowienia przez zgodę ubezpieczyciela. Skutek wynika z mocy ustawy: bezskuteczne jest tylko objęcie ochroną okresu sprzed zawarcia umowy (art. 806 § 2).",
+     "o4": "Bezskuteczność nie dotyczy całej umowy ani nie działa tylko wobec ubezpieczyciela. Art. 806 § 2 odnosi ją wyłącznie do objęcia ubezpieczeniem okresu poprzedzającego zawarcie umowy, a ochrona na okres po zawarciu umowy pozostaje skuteczna."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 806 § 1 i § 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź i art. 806 § 1–2 KC są poprawne; whyCorrect cytuje przepis w pełni. Summary skraca przesłankę do „(lub mogła się dowiedzieć)” i gubi kryterium „przy zachowaniu należytej staranności”."
+    }
+   }
+  },
+  {
+   "id": "q_001127",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Na ubezpieczyciela nie przechodzą roszczenia ubezpieczającego przeciwko osobom, z którymi pozostaje on we wspólnym gospodarstwie domowym, chyba że sprawca wyrządził szkodę umyślnie.",
+    "whyCorrect": "Regres ubezpieczeniowy (subrogacja) polega na tym, że po wypłacie odszkodowania roszczenie ubezpieczającego przeciwko sprawcy szkody przechodzi z mocy prawa na ubezpieczyciela do wysokości wypłaty (art. 828 § 1 Kodeksu cywilnego). Art. 828 § 2 wyłącza to przejście, gdy sprawcą jest osoba, z którą ubezpieczający pozostaje we wspólnym gospodarstwie domowym, chyba że sprawca wyrządził szkodę umyślnie. Celem jest ochrona ubezpieczającego: regres przeciwko domownikowi uderzałby pośrednio w budżet jego własnego gospodarstwa. Zasadę tę stosuje się odpowiednio do ubezpieczenia na cudzy rachunek (art. 828 § 3).",
+    "whyOthersWrong": {
+     "o1": "Kodeks nie wyłącza regresu wobec konsumentów. Sprawca szkody, który jest konsumentem, podlega regresowi tak jak każda inna osoba trzecia odpowiedzialna za szkodę (art. 828 § 1).",
+     "o2": "Bycie osobą fizyczną nie chroni przed regresem. Roszczenia przechodzą na ubezpieczyciela przeciwko każdej osobie trzeciej odpowiedzialnej za szkodę, a jedynym ustawowym wyjątkiem są domownicy ubezpieczającego działający nieumyślnie (art. 828 § 2).",
+     "o4": "Kryterium z art. 828 § 2 to wspólne gospodarstwo domowe, a nie pokrewieństwo. Członek najbliższej rodziny, który mieszka i gospodaruje osobno, nie jest chroniony przed regresem, a domownik niespokrewniony jest chroniony."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 828 § 1–3",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź i art. 828 § 1–3 KC są poprawne. Nieścisłości: (1) whyCorrect definiuje regres jako przejście roszczenia „przeciwko sprawcy szkody”. Art. 828 § 1 mówi o „osobie trzeciej odpowiedzialnej za szkodę”, a nie musi to być sprawca (np. odpowiedzialność za cudze czyny). Pominięto też zastrzeżenie „jeżeli nie umówiono się inaczej”. (2) W o2 „jedynym ustawowym wyjątkiem są domownicy ubezpieczającego” to sformułowanie zbyt kategoryczne: przez § 3 chronieni są też domownicy ubezpieczonego przy umowie na cudzy rachunek, a umowa może inaczej uregulować przejście roszczeń."
+    }
+   }
+  },
+  {
+   "id": "q_001156",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Domniemanie, że wypadek jest skutkiem niepodanych okoliczności, działa tylko wtedy, gdy obowiązek ich podania naruszono z winy umyślnej.",
+    "whyCorrect": "Art. 815 § 1 Kodeksu cywilnego zobowiązuje ubezpieczającego do podania wszystkich znanych mu okoliczności, o które ubezpieczyciel pytał w formularzu oferty albo przed zawarciem umowy w innych pismach. Według art. 815 § 3 zd. 1 ubezpieczyciel nie odpowiada za skutki okoliczności, które z naruszeniem tego obowiązku nie zostały mu podane. Art. 815 § 3 zd. 2 dodaje, że jeżeli do naruszenia doszło z winy umyślnej, w razie wątpliwości przyjmuje się, że wypadek i jego następstwa są skutkiem tych okoliczności. To domniemanie zwalnia ubezpieczyciela z obowiązku wykazania związku przyczynowego między zatajoną okolicznością a wypadkiem, ale tylko przy umyślnym zatajeniu.",
+    "whyOthersWrong": {
+     "o1": "Domniemanie ma zastosowanie: art. 815 § 3 zd. 2 przewiduje je wprost dla naruszenia obowiązku informacyjnego z winy umyślnej. Nie można więc powiedzieć, że nie stosuje się go nigdy.",
+     "o3": "Wina obejmuje także niedbalstwo, a ustawa wiąże domniemanie wyłącznie z winą umyślną. Przy nieumyślnym niepodaniu okoliczności działa tylko ogólna reguła art. 815 § 3 zd. 1, więc ubezpieczyciel musi wykazać, że wypadek jest skutkiem niepodanej okoliczności.",
+     "o4": "Art. 815 § 3 nie uzależnia domniemania od tego, czy okoliczność wpływa na wysokość składki. Decyduje wyłącznie umyślność naruszenia obowiązku podania okoliczności, o które pytał ubezpieczyciel."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 815 § 1 i § 3",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 815 § 1 i § 3 (zd. 1 i 2) KC opisano wiernie. Domniemanie jest związane wyłącznie z winą umyślną. Uzasadnienia dla wszystkich trzech błędnych odpowiedzi są poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_001160",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy dokument ubezpieczenia odbiega od oferty na niekorzyść ubezpieczającego, ubezpieczyciel musi zwrócić mu na to uwagę na piśmie i wyznaczyć co najmniej 7-dniowy termin na sprzeciw.",
+    "whyCorrect": "Art. 811 § 1 Kodeksu cywilnego nakazuje ubezpieczycielowi, który w odpowiedzi na ofertę doręcza dokument ubezpieczenia (np. polisę) z postanowieniami mniej korzystnymi niż oferta, zwrócić ubezpieczającemu na to uwagę na piśmie przy doręczeniu dokumentu i wyznaczyć mu co najmniej 7-dniowy termin do zgłoszenia sprzeciwu. Jeżeli ubezpieczyciel tego nie zrobi, zmiany na niekorzyść ubezpieczającego są nieskuteczne, a umowa jest zawarta zgodnie z warunkami oferty. W braku sprzeciwu umowa dochodzi do skutku zgodnie z treścią dokumentu następnego dnia po upływie terminu na sprzeciw (art. 811 § 2).",
+    "whyOthersWrong": {
+     "o1": "Przepis nie nakłada obowiązku obniżenia składki. Ochrona ubezpieczającego polega na pisemnym zwróceniu uwagi na różnice i możliwości zgłoszenia sprzeciwu (art. 811 § 1).",
+     "o3": "Art. 811 § 1 wymaga wyznaczenia terminu do sprzeciwu, a nie pouczenia o prawie odstąpienia od umowy. Prawo odstąpienia to odrębna instytucja z art. 812 § 4, związana z umowami zawartymi na okres dłuższy niż 6 miesięcy.",
+     "o4": "Ustawa nie każe pouczać o możliwości ubezpieczenia się na warunkach oferty za dodatkową składką. Jeśli ubezpieczyciel nie dopełni obowiązku z art. 811 § 1, umowa i tak jest zawarta na warunkach oferty, bez żadnej dopłaty."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 811 § 1 i § 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 811 § 1–2 i art. 812 § 4 KC zgadzają się z tekstem. „Co najmniej 7-dniowy termin” podano poprawnie; opcja „7 dni” to uproszczenie z klucza KNF. Uzasadnienia dla wszystkich trzech błędnych odpowiedzi są poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_001161",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na życie na cudzy rachunek uposażonego wskazuje ubezpieczający, ale potrzebuje do tego uprzedniej zgody ubezpieczonego.",
+    "whyCorrect": "Art. 831 § 1 Kodeksu cywilnego przyznaje ubezpieczającemu prawo wskazania jednej lub więcej osób uprawnionych do otrzymania sumy ubezpieczenia w razie śmierci ubezpieczonego (uposażonych) oraz zmiany lub odwołania tego wskazania w każdym czasie. Art. 831 § 1[1] stanowi, że w razie zawarcia umowy na cudzy rachunek do wykonywania tych uprawnień konieczna jest uprzednia zgoda ubezpieczonego. Dlatego co do zasady wskazanie uposażonego to oświadczenie ubezpieczającego złożone za uprzednią zgodą ubezpieczonego. Wyjątek: umowa lub OWU mogą przewidywać, że ubezpieczony wykonuje te uprawnienia samodzielnie.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie wymaga wspólnego oświadczenia obu osób. Oświadczenie składa ubezpieczający, a ubezpieczony musi jedynie wcześniej wyrazić zgodę (art. 831 § 1 i § 1[1]).",
+     "o3": "Samo oświadczenie ubezpieczającego wystarcza tylko przy ubezpieczeniu na własny rachunek. Przy umowie na cudzy rachunek art. 831 § 1[1] wymaga uprzedniej zgody ubezpieczonego, niezależnie od tego, kto finansuje składkę.",
+     "o4": "Samodzielne wskazanie uposażonego przez ubezpieczonego jest wyjątkiem, możliwym tylko wtedy, gdy przewiduje to umowa lub OWU (art. 831 § 1[1] zd. 2). Pytanie dotyczy zasady, a zasadą jest oświadczenie ubezpieczającego za uprzednią zgodą ubezpieczonego."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 831 § 1 i § 1[1]",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź i art. 831 § 1 i § 1[1] KC są poprawne. Drobna nieścisłość cytowania w o4: „art. 831 § 1[1] zd. 2”. § 1[1] to jedno zdanie, a wyjątek dla ubezpieczonego jest w części po średniku."
+    }
+   }
+  },
+  {
+   "id": "q_001173",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przedsiębiorca może odstąpić od umowy ubezpieczenia zawartej na okres dłuższy niż 6 miesięcy w terminie 7 dni od dnia jej zawarcia.",
+    "whyCorrect": "Art. 812 § 4 Kodeksu cywilnego daje ubezpieczającemu prawo odstąpienia od umowy ubezpieczenia zawartej na okres dłuższy niż 6 miesięcy. Termin wynosi 30 dni, a gdy ubezpieczającym jest przedsiębiorca – 7 dni od dnia zawarcia umowy. Umowa roczna spełnia warunek okresu dłuższego niż 6 miesięcy, a ubezpieczającym jest przedsiębiorca, więc ma on 7 dni od dnia zawarcia umowy. Rodzaj ubezpieczenia (tu mienia od wszystkich ryzyk) nie ma znaczenia. Odstąpienie nie zwalnia z obowiązku zapłaty składki za okres, w którym ubezpieczyciel udzielał ochrony.",
+    "whyOthersWrong": {
+     "o1": "Kodeks nie przewiduje 3-dniowego terminu odstąpienia od umowy ubezpieczenia. Dla przedsiębiorcy art. 812 § 4 przewiduje 7 dni od dnia zawarcia umowy.",
+     "o3": "Termin z art. 812 § 4 biegnie od dnia zawarcia umowy, a nie od dnia opłacenia składki, i nie wynosi 14 dni. Dla przedsiębiorcy to 7 dni.",
+     "o4": "Termin 30 dni dotyczy ubezpieczających, którzy nie są przedsiębiorcami (np. konsumentów). Dla przedsiębiorcy art. 812 § 4 skraca go do 7 dni."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 4",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 812 § 4 KC: 30 dni, a dla przedsiębiorcy 7 dni od dnia zawarcia umowy przy umowie na okres dłuższy niż 6 miesięcy. Zdanie o składce za okres ochrony też jest zgodne z przepisem. Uzasadnienia dla wszystkich trzech błędnych odpowiedzi są poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_001186",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczyciel musi potwierdzić zawarcie umowy dokumentem ubezpieczenia, ale Kodeks cywilny nie wyznacza terminu jego wystawienia.",
+    "whyCorrect": "Art. 809 § 1 Kodeksu cywilnego stanowi tylko, że ubezpieczyciel jest zobowiązany potwierdzić zawarcie umowy dokumentem ubezpieczenia (np. polisą), bez wskazania terminu. Art. 809 § 2 dodaje, że w razie wątpliwości umowę uważa się za zawartą z chwilą doręczenia tego dokumentu ubezpieczającemu, czyli osobie zawierającej umowę (z zastrzeżeniem wyjątku z art. 811). Termin 14 dni od zawarcia umowy na takie potwierdzenie przewiduje ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK, gdy obowiązkowe OC posiadaczy pojazdów, OC rolników lub ubezpieczenie budynków rolniczych zostaje automatycznie zawarte na kolejne 12 miesięcy, z wyjątkiem umów zawieranych w trybie negocjacji z przedsiębiorcą (art. 28 ust. 1a i 1f, art. 46 ust. 1a i 1f, art. 62 ust. 1a i 1f). Dla ubezpieczeń dobrowolnych przepisy takiego terminu nie określają.",
+    "whyOthersWrong": {
+     "o1": "W ubezpieczeniu dobrowolnym przepisy nie przewidują 7-dniowego terminu wystawienia dokumentu. Termin „co najmniej 7 dni” z art. 811 § 1 Kodeksu cywilnego dotyczy sprzeciwu wobec dokumentu, który odbiega od oferty na niekorzyść ubezpieczającego.",
+     "o2": "W ubezpieczeniu dobrowolnym przepisy nie przewidują 14-dniowego terminu wystawienia dokumentu. Termin 14 dni od zawarcia umowy dotyczy automatycznego przedłużenia niektórych umów obowiązkowych, np. OC posiadaczy pojazdów, a 14 dni od doręczenia dokumentu to w Kodeksie cywilnym termin zapłaty składki, gdy umowa doszła do skutku przed doręczeniem i nie umówiono się inaczej (art. 813 § 2).",
+     "o3": "W ubezpieczeniu dobrowolnym przepisy nie przewidują 30-dniowego terminu wystawienia dokumentu. Termin 30 dni z art. 817 § 1 Kodeksu cywilnego dotyczy spełnienia świadczenia, liczonego od otrzymania zawiadomienia o wypadku."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 809 § 1 i § 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 811 § 1, art. 813 § 2, art. 817 § 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 28 ust. 1a i 1f, art. 46 ust. 1a i 1f, art. 62 ust. 1a i 1f",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20031241152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzono w tekstach: KC art. 809 § 1-2, 811 § 1, 813 § 2, 817 § 1 (t.j. Dz.U. 2026 poz. 795) oraz art. 28, 46, 62 ust. 1a i 1f ustawy o ubezpieczeniach obowiązkowych (t.j. Dz.U. 2026 poz. 783). Przepisy brzmią zgodnie z wyjaśnieniem i obowiązują; późniejsze zmiany ich nie dotyczą. Odpowiedź zgodna z kluczem KNF, a poprzednia uwaga (wyjątek z ust. 1f) została uwzględniona."
+    }
+   }
+  }
+ ]
+}

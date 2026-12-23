@@ -1,0 +1,167 @@
+{
+ "batch": 134,
+ "questions": [
+  {
+   "id": "q_001278",
+   "finalOptionId": "o4",
+   "explanation": {
+    "summary": "System sum zmiennych jest przewidziany właśnie dla środków obrotowych (zapasów towarów, surowców i wyrobów), których wartość zmienia się w ciągu roku, choć w wielu ogólnych warunkach ubezpieczenia (OWU) trzeba go osobno wybrać.",
+    "whyCorrect": "Środki obrotowe to rzeczowe aktywa obrotowe firmy, np. materiały, surowce, półprodukty, towary i wyroby gotowe (§ 2 pkt 13 OWU Chubb mienia od ognia i innych zdarzeń losowych), a ich stan zwykle zmienia się wraz z dostawami, produkcją i sprzedażą. W systemie sum zmiennych suma ubezpieczenia odpowiada najwyższej dziennej wartości mienia przewidywanej w okresie ubezpieczenia i według OWU Chubb system ten można stosować jedynie do środków obrotowych i mienia osób trzecich (§ 2 pkt 18 i § 13 ust. 3). Najpierw płaci się składkę zaliczkową, a po okresie ubezpieczenia rozlicza się ją według średnich stanów zapasów, więc nie płaci się ostatecznej składki od szczytowego stanu magazynu (§ 15 ust. 2 OWU Chubb). Nie jest to jednak rozwiązanie automatyczne: w PZU środki obrotowe co do zasady ubezpiecza się na sumy stałe (§ 7 ust. 1 pkt 1 lit. b OWU), a sumy zmienne wymagają klauzuli dodatkowej. Klauzula ta wymaga, by wartość mienia podlegała zmianom, a średnia miesięczna wartość przynajmniej środków obrotowych lub mienia osób trzecich z poprzedniego roku wynosiła co najmniej 300 000 zł (pkt 2 klauzuli).",
+    "whyOthersWrong": {
+     "o1": "W systemie pierwszego ryzyka sumę ubezpieczenia ustala się niezależnie od całkowitej wartości mienia, na poziomie szacowanej największej możliwej szkody (§ 2 pkt 16 OWU Chubb). W ubezpieczeniu od ognia OWU dopuszczają go tylko dla wybranych kategorii, takich jak gotówka, niskocenne składniki majątku, nakłady adaptacyjne czy rzeczy prywatne pracowników, a nie dla środków obrotowych (§ 13 ust. 4 OWU Chubb; § 7 ust. 1 pkt 2 OWU PZU).",
+     "o2": "W systemie sum stałych suma ubezpieczenia odpowiada całkowitej wartości mienia (§ 2 pkt 17 OWU Chubb) i jest to zwykły sposób ubezpieczania np. budynków i maszyn. Środki obrotowe też można tak ubezpieczyć, a w części OWU jest to nawet wariant domyślny (§ 7 ust. 1 pkt 1 lit. b OWU PZU), ale składkę płaci się wtedy od najwyższej przewidywanej wartości zapasów (§ 7 ust. 6 pkt 1), dlatego dla zapasów o wahającej się wartości właściwym, specjalnie przewidzianym systemem są sumy zmienne.",
+     "o3": "Cytowane OWU nie znają takiego systemu: wymieniają sumy stałe, sumy zmienne i pierwsze ryzyko (np. § 13 ust. 1 OWU Chubb). Solidarność to pojęcie z prawa zobowiązań, oznaczające, że wierzyciel może żądać całego świadczenia od każdego z kilku dłużników (art. 366 § 1 Kodeksu cywilnego), a nie sposób ustalania sumy ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 pkt 13, 16, 17 i 18; § 13 ust. 1, 3 i 4; § 15 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów, ustalone uchwałą nr UZ/333/2020 Zarządu PZU SA z dnia 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z dnia 24 października 2023 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 1 i ust. 6 pkt 1; Załącznik nr 1 – Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pkt 1–4",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 366 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Dodano, że sumy zmienne to często opcja (w PZU klauzula dodatkowa, sumy stałe jako zasada) i warunek 300 000 zł; § 2 pkt 13 OWU Chubb cytowany tylko dla definicji; o3 ograniczone do cytowanych OWU. Odpowiedź bez zmian; do sprawdzenia: brak źródła rozstrzygającego, co stosuje się „zazwyczaj”."
+  },
+  {
+   "id": "q_001289",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Trigger „loss occurrence” (czyli zdarzenie rozstrzygające, która polisa płaci) wiąże ochronę z chwilą powstania szkody, a nie z chwilą wcześniejszego błędu, ujawnienia się szkody czy zgłoszenia roszczenia.",
+    "whyCorrect": "Trigger to zdarzenie, które w ubezpieczeniu odpowiedzialności cywilnej rozstrzyga, polisa z którego okresu pokrywa szkodę. Art. 822 § 2 KC jako regułę, gdy strony nie ustaliły inaczej, przyjmuje zdarzenie w okresie ubezpieczenia, a art. 822 § 3 KC pozwala umówić się, że umowa obejmie szkody powstałe (loss occurrence), ujawnione (manifestation) albo zgłoszone (claims made) w tym okresie. Przy wadliwie zbudowanym moście błąd wykonawcy powstał w czasie budowy, a szkoda dopiero w chwili zawalenia, nieraz po latach. Przy triggerze loss occurrence odpowiada więc polisa obowiązująca w chwili katastrofy, a nie w czasie budowy. To rozdzielenie w czasie przyczyny i szkody sprawia, że most najlepiej pokazuje, czym ten trigger różni się od innych.",
+    "whyOthersWrong": {
+     "o2": "Wystąpienie objawów uszkodzenia ciała to moment ujawnienia się szkody, czyli trigger manifestation (szkody ujawnione w okresie ubezpieczenia, art. 822 § 3 KC), a nie moment jej powstania.",
+     "o3": "Przy kolizji zdarzenie i szkoda następują jednocześnie, więc tę samą polisę wskazałby zarówno trigger zdarzenia (art. 822 § 2 KC), jak i szkody powstałej (art. 822 § 3 KC). Kolizja nie jest błędnym przykładem powstania szkody, ale nie pokazuje, czym loss occurrence różni się od innych triggerów.",
+     "o4": "Zgłoszenie roszczenia przez poszkodowanego to trigger claims made, czyli szkody zgłoszone w okresie ubezpieczenia (art. 822 § 3 KC), a nie chwila powstania szkody."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Poprawiono uzasadnienie dla kolizji pojazdów i wskazano, że przewaga mostu wynika z rozdzielenia przyczyny i szkody w czasie. Odpowiedź bez zmian; kolizja pozostaje częściowo pasująca."
+  },
+  {
+   "id": "q_001386",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Przy założeniu, że maszynę ubezpieczono w wartości odtworzeniowej (nowej) bez limitu zużycia i ją naprawiono, odszkodowanie pokrywa udokumentowany koszt naprawy bez potrącania zużycia technicznego, czyli 800 000 zł.",
+    "whyCorrect": "Zadanie nie mówi wprost, jak maszynę ubezpieczono, ale podaje wartość odtworzeniową, czyli koszt nowej maszyny tego samego rodzaju (§ 2 pkt 21 OWU Chubb mienia od ognia; § 2 pkt 69 OWU PZU), więc odpowiedź przyjmuje ubezpieczenie w tej wartości. OWU ognia Chubb i PZU ustalają wtedy szkodę w maszynie według kosztu naprawy lub zakupu nowej, bez potrącania zużycia, pod warunkiem że mienie rzeczywiście się naprawia lub odtwarza (§ 19 ust. 2 pkt 2 OWU Chubb; § 18 ust. 1 pkt 1 i § 19 ust. 4–5 OWU PZU). Faktura na 0,8 mln zł pokazuje, że naprawę wykonano, a jej koszt jest niższy niż wartość nowej maszyny. Pożar jest podstawowym ryzykiem w ubezpieczeniu mienia od ognia (§ 6 ust. 2 pkt 1 OWU Chubb), więc należy się 800 000 zł. Trzeba pamiętać, że inne OWU mogą przy zużyciu technicznym ponad 50% (tu 10 lat po 10%) wypłacać tylko wartość rzeczywistą, czyli pomniejszoną o zużycie (np. § 7 i § 10 OWU Compensa Firma).",
+    "whyOthersWrong": {
+     "o2": "Kwota 720 000 zł to 800 000 zł pomniejszone o 10%, czyli o zużycie za jeden rok. Przy ubezpieczeniu w wartości odtworzeniowej bez limitu zużycia nic się nie potrąca, a tam, gdzie zużycie się uwzględnia, liczy się ono za cały okres użytkowania maszyny, a nie za jeden rok.",
+     "o3": "Pożar wywołany pomyłką osoby obsługującej maszynę jest objęty ochroną. Ubezpieczyciel jest wolny od odpowiedzialności, gdy ubezpieczający wyrządził szkodę umyślnie, a przy rażącym niedbalstwie, czyli skrajnym lekceważeniu podstawowych zasad ostrożności, odszkodowanie co do zasady się nie należy (art. 827 § 1 Kodeksu cywilnego; § 9 ust. 1 pkt 6 OWU Chubb; § 6 ust. 1 pkt 1 OWU PZU). Zwykły błąd w obsłudze nie jest ani winą umyślną, ani rażącym niedbalstwem ubezpieczającego.",
+     "o4": "Przy założeniu ubezpieczenia w wartości odtworzeniowej bez limitu zużycia prawidłowa kwota znajduje się wśród odpowiedzi: to 800 000 zł, pełny koszt naprawy. Inny wynik wymagałby dodatkowego warunku umownego, np. limitu zużycia 50%, którego zadanie nie podaje."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 pkt 21; § 6 ust. 2 pkt 1; § 9 ust. 1 pkt 6; § 12 ust. 3 pkt 1; § 19 ust. 2 pkt 2 i ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów, ustalone uchwałą nr UZ/333/2020 Zarządu PZU SA z dnia 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z dnia 24 października 2023 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 69 i 70; § 6 ust. 1 pkt 1; § 7 ust. 3; § 18 ust. 1 pkt 1; § 19 ust. 4–6",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia Compensa Firma, Compensa TU S.A. Vienna Insurance Group (z Aneksem nr 1 stosowanym od 13.02.2026)",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 1 lit. a; § 10 ust. 1 pkt 2 lit. a",
+      "url": "https://www.compensa.pl/app/uploads/2026/02/owu_compensa_firma_aneks_12022026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 827 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Założenie ubezpieczenia w wartości odtworzeniowej bez limitu zużycia zapisane wprost; usunięto twierdzenia o „dopiero” i „pułapce”; dodano limit 50% w innych OWU. Odpowiedź bez zmian; do sprawdzenia: zadanie nie podaje podstawy ubezpieczenia."
+  },
+  {
+   "id": "q_001388",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Przedmiotem ubezpieczenia jest to, co się ubezpiecza, czyli interes majątkowy, odpowiedzialność cywilna albo dobra osobiste takie jak życie i zdrowie, a ogień i inne zdarzenia losowe to ryzyka, od których się ubezpiecza.",
+    "whyCorrect": "Przedmiot ubezpieczenia to dobro, którego dotyczy ochrona. Według art. 821 KC przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu, a szczególnym rodzajem ubezpieczenia majątkowego jest ubezpieczenie odpowiedzialności cywilnej (art. 822 § 1 KC). Ubezpieczenie osobowe dotyczy życia i zdrowia człowieka, czyli śmierci, dożycia, uszkodzenia ciała i rozstroju zdrowia (art. 829 § 1 KC), a więc dóbr osobistych; zdrowie jest wprost wymienione wśród dóbr osobistych w art. 23 KC. Ogień i inne zdarzenia losowe to natomiast ryzyka, czyli „przewidziane w umowie wypadki” (art. 805 § 1 KC), od których się ubezpiecza, a nie to, co jest ubezpieczane. Dlatego ryzyko ognia i innych zdarzeń losowych nie jest przedmiotem ubezpieczenia.",
+    "whyOthersWrong": {
+     "o2": "Interes majątkowy jest wprost wskazany w art. 821 KC jako przedmiot ubezpieczenia majątkowego.",
+     "o3": "Dobra osobiste, takie jak życie i zdrowie, są przedmiotem ubezpieczeń osobowych, np. na życie i od następstw nieszczęśliwych wypadków (art. 829 § 1 KC; zdrowie jako dobro osobiste – art. 23 KC).",
+     "o4": "Odpowiedzialność cywilna jest przedmiotem ubezpieczenia OC: ubezpieczyciel płaci odszkodowanie za szkody wyrządzone osobom trzecim, za które odpowiada ubezpieczający lub ubezpieczony (art. 822 § 1 KC)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 1 i § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 821",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 829 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 23",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "OC opisane jako szczególny rodzaj ubezpieczenia majątkowego, nie odrębny rodzaj."
+  }
+ ]
+}

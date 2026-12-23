@@ -1,0 +1,85 @@
+{
+ "batch": 156,
+ "results": [
+  {
+   "id": "q_001466",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Zweryfikowane z art. 6 pkt 11. Ostatnie zdanie whyCorrect lekko uogólnia: produkty środowiskowe mogą obejmować np. OC za zanieczyszczenie powietrza; wniosek dotyczy tylko ustawowej szkody w środowisku.",
+   "suggestedFix": "'Dlatego ochrona szkody w środowisku w rozumieniu ustawy dotyczy trzech wymienionych elementów, a nie powietrza.'"
+  },
+  {
+   "id": "q_001468",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001471",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "1) o3: 'Wyłączone są tylko roszczenia o samo wykonanie umowy' jest fałszywe: OWU Warty § 7 wyłącza też m.in. rękojmię/gwarancję (pkt 33) i umowne przejęcie lub rozszerzenie odpowiedzialności (pkt 31), co sama odpowiedź podaje. 2) summary mówi bez zastrzeżeń, że OC obejmuje szkody wyrządzone pracownikom, a w zakresie podstawowym wypadki przy pracy i choroby zawodowe są wyłączone (wymagana Klauzula nr 1).",
+   "suggestedFix": "o3: 'Wyłączone są natomiast m.in. roszczenia o samo wykonanie umowy (§ 7 pkt 32)...' bez słowa 'tylko'. summary: '...także za część szkód wyrządzonych pracownikom (wypadki przy pracy zwykle dopiero po rozszerzeniu o OC pracodawcy)...'."
+  },
+  {
+   "id": "q_001472",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Obalenie odpowiedzi o energii i kosztach zmiennych jest mylące: opcja mówi wprost o kosztach ZMIENNYCH, a tekst przekwalifikowuje je na koszty stałe. Cytat definicji Chubb § 2 ust. 1 pkt 5 jest ucięty: pełny brzmi 'Koszty niezbędne do kontynuowania działalności gospodarczej, których wysokość nie ulega redukcji w wyniku zmniejszenia aktywności...', czyli dalsza część przeczy wnioskowi. Zwykłe zużycie energii i koszty zmienne nie są objęte BI (Warta § 18 ust. 3 pkt 1, PZU § 2 ust. 1 pkt 4), więc odpowiedź ta jest realnym konkurentem klucza, a tekst przedstawia klucz jako pewny.",
+   "suggestedFix": "W o3 usunąć argument o kosztach stałych i cytat z Chubb; napisać, że zwykłe koszty zmienne (w tym energia) co do zasady nie są ubezpieczone, a odpowiedź można uznać za objętą tylko wtedy, gdy chodzi o dodatkowe koszty ponoszone po szkodzie dla utrzymania działalności (zwiększone koszty); zaznaczyć, że sformułowanie jest niejednoznaczne. Oznaczyć needs_review."
+  },
+  {
+   "id": "q_001474",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "o2: w metodzie Estimated Total Call dopłata (budgeted supplementary call) bywa przewidziana od początku, więc 'gdy wpłaty prowizoryczne nie wystarczają' to uproszczenie; nie wpływa na odpowiedź.",
+   "suggestedFix": "'...dopłata, do której klub wzywa później (może być zaplanowana z góry), więc nie jest pierwszą wpłatą.'"
+  },
+  {
+   "id": "q_001475",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001478",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: art. 102a § 1 KM dotyczy armatora statku o POLSKIEJ przynależności o pojemności brutto 300 i powyżej; tekst pomija ten warunek i przypisuje obowiązek każdemu armatorowi. Statki obce obejmuje § 2 tylko przy wejściu do polskiego portu lub (gdy zgodne z prawem międzynarodowym) na morze terytorialne.",
+   "suggestedFix": "'Art. 102a § 1 Kodeksu morskiego nakłada na armatora statku o polskiej przynależności, o pojemności brutto 300 i powyżej, obowiązek... (statki obce o tej pojemności obejmuje § 2 przy wejściu do polskiego portu lub na polskie morze terytorialne).'"
+  },
+  {
+   "id": "q_001482",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: nawiasowa definicja podmiotów prywatnych 'czyli takimi, które mogą stać się niewypłacalne' jest nieprecyzyjna. Wg § 1 ust. 2 rozporządzenia prywatny to podmiot niebędący publicznym, chyba że może być za publiczny uznany ze względu na status prawny, źródła finansowania, wpływ rządu itd.",
+   "suggestedFix": "'...są podmiotami prywatnymi, czyli nie są organami ani jednostkami wykonującymi funkcję władzy publicznej i nie można ich za takie uznać np. ze względu na status prawny, źródła finansowania czy kontrolę państwa.'"
+  },
+  {
+   "id": "q_001486",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "Zweryfikowane z tekstami CL.255, CL.256 i ICC (A): brak udziału własnego i franszyzy.",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001488",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": true,
+   "problems": "Tekst zgodny ze źródłami (t.j. 2022 poz. 2277, Dz.U. 2023 poz. 1123 i 1246). Wg obecnego prawa opłata to 4,68 zł, więc klucz (1 euro) jest nieaktualny, a żadna kwota w euro nie jest dziś poprawna: status powinien być needs_review, nie confirmed.",
+   "suggestedFix": "Zmienić status na needs_review."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "batch": 148,
+ "results": [
+  {
+   "id": "q_001383",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001385",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o1 mówi, że konosament 'potocznie bywa nazywany morskim listem przewozowym', i nie wspomina, że morski list przewozowy (sea waybill) to w obrocie odrębny, niezbywalny dokument, który nie daje praw konosamentu. Uczeń uzna oba pojęcia za tożsame (autor sam to sygnalizuje w notes).",
+   "suggestedFix": "o1: 'Konosament jest dokumentem przewozu morskiego, wystawianym przez przewoźnika i potwierdzającym przyjęcie ładunku do przewozu (art. 129–131 Kodeksu morskiego), i w tym szerokim, potocznym znaczeniu bywa nazywany morskim listem przewozowym. W ścisłej terminologii handlowej morski list przewozowy (sea waybill) to jednak inny, niezbywalny dokument. Jednoznacznie konosament nie jest natomiast certyfikatem ubezpieczenia ładunku.'"
+  },
+  {
+   "id": "q_001387",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001391",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001392",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001395",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001400",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001401",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: nawias 'remediacja, czyli oczyszczenie gleby lub wody' jest nieprecyzyjny. Wg art. 6 pkt 9b ustawy szkodowej w zw. z art. 3 pkt 31b Prawa ochrony środowiska remediacja dotyczy gleby, ziemi i wód gruntowych (nie każdej wody) i obejmuje usuwanie, zmniejszanie ilości, kontrolowanie i ograniczanie rozprzestrzeniania substancji powodujących ryzyko. Reszta zweryfikowana.",
+   "suggestedFix": "'np. remediacja, czyli usunięcie, zmniejszenie, kontrolowanie lub powstrzymanie substancji powodujących ryzyko w glebie, ziemi i wodach gruntowych (art. 6 pkt 3 i 9b)'."
+  },
+  {
+   "id": "q_001405",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'Warta wskazuje, że polisa D&O obejmuje także sprawy sprzed zawarcia umowy właśnie dzięki triggerowi claims made' gubi zastrzeżenia źródła. Warta pisze 'Co do zasady ...' i każe sprawdzić datę retroaktywną i datę ciągłości. Uczeń uzna, że claims made zawsze obejmuje wcześniejsze zdarzenia.",
+   "suggestedFix": "'Warta wskazuje, że co do zasady polisa D&O z triggerem claims made obejmuje także sprawy sprzed zawarcia umowy, ale zakres ten może ograniczać m.in. data retroaktywna.'"
+  },
+  {
+   "id": "q_001407",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o1 opisuje prace interwencyjne w czasie przeszłym i wyłącznie na podstawie ustawy uchylonej 1.06.2025. Sugeruje to, że prace interwencyjne już nie istnieją, a są uregulowane w obowiązującej ustawie z 20.03.2025 o rynku pracy i służbach zatrudnienia (Dz.U. 2025 poz. 620, art. 135). Brak też źródła do obecnego stanu prawnego. Pozostałe twierdzenia zweryfikowane (ustawa o OSP art. 8 i 10, k.k.w. art. 56a).",
+   "suggestedFix": "o1: 'W ramach prac interwencyjnych bezrobotnego zatrudnia pracodawca na podstawie umowy ze starostą, który zwraca mu część kosztów wynagrodzeń i składek na ubezpieczenia społeczne (art. 135 ustawy z 20 marca 2025 r. o rynku pracy i służbach zatrudnienia). Przepisy te nie nakładają na gminę obowiązku ubezpieczenia OC takich osób.' W sources zastąpić ustawę z 2004 r. aktem Dz.U. 2025 poz. 620, art. 135 (https://eli.gov.pl/eli/DU/2025/620); poprawić też notes."
+  }
+ ]
+}

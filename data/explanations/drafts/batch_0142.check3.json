@@ -1,0 +1,8 @@
+{"batch": 142, "results": [{
+ "id": "q_001399",
+ "ok": false,
+ "severity": "major",
+ "answerUncertain": false,
+ "problems": "Tekst wyjaśnienia jest poprawny, błędny jest proponowany status 'confirmed'. Według § 4 ust. 1 (t.j. Dz.U. 2025 poz. 1466) od 9.10.2024 minimalne sumy to 1 564 610 / 2 315 610 euro (Dz.U. 2024 poz. 1431), więc o3 nie jest dziś poprawna i żadna inna opcja też nie. Kwoty historyczne (2018: 1 250 618 / 1 875 927; od 12.06.2020: 1 300 380 / 1 924 560), art. 28 ustawy i adresy eli.gov.pl zweryfikowane (serwer ELI sporadycznie zwraca 500, przy ponowieniu 200). Dla pytania z kluczem skrypt nada 'confirmed' przy ok=true niezależnie od answerUncertain, a 'obsolete' wymaga plików reconcile i lawcheck, których dla batcha 142 nie ma.",
+ "suggestedFix": "Nie zmieniać tekstu. Dodać reconcile (verdict 'obsolete', finalOptionId o3, explanation bez zmian, lawChange.description: 'Od 9 października 2024 r. minimalne sumy gwarancyjne wynoszą 1 564 610 euro na jedno zdarzenie i 2 315 610 euro na wszystkie zdarzenia (Dz.U. 2024 poz. 1431).') oraz lawcheck (agree true, status 'obsolete'). officialOptionId bez zmian."
+}]}

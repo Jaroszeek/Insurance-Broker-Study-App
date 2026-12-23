@@ -1,0 +1,45 @@
+{
+ "batch": 89,
+ "results": [
+  {
+   "id": "q_000815",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000821",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000824",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "1) Tekst sugeruje, że suma w wartości nowej pozwala po szkodzie całkowitej kupić nową maszynę (o1: „nie wystarczy na odtworzenie po szkodzie całkowitej”; o4: „pozwala kupić nową maszynę”). Cytowane OWU Chubb § 15 ust. 2 stanowią, że przy szkodzie całkowitej wysokość szkody to wartość RZECZYWISTA (ze zużyciem), a nie nowa; wyjaśnienie to przemilcza. 2) Nazwa w sources[].act „Chubb European Group SE Sp. z o.o. Oddział w Polsce” jest błędna: to spółka europejska (SE), nie sp. z o.o. (OWU: „Chubb European Group SE Spółka Europejska Oddział w Polsce”). Zakład ubezpieczeń nie może działać jako sp. z o.o., a to wiedza egzaminacyjna.",
+   "suggestedFix": "Dodać w whyCorrect (limit 6 zdań): „Uwaga: suma według wartości nowej nie gwarantuje wypłaty na zakup nowej maszyny, bo np. według OWU Chubb przy szkodzie całkowitej wysokość szkody ustala się jako wartość rzeczywistą, czyli z uwzględnieniem zużycia (§ 15 ust. 2).” o1: „Wartość rynkowa używanej maszyny jest niższa od wartości nowej, a suma niższa od wartości odtworzeniowej (nowej) o więcej niż 10% powoduje proporcjonalne obniżenie odszkodowania.” o4: ostatnie zdanie: „Wzorcową podstawą jest wartość odtworzeniowa (nowa), czyli aktualny koszt nowej maszyny o podobnych parametrach.” Dodać § 15 ust. 2 do sources.provision. W sources[].act zamienić na „Chubb European Group SE Spółka Europejska Oddział w Polsce”."
+  },
+  {
+   "id": "q_000835",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Nazwa w sources[].act „Chubb European Group SE Sp. z o.o. Oddział w Polsce” jest błędna: to spółka europejska (SE), nie sp. z o.o. (OWU: „Chubb European Group SE Spółka Europejska Oddział w Polsce”). Zakład ubezpieczeń nie może działać jako sp. z o.o., a to wiedza egzaminacyjna. Drobne: „działa tylko wtedy” w summary jest uogólnieniem (w praktyce bywają klauzule rozszerzające BI bez szkody materialnej).",
+   "suggestedFix": "W sources[].act zamienić na „Chubb European Group SE Spółka Europejska Oddział w Polsce”. W summary „działa tylko wtedy” zamienić na „w standardowym ujęciu działa tylko wtedy”."
+  },
+  {
+   "id": "q_000836",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

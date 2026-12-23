@@ -1,0 +1,45 @@
+{
+ "batch": 200,
+ "results": [
+  {
+   "id": "q_001930",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001953",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Definicja w whyCorrect: „składki należne zakładowi za dany okres” opisuje raczej składkę zarobioną. Składka przypisana to kwoty należne W danym okresie, niezależnie od tego, czy dotyczą w całości lub części późniejszego okresu (art. 35 dyrektywy 91/674/EWG). Liczby (70,9% PIU, 70,93% KNF, udziały pięciu zakładów, 65,5% w Dziale I) i odpowiedź potwierdzone.",
+   "suggestedFix": "„Składka przypisana brutto to składki, które stały się należne zakładowi w danym okresie z umów ubezpieczenia (nawet jeśli dotyczą ochrony w późniejszym czasie), przed odliczeniem części przekazanej reasekuratorom, czyli firmom ubezpieczającym zakład.”"
+  },
+  {
+   "id": "q_001966",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001967",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Ta sama nieścisłość w definicji: „składki należne zakładom za dany rok” sugeruje składkę zarobioną za ten rok. Chodzi o składki należne w danym roku, także gdy dotyczą w całości lub części późniejszych lat (art. 35 dyrektywy 91/674/EWG). Dane (62,17 mld zł) i odpowiedź potwierdzone.",
+   "suggestedFix": "„Składka przypisana brutto to składki, które stały się należne zakładom w danym roku z umów ubezpieczenia (nawet jeśli dotyczą ochrony w późniejszym czasie), przed odliczeniem udziału reasekuratorów, czyli firm ubezpieczających zakłady.”"
+  },
+  {
+   "id": "q_001975",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Summary („dziś także”) i whyCorrect („według obecnego brzmienia”) sugerują, że osoby na umowach cywilnoprawnych i członków rodzin dodano do art. 18 ust. 3 później. To nieprawda: pierwotny tekst ustawy (Dz.U. 2015 poz. 1844) zawiera je od początku (https://api.sejm.gov.pl/eli/acts/DU/2015/1844/text.pdf). Poza tym przepis i odpowiedź się zgadzają.",
+   "suggestedFix": "Summary: „...nie dotyczy umów grupowych na rachunek pracowników, osób pracujących na umowach cywilnoprawnych i członków ich rodzin oraz członków stowarzyszeń, samorządów zawodowych lub związków zawodowych.” W whyCorrect usunąć „(a według obecnego brzmienia także ...)” i napisać: „na rachunek pracowników lub osób wykonujących pracę na podstawie umów cywilnoprawnych oraz członków ich rodzin, a także na rachunek członków stowarzyszeń...”. Można dodać, że odpowiedź KNF wymienia tylko część tego katalogu."
+  }
+ ]
+}

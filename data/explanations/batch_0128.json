@@ -1,0 +1,482 @@
+{
+ "batch": 128,
+ "questions": [
+  {
+   "id": "q_001187",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu utraty zysku odszkodowanie za utracony zysk brutto to wskaźnik zysku brutto pomnożony przez spadek obrotu w okresie odszkodowawczym: 25% × (40% × 8 mln zł) = 0,8 mln zł.",
+    "whyCorrect": "W klasycznej formule ubezpieczenia utraty zysku (tzw. formuła zysku brutto) kwota należna za utratę zysku brutto to wynik zastosowania wskaźnika zysku brutto (udziału zysku brutto w obrocie) do kwoty, o jaką rzeczywisty obrót w okresie odszkodowawczym był niższy od obrotu, który firma osiągnęłaby bez szkody. Okres odszkodowawczy to czas po szkodzie, za który ubezpieczyciel pokrywa utracony zysk; tu wynosi 12 miesięcy i obejmuje cały 12-miesięczny spadek obrotu. Spadek obrotu wynosi 40% z 8 mln zł, czyli 3,2 mln zł. Utracony zysk brutto to 25% z 3,2 mln zł, czyli 0,8 mln zł. Taką metodę rozliczenia opisuje dokument roboczy IMIA (Międzynarodowego Stowarzyszenia Ubezpieczycieli Technicznych) o ubezpieczeniu utraty zysku z wyprzedzeniem, które – jak wskazuje sam dokument – co do zasady powiela cechy rocznego ubezpieczenia utraty zysku.",
+    "whyOthersWrong": {
+     "o2": "Kwota 1,2 mln zł to 25% z 4,8 mln zł, czyli z obrotu, który firma mimo powodzi nadal osiągnęła (60% z 8 mln zł). Odszkodowanie pokrywa zysk utracony na brakującej części obrotu (3,2 mln zł), a nie zysk z obrotu, który został zrealizowany.",
+     "o3": "Kwota 2,4 mln zł to 75% spadku obrotu (3,2 mln zł × 75%), czyli odwrócenie wskaźnika zysku brutto. Ubezpieczyciel pokrywa tylko utracony zysk brutto (25% spadku obrotu); reszta brakującego obrotu odpowiada kosztom zmiennym, których firma przy mniejszej sprzedaży nie ponosi.",
+     "o4": "Kwota 3,2 mln zł to cały spadek obrotu (40% × 8 mln zł), a nie utracony zysk brutto. Ubezpieczenie utraty zysku nie zwraca utraconej sprzedaży, tylko zysk brutto, który ta sprzedaż by przyniosła."
+    },
+    "sources": [
+     {
+      "act": "IMIA, V. K. Tavakka, „Advance Loss of Profits (ALOP)”, dokument IMIA 6-48 (93) E",
+      "slug": null,
+      "provision": "rozdz. „Claims Handling and Loss Settlement” (s. 12–13): kwota za utratę zysku brutto = wskaźnik zysku brutto × kwota, o jaką obrót w okresie odszkodowawczym jest niższy od obrotu bez szkody; rozdz. „Advance Loss of Profits Insurance (ALOP)” (s. 3): ALOP co do zasady powiela cechy rocznego ubezpieczenia utraty zysku",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00093-4-Advance-Loss-of-Profits-6-48.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA Working Party 1991, „Loss of Profit Risks”, dokument IMIA WGP 000(91-2)",
+      "slug": null,
+      "provision": "fragment porównujący formuły „UK Gross Profits” i „US Gross Earnings”: brytyjska formuła zysku brutto ma zwykle roczny okres odszkodowawczy",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00091-2-Loss-of-profits-risks.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001188",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Utratę zysku brutto inwestora wskutek opóźnionego oddania inwestycji do użytkowania pokrywa ubezpieczenie ALoP/DSU, zawierane razem z ubezpieczeniem budowlano-montażowym CAR/EAR.",
+    "whyCorrect": "ALoP (Advance Loss of Profit – utrata zysku z wyprzedzeniem), nazywane też DSU (Delay in Start-Up – opóźnienie rozpoczęcia działalności), chroni przyszłe zyski przedsięwzięcia, gdy jego ukończenie się opóźni. Opóźnienie musi wynikać ze szkody materialnej objętej polisą CAR lub EAR (CAR – ubezpieczenie ryzyk budowlanych, EAR – ubezpieczenie ryzyk montażowych). Ubezpieczonym jest inwestor, czyli przyszły użytkownik obiektu. Okres odszkodowawczy zaczyna się w planowanym dniu rozpoczęcia działalności, a odszkodowanie ustala się zwykle na podstawie utraconego zysku brutto. Tak opisują ten produkt dokumenty IMIA (Międzynarodowego Stowarzyszenia Ubezpieczycieli Technicznych) – WGP 035 (04) i 6-48 (93).",
+    "whyOthersWrong": {
+     "o1": "BI (Business Interruption) to ubezpieczenie utraty zysku przedsiębiorstwa, które już działa, po szkodzie w jego mieniu, np. po pożarze. Nie chroni inwestycji, która jeszcze nie ruszyła – ALoP/DSU jest właśnie odmianą tego ubezpieczenia, z ochroną zaczynającą się przed rozpoczęciem działalności.",
+     "o2": "ELoP (Electronic Loss of Profit) to ubezpieczenie utraty zysku działającego przedsiębiorstwa po szkodzie w sprzęcie elektronicznym. Nie dotyczy opóźnienia w oddaniu inwestycji do użytkowania.",
+     "o3": "MLoP (Machinery Loss of Profit) to ubezpieczenie utraty zysku po awarii maszyn w działającym zakładzie, uzupełniające ubezpieczenie maszyn od awarii. Nie chroni przed skutkami opóźnienia budowy lub montażu nowej inwestycji."
+    },
+    "sources": [
+     {
+      "act": "IMIA, „Monitoring of large CAR/EAR Projects”, dokument IMIA WGP 035 (04)",
+      "slug": null,
+      "provision": "rozdz. „Basic Concepts of ALOP” (s. 3–4): ALOP/DSU obejmuje utratę przyszłych zysków wskutek opóźnienia w trakcie budowy, będącego następstwem szkody materialnej objętej polisą CAR lub EAR; okres odszkodowawczy zaczyna się w planowanym dniu rozpoczęcia działalności",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/wgp3504.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA, V. K. Tavakka, „Advance Loss of Profits (ALOP)”, dokument IMIA 6-48 (93) E",
+      "slug": null,
+      "provision": "rozdz. „Advance Loss of Profits Insurance (ALOP)” i „The Insured” (s. 3–4): ubezpieczonym jest inwestor (principal), przyszły użytkownik zakładu; ochrona zaczyna się przed faktycznym rozpoczęciem działalności",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/IMIA-WGP-00093-4-Advance-Loss-of-Profits-6-48.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001189",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie w sprawie obowiązkowego ubezpieczenia OC adwokatów określa zakres ubezpieczenia (w tym katalog szkód nim nieobjętych), termin powstania obowiązku i minimalną sumę gwarancyjną.",
+    "whyCorrect": "Zgodnie z § 1 rozporządzenia Ministra Finansów z dnia 11 grudnia 2003 r. akt ten określa szczegółowy zakres obowiązkowego ubezpieczenia OC adwokatów, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną. Częścią zakresu ubezpieczenia jest § 2 ust. 2, który wylicza szkody nieobjęte ubezpieczeniem. Są to szkody w mieniu wyrządzone osobom bliskim (np. małżonkowi, wstępnym, zstępnym, rodzeństwu) lub innemu ubezpieczonemu będącemu wspólnikiem, szkody wyrządzone po skreśleniu z listy adwokatów lub w okresie zawieszenia prawa do wykonywania zawodu (chyba że wynikają z wcześniejszego wykonywania zawodu) oraz szkody powstałe wskutek działań wojennych, stanu wojennego, rozruchów, zamieszek i aktów terroru. Rozporządzenie wydano na podstawie art. 8b Prawa o adwokaturze, który upoważnia ministra tylko do uregulowania zakresu ubezpieczenia, terminu powstania obowiązku i minimalnej sumy gwarancyjnej.",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie nie określa skutków niezawarcia umowy. Wynikają one z Prawa o adwokaturze: art. 80 przewiduje odpowiedzialność dyscyplinarną adwokata za niespełnienie obowiązku zawarcia umowy ubezpieczenia OC.",
+     "o3": "Rozporządzenie nie ustala wysokości składki. Według art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK taryfy i wysokość składek za ubezpieczenia obowiązkowe, w tym te wynikające z odrębnych ustaw (art. 4 pkt 4), ustala zakład ubezpieczeń.",
+     "o4": "Organ kontrolujący spełnienie obowiązku wskazuje ustawa, a nie rozporządzenie. Według art. 8a ust. 3 Prawa o adwokaturze kontrolę przeprowadza właściwa okręgowa rada adwokacka (od 17 października 2026 r. właściwa według siedziby zawodowej adwokata), a nadzór nad tym sprawuje Minister Sprawiedliwości (art. 8a ust. 4)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej adwokatów (Dz.U. 2003 nr 217 poz. 2134)",
+      "slug": "rozp_2003_2134",
+      "provision": "§ 1, § 2 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/2134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 26 maja 1982 r. – Prawo o adwokaturze (t.j. Dz.U. 2024 poz. 1564 ze zm.)",
+      "slug": "prawo_o_adwokaturze",
+      "provision": "art. 8a ust. 3 i 4, art. 8b, art. 80",
+      "url": "https://eli.gov.pl/eli/DU/1982/124",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 4 września 2026 r. o zmianie ustawy – Prawo o adwokaturze oraz ustawy o świadczeniu przez prawników zagranicznych pomocy prawnej w Rzeczypospolitej Polskiej (Dz.U. 2026 poz. 1290)",
+      "slug": "prawo_o_adwokaturze",
+      "provision": "art. 1 pkt 9 (nowe brzmienie art. 8a ust. 3 zdanie pierwsze Prawa o adwokaturze)",
+      "url": "https://eli.gov.pl/eli/DU/2026/1290",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 4, art. 8 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001194",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu CAR/EAR suma ubezpieczenia mienia (robót kontraktowych) powinna co do zasady odpowiadać całkowitej wartości kontraktu.",
+    "whyCorrect": "CAR (Contractors' All Risks) to ubezpieczenie ryzyk budowlanych, a EAR (Erection All Risks) – ryzyk montażowych; ich część majątkowa obejmuje wykonywane roboty kontraktowe. Według dokumentu roboczego IMIA (Międzynarodowego Stowarzyszenia Ubezpieczycieli Technicznych) o adekwatności sumy ubezpieczenia w polisie CAR/EAR suma ubezpieczenia zwykle odpowiada cenie, którą inwestor płaci wykonawcom za roboty, powiększonej o wartość odtworzeniową materiałów i urządzeń dostarczonych przez inwestora (ang. free issue materials), jeśli nie są już w sumie ujęte. Umowy o roboty budowlane zwykle wymagają ubezpieczenia pełnej wartości kontraktu, a ubezpieczenie na pierwsze ryzyko (suma ustalona poniżej pełnej wartości) lub z limitem często wymaga zgody m.in. finansujących. Składkę liczy się od wartości kontraktu i rozlicza po ukończeniu robót według ostatecznej ceny kontraktowej. Zaniżenie sumy grozi niedoubezpieczeniem (sumą niższą od rzeczywistej wartości), a jeśli warunki przewidują zasadę proporcji, także proporcjonalnym zmniejszeniem odszkodowania.",
+    "whyOthersWrong": {
+     "o2": "Odpowiedzialność wzajemna (cross liability), czyli traktowanie każdego ubezpieczonego tak, jakby miał odrębną polisę, aby mógł dochodzić roszczeń od innych współubezpieczonych, wymaga rozszerzenia ochrony. Dokument IMIA o OC w CAR/EAR omawia ją jako rozszerzenie ochrony (klauzulę dodatkową).",
+     "o3": "Jest odwrotnie: polisy CAR praktycznie zawsze zawierają wyłączenie szkód wynikłych z wad projektu (a także wad materiałów i wykonawstwa). Zakres ochrony można stopniowo rozszerzać standardowymi klauzulami DE1–DE5 lub LEG1–LEG3, ale nie jest on objęty ochroną zawsze w podstawowym zakresie.",
+     "o4": "Nie ma typowej zasady, że skutki błędów projektowych są włączone do umowy z limitem 10% wartości projektu. Ochronę w tym zakresie określa wybrana klauzula projektowa (DE1–DE5 lub LEG1–LEG3), które różnią się zakresem wyłączenia, a nie stałym limitem procentowym."
+    },
+    "sources": [
+     {
+      "act": "IMIA, „Adequacy of Sum Insured”, dokument IMIA WGP 105 (17)",
+      "slug": null,
+      "provision": "rozdz. 3 „The theory” (s. 3–4): suma ubezpieczenia w polisie CAR/EAR zwykle odpowiada cenie płaconej wykonawcom, a materiały i urządzenia dostarczone przez inwestora (free issue materials) należy doliczyć, jeśli nie są w niej ujęte; składka liczona od ostatecznej ceny kontraktowej; s. 5 „Under Insurance / Average Clauses”: proporcjonalne zmniejszenie odszkodowania tylko przy takim zapisie w warunkach",
+      "url": "https://www.imia.com/wp-content/uploads/2023/09/IMIA-WGP-105-17-Adequacy-of-Sum-Insured-Final.c.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA, „EAR/CAR Third Party Liability, Existing and Surrounding Property”, dokument IMIA WGP 040 (05)",
+      "slug": null,
+      "provision": "slajdy 18–19 „Cover Extensions – Cross Liability”",
+      "url": "https://www.imia.com/wp-content/uploads/2025/03/IMIA-WGP-040-05-Presentation-TPL-EAR-CAR-IMIA-WGP_Paper.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA, „Boundaries Between CAR and PI Insurance”, dokument IMIA WGP 140 (26)",
+      "slug": null,
+      "provision": "s. 13–15: polisy CAR zawierają wyłączenie szkód wynikłych z wad projektu; standardowe klauzule DE1–DE5 i LEG1–LEG3 o stopniowo szerszym zakresie ochrony",
+      "url": "https://www.imia.com/wp-content/uploads/2026/10/IMIA-WGP-140-26-Boundaries-Between-CAR-and-PI-Insurance.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź i źródła potwierdzone. Drobne uściślenia: (1) o2: 'aby mógł dochodzić roszczeń od innych współubezpieczonych' opisuje skrótowo; istotą jest to, że OC jednego ubezpieczonego obejmuje roszczenia innego. (2) o3: DE1–DE5/LEG1–LEG3 to klauzule wyłączeń o coraz węższym zakresie (DE1/LEG1 niczego nie rozszerzają)."
+    }
+   }
+  },
+  {
+   "id": "q_001195",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna obowiązkowego OC architektów i inżynierów budownictwa wynosi równowartość w złotych 50 000 euro na jedno zdarzenie, czyli jest wyrażona w euro.",
+    "whyCorrect": "Zgodnie z § 4 ust. 1 rozporządzenia Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia OC architektów oraz inżynierów budownictwa minimalna suma gwarancyjna w odniesieniu do jednego zdarzenia wynosi równowartość w złotych 50 000 euro. Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela za szkody z jednego zdarzenia. Według § 4 ust. 2 kwotę tę przelicza się na złote po średnim kursie euro ogłoszonym przez Narodowy Bank Polski po raz pierwszy w roku, w którym zawarto umowę ubezpieczenia. Rozporządzenie wydano na podstawie art. 6 ust. 3 ustawy o samorządach zawodowych architektów oraz inżynierów budownictwa i nadal obowiązuje w pierwotnym brzmieniu.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie odwołuje się do żadnej stawki godzinowej ani do uchwał organów samorządu zawodowego. Minimalną sumę gwarancyjną określa wprost kwotą w euro (§ 4 ust. 1).",
+     "o2": "SDR (specjalne prawa ciągnienia, jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego) stosuje się np. w konwencjach o przewozie, ale nie w tym rozporządzeniu. Paragraf 4 ust. 1 wyraża sumę gwarancyjną w euro.",
+     "o4": "Rozporządzenie nie posługuje się żadną „rachunkową jednostką sprawozdawczą UE”. Wskazuje euro przeliczane na złote po średnim kursie NBP (§ 4 ust. 2)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej architektów oraz inżynierów budownictwa (Dz.U. 2003 nr 220 poz. 2174)",
+      "slug": "rozp_2003_2174",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/2174",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2000 r. o samorządach zawodowych architektów oraz inżynierów budownictwa (t.j. Dz.U. 2025 poz. 1783)",
+      "slug": "ustawa_samorzad_architektow_inzynierow",
+      "provision": "art. 6 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2001/42",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001196",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Posiadacz pojazdu mechanicznego musi niezwłocznie powiadomić zakład ubezpieczeń o ustaniu czasowego wycofania pojazdu z ruchu.",
+    "whyCorrect": "Zgodnie z art. 8 ust. 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, gdy pojazd jest czasowo wycofany z ruchu w rozumieniu art. 78a Prawa o ruchu drogowym, zakład ubezpieczeń na wniosek posiadacza proporcjonalnie obniża składkę OC na ten okres. Według art. 8 ust. 5 składka za ten okres spada o co najmniej 95%. Art. 8 ust. 6 nakłada na posiadacza obowiązek niezwłocznego powiadomienia zakładu ubezpieczeń o ustaniu czasowego wycofania pojazdu z ruchu. Jeśli posiadacz tego nie zrobi, zakład może odpowiednio podwyższyć składkę od dnia, w którym wycofanie ustało (art. 8 ust. 7).",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie daje 14 dni na to powiadomienie – art. 8 ust. 6 wymaga zrobienia tego niezwłocznie. Termin 14 dni pojawia się w ustawie przy innych obowiązkach (np. art. 48 ust. 1 – zawiadomienie o zmianie posiadacza gospodarstwa rolnego), co może mylić.",
+     "o2": "Art. 8 ust. 6 nie przewiduje 30-dniowego terminu. Obowiązek trzeba wykonać niezwłocznie, a zwłoka pozwala ubezpieczycielowi podwyższyć składkę od dnia ustania wycofania (art. 8 ust. 7).",
+     "o4": "Ustawa nie wymaga uprzedzenia zakładu na 7 dni przed planowanym ustaniem wycofania. Obowiązek dotyczy powiadomienia o fakcie, że wycofanie ustało, i trzeba go wykonać niezwłocznie (art. 8 ust. 6)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 8 ust. 4–7",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001198",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według art. 250 § 1 Kodeksu morskiego awarię wspólną stanowią nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa.",
+    "whyCorrect": "Art. 250 § 1 Kodeksu morskiego stanowi dosłownie: „Awarię wspólną stanowią nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku na nim przewożonego oraz frachtu ze wspólnego dla nich niebezpieczeństwa”. Awaria wspólna to sytuacja, w której dla ocalenia statku, ładunku i frachtu (opłaty za przewóz) ze wspólnego niebezpieczeństwa świadomie poświęca się mienie (np. wyrzuca część ładunku za burtę) lub ponosi nadzwyczajny wydatek, a straty rozdziela się potem między statek, ładunek i fracht (art. 252 § 1). Ta odpowiedź powtarza definicję ustawową bez dodatków. Art. 250 § 2 dodaje, że do awarii wspólnej zalicza się tylko straty będące bezpośrednim następstwem aktu awarii wspólnej, a strat pośrednich, jak straty z przestoju lub z różnicy cen, się nie zalicza.",
+    "whyOthersWrong": {
+     "o1": "Definicja z art. 250 § 1 nie zawiera słowa „bezpośrednie” przy poświęceniach i wydatkach. Wymóg bezpośredniości pojawia się dopiero w § 2 i dotyczy strat zaliczanych do awarii wspólnej, a nie samej definicji.",
+     "o2": "Wersja z „pośrednimi” poświęceniami jest sprzeczna z art. 250 § 2, według którego do awarii wspólnej zalicza się tylko straty będące bezpośrednim następstwem aktu awarii wspólnej, a strat pośrednich się nie zalicza.",
+     "o4": "Dopisek o stratach z przestoju lub z różnicy cen jest sprzeczny z art. 250 § 2, który wprost stanowi, że takich strat pośrednich nie zalicza się do awarii wspólnej – także wyjątkowo."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+      "slug": "kodeks_morski",
+      "provision": "art. 250 § 1 i 2, art. 252 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001199",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Konstrukcyjna szkoda całkowita zachodzi w każdej z trzech sytuacji opisanych w pytaniu (nieunikniona szkoda całkowita, zbyt drogi ratunek, zbyt drogi ratunek z naprawą), przy czym jest to uproszczone ujęcie angielskiej ustawy Marine Insurance Act 1906, a klauzule kadłubowe ITC Hulls progiem kosztowym czynią wartość ubezpieczoną w polisie.",
+    "whyCorrect": "Warunki rynku londyńskiego (m.in. klauzule Institute Time Clauses – Hulls) opierają się na angielskiej ustawie Marine Insurance Act 1906, której sekcja 60 opisuje konstrukcyjną szkodę całkowitą, czyli przypadek, gdy statek istnieje, ale traktuje się go jak utracony. Według sekcji 60 ust. 1 zachodzi ona, gdy statek zostaje rozsądnie porzucony, bo jego rzeczywista szkoda całkowita wydaje się nieunikniona albo nie da się go przed nią uchronić bez wydatku przewyższającego wartość, jaką miałby po poniesieniu tego wydatku. Sekcja 60 ust. 2 dodaje m.in. przypadek uszkodzonego statku, którego koszt naprawy (z uwzględnieniem przyszłych operacji ratowniczych) przewyższyłby wartość po naprawie (pkt (ii)), oraz przypadek ubezpieczonego pozbawionego posiadania statku, gdy koszt jego odzyskania przewyższyłby wartość po odzyskaniu (pkt (i)(b)). Trzy sytuacje z pytania to uproszczone ujęcie tych przesłanek i wystarcza którakolwiek z nich. Umowa może jednak zmienić próg: według klauzul ITC Hulls (kl. 19.1 i 19.2) za wartość statku po naprawie przyjmuje się wartość ubezpieczoną, a koszt odzyskania lub naprawy musi ją przekroczyć.",
+    "whyOthersWrong": {
+     "o2": "Zbyt wysoki koszt ratunku jest przesłanką z Marine Insurance Act 1906 (sekcja 60 ust. 1), ale w klauzulach ITC Hulls próg stanowi wartość ubezpieczona, a nie wartość uratowanego statku. Nie jest to też jedyna przesłanka: pełna odpowiedź obejmuje także koszt ratunku z naprawą i nieuniknioną szkodę całkowitą.",
+     "o3": "Koszt ratunku i naprawy wyższy od wartości naprawionego statku jest przesłanką z ustawy (sekcja 60 ust. 2 pkt (ii)), przy czym w klauzulach ITC Hulls porównuje się go z wartością ubezpieczoną. Jest to jednak tylko jedna z przesłanek; pełna odpowiedź obejmuje też sam zbyt wysoki koszt ratunku i nieuniknioną szkodę całkowitą.",
+     "o4": "Brak szans na uratowanie statku, gdy szkody całkowitej jeszcze nie stwierdzono, odpowiada przesłance z sekcji 60 ust. 1 (rzeczywista szkoda całkowita wydaje się nieunikniona, a statek zostaje rozsądnie porzucony). Nie jest to jednak jedyna przesłanka; pełna odpowiedź obejmuje także obie przesłanki kosztowe."
+    },
+    "sources": [
+     {
+      "act": "Marine Insurance Act 1906 (Wielka Brytania), 6 Edw. 7 c. 41",
+      "slug": null,
+      "provision": "section 60 (1) i (2)(i)(b), (ii)",
+      "url": "https://www.legislation.gov.uk/ukpga/Edw7/6/41/section/60",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Institute Time Clauses (Hulls) 1.10.83",
+      "slug": null,
+      "provision": "kl. 19.1 i 19.2 „Constructive Total Loss”",
+      "url": "https://www.mapfre.com.tr/insurance-en/media/institutetimeclauses.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001200",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "BLS zwyczajowo obejmuje kolizje na terenie Polski z udziałem najwyżej dwóch pojazdów, w których powstała wyłącznie szkoda rzeczowa o wartości do 30 000 zł.",
+    "whyCorrect": "BLS (bezpośrednia likwidacja szkód) to dobrowolny system działający od 1 kwietnia 2015 r. na podstawie porozumienia zakładów ubezpieczeń zawartego przy Polskiej Izbie Ubezpieczeń (PIU). Poszkodowany zgłasza szkodę do własnego ubezpieczyciela OC, który wypłaca odszkodowanie, a potem rozlicza się z ubezpieczycielem sprawcy. Według materiałów PIU system wyłącza zdarzenia z udziałem więcej niż dwóch pojazdów oraz szkody osobowe, a limit kwotowy wynosi 30 tys. zł. Ubezpieczyciele z systemu, np. UNIQA, dodają, że do kolizji musi dojść na terenie Polski, nikt nie może doznać uszczerbku na zdrowiu, a sprawca musi być ubezpieczony w zakładzie uczestniczącym w BLS. Ta odpowiedź łączy zwyczajowe warunki: zdarzenie w Polsce, najwyżej dwa pojazdy, szkoda wyłącznie rzeczowa i wartość do 30 000 zł; warunki wynikają jednak z porozumienia i praktyki zakładów, nie z ustawy, i mogą się różnić między ubezpieczycielami.",
+    "whyOthersWrong": {
+     "o1": "BLS to system krajowy – obejmuje kolizje na terytorium Polski, a limit podaje się w złotych (30 tys. zł), nie w euro. Zdarzenia za granicą nie są objęte BLS.",
+     "o3": "BLS nie obejmuje szkód osobowych (np. obrażeń ciała). System dotyczy wyłącznie szkód rzeczowych, a ubezpieczyciele wymagają, by w kolizji nikt nie doznał uszczerbku na zdrowiu.",
+     "o4": "BLS wyłącza zdarzenia z udziałem więcej niż dwóch pojazdów. Nie wymaga też autocasco – liczy się polisa OC poszkodowanego u ubezpieczyciela uczestniczącego w systemie."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, prezentacja „Bezpośrednia Likwidacja Szkód”, Warszawa, 10 czerwca 2016 r.",
+      "slug": null,
+      "provision": "slajd 7 „System BLS w Polsce” (od 1.04.2015, system dobrowolny, limit 30 tys. zł, wyłączone zdarzenia z udziałem więcej niż dwóch pojazdów i szkody osobowe); slajd 4 (mechanizm zgłoszenia i rozliczenia)",
+      "url": "https://piu.org.pl/public/upload/ibrowser/Prezentacja_na_czym_polega_BLS_na%20stroniePIU_aktualizacja_1.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "UNIQA Towarzystwo Ubezpieczeń, „Zgłoszenie szkody komunikacyjnej BLS” (strona informacyjna)",
+      "slug": null,
+      "provision": "warunki skorzystania z BLS: polisa OC w UNIQA, kolizja na terenie Polski, tylko dwa samochody, brak uszczerbku na zdrowiu, szacowana wartość szkody do 30 tys. zł, oświadczenie sprawcy lub notatka policyjna",
+      "url": "https://www.uniqa.pl/pomoc-i-obsluga/ubezpieczenia-komunikacyjne/zgloszenie-szkody-komunikacyjnej-bls/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Warta, poradnik „Czym jest i jak działa bezpośrednia likwidacja szkód (BLS)” (01.02.2023)",
+      "slug": null,
+      "provision": "warunki BLS w Warcie: kolizja w Polsce, tylko dwa pojazdy, nikt nie został ranny, wartość szkody do 50 000 zł",
+      "url": "https://www.warta.pl/porada/czym-jest-i-jak-dziala-bezposrednia-likwidacja-szkod-bls/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "Bez błędów istotnych. Opcjonalnie: whyCorrect może wprost dodać, że część ubezpieczycieli stosuje wyższy limit (Warta podaje 50 000 zł); obecne 'mogą się różnić' wystarcza."
+    }
+   }
+  },
+  {
+   "id": "q_001203",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Umowę obowiązkowego ubezpieczenia OC rolników zawiera się na 12 miesięcy, a ustawa nie przewiduje dla niej umowy krótkoterminowej, więc żaden z trzech wariantów krótszego okresu nie jest prawidłowy.",
+    "whyCorrect": "Art. 45 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że umowę ubezpieczenia OC rolników zawiera się na okres 12 miesięcy. Rozdział o OC rolników (art. 44–58) nie przewiduje umowy na krótszy czas. Umowę krótkoterminową, czyli na czas krótszy niż 12 miesięcy, ustawa dopuszcza tylko w art. 27 i tylko w OC posiadaczy pojazdów mechanicznych, np. dla pojazdów zarejestrowanych czasowo, wolnobieżnych lub historycznych. Umowa OC rolników może się rozwiązać wcześniej w przypadkach z art. 49 (np. gdy grunty tracą charakter gospodarstwa rolnego), ale to nie jest zawarcie umowy na krótszy okres. Dlatego prawidłowe jest stwierdzenie, że nie są poprawne warianty: na czas podlegania podatkowi rolnemu, na okres prac polowych i na okres użytkowania gospodarstwa.",
+    "whyOthersWrong": {
+     "o1": "Podleganie podatkowi rolnemu wpływa na trwanie umowy: według art. 49 pkt 3 umowa rozwiązuje się z dniem zmiany stanu prawnego lub faktycznego, przez którą gospodarstwo przestaje podlegać podatkowi rolnemu (albo PIT z działów specjalnych produkcji rolnej). Nie oznacza to, że można zawrzeć umowę krótkoterminową „na czas podlegania podatkowi” – umowę zawiera się na 12 miesięcy (art. 45 ust. 1).",
+     "o2": "Ustawa nie przewiduje sezonowej umowy OC rolników na czas prac polowych. Obowiązek ubezpieczenia wynika z samego posiadania gospodarstwa rolnego (art. 44), a umowę zawiera się na 12 miesięcy (art. 45 ust. 1).",
+     "o3": "Obowiązek ubezpieczenia powstaje w dniu objęcia gospodarstwa w posiadanie (art. 47 ust. 1), ale umowy nie zawiera się „na okres użytkowania” gospodarstwa, tylko na 12 miesięcy (art. 45 ust. 1). Gdy gospodarstwo zmienia posiadacza, prawa i obowiązki z umowy przechodzą na nowego posiadacza (art. 47 ust. 2)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 44, art. 45 ust. 1, art. 47 ust. 1 i 2, art. 49 pkt 3, art. 27 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

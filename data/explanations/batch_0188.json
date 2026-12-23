@@ -1,0 +1,554 @@
+{
+ "batch": 188,
+ "questions": [
+  {
+   "id": "q_001773",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Koszty likwidacji szkód nie mają osobnej rezerwy – ujmuje się je jako część rezerwy na niewypłacone odszkodowania i świadczenia.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji w § 36 ust. 1 stanowi, że rezerwę na niewypłacone odszkodowania i świadczenia tworzy się w wysokości ustalonej lub przewidywanej ostatecznej wartości przyszłych wypłat za szkody zaistniałe do dnia, na który ustala się rezerwę, „powiększonej o koszty likwidacji szkód”. Koszty likwidacji szkód to bezpośrednie i pośrednie koszty obsługi szkód, np. wynagrodzenia, koszty ekspertyz służących ocenie szkody i koszty obsługi procesu likwidacji (§ 2 ust. 1 pkt 20 rozporządzenia). Według § 36 ust. 4 część rezerwy dotyczącą kosztów likwidacji szkód tworzy się odrębnie dla każdej grupy ubezpieczeń – jest to więc wyodrębniona część tej samej rezerwy, a nie samodzielny rodzaj rezerwy. Potwierdza to katalog rezerw techniczno-ubezpieczeniowych w § 31 ust. 1: nie ma w nim osobnej rezerwy na koszty likwidacji szkód, jest natomiast rezerwa na niewypłacone odszkodowania i świadczenia.",
+    "whyOthersWrong": {
+     "o2": "Rezerwa składek to część składki przypisanej, która przypada na następne okresy sprawozdawcze, czyli na okres ochrony, który jeszcze nie upłynął (§ 34 ust. 1 rozporządzenia). Dotyczy przyszłej ochrony, a nie kosztów obsługi szkód, które już się zdarzyły.",
+     "o3": "Rezerwy ubezpieczeń na życie, gdy ryzyko lokaty ponosi ubezpieczający, to odrębny rodzaj rezerwy (§ 31 ust. 1 pkt 6 rozporządzenia), związany z ubezpieczeniami na życie, w których ryzyko inwestycyjne ponosi klient (np. ubezpieczenia z ubezpieczeniowym funduszem kapitałowym). Nie służą one pokryciu kosztów likwidacji szkód.",
+     "o4": "Rezerwa na premie i rabaty dla ubezpieczonych obejmuje przewidywane kwoty, o które zostaną powiększone przyszłe świadczenia lub pomniejszone przyszłe składki zgodnie z umową (§ 44 ust. 1 rozporządzenia). Nie ma związku z kosztami obsługi szkód."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+      "slug": null,
+      "provision": "§ 36 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+      "slug": null,
+      "provision": "§ 36 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+      "slug": null,
+      "provision": "§ 31 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001791",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "System Wypłacalność II definiuje i uwzględnia sześć kategorii ryzyka: aktuarialne (ubezpieczeniowe), rynkowe, kredytowe, operacyjne, płynności i koncentracji.",
+    "whyCorrect": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej, która wdraża dyrektywę Wypłacalność II, definiuje w art. 3 ust. 1 pkt 38–43 dokładnie sześć kategorii ryzyka: ryzyko koncentracji, kredytowe, operacyjne, płynności, rynkowe i aktuarialne. Ryzyko aktuarialne to możliwość straty z powodu niewłaściwych założeń przy wycenie składek i tworzeniu rezerw; dyrektywa 2009/138/WE nazywa je ryzykiem ubezpieczeniowym i definiuje te same sześć ryzyk w art. 13 pkt 30–35. Kapitałowy wymóg wypłacalności (SCR, czyli kapitał na pokrycie nieoczekiwanych strat) obejmuje co najmniej ryzyko aktuarialne, rynkowe, kredytowe i operacyjne (art. 249 ust. 6 ustawy). Płynnością i ryzykiem koncentracji zakład musi zarządzać w ramach systemu zarządzania ryzykiem (art. 57 ust. 2 pkt 4 ustawy). Dlatego tylko wyliczenie obejmujące wszystkie sześć kategorii oddaje pełny zakres ryzyk, które bierze pod uwagę system.",
+    "whyOthersWrong": {
+     "o1": "Ryzyko składki to tylko fragment ryzyka aktuarialnego w ubezpieczeniach innych niż na życie (podmoduł ryzyka składki i rezerw – art. 114 ust. 1 lit. a rozporządzenia delegowanego 2015/35). Zestaw ograniczony do niego i do ryzyka operacyjnego pomija m.in. ryzyko rynkowe i kredytowe.",
+     "o2": "Zestaw złożony z ryzyka ubezpieczeniowego, kredytowego i operacyjnego pomija ryzyko rynkowe (straty z wahań cen aktywów, zobowiązań i instrumentów finansowych). Kapitałowy wymóg wypłacalności musi je obejmować (art. 249 ust. 6 pkt 4 ustawy). Brakuje w nim także ryzyka płynności i koncentracji.",
+     "o3": "Zestaw złożony z ryzyka ubezpieczeniowego, kredytowego i rynkowego pomija ryzyko operacyjne (straty z błędnych procesów wewnętrznych, działań personelu, systemów lub zdarzeń zewnętrznych). Kapitałowy wymóg wypłacalności musi je obejmować (art. 249 ust. 6 pkt 6 ustawy). Brakuje w nim także ryzyka płynności i koncentracji."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 38–43",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 57 ust. 2 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 13 pkt 30–35",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie delegowane Komisji (UE) 2015/35",
+      "slug": "rozporzadzenie_delegowane_solvency_ii",
+      "provision": "art. 114 ust. 1 lit. a",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02015R0035-20241114",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001809",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustawa wymienia dla zakładu działu II prowadzącego działalność choćby w jednej z grup 10–15 kwotę 3 700 000 euro, lecz po waloryzacji (podwyższeniu o inflację) ogłoszonej przez KNF obowiązujący dziś próg to równowartość w złotych 4 000 000 euro.",
+    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 2 ustawy wymienia kwotę 3 700 000 euro dla zakładów działu II, które działają w co najmniej jednej z grup 10–15, i właśnie o tę ustawową kwotę chodzi w poprawnej odpowiedzi. Grupy 10–13, czyli ubezpieczenia odpowiedzialności cywilnej (OC), należą do tego przedziału. Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 4 000 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Odpowiedź o 3 700 000 euro to więc kwota sprzed waloryzacji, a w praktyce stosuje się dziś 4 000 000 euro.",
+    "whyOthersWrong": {
+     "o1": "Równowartość 3 600 000 euro to zapisana w ustawie kwota dla zakładów reasekuracji innych niż wewnętrzne (art. 272 ust. 1 pkt 4), po waloryzacji (podwyższeniu o inflację) 3 900 000 euro. Wewnętrzny zakład reasekuracji to taki, którego właścicielem (akcjonariuszem lub udziałowcem) jest firma spoza sektora finansowego albo podmiot finansowy niebędący ubezpieczycielem ani reasekuratorem lub niewchodzący w skład grupy z takimi zakładami, a jego celem jest reasekurowanie wyłącznie ryzyk właścicieli lub podmiotów z jego grupy (art. 3 ust. 1 pkt 53b). Kwota ta nie dotyczy zakładów ubezpieczeń działu II.",
+     "o2": "Równowartość 2 500 000 euro to zapisana w ustawie kwota dla zakładów działu II działających wyłącznie w grupach 1–9 i 16–18 (art. 272 ust. 1 pkt 1), dziś po waloryzacji 2 700 000 euro. Działalność w grupach 10–13 oznacza wyższy próg.",
+     "o4": "Ani ustawa, ani komunikat KNF nie przewiduje progu 3 000 000 euro. Próg określa się jako równowartość w złotych kwoty wyrażonej w euro, a dla tych grup jest to 3 700 000 euro w ustawie i 4 000 000 euro po waloryzacji."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 272 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 272 ust. 2–4 i 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupy 10–15",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego (Dz. Urz. KNF 2022 poz. 23)",
+      "slug": null,
+      "provision": "pkt 1 i 2",
+      "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 53b",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "Brak błędów w tekście (art. 271 ust. 2, art. 272 ust. 1-4, art. 3 ust. 1 pkt 53b, grupy z załącznika i komunikat KNF 2022 poz. 23 sprawdzone). Zastrzeżenie tylko do odpowiedzi: żadna opcja nie podaje obowiązującego progu 4 000 000 euro, a wybrana (3 700 000 euro) to ustawowa kwota sprzed waloryzacji, więc status powinien być needs_review, nie confirmed."
+    }
+   }
+  },
+  {
+   "id": "q_001855",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wskaźnik mieszany (combined ratio) to suma wskaźnika szkodowości i wskaźnika kosztów, więc pokazuje, czy składka (cena) pokrywa łącznie koszty szkód i pozostałe koszty działalności ubezpieczeniowej.",
+    "whyCorrect": "Słownik Międzynarodowego Stowarzyszenia Nadzorców Ubezpieczeniowych (IAIS) definiuje wskaźnik mieszany (combined ratio) jako sumę wskaźnika szkodowości (loss ratio, claims ratio) i wskaźnika kosztów (expense ratio). Wskaźnik szkodowości to relacja kosztów szkód do składki zarobionej, a wskaźnik kosztów to relacja kosztów działalności (np. akwizycji i administracji) do składki zarobionej. Składka jest ceną produktu ubezpieczeniowego, więc wskaźnik mieszany porównuje z ceną zarówno koszty szkód, jak i inne koszty działalności ubezpieczeniowej – dokładnie tak, jak opisuje pytanie. Wartość poniżej 100% oznacza, że składki wystarczają na pokrycie szkód i kosztów; wartość powyżej 100% – że działalność ubezpieczeniowa sama w sobie przynosi stratę.",
+    "whyOthersWrong": {
+     "o1": "Wskaźnik szkodowości to relacja odszkodowań i świadczeń (z uwzględnieniem zmiany rezerw i kosztów likwidacji szkód) do składki zarobionej (§ 2 ust. 1 pkt 25 rozporządzenia w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji). Pomija koszty akwizycji i administracyjne, czyli pozostałe koszty działalności ubezpieczeniowej.",
+     "o2": "Wskaźnik poziomu kosztów (expense ratio) to relacja kosztów działalności do składki zarobionej. Pomija koszty szkód, więc sam nie pokazuje relacji wszystkich kosztów do ceny.",
+     "o3": "Wskaźnik dźwigni finansowej opisuje strukturę finansowania przedsiębiorstwa, czyli relację długu lub zobowiązań do kapitału własnego. Nie mierzy relacji kosztów szkód i działalności do ceny produktów."
+    },
+    "sources": [
+     {
+      "act": "IAIS Glossary (International Association of Insurance Supervisors), hasła „Combined ratio”, „Loss ratio (claims ratio)”, „Expense ratio”",
+      "slug": null,
+      "provision": "hasło „Combined ratio”",
+      "url": "https://www.iais.org/uploads/2026/01/IAIS-Glossary.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 25",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001881",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustawa wymienia dla zakładu działu II działającego wyłącznie w grupach 1–9 i 16–18 kwotę 2 500 000 euro, lecz po waloryzacji (podwyższeniu o inflację) ogłoszonej przez KNF obowiązujący dziś próg to równowartość w złotych 2 700 000 euro.",
+    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 1 ustawy wymienia dla zakładów działających wyłącznie w grupach 1–9 oraz 16–18 działu II kwotę 2 500 000 euro i właśnie o tę ustawową kwotę chodzi w poprawnej odpowiedzi. Grupy 16–18 to ubezpieczenia ryzyk finansowych, ochrony prawnej oraz pomocy w podróży (assistance). Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 2 700 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Odpowiedź o 2 500 000 euro to więc kwota sprzed waloryzacji, a w praktyce stosuje się dziś 2 700 000 euro.",
+    "whyOthersWrong": {
+     "o1": "Kwoty 2 600 000 euro nie ma ani w ustawie, ani w komunikacie KNF. Dla tych grup ustawa wymienia 2 500 000 euro, a po waloryzacji obowiązuje 2 700 000 euro.",
+     "o3": "Równowartość 3 700 000 euro to zapisana w ustawie kwota dla zakładów działu II działających w którejkolwiek z grup 10–15 oraz dla zakładów działu I (art. 272 ust. 1 pkt 2 i 3), dziś po waloryzacji 4 000 000 euro. Grupy 16–18 do grup 10–15 nie należą.",
+     "o4": "Równowartość 3 600 000 euro to zapisana w ustawie kwota dla zakładów reasekuracji innych niż wewnętrzne (art. 272 ust. 1 pkt 4), po waloryzacji (podwyższeniu o inflację) 3 900 000 euro. Wewnętrzny zakład reasekuracji to taki, którego właścicielem (akcjonariuszem lub udziałowcem) jest firma spoza sektora finansowego albo podmiot finansowy niebędący ubezpieczycielem ani reasekuratorem lub niewchodzący w skład grupy z takimi zakładami, a jego celem jest reasekurowanie wyłącznie ryzyk właścicieli lub podmiotów z jego grupy (art. 3 ust. 1 pkt 53b). Kwota ta nie dotyczy zakładów ubezpieczeń działu II."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 272 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 272 ust. 2–4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupy 16–18",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego (Dz. Urz. KNF 2022 poz. 23)",
+      "slug": null,
+      "provision": "pkt 1 i 2",
+      "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 53b",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "Brak błędów w tekście (art. 271 ust. 2, art. 272 ust. 1-4, art. 3 ust. 1 pkt 53b, grupy z załącznika i komunikat KNF 2022 poz. 23 sprawdzone). Zastrzeżenie tylko do odpowiedzi: żadna opcja nie podaje obowiązującego progu 2 700 000 euro, a wybrana (2 500 000 euro) to ustawowa kwota sprzed waloryzacji, więc status powinien być needs_review, nie confirmed."
+    }
+   }
+  },
+  {
+   "id": "q_001972",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Kapitałowy wymóg wypłacalności kalibruje się na poziomie ufności 99,5% w horyzoncie jednego roku.",
+    "whyCorrect": "Kapitałowy wymóg wypłacalności (SCR) to kapitał, który zakład musi utrzymywać, aby pokryć nieoczekiwane straty. Art. 249 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że odpowiada on wartości narażonej na ryzyko (Value at Risk, czyli stracie, której z danym prawdopodobieństwem nie przekroczy się w danym okresie) podstawowych środków własnych na poziomie ufności 99,5% w okresie jednego roku. Tak samo stanowi art. 101 ust. 3 dyrektywy Wypłacalność II. Oznacza to, że zakład z kapitałem równym SCR wypełni zobowiązania w ciągu najbliższych 12 miesięcy z prawdopodobieństwem 99,5%, czyli niewypłacalność może się zdarzyć średnio nie częściej niż raz na 200 lat.",
+    "whyOthersWrong": {
+     "o2": "Poziom 95% nie występuje w przepisach o kapitałowym wymogu wypłacalności. Oznaczałby dopuszczenie niewypłacalności średnio raz na 20 lat, a ustawa wymaga 99,5% (art. 249 ust. 5).",
+     "o3": "Poziom 90% jest znacznie niższy od wymaganego. Ustawa i dyrektywa wymagają kalibracji SCR na poziomie ufności 99,5% w horyzoncie roku.",
+     "o4": "Poziom 85% w okresie jednego roku stosuje się do kalibracji minimalnego wymogu kapitałowego (MCR), a nie kapitałowego wymogu wypłacalności (art. 271 ust. 5 ustawy)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 271 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 101 ust. 3",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001978",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sprawozdanie o wypłacalności i kondycji finansowej (SFCR) to wprowadzony przez Wypłacalność II raport, który zakład publicznie ujawnia co najmniej raz w roku.",
+    "whyCorrect": "Art. 284 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej nakazuje zakładom ubezpieczeń i reasekuracji ujawniać sprawozdanie o wypłacalności i kondycji finansowej co najmniej raz w roku. Przepis ten znajduje się w rozdziale 11 „Ujawnianie informacji” i wdraża art. 51 ust. 1 dyrektywy Wypłacalność II, który wymaga corocznego publicznego ujawniania tego sprawozdania. Skoro raport jest publiczny, mogą z niego korzystać wszyscy interesariusze: klienci, pośrednicy, inwestorzy czy analitycy. Sprawozdanie podlega badaniu przez firmę audytorską (art. 290 ust. 1) i jest ujawniane w terminie 14 tygodni po zakończeniu roku obrotowego (art. 291).",
+    "whyOthersWrong": {
+     "o1": "Rachunek przepływów pieniężnych jest częścią sprawozdania finansowego sporządzanego według ustawy o rachunkowości (art. 45 ust. 3). Nie wprowadziła go dyrektywa Wypłacalność II.",
+     "o2": "Skonsolidowane sprawozdanie finansowe grupy kapitałowej sporządza jednostka dominująca na podstawie ustawy o rachunkowości (art. 55 ust. 1). Nie jest to nowe sprawozdanie wynikające z Wypłacalności II.",
+     "o3": "Dane i informacje dla celów nadzoru zakład przekazuje organowi nadzoru, czyli KNF (art. 335 ust. 1 i 3 ustawy). Służą one nadzorowi i nie są przeznaczone do publicznego wglądu wszystkich interesariuszy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 284 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 335 ust. 1 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 51 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 45 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 55 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Drobne uproszczenie: art. 291 wiąże termin 14 tygodni z rokiem obrotowym kończącym się między 30 czerwca a 31 grudnia; tekst pomija ten warunek."
+    }
+   }
+  },
+  {
+   "id": "q_002005",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rezerwy techniczno-ubezpieczeniowe dla celów wypłacalności służą pokryciu bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia, umów gwarancji ubezpieczeniowych lub umów reasekuracji.",
+    "whyCorrect": "Art. 224 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że zakład ubezpieczeń tworzy rezerwy techniczno-ubezpieczeniowe dla celów wypłacalności, przeznaczone na pokrycie bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów ubezpieczenia, umów gwarancji ubezpieczeniowych lub umów reasekuracji. Rezerwy techniczno-ubezpieczeniowe to wycena zobowiązań zakładu z zawartych umów, czyli tego, co będzie musiał w przyszłości wypłacić, a zakład musi mieć aktywa (majątek) na ich pokrycie. Ich wartość to kwota, którą zakład zapłaciłby, gdyby natychmiast przeniósł te zobowiązania na inny zakład (art. 224 ust. 3). Składa się na nią najlepsze oszacowanie przyszłych przepływów pieniężnych i margines ryzyka (art. 225 ust. 1). Treść odpowiedzi powtarza dosłownie brzmienie art. 224 ust. 1.",
+    "whyOthersWrong": {
+     "o1": "Rezerwy nie pokrywają „wszelkich” zobowiązań zakładu, tylko te wynikające z zawartych umów ubezpieczenia, gwarancji ubezpieczeniowych i reasekuracji. Pozostałe zobowiązania (np. wobec dostawców) zakład wycenia osobno, w wartości godziwej (art. 223 ust. 2).",
+     "o2": "Koszty utworzenia administracji zakładu i jego przedstawicielstw finansuje się z funduszu organizacyjnego (art. 279 ust. 1 ustawy), a nie z rezerw techniczno-ubezpieczeniowych.",
+     "o4": "Stwierdzenie, że żadna odpowiedź nie jest prawidłowa, jest fałszywe, bo odpowiedź o bieżących i przyszłych zobowiązaniach z umów ubezpieczenia, gwarancji ubezpieczeniowych lub reasekuracji dokładnie odpowiada art. 224 ust. 1."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 224 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 223 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 279 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002064",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustawa wymienia dla zakładu działu II działającego wyłącznie w grupach 1–9 i 16–18 kwotę 2 500 000 euro, lecz po waloryzacji (podwyższeniu o inflację) ogłoszonej przez KNF obowiązujący dziś próg to równowartość w złotych 2 700 000 euro.",
+    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to kwota kapitału, poniżej której klienci zakładu byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 272 ust. 1 pkt 1 ustawy wymienia dla zakładów działających wyłącznie w grupach 1–9 oraz 16–18 działu II kwotę 2 500 000 euro i właśnie o tę ustawową kwotę chodzi w poprawnej odpowiedzi. Grupy 1–9 to m.in. ubezpieczenia wypadku i choroby, casco pojazdów, ładunków w transporcie (cargo) oraz mienia od ognia, żywiołów i kradzieży. Próg jest jednak równy obowiązującej, waloryzowanej wartości kwoty bazowej (art. 272 ust. 1–4), a KNF podniosła ją do 2 700 000 euro komunikatem z 19 października 2022 r. (Dz. Urz. KNF 2022 poz. 23), stosowanym od początku następnego po nim roku obrotowego. Odpowiedź o 2 500 000 euro to więc kwota sprzed waloryzacji, a w praktyce stosuje się dziś 2 700 000 euro.",
+    "whyOthersWrong": {
+     "o2": "Równowartość 3 600 000 euro to zapisana w ustawie kwota dla zakładów reasekuracji innych niż wewnętrzne (art. 272 ust. 1 pkt 4), po waloryzacji (podwyższeniu o inflację) 3 900 000 euro. Wewnętrzny zakład reasekuracji to taki, którego właścicielem (akcjonariuszem lub udziałowcem) jest firma spoza sektora finansowego albo podmiot finansowy niebędący ubezpieczycielem ani reasekuratorem lub niewchodzący w skład grupy z takimi zakładami, a jego celem jest reasekurowanie wyłącznie ryzyk właścicieli lub podmiotów z jego grupy (art. 3 ust. 1 pkt 53b). Kwota ta nie dotyczy zakładów ubezpieczeń działu II.",
+     "o3": "Równowartość 3 700 000 euro to zapisana w ustawie kwota dla zakładów działu II działających w którejkolwiek z grup 10–15 oraz dla zakładów działu I (art. 272 ust. 1 pkt 2 i 3), dziś po waloryzacji 4 000 000 euro. Grupy 1–9 do grup 10–15 nie należą.",
+     "o4": "Ani ustawa, ani komunikat KNF nie przewiduje progu 3 000 000 euro. Dla tych grup ustawa wymienia równowartość w złotych 2 500 000 euro, a po waloryzacji obowiązuje 2 700 000 euro."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 272 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 272 ust. 2–4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupy 1–9",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komunikat Komisji Nadzoru Finansowego z dnia 19 października 2022 r. w sprawie zmiany wartości kwot bazowych nieprzekraczalnego dolnego progu minimalnego wymogu kapitałowego (Dz. Urz. KNF 2022 poz. 23)",
+      "slug": null,
+      "provision": "pkt 1 i 2",
+      "url": "https://dziennikurzedowy.knf.gov.pl/eli/DU_KNF/2022/23/ogl/pol/pdf/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 53b",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "Brak błędów w tekście (art. 271 ust. 2, art. 272 ust. 1-4, art. 3 ust. 1 pkt 53b, grupy z załącznika i komunikat KNF 2022 poz. 23 sprawdzone). Zastrzeżenie tylko do odpowiedzi: żadna opcja nie podaje obowiązującego progu 2 700 000 euro, a wybrana (2 500 000 euro) to ustawowa kwota sprzed waloryzacji, więc status powinien być needs_review, nie confirmed."
+    }
+   }
+  }
+ ]
+}

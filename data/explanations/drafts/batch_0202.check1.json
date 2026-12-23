@@ -1,0 +1,85 @@
+{
+ "batch": 202,
+ "results": [
+  {
+   "id": "q_001934",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o3: zakres ryzyk Nordic Plan jest 'najszerszy z możliwych' – nieprawda/przesada: kl. 2-8 wyłącza m.in. ryzyka wojenne, interwencje państwa, niewypłacalność i RACE II. Dodatkowo (drobne) twierdzenia o ITC-Hulls (kl. 6 Perils) nie mają źródła w 'sources'.",
+   "suggestedFix": "W o3 zamienić na: '...a jego zakres ryzyk opiera się na zasadzie all risks: każde ryzyko, którego nie wyłączono (kl. 2-8).' Dodać źródło ITC-Hulls 1/10/83, kl. 6: https://www.mapfre.com.tr/insurance-en/media/institutetimeclauses.pdf (sprawdzone, treść zgodna)."
+  },
+  {
+   "id": "q_001935",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Źródła nie rozstrzygają odpowiedzi, a tekst przedstawia ją jako pewną. (1) OWU nie warunkują ochrony danych przechowywaniem na zewnętrznych nośnikach: definicja 'danych' (poza pamięcią operacyjną) obejmuje też dyski wewnętrzne, a WARTA § 3 ust. 2 obejmuje dane przy ubezpieczeniu sprzętu; zdanie 'możliwe, gdy dane są przechowywane na takich nośnikach' jest nieuprawnione. (2) UNIQA pkt 28 ppkt 2 wyłącza dane bez kopii zapasowej, co wspiera konkurencyjną odpowiedź o procedurach kopii. (3) o2: WARTA § 21 ust. 10 pozwala odmówić także, gdy naruszenie uniemożliwiło ustalenie okoliczności lub wysokości szkody – słowo 'tylko wtedy, gdy wpłynęło na szkodę' przekręca przepis. (4) o4: pominięto, że UNIQA pkt 26 ppkt 2 obejmuje utratę danych tylko wskutek szkody w ubezpieczonym sprzęcie elektronicznym.",
+   "suggestedFix": "Ustawić needs_review. W whyCorrect napisać, że KNF wskazuje zewnętrzne nośniki, ale sprawdzone OWU nie formułują tego jako warunku (dane poza pamięcią operacyjną, także na dyskach wewnętrznych), a część OWU wymaga kopii zapasowych. o2: '...może odmówić lub obniżyć odszkodowanie, jeśli naruszenie wpłynęło na powstanie lub rozmiar szkody albo uniemożliwiło ustalenie jej okoliczności lub wysokości (§ 21 ust. 10)'. o4: 'Szkoda nie musi dotyczyć właśnie komputera – może dotyczyć innego ubezpieczonego sprzętu lub, zależnie od OWU, samego nośnika (w UNIQA pkt 26 ppkt 2 utrata danych musi wynikać ze szkody w ubezpieczonym sprzęcie)'."
+  },
+  {
+   "id": "q_001939",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001940",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "whyCorrect podaje regułę art. 297 § 1 bez wyjątku z § 2 (ubezpieczenie obejmujące okres przed zawarciem umowy). Reszta zgodna z art. 297–298.",
+   "suggestedFix": "Dodać zdanie: 'Reguły o nieważności nie stosuje się, gdy ubezpieczeniem objęto okres poprzedzający zawarcie umowy, a stan rzeczy nie był znany stronom (art. 297 § 2).'"
+  },
+  {
+   "id": "q_001942",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001945",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001946",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'kurs średni NBP z roku zawarcia umowy' – nieprecyzyjne; art. 103 ust. 9 wskazuje kurs ogłoszony po raz pierwszy w roku zawarcia umowy. Drobne: ust. 7 obejmuje też urządzenia przechowujące materiał jądrowy z reaktora badawczego.",
+   "suggestedFix": "'Kwotę przelicza się po kursie średnim ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy (art. 103 ust. 9)'; 'Dla reaktora badawczego, urządzeń przechowujących pochodzący z niego materiał jądrowy oraz transportu tego materiału...'."
+  },
+  {
+   "id": "q_001947",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Cytaty OWU są obcięte: WARTA C8392 § 7 ust. 2 pkt 1 mówi o 'Wartości odtworzeniowej (O) ustalonej na podstawie Kontraktu', a UNIQA § 16 ust. 1 o 'wartości kontraktu, tj. pełnej wartości odtworzeniowej'. whyCorrect to pomija, a o2 twierdzi, że wartość odtworzeniowa to miara zwykle dla istniejącego mienia, a dla robót OWU odwołują się do kontraktu – może to wprowadzić w błąd.",
+   "suggestedFix": "W whyCorrect przytoczyć pełne brzmienie obu przepisów. o2 przepisać: 'Sama wartość odtworzeniowa nowa nie wskazuje podstawy wyliczenia. OWU mówią o pełnej wartości odtworzeniowej robót, ale ustalanej według kontraktu (UNIQA § 16 ust. 1, WARTA § 7 ust. 2 pkt 1), dlatego najtrafniejsza jest odpowiedź o wartości prac kontraktowych.' Usunąć zdanie o istniejącym mieniu."
+  },
+  {
+   "id": "q_001948",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary: 'ubezpieczyciel jedynie płaci odszkodowanie za szkody, za które oni odpowiadają' – bez ograniczeń sugeruje, że OC pokrywa całą ich odpowiedzialność. Obowiązkowe OC obejmuje tylko uszkodzenie ciała, rozstrój zdrowia lub śmierć uczestnika (art. 40 ust. 4), w granicach sumy gwarancyjnej. Przepisy art. 39 i 40 poza tym zweryfikowane poprawnie.",
+   "suggestedFix": "summary: '...ubezpieczyciel płaci jedynie w zakresie i do sumy ubezpieczenia.' W whyCorrect dodać: 'Obowiązkowe OC obejmuje tylko szkody na osobie uczestnika badania (art. 40 ust. 4), a za pozostałe szkody sponsor i badacz odpowiadają sami.'"
+  },
+  {
+   "id": "q_001949",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "o2: 'Dyspaszer rozlicza wyłącznie awarię wspólną' – zbędne absolutne twierdzenie; KM określa jego rolę przy awarii wspólnej, ale nie jest to zakaz innych czynności.",
+   "suggestedFix": "Zamienić na: 'Ustawową rolą dyspaszera jest rozliczenie awarii wspólnej (art. 255).'"
+  }
+ ]
+}

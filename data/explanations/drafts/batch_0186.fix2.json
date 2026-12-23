@@ -1,0 +1,56 @@
+{
+ "batch": 186,
+ "questions": [
+  {
+   "id": "q_001776",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Spośród wymienionych ubezpieczeń tylko obowiązkowe OC kwalifikowanego dostawcy usług zaufania ma minimalną sumę gwarancyjną określoną w euro; w pozostałych rozporządzeniach minimum podano w SDR.",
+    "whyCorrect": "Kwalifikowany dostawca usług zaufania to dostawca świadczący co najmniej jedną kwalifikowaną usługę zaufania, któremu organ nadzoru nadał status kwalifikowany (art. 3 pkt 20 unijnego rozporządzenia eIDAS nr 910/2014, dotyczącego m.in. podpisu elektronicznego), np. wydający certyfikaty do kwalifikowanego podpisu elektronicznego. Rozporządzenie Ministra Rozwoju i Finansów z 19 grudnia 2016 r. w sprawie obowiązkowego ubezpieczenia OC tego dostawcy w § 3 ust. 1 stanowi, że minimalna suma gwarancyjna wynosi równowartość w złotych 250 000 euro w odniesieniu do jednego zdarzenia, „jednak nie więcej niż 1 000 000 euro w odniesieniu do wszystkich zdarzeń”. Zgodnie z § 3 ust. 2 kwotę przelicza się po średnim kursie euro ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy. W pozostałych rozporządzeniach wymienionych w pytaniu minimalne sumy podano w SDR (specjalnych prawach ciągnienia), czyli w jednostce rozrachunkowej Międzynarodowego Funduszu Walutowego, a nie w euro.",
+    "whyOthersWrong": {
+     "o2": "Dla reaktora badawczego, urządzenia jądrowego, w którym przechowuje się lub składuje materiał jądrowy z takiego reaktora, oraz dla transportu tego materiału § 2 rozporządzenia z 14 września 2011 r. określa minimum jako równowartość w złotych 400 000 SDR na jedno zdarzenie. Dla pozostałych przypadków art. 103 ust. 6 Prawa atomowego ustala minimum 300 000 000 SDR. W obu przypadkach jednostką jest SDR, a nie euro.",
+     "o3": "Dla instytucji zapewniających służby żeglugi powietrznej § 7 ust. 1 rozporządzenia z 27 grudnia 2012 r. określa minimalne sumy w SDR, np. 30 000 000 SDR dla Polskiej Agencji Żeglugi Powietrznej. Nie są one wyrażone w euro.",
+     "o4": "Dla przewoźników lotniczych § 4 i § 5 rozporządzenia z 27 grudnia 2012 r. określają minimum w SDR, np. 4694 SDR na pasażera przy szkodzie z opóźnienia w przewozie pasażerów i 19 SDR za kilogram towaru lub poczty. Nie jest to więc kwota w euro."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 19 grudnia 2016 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej kwalifikowanego dostawcy usług zaufania (Dz.U. 2017 poz. 13)",
+      "slug": "rozp_2017_13",
+      "provision": "§ 3 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/13",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 14 września 2011 r. w sprawie minimalnej sumy gwarancyjnej obowiązkowego ubezpieczenia odpowiedzialności cywilnej osoby eksploatującej urządzenie jądrowe (Dz.U. 2011 nr 206 poz. 1217)",
+      "slug": "rozp_2011_1217",
+      "provision": "§ 2",
+      "url": "https://eli.gov.pl/eli/DU/2011/1217",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej (Dz.U. 2013 poz. 67)",
+      "slug": "rozp_2013_67",
+      "provision": "§ 4, § 5, § 7 ust. 1, § 8",
+      "url": "https://eli.gov.pl/eli/DU/2013/67",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 listopada 2000 r. – Prawo atomowe (t.j. Dz.U. 2026 poz. 1)",
+      "slug": null,
+      "provision": "art. 103 ust. 6–8",
+      "url": "https://eli.gov.pl/eli/DU/2026/1",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 910/2014 z dnia 23 lipca 2014 r. w sprawie identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku wewnętrznym (eIDAS)",
+      "slug": null,
+      "provision": "art. 3 pkt 20",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32014R0910",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Poprawiono pierwsze zdanie whyCorrect: definicję kwalifikowanego dostawcy przypisano do art. 3 pkt 20 rozporządzenia eIDAS (nie do ustawy o usługach zaufania) i dodano to źródło."
+  }
+ ]
+}

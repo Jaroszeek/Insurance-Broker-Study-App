@@ -1,0 +1,594 @@
+{
+ "batch": 160,
+ "questions": [
+  {
+   "id": "q_001504",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu środków obrotowych w systemie maksymalnych stanów magazynowych suma ubezpieczenia powinna odpowiadać najwyższej wartości zapasów, a jeśli w dniu szkody towar jest wart więcej niż suma ubezpieczenia, odszkodowanie zmniejsza się proporcjonalnie (zasada proporcji).",
+    "whyCorrect": "FLEXA to podstawowy zakres ubezpieczenia od ognia: pożar, uderzenie pioruna, wybuch (eksplozja) i upadek statku powietrznego, więc szkoda od eksplozji jest objęta ochroną (np. § 4 ust. 1–2 OWU Generali od ognia i innych zdarzeń losowych). W tym systemie suma ubezpieczenia środków obrotowych powinna odpowiadać najwyższej przewidywanej w okresie ubezpieczenia wartości zapasów (§ 9 ust. 1 i ust. 4 pkt 1 tych OWU). W dniu szkody w magazynie był towar za 20 mln zł, a suma ubezpieczenia wynosiła tylko 15 mln zł, czyli wystąpiło niedoubezpieczenie (suma ubezpieczenia niższa niż wartość mienia). Według § 27 tych OWU odszkodowanie zmniejsza się wtedy w takiej proporcji, w jakiej w dniu szkody suma ubezpieczenia pozostaje do wartości mienia. Wynik: 5 mln zł × 15/20 = 3,75 mln zł.",
+    "whyOthersWrong": {
+     "o1": "Kwota 1,25 mln zł nie wynika z zasady proporcji: to szkoda pomnożona przez stosunek szkody do wartości towaru (5 × 5/20). Właściwy współczynnik to stosunek sumy ubezpieczenia do wartości towaru, czyli 15/20.",
+     "o2": "Kwota 2,5 mln zł to połowa szkody, a połowa nie wynika z żadnych danych zadania. Suma ubezpieczenia pokrywa 75% wartości towaru (15/20), więc odszkodowanie wynosi 75% szkody.",
+     "o4": "Pełne 5 mln zł należałoby się tylko wtedy, gdyby suma ubezpieczenia nie była niższa od wartości towaru w dniu szkody (albo przy ubezpieczeniu na pierwsze ryzyko). Towar był wart 20 mln zł przy sumie 15 mln zł, więc ubezpieczyciel stosuje zasadę proporcji i obniża odszkodowanie."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia od ognia i innych zdarzeń losowych Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "§ 4 ust. 1–2",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_ognia_i_innych_zdarzen_losowych_od_20_01_2022_151b441cfe.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia od ognia i innych zdarzeń losowych Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "§ 9 ust. 1 i ust. 4 pkt 1",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_ognia_i_innych_zdarzen_losowych_od_20_01_2022_151b441cfe.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia od ognia i innych zdarzeń losowych Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "§ 27",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_ognia_i_innych_zdarzen_losowych_od_20_01_2022_151b441cfe.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Poradnik klienta usług finansowych „Ubezpieczenia z głową, czyli ubezpieczeniowe ABC dla myślących przed szkodą”, Warszawa 2012",
+      "slug": null,
+      "provision": "s. 26–27 (zasada proporcji, Przykład 4)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Ubezpieczenia_z_glowa_30346.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone w PDF z podanego URL: OWU Generali od ognia § 4 ust. 1–2 (FLEXA: pożar, uderzenie pioruna, wybuch, upadek statku powietrznego), § 9 ust. 1 i ust. 4 pkt 1 (najwyższa przewidywana wartość środków obrotowych), § 27 (proporcja w dniu szkody); poradnik KNF s. 26–27 (Przykład 4). Obliczenie 5 × 15/20 = 3,75 mln zł poprawne, zgodne z kluczem KNF. Drobne: (1) wyjaśnienie dla 5 mln zł mówi 'należałoby się tylko wtedy' – zbyt kategoryczne, bo pełną wypłatę mogłaby dać też klauzula wyłączająca proporcję (np. leeway); (2) przy 1,25 mln zł bardziej naturalne wyjaśnienie: to część szkody, którą przy niedoubezpieczeniu ponosi sam ubezpieczony (5 × 5/20 = 5 × (20−15)/20)."
+    }
+   }
+  },
+  {
+   "id": "q_001545",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zasada proporcji polega na tym, że w ubezpieczeniu majątkowym przy niedoubezpieczeniu (suma ubezpieczenia niższa od wartości mienia) odszkodowanie za szkodę częściową zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia.",
+    "whyCorrect": "Zasada proporcji to reguła ustalania odszkodowania w ubezpieczeniach majątkowych. Jeżeli suma ubezpieczenia jest niższa niż wartość mienia (niedoubezpieczenie), odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia. Tak opisuje ją poradnik KNF „Ubezpieczenia z głową” (s. 26–27), a OWU przewidują ją wprost, np. § 19 ust. 11 OWU PZU mienia od wszystkich ryzyk. Praktyczne znaczenie ma właśnie przy szkodach częściowych: przy szkodzie całkowitej ubezpieczony i tak dostaje najwyżej sumę ubezpieczenia, bo jest ona górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Przy szkodzie częściowej w niedoubezpieczonym mieniu proporcja obniża wypłatę poniżej rozmiaru szkody. Nie stosuje się jej m.in. w ubezpieczeniu na pierwsze ryzyko (§ 19 ust. 13 pkt 1 OWU PZU).",
+    "whyOthersWrong": {
+     "o1": "Świadczenie za uszczerbek na zdrowiu to świadczenie z ubezpieczenia osobowego, czyli umówiona suma pieniężna (art. 805 § 2 pkt 2 k.c.), zwykle procent uszczerbku pomnożony przez sumę ubezpieczenia. W ubezpieczeniach osobowych nie ma wartości mienia ani niedoubezpieczenia, więc zasada proporcji nie ma tu zastosowania.",
+     "o3": "Przy podwójnym ubezpieczeniu działa osobna reguła z art. 824[1] § 2 k.c.: ubezpieczający nie może dostać więcej niż wynosi szkoda, a ubezpieczyciele dzielą się odpowiedzialnością w stosunku swoich sum ubezpieczenia do sumy łącznej. To podział odpowiedzialności między ubezpieczycieli, a nie zasada proporcji w znaczeniu przyjętym w ubezpieczeniach majątkowych, czyli obniżenie odszkodowania z powodu niedoubezpieczenia.",
+     "o4": "Franszyza redukcyjna to kwota lub procent, o który pomniejsza się każde odszkodowanie (np. § 2 pkt 16 i § 19 ust. 14 OWU PZU), i nie rozkłada się jej proporcjonalnie na lokalizacje. Ten opis łączy niezwiązane pojęcia i nie opisuje zasady proporcji."
+    },
+    "sources": [
+     {
+      "act": "KNF, Poradnik klienta usług finansowych „Ubezpieczenia z głową, czyli ubezpieczeniowe ABC dla myślących przed szkodą”, Warszawa 2012",
+      "slug": null,
+      "provision": "s. 26–27 (niedoubezpieczenie, tzw. zasada proporcji, podwójne ubezpieczenie)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Ubezpieczenia_z_glowa_30346.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023; do ofert od 18.11.2023)",
+      "slug": null,
+      "provision": "§ 19 ust. 11 i ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023; do ofert od 18.11.2023)",
+      "slug": null,
+      "provision": "§ 2 pkt 16, § 19 ust. 14",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 2 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone: poradnik KNF s. 26–27 (zasada proporcji, osobno podwójne ubezpieczenie), OWU PZU mienia od wszystkich ryzyk § 19 ust. 11, ust. 13 pkt 1, ust. 14, § 2 pkt 16 (PDF z URL identyczny z wersją sprawdzaną); k.c. art. 805 § 2 pkt 2, art. 824 § 1, art. 824[1] § 2 – obowiązują, zmiana DU/2026/507 ich nie dotyczy. Odpowiedź zgodna z kluczem KNF. Drobne: w wyjaśnieniu dla franszyzy zdanie 'nie rozkłada się jej proporcjonalnie na lokalizacje' to kategoryczne twierdzenie bez źródła; ważniejszy argument to, że zasada proporcji dotyczy stosunku sumy ubezpieczenia do wartości mienia, a nie sposobu potrącania franszyzy."
+    }
+   }
+  },
+  {
+   "id": "q_001558",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Suma prewencyjna to dodatkowa, osobna kwota w umowie ubezpieczenia mienia, którą po szkodzie dolicza się do sum ubezpieczenia pozycji, w których wyszło niedoubezpieczenie, żeby ograniczyć skutki zasady proporcji.",
+    "whyCorrect": "Klauzula prewencyjnej sumy ubezpieczenia (Klauzula 4 w Załączniku nr 3 do OWU Generali mienia od wszystkich ryzyk) pozwala ustalić dodatkową, prewencyjną sumę ubezpieczenia „w celu ograniczenia ewentualnego niedoubezpieczenia”. Jest to odrębna pozycja, która nie powiększa sumy ubezpieczenia, a stosuje się ją do pozycji mienia ubezpieczonych na sumy stałe, w których po szkodzie stwierdzono niedoubezpieczenie (suma ubezpieczenia niższa od wartości mienia). Sumę prewencyjną dolicza się proporcjonalnie do sum ubezpieczenia tych pozycji i dopiero wtedy ponownie oblicza się niedoubezpieczenie. Działa więc jak dodatkowy limit, z którego pokrywa się skutki niedoubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczenie pokrywa skutki zdarzeń losowych, a nie zwykłe wydatki na zapobieganie szkodom ponoszone, zanim cokolwiek się stało. Mimo słowa „prewencyjna” w nazwie suma prewencyjna nie finansuje działań zapobiegawczych, tylko uzupełnia zbyt niskie sumy ubezpieczenia.",
+     "o2": "Zwrot kosztów ratowania mienia i zmniejszania rozmiarów szkody wynika z art. 826 § 4 k.c.: ubezpieczyciel zwraca je w granicach sumy ubezpieczenia, jeśli środki były celowe, nawet gdy okazały się bezskuteczne. Nie jest do tego potrzebna osobna suma prewencyjna.",
+     "o4": "Zużycie sprzętu to stopniowa zmiana, a nie nagłe zdarzenie losowe, od którego chroni ubezpieczenie mienia (por. definicja zdarzenia losowego w § 2 pkt 50 OWU Generali). Suma prewencyjna nie rozszerza zakresu ochrony o nowe rodzaje szkód, tylko wpływa na wysokość sum ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "Załącznik nr 3, Klauzula 4 „Prewencyjnej sumy ubezpieczenia” pkt 1–4",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "§ 2 pkt 50",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 826 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone w PDF z podanego URL: OWU Generali mienia od wszystkich ryzyk, Załącznik nr 3, Klauzula 4 pkt 1–4 (cytat 'w celu ograniczenia ewentualnego niedoubezpieczenia', odrębna pozycja, sumy stałe, ponowne liczenie niedoubezpieczenia), § 2 pkt 50 (zdarzenie losowe o charakterze nagłym); k.c. art. 826 § 4. Odpowiedź zgodna z kluczem KNF, wszystkie trzy odpowiedzi błędne omówione poprawnie. Drobne (styl): w podsumowaniu potoczne 'wyszło niedoubezpieczenie'."
+    }
+   }
+  },
+  {
+   "id": "q_001595",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Klauzula leeway wyłącza zasadę proporcji, dopóki wartość mienia w dniu szkody nie przekracza umówionego procentu sumy ubezpieczenia, ale odszkodowanie nadal nie może przekroczyć sumy ubezpieczenia.",
+    "whyCorrect": "Budynek ubezpieczono na 7 mln zł, a w dniu szkody jego wartość odtworzeniowa (koszt odbudowy do stanu nowego) wynosiła 8,5 mln zł, czyli ok. 121% sumy ubezpieczenia, więc wystąpiło niedoubezpieczenie. Bez klauzuli ubezpieczyciel obniżyłby odszkodowanie proporcjonalnie: 7 mln × 7/8,5 ≈ 5,76 mln zł. Klauzula leeway polega na tym, że ubezpieczyciel nie stosuje zasady proporcji, jeżeli wartość mienia w dniu szkody nie przekracza określonego procentu sumy ubezpieczenia; np. Klauzula 3 „Leeway” w OWU Generali mienia od wszystkich ryzyk przewiduje próg 120%, a w tej umowie strony ustaliły 130%. Ponieważ 121% jest mniej niż 130% (próg to 9,1 mln zł), proporcji się nie stosuje i liczy się pełna szkoda 7 mln zł. Suma ubezpieczenia 7 mln zł jest jednocześnie górną granicą odpowiedzialności (art. 824 § 1 k.c.), więc odszkodowanie wynosi 7 mln zł.",
+    "whyOthersWrong": {
+     "o1": "Kwota 5,76 mln zł to wynik zasady proporcji (7 mln × 7/8,5). Klauzula leeway ją wyłącza, bo wartość budynku (8,5 mln zł) nie przekracza 130% sumy ubezpieczenia (9,1 mln zł).",
+     "o3": "Kwota ok. 7,49 mln zł wychodzi wtedy, gdy sumę ubezpieczenia podwyższy się o 30% (do 9,1 mln zł) i podstawi do proporcji (7 mln × 9,1/8,5). Klauzula leeway nie zwiększa jednak sumy ubezpieczenia, a odszkodowanie nie może przekroczyć ani sumy ubezpieczenia, ani szkody, które wynoszą po 7 mln zł.",
+     "o4": "Odszkodowanie nie może być wyższe od szkody, czyli 7 mln zł (art. 824[1] § 1 k.c.), ani od sumy ubezpieczenia, również 7 mln zł (art. 824 § 1 k.c.). Kwota 8 mln zł przekracza obie te granice."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "Załącznik nr 3, Klauzula 3 „Leeway”",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "§ 28 (niedoubezpieczenie – zasada proporcji)",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone: OWU Generali mienia od wszystkich ryzyk, Załącznik nr 3, Klauzula 3 'Leeway' (rezygnacja z proporcji, gdy wartość w dniu szkody nie przekracza 120% sumy LUB szkoda nie przekracza 20% sumy), § 28 (proporcja); k.c. art. 824 § 1, art. 824[1] § 1. Obliczenia poprawne: 8,5/7 ≈ 121% < 130% (9,1 mln zł), 7 × 7/8,5 ≈ 5,76, 7 × 9,1/8,5 ≈ 7,49. Odpowiedź zgodna z kluczem KNF. Drobne: podsumowanie podaje jako regułę ogólną porównanie z wartością 'w dniu szkody', a np. PZU (§ 19 ust. 13 pkt 3 OWU mienia od wszystkich ryzyk) porównuje z wartością z dnia zawarcia umowy; na wynik nie wpływa."
+    }
+   }
+  },
+  {
+   "id": "q_001601",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sumę ubezpieczenia na pierwsze ryzyko ustala sam ubezpieczający, niezależnie od całkowitej wartości mienia, na poziomie straty, jaka według jego oceny może realnie powstać w wyniku zdarzenia.",
+    "whyCorrect": "W systemie na pierwsze ryzyko suma ubezpieczenia nie musi odpowiadać wartości całego mienia: ustala ją ubezpieczający według szacowanej maksymalnej szkody, jaka może powstać w wyniku zdarzenia. Tak stanowią np. § 2 pkt 60 i § 7 ust. 8 OWU PZU mienia od wszystkich ryzyk („w oparciu o szacowaną maksymalną wysokość szkody”, „przewidywana możliwość maksymalnej straty”) oraz § 2 pkt 14 OWU Chubb. Według § 8 ust. 4 OWU AXA XL sumę „ustala we własnym zakresie Ubezpieczający, kierując się wysokością maksymalnej straty, jaką może ponieść w wyniku jednego ze zdarzeń”, a § 11 OWU Generali mówi o sumie „w wysokości prawdopodobnej maksymalnej szkody, jaka może powstać wskutek jednego zdarzenia”. Podstawą jest więc prawdopodobna, możliwa strata oszacowana przez samego ubezpieczającego. Z tego powodu przy ubezpieczeniu na pierwsze ryzyko nie stosuje się zasady proporcji (§ 19 ust. 13 pkt 1 OWU PZU).",
+    "whyOthersWrong": {
+     "o1": "MPL (Maximum Possible Loss, maksymalna możliwa szkoda) to wskaźnik z technicznej oceny ryzyka opisujący najgorszy scenariusz, gdy zawiodą wszystkie zabezpieczenia. Przeczytane OWU nie wiążą sumy na pierwsze ryzyko z tym wskaźnikiem, tylko z szacunkiem ubezpieczającego.",
+     "o2": "PML (Probable Maximum Loss, prawdopodobna maksymalna szkoda) to również wskaźnik z technicznej oceny ryzyka, zwykle wyliczany przez ubezpieczyciela lub inżyniera ryzyka dla całej lokalizacji. Choć brzmi podobnie, OWU każą ustalać sumę na pierwsze ryzyko według oceny samego ubezpieczającego, a nie według formalnie wyliczonego PML.",
+     "o4": "Żadne z przeczytanych OWU nie każe ustalać sumy na pierwsze ryzyko na poziomie połowy wartości mienia. Suma zależy od przewidywanej maksymalnej szkody, która może być znacznie niższa albo wyższa niż połowa wartości."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023; do ofert od 18.11.2023)",
+      "slug": null,
+      "provision": "§ 2 pkt 60, § 7 ust. 8, § 19 ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto od wszystkich ryzyk AXA XL (XL Insurance Company SE), wersja 10/2025",
+      "slug": null,
+      "provision": "§ 8 ust. 4",
+      "url": "https://axaxl.com/-/media/axaxl/files/pdfs/About-Us/Our-Companies/AXA-XL_PD-BI-OWU_polish_GLS-10_2025.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk Chubb European Group SE (I/2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 14",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "§ 11",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone: OWU PZU mienia od wszystkich ryzyk § 2 pkt 60, § 7 ust. 8 (cytaty dosłowne), § 19 ust. 13 pkt 1; Chubb (I/2026) § 2 pkt 14; AXA XL 10/2025 § 8 ust. 4 (cytat dosłowny); Generali § 11 (cytat dosłowny). Odpowiedź zgodna z kluczem KNF, więc niska pewność autora nie uzasadnia statusu do sprawdzenia. Drobne: (1) wyjaśnienia dla MPL i dla połowy wartości mówią o 'przeczytanych OWU', co odnosi się do pracy autora, a nie do treści dla uczącego się; (2) w uzasadnieniu cytowane jest sformułowanie Generali 'prawdopodobnej maksymalnej szkody', czyli dosłownie polska nazwa PML, a w wyjaśnieniu dla PML brakuje wprost powiedzianego, że w OWU chodzi o szacunek samego ubezpieczającego, a nie o techniczny wskaźnik PML. Uczący się może to odebrać jako sprzeczność."
+    }
+   }
+  },
+  {
+   "id": "q_001602",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy suma ubezpieczenia nie jest niższa od wartości mienia, odszkodowanie za szkodę częściową równa się jej rozmiarowi, a franszyza integralna niczego nie potrąca, jeśli szkoda przekracza jej próg.",
+    "whyCorrect": "Suma ubezpieczenia budynku wynosiła 1 mln zł, a jego wartość odtworzeniowa (koszt odbudowy do stanu nowego) – 0,7 mln zł, więc nie ma niedoubezpieczenia. Jest wręcz nadubezpieczenie, które nie zwiększa wypłaty, bo ubezpieczyciel odpowiada najwyżej do wartości mienia (np. § 19 ust. 10 OWU PZU mienia od wszystkich ryzyk). Zasada proporcji działa tylko wtedy, gdy suma ubezpieczenia jest niższa od wartości mienia (§ 19 ust. 11 OWU PZU), więc tu jej nie stosuje się. Odszkodowanie nie może przekroczyć szkody (art. 824[1] § 1 k.c.), a szkoda rozliczona według faktur wynosi 300 000 zł. Franszyza integralna oznacza, że szkód do ustalonej kwoty ubezpieczyciel nie pokrywa wcale, a szkody wyższe pokrywa w pełnej wysokości (poradnik KNF „Ubezpieczenia z głową”, s. 28). Szkoda 300 000 zł przekracza próg 10 000 zł, więc wypłata wynosi pełne 300 000 zł.",
+    "whyOthersWrong": {
+     "o1": "Kwota 210 000 zł to 300 000 zł × 0,7, czyli tak, jakby zastosowano proporcję między wartością budynku (0,7 mln zł) a sumą ubezpieczenia (1 mln zł). Proporcję stosuje się jednak tylko przy niedoubezpieczeniu, a tutaj suma ubezpieczenia jest wyższa od wartości budynku.",
+     "o2": "Kwota 290 000 zł wychodzi po odjęciu 10 000 zł od szkody, czyli po potraktowaniu franszyzy jak franszyzy redukcyjnej. Franszyza integralna nie pomniejsza odszkodowania: jeśli szkoda przekracza próg, wypłaca się ją w całości.",
+     "o4": "Kwota 428 571 zł wynika z odwróconej proporcji (300 000 zł × 1/0,7). Nadubezpieczenie nie zwiększa odszkodowania, a wypłata nie może być wyższa od poniesionej szkody (art. 824[1] § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "KNF, Poradnik klienta usług finansowych „Ubezpieczenia z głową, czyli ubezpieczeniowe ABC dla myślących przed szkodą”, Warszawa 2012",
+      "slug": null,
+      "provision": "s. 28 (franszyza integralna)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Ubezpieczenia_z_glowa_30346.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023; do ofert od 18.11.2023)",
+      "slug": null,
+      "provision": "§ 19 ust. 10 i 11",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone: poradnik KNF s. 28 (franszyza integralna: szkoda powyżej progu wypłacana w pełnej kwocie), OWU PZU § 19 ust. 10 i 11, k.c. art. 824[1] § 1. Obliczenia odpowiedzi błędnych poprawne (300 000 × 0,7 = 210 000; 300 000 − 10 000 = 290 000; 300 000/0,7 ≈ 428 571). Odpowiedź zgodna z kluczem KNF. Drobne: 'Jest wręcz nadubezpieczenie' porównuje sumę ustaloną według wartości rynkowej z wartością odtworzeniową (dwie różne podstawy wartości); dopuszczalne odczytanie zadania, ale lepiej ująć to ostrożniej."
+    }
+   }
+  },
+  {
+   "id": "q_001609",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Na pierwsze ryzyko można ubezpieczyć m.in. nakłady inwestycyjne (adaptacyjne); w tym systemie nie stosuje się zasady proporcji, a suma ubezpieczenia co do zasady zmniejsza się o wypłacone odszkodowania.",
+    "whyCorrect": "OWU wprost wymieniają nakłady inwestycyjne wśród mienia, które można ubezpieczyć na pierwsze ryzyko. Według § 11 pkt 2 OWU Generali mienia od wszystkich ryzyk ubezpieczenie na pierwsze ryzyko dotyczy m.in. „nakładów inwestycyjnych”. Nakłady inwestycyjne to udokumentowane wydatki na remonty, adaptację i wykończenie cudzych budynków lub lokali, poniesione, by dostosować je do potrzeb działalności (§ 2 pkt 18 tych OWU). Podobnie § 7 ust. 1 pkt 2 lit. a OWU PZU oraz § 7 ust. 4 OWU Chubb dopuszczają ubezpieczenie na pierwsze ryzyko nakładów adaptacyjnych. Zdanie, że nakłady inwestycyjne mogą być objęte ochroną w tym systemie, jest więc prawdziwe.",
+    "whyOthersWrong": {
+     "o1": "Istotą ubezpieczenia na pierwsze ryzyko jest właśnie rezygnacja z zasady proporcji: odszkodowanie odpowiada szkodzie do wysokości sumy ubezpieczenia, bez względu na wartość całego mienia (§ 19 ust. 13 pkt 1 OWU PZU; poradnik KNF „Ubezpieczenia z głową”, s. 26).",
+     "o3": "Jest odwrotnie: w ubezpieczeniu na pierwsze ryzyko suma ubezpieczenia i limity zmniejszają się o wypłacone odszkodowania (tzw. konsumpcja sumy), a ubezpieczający może je uzupełnić za dodatkową składką (§ 7 ust. 11 OWU PZU; § 8 ust. 2–3 OWU Generali). Żeby suma się nie zmniejszała, trzeba dodać osobną klauzulę, np. Klauzulę 5 „Braku konsumpcji sumy ubezpieczenia” w OWU Generali.",
+     "o4": "Ustalanie sumy według przewidywanej w okresie ubezpieczenia maksymalnej wartości kategorii mienia to definicja systemu sum zmiennych (§ 2 pkt 62 OWU PZU), a nie pierwszego ryzyka. Na pierwsze ryzyko sumę ustala się niezależnie od wartości mienia, według szacowanej maksymalnej szkody (§ 2 pkt 60 OWU PZU)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "§ 11 pkt 2, § 2 pkt 18, § 8 ust. 2–3, Załącznik nr 3 Klauzula 5",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023; do ofert od 18.11.2023)",
+      "slug": null,
+      "provision": "§ 2 pkt 60 i 62, § 7 ust. 1 pkt 2 lit. a, § 7 ust. 11, § 19 ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk Chubb European Group SE (I/2026)",
+      "slug": null,
+      "provision": "§ 7 ust. 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Poradnik klienta usług finansowych „Ubezpieczenia z głową, czyli ubezpieczeniowe ABC dla myślących przed szkodą”, Warszawa 2012",
+      "slug": null,
+      "provision": "s. 26 (zasada pierwszego ryzyka)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Ubezpieczenia_z_glowa_30346.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzone: OWU Generali mienia od wszystkich ryzyk § 11 pkt 2 (nakłady inwestycyjne na pierwsze ryzyko), § 2 pkt 18 (definicja, parafraza wierna), § 8 ust. 2–3 (konsumpcja i przywrócenie sumy), Załącznik nr 3 Klauzula 5 (brak konsumpcji); OWU PZU § 2 pkt 60 i 62 (definicje dosłownie zgodne), § 7 ust. 1 pkt 2 lit. a, § 7 ust. 11, § 19 ust. 13 pkt 1; Chubb § 7 ust. 4; poradnik KNF s. 26. Odpowiedź zgodna z kluczem KNF, wszystkie trzy odpowiedzi błędne omówione poprawnie."
+    }
+   }
+  },
+  {
+   "id": "q_001633",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Klauzula 72 godzin sprawia, że szkody wywołane jednym żywiołem, następujące po sobie w ciągu 72 godzin, traktuje się jako jedną szkodę.",
+    "whyCorrect": "Klauzula 72 godzin rozstrzyga, jak liczyć szkody przy zjawiskach trwających dłużej, np. powodzi, huraganie czy trzęsieniu ziemi. Według Klauzuli 29 „Klauzula 72 godzin” w Załączniku nr 3 do OWU Generali mienia od wszystkich ryzyk zdarzenia wywołane jednym żywiołem, następujące po sobie w odstępach nie dłuższych niż 72 godziny, traktuje się jak jedną szkodę w odniesieniu do sum ubezpieczenia określonych w polisie. Ma to znaczenie np. dla potrącenia franszyzy tylko raz i dla limitów liczonych „na jedno zdarzenie”. Odpowiada to stwierdzeniu, że szkody z nieprzerwanego okresu 72 godzin uznaje się za szkodę pojedynczą.",
+    "whyOthersWrong": {
+     "o1": "Klauzula 72 godzin nie dotyczy terminu zgłoszenia szkody. Termin zawiadomienia ubezpieczyciela o wypadku może określać umowa lub OWU (art. 818 § 1 k.c.), ale nie wynika on z tej klauzuli.",
+     "o2": "To również opis terminu zgłoszenia szkody, tylko liczonego od chwili, gdy ubezpieczony się o niej dowiedział. Obowiązek zawiadomienia o wypadku w określonym terminie może przewidywać umowa lub OWU (art. 818 § 1 k.c.), natomiast klauzula 72 godzin dotyczy łączenia szkód w jedno zdarzenie.",
+     "o4": "Klauzula 72 godzin nie określa, kiedy ubezpieczony może zacząć usuwać skutki szkody. Niezależnie od działań ubezpieczyciela ubezpieczający musi od razu użyć dostępnych środków, żeby ratować mienie i zmniejszyć szkodę (art. 826 § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "Załącznik nr 3, Klauzula 29 „Klauzula 72 godzin”",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 818 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 826 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone: OWU Generali mienia od wszystkich ryzyk, Załącznik nr 3, Klauzula 29 'Klauzula 72 godzin' (zdarzenia z jednego żywiołu w odstępach nie dłuższych niż 72 h jako jedna szkoda), k.c. art. 818 § 1, art. 826 § 1. Odpowiedź zgodna z kluczem KNF. Drobne: wariant Generali łączy zdarzenia w łańcuch (odstępy do 72 h, więc całość może trwać dłużej), a typowe brzmienie rynkowe (np. OWU Warty: szkody od sił natury 'w czasie następujących po sobie 72 godzin') to stałe okno 72 h; zdanie 'Odpowiada to stwierdzeniu...' przedstawia oba ujęcia jako tożsame. Uwaga o jednokrotnym potrąceniu franszyzy to wniosek, nie treść klauzuli (podany jako 'np.', dopuszczalne)."
+    }
+   }
+  },
+  {
+   "id": "q_001647",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Karencja to okres w czasie trwania umowy ubezpieczenia, zwykle zaraz po jej zawarciu, w którym ubezpieczyciel nie odpowiada za zdarzenia objęte karencją albo odpowiada za nie tylko w ograniczonym zakresie.",
+    "whyCorrect": "Kodeks cywilny nie definiuje karencji, więc jej treść wynika z umowy i ogólnych warunków ubezpieczenia (OWU, czyli wzorca umowy przygotowanego przez ubezpieczyciela). W literaturze określa się ją jako „pewien okres trwania stosunku ubezpieczenia, w którym ubezpieczyciel nie ponosi odpowiedzialności za zaistniałe w tym czasie wypadki ubezpieczeniowe”, następujący zaraz po zawarciu umowy (M. Szczepańska, „Zagadnienie rozliczenia składki za okres karencji”, Wiadomości Ubezpieczeniowe, numer specjalny 1/2013, s. 87). Słownik Warty opisuje ją podobnie: to określony w umowie okres, w którym nie przysługuje jeszcze prawo do świadczenia lub odszkodowania z tytułu niektórych zdarzeń, a odpowiedzialność za te zdarzenia zaczyna się później, „w trakcie trwania umowy ubezpieczenia”. Umowa w tym czasie już obowiązuje, a ochrona jest niepełna albo jej nie ma: jeśli karencja dotyczy tylko niektórych ryzyk (np. poważnego zachorowania, urodzenia dziecka czy powodzi), pozostałe zdarzenia są chronione od początku, a jeśli obejmuje cały zakres umowy, ubezpieczyciel przez ten czas nie odpowiada wcale. Dokładnie to oddaje opis karencji jako okresu obowiązywania umowy, w którym ochrona nie jest udzielana w pełnym zakresie lub nie jest udzielana w ogóle.",
+    "whyOthersWrong": {
+     "o2": "Kodeks cywilny nie wprowadza minimalnego czasu między zawarciem umowy a jej obowiązywaniem: jeśli nie umówiono się inaczej, odpowiedzialność ubezpieczyciela zaczyna się już od dnia następnego po zawarciu umowy, nie wcześniej jednak niż od dnia następnego po zapłaceniu składki lub jej pierwszej raty (art. 814 § 1 k.c.). Karencja nie dotyczy tego, od kiedy umowa obowiązuje, lecz tego, za jakie zdarzenia ubezpieczyciel przez pewien czas nie odpowiada, gdy umowa już obowiązuje.",
+     "o3": "Okres od podpisania umowy do początku ochrony to czas przed rozpoczęciem odpowiedzialności ubezpieczyciela w ogóle: jeśli nie umówiono się inaczej, zaczyna się ona od dnia następnego po zawarciu umowy, nie wcześniej niż od dnia następnego po zapłaceniu składki lub jej pierwszej raty (art. 814 § 1 k.c.), a strony mogą też wskazać późniejszą datę. Karencja przypada dopiero na czas trwania umowy i okresu ubezpieczenia, zwykle od jego początku, i oznacza, że przez ustalony czas ubezpieczyciel nie odpowiada za zdarzenia nią objęte (najczęściej tylko wybrane ryzyka, np. poważne zachorowanie) albo odpowiada za nie w ograniczonym zakresie.",
+     "o4": "Twierdzenie, że żadna z podanych odpowiedzi nie jest prawidłowa, jest błędne, bo opis karencji jako okresu obowiązywania umowy, w którym ochrona nie jest udzielana w pełnym zakresie albo nie jest udzielana wcale, jest poprawny."
+    },
+    "sources": [
+     {
+      "act": "M. Szczepańska, „Zagadnienie rozliczenia składki za okres karencji”, Wiadomości Ubezpieczeniowe, numer specjalny 1/2013 (Polska Izba Ubezpieczeń)",
+      "slug": null,
+      "provision": "s. 87–88",
+      "url": "https://piu.org.pl/public/upload/ibrowser/WU/spec_abuzyw/07_szczepanska.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Warta – słownik pojęć ubezpieczeniowych, hasło „Karencja”",
+      "slug": null,
+      "provision": "hasło „Karencja”",
+      "url": "https://www.warta.pl/slownik/karencja/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 814 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001650",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu od wszystkich ryzyk (all risks) ubezpieczyciel odpowiada za szkody z każdego nagłego, nieprzewidzianego zdarzenia, którego umowa nie wyłącza; zakres wyznaczają wyłączenia, a nie lista ryzyk.",
+    "whyCorrect": "Formuła all risks odwraca konstrukcję ubezpieczenia od ryzyk nazwanych: zamiast wyliczać zdarzenia objęte ochroną, obejmuje każde nagłe i niezależne od woli ubezpieczonego zdarzenie, którego OWU nie wyłączają. Przykładowo według § 4 ust. 1 OWU PZU mienia od wszystkich ryzyk PZU odpowiada za szkody powstałe na skutek wypadku ubezpieczeniowego, „które nie zostały wyłączone w OWU”. Według § 3 OWU AXA XL ubezpieczyciel odpowiada za szkody wskutek „nagłego, niespodziewanego i niezależnego od woli Ubezpieczającego zdarzenia”, z zastrzeżeniem wyłączeń. Dlatego stwierdzenie, że ubezpieczyciel odpowiada za szkodę powstałą na skutek jakiegokolwiek zdarzenia, najlepiej oddaje istotę all risks. Trzeba jednak pamiętać, że „jakiekolwiek” oznacza każde zdarzenie niewyłączone w umowie, bo wyłączenia nadal obowiązują.",
+    "whyOthersWrong": {
+     "o1": "Budowanie zakresu na liście ryzyk nazwanych to cecha ubezpieczenia od ryzyk nazwanych, np. FLEXA, który obejmuje pożar, uderzenie pioruna, wybuch i upadek statku powietrznego (§ 4 ust. 1 OWU Generali od ognia i innych zdarzeń losowych). All risks jest jego przeciwieństwem.",
+     "o2": "Odpowiedzialność tylko za zdefiniowane, wymienione w umowie zdarzenia to również konstrukcja ryzyk nazwanych. W all risks katalog zdarzeń jest otwarty, a ogranicza go tylko lista wyłączeń.",
+     "o3": "W all risks wyłączenia mają kluczowe znaczenie, bo to one wyznaczają granice ochrony. PZU odpowiada tylko za szkody, które „nie zostały wyłączone w OWU” (§ 4 ust. 1 OWU PZU), a AXA XL – „z zastrzeżeniem wyłączeń zawartych w OWU” (§ 3 OWU AXA XL)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023; do ofert od 18.11.2023)",
+      "slug": null,
+      "provision": "§ 4 ust. 1, § 2 pkt 78",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia mienia i utraty zysku brutto od wszystkich ryzyk AXA XL (XL Insurance Company SE), wersja 10/2025",
+      "slug": null,
+      "provision": "§ 3",
+      "url": "https://axaxl.com/-/media/axaxl/files/pdfs/About-Us/Our-Companies/AXA-XL_PD-BI-OWU_polish_GLS-10_2025.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia od ognia i innych zdarzeń losowych Generali T.U. S.A. (uchwała Zarządu nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
+      "slug": null,
+      "provision": "§ 4 ust. 1–2",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_ognia_i_innych_zdarzen_losowych_od_20_01_2022_151b441cfe.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone: OWU PZU mienia od wszystkich ryzyk § 4 ust. 1 (cytat 'które nie zostały wyłączone w OWU'), § 2 pkt 78; AXA XL § 3 (oba cytaty dosłowne); Generali od ognia § 4 ust. 1–2 (FLEXA). Odpowiedź zgodna z kluczem KNF; uzasadnienie słusznie zaznacza, że 'jakiekolwiek zdarzenie' oznacza zdarzenie niewyłączone. Drobne: w wyjaśnieniu dla 'zdefiniowanych zdarzeń' zdanie 'ogranicza go tylko lista wyłączeń' jest zbyt kategoryczne, bo ochronę ograniczają też definicja zdarzenia (nagłe, niezależne od woli) oraz sumy i limity."
+    }
+   }
+  }
+ ]
+}

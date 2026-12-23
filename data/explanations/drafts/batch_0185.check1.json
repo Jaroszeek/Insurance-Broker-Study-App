@@ -1,0 +1,85 @@
+{
+ "batch": 185,
+ "results": [
+  {
+   "id": "q_001755",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001758",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'Ponieważ wypłata nie może przekroczyć rzeczywistej szkody (art. 824¹ § 1 k.c.)' przedstawia regułę dyspozytywną jako bezwzględną; przepis zaczyna się od 'O ile nie umówiono się inaczej'. Wynikający z tego wniosek o sumie ubezpieczenia też jest sformułowany zbyt kategorycznie.",
+   "suggestedFix": "Zmienić na: 'Ponieważ co do zasady (o ile nie umówiono się inaczej) wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.), suma ubezpieczenia powinna odpowiadać wartości pojazdu; gdy wartość mienia po zawarciu umowy spadnie, można żądać jej zmniejszenia (art. 824 § 2 k.c.).'"
+  },
+  {
+   "id": "q_001760",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary: 'wyrównuje utracony zysk (spadek obrotu)' utożsamia utracony zysk ze spadkiem obrotu. Według OWU PZU § 3 ust. 1 przedmiotem ubezpieczenia jest przewidywany zysk brutto; spadek obrotu (przychodów) to tylko podstawa jego wyliczenia. Ostatnie zdanie whyCorrect ('wyrównuje stratę w przychodach') utrwala to bez zastrzeżenia.",
+   "suggestedFix": "summary: 'czas, za który ubezpieczyciel wyrównuje utracony zysk brutto (liczony na podstawie spadku obrotu) wywołany szkodą w ubezpieczonym mieniu'. whyCorrect, ostatnie zdanie: '...wyrównuje stratę wynikającą ze spadku przychodów (utracony zysk brutto, a nie całe utracone przychody), spowodowaną szkodą rzeczową.'"
+  },
+  {
+   "id": "q_001761",
+   "ok": false,
+   "severity": "critical",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o1 i sources: 'art. 22⁷ ust. 5' jest błędne. Ustawa DU/2026/731 (od 18.06.2026) nadała art. 22⁷ nowe brzmienie: nadzór Ministra Sprawiedliwości reguluje ust. 11 (kontrola: ust. 10, tylko radców, którzy zrezygnowali z umowy zawartej przez KIRP), a ust. 5 dotyczy informacji o tej umowie. Ponadto o3: 'Inne ubezpieczenia obowiązkowe obejmuje tylko ogólnym odesłaniem' jest nieprecyzyjne, bo przepisy ogólne ustawy o ubezpieczeniach obowiązkowych stosują się też do nich; odrębne przepisy określają zakres, termin i sumę (art. 22 ust. 2).",
+   "suggestedFix": "o1: '...Minister Sprawiedliwości nadzoruje natomiast wykonywanie przez rady okręgowe izb kontroli spełnienia obowiązku ubezpieczenia (art. 22⁷ ust. 11).' sources: 'art. 22⁷ ust. 1 i 11'. o3: '...Dla innych ubezpieczeń obowiązkowych, wynikających z odrębnych ustaw (art. 4 pkt 4), zawiera tylko przepisy ogólne, a zakres, termin powstania obowiązku i minimalną sumę gwarancyjną określają przepisy odrębne (art. 22 ust. 2).'"
+  },
+  {
+   "id": "q_001764",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "1) o4: 'Kary, grzywny i odszkodowania o charakterze karnym są wyłączone (§ 7 pkt 8)' wprowadza w błąd: § 6 ust. 1.1 tych OWU obejmuje jako ryzyko dodatkowe kary i grzywny cywilnoprawne i administracyjnoprawne (z wyjątkami). 2) whyCorrect: spółka jest 'Ubezpieczonym' tylko w przypadkach z § 4 ust. 4 (roszczenia dotyczące papierów wartościowych; § 2 pkt 27 lit. d), a pozew spółki przeciwko członkowi zarządu jest objęty dlatego, że 'Roszczenie' obejmuje żądania spółki (§ 2 pkt 16); wniosek 'więc' jest błędny. 3) Brak zastrzeżenia, że wiele polis D&O wyłącza roszczenia 'insured vs. insured' (z wyjątkami), więc odpowiedź zależy od warunków polisy.",
+   "suggestedFix": "whyCorrect: 'Ochroną objęte są m.in. roszczenia samej spółki wobec członka władz (§ 2 pkt 16), np. pozew o naprawienie szkody; spółka bywa też sama ubezpieczonym, ale w ograniczonym zakresie (np. roszczenia dotyczące papierów wartościowych, § 4 ust. 4). Zakres sporów między ubezpieczonymi zależy od polisy: wiele umów je wyłącza lub ogranicza.' o4: '...nie przejmuje odpowiedzialności karnej. Grzywny i odszkodowania o charakterze karnym są wyłączone (§ 7 pkt 8), choć jako ryzyko dodatkowe można objąć kary i grzywny cywilne lub administracyjne (§ 6 ust. 1). Polisa może pokrywać koszty obrony, także w postępowaniu karnym.'"
+  },
+  {
+   "id": "q_001765",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Drobne: udział własny 10% w OWU PZU z 2020 r. można było znieść za dodatkową składkę (§ 3 ust. 5); nowe art. 6 ust. 3 stosuje się od ogłoszenia pozytywnej decyzji KE (art. 6 ustawy DU/2026/965; według źródeł branżowych decyzja już zapadła).",
+   "suggestedFix": "Opcjonalnie: 'udział własny 10% szkody (można go było znieść za dodatkową składkę)'."
+  },
+  {
+   "id": "q_001766",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'Stosuje się je, gdy OWU nie przewidują własnych zasad' jest fałszywe. Rozporządzenie MSWiA to przepisy powszechnie obowiązujące przedsiębiorców; OWU ich nie wyłączają, mogą jedynie stawiać dodatkowe warunki ochrony ubezpieczeniowej. Drobne (o3): pojazdy ubezpieczające są wymagane także przy transporcie kolumną pojazdów (§ 9 ust. 6), nie tylko powyżej 24 jednostek.",
+   "suggestedFix": "Zastąpić zdanie: 'Obowiązują one przedsiębiorców niezależnie od umowy ubezpieczenia; OWU mogą dodatkowo stawiać własne, np. surowsze, warunki ochrony.' o3: '...przy transporcie ponad 24 jednostek bankowozem typu A (§ 9 ust. 5) oraz przy transporcie kolumną pojazdów (§ 9 ust. 6).'"
+  },
+  {
+   "id": "q_001767",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "o2: 'Opóźnienie dłużnika prywatnego jest ryzykiem politycznym tylko wtedy, gdy jego poręczyciel lub gwarant jest podmiotem publicznym' jest fałszywe: § 3 pkt 4-9 obejmuje ryzykiem politycznym także m.in. moratorium, niemożność lub opóźnienie transferu należności z przyczyn politycznych i siłę wyższą, również przy dłużniku prywatnym. o4: 'tylko opóźnienie dłużnika publicznego należy do ryzyka politycznego' wymaga doprecyzowania 'z tych trzech'.",
+   "suggestedFix": "o2: '...to ryzyko handlowe (§ 2 pkt 2). Samo takie opóźnienie staje się ryzykiem politycznym, gdy poręczyciel lub gwarant jest podmiotem publicznym (§ 3 pkt 1); ryzykiem politycznym są też osobno wymienione zdarzenia, np. moratorium płatnicze czy blokada transferu należności (§ 3 pkt 5 i 6).' o4: 'z tych trzech zdarzeń tylko opóźnienie dłużnika publicznego należy do ryzyka politycznego'."
+  },
+  {
+   "id": "q_001774",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001775",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none (zweryfikowano z tekstem klauzul CL382-CL384; zmiana klucza KNF uzasadniona, klauzuli ICC D brak w zestawie 1/1/2009).",
+   "suggestedFix": ""
+  }
+ ]
+}

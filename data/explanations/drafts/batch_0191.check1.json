@@ -1,0 +1,85 @@
+{
+ "batch": 191,
+ "results": [
+  {
+   "id": "q_001806",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001808",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Tekst twierdzi kategorycznie, że gwarantem może być tylko bank lub zakład ubezpieczeń wpisany do wykazu. Pomija art. 94 ust. 1 UKC (rozporządzenie 952/2013, stosowane bezpośrednio): gwaranta zatwierdzają organy celne, chyba że jest nim instytucja kredytowa, finansowa lub ubezpieczeniowa akredytowana w Unii zgodnie z przepisami unijnymi. Art. 52 Prawa celnego dotyczy gwaranta 'zatwierdzonego', a ust. 11 wprost wspomina o gwarantach akredytowanych w Unii z art. 94 ust. 1. Uzasadnienie odrzucenia odpowiedzi o każdym zakładzie z licencją ('gwarantem jest tylko podmiot wpisany') jest przez to błędne lub co najmniej niepełne, a klucz KNF jest dyskusyjny (ponadto nazwa organu w nim jest nieaktualna od 1.06.2021 r.).",
+   "suggestedFix": "Zostawić o3 jako odpowiedź z klucza, status needs_review. Dopisać, że art. 52 Prawa celnego dotyczy gwarantów wymagających zatwierdzenia i wpisu do wykazu (Szef KAS), a art. 94 ust. 1 UKC zwalnia z zatwierdzenia instytucje kredytowe, finansowe i ubezpieczeniowe akredytowane w Unii; dlatego słowo 'wyłącznie' w odpowiedzi należy rozumieć w kontekście krajowego wykazu. W 'o1' nie pisać, że gwarantem jest wyłącznie podmiot z wykazu. Dodać źródło: https://eur-lex.europa.eu/eli/reg/2013/952/oj (art. 94 ust. 1)."
+  },
+  {
+   "id": "q_001813",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001815",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001816",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o4: opis (sprzedawca dostarcza i ponosi ryzyko do miejsca, kupujący płaci m.in. rozładunek) przypisano regułom grupy 'D' ogólnie. To nieprawda dla DPU (też grupa D), gdzie rozładunek wykonuje i opłaca sprzedający. Drobniej: o1 nie wskazuje, że reguły Incoterms w ogóle nie regulują przejścia własności ('pełnych praw do ładunku').",
+   "suggestedFix": "o4: '...pasuje do reguły DAP (towar gotowy do rozładunku w miejscu przeznaczenia; także DDP), a nie do EXW... (inaczej przy DPU, gdzie rozładunek obciąża sprzedającego).' o1: dodać, że Incoterms nie rozstrzygają o przejściu własności towaru, a przy EXW sprzedający niczego nie dostarcza do miejsca odbiorcy."
+  },
+  {
+   "id": "q_001817",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Pominięty przepis rozstrzygający: art. 33 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej - 'Zakład ubezpieczeń ustala wysokość składek ubezpieczeniowych po dokonaniu oceny ryzyka ubezpieczeniowego'. Wyjaśnienie wywodzi odpowiedź pośrednio (art. 16 pkt 7, art. 335 ust. 4 pkt 5), a notatka autora błędnie twierdzi, że obecna ustawa nie ma odpowiednika tego przepisu.",
+   "suggestedFix": "W whyCorrect zastąpić wywód z art. 16 pkt 7 zdaniem: 'Żaden przepis nie przewiduje urzędowej taryfy, a zgodnie z art. 33 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej zakład ubezpieczeń ustala wysokość składek po dokonaniu oceny ryzyka.' Dodać art. 33 ust. 1 do sources i poprawić notes."
+  },
+  {
+   "id": "q_001819",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001821",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001822",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Nieprecyzyjna definicja: 'OC zawodowe to obowiązkowe ubezpieczenia OC wprowadzone odrębnymi ustawami ..., które ustawa wymienia w art. 4 pkt 4'. Art. 4 pkt 4 nie wymienia żadnych ubezpieczeń i obejmuje wszystkie ubezpieczenia obowiązkowe z odrębnych ustaw i ratyfikowanych umów międzynarodowych, także niezawodowe i nie tylko OC. Ponadto w o3 zdanie 'art. 11 ust. 2 obejmuje wyłącznie rażące niedbalstwo' sugeruje, że nie jest objęta zwykła wina.",
+   "suggestedFix": "'OC „zawodowe” to potoczne określenie obowiązkowych ubezpieczeń OC związanych z wykonywaniem zawodu lub działalności (np. adwokatów, biegłych rewidentów, komorników); należą do ubezpieczeń z art. 4 pkt 4, czyli wynikających z odrębnych ustaw lub umów międzynarodowych.' W o3: 'Dla tych ubezpieczeń art. 11 ust. 2 rozszerza ochronę tylko o rażące niedbalstwo, a nie o winę umyślną.'"
+  },
+  {
+   "id": "q_001823",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

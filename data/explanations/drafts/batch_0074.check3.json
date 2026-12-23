@@ -1,0 +1,21 @@
+{
+ "batch": 74,
+ "results": [
+  {
+   "id": "q_000671",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 2,4 mln zł, rachunki, art. 824[1] § 1 KC i pozostałe opcje poprawne. Jedna nieścisłość w whyCorrect: zdanie „za który ubezpieczyciel pokrywa utracone przychody; tak definiują go np. OWU ... Warty C8182” przypisuje Warcie treść, której tam nie ma. § 15 ust. 2 pkt 5 lit. b mówi o odpowiedzialności za Utratę zysku brutto, a to nie są utracone przychody (pkt 11: nieosiągnięty zysk brutto, pomniejszony o zaoszczędzone koszty stałe). Uczący się może pomylić zysk brutto z przychodem.",
+   "suggestedFix": "„Maksymalny okres odszkodowawczy to najdłuższy okres liczony od dnia szkody w mieniu, za który ubezpieczyciel odpowiada za stratę finansową; tak definiują go dla utraty zysku brutto np. OWU Warty C8182 (§ 15 ust. 2 pkt 5 lit. b i pkt 9), a w ubezpieczeniu utraty czynszu, gdzie stratą jest utracony czynsz, działa to na tej samej zasadzie.”"
+  },
+  {
+   "id": "q_000672",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź poprawna, pozostałe jednostki sprawdzone w aktualnych PDF. Błąd w whyCorrect: „później możliwa jest tylko ochrona z dodatkowych klauzul, np. za okres konserwacji (... Klauzula 003)”. W OWU Warty C8392 Klauzula 003 jest w Załączniku nr 1 w części „Klauzule podstawowe”, które „mają zastosowanie” do umów i są „ujęte w podstawowym zakresie ochrony” (por. § 5 ust. 4 pkt 7: 6 lub 12 miesięcy). Z tego samego powodu zwrot „podstawowa ochrona kończy się z odbiorem” (summary, whyCorrect, o1, o3) myli się z „podstawowym zakresem ochrony” z OWU. Pominięte też „o ile nie umówiono się inaczej” z § 25 ust. 6.",
+   "suggestedFix": "Zamiast „podstawowa ochrona” pisać „ochrona w okresie realizacji robót”. W whyCorrect: „O ile nie umówiono się inaczej, ochrona w okresie realizacji robót kończy się najpóźniej w dniu odbioru końcowego albo rozpoczęcia użytkowania, zależnie od tego, co nastąpi wcześniej (§ 25 ust. 6 pkt 1); później działa już tylko węższa ochrona w dodatkowym okresie, np. konserwacji (usuwania usterek po odbiorze), którą OWU Warty zaliczają do klauzul podstawowych (§ 25 ust. 5 i ust. 6 pkt 2, Klauzula 003).” W summary, o1, o3 i zdaniu o InterRisk analogicznie: „ochrona w okresie robót”."
+  }
+ ]
+}

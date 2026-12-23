@@ -1,0 +1,580 @@
+{
+ "batch": 192,
+ "questions": [
+  {
+   "id": "q_001793",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wskazanie uprawnionego do sumy ubezpieczenia na życie staje się bezskuteczne (przestaje działać), gdy uprawniony zmarł przed ubezpieczonym albo umyślnie przyczynił się do jego śmierci.",
+    "whyCorrect": "Zasadę tę wprost wyraża art. 832 § 1 Kodeksu cywilnego: wskazanie uprawnionego do otrzymania sumy ubezpieczenia staje się bezskuteczne, jeżeli uprawniony zmarł przed śmiercią ubezpieczonego albo jeżeli umyślnie przyczynił się do jego śmierci. Uprawniony to osoba, którą ubezpieczający wskazał jako odbiorcę sumy ubezpieczenia w razie śmierci ubezpieczonego (art. 831 § 1 k.c.). Przepis przewiduje dwie niezależne przyczyny bezskuteczności, połączone spójnikiem „albo”, więc wystarczy zajście którejkolwiek z nich. Jeżeli w chwili śmierci ubezpieczonego nie ma żadnej osoby uprawnionej, suma przypada najbliższej rodzinie ubezpieczonego w kolejności ustalonej w ogólnych warunkach ubezpieczenia (OWU), chyba że umówiono się inaczej (art. 832 § 2 k.c.).",
+    "whyOthersWrong": {
+     "o1": "Umyślne przyczynienie się do śmierci ubezpieczonego to tylko jedna z dwóch przyczyn bezskuteczności wskazania. Słowo „wyłącznie” pomija drugą przyczynę z art. 832 § 1 k.c., czyli śmierć uprawnionego przed śmiercią ubezpieczonego.",
+     "o3": "Śmierć uprawnionego przed ubezpieczonym to tylko jedna z dwóch przyczyn bezskuteczności. Twierdzenie, że jest to jedyna przyczyna, pomija umyślne przyczynienie się uprawnionego do śmierci ubezpieczonego, które według art. 832 § 1 k.c. także powoduje bezskuteczność wskazania.",
+     "o4": "Spadkobiercy zmarłego wcześniej uprawnionego nie wchodzą w jego miejsce: art. 832 § 1 k.c. stanowi, że wskazanie staje się wtedy bezskuteczne. Gdy w chwili śmierci ubezpieczonego nie ma żadnego uprawnionego, suma przypada najbliższej rodzinie ubezpieczonego według kolejności z OWU, chyba że umówiono się inaczej (art. 832 § 2 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 832 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 832 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 831 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o2 = KNF key, matches art. 832 § 1 k.c. word for word (t.j. Dz.U. 2026 poz. 795; later amendment DU/2026/507 only changes art. 860). Art. 832 § 2 and art. 831 § 1 are quoted correctly. All three whyOthersWrong are correct. Minor: the definition 'Uprawniony to osoba, którą ubezpieczający wskazał' leaves out art. 831 § 1[1]. In an insurance on someone else's account (e.g. group insurance) the designation needs the insured's prior consent, or the insured makes it himself if the contract/OWU allow."
+    }
+   }
+  },
+  {
+   "id": "q_001801",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń może bez zgody wierzyciela hipotecznego wypłacić ubezpieczającemu odszkodowanie za ubezpieczoną nieruchomość obciążoną hipoteką tylko na pokrycie wydatków poniesionych na przywrócenie nieruchomości do stanu poprzedniego.",
+    "whyCorrect": "Rozstrzyga to art. 89 ustawy o księgach wieczystych i hipotece. Zgodnie z ust. 1, jeżeli nieruchomość obciążona hipoteką (prawem zabezpieczającym wierzytelność, np. kredyt bankowy, na nieruchomości) lub jej część składowa jest ubezpieczona, zakład ubezpieczeń może bez zgody wierzyciela hipotecznego zapłacić ubezpieczającemu odszkodowanie w celu pokrycia poniesionych przez niego wydatków na przywrócenie nieruchomości do stanu poprzedniego. W takim wypadku odszkodowanie może być wypłacane w ratach, w miarę przywracania nieruchomości do stanu poprzedniego. Według art. 89 ust. 2 wypłata odszkodowania ubezpieczającemu na inne cele może nastąpić tylko za zgodą wierzyciela hipotecznego. Przepis chroni wierzyciela: pieniądze z odszkodowania albo odtwarzają wartość zabezpieczenia, albo są wypłacane za jego zgodą.",
+    "whyOthersWrong": {
+     "o1": "Swoboda wypłaty jest ograniczona: art. 89 ust. 2 ustawy o księgach wieczystych i hipotece wymaga zgody wierzyciela hipotecznego, gdy odszkodowanie ma być wypłacone ubezpieczającemu na inne cele niż przywrócenie nieruchomości do stanu poprzedniego.",
+     "o3": "Ustawa przewiduje wyjątek od wymogu zgody: wypłata na pokrycie poniesionych wydatków na przywrócenie nieruchomości do stanu poprzedniego jest dopuszczalna bez zgody wierzyciela (art. 89 ust. 1 ustawy o księgach wieczystych i hipotece). Zgoda jest potrzebna tylko przy wypłacie na inne cele (art. 89 ust. 2).",
+     "o4": "Sytuację tę reguluje wprost art. 89 ustawy o księgach wieczystych i hipotece, więc twierdzenie, że przepisy prawa jej nie regulują, jest błędne."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (t.j. Dz.U. 2026 poz. 1066)",
+      "slug": null,
+      "provision": "art. 89 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1982/147",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 6 lipca 1982 r. o księgach wieczystych i hipotece (t.j. Dz.U. 2026 poz. 1066)",
+      "slug": null,
+      "provision": "art. 89 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/1982/147",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Art. 89 ust. 1 and 2 of the ustawa o księgach wieczystych i hipotece was checked in t.j. Dz.U. 2026 poz. 1066 (stan prawny 2026-07-21, PDF from api.sejm.gov.pl). The quote is exact, including the instalments. Pending amendments DU/2025/1669 and DU/2025/1792 enter into force only in 2027. The ELI URL resolves. Answer o2 = KNF key. Options o1, o3 and o4 are rebutted correctly. Minor: the parenthetical 'prawem zabezpieczającym wierzytelność, np. kredyt bankowy' loosely calls a bank loan a 'wierzytelność'."
+    }
+   }
+  },
+  {
+   "id": "q_001804",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź o2 (3 lata, art. 819 § 1 k.c.) poprawna i zgodna z kluczem KNF; cytowane przepisy istnieją (t.j. Dz.U. 2026 poz. 795; DU/2026/507 wchodzi w życie dopiero 2028-11-01). Jeden błąd: w o4 reguła z art. 442[1] § 1 k.c. jest niepełna ('liczy się trzy lata od dowiedzenia się o szkodzie i osobie obowiązanej'). Bieg zaczyna się od dnia, w którym poszkodowany dowiedział się ALBO przy zachowaniu należytej staranności mógł się dowiedzieć o szkodzie i osobie obowiązanej; uczący się uznałby, że liczy się tylko faktyczna wiedza.",
+   "explanation": {
+    "summary": "Roszczenia z umowy ubezpieczenia przedawniają się z upływem 3 lat (art. 819 § 1 Kodeksu cywilnego).",
+    "whyCorrect": "Art. 819 § 1 Kodeksu cywilnego stanowi: „Roszczenia z umowy ubezpieczenia przedawniają się z upływem lat trzech”. Przedawnienie oznacza, że po upływie tego terminu zobowiązany (np. ubezpieczyciel) może uchylić się od zaspokojenia roszczenia (art. 117 § 2 k.c.), a od konsumenta co do zasady nie można się już domagać jego zaspokojenia (art. 117 § 2[1] k.c.), choć sąd może wyjątkowo, ze względów słuszności, nie uwzględnić upływu przedawnienia (art. 117[1] § 1 k.c.). Art. 819 § 1 jest przepisem szczególnym, który ma pierwszeństwo przed ogólnym sześcioletnim terminem z art. 118 k.c. Odrębna zasada dotyczy roszczenia poszkodowanego do ubezpieczyciela w ubezpieczeniu odpowiedzialności cywilnej (OC) – przedawnia się ono w terminie przewidzianym dla roszczenia wobec sprawcy szkody (art. 819 § 3 k.c.). Bieg przedawnienia roszczenia o świadczenie do ubezpieczyciela przerywa (czyli zatrzymuje tak, że liczy się później od nowa) również zgłoszenie mu tego roszczenia lub zdarzenia objętego ubezpieczeniem; biegnie on na nowo od dnia otrzymania na piśmie oświadczenia ubezpieczyciela o przyznaniu lub odmowie świadczenia (art. 819 § 4 k.c.).",
+    "whyOthersWrong": {
+     "o1": "Termin dwóch lat nie wynika z art. 819 k.c., który dla roszczeń z umowy ubezpieczenia przewiduje trzy lata. Dwa lata pojawiają się w innym kontekście: przy ubezpieczeniu na życie samobójstwo ubezpieczonego, które nastąpiło po upływie dwóch lat od zawarcia umowy, nie zwalnia ubezpieczyciela ze świadczenia, a umowa lub ogólne warunki ubezpieczenia mogą skrócić ten termin, nie bardziej jednak niż do 6 miesięcy (art. 833 k.c.).",
+     "o3": "Sześć lat to ogólny termin przedawnienia z art. 118 k.c., stosowany tylko wtedy, gdy przepis szczególny nie stanowi inaczej. Dla roszczeń z umowy ubezpieczenia przepisem szczególnym jest art. 819 § 1 k.c., który przewiduje trzy lata.",
+     "o4": "Dziesięć lat to nie jest termin przedawnienia roszczeń z umowy ubezpieczenia, który wynosi trzy lata (art. 819 § 1 k.c.). Liczba ta występuje np. w art. 442[1] § 1 k.c. jako górna granica trzyletniego terminu dla roszczeń z czynu niedozwolonego: liczy się trzy lata od dowiedzenia się o szkodzie i osobie obowiązanej, ale nie dłużej niż dziesięć lat od zdarzenia wywołującego szkodę. Dla szkód wynikłych z przestępstwa i szkód na osobie obowiązują odrębne zasady (art. 442[1] § 2 i § 3 k.c.), np. przy przestępstwie termin wynosi dwadzieścia lat od jego popełnienia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 118",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 442[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 117 § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 117 § 2[1]",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 442[1] § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 442[1] § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 833",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 117[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Odpowiedź o2 (3 lata, art. 819 § 1 k.c.) poprawna i zgodna z kluczem KNF; cytowane przepisy istnieją (t.j. Dz.U. 2026 poz. 795; DU/2026/507 wchodzi w życie dopiero 2028-11-01). Jeden błąd: w o4 reguła z art. 442[1] § 1 k.c. jest niepełna ('liczy się trzy lata od dowiedzenia się o szkodzie i osobie obowiązanej'). Bieg zaczyna się od dnia, w którym poszkodowany dowiedział się ALBO przy zachowaniu należytej staranności mógł się dowiedzieć o szkodzie i osobie obowiązanej; uczący się uznałby, że liczy się tylko faktyczna wiedza."
+    }
+   }
+  },
+  {
+   "id": "q_001858",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na życie samobójstwo ubezpieczonego nie zwalnia ubezpieczyciela ze świadczenia, jeśli nastąpiło po 2 latach od zawarcia umowy, a umowa lub OWU mogą ten termin skrócić, ale nie poniżej 6 miesięcy.",
+    "whyCorrect": "Tak stanowi art. 833 Kodeksu cywilnego: przy ubezpieczeniu na życie samobójstwo ubezpieczonego nie zwalnia ubezpieczyciela od obowiązku świadczenia, jeżeli nastąpiło po upływie lat dwóch od zawarcia umowy ubezpieczenia. Drugie zdanie tego przepisu pozwala, by umowa lub ogólne warunki ubezpieczenia (OWU) skróciły ten termin, nie bardziej jednak niż do 6 miesięcy. Zmiana jest więc możliwa tylko na korzyść ubezpieczonego i uprawnionych – krótszy okres wyłączenia oznacza wcześniejszą ochronę. Postanowienia umowy lub OWU sprzeczne z przepisami kodeksu o umowie ubezpieczenia są nieważne (art. 807 § 1 k.c.), więc wydłużenie terminu nie byłoby skuteczne.",
+    "whyOthersWrong": {
+     "o1": "Art. 833 k.c. pozwala termin dwóch lat skrócić (najwyżej do 6 miesięcy), a nie wydłużyć. Postanowienie wydłużające okres wyłączenia odpowiedzialności za samobójstwo byłoby sprzeczne z tym przepisem, a więc nieważne (art. 807 § 1 k.c.).",
+     "o2": "Trzy lata to termin z art. 834 k.c., po którym ubezpieczyciel nie może zarzucić, że przy zawieraniu umowy podano nieprawdziwe informacje (np. zatajono chorobę). Dla samobójstwa art. 833 k.c. przewiduje dwa lata.",
+     "o4": "Kodeks nie przewiduje dziesięcioletniego terminu dla samobójstwa ubezpieczonego – art. 833 k.c. mówi o dwóch latach od zawarcia umowy, z możliwością skrócenia najwyżej do 6 miesięcy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 833",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 807 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 834",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001874",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy ubezpieczeniu na cudzy rachunek, w tym grupowym, zdarzenie losowe mogą zgłosić ubezpieczycielowi ubezpieczający, ubezpieczony oraz jego spadkobiercy, więc żadna z tych osób nie jest pozbawiona tego prawa.",
+    "whyCorrect": "Art. 29 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że w przypadku umowy ubezpieczenia zawartej na cudzy rachunek (gdy ubezpieczający zawiera umowę na rzecz innej osoby – ubezpieczonego), w szczególności ubezpieczenia grupowego, zawiadomienie o wystąpieniu zdarzenia losowego może zgłosić również ubezpieczony albo jego spadkobiercy; spadkobierca jest wtedy traktowany tak jak uprawniony z umowy. Słowo „również” oznacza, że prawo to przysługuje obok ubezpieczającego, który jako strona umowy także może zgłosić zdarzenie. Potwierdza to art. 29 ust. 1 tej ustawy: po otrzymaniu zawiadomienia zakład ubezpieczeń w ciągu 7 dni informuje o nim ubezpieczającego lub ubezpieczonego, jeżeli nie są oni osobami występującymi z tym zawiadomieniem. Skoro każda z wymienionych osób może samodzielnie zgłosić zdarzenie, żadnej z nich nie można wskazać jako osoby, która „nie może” tego zrobić – dlatego prawidłowe jest stwierdzenie, że żadna z wymienionych odpowiedzi nie jest prawidłowa.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczający jest stroną umowy i może zawiadomić ubezpieczyciela o zdarzeniu; art. 29 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej przyznaje to prawo „również” ubezpieczonemu i jego spadkobiercom, czyli dodatkowo, a nie zamiast ubezpieczającego. Kodeks cywilny pozwala zresztą nałożyć obowiązek powiadomienia o wypadku na ubezpieczającego, a przy umowie na cudzy rachunek także na ubezpieczonego (art. 818 § 1 i 2 k.c.).",
+     "o2": "Ubezpieczony jest wprost wymieniony w art. 29 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej jako osoba, która może zgłosić zdarzenie przy ubezpieczeniu na cudzy rachunek, w tym grupowym.",
+     "o3": "Spadkobiercy ubezpieczonego również są wprost wymienieni w art. 29 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej; przy takim zgłoszeniu spadkobiercę traktuje się tak jak uprawnionego z umowy ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 29 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 29 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 818 § 1 i § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001890",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczony może żądać od ubezpieczyciela informacji o postanowieniach zawartej umowy i ogólnych warunków ubezpieczenia w zakresie, w jakim dotyczą one jego praw i obowiązków.",
+    "whyCorrect": "Art. 808 § 4 Kodeksu cywilnego stanowi, że ubezpieczony może żądać, by ubezpieczyciel udzielił mu informacji o postanowieniach zawartej umowy oraz ogólnych warunków ubezpieczenia (OWU) w zakresie, w jakim dotyczą praw i obowiązków ubezpieczonego. Przepis dotyczy umowy ubezpieczenia na cudzy rachunek, której typowym przykładem jest ubezpieczenie grupowe – np. pracodawca (ubezpieczający) zawiera umowę na rzecz pracowników (ubezpieczonych). Ubezpieczony nie jest stroną umowy, dlatego ustawa daje mu prawo do informacji o tym, co dotyczy jego sytuacji, a nie o całej umowie. Prawo to obejmuje zarówno postanowienia umowy, jak i OWU, ale tylko w części odnoszącej się do praw i obowiązków ubezpieczonego.",
+    "whyOthersWrong": {
+     "o2": "Art. 808 § 4 k.c. obejmuje zarówno postanowienia zawartej umowy, jak i ogólnych warunków ubezpieczenia, więc ograniczenie prawa do informacji wyłącznie do OWU jest zbyt wąskie.",
+     "o3": "Ubezpieczony może żądać informacji tylko w zakresie, w jakim postanowienia dotyczą jego praw i obowiązków (art. 808 § 4 k.c.). Postanowienia regulujące wyłącznie relacje między ubezpieczycielem a ubezpieczającym pracodawcą nie mieszczą się w tym zakresie.",
+     "o4": "Przepis nie ogranicza informacji do umowy generalnej (umowy ramowej, na podstawie której obejmuje się ochroną kolejne osoby lub ryzyka). Art. 808 § 4 k.c. mówi o postanowieniach zawartej umowy oraz OWU, a granicę wyznaczają prawa i obowiązki ubezpieczonego."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 808 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001912",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Podstawowy termin przedawnienia roszczeń z umowy ubezpieczenia wynosi 3 lata (art. 819 § 1 Kodeksu cywilnego).",
+    "whyCorrect": "Zgodnie z art. 819 § 1 Kodeksu cywilnego roszczenia z umowy ubezpieczenia przedawniają się z upływem lat trzech. Przedawnienie oznacza, że po upływie tego terminu zobowiązany może odmówić zaspokojenia roszczenia, powołując się na upływ czasu. Termin ten nazywa się „podstawowym”, bo kodeks przewiduje od niego odrębną zasadę: roszczenie poszkodowanego do ubezpieczyciela w ubezpieczeniu odpowiedzialności cywilnej (OC) przedawnia się w terminie właściwym dla roszczenia wobec sprawcy szkody (art. 819 § 3 k.c.). Art. 819 § 1 k.c. jako przepis szczególny ma pierwszeństwo przed ogólnym terminem sześciu lat z art. 118 k.c.",
+    "whyOthersWrong": {
+     "o1": "Dwa lata nie są terminem przedawnienia roszczeń z umowy ubezpieczenia – art. 819 § 1 k.c. przewiduje trzy lata. Dwa lata występują w przepisach o umowie ubezpieczenia w innym kontekście, np. jako okres, po którym samobójstwo ubezpieczonego nie zwalnia ubezpieczyciela ze świadczenia (art. 833 k.c.).",
+     "o3": "Pięcioletni termin nie wynika z przepisów o umowie ubezpieczenia; art. 819 § 1 k.c. wyznacza trzy lata.",
+     "o4": "Sześć lat to ogólny termin przedawnienia z art. 118 k.c., stosowany tylko wtedy, gdy przepis szczególny nie stanowi inaczej. Dla roszczeń z umowy ubezpieczenia przepisem szczególnym jest art. 819 § 1 k.c. (trzy lata)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 819 § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 118",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o2 (art. 819 § 1 k.c.) = KNF key. Art. 819 § 3 and art. 118 are paraphrased correctly. The phrase 'roszczenie wobec sprawcy szkody' is broad enough to cover both the tort and the contract limb. All whyOthersWrong are correct. Minor: 'Termin ten nazywa się „podstawowym”' suggests a statutory name; the Code does not call it that, the word comes from the question. Art. 833 is cited in o1 but missing from sources."
+    }
+   }
+  },
+  {
+   "id": "q_001913",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według art. 821 Kodeksu cywilnego przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu.",
+    "whyCorrect": "Art. 821 Kodeksu cywilnego stanowi: „Przedmiotem ubezpieczenia majątkowego może być każdy interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu”. Interes majątkowy to korzyść ekonomiczna, jaką ubezpieczający lub ubezpieczony ma w tym, by wypadek nie nastąpił, np. w zachowaniu rzeczy, prawa albo w uniknięciu długu wobec poszkodowanego. Kodeks stawia mu dwa warunki: zgodność z prawem i możliwość wyceny w pieniądzu. Takie ujęcie jest szerokie – obejmuje nie tylko rzeczy, ale też np. odpowiedzialność cywilną czy utracone korzyści.",
+    "whyOthersWrong": {
+     "o1": "„Własność i inne prawa majątkowe” to kodeksowa definicja mienia z art. 44 k.c., a nie przedmiotu ubezpieczenia majątkowego. Art. 821 k.c. posługuje się szerszym pojęciem interesu majątkowego.",
+     "o3": "Art. 821 k.c. nie definiuje przedmiotu ubezpieczenia jako mienia lub innych praw majątkowych, lecz jako interes majątkowy niesprzeczny z prawem i dający się ocenić w pieniądzu. Sformułowanie to jest też wewnętrznie niespójne, bo mienie już obejmuje prawa majątkowe (art. 44 k.c.).",
+     "o4": "Aktywa i pasywa to pojęcia rachunkowe (bilansowe), których Kodeks cywilny nie używa do określenia przedmiotu ubezpieczenia majątkowego; art. 821 k.c. mówi o interesie majątkowym."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 821",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 44",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001914",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczyciel może zarzucić podanie nieprawdziwych informacji (np. zatajenie choroby) przy zawieraniu umowy ubezpieczenia na życie tylko wtedy, gdy wypadek nastąpił przed upływem 3 lat od zawarcia umowy, chyba że umowa lub OWU ten termin skróciły.",
+    "whyCorrect": "Art. 834 Kodeksu cywilnego stanowi, że jeżeli do wypadku doszło po upływie lat trzech od zawarcia umowy ubezpieczenia na życie, ubezpieczyciel nie może podnieść zarzutu, że przy zawieraniu umowy podano wiadomości nieprawdziwe, w szczególności że zatajona została choroba osoby ubezpieczonej. Zarzut to argument, którym ubezpieczyciel uzasadnia odmowę lub ograniczenie wypłaty. Z przepisu wynika, że przed upływem trzech lat taki zarzut jest możliwy, przy spełnieniu pozostałych warunków – np. ubezpieczający musiał nie podać znanych sobie okoliczności, o które ubezpieczyciel pytał (art. 815 § 1 i § 3 k.c.). Umowa lub ogólne warunki ubezpieczenia mogą ten trzyletni termin skrócić; przepis nie przewiduje jego wydłużenia.",
+    "whyOthersWrong": {
+     "o2": "Dwa lata to termin z art. 833 k.c. dotyczący samobójstwa ubezpieczonego, a nie zarzutu podania nieprawdziwych informacji. Ustawowy termin z art. 834 k.c. wynosi trzy lata; krótszy obowiązywałby tylko wtedy, gdyby skróciła go konkretna umowa lub OWU.",
+     "o3": "Art. 834 k.c. przewiduje trzy lata. Sześć lat oznaczałoby wydłużenie ustawowego terminu na niekorzyść ubezpieczonego, a przepis pozwala umowie lub OWU jedynie ten termin skrócić.",
+     "o4": "Art. 834 k.c. przewiduje trzy lata, nie cztery. Okres czteroletni oznaczałby wydłużenie terminu na niekorzyść ubezpieczonego, a przepis dopuszcza jedynie jego skrócenie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 834",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 815 § 1 i § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 833",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001921",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Kodeks cywilny dopuszcza umowę ubezpieczenia na okaziciela w ubezpieczeniu osobowym, w którym suma ubezpieczenia jest wypłacana w razie śmierci ubezpieczonego.",
+    "whyCorrect": "Art. 831 § 1 Kodeksu cywilnego, umieszczony w dziale o ubezpieczeniach osobowych, stanowi, że ubezpieczający może wskazać jedną lub więcej osób uprawnionych do otrzymania sumy ubezpieczenia w razie śmierci osoby ubezpieczonej; może również zawrzeć umowę ubezpieczenia na okaziciela. Umowa na okaziciela oznacza, że świadczenie przysługuje posiadaczowi (okazicielowi) dokumentu ubezpieczenia, a nie osobie wskazanej z imienia i nazwiska. Kodeks łączy tę możliwość ze świadczeniem wypłacanym w razie śmierci ubezpieczonego, czyli z ubezpieczeniem na wypadek śmierci, jako alternatywę dla imiennego wskazania uprawnionego. Ubezpieczający może każde z tych zastrzeżeń zmienić lub odwołać w każdym czasie (art. 831 § 1 zd. 2 k.c.).",
+    "whyOthersWrong": {
+     "o2": "Kodeks cywilny nie przewiduje umowy ubezpieczenia kredytu na okaziciela. Jedynym przepisem tytułu o umowie ubezpieczenia, który wspomina o umowie na okaziciela, jest art. 831 § 1 k.c., dotyczący świadczenia w razie śmierci ubezpieczonego.",
+     "o3": "Kodeks cywilny nie przewiduje umowy ubezpieczenia gwarancji na okaziciela. Umowę na okaziciela przepisy o umowie ubezpieczenia dopuszczają tylko w art. 831 § 1 k.c., przy świadczeniu w razie śmierci ubezpieczonego.",
+     "o4": "Przepisy Kodeksu cywilnego o ubezpieczeniach majątkowych (art. 821–828 k.c.) nie przewidują umowy na okaziciela. Polisę na okaziciela zna wprawdzie Kodeks morski (art. 295 § 2) w ubezpieczeniach morskich, ale do nich przepisów Kodeksu cywilnego o umowie ubezpieczenia się nie stosuje (art. 820 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 831 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 820",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+      "slug": "kodeks_morski",
+      "provision": "art. 295 § 2",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o1 = KNF key. Art. 831 § 1 is the only mention of 'na okaziciela' in Title XXVII. Art. 829 onward is Dział III 'Ubezpieczenia osobowe', and Dział II covers art. 821–828. Kodeks morski art. 295 § 2 and KC art. 820 are correct, and DU/2026/1004 does not touch art. 295. Minor: the last sentence (change or revoke 'w każdym czasie') leaves out the insured's prior consent in insurance on someone else's account (art. 831 § 1[1])."
+    }
+   }
+  }
+ ]
+}

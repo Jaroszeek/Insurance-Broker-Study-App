@@ -1,0 +1,85 @@
+{
+ "batch": 142,
+ "results": [
+  {
+   "id": "q_001258",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: wyjątek z art. 32 ust. 3b pkt 1 podany bez warunku – tajemnica nie dotyczy informacji na wniosek sądu lub prokuratora tylko, o ile są niezbędne w toczącym się postępowaniu (pkt 2: organ nadzoru – w zakresie ustawowych zadań). Uczeń może uznać, że każdy wniosek sądu/prokuratora uchyla tajemnicę.",
+   "suggestedFix": "Zmienić ostatnie zdanie: „...tajemnica nie dotyczy m.in. informacji udzielanych na wniosek sądu lub prokuratora (o ile są niezbędne w toczącym się postępowaniu), organu nadzoru (w zakresie jego ustawowych zadań) albo klienta, którego dotyczą.”"
+  },
+  {
+   "id": "q_001264",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001273",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o4: „nie może pozostawać z zakładem w stałym stosunku umownym (art. 30 ust. 1 pkt 2)” bez zastrzeżenia wyjątków z art. 30 ust. 2 (umowa ubezpieczenia, w której broker jest ubezpieczonym lub ubezpieczającym; umowa o sposobie wzajemnych rozliczeń za czynności brokerskie).",
+   "suggestedFix": "„...i co do zasady nie może pozostawać z zakładem w stałym stosunku umownym (art. 30 ust. 1 pkt 2; wyjątki w ust. 2, np. umowa o rozliczeniach), więc zakład nie nadzoruje brokera.”"
+  },
+  {
+   "id": "q_001288",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001311",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o3: (1) art. 32 ust. 3 pkt 4 przytoczony jako podstawa działania na podstawie pełnomocnictwa klienta, a dotyczy przechowywania dokumentacji (w tym pełnomocnictw) przez 10 lat; (2) zakaz stałego stosunku umownego z zakładem podany bez wyjątków z art. 30 ust. 2. Drobne: whyCorrect pomija, że art. 11 ust. 5 nie dotyczy produktów obejmujących duże ryzyka (art. 11 ust. 8).",
+   "suggestedFix": "o3: „Broker nie działa jako pełnomocnik zakładu ubezpieczeń, lecz wykonuje czynności brokerskie w imieniu lub na rzecz klienta (art. 4 ust. 4). Nie może wykonywać czynności agencyjnych, a co do zasady także pozostawać w stałym stosunku umownym z zakładem (art. 30 ust. 1 pkt 1 i 2; wyjątki w ust. 2).” Usunąć odwołanie do art. 32 ust. 3 pkt 4. Opcjonalnie w whyCorrect: „(nie dotyczy to produktów obejmujących duże ryzyka)”."
+  },
+  {
+   "id": "q_001317",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001325",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: (1) rezygnacja klienta („chyba że...”) przypisana tylko do obowiązku wyjaśnienia podstaw, a w art. 32 ust. 1 pkt 4 dotyczy udzielenia porady – pierwsze zdanie przedstawia obowiązek porady jako bezwyjątkowy; (2) forma z art. 9 ust. 2 podana jako „pisemnie” bez zastrzeżenia, że art. 9 ust. 3–4 dopuszczają inny trwały nośnik lub stronę internetową.",
+   "suggestedFix": "„Art. 32 ust. 1 pkt 4 ... nakłada na brokera obowiązek udzielenia przed zawarciem umowy porady opartej na rzetelnej analizie ... oraz wyjaśnienia podstaw rekomendacji, chyba że klient w formie dokumentowej zrezygnuje z porady.” oraz „art. 9 ust. 2 wymaga przekazania tych informacji nieodpłatnie i w formie pisemnej (pod warunkami z art. 9 ust. 3 i 4 także na innym trwałym nośniku lub przez stronę internetową).”"
+  },
+  {
+   "id": "q_001343",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001369",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Sformułowanie „Za szkody wyrządzone przez podmioty z art. 31 broker odpowiada w ramach obowiązkowego OC” jest nieprecyzyjne: art. 28 ust. 1 mówi, że OC obejmuje te szkody, nie że odpowiedzialność brokera mieści się w OC.",
+   "suggestedFix": "„Obowiązkowe ubezpieczenie OC brokera obejmuje także szkody wyrządzone przez podmioty z art. 31 (art. 28 ust. 1).”"
+  },
+  {
+   "id": "q_001399",
+   "ok": false,
+   "severity": "critical",
+   "answerUncertain": true,
+   "problems": "Proponowany status „confirmed” jest błędny: od 9.10.2024 r. (Dz.U. 2024 poz. 1431; t.j. 2025 poz. 1466) minimalne sumy to 1 564 610 / 2 315 610 euro, więc żadna odpowiedź nie jest poprawna wg obecnego prawa – status powinien być „obsolete” (PROMPT, etap 8). Wyjaśnienie zawiera niepotwierdzoną radę egzaminacyjną („w razie trafienia na to pytanie w obecnym brzmieniu wybrać zestaw 1 300 380...”), która może wprowadzić w błąd. Same kwoty i daty (2018: 1 250 618/1 875 927; od 12.06.2020: 1 300 380/1 924 560; od 9.10.2024: 1 564 610/2 315 610) zweryfikowane w Dz.U. 2018/1085, 2020/845, 2021/1294, 2024/1431.",
+   "suggestedFix": "Ustawić status obsolete (klucz KNF o3 i currentOptionId zachować wg zasad aplikacji jako historyczne). Usunąć z whyCorrect zdanie „Na egzaminie warto znać aktualne kwoty, a w razie trafienia...” i zastąpić: „Odpowiedź z kwotami 1 300 380 i 1 924 560 euro była poprawna w dniu egzaminu; dziś obowiązują kwoty 1 564 610 i 2 315 610 euro (rozporządzenie zmieniające, Dz.U. 2024 poz. 1431).” Dodać źródło https://eli.gov.pl/eli/DU/2024/1431/ogl do sources."
+  }
+ ]
+}

@@ -27,10 +27,41 @@
      "2026-02-24"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Zasada proporcji oznacza, że przy niedoubezpieczeniu odszkodowanie, także za szkodę częściową, zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia.",
+     "whyCorrect": "Niedoubezpieczenie występuje, gdy suma ubezpieczenia jest niższa od faktycznej wartości mienia. Typowe OWU (np. § 19 ust. 11 OWU PZU od wszystkich ryzyk) przewidują wtedy, że odszkodowanie wypłaca się w takim stosunku do wysokości szkody, w jakim przyjęta suma ubezpieczenia pozostaje do faktycznej wartości mienia, lecz nie więcej niż suma ubezpieczenia. Przykład: mienie warte 1 mln zł ubezpieczone na 800 tys. zł, szkoda 100 tys. zł – wypłata wyniesie 80 tys. zł. Zasada ma praktyczne znaczenie przede wszystkim przy szkodach częściowych, bo przy szkodzie całkowitej wypłatę i tak ogranicza sama suma ubezpieczenia. Podobny zapis zawiera § 16 ust. 2 OWU Chubb od wszystkich ryzyk, a oba OWU przewidują wyjątki – m.in. dla ubezpieczenia na pierwsze ryzyko (suma ustalana niezależnie od wartości mienia, według szacowanej maksymalnej szkody) i dla niewielkiego zaniżenia sumy (w PZU: wartość mienia do 120% sumy albo szkoda do 10 000 zł – § 19 ust. 13; w Chubb: zaniżenie do 10% przy wartości odtworzeniowej).",
+     "whyOthersWrong": {
+      "o1": "Zasada proporcji obejmuje zarówno szkody częściowe, jak i całkowite, a największe znaczenie ma właśnie przy częściowych. Przy szkodzie całkowitej wynik proporcji i tak równa się sumie ubezpieczenia, która jest górną granicą wypłaty.",
+      "o2": "Pełna wypłata do wysokości sumy bez względu na zaniżenie sumy to cecha ubezpieczenia na pierwsze ryzyko (albo umownego zniesienia proporcji), a nie opis zasady proporcji – ta właśnie obniża wypłatę.",
+      "o4": "Jest odwrotnie: OWU wyłączają redukcję proporcjonalną właśnie w ubezpieczeniu na pierwsze ryzyko (§ 19 ust. 13 pkt 1 OWU PZU). W OWU PZU stosuje się ją w systemie sum stałych, w którym suma ubezpieczenia ma odpowiadać całkowitej wartości mienia (§ 2 pkt 61)."
+     },
+     "sources": [
+      {
+       "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+       "slug": null,
+       "provision": "§ 19 ust. 11",
+       "url": "https://www.pzu.pl/_fileserver/item/1549134",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk PZU SA, ustalone uchwałą nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r. (do ofert od 18.11.2023 r.)",
+       "slug": null,
+       "provision": "§ 19 ust. 13; § 2 pkt 60 i 61",
+       "url": "https://www.pzu.pl/_fileserver/item/1549134",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce",
+       "slug": null,
+       "provision": "§ 16 ust. 2",
+       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -59,10 +90,48 @@
      "2025-07-02"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Przy niedoubezpieczeniu (w ubezpieczeniu na sumy stałe) odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do faktycznej wartości mienia.",
+     "whyCorrect": "Niedoubezpieczenie to sytuacja, w której suma ubezpieczenia jest niższa od faktycznej wartości mienia. Typowe OWU – np. § 19 ust. 11 OWU mienia od ognia i innych żywiołów PZU – stanowią, że wtedy „odszkodowanie wypłaca się w takim stosunku (proporcji) do wysokości powstałej szkody, w jakim przyjęta suma ubezpieczenia pozostaje do faktycznej wartości ubezpieczonego mienia, jednak w wysokości nie wyższej niż przyjęta suma ubezpieczenia”. Przykład: mienie warte 2 mln zł ubezpieczone na 1 mln zł, szkoda 200 000 zł – odszkodowanie 100 000 zł. Zasada ma największe znaczenie przy szkodach częściowych, bo to one zwykle mieszczą się w sumie ubezpieczenia. Jest to rozwiązanie umowne (z OWU), działające w granicach sumy ubezpieczenia jako górnej granicy odpowiedzialności (art. 824 § 1 k.c.).",
+     "whyOthersWrong": {
+      "o2": "Wypłata pełnej szkody do wysokości sumy ubezpieczenia bez względu na niedoubezpieczenie to cecha ubezpieczenia na pierwsze ryzyko, w którym proporcji się nie stosuje (§ 19 ust. 13 pkt 1 OWU PZU) – to przeciwieństwo zasady proporcji.",
+      "o3": "Zasada proporcji dotyczy każdej szkody, w tym częściowej – właśnie przy szkodach częściowych ma praktyczne znaczenie. Przy szkodzie całkowitej proporcja i tak prowadzi do wypłaty równej sumie ubezpieczenia.",
+      "o4": "Jest odwrotnie: w ubezpieczeniu na pierwsze ryzyko (suma ustalana według szacowanej maksymalnej szkody, a nie całej wartości mienia) redukcji proporcjonalnej się nie stosuje (§ 19 ust. 13 pkt 1 OWU PZU); stosuje się ją w ubezpieczeniu na sumy stałe."
+     },
+     "sources": [
+      {
+       "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+       "slug": null,
+       "provision": "§ 19 ust. 11",
+       "url": "https://www.pzu.pl/_fileserver/item/1549138",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+       "slug": null,
+       "provision": "§ 19 ust. 13 pkt 1",
+       "url": "https://www.pzu.pl/_fileserver/item/1549138",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów PZU SA (uchwała nr UZ/333/2020 z 1.12.2020 r. ze zmianami uchwałą nr UZ/296/2023 z 24.10.2023 r.; do ofert od 18.11.2023 r.)",
+       "slug": null,
+       "provision": "§ 2 pkt 57 i pkt 58",
+       "url": "https://www.pzu.pl/_fileserver/item/1549138",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 824 § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -93,11 +162,49 @@
      "2023-07-18",
      "2023-12-05"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o4",
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Limit kradzieżowy na pierwsze ryzyko (ustalony niezależnie od pełnej wartości mienia), wyrażony procentem sumy ubezpieczenia danej kategorii mienia, wyznacza górną granicę wypłaty; szkoda mieszcząca się w limicie jest pokrywana w całości, bez proporcjonalnego obniżania.",
+     "whyCorrect": "Limit 20% dla wyposażenia oznacza górną granicę odpowiedzialności za kradzież liczoną jako procent sumy ubezpieczenia tej kategorii mienia; tak ujmują to OWU, np. OWU Warty C8182 § 10 ust. 1 (limity kradzieżowe w wysokości 20% łącznej sumy ubezpieczenia poszczególnych kategorii mienia). Jeśli łączna wartość, a więc i suma ubezpieczenia wyposażenia, wynosi co najmniej 40 000 zł, limit wynosi co najmniej 8 000 zł (20% × 40 000 zł), więc szkoda 8 000 zł mieści się w nim w całości. Limit ustalono na pierwsze ryzyko, czyli niezależnie od pełnej wartości mienia, a w tym systemie zasady proporcji (zmniejszania odszkodowania w stosunku sumy ubezpieczenia do wartości mienia) się nie stosuje (OWU PZU § 19 ust. 13 pkt 1, OWU Generali ust. 6.2.2 pkt 1). Odszkodowanie wynosi więc 8 000 zł – tyle, ile szkoda, bo wyższe być nie może (art. 824[1] § 1 k.c.).",
+     "whyOthersWrong": {
+      "o1": "1 600 zł to 20% samej szkody. Myli to limit odpowiedzialności, czyli procent sumy ubezpieczenia wyznaczający maksymalną wypłatę, z procentowym obniżeniem odszkodowania.",
+      "o2": "2 000 zł odpowiadałoby limitowi tylko przy wyposażeniu wartym 10 000 zł. Warunek „nie przekroczyła 40 000 zł” obejmuje też wartości, przy których limit jest wyższy (np. przy 40 000 zł wynosi 8 000 zł), więc stwierdzenie jest fałszywe.",
+      "o3": "6 400 zł to szkoda obniżona o 20% (8 000 × 80%), czyli rozliczenie proporcjonalne. W ubezpieczeniu na pierwsze ryzyko proporcji się nie stosuje, a przy wyposażeniu wartym co najmniej 40 000 zł limit (co najmniej 8 000 zł) pokrywa całą szkodę."
+     },
+     "sources": [
+      {
+       "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+       "slug": null,
+       "provision": "§ 2 pkt 38, § 9 ust. 1–4, § 10 ust. 1",
+       "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 ze zmianami z uchwały nr UZ/296/2023; do ofert od 18.11.2023 r.)",
+       "slug": null,
+       "provision": "§ 7 ust. 1 pkt 2 lit. a, § 19 ust. 13 pkt 1",
+       "url": "https://www.pzu.pl/_fileserver/item/1549134",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Generali T.U. S.A., Ogólne Warunki Kompleksowego Ubezpieczenia Mienia (obowiązujące od 13 lutego 2026 r.)",
+       "slug": null,
+       "provision": "ust. 6.2.2 pkt 1 i 17.11",
+       "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 824[1] § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -125,11 +232,56 @@
     "examDates": [
      "2019-06-04"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o4",
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Przy ubezpieczeniu na pierwsze ryzyko szkodę mieszczącą się w limicie pokrywa się w pełnej wysokości, bez pomniejszania jej z powodu niedoubezpieczenia.",
+     "whyCorrect": "Ubezpieczenie na pierwsze ryzyko oznacza, że sumę ubezpieczenia lub limit (tu limit na kradzież wyposażenia) ustala się niezależnie od całkowitej wartości mienia, a w razie szkody nie stosuje się zasady proporcji, czyli obniżania odszkodowania w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia (tak np. § 10 ust. 1 pkt 3 i § 9 ust. 2 pkt 1 OWU InterRisk). Limit 20% liczony od sumy ubezpieczenia 50 000 zł to 10 000 zł, a liczony od wartości wyposażenia wynoszącej co najmniej 40 000 zł to co najmniej 8 000 zł (20% × 40 000 zł), więc w obu odczytaniach szkoda 8 000 zł mieści się w limicie i jest pokrywana w całości. Jeżeli nie umówiono się inaczej, suma ubezpieczenia jest górną granicą odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.), a umowa może ją dodatkowo ograniczyć limitem, jak tu dla kradzieży. O ile nie umówiono się inaczej, wypłata nie może też być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.), czyli w tym zadaniu od 8 000 zł. W treści pytania nie ma franszyzy ani udziału własnego (części szkody, którą poszkodowany ponosi sam), więc nic się nie potrąca.",
+     "whyOthersWrong": {
+      "o1": "Kwota 2 000 zł nie wynika z poprawnego wyliczenia: limit 20% sumy ubezpieczenia to 10 000 zł, więc szkoda 8 000 zł byłaby pokryta w całości. Nawet gdyby limit liczyć od wartości wyposażenia niższej niż 40 000 zł, wypłata zależałaby od tej wartości (20% wartości wyposażenia), a nie wynosiłaby stale 2 000 zł.",
+      "o2": "To 20% kwoty szkody (20% × 8 000 zł), czyli potraktowanie limitu jak procentu wypłaty. Limit jest tylko górną granicą odpowiedzialności; szkodę mieszczącą się w limicie pokrywa się w pełnej wysokości.",
+      "o3": "To szkoda pomniejszona o 20% (8 000 zł − 1 600 zł), czyli potraktowanie limitu jak franszyzy redukcyjnej (udziału własnego), która obniża odszkodowanie. W pytaniu nie ma udziału własnego, a przy pierwszym ryzyku nie stosuje się zasady proporcji, więc nie ma podstawy do obniżenia wypłaty."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 824 § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 824¹ § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych, uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.",
+       "slug": null,
+       "provision": "§ 10 ust. 1 pkt 3",
+       "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych, uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.",
+       "slug": null,
+       "provision": "§ 9 ust. 2 pkt 1",
+       "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "InterRisk TU S.A. Vienna Insurance Group, Ogólne warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych, uchwała Zarządu nr 01/20/01/2026 z 20 stycznia 2026 r.",
+       "slug": null,
+       "provision": "§ 2 ust. 1 pkt 7",
+       "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -161,11 +313,35 @@
      "2023-02-07",
      "2023-05-09"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o4",
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Przy franszyzie integralnej szkody nieprzekraczające progu nie są wypłacane, a większe wypłaca się w całości, ale łączna wypłata nie może przekroczyć sumy ubezpieczenia na pierwsze ryzyko, czyli 15 000 zł.",
+     "whyCorrect": "Franszyza integralna (warunkowa) to próg: jeśli szkoda go nie przekracza, ubezpieczyciel nic nie płaci, a jeśli go przekracza, płaci całą szkodę bez potrąceń. Szkoda 900 zł jest niższa od progu 1000 zł, więc nie jest wypłacana; pozostałe trzy szkody (5 000 + 6 000 + 5 000 zł) kwalifikują się w całości, co daje 16 000 zł. Zgodnie z art. 824 § 1 Kodeksu cywilnego, jeżeli nie umówiono się inaczej, suma ubezpieczenia ustalona w umowie stanowi górną granicę odpowiedzialności ubezpieczyciela. W ubezpieczeniu od kradzieży z włamaniem na pierwsze ryzyko suma ubezpieczenia jest w praktyce limitem na wszystkie zdarzenia w okresie ubezpieczenia i zmniejsza się o każdą wypłatę (tzw. konsumpcja sumy ubezpieczenia). Po wypłacie 5 000 zł i 6 000 zł zostaje 4 000 zł, więc za ostatnią szkodę ubezpieczyciel wypłaci już tylko 4 000 zł – łącznie 15 000 zł.",
+     "whyOthersWrong": {
+      "o1": "Kwota 16 900 zł to zwykła suma wszystkich czterech szkód. Pomija zarówno franszyzę integralną (szkoda 900 zł jest poniżej progu 1000 zł i nie jest wypłacana), jak i limit sumy ubezpieczenia 15 000 zł.",
+      "o2": "Kwota 16 000 zł słusznie pomija szkodę 900 zł, ale ignoruje sumę ubezpieczenia na pierwsze ryzyko. Ubezpieczyciel odpowiada najwyżej do 15 000 zł (art. 824 § 1 k.c.), a suma ta wyczerpuje się w miarę wypłat w okresie ubezpieczenia.",
+      "o3": "Kwota 13 000 zł powstaje po odjęciu 1 000 zł od każdej z trzech wyższych szkód, czyli tak, jakby chodziło o franszyzę redukcyjną (stały udział własny potrącany z każdej szkody). Przy franszyzie integralnej szkody powyżej progu wypłaca się w pełnej wysokości."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 824 § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Wikipedia, hasło „Franszyza” (powołuje: J. Handschke, J. Monkiewicz (red.), Ubezpieczenia. Podręcznik akademicki, Poltext, Warszawa 2010)",
+       "slug": null,
+       "provision": "franszyza integralna i redukcyjna",
+       "url": "https://pl.wikipedia.org/wiki/Franszyza",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -193,11 +369,49 @@
     "examDates": [
      "2021-05-25"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o4",
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Franszyza integralna eliminuje tylko szkody nieprzekraczające jej kwoty (wyższe płaci się w całości), a suma ubezpieczenia na pierwsze ryzyko jest górną granicą wypłat i zmniejsza się o wypłacone kwoty, więc łącznie można otrzymać 15 000 zł.",
+     "whyCorrect": "Franszyza integralna to kwota, do wysokości której świadczenie nie jest wypłacane, a powyżej której jest wypłacane w całości, bez potrącania franszyzy (słownik PIU). Szkoda 900 zł jest niższa od franszyzy 1000 zł, więc nie podlega wypłacie; trzy pozostałe szkody (5 000 + 6 000 + 5 000 zł) przekraczają franszyzę i kwalifikują się do wypłaty w pełnej wysokości, razem 16 000 zł. Zgodnie z art. 824 § 1 Kodeksu cywilnego, jeżeli nie umówiono się inaczej, suma ubezpieczenia stanowi górną granicę odpowiedzialności ubezpieczyciela. W systemie na pierwsze ryzyko (suma ustalona niezależnie od całej wartości mienia, zwykle na poziomie przewidywanej maksymalnej szkody) OWU przewidują konsumpcję sumy ubezpieczenia, czyli zmniejszanie jej o każdą wypłatę (np. § 21 ust. 2 OWU Chubb (I/2026)). Po wypłatach 5 000 i 6 000 zł zostaje 4 000 zł sumy, więc ostatnia szkoda zostanie pokryta tylko do tej kwoty, a łączna wypłata wyniesie 15 000 zł.",
+     "whyOthersWrong": {
+      "o1": "16 900 zł to suma wszystkich czterech szkód – pomija franszyzę integralną (szkoda 900 zł jest poniżej 1000 zł i nie jest wypłacana) oraz górną granicę, jaką jest suma ubezpieczenia 15 000 zł.",
+      "o2": "16 000 zł poprawnie pomija szkodę 900 zł i wypłaca pozostałe w całości, ale nie uwzględnia, że suma ubezpieczenia na pierwsze ryzyko (15 000 zł) jest górną granicą odpowiedzialności i zmniejsza się o wypłacone odszkodowania.",
+      "o3": "13 000 zł wychodzi po odjęciu 1000 zł od każdej z trzech większych szkód, czyli po potraktowaniu franszyzy jak franszyzy redukcyjnej. Franszyza integralna działa inaczej: szkodę wyższą od jej kwoty płaci się w całości."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 824 § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera F), hasło „Franszyza integralna”",
+       "slug": null,
+       "provision": "hasło „Franszyza integralna”",
+       "url": "https://piu.org.pl/letter/f",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polska Izba Ubezpieczeń – słownik pojęć (litera K), hasło „Konsumpcja sumy ubezpieczenia”",
+       "slug": null,
+       "provision": "hasło „Konsumpcja sumy ubezpieczenia”",
+       "url": "https://piu.org.pl/letter/k",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+       "slug": null,
+       "provision": "§ 2 pkt 16, § 21 ust. 2",
+       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -228,11 +442,35 @@
      "2020-02-04",
      "2020-10-13"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o2",
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Gdy budynek ubezpieczony według wartości odtworzeniowej nie zostaje odbudowany, odszkodowanie (przy szkodzie całkowitej) liczy się z potrąceniem rzeczywistego zużycia i wartości pozostałości: 30 mln × 80% − 1 mln = 23 mln zł.",
+     "whyCorrect": "Wartość odtworzeniowa to koszt odbudowy obiektu jako nowego; bez potrąceń za zużycie ubezpieczyciel pokrywa go wtedy, gdy mienie jest faktycznie odtwarzane. Standardowe OWU stanowią, że w razie zaniechania odbudowy wysokość szkody ustala się z uwzględnieniem stopnia faktycznego zużycia mienia w dniu szkody (np. § 19 ust. 2 OWU Chubb (I/2026)), czyli w praktyce według wartości rzeczywistej: przy szkodzie całkowitej (rachunek przyjmuje, że budynek uległ takiej szkodzie) koszt odbudowy wynosi 30 mln zł, więc 30 mln × 0,8 = 24 mln zł. Od tej kwoty odejmuje się wartość pozostałości, czyli tej części mienia, która nadaje się jeszcze do użytku, sprzedaży lub przeróbki (§ 20 ust. 1 pkt 1 tych OWU): 24 mln − 1 mln = 23 mln zł. Wynik mieści się w sumie ubezpieczenia (30 mln zł), a przy braku franszyz i udziałów własnych nic więcej się nie potrąca; ponadto, o ile nie umówiono się inaczej, odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 KC).",
+     "whyOthersWrong": {
+      "o1": "19 mln zł wychodzi z potrącenia zużycia od wartości księgowej (25 mln × 0,8 − 1 mln). Wartość księgowa nie ma tu znaczenia, bo budynek ubezpieczono według wartości odtworzeniowej, więc zużycie odejmuje się od kosztu odtworzenia (30 mln zł).",
+      "o3": "24 mln zł uwzględnia zużycie, ale pomija wartość pozostałości (1 mln zł), które zostają przy ubezpieczonym; bez ich odjęcia otrzymałby on więcej, niż wynosi jego strata.",
+      "o4": "Klauzula leeway łagodzi tylko skutki niedoubezpieczenia, a tu suma ubezpieczenia równa się wartości odtworzeniowej, więc nie ma czego łagodzić. 29 mln zł (30 mln − 1 mln) należałoby się dopiero przy odbudowie; skoro budynku nie odbudowano, trzeba potrącić 20% zużycia."
+     },
+     "sources": [
+      {
+       "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+       "slug": null,
+       "provision": "§ 2 pkt 21, § 19 ust. 2, § 20 ust. 1 pkt 1",
+       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 824¹ § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -260,11 +498,35 @@
     "examDates": [
      "2019-10-15"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o2",
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Gdy budynek ubezpieczony według wartości odtworzeniowej nie zostaje odbudowany, odszkodowanie (przy szkodzie całkowitej) liczy się z potrąceniem rzeczywistego zużycia i wartości pozostałości: 30 mln × 80% − 1 mln = 23 mln zł.",
+     "whyCorrect": "Wartość odtworzeniowa to koszt odbudowy obiektu jako nowego; bez potrąceń za zużycie ubezpieczyciel pokrywa go wtedy, gdy mienie jest faktycznie odtwarzane. Standardowe OWU stanowią, że w razie zaniechania odbudowy wysokość szkody ustala się z uwzględnieniem stopnia faktycznego zużycia mienia w dniu szkody (np. § 19 ust. 2 OWU Chubb (I/2026)), czyli w praktyce według wartości rzeczywistej: przy szkodzie całkowitej (rachunek przyjmuje, że budynek uległ takiej szkodzie) koszt odbudowy wynosi 30 mln zł, więc 30 mln × 0,8 = 24 mln zł. Od tej kwoty odejmuje się wartość pozostałości, czyli tej części mienia, która nadaje się jeszcze do użytku, sprzedaży lub przeróbki (§ 20 ust. 1 pkt 1 tych OWU): 24 mln − 1 mln = 23 mln zł. Wynik mieści się w sumie ubezpieczenia (30 mln zł), a przy braku franszyz i udziałów własnych nic więcej się nie potrąca; ponadto, o ile nie umówiono się inaczej, odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 KC).",
+     "whyOthersWrong": {
+      "o1": "19 mln zł wychodzi z potrącenia zużycia od wartości księgowej (25 mln × 0,8 − 1 mln). Wartość księgowa nie ma tu znaczenia, bo budynek ubezpieczono według wartości odtworzeniowej, więc zużycie odejmuje się od kosztu odtworzenia (30 mln zł).",
+      "o3": "24 mln zł uwzględnia zużycie, ale pomija wartość pozostałości (1 mln zł), które zostają przy ubezpieczonym; bez ich odjęcia otrzymałby on więcej, niż wynosi jego strata.",
+      "o4": "Klauzula leeway łagodzi tylko skutki niedoubezpieczenia, a tu suma ubezpieczenia równa się wartości odtworzeniowej, więc nie ma czego łagodzić. 29 mln zł (30 mln − 1 mln) należałoby się dopiero przy odbudowie; skoro budynku nie odbudowano, trzeba potrącić 20% zużycia."
+     },
+     "sources": [
+      {
+       "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Spółka Europejska Oddział w Polsce (dla umów zawieranych od 13.02.2026)",
+       "slug": null,
+       "provision": "§ 2 pkt 21, § 19 ust. 2, § 20 ust. 1 pkt 1",
+       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 824¹ § 1",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ]

@@ -1,0 +1,85 @@
+{
+ "batch": 200,
+ "results": [
+  {
+   "id": "q_001930",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect wyprowadza brak kompetencji z tego, że art. 1 ust. 2 pkt 3 ustawy o nadzorze nad rynkiem finansowym nie wymienia ustawy o ubezpieczeniach obowiązkowych. To zły argument i może sugerować, że KNF nie ma z tą ustawą nic wspólnego, a ustawa ta sama definiuje organ nadzoru (KNF) i przyznaje mu zadania oraz środki nadzorcze wobec zakładów ubezpieczeń. Art. 84 i odpowiedź są poprawne.",
+   "suggestedFix": "Usunąć dwa ostatnie zdania whyCorrect (o art. 1 ust. 2 pkt 3 i 'żadnych kompetencji') i zastąpić: 'Ustawa daje Komisji Nadzoru Finansowego jako organowi nadzoru pewne zadania wobec zakładów ubezpieczeń, ale ani KNF, ani pracownikom jej urzędu nie przyznaje kontroli tego, czy posiadacze pojazdów i rolnicy zawarli umowy OC.' Usunąć źródło: ustawa o nadzorze nad rynkiem finansowym."
+  },
+  {
+   "id": "q_001944",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001953",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Błędna definicja w whyCorrect: składka przypisana brutto to nie 'suma składek z umów zawartych w danym okresie'. Obejmuje składki należne w danym okresie z umów ubezpieczenia, także zawartych wcześniej (por. art. 35 dyrektywy 91/674/EWG). Liczby PIU (70,9%) i cytat zweryfikowane.",
+   "suggestedFix": "Zdanie zastąpić: 'Składka przypisana brutto to składki należne zakładowi za dany okres z umów ubezpieczenia, przed odliczeniem części przekazanej reasekuratorom.'"
+  },
+  {
+   "id": "q_001966",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "'60 krajowych zakładów ubezpieczeń ... 34 w Dziale II' jest nieścisłe: według KNF (raport po IV kw. 2018) i GUS w tej liczbie było 26 zakładów Działu I, 33 zakłady ubezpieczeń Działu II i 1 zakład reasekuracji. Liczba 11 TUW (2+9) potwierdzona przez GUS.",
+   "suggestedFix": "Napisać: 'Na koniec 2018 r. zezwolenie KNF miało 60 krajowych zakładów: 26 w Dziale I oraz 34 w Dziale II, w tym jeden zakład reasekuracji. Wśród nich było 11 TUW: 2 w Dziale I i 9 w Dziale II.' W summary: '60 krajowych zakładów ubezpieczeń i reasekuracji'. Dodać źródło: GUS, Polski rynek ubezpieczeniowy 2018, https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5503/11/8/1/polski_rynek_ubezpieczeniowy_2018.pdf"
+  },
+  {
+   "id": "q_001967",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Błędna definicja: 'składki z umów zawartych w danym roku'. Składka przypisana brutto obejmuje składki należne w danym roku także z umów zawartych wcześniej (istotne zwłaszcza w Dziale I). Dane (62,17 mld zł) zgodne z KNF i GUS. Pomocniczo: tekst nie mówi, że 62,1 to w przybliżeniu 62,17 (poprawne zaokrąglenie to 62,2).",
+   "suggestedFix": "Definicja: 'Składka przypisana brutto to składki należne zakładom za dany rok z umów ubezpieczenia, przed odliczeniem udziału reasekuratorów.' Dodać: 'Dokładna kwota 62,17 mld zł zaokrągla się do 62,2 mld zł; spośród podanych odpowiedzi odpowiada jej 62,1 mld zł.' Można dodać źródło KNF: https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_sektor_ubezpieczen_IV_kw_2018_65498.pdf"
+  },
+  {
+   "id": "q_001970",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001971",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001974",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001975",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o4 twierdzi, że wyjątek obejmuje 'tylko stowarzyszenia, samorządy zawodowe i związki zawodowe (oraz pracowników)'. To sprzeczne z art. 18 ust. 3, który obejmuje też osoby wykonujące pracę na podstawie umów cywilnoprawnych oraz członków ich rodzin. Summary również pomija te grupy i brzmi jak pełny katalog.",
+   "suggestedFix": "o4: 'Członków spółdzielni jako takich nie ma w art. 18 ust. 3. Przepis wymienia pracowników, osoby pracujące na umowach cywilnoprawnych, członków ich rodzin oraz członków stowarzyszeń, samorządów zawodowych i związków zawodowych.' Summary: '...nie dotyczy umów grupowych na rachunek pracowników (dziś także osób na umowach cywilnoprawnych i członków rodzin) oraz członków stowarzyszeń, samorządów zawodowych lub związków zawodowych.'"
+  },
+  {
+   "id": "q_001991",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

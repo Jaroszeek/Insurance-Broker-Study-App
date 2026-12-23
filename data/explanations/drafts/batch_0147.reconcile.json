@@ -1,0 +1,65 @@
+{
+  "batch": 147,
+  "questions": [
+    {
+      "id": "q_001374",
+      "finalOptionId": "o2",
+      "verdict": "key_disputed",
+      "lawChange": null,
+      "explanation": {
+        "summary": "Armator to każdy, kto we własnym imieniu uprawia żeglugę statkiem morskim, a przewóz ładunku jest tylko jednym z rodzajów tej działalności, dlatego w ubezpieczeniach armator jest pojęciem szerszym niż przewoźnik morski.",
+        "whyCorrect": "Według art. 7 Kodeksu morskiego armatorem jest ten, kto we własnym imieniu uprawia żeglugę statkiem morskim własnym lub cudzym. Żegluga handlowa obejmuje nie tylko przewóz ładunku lub pasażerów, ale też np. rybołówstwo morskie, holowanie, ratownictwo czy pozyskiwanie zasobów morza (art. 3 § 2 Kodeksu morskiego). Przewoźnik morski to natomiast strona umowy przewozu, która za wynagrodzeniem podejmuje się przewiezienia rzeczy drogą morską (art. 103 Kodeksu morskiego), czyli zajmuje się tylko jednym wycinkiem działalności żeglugowej. Ustawa o działalności ubezpieczeniowej i reasekuracyjnej oddaje tę relację w grupie 12 działu II załącznika: ubezpieczenia OC za żeglugę morską, wynikającej z posiadania i użytkowania statków, obejmują ją „łącznie z ubezpieczeniem odpowiedzialności przewoźnika”. Ryzyko przewoźnika jest więc w ubezpieczeniach częścią szerszego ryzyka armatora.",
+        "whyOthersWrong": {
+          "o1": "Kodeks morski nie utożsamia tych pojęć: armatora definiuje przez uprawianie żeglugi we własnym imieniu (art. 7), a przewoźnika przez umowę przewozu (art. 103). Armator może prowadzić żeglugę niezwiązaną z przewozem (np. statkiem rybackim lub holownikiem), a przewoźnik umowny może powierzyć wykonanie przewozu pasażera innemu podmiotowi, w tym armatorowi (art. 172 § 2).",
+          "o3": "Przewóz ładunku jest tylko jednym z rodzajów żeglugi uprawianej przez armatora (art. 3 § 2 i art. 7 Kodeksu morskiego), a w ubezpieczeniach odpowiedzialność przewoźnika mieści się w OC za żeglugę morską z użytkowania statków (grupa 12 działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej). To ryzyko przewoźnika jest więc częścią ryzyka armatora, a nie odwrotnie.",
+          "o4": "Pojęcia w dużej mierze się pokrywają: armator bardzo często sam jest przewoźnikiem, a Kodeks morski stanowi nawet, że jeśli w konosamencie (morskim dokumencie przewozowym) nie wymieniono przewoźnika, przewoźnikiem jest armator (art. 136 § 2). Nie są to więc pojęcia o całkowicie odmiennych znaczeniach."
+        },
+        "sources": [
+          {
+            "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+            "slug": "kodeks_morski",
+            "provision": "art. 7",
+            "url": "https://eli.gov.pl/eli/DU/2001/1545",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+            "slug": "kodeks_morski",
+            "provision": "art. 3 § 2",
+            "url": "https://eli.gov.pl/eli/DU/2001/1545",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+            "slug": "kodeks_morski",
+            "provision": "art. 103",
+            "url": "https://eli.gov.pl/eli/DU/2001/1545",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+            "slug": "kodeks_morski",
+            "provision": "art. 136 § 2",
+            "url": "https://eli.gov.pl/eli/DU/2001/1545",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+            "slug": "kodeks_morski",
+            "provision": "art. 172 § 2",
+            "url": "https://eli.gov.pl/eli/DU/2001/1545",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+            "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+            "provision": "załącznik, dział II, grupa 12",
+            "url": "https://eli.gov.pl/eli/DU/2015/1844",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "Klucz KNF wskazuje o1 (\"są tożsame\"). Uznany za wątpliwy: Kodeks morski w obecnym brzmieniu definiuje armatora (art. 7) i przewoźnika (art. 103, art. 172) odrębnie; nowelizacja DU/2026/1004 nie zmienia tych przepisów w tym zakresie, więc nie jest to zmiana prawa. Grupa 12 działu II załącznika do ustawy o działalności ubezpieczeniowej obejmuje OC za żeglugę łącznie z OC przewoźnika, co może tłumaczyć klucz (wspólne traktowanie w ubezpieczeniach), ale nie czyni pojęć tożsamymi. Żaden przepis nie mówi wprost o relacji \"szerszy/węższy\"; ściśle pojęcia się krzyżują (przewoźnik nie musi być armatorem), więc o2 jest najlepszą z dostępnych odpowiedzi, nie w pełni ścisłą. Zalecane needs_review."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+ "batch": 134,
+ "questions": [
+  {
+   "id": "q_001278",
+   "finalOptionId": "o4",
+   "explanation": {
+    "summary": "System sum zmiennych jest przewidziany właśnie dla środków obrotowych (zapasów towarów, surowców i wyrobów), których wartość zmienia się w ciągu roku, choć w wielu ogólnych warunkach ubezpieczenia (OWU) trzeba go osobno wybrać.",
+    "whyCorrect": "Środki obrotowe to rzeczowe aktywa obrotowe firmy, np. materiały, surowce, półprodukty, towary i wyroby gotowe (§ 2 pkt 13 OWU Chubb mienia od ognia i innych zdarzeń losowych), a ich stan zwykle zmienia się wraz z dostawami, produkcją i sprzedażą. W systemie sum zmiennych suma ubezpieczenia odpowiada najwyższej dziennej wartości mienia przewidywanej w okresie ubezpieczenia i według OWU Chubb system ten można stosować jedynie do środków obrotowych i mienia osób trzecich (§ 2 pkt 18 i § 13 ust. 3). Najpierw płaci się składkę zaliczkową, a po okresie ubezpieczenia rozlicza się ją według średnich stanów zapasów, więc nie płaci się ostatecznej składki od szczytowego stanu magazynu (§ 15 ust. 2 OWU Chubb). Nie jest to jednak rozwiązanie automatyczne: w PZU środki obrotowe co do zasady ubezpiecza się na sumy stałe (§ 7 ust. 1 pkt 1 lit. b OWU), a sumy zmienne wymagają klauzuli dodatkowej. Klauzula ta wymaga, by wartość mienia podlegała zmianom, a średnia miesięczna wartość przynajmniej środków obrotowych lub mienia osób trzecich z poprzedniego roku wynosiła co najmniej 300 000 zł (pkt 2 klauzuli).",
+    "whyOthersWrong": {
+     "o1": "W systemie pierwszego ryzyka sumę ubezpieczenia ustala się niezależnie od całkowitej wartości mienia, na poziomie szacowanej największej możliwej szkody (§ 2 pkt 16 OWU Chubb). W klasycznych OWU od ognia, np. Chubb i PZU, nie przewidziano go dla środków obrotowych (§ 13 ust. 4 OWU Chubb; § 7 ust. 1 pkt 2 OWU PZU), choć są też pakiety, w których tak się je ubezpiecza (np. § 38 OWU InterRisk Biznes Pro dla mniejszych firm), więc nie jest to zakaz obowiązujący na całym rynku.",
+     "o2": "W systemie sum stałych suma ubezpieczenia odpowiada całkowitej wartości mienia (§ 2 pkt 17 OWU Chubb) i jest to zwykły sposób ubezpieczania np. budynków i maszyn. Środki obrotowe też można tak ubezpieczyć, a w części OWU jest to nawet wariant domyślny (§ 7 ust. 1 pkt 1 lit. b OWU PZU), ale składkę płaci się wtedy od najwyższej przewidywanej wartości zapasów (§ 7 ust. 6 pkt 1), dlatego dla zapasów o wahającej się wartości właściwym, specjalnie przewidzianym systemem są sumy zmienne.",
+     "o3": "OWU Chubb i PZU nie znają takiego systemu: wymieniają sumy stałe, sumy zmienne i pierwsze ryzyko (np. § 13 ust. 1 OWU Chubb). Solidarność to pojęcie z prawa zobowiązań, oznaczające, że wierzyciel może żądać całego świadczenia od każdego z kilku dłużników (art. 366 § 1 Kodeksu cywilnego), a nie sposób ustalania sumy ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026), Chubb European Group SE Oddział w Polsce",
+      "slug": null,
+      "provision": "§ 2 pkt 13, 16, 17 i 18; § 13 ust. 1, 3 i 4; § 15 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów, ustalone uchwałą nr UZ/333/2020 Zarządu PZU SA z dnia 1 grudnia 2020 r. ze zmianami ustalonymi uchwałą nr UZ/296/2023 z dnia 24 października 2023 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 1 i ust. 6 pkt 1; Załącznik nr 1 – Klauzula ubezpieczenia środków obrotowych lub mienia osób trzecich na sumy zmienne, pkt 1–4",
+      "url": "https://pzu.pl/_fileserver/item/1549138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU SA Vienna Insurance Group – Ogólne Warunki Ubezpieczenia Biznes Pro, zatwierdzone uchwałą nr 01/20/01/2026 Zarządu z dnia 20 stycznia 2026 r. (obowiązujące od 02.2026)",
+      "slug": null,
+      "provision": "§ 38 ust. 1 i ust. 2 pkt 2",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-Biznes-Pro-obowiazujace-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 366 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Usunięto uogólnienie, że w ubezpieczeniu od ognia pierwsze ryzyko nie dotyczy środków obrotowych: ograniczono je do OWU Chubb i PZU i wskazano wyjątek (InterRisk Biznes Pro § 38, sprawdzony w PDF), dodano to źródło; w o3 doprecyzowano, o które OWU chodzi. Odpowiedź bez zmian."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "batch": 120,
+ "results": [
+  {
+   "id": "q_001119",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź 65% i klucz są poprawne, ale tekst przedstawia stan prawny sprzed decyzji KE: pozytywna decyzja już zapadła 1.10.2026 (C(2026) 7066 final, SA.124370, wersja upubliczniona: https://www.gov.pl/attachment/1579c2c4-905d-40a6-accb-9b033d08a79f; MRiRW ogłosiło zgodę KE, topagrar 2.10.2026), więc zgodnie z art. 6 ustawy Dz.U. 2026 poz. 965 stosuje się nowe brzmienie art. 5 ust. 2 i 5. Sformułowania 'stosuje się dopiero od ogłoszenia...' oraz o1/o2 'w brzmieniu sprzed nowelizacji (klasa VI), a w nowym brzmieniu (po decyzji KE)' sugerują, że nadal obowiązują progi zależne od klasy gleby. Źródło 'art. 5 ust. 2 pkt 1, 1a i 2' wskazuje dawne brzmienie (pkt 1a już nie ma). URL https://eli.gov.pl/eli/DU/2026/965 zwraca HTTP 500.",
+   "suggestedFix": "whyCorrect: 'Art. 5 ust. 2 ... w brzmieniu nadanym ustawą z 11 czerwca 2026 r. (Dz.U. 2026 poz. 965), stosowanym po pozytywnej decyzji Komisji Europejskiej z 1 października 2026 r., przewiduje dopłaty do 65 % składki. Dopłata do ubezpieczenia upraw zależy też od stawek taryfowych: powyżej 15 % sumy ubezpieczenia (25 % dla tytoniu, warzyw gruntowych, drzew i krzewów owocowych i truskawek; z wyłączeniem stawek za suszę i ujemne skutki przezimowania) dopłata obejmuje do 65 % tylko części składki mieszczącej się w progu (art. 5 ust. 5). Wysokość dopłat na dany rok ustala Rada Ministrów (art. 5 ust. 10).' o1: '15% to nie wysokość dopłaty, lecz próg stawki taryfowej z art. 5 ust. 2 dla m.in. zbóż.' o2: '25% to próg stawki taryfowej m.in. dla tytoniu, warzyw gruntowych, drzew i krzewów owocowych oraz truskawek.' sources: 'art. 5 ust. 2 i 5 w brzmieniu z Dz.U. 2026 poz. 965, art. 6', URL https://eli.gov.pl/eli/DU/2026/965/ogl; dodać decyzję KE C(2026) 7066 (URL gov.pl jak wyżej)."
+  },
+  {
+   "id": "q_001126",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": true,
+   "problems": "Tekst jest zgodny ze źródłami i nie zawyża pewności; odpowiedź wg klucza pozostaje sporna (KE i KUKE wskazują, że ubezpieczenie kredytu eksportowego obejmuje ryzyko polityczne, a kredyt krajowy z definicji do niego nie należy), więc powinno być needs_review. Drobne: w sources KUKE został zbędny fragment o 'krajowych i/lub zagranicznych odbiorców', do którego tekst już się nie odnosi.",
+   "suggestedFix": "Ustawić status needs_review; opcjonalnie usunąć fragment o odbiorcach krajowych z provision źródła KUKE."
+  }
+ ]
+}

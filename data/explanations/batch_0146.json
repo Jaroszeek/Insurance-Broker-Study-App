@@ -1,0 +1,538 @@
+{
+ "batch": 146,
+ "questions": [
+  {
+   "id": "q_001346",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Model anglosaski i niemiecki różnią się tym, z jakiego okresu bierze się punkt odniesienia do ustalenia szkody: anglosaski opiera się na okresie poprzedzającym szkodę, a niemiecki na okresie bieżącym.",
+    "whyCorrect": "Ubezpieczenie przerw w działalności (BI, ang. Business Interruption) pokrywa utracony zysk razem z kosztami stałymi, gdy po szkodzie w mieniu firma nie może normalnie działać. W modelu anglosaskim, do którego nawiązują polskie OWU (ogólne warunki ubezpieczenia), obrót po szkodzie porównuje się z tzw. obrotem standardowym, czyli obrotem z analogicznego okresu poprzedzającego szkodę, skorygowanym o sezonowość, trendy i inne okoliczności, a różnicę mnoży się przez wskaźnik zysku brutto (udział zysku brutto w obrocie) z poprzedniego roku obrotowego, również odpowiednio skorygowany (np. Allianz, OWU zysku przedsiębiorstw, § 2 pkt 14, 19 i 36 oraz § 11 ust. 2; PZU, OWU utraty zysku, § 2 pkt 6 i 16). W modelu niemieckim punktem odniesienia jest okres bieżący: przy ustalaniu szkody bierze się pod uwagę, jak przebiegałaby działalność i jaki dałaby wynik w czasie przerwy, gdyby przerwa nie nastąpiła (wzorcowe warunki niemieckiego związku ubezpieczycieli GDV, FBUB 2010, część o obliczaniu odszkodowania). Różnica dotyczy więc sposobu określania szkody: oba modele zmierzają do ustalenia, co firma osiągnęłaby bez szkody, ale anglosaski wychodzi od skorygowanych danych z okresu poprzedniego, a niemiecki od przebiegu okresu bieżącego.",
+    "whyOthersWrong": {
+     "o1": "Sam sposób rozliczania zysku operacyjnego z okresu bieżącego nie opisuje, czym modele się różnią, czyli skąd każdy z nich bierze punkt odniesienia (okres poprzedni albo bieżący); ponadto ubezpieczenie BI obejmuje zysk razem z kosztami stałymi, a nie sam zysk operacyjny.",
+     "o3": "Kary umowne są w polskich OWU wprost wyłączone z odszkodowania (np. Allianz, OWU zysku przedsiębiorstw, § 9 ust. 4 pkt 1; PZU, OWU utraty zysku, § 5 ust. 2 pkt 2), a ich zaliczanie nie jest cechą, która odróżnia model anglosaski od niemieckiego.",
+     "o4": "W obu modelach w umowie ustala się maksymalny okres odszkodowawczy (w warunkach niemieckich 12 miesięcy, jeśli nie umówiono się inaczej; w polskich OWU wskazany w umowie, np. przez ubezpieczającego), a odszkodowanie należy się za czas, w którym szkoda wpływa na wyniki, nie dłużej niż to maksimum. Nie jest to więc cecha odróżniająca oba modele."
+    },
+    "sources": [
+     {
+      "act": "Allianz Polska – Ogólne warunki ubezpieczenia zysku przedsiębiorstw (OWUBI), zatwierdzone uchwałą Zarządu nr 70/2024, dla umów zawartych od 16.03.2024",
+      "slug": null,
+      "provision": "§ 2 pkt 14, 17, 19 i 36; § 9 ust. 4 pkt 1; § 11 ust. 2",
+      "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/duzy-biznes/zysk/owu-zysk-przedsiebiorstwa-16-03-24.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia utraty zysku, ustalone uchwałą nr UZ/137/2026 z 7.07.2026 (od 28.07.2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 3, 6, 8 i 16; § 5 ust. 2 pkt 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "GDV – Allgemeine Feuer-Betriebsunterbrechungs-Versicherungs-Bedingungen (FBUB 2010), wersja 01.04.2014 (niewiążące warunki wzorcowe)",
+      "slug": null,
+      "provision": "§ 1 ust. 3 (Haftzeit); § 5 ust. 1 i 2; § 6 ust. 1 lit. a (Entschädigungsberechnung)",
+      "url": "https://www.gdv.de/resource/blob/6120/d2a8cb775954aeec493dffecbef9efad/01-allgemeine-feuer-betriebsunterbrechungs-versicherungs-bedingungen-fbub-2010--data.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001348",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gwarancja ubezpieczeniowa służy przede wszystkim temu, by beneficjent był zabezpieczony na wypadek, gdyby zobowiązany (klient ubezpieczyciela) nie wykonał swojego zobowiązania.",
+    "whyCorrect": "Gwarancja ubezpieczeniowa to pisemne zobowiązanie zakładu ubezpieczeń (gwaranta), że zapłaci beneficjentowi pieniądze do wysokości sumy gwarancyjnej, jeśli klient, na którego wniosek wystawiono gwarancję, nie wywiąże się ze swoich zobowiązań wobec beneficjenta (WARTA, OWU umów o udzielanie gwarancji ubezpieczeniowych C7164, § 2 pkt 2 i 5). Przedmiotem gwarancji jest zabezpieczenie zobowiązań wnioskodawcy wynikających z umów lub przepisów prawa, np. zapłaty wadium, należytego wykonania kontraktu, zwrotu zaliczki czy usunięcia wad (§ 3 ust. 1 i § 4 ust. 1 tych OWU). UNIQA używa tych samych pojęć: beneficjent to podmiot uprawniony do otrzymania sumy gwarancyjnej, a zobowiązany to przedsiębiorca, który ma wykonać zobowiązanie na rzecz beneficjenta (OWU umów o gwarancje ubezpieczeniowe, § 1 ust. 3). Ustawa o działalności ubezpieczeniowej i reasekuracyjnej wyodrębnia gwarancję ubezpieczeniową jako osobną grupę 15 działu II, inną niż ubezpieczenie kredytu (grupa 14). Treść odpowiedzi jest sformułowana niezręcznie, ale oddaje istotę: zobowiązany, przedstawiając gwarancję, zabezpiecza beneficjenta przed brakiem wykonania zobowiązania.",
+    "whyOthersWrong": {
+     "o1": "Gwarancja nie służy wywiązaniu się z zobowiązania wobec banku finansującego; beneficjentem może być każdy kontrahent lub organ (np. zamawiający w przetargu, organ celny), a gwarant nie wykonuje zobowiązania za klienta, tylko zabezpiecza finansowo drugą stronę umowy.",
+     "o3": "Pokrycie ryzyka niewypłacalności dłużnika to istota ubezpieczenia kredytu (np. kredytu kupieckiego), które ustawa zalicza do grupy 14 działu II, a nie gwarancji ubezpieczeniowej (grupa 15).",
+     "o4": "Limit kwotowy w umowie generalnej to tylko narzędzie techniczne – maksymalna łączna wartość gwarancji, jakie ubezpieczyciel może wystawić dla klienta (UNIQA, § 1 ust. 3) – a nie cel gwarancji; ustalanie limitów kredytowych dla odbiorców dłużnika kojarzy się z ubezpieczeniem kredytu kupieckiego."
+    },
+    "sources": [
+     {
+      "act": "TUiR WARTA SA – Ogólne Warunki Umów o udzielanie gwarancji ubezpieczeniowych (C7164), dla umów zawieranych od 17.05.2026",
+      "slug": null,
+      "provision": "§ 2 pkt 2, 5 i 8; § 3 ust. 1; § 4 ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Gwarancji_Ubezpieczeniowych_C7164.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "UNIQA TU SA – Ogólne warunki umów o gwarancje ubezpieczeniowe (zatwierdzone uchwałą zarządu z 15.12.2020)",
+      "slug": null,
+      "provision": "§ 1 ust. 3 (definicje: Beneficjent, Zobowiązany, Limit kwotowy, Gwarancja)",
+      "url": "https://www.uniqa.pl/dokumenty/Ogolne_Warunki_Umow_Gwarancje_Ubezpieczeniowe.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupa 14 i grupa 15",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001352",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Koszty oczyszczenia gruntu zanieczyszczonego wylanym ładunkiem pokrywa co do zasady ubezpieczenie środowiskowe, bo obowiązkowe OC posiadaczy pojazdów wprost wyłącza szkody polegające na zanieczyszczeniu lub skażeniu środowiska.",
+    "whyCorrect": "Wylana z cysterny śmietana zanieczyszcza grunt, więc jego czyszczenie to usuwanie skutków zanieczyszczenia środowiska. Ubezpieczenie środowiskowe (ubezpieczenie odpowiedzialności za szkody w środowisku) obejmuje właśnie koszty czyszczenia, czyli koszty oceny, usunięcia i naprawy zanieczyszczeń, wynikające z emisji, tj. uwolnienia lub wycieku substancji zanieczyszczających ziemię, wodę lub powietrze (np. Colonnade ENVIRONMENTAL PROTECT, § 2 ust. 2 pkt 1 lit. b oraz § 3 pkt 4 i 6). Ubezpieczona działalność może tam obejmować także przewożenie ładunku wraz z załadunkiem i rozładunkiem (§ 3 pkt 30 ppkt 3 lit. a), więc wyciek z przewróconej cysterny mieści się w ochronie. Jednocześnie art. 38 ust. 1 pkt 4 ustawy o ubezpieczeniach obowiązkowych stanowi, że z OC posiadaczy pojazdów mechanicznych zakład ubezpieczeń nie odpowiada za szkody polegające na zanieczyszczeniu lub skażeniu środowiska.",
+    "whyOthersWrong": {
+     "o1": "Ubezpieczenie cargo chroni sam przewożony towar (tu: śmietanę) przed utratą lub uszkodzeniem w czasie przewozu (np. Colonnade CARGO PROTECT, art. III ust. 1); nie pokrywa kosztów oczyszczenia cudzego gruntu.",
+     "o2": "OC przewoźnika drogowego chroni przewoźnika przed roszczeniami za utratę, ubytek lub uszkodzenie przesyłki oraz za opóźnienie (art. 65 ust. 1 Prawa przewozowego), czyli przed roszczeniami właściciela ładunku, a nie przed kosztami oczyszczenia środowiska.",
+     "o4": "OC posiadaczy pojazdów mechanicznych obejmuje szkody wyrządzone w związku z ruchem pojazdu (art. 34 ust. 1 ustawy o ubezpieczeniach obowiązkowych), ale art. 38 ust. 1 pkt 4 tej ustawy wyłącza szkody polegające na zanieczyszczeniu lub skażeniu środowiska, a takim jest skażenie gruntu wylanym ładunkiem."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 38 ust. 1 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 34 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 listopada 1984 r. Prawo przewozowe",
+      "slug": "prawo_przewozowe",
+      "provision": "art. 65 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/1984/272",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Colonnade Insurance SA Oddział w Polsce – ENVIRONMENTAL PROTECT, OWU odpowiedzialności za szkody w środowisku (zatwierdzone 31.03.2022, dla umów od 1.04.2022; plik 068_OWU_Enviro_Pro_PL_ANG_0502_2026)",
+      "slug": null,
+      "provision": "§ 2 ust. 2 pkt 1 lit. b; § 3 pkt 4, 6 i 30 ppkt 3 lit. a",
+      "url": "https://www.colonnade.pl/cdn/65b2eb68-cf8e-0106-94e7-7fcbfbaa6c5e/cc4d71e1-e57f-4e23-b015-129edde3ff4c/068_OWU_Enviro_Pro_PL_ANG_0502_2026_z.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Colonnade Insurance SA Oddział w Polsce – CARGO PROTECT, OWU mienia w transporcie (zatwierdzone 24.07.2020; plik 037_OWU_CARGO_0502_2026)",
+      "slug": null,
+      "provision": "art. III ust. 1",
+      "url": "https://www.colonnade.pl/cdn/65b2eb68-cf8e-0106-94e7-7fcbfbaa6c5e/ff1d57aa-4ca3-4004-a767-2f72fbae1a7c/037_OWU_CARGO_0502_2026_z.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001356",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna obowiązkowego OC radcy prawnego jest jedna dla wszystkich – równowartość 50 000 euro na jedno zdarzenie – i nie zależy od rodzaju wykonywanych czynności.",
+    "whyCorrect": "Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela za szkody objęte umową. Zgodnie z § 4 ust. 1 rozporządzenia Ministra Finansów i Gospodarki z 3 grudnia 2026 r. w sprawie obowiązkowego ubezpieczenia OC radców prawnych (Dz.U. 2026 poz. 1652, obowiązuje od 19 grudnia 2026 r.) minimalna suma gwarancyjna w odniesieniu do jednego zdarzenia wynosi równowartość w złotych 50 000 euro, przeliczaną po średnim kursie euro NBP ogłoszonym po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2). Przepis ustala jedną kwotę i nie różnicuje jej według rodzaju czynności zawodowych ani miejsca prowadzenia kancelarii. Poprzednie rozporządzenie z 11 grudnia 2003 r. przewidywało tę samą kwotę.",
+    "whyOthersWrong": {
+     "o1": "Minimalnej sumy nie ustala samorząd radcowski (ustawa zna Krajową Radę Radców Prawnych, nie „Ogólnopolską”), lecz minister właściwy do spraw instytucji finansowych w rozporządzeniu (art. 22⁸ ustawy o radcach prawnych); samorząd jest jedynie opiniowany. Kwota nie jest też ustalana co roku – jest stała, zmienia się tylko jej przeliczenie na złote według kursu euro.",
+     "o2": "§ 4 ust. 1 rozporządzenia z 3 grudnia 2026 r. przewiduje jedną kwotę na jedno zdarzenie; nie ma odrębnych sum zależnych od rodzaju czynności radcy prawnego.",
+     "o4": "Rozporządzenie nie uzależnia minimalnej sumy od miejsca prowadzenia działalności; jest ona taka sama dla wszystkich."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 3 grudnia 2026 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej radców prawnych (Dz.U. 2026 poz. 1652)",
+      "slug": "rozp_2026_1652",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2026/1652",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej radców prawnych (Dz.U. 2003 nr 217 poz. 2135)",
+      "slug": "rozp_2003_2135",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/2135",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 6 lipca 1982 r. o radcach prawnych",
+      "slug": "ustawa_radcy_prawni",
+      "provision": "art. 22⁸",
+      "url": "https://eli.gov.pl/eli/DU/1982/145",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001357",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe OC sponsora i badacza obejmuje szkody polegające na uszkodzeniu ciała, rozstroju zdrowia lub śmierci uczestnika badania klinicznego, wyrządzone w okresie ochrony w związku z prowadzeniem badania.",
+    "whyCorrect": "Sponsor (podmiot, który odpowiada za podjęcie badania, zarządzanie nim i organizację jego finansowania) i badacz (osoba prowadząca badanie w ośrodku) podlegają obowiązkowemu ubezpieczeniu OC za szkody wyrządzone w związku z prowadzeniem badania klinicznego (art. 40 ust. 1 ustawy z 9 marca 2023 r. o badaniach klinicznych produktów leczniczych stosowanych u ludzi). Wyjątek: przy badaniu o niskim stopniu interwencji (m.in. z lekami już dopuszczonymi do obrotu i z co najwyżej minimalnym dodatkowym ryzykiem dla uczestników) sponsor nie ma obowiązku zawierania tej umowy (art. 40 ust. 2). Zgodnie z art. 40 ust. 4 ubezpieczenie obejmuje odpowiedzialność badacza i sponsora za szkodę polegającą na uszkodzeniu ciała, rozstroju zdrowia lub śmierci uczestnika badania, w okresie trwania ochrony ubezpieczeniowej, wyrządzoną w związku z prowadzeniem badania. Ubezpieczyciel nie może umownie ograniczyć wypłaty odszkodowań w tym zakresie (art. 40 ust. 6, z uwzględnieniem wyłączeń z ust. 5). Z ochrony wyłączone są m.in. szkody w mieniu (art. 40 ust. 5 pkt 1).",
+    "whyOthersWrong": {
+     "o1": "Słowo „jedynie” jest błędne: art. 40 ust. 4 obejmuje nie tylko uszkodzenie ciała, ale także rozstrój zdrowia i śmierć uczestnika badania.",
+     "o2": "Ubezpieczenie nie ogranicza się wyłącznie do rozstroju zdrowia – art. 40 ust. 4 obejmuje również uszkodzenie ciała i śmierć uczestnika badania.",
+     "o3": "Ochrona nie dotyczy wyłącznie śmierci uczestnika – art. 40 ust. 4 obejmuje także uszkodzenie ciała i rozstrój zdrowia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 9 marca 2023 r. o badaniach klinicznych produktów leczniczych stosowanych u ludzi (t.j. Dz.U. 2026 poz. 2)",
+      "slug": null,
+      "provision": "art. 40 ust. 1, 2, 4, 5 i 6",
+      "url": "https://eli.gov.pl/eli/DU/2026/2",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 536/2014 z dnia 16 kwietnia 2014 r. w sprawie badań klinicznych produktów leczniczych stosowanych u ludzi",
+      "slug": null,
+      "provision": "art. 2 ust. 2 pkt 3",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32014R0536",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001361",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "needs_review",
+   "statusNote": "Nie udało się jednoznacznie rozstrzygnąć, czy klucz KNF jest zgodny z obecnymi przepisami.",
+   "reviewNote": "needs_review. Klucz KNF (o3) zachowany, ale nie da się go potwierdzić jako reguły bezwzględnej: PZU Doradca (§ 32 ust. 6) ma w pakiecie firmowym „zakres pełny” dla mienia w transporcie krajowym (formuła wszystkich ryzyk), a archiwalne OWU Generali mienia od wszystkich ryzyk (30.07.2021–19.01.2022, klauzula 16) miały klauzulę transportową od wszystkich zdarzeń losowych poza wyłączonymi (https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_30_07_2021_do_19_01_2022_9a770c0ef1.pdf). Wybór o2 (tylko transport wewnętrzny) nie ma lepszego oparcia: OWU Generali dla MŚP obejmują także przewóz zagraniczny w Europie. Nie znaleziono podręcznikowego źródła klucza. Nie sprawdzono, czy po 22.03.2025 PZU wydał nowszą wersję OWU Doradca.",
+   "explanation": {
+    "summary": "Klauzula mienia w transporcie może zastąpić osobne ubezpieczenie cargo (ubezpieczenie ładunku), ale według klucza KNF nie daje ochrony od wszystkich ryzyk, czyli od każdego zdarzenia, którego umowa wprost nie wyłącza.",
+    "whyCorrect": "Żaden przepis nie określa treści takiej klauzuli, więc jest to kwestia praktyki rynkowej i warunków konkretnej umowy. Dodatek transportowy w polisie dla firm obejmuje zwykle tylko zdarzenia wymienione z nazwy. Na przykład w OWU (ogólnych warunkach ubezpieczenia) „Generali, z myślą o firmie” (§ 46) mienie w transporcie jest chronione m.in. od wypadku środka transportu, pożaru i innych wskazanych żywiołów, rabunku oraz kradzieży z włamaniem, bez wariantu od wszystkich ryzyk. Pełny zakres jest typowy dla rozbudowanych ubezpieczeń cargo, choć na rynku zdarzają się też rozwiązania w pakietach firmowych, które go przewidują, dlatego tej reguły nie należy traktować jako bezwzględnej.",
+    "whyOthersWrong": {
+     "o1": "Kradzież z włamaniem i rabunek można włączyć do ochrony mienia w transporcie; np. OWU „Generali, z myślą o firmie” wymienia je wprost wśród objętych zdarzeń (§ 46).",
+     "o2": "Taka ochrona nie musi ograniczać się do transportu wewnętrznego; np. w OWU „Generali, z myślą o firmie” mienie w transporcie jest chronione w Unii Europejskiej oraz m.in. w Wielkiej Brytanii, Szwajcarii i Norwegii.",
+     "o4": "Korzystanie z zawodowego, zewnętrznego przewoźnika nie jest warunkiem: ochrona może dotyczyć także przewozu własnymi pojazdami, a w przytoczonych OWU Generali decyduje to, że mienie jest przewożone na ryzyko ubezpieczającego (§ 44)."
+    },
+    "sources": [
+     {
+      "act": "Generali T.U. S.A. – Ogólne Warunki Ubezpieczenia dla małych i średnich przedsiębiorstw „Generali, z myślą o firmie” (obowiązujące od 21 maja 2026 r.)",
+      "slug": null,
+      "url": "https://www.sgb.pl/wp-content/uploads/2026/05/OWU_Generali_z_mysla_o_firmie_obowiazujace_od_21_05_2026.pdf",
+      "provision": "Ubezpieczenie mienia w transporcie, § 43–46 i § 48; § 23 ust. 7 (mienie w transporcie w granicach UE oraz Wielkiej Brytanii, Szwajcarii, Liechtensteinu, Islandii i Norwegii)",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki kompleksowego ubezpieczenia PZU Doradca (wersja od 22.03.2025)",
+      "slug": null,
+      "provision": "§ 31 i § 32 ust. 3–6",
+      "url": "https://www.asist.pl/wp-content/uploads/2025/12/PZU-Doradca-OWU-od-22.03.2025.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "uncertain",
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Klucz KNF (o3) nie wynika z żadnego przepisu ani wzorca i są rozwiązania przewidujące pełny zakres, więc pozostaje do sprawdzenia. Tekst to zaznacza. Uogólnienie 'zwykle tylko zdarzenia wymienione z nazwy' opiera się na jednym przykładzie."
+    }
+   }
+  },
+  {
+   "id": "q_001362",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu mienia od wszystkich ryzyk awaria mechaniczna maszyny jest co do zasady wyłączona i jest chroniona tylko wtedy, gdy zakres rozszerzono o nią klauzulą dodatkową.",
+    "whyCorrect": "Formuła wszystkich ryzyk oznacza, że chronione są wszystkie nagłe zdarzenia poza tymi, które OWU wyraźnie wyłączają. Awaria mechaniczna, czyli uszkodzenie maszyny z przyczyn wewnętrznych lub związanych z jej eksploatacją (także wskutek niewłaściwej obsługi czy dostania się ciała obcego), należy do typowych wyłączeń: WARTA nie odpowiada za szkody polegające na awarii mechanicznej, z zastrzeżeniem Klauzuli ubezpieczenia awarii mechanicznej (OWU C8182, § 8 ust. 2 pkt 18), a UNIQA wyłącza szkody polegające na awarii mechanicznej (§ 9 ust. 2 pkt 12) i obejmuje je dopiero po włączeniu Klauzuli ubezpieczenia maszyn i urządzeń od awarii (§ 4 ust. 5 pkt 1 i załącznik nr 1). Podobnie PZU wyłącza szkody w maszynach, urządzeniach lub wyposażeniu w wyniku awarii (OWU mienia od wszystkich ryzyk, § 6 ust. 2 pkt 5), a Colonnade – uszkodzenia maszyn i urządzeń natury mechanicznej (Property Protect, sekcja A § 8 pkt 15). Ochronę daje więc dopiero klauzula dodatkowa (albo osobne ubezpieczenie maszyn od awarii).",
+    "whyOthersWrong": {
+     "o1": "Błąd w obsłudze to w OWU jedna z przyczyn awarii mechanicznej (np. WARTA § 2 pkt 3, Allianz § 2 pkt 4), więc taka szkoda też podlega wyłączeniu, chyba że włączono klauzulę awaryjną; nie jest to warunek ochrony.",
+     "o2": "To, że maszynę obsługiwał uprawniony pracownik ubezpieczonego, nie zmienia charakteru szkody – nadal jest to awaria mechaniczna, wyłączona bez klauzuli dodatkowej.",
+     "o3": "Dostanie się ciała obcego do wnętrza maszyny jest w OWU wymieniane właśnie jako przyczyna awarii mechanicznej (np. Allianz § 2 pkt 4, UNIQA § 22 pkt 3), więc bez klauzuli taka szkoda także nie jest chroniona."
+    },
+    "sources": [
+     {
+      "act": "TUiR WARTA SA – Ogólne warunki ubezpieczenia mienia i utraty zysku brutto (C8182), obowiązujące od 17.05.2026",
+      "slug": null,
+      "provision": "§ 2 pkt 3; § 8 ust. 2 pkt 18; Klauzula ubezpieczenia awarii mechanicznej ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "UNIQA TU SA – OWU Kompleksowe ubezpieczenie mienia klienta korporacyjnego (25081123), w życie od 24.10.2023",
+      "slug": null,
+      "provision": "§ 4 ust. 1 pkt 2 i ust. 5 pkt 1; § 9 ust. 2 pkt 12; § 22 pkt 3; załącznik nr 1",
+      "url": "https://www.uniqa.pl/dokumenty/2508_1123_OWU_Kompleksowe_ubezpieczenie_mienia_klienta_korporacyjnego.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała UZ/333/2020 ze zm. UZ/296/2023, do ofert od 18.11.2023)",
+      "slug": null,
+      "provision": "§ 2 pkt 4; § 6 ust. 2 pkt 5",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Allianz Polska – Ogólne warunki ubezpieczenia mienia przedsiębiorstw (uchwała Zarządu nr 69/2024, dla umów od 16.03.2024)",
+      "slug": null,
+      "provision": "§ 2 pkt 4",
+      "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/duzy-biznes/mienie/owu-mienie-przedsiebiorstwa-16-03-24.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Przywołany w whyCorrect Colonnade Property Protect (sekcja A § 8 pkt 15, sprawdzony w tekście) nie ma pozycji z URL w sources."
+    }
+   }
+  },
+  {
+   "id": "q_001363",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie w sprawie OC notariuszy określa zakres ubezpieczenia z wyłączeniami, termin powstania obowiązku i minimalną sumę gwarancyjną, ale nie reguluje kontroli spełnienia obowiązku – tę reguluje ustawa Prawo o notariacie.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia OC notariuszy w § 1 samo wskazuje, że określa szczegółowy zakres ubezpieczenia, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną – dokładnie tyle, ile przewiduje upoważnienie z art. 19b Prawa o notariacie. Zasady kontroli spełnienia obowiązku zawarcia umowy są natomiast w samej ustawie: art. 19c Prawa o notariacie zobowiązuje radę izby notarialnej właściwą ze względu na siedzibę kancelarii do przeprowadzania kontroli na podstawie okazanej polisy lub innego dokumentu ubezpieczenia. Art. 19d dodaje nadzór Ministra Sprawiedliwości i coroczne sprawozdania prezesów rad izb. Dlatego to właśnie zasad kontroli brak w rozporządzeniu.",
+    "whyOthersWrong": {
+     "o1": "Katalog szkód nieobjętych ubezpieczeniem jest w § 2 ust. 2 rozporządzenia (m.in. szkody w mieniu osób bliskich, szkody wyrządzone po skreśleniu z listy notariuszy, szkody wskutek działań wojennych i aktów terroru).",
+     "o2": "Minimalną sumę gwarancyjną określa § 4 ust. 1 rozporządzenia: równowartość w złotych 50 000 euro na jedno zdarzenie i na wszystkie zdarzenia w okresie ubezpieczenia.",
+     "o3": "Termin powstania obowiązku ubezpieczenia określa § 3 rozporządzenia: nie później niż w dniu poprzedzającym dzień dokonania pierwszej czynności notarialnej."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej notariuszy (Dz.U. 2003 nr 218 poz. 2148)",
+      "slug": "rozp_2003_2148",
+      "provision": "§ 1, § 2 ust. 2, § 3, § 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/2148",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie",
+      "slug": "prawo_o_notariacie",
+      "provision": "art. 19b, art. 19c, art. 19d",
+      "url": "https://eli.gov.pl/eli/DU/1991/91",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001364",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Okres ubezpieczenia (czas, w którym musi wystąpić szkoda w mieniu) i maksymalny okres odszkodowawczy (czas po szkodzie, za który płaci się utracony zysk) ustala się niezależnie od siebie.",
+    "whyCorrect": "Okres ubezpieczenia to czas, w którym ubezpieczyciel udziela ochrony – w tym czasie musi wystąpić szkoda w mieniu, która wywołała przerwę w działalności (PZU, OWU utraty zysku, § 3 ust. 3; WARTA, OWU C8182, § 22 ust. 1 i 2 – zwykle 12 miesięcy). Maksymalny okres odszkodowawczy to najdłuższy okres liczony od dnia szkody, za który ubezpieczyciel pokrywa utracony zysk brutto; jego długość wybiera ubezpieczający według czasu potrzebnego na odtworzenie mienia i powrót do dawnej skali działalności (PZU § 2 pkt 3; Allianz OWUBI § 2 pkt 11; WARTA § 15 ust. 2 pkt 5). Może on więc być krótszy, równy albo dłuższy niż okres ubezpieczenia i może trwać po jego zakończeniu: WARTA każe liczyć sumę ubezpieczenia przy założeniu, że maksymalny okres odszkodowawczy może zacząć się nawet w ostatnim dniu okresu ubezpieczenia (§ 19 ust. 6 pkt 1), a Allianz odpowiada za utracony zysk do końca okresu odszkodowawczego, choćby umowa już wygasła (OWUBI § 8 ust. 4). Między tymi okresami nie ma żadnej stałej zależności.",
+    "whyOthersWrong": {
+     "o1": "Okres ubezpieczenia nie musi być krótszy: przy rocznej umowie maksymalny okres odszkodowawczy może wynosić np. 3 albo 6 miesięcy, czyli mniej niż okres ubezpieczenia.",
+     "o2": "Okres ubezpieczenia nie musi być dłuższy: maksymalny okres odszkodowawczy często wynosi 12, 18 czy 24 miesiące, a OWU wprost przewidują okres odszkodowawczy dłuższy niż 12 miesięcy (np. PZU § 2 pkt 6).",
+     "o4": "Oba okresy nie są z definicji równe: okres ubezpieczenia wyznacza, kiedy musi zajść szkoda, a okres odszkodowawczy biegnie od dnia szkody i ma długość wybraną przez ubezpieczającego."
+    },
+    "sources": [
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia utraty zysku, ustalone uchwałą nr UZ/137/2026 z 7.07.2026 (od 28.07.2026)",
+      "slug": null,
+      "provision": "§ 2 pkt 3, 6 i 8; § 3 ust. 3; § 8 ust. 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA SA – Ogólne warunki ubezpieczenia mienia i utraty zysku brutto (C8182), obowiązujące od 17.05.2026",
+      "slug": null,
+      "provision": "§ 15 ust. 2 pkt 5 i 9; § 19 ust. 6 pkt 1; § 22 ust. 1 i 2",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Allianz Polska – Ogólne warunki ubezpieczenia zysku przedsiębiorstw (OWUBI), zatwierdzone uchwałą Zarządu nr 70/2024, dla umów zawartych od 16.03.2024",
+      "slug": null,
+      "provision": "§ 2 pkt 11, 17 i 18; § 8 ust. 4",
+      "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/duzy-biznes/zysk/owu-zysk-przedsiebiorstwa-16-03-24.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001365",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Instytutowe Klauzule Ładunkowe (C) z 2009 r. wyłączają m.in. rozmyślne uszkodzenie lub zniszczenie ładunku wskutek bezprawnego czynu jakiejkolwiek osoby.",
+    "whyCorrect": "Instytutowe Klauzule Ładunkowe (ICC, ang. Institute Cargo Clauses) to standardowe londyńskie warunki ubezpieczenia ładunków; wariant C ma najwęższy zakres i obejmuje tylko wymienione w nim ryzyka (tzw. ryzyka nazwane). Klauzula 4.7 ICC (C) z 1.1.2009 stanowi, że ubezpieczenie w żadnym razie nie obejmuje rozmyślnego uszkodzenia lub rozmyślnego zniszczenia przedmiotu ubezpieczenia lub jakiejkolwiek jego części wskutek bezprawnego czynu jakiejkolwiek osoby lub osób. Odpowiedź mówiąca o rozmyślnym działaniu osoby trzeciej w celu uszkodzenia lub zniszczenia przedmiotu odpowiada dokładnie temu wyłączeniu. Dla porównania najszerszy wariant A takiego wyłączenia nie zawiera (jego klauzula 4.7 dotyczy broni jądrowej).",
+    "whyOthersWrong": {
+     "o2": "Katastrofa środka przewozowego jest objęta ochroną: klauzula 1.1 ICC (C) obejmuje m.in. wejście statku na mieliznę, zatonięcie lub wywrócenie się, wywrócenie się lub wykolejenie pojazdu lądowego oraz zderzenie statku lub pojazdu z obiektem zewnętrznym.",
+     "o3": "Uwaga: ICC (C) w ogóle nie wymienia deszczu wśród ryzyk nazwanych, więc za zamoczenie ładunku deszczem odszkodowanie także się nie należy. Wynika to jednak z braku takiego ryzyka w zakresie, a nie z wyłączenia; pytanie wskazuje na wyłączenie opisane wprost w klauzulach, czyli rozmyślne uszkodzenie przez inną osobę (klauzula 4.7).",
+     "o4": "Poświęcenie awarii wspólnej (celowe poświęcenie części ładunku dla ratowania statku i pozostałego ładunku) jest objęte ochroną – wymienia je klauzula 1.2.1 ICC (C), a klauzula 2 obejmuje koszty awarii wspólnej i ratownictwa."
+    },
+    "sources": [
+     {
+      "act": "Instytutowe Klauzule Ładunkowe (C) 1/1/09 (CL384) – polskie tłumaczenie udostępnione przez Allianz Polska",
+      "slug": null,
+      "provision": "klauzula 1.1, 1.2.1, 2 i 4.7",
+      "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/transport-i-komunikacja/mienie/PL-Institute-Cargo-Clauses-C-01012009-CL384.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Instytutowe Klauzule Ładunkowe (A) 1/1/09 (CL382) – polskie tłumaczenie udostępnione przez Allianz Polska",
+      "slug": null,
+      "provision": "klauzula 1 i 4.7",
+      "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/transport-i-komunikacja/mienie/PL-Institute-Cargo-Clauses-A-01012009-CL382.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "Pytanie wadliwe: zamoczenie deszczem (o3) także nie jest objęte ICC (C), bo nie należy do ryzyk nazwanych. o1 jest najlepiej uzasadniona (wyraźne wyłączenie 4.7 i klucz KNF), a tekst uczciwie to opisuje."
+    }
+   }
+  }
+ ]
+}

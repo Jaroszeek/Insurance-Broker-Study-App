@@ -1,0 +1,85 @@
+{
+ "batch": 141,
+ "results": [
+  {
+   "id": "q_001308",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "1) Odpowiedź o4 (klucz KNF) jest do obrony, ale sporna wobec o1 (autor i weryfikator wybrali różnie; suma ubezpieczenia to z natury umówiona suma pieniężna, a art. 805 § 2 pkt 2 KC mówi 'w szczególności' o świadczeniu, nie o sumie ubezpieczenia), a tekst przedstawia ją jako pewną. 2) Definicja 'Suma ubezpieczenia to kwota lub wartość świadczenia' nie ma oparcia w przepisie i przesądza o wyniku. 3) Art. 358 § 1 KC nie 'pozwala wprost' na walutę obcą: reguluje prawo dłużnika do zapłaty w złotych, gdy zobowiązanie już jest wyrażone w walucie obcej (dopuszczalność wynika z niego tylko pośrednio).",
+   "suggestedFix": "Usunąć 'lub wartość' z definicji albo ją pominąć; zaznaczyć, że w praktyce sumę ubezpieczenia podaje się jako kwotę, a o4 opiera się na braku przepisu nakazującego formę pieniężną i walutę, przy czym sformułowanie pytania budzi wątpliwości. Art. 358 opisać: 'Art. 358 § 1 KC zakłada, że zobowiązanie może być wyrażone w walucie obcej, i pozwala dłużnikowi zapłacić w złotych, chyba że zastrzeżono inaczej' (także w o2 usunąć 'wprost'). Status needs_review."
+  },
+  {
+   "id": "q_001358",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001373",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001396",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "W o4 'Wymaga formy pisemnej (art. 29 ust. 5)': przepis mówi 'na piśmie', a nie o 'formie pisemnej' z art. 78 KC (własnoręczny podpis). Uczący się może uznać, że wymagany jest podpisany dokument.",
+   "suggestedFix": "o4: 'Ustawa nie pozostawia zakładowi ubezpieczeń wyboru sposobu informowania o odmowie lub obniżeniu świadczenia: wymaga informacji na piśmie (art. 29 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).'"
+  },
+  {
+   "id": "q_001458",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001496",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001512",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "1) Summary i whyCorrect twierdzą, że OWU na życie można zmienić w trakcie umowy tylko w przypadkach z ustawy, 'a nie na podstawie postanowień samej umowy', bez zastrzeżenia, że ograniczenie dotyczy zmiany jednostronnej przez ubezpieczyciela; za zgodą stron (aneks) umowę można zmienić (por. art. 20 ust. 2 ustawy o działalności ubezpieczeniowej). Zastrzeżenie jest tylko w notes. 2) 'Zmieniony wzorzec wiąże ubezpieczającego, jeśli ten nie wypowie umowy' pomija warunek z art. 384[1] KC: muszą być zachowane wymagania z art. 384 (np. doręczenie wzorca).",
+   "suggestedFix": "Summary: 'Ubezpieczyciel może jednostronnie zmienić ogólne warunki ubezpieczenia na życie w trakcie umowy tylko w przypadkach wskazanych w ustawie.' Dodać: 'Nie dotyczy to zmiany uzgodnionej przez obie strony.' Ostatnie zdanie: 'Zmieniony wzorzec wiąże, jeżeli zachowano wymagania z art. 384 KC (w szczególności doręczono go), a ubezpieczający nie wypowiedział umowy w najbliższym terminie wypowiedzenia (art. 384[1] KC).' Pilnować limitu 6 zdań."
+  },
+  {
+   "id": "q_001519",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "W o3 'Termin liczony od wyjaśnienia okoliczności to wyjątek z art. 817 § 2 KC i wynosi 14 dni': art. 817 § 2 liczy 14 dni od dnia, w którym przy należytej staranności wyjaśnienie było możliwe, a nie od faktycznego wyjaśnienia (typowa pułapka egzaminacyjna).",
+   "suggestedFix": "o3: 'Zasadą jest 30 dni od otrzymania zawiadomienia o wypadku. Dopiero gdy w tym czasie wyjaśnienie okoliczności jest niemożliwe, działa wyjątek: 14 dni od dnia, w którym przy należytej staranności wyjaśnienie było możliwe (art. 817 § 2 KC).'"
+  },
+  {
+   "id": "q_001524",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001529",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "1) Wyjątek z art. 18 ust. 3 podany niepełnie: pominięto osoby wykonujące pracę na podstawie umów cywilnoprawnych oraz członków rodzin pracowników i tych osób. 2) o2: 'Jedyny wyjątek w przepisie to finansowanie kosztu składki' jest sprzeczne z wyjątkiem z ust. 3 opisanym w whyCorrect.",
+   "suggestedFix": "whyCorrect: 'Zakaz nie dotyczy umów grupowych zawartych na rachunek pracowników lub osób pracujących na podstawie umów cywilnoprawnych oraz członków ich rodzin, a także na rachunek członków stowarzyszeń, samorządów zawodowych lub związków zawodowych (art. 18 ust. 3).' o2: 'Art. 18 ust. 1 zdanie drugie dopuszcza jedynie finansowanie kosztu składki.'"
+  }
+ ]
+}

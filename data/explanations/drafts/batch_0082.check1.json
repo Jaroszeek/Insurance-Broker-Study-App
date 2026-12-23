@@ -1,0 +1,85 @@
+{
+ "batch": 82,
+ "results": [
+  {
+   "id": "q_000733",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000734",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "(1) Art. 516 KC sparafrazowany nieprecyzyjnie: przepis dotyczy wypłacalności dłużnika 'w chwili przelewu' i odpowiedzialności 'o tyle, o ile' ją przyjęto. (2) 'gdy dłużnik nie zapłaci, faktor nie może żądać zwrotu' jest za szerokie: bez regresu przechodzi ryzyko niewypłacalności, a zbywca nadal odpowiada za istnienie wierzytelności (art. 516 zd. 1). (3) Status key_disputed i klucz o1 są błędem danych, nie błędem KNF: na arkuszu 2020-02-04 I pyt. 97 litera C to 'faktoring pełny, właściwy, bez regresu' (= o2), a optionOrder [o2,o4,o1,o3] mapuje C na o1 (map_options w scripts/merge_questions.py). Odpowiedź o2 jest poprawna.",
+   "suggestedFix": "whyCorrect: 'zgodnie z art. 516 Kodeksu cywilnego zbywca wierzytelności odpowiada za wypłacalność dłużnika w chwili przelewu tylko o tyle, o ile tę odpowiedzialność na siebie przyjął' oraz 'gdy dłużnik jest niewypłacalny, faktor nie może z tego powodu żądać zwrotu od klienta'. Dane: poprawić mapowanie opcji w wystąpieniach z kluczem (officialOptionId = o2), status confirmed zamiast key_disputed."
+  },
+  {
+   "id": "q_000758",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o4: twierdzenie, że podobne obowiązki informacyjne istnieją 'tylko w przepisach szczególnych o umowie ubezpieczenia', jest nieuprawnionym uogólnieniem (obowiązki informacyjne przy wzorcach i umowach konsumenckich występują też poza ubezpieczeniami, np. art. 384[1] KC, ustawa o prawach konsumenta).",
+   "suggestedFix": "Zastąpić drugie zdanie o4: 'Szczególne obowiązki informacyjne przewidują np. przepisy o umowie ubezpieczenia (art. 811 § 1 i art. 812 § 8 KC), ale nie polegają one na uzyskaniu potwierdzenia.'"
+  },
+  {
+   "id": "q_000788",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000817",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: definicja trwałego nośnika z art. 2 pkt 4 ustawy o prawach konsumenta jest okrojona. Pominięto, że chodzi o informacje kierowane osobiście do konsumenta lub przedsiębiorcy i o dostęp do nich w przyszłości przez odpowiedni czas.",
+   "suggestedFix": "'...definiuje go np. art. 2 pkt 4 ustawy o prawach konsumenta jako materiał lub narzędzie umożliwiające konsumentowi lub przedsiębiorcy przechowywanie informacji kierowanych osobiście do niego, z dostępem do nich w przyszłości przez odpowiedni czas i możliwością odtworzenia w niezmienionej postaci.'"
+  },
+  {
+   "id": "q_000822",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "(1) whyCorrect: art. 512 KC bez wyjątku 'chyba że dłużnik wiedział o przelewie', więc wynika z tekstu, że przed zawiadomieniem zapłata dawnemu wierzycielowi jest zawsze skuteczna. (2) whyCorrect: art. 513 § 1 obejmuje zarzuty istniejące w chwili powzięcia wiadomości o przelewie. (3) whyOthersWrong.o2: 'Przedawnienie daje dłużnikowi jedynie możliwość uchylenia się od zapłaty' jest błędne wobec konsumenta (art. 117 § 2[1] KC: nie można domagać się zaspokojenia).",
+   "suggestedFix": "whyCorrect: 'dopóki zbywca nie zawiadomił go o przelewie, zapłata dawnemu wierzycielowi jest skuteczna wobec nabywcy, chyba że dłużnik wiedział o przelewie (art. 512 KC), a wobec nabywcy zachowuje zarzuty, które miał wobec zbywcy w chwili, gdy dowiedział się o przelewie (art. 513 § 1 KC)'. o2: 'Przedawnienie nie ma znaczenia dla potrzeby zgody dłużnika. Wpływa tylko na możliwość dochodzenia zapłaty (art. 117 § 2 i 2[1] KC), także przez nabywcę.'"
+  },
+  {
+   "id": "q_000837",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000840",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000857",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_000860",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: obowiązek z art. 812 § 8 KC podany jako bezwyjątkowy, a przepisu nie stosuje się do umów ubezpieczenia zawieranych w drodze negocjacji.",
+   "suggestedFix": "Ostatnie zdanie: 'W ubezpieczeniach ubezpieczyciel musi ponadto przed zawarciem umowy przedstawić na piśmie różnice między umową a OWU, z wyjątkiem umów zawieranych w drodze negocjacji (art. 812 § 8 KC).'"
+  }
+ ]
+}

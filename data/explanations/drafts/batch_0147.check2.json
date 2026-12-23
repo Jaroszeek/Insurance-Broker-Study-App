@@ -1,0 +1,45 @@
+{
+ "batch": 147,
+ "results": [
+  {
+   "id": "q_001368",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001370",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary: uzasadnienie 'bo nie są szkodą wyrządzoną osobie trzeciej' jest prawnie błędne. Sprzedany produkt i wykonana praca należą zwykle do nabywcy lub zamawiającego, więc ich uszkodzenie to szkoda osoby trzeciej (OWU Warty § 3 ust. 1 obejmuje OC deliktową i kontraktową wobec Osoby trzeciej). Wyłączenie wynika z § 7 pkt 18 i 20 (ryzyko jakości własnego świadczenia), a nie z braku osoby trzeciej.",
+   "suggestedFix": "summary: 'Szkody w samym produkcie wprowadzonym do obrotu i w przedmiocie wykonanej pracy lub usługi są co do zasady wyłączone z ubezpieczenia OC przedsiębiorstw, bo stanowią ryzyko jakości własnego świadczenia przedsiębiorcy.' W whyCorrect dodać, że za wady odpowiada on np. z rękojmi, gwarancji lub za niezgodność towaru z umową (konsumenci)."
+  },
+  {
+   "id": "q_001371",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'co przesądza o tym, kto powinien ubezpieczyć ładunek' jest skrótem (np. w CIF ubezpiecza sprzedający, choć ryzyko ponosi kupujący); w kontekście EXW nie wpływa na odpowiedź.",
+   "suggestedFix": "'...odbywa się na ryzyko kupującego, więc to w jego interesie jest ubezpieczyć ładunek (cargo).'"
+  },
+  {
+   "id": "q_001374",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "summary: 'W uproszczeniu przyjmowanym w ubezpieczeniach armator jest pojęciem szerszym' przypisuje branży ubezpieczeniowej stanowisko, którego żadne podane źródło nie potwierdza (załącznik do ustawy, grupa 12, nie porównuje pojęć armator i przewoźnik, a klucz egzaminu brokerskiego mówi 'tożsame'). Przepisy i odpowiedź zweryfikowane; odpowiedź pozostaje sporna (answerUncertain).",
+   "suggestedFix": "summary: 'Spośród podanych odpowiedzi najbliższe przepisom jest uznanie armatora za pojęcie szersze niż przewoźnik morski, bo przewóz to tylko jeden z rodzajów żeglugi, choć to uproszczenie i przepisy nie określają wprost takiej relacji.' W whyOthersWrong.o3 zamiast 'w ujęciu ubezpieczeniowym jego ryzyko traktuje się jako wycinek...' napisać: 'ale sam przewóz jest tylko jednym z rodzajów żeglugi'."
+  },
+  {
+   "id": "q_001375",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

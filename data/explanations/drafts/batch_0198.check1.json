@@ -1,0 +1,85 @@
+{
+ "batch": 198,
+ "results": [
+  {
+   "id": "q_001876",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Uzasadnienie o1 mówi, że to, kto reprezentuje ubezpieczającego, „wynika z przepisów o reprezentacji i z dokumentów rejestrowych”. W ubezpieczeniach majątkowych osoby uznawane za reprezentantów ubezpieczającego określa umowna klauzula reprezentantów (o niej jest ten dystraktor), więc zdanie może wprowadzić w błąd. Reszta zgodna ze słownikiem PIU i § 20 ust. 2 OWU Chubb.",
+   "suggestedFix": "o1: „Osoby i organy, których zachowanie uznaje się za zachowanie ubezpieczającego, określa odrębna klauzula reprezentantów. Klauzula leeway dotyczy liczenia odszkodowania przy niedoubezpieczeniu.”"
+  },
+  {
+   "id": "q_001878",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Rachunek i źródła poprawne. Drobne: „OWU przewidują konsumpcję sumy ubezpieczenia” jest uogólnieniem z jednego OWU.",
+   "suggestedFix": "„OWU zazwyczaj przewidują konsumpcję sumy ubezpieczenia...”"
+  },
+  {
+   "id": "q_001899",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: „zgodnie z art. 824¹ § 1 KC odszkodowanie nie może przekroczyć poniesionej szkody” bez zastrzeżenia; art. 824¹ § 1 KC jest przepisem względnie obowiązującym („o ile nie umówiono się inaczej”). Dodatkowo rachunek 30 mln × 0,8 zakłada szkodę całkowitą, czego wyjaśnienie nie mówi.",
+   "suggestedFix": "Dodać: „przy szkodzie całkowitej koszt odbudowy wynosi 30 mln zł” oraz „o ile nie umówiono się inaczej, odszkodowanie nie może przekroczyć poniesionej szkody (art. 824¹ § 1 KC)”."
+  },
+  {
+   "id": "q_001900",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "§ 2 pkt 21 i § 19 ust. 3 OWU Chubb oraz art. 28 ust. 2 ustawy o rachunkowości potwierdzone. Drobne: o2 mówi o pełnym pokryciu w limicie bez wzmianki, że odlicza się pozostałości, a przy braku odtworzenia także zużycie.",
+   "suggestedFix": "o2: dodać „przy faktycznym odtworzeniu mienia”."
+  },
+  {
+   "id": "q_001910",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "o3: „ubezpieczający nie dostanie więcej niż wynosi szkoda” bezwarunkowo, a art. 824¹ § 2 KC przewiduje wyjątek (jeżeli w którejś umowie uzgodniono wypłatę wyższą od szkody). whyCorrect i o1: suma ubezpieczenia jako górna granica bez „jeżeli nie umówiono się inaczej” (art. 824 § 1 KC). Uwaga: stanowisko RF to dokument z 2002 r. w konkretnej sprawie.",
+   "suggestedFix": "o3: „co do zasady (chyba że w którejś umowie uzgodniono inaczej) ubezpieczający nie dostanie więcej niż wynosi szkoda”. W whyCorrect i o1 dodać „jeżeli nie umówiono się inaczej”."
+  },
+  {
+   "id": "q_001923",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Odpowiedź opiera się wyłącznie na pisowni „franczyza” zamiast „franszyza” (sami autorzy w notatkach: pytanie wadliwe, pewność niska, brak źródła z klasyfikacją metod). Gdyby to literówka lub wariant pisowni, żadna z trzech pozycji nie pasowałaby do pytania. Tekst przedstawia rozstrzygnięcie jako pewne.",
+   "suggestedFix": "Status needs_review. W whyCorrect dodać: „Pytanie jest niejednoznaczne: klucz opiera się na pisowni „franczyza” (franchising). Sama franszyza (przez „sz”) jest metodą ograniczania odpowiedzialności”."
+  },
+  {
+   "id": "q_001973",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Wynik 7 mln zł poprawny (klucz 7,49 mln przekracza szkodę i sumę; q_001595 to to samo zadanie). Jednak whyCorrect, o3 i o4 mówią bezwarunkowo, że wypłata „nie może” przekroczyć szkody ani sumy ubezpieczenia; art. 824 § 1 i art. 824¹ § 1 KC obowiązują tylko, jeżeli nie umówiono się inaczej.",
+   "suggestedFix": "Dodać „o ile nie umówiono się inaczej, a treść zadania nie przewiduje takiego odstępstwa” przy powołaniu obu przepisów (whyCorrect, o3, o4)."
+  },
+  {
+   "id": "q_001982",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Źródła PIU potwierdzone. Drobne: „Franszyza nie wpływa na to, jak często drobne szkody się zdarzają” jest zbyt kategoryczne.",
+   "suggestedFix": "o2: „Celem franszyzy integralnej nie jest zmniejszenie częstotliwości szkód...”"
+  },
+  {
+   "id": "q_001988",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary i whyCorrect definiują każdą kulancję jako ugodę z dopłatą i rezygnacją z dalszych roszczeń. Cytowane źródła (PIU, Infor.pl, Wikipedia) zaliczają do kulancji także jednostronne wypłaty marketingowe lub społeczne przy pewnym braku odpowiedzialności, bez sporu i ugody; tekst to pomija (jest tylko w notatkach).",
+   "suggestedFix": "summary: „W typowym przypadku kulancja przybiera postać szczególnej ugody...”. W whyCorrect dodać zdanie: „Pojęcie bywa rozumiane szerzej i obejmuje też wypłaty marketingowe mimo braku odpowiedzialności, bez sporu i ugody; spośród odpowiedzi trafny jest jednak opis ugody”. Zachować limit 3-6 zdań."
+  },
+  {
+   "id": "q_002012",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Jak q_001899: art. 824¹ § 1 KC przytoczony bez „o ile nie umówiono się inaczej”; brak informacji, że rachunek zakłada szkodę całkowitą.",
+   "suggestedFix": "Te same poprawki co w q_001899."
+  }
+ ]
+}

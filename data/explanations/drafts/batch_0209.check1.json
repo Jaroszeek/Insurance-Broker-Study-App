@@ -1,0 +1,85 @@
+{
+ "batch": 209,
+ "results": [
+  {
+   "id": "q_002001",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "1) whyOthersWrong.o3 utożsamia loss occurrence ze 'zdarzeniem w okresie ubezpieczenia' z art. 822 § 2 k.c. To myli triggery: § 2 (zdarzenie, z którego wynika szkoda) to act committed, a loss occurrence to powstanie szkody w okresie ubezpieczenia ('szkody powstałe' z art. 822 § 3). 2) whyOthersWrong.o4: 'każda umowa OC musi określać, jakie zdarzenie w czasie uruchamia ochronę (art. 822 § 2 i 3)' jest nieprawdą - gdy strony nic nie postanowią, działa z mocy ustawy reguła z § 2.",
+   "suggestedFix": "o3: '„Loss occurrence” oznacza, że ochronę uruchamia powstanie szkody w okresie ubezpieczenia (formuła dopuszczona przez art. 822 § 3 k.c.), typowa np. dla części ubezpieczeń OC ogólnej. W D&O, gdzie skutki błędów zarządczych ujawniają się często po latach, podstawową formułą jest claims made.' o4: 'Trigger w ubezpieczeniu OC zawsze występuje: jeżeli strony nie uzgodnią innego, z mocy art. 822 § 2 k.c. liczy się zdarzenie w okresie ubezpieczenia, a OWU D&O uzgadniają formułę claims made (art. 822 § 3 k.c.).'"
+  },
+  {
+   "id": "q_002002",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002003",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect przypisuje art. 27 ust. 1 'poniesienie kosztów postępowania sądowego i innych usług prawnych'. Przepis mówi o poniesieniu kosztów postępowania sądowego oraz wykonaniu innych usług związanych bezpośrednio z ochroną ubezpieczeniową (nie tylko prawnych); summary powtarza to zawężenie.",
+   "suggestedFix": "whyCorrect: '...polega na zobowiązaniu się zakładu ubezpieczeń do poniesienia kosztów postępowania sądowego oraz wykonania innych usług związanych bezpośrednio z ochroną ubezpieczeniową, w szczególności po to, by...'. summary: '...pokrywa koszty postępowania sądowego i wykonuje inne usługi związane z ochroną prawną ubezpieczonego...'."
+  },
+  {
+   "id": "q_002006",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002016",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002020",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002024",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary: 'w dniu nabycia pojazdu, a najpóźniej z chwilą wprowadzenia pojazdu do ruchu' sugeruje, że ostatecznym terminem jest dopiero wyjazd na drogę (można czekać dłużej niż dzień nabycia). Art. 31 ust. 3: w dniu przejścia własności, ale nie później niż z chwilą wprowadzenia do ruchu.",
+   "suggestedFix": "summary: 'Nabywca zarejestrowanego pojazdu, którego poprzedni posiadacz nie miał OC, musi zawrzeć umowę OC już w dniu nabycia pojazdu, a jeżeli chce go tego dnia wprowadzić do ruchu – jeszcze przed wyjazdem.'"
+  },
+  {
+   "id": "q_002025",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002026",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'pod warunkiem jednoczesnego ubezpieczenia samych robót (... § 3 ust. 2 OWU CAR/EAR PZU)' - PZU § 3 ust. 2 wymaga 'jednoczesnego lub wcześniejszego' objęcia ochroną prac budowlano-montażowych.",
+   "suggestedFix": "'...ale tylko jako mienie dodatkowe, pod warunkiem ubezpieczenia samych robót (w OWU WARTA C8392 § 3 ust. 2 – jednocześnie, w OWU CAR/EAR PZU § 3 ust. 2 – jednocześnie lub wcześniej).'"
+  },
+  {
+   "id": "q_002030",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'W każdym z tych przypadków zakład ubezpieczeń musi potwierdzić zawarcie następnej umowy dokumentem ubezpieczenia w ciągu 14 dni (ust. 1a)' - ust. 1f w art. 28, 46 i 62 wyłącza ust. 1a-1e dla umów zawieranych w trybie negocjacji z przedsiębiorcą.",
+   "suggestedFix": "'Zakład ubezpieczeń potwierdza zawarcie następnej umowy dokumentem ubezpieczenia w ciągu 14 dni (ust. 1a), z wyjątkiem umów zawieranych w trybie negocjacji z przedsiębiorcą (ust. 1f tych artykułów).'"
+  }
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "batch": 173,
+ "questions": [
+  {
+   "id": "q_001655",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy franszyzie integralnej szkody nieprzekraczające progu nie są wypłacane, a większe wypłaca się w całości, ale łączna wypłata nie może przekroczyć sumy ubezpieczenia na pierwsze ryzyko, czyli 15 000 zł.",
+    "whyCorrect": "Franszyza integralna (warunkowa) to próg: jeśli szkoda go nie przekracza, ubezpieczyciel nic nie płaci, a jeśli go przekracza, płaci całą szkodę bez potrąceń. Szkoda 900 zł jest niższa od progu 1000 zł, więc nie jest wypłacana; pozostałe trzy szkody (5 000 + 6 000 + 5 000 zł) kwalifikują się w całości, co daje 16 000 zł. Zgodnie z art. 824 § 1 Kodeksu cywilnego, jeżeli nie umówiono się inaczej, suma ubezpieczenia ustalona w umowie stanowi górną granicę odpowiedzialności ubezpieczyciela. W ubezpieczeniu od kradzieży z włamaniem na pierwsze ryzyko suma ubezpieczenia jest w praktyce limitem na wszystkie zdarzenia w okresie ubezpieczenia i zmniejsza się o każdą wypłatę (tzw. konsumpcja sumy ubezpieczenia). Po wypłacie 5 000 zł i 6 000 zł zostaje 4 000 zł, więc za ostatnią szkodę ubezpieczyciel wypłaci już tylko 4 000 zł – łącznie 15 000 zł.",
+    "whyOthersWrong": {
+     "o1": "Kwota 16 900 zł to zwykła suma wszystkich czterech szkód. Pomija zarówno franszyzę integralną (szkoda 900 zł jest poniżej progu 1000 zł i nie jest wypłacana), jak i limit sumy ubezpieczenia 15 000 zł.",
+     "o2": "Kwota 16 000 zł słusznie pomija szkodę 900 zł, ale ignoruje sumę ubezpieczenia na pierwsze ryzyko. Ubezpieczyciel odpowiada najwyżej do 15 000 zł (art. 824 § 1 k.c.), a suma ta wyczerpuje się w miarę wypłat w okresie ubezpieczenia.",
+     "o3": "Kwota 13 000 zł powstaje po odjęciu 1 000 zł od każdej z trzech wyższych szkód, czyli tak, jakby chodziło o franszyzę redukcyjną (stały udział własny potrącany z każdej szkody). Przy franszyzie integralnej szkody powyżej progu wypłaca się w pełnej wysokości."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia, hasło „Franszyza” (powołuje: J. Handschke, J. Monkiewicz (red.), Ubezpieczenia. Podręcznik akademicki, Poltext, Warszawa 2010)",
+      "slug": null,
+      "provision": "franszyza integralna i redukcyjna",
+      "url": "https://pl.wikipedia.org/wiki/Franszyza",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Wynik poprawny (15 000 zł przy konsumpcji sumy). Zmniejszanie sumy o wypłaty wynika z OWU, nie z k.c.; tekst mówi tylko 'w praktyce', a żadne z cytowanych źródeł nie potwierdza konsumpcji."
+    }
+   }
+  },
+  {
+   "id": "q_001662",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wartość ubezpieczeniowa to wartość przedmiotu ubezpieczenia ustalona według zasad z ogólnych warunków danego ubezpieczenia majątkowego i to do niej odnosi się sumę ubezpieczenia.",
+    "whyCorrect": "Wartość ubezpieczeniowa to wartość mienia przyjęta do ubezpieczenia według reguł, które określają ogólne warunki ubezpieczenia (OWU) danego rodzaju. To ona jest punktem odniesienia przy ustalaniu sumy ubezpieczenia oraz przy ocenie niedoubezpieczenia (suma niższa od wartości) lub nadubezpieczenia (suma wyższa od wartości). Pojęcie to występuje też w Kodeksie cywilnym: art. 824¹ § 2 k.c., dotyczący ubezpieczenia tego samego przedmiotu u kilku ubezpieczycieli, mówi o sumach, które łącznie przewyższają „wartość ubezpieczeniową” przedmiotu. To OWU wskazują, czy wartością ubezpieczeniową jest np. wartość odtworzeniowa, rzeczywista, rynkowa czy księgowa brutto – dlatego ogólną nazwą wartości ustalonej według OWU jest właśnie wartość ubezpieczeniowa.",
+    "whyOthersWrong": {
+     "o1": "Suma gwarancyjna to kwota w umowie ubezpieczenia odpowiedzialności cywilnej, stanowiąca górną granicę odpowiedzialności ubezpieczyciela za szkody wyrządzone osobom trzecim. Nie jest to wartość przedmiotu ubezpieczenia, bo w OC nie ubezpiecza się konkretnej rzeczy.",
+     "o3": "Wartość odtworzeniowa (koszt odbudowy lub zakupu nowej rzeczy tego samego rodzaju) to tylko jeden z możliwych sposobów ustalania wartości ubezpieczeniowej, a nie ogólna nazwa wartości przedmiotu ustalonej według OWU.",
+     "o4": "Wartość rynkowa (cena, jaką można uzyskać za rzecz na rynku) to również tylko jedna z możliwych podstaw wyceny przewidzianych w OWU, a nie pojęcie ogólne."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia, hasło „Suma ubezpieczenia” (powołuje: Rzecznik Finansowy, Encyklopedia ubezpieczeń)",
+      "slug": null,
+      "provision": "suma ubezpieczenia odnoszona do wartości ubezpieczeniowej",
+      "url": "https://pl.wikipedia.org/wiki/Suma_ubezpieczenia",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001675",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W systemie pierwszego ryzyka sumę ubezpieczenia ustala się na poziomie uzgodnionej z klientem przewidywanej maksymalnej szkody, a nie pełnej wartości mienia, i nie stosuje się zasady proporcji.",
+    "whyCorrect": "System pierwszego ryzyka (ubezpieczenie na pierwsze ryzyko) polega na tym, że strony uzgadniają kwotę, do której mają być pokrywane szkody – zwykle na poziomie największej szkody, jaka realnie może się zdarzyć, a nie pełnej wartości całego mienia. Ubezpieczyciel pokrywa szkody w pełnej wysokości aż do tej kwoty i nie obniża odszkodowania proporcjonalnie, choć suma jest niższa od wartości mienia (nie stosuje zasady proporcji, czyli zmniejszania odszkodowania przy niedoubezpieczeniu). Zgodnie z art. 824 § 1 k.c. tak ustalona w umowie suma ubezpieczenia stanowi górną granicę odpowiedzialności ubezpieczyciela. System ten stosuje się typowo np. w ubezpieczeniu od kradzieży z włamaniem, gdzie rzadko dochodzi do utraty całego mienia naraz.",
+    "whyOthersWrong": {
+     "o1": "Oparcie sumy ubezpieczenia na pełnej wartości ubezpieczeniowej przedmiotu to cecha ubezpieczenia na pełną wartość (system sum stałych), w którym przy niedoubezpieczeniu stosuje się zasadę proporcji. System pierwszego ryzyka celowo od tej wartości odchodzi.",
+     "o2": "Maksymalna wartość mienia w okresie ubezpieczenia to podstawa ustalania sumy przy mieniu o zmiennej wartości (np. zapasach), czyli nadal odniesienie do pełnej wartości mienia. W pierwszym ryzyku chodzi o przewidywaną maksymalną szkodę, która zwykle jest dużo niższa niż wartość mienia.",
+     "o4": "To zdanie jest fałszywe, bo jedna z podanych propozycji – oparcie systemu na uzgodnionej z klientem maksymalnej wartości szkody objętej ochroną – trafnie opisuje pierwsze ryzyko."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Treść poprawna, ale jedyne źródło (art. 824 § 1 k.c.) nie opisuje systemu pierwszego ryzyka."
+    }
+   }
+  },
+  {
+   "id": "q_001680",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Franszyza integralna wyłącza z ochrony drobne szkody (nieprzekraczające progu), dzięki czemu klienci ich nie zgłaszają, a ubezpieczyciel oszczędza na kosztach ich likwidacji.",
+    "whyCorrect": "Franszyza integralna (warunkowa) to próg kwotowy lub procentowy: szkody, które go nie przekraczają, ubezpieczający pokrywa sam, a szkody wyższe ubezpieczyciel pokrywa w całości. Skoro drobne szkody nie dają prawa do odszkodowania, klienci ich nie zgłaszają, więc spada liczba zgłoszeń. Likwidacja każdej szkody (oględziny, dokumenty, decyzja) kosztuje, a przy drobnych szkodach koszt obsługi bywa nieproporcjonalnie wysoki w stosunku do wypłaty – franszyza pozwala tych kosztów uniknąć. Opracowania oparte na podręczniku J. Handschke i J. Monkiewicza „Ubezpieczenia” wskazują, że franszyza pozwala obniżyć składkę m.in. przez wyeliminowanie dużej liczby drobnych szkód.",
+    "whyOthersWrong": {
+     "o2": "Franszyza może pośrednio skłaniać ubezpieczającego do większej ostrożności, bo drobne szkody pokrywa on sam, ale nie to jest jej typowym celem wskazywanym w tym pytaniu. Działa przede wszystkim na liczbę zgłaszanych i likwidowanych szkód oraz związane z tym koszty, a samych zdarzeń nie eliminuje.",
+     "o3": "Franszyza nie nakłada na ubezpieczającego obowiązku prowadzenia własnej ewidencji drobnych szkód. Oznacza tylko, że szkody poniżej progu pokrywa on sam.",
+     "o4": "Franszyza integralna nie służy zwiększeniu zaangażowania poszkodowanego w likwidację szkody. Przeciwnie, drobne szkody w ogóle nie trafiają do postępowania likwidacyjnego."
+    },
+    "sources": [
+     {
+      "act": "Wikipedia, hasło „Franszyza” (powołuje: J. Handschke, J. Monkiewicz (red.), Ubezpieczenia. Podręcznik akademicki, Poltext, Warszawa 2010)",
+      "slug": null,
+      "provision": "franszyza integralna; cel stosowania franszyzy",
+      "url": "https://pl.wikipedia.org/wiki/Franszyza",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001736",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Klucz KNF (o1) jest identyczny we wszystkich 6 wystąpieniach pytania (2019-10-15 jako q_001988, 2022-06-07 i 2023-02-07 jako q_001736). Pisarz wybrał opcję o „pozaubezpieczeniowym naruszeniu stosunku ubezpieczenia” na podstawie niepotwierdzonej definicji podręcznikowej – tego sformułowania nie znaleziono w żadnym źródle. Źródła wspierają elementy klucza: PIU – wypłata przy niepotwierdzonej w pełni odpowiedzialności; Infor.pl i Wikipedia – wypłata spornego świadczenia w celu uniknięcia procesu, warunek zawarcia ugody i zrzeczenia się reszty roszczeń. Zastrzeżenie: część źródeł (PIU, Infor.pl) zalicza do kulancji także wypłaty „marketingowe” przy pewnym braku odpowiedzialności, więc opis z kluczem obejmuje typowy wariant (odpowiedzialność sporna), a nie wszystkie; spośród czterech opcji tylko on jest zgodny ze źródłami. Dosłownego podręcznikowego źródła sformułowania KNF nie odnaleziono. Kulancja nie jest uregulowana ustawowo – brak zmiany prawa; art. 917 i art. 383–387 k.c. odczytane w bibliotece (t.j. Dz.U. 2026 poz. 795). To samo pytanie występuje jako q_001988 (batch 198), gdzie pisarz również wybrał o2 – należy rozstrzygnąć je tak samo. Pewność: średnia.",
+   "explanation": {
+    "summary": "Kulancja to dobrowolna wypłata ubezpieczyciela mimo braku pewnego obowiązku zapłaty, a jej typową postacią jest szczególna ugoda, w której zakład obawiający się procesu sądowego płaci więcej, niż wynikałoby z przeprowadzonego postępowania.",
+    "whyCorrect": "Kulancja (świadczenie ex gratia, czyli „z łaski”) nie ma definicji ustawowej, a Polska Izba Ubezpieczeń opisuje ją jako wyjątkową wypłatę świadczenia, gdy odpowiedzialność ubezpieczyciela nie jest w pełni potwierdzona (np. przy rozbieżnych opiniach prawnych), ze względu na dobro klienta. Niektórzy zaliczają do kulancji także wypłaty marketingowe, dokonywane ze względów społecznych lub marketingowych mimo pewności, że odpowiedzialności nie ma – wtedy nie musi być ani sporu, ani ugody. Typowy wariant opisany w poprawnej odpowiedzi dotyczy sytuacji spornej: ubezpieczyciel płaci, by uniknąć kosztów i ryzyka procesu, zwykle pod warunkiem, że poszkodowany zrezygnuje z dalszych roszczeń. Ugoda to według art. 917 Kodeksu cywilnego umowa, w której strony czynią sobie wzajemne ustępstwa, by usunąć niepewność co do roszczeń albo spór istniejący lub mogący powstać. Tu ubezpieczyciel ustępuje, płacąc więcej, niż wynikało z postępowania likwidacyjnego (czyli ustalenia, czy i ile należy się z umowy), a klient rezygnuje z reszty żądań.",
+    "whyOthersWrong": {
+     "o2": "Kulancja niczego nie narusza – to dobrowolna decyzja ubezpieczyciela o wypłacie na korzyść klienta, a nie złamanie umowy ubezpieczenia ani innego obowiązku.",
+     "o3": "Względy społeczne mogą być jednym z motywów kulancji, ale nie jedynym – liczy się też np. uniknięcie procesu czy dobre relacje z klientem. Nic nie ogranicza kulancji do osób fizycznych, ubezpieczyciel może ją zastosować także wobec firm, więc zastrzeżenie „stosowane tylko wobec osób fizycznych” jest błędne.",
+     "o4": "Kulancja nie jest uregulowana w żadnej ustawie. Art. 383–387 Kodeksu cywilnego dotyczą zupełnie innych spraw: przyjęcia świadczenia niepodzielnego przez jednego z kilku wierzycieli (art. 383), opłat za sposób zapłaty, wzorców umów i niedozwolonych postanowień umownych (art. 383¹–385⁵) oraz nieważności umowy o świadczenie niemożliwe (art. 387), a art. 386 jest uchylony."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń – Słownik pojęć, hasło „Kulancja”",
+      "slug": null,
+      "provision": "hasło „Kulancja” (wypłata przy niepotwierdzonej w pełni odpowiedzialności ubezpieczyciela; wypłaty marketingowe)",
+      "url": "https://piu.org.pl/letter/k",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "K. Broniszewska, „Czy kulancja ubezpieczeniowa podlega opodatkowaniu PIT?”, Infor.pl, 8 marca 2011 r.",
+      "slug": null,
+      "provision": "definicja kulancji, kulancja dyspensywna i marketingowa, wypłata świadczenia spornego w celu uniknięcia sporu sądowego (ugoda)",
+      "url": "https://ksiegowosc.infor.pl/podatki/podatki-osobiste/pit/273700,Czy-kulancja-ubezpieczeniowa-podlega-opodatkowaniu-PIT.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia, hasło „Kulancja” (źródło pomocnicze)",
+      "slug": null,
+      "provision": "wypłata kulancyjna dla uniknięcia kosztów procesu; warunek zawarcia ugody; brak regulacji ustawowej",
+      "url": "https://pl.wikipedia.org/wiki/Kulancja",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 917",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 383, art. 383¹, art. 384, art. 384¹, art. 385, art. 385¹–385⁵, art. 386, art. 387",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_correct",
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001763",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy franszyzie integralnej szkoda wyższa niż próg jest wypłacana w całości, bez potrąceń – szkoda 1 000 PLN przy franszyzie 200 PLN daje odszkodowanie 1 000 PLN.",
+    "whyCorrect": "Franszyza integralna (zwana też warunkową) oznacza, że ubezpieczyciel nic nie wypłaca za szkody, które nie przekraczają ustalonego progu, a gdy szkoda ten próg przekroczy, pokrywa ją w pełnej wysokości. Szkoda wynosi 1 000 PLN, czyli jest wyższa od progu 200 PLN. Warunek jest więc spełniony, franszyza nie pomniejsza odszkodowania i wypłata wynosi całe 1 000 PLN (w granicach sumy ubezpieczenia, która według art. 824 § 1 k.c. jest górną granicą odpowiedzialności). Tym franszyza integralna różni się od redukcyjnej, która zawsze pomniejsza odszkodowanie o ustaloną kwotę.",
+    "whyOthersWrong": {
+     "o2": "200 PLN to wysokość progu franszyzy, a nie kwota odszkodowania. Franszyza nie ogranicza wypłaty do swojej wysokości.",
+     "o3": "800 PLN wyszłoby po odjęciu 200 PLN od szkody, czyli przy franszyzie redukcyjnej (udziale własnym potrącanym z każdej szkody). Przy franszyzie integralnej szkodę powyżej progu wypłaca się bez potrąceń.",
+     "o4": "Prawidłowa kwota jest wśród propozycji: przy franszyzie integralnej szkoda 1 000 PLN, wyższa od progu 200 PLN, jest wypłacana w całości, czyli w kwocie 1 000 PLN."
+    },
+    "sources": [
+     {
+      "act": "Wikipedia, hasło „Franszyza” (powołuje: J. Handschke, J. Monkiewicz (red.), Ubezpieczenia. Podręcznik akademicki, Poltext, Warszawa 2010)",
+      "slug": null,
+      "provision": "franszyza integralna (warunkowa) i redukcyjna (bezwarunkowa)",
+      "url": "https://pl.wikipedia.org/wiki/Franszyza",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001783",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązek reinwestycji oznacza, że ubezpieczony, który chce otrzymać odszkodowanie w wartości odtworzeniowej, musi odbudować lub odtworzyć zniszczone mienie, a jeśli tego nie zrobi, traci nadwyżkę ponad wartość rzeczywistą i musi ją zwrócić.",
+    "whyCorrect": "Ubezpieczenie w wartości odtworzeniowej (nowej) daje odszkodowanie bez potrącania zużycia, czyli pozwala odtworzyć mienie w stanie nowym. Ubezpieczony dostaje wtedy więcej, niż wynosi rzeczywista (pomniejszona o zużycie) wartość rzeczy, dlatego OWU zwykle uzależniają wypłatę w tej wartości od reinwestycji – odbudowy, naprawy lub odtworzenia (zakupu) zniszczonego mienia, często w określonym terminie. Jeśli ubezpieczony mienia nie odtworzy, odszkodowanie ogranicza się do wartości rzeczywistej, a gdy wypłacono już pełną kwotę, musi zwrócić nadwyżkę. Wypłata w wartości nowej jest umownym odstępstwem od zasady z art. 824¹ § 1 k.c. (wypłata nie wyższa niż szkoda, o ile nie umówiono się inaczej), a reinwestycja pilnuje, by nadwyżka posłużyła odbudowie mienia, a nie wzbogaceniu się na szkodzie.",
+    "whyOthersWrong": {
+     "o1": "Dowolne „zainwestowanie” odszkodowania (np. na lokacie albo w inne przedsięwzięcie) nie spełnia warunku reinwestycji. Chodzi konkretnie o przeznaczenie pieniędzy na odbudowę lub odtworzenie zniszczonego mienia.",
+     "o3": "To zdanie opisuje tylko możliwy skutek braku reinwestycji, i to nieprecyzyjnie: zwrotowi podlega nadwyżka ponad wartość rzeczywistą mienia, i to dopiero wtedy, gdy mienie nie zostało odtworzone. Sam obowiązek reinwestycji polega na odbudowie mienia, a nie na bezwarunkowym zwrocie części odszkodowania.",
+     "o4": "Rozliczanie odszkodowania na podstawie rachunków za odbudowę to techniczny sposób wypłaty stosowany w niektórych OWU, a nie istota obowiązku reinwestycji. Odszkodowanie nie jest też „proporcjonalne” do kosztów – ustala się je według wartości odtworzeniowej w granicach sumy ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia, hasło „Wartość odtworzeniowa nieruchomości” (sekcja o polisach ubezpieczeniowych)",
+      "slug": null,
+      "provision": "wartość odtworzeniowa w ubezpieczeniach – bez potrącenia zużycia",
+      "url": "https://pl.wikipedia.org/wiki/Warto%C5%9B%C4%87_odtworzeniowa",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Summary: 'traci nadwyżkę ... i musi ją zwrócić' sugeruje, że zawsze jest co zwracać; zwrot dotyczy tylko kwoty już wypłaconej (whyCorrect to wyjaśnia). Cytowane źródła (art. 824[1] § 1, Wikipedia o nieruchomościach) nie potwierdzają samego obowiązku reinwestycji."
+    }
+   }
+  },
+  {
+   "id": "q_001788",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Niedoubezpieczenie ocenia się co do zasady według tego rodzaju wartości, który przyjęto za podstawę sumy ubezpieczenia, więc przy sumie według wartości księgowej brutto sama wyższa wartość nowa nie obniża odszkodowania za szkodę 120 000 zł.",
+    "whyCorrect": "Wartość księgowa brutto to wartość początkowa z ewidencji środków trwałych (z ewentualnymi przeszacowaniami), bez odjęcia amortyzacji, i przyjmujemy, że suma 500 000 zł jej odpowiada, więc niedoubezpieczenia (sumy niższej od wartości mienia) nie ma. Na przykład OWU PZU Doradca każą ustalać wysokość szkody w maszynie ubezpieczonej według wartości księgowej brutto właśnie według tej wartości (§ 50 ust. 1 pkt 2), a szkoda 120 000 zł mieści się w sumie ubezpieczenia. Te same OWU nie obniżają odszkodowania proporcjonalnie, gdy wartość mienia w dniu zawarcia umowy nie przekracza 120% sumy (§ 51 ust. 14 pkt 3) – nawet 530 000 zł to tylko 106% sumy, choć to wartość z dnia szkody. Trzeba jednak sprawdzać konkretną umowę, bo niektóre, zwłaszcza starsze, OWU przy wartości księgowej niższej od odtworzeniowej (nowej) pomniejszały szkodę w tej proporcji.",
+    "whyOthersWrong": {
+     "o1": "Kwota 113 207 zł to wynik zasady proporcji: 120 000 × 500 000 / 530 000. Byłaby właściwa przy sumie ustalonej według wartości odtworzeniowej bez tolerancji niedoubezpieczenia albo przy szczególnej klauzuli OWU, a zwykłe zasady nie porównują sumy księgowej z wartością nową.",
+     "o3": "Pełna wypłata nie wymaga żadnej „sumy prewencyjnej” w umowie. Wynika z tego, że suma ubezpieczenia odpowiada przyjętej podstawie wyceny, czyli wartości księgowej brutto.",
+     "o4": "Maszynę ubezpieczono według wartości księgowej brutto, a nie odtworzeniowej, i pytanie nie daje żadnych podstaw do warunku naprawy w ciągu 30 dni. Terminy naprawy lub odtworzenia mienia określają konkretne OWU (np. w PZU Doradca jest to 12 miesięcy)."
+    },
+    "sources": [
+     {
+      "act": "PZU SA, Ogólne warunki kompleksowego ubezpieczenia PZU Doradca (uchwała nr UZ/333/2020 z 1 grudnia 2020 r., ze zm. UZ/296/2023, UZ/31/2025 i UZ/77/2026 z 27 kwietnia 2026 r.)",
+      "slug": null,
+      "provision": "§ 50 ust. 1 pkt 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1570044",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki kompleksowego ubezpieczenia PZU Doradca (uchwała nr UZ/333/2020 z 1 grudnia 2020 r., ze zm. UZ/296/2023, UZ/31/2025 i UZ/77/2026 z 27 kwietnia 2026 r.)",
+      "slug": null,
+      "provision": "§ 51 ust. 12–14",
+      "url": "https://www.pzu.pl/_fileserver/item/1570044",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów dla małych i średnich przedsiębiorców (uchwała nr UZ/562/2008, ze zm. do UZ/393/2015) – starszy wzorzec, przykład odmiennej zasady",
+      "slug": null,
+      "provision": "§ 23 ust. 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1505268",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001794",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Suma gwarancyjna to określona w umowie ubezpieczenia OC kwota, która stanowi górną granicę odpowiedzialności ubezpieczyciela za szkody wyrządzone osobom trzecim.",
+    "whyCorrect": "W ubezpieczeniu odpowiedzialności cywilnej (OC) ubezpieczyciel zobowiązuje się zapłacić określone w umowie odszkodowanie za szkody wyrządzone osobom trzecim, za które odpowiada ubezpieczający albo ubezpieczony (art. 822 § 1 k.c.). Górną granicę tej odpowiedzialności w OC nazywa się sumą gwarancyjną; w ubezpieczeniach mienia i osobowych mówi się natomiast o sumie ubezpieczenia. Ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK używa tego pojęcia w OC: art. 36 ust. 1 stanowi, że odszkodowanie z OC posiadaczy pojazdów wypłaca się „do ustalonej w umowie ubezpieczenia wysokości sumy gwarancyjnej”, i określa jej minimalne kwoty. Także art. 15 tej ustawy mówi o „granicach sumy gwarancyjnej ubezpieczenia obowiązkowego odpowiedzialności cywilnej”.",
+    "whyOthersWrong": {
+     "o2": "Zabezpieczenie, którego ubezpieczyciel żąda od klienta przy wystawianiu gwarancji ubezpieczeniowej (np. weksel, kaucja), chroni ubezpieczyciela na wypadek wypłaty z gwarancji i nie jest sumą gwarancyjną. Także przy samej gwarancji sumą gwarancyjną nazywa się najwyższą kwotę, do której odpowiada gwarant (tego określenia używa np. art. 23 ust. 4 ustawy o ubezpieczeniach obowiązkowych), a nie zabezpieczenie żądane od klienta.",
+     "o3": "W ubezpieczeniach wypadkowych (NNW), które są ubezpieczeniami osobowymi, ubezpieczyciel wypłaca umówioną sumę pieniężną (art. 805 § 2 pkt 2 k.c.), a górną granicę jego odpowiedzialności nazywa się sumą ubezpieczenia, a nie gwarancyjną.",
+     "o4": "Jedna z podanych definicji jest poprawna: kwota z umowy OC stanowiąca górną granicę odpowiedzialności ubezpieczyciela to właśnie suma gwarancyjna."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 2 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 36 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 15 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 23 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Drobne, bez wpływu na poprawność: w uzasadnieniu błędnej odpowiedzi o NNW przytoczono z art. 805 § 2 pkt 2 k.c. tylko 'umówioną sumę pieniężną' (przepis wymienia też rentę i inne świadczenie)."
+    }
+   }
+  },
+  {
+   "id": "q_001807",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie budynku w wartości rzeczywistej oznacza, że przy szkodzie całkowitej odszkodowanie odpowiada kosztowi odbudowy pomniejszonemu o zużycie techniczne budynku.",
+    "whyCorrect": "Wartość rzeczywista to wartość budynku w stanie nowym (koszt jego odbudowy) pomniejszona o stopień zużycia technicznego. Taką definicję zawiera np. art. 70 ust. 2 pkt 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK dla obowiązkowego ubezpieczenia budynków rolniczych: przez wartość rzeczywistą rozumie się „wartość w stanie nowym w dniu zawarcia umowy, pomniejszoną o stopień zużycia budynku rolniczego”. Art. 68 ust. 1 pkt 2 tej ustawy dodaje, że przy szkodzie liczonej według kosztorysu i sumie ustalonej według wartości rzeczywistej uwzględnia się również faktyczne zużycie budynku od dnia rozpoczęcia odpowiedzialności ubezpieczyciela do dnia powstania szkody. Dobrowolne ubezpieczenia budynków stosują w OWU to samo pojęcie. Przy szkodzie całkowitej odszkodowanie pozwala więc odbudować obiekt, ale z potrąceniem zużycia – resztę kosztów budowy nowego budynku ubezpieczony pokrywa sam.",
+    "whyOthersWrong": {
+     "o2": "Odbudowa w stanie nowym, bez potrącania zużycia, to cecha ubezpieczenia w wartości odtworzeniowej (nowej), a nie w wartości rzeczywistej.",
+     "o3": "Wartość księgowa brutto (wartość początkowa z ewidencji środków trwałych) to odrębna podstawa ustalania sumy ubezpieczenia, stosowana głównie przez firmy. Nie jest to wartość rzeczywista, która opiera się na koszcie odbudowy pomniejszonym o zużycie techniczne.",
+     "o4": "Cena rynkowa zależy od lokalizacji, gruntu i sytuacji na rynku nieruchomości, a nie od kosztu odbudowy. Wartość rzeczywista budynku opiera się na koszcie odbudowy pomniejszonym o zużycie, a nie na cenie sprzedaży."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 70 ust. 2 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 68 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wikipedia, hasło „Wartość odtworzeniowa nieruchomości” (sekcja o polisach ubezpieczeniowych)",
+      "slug": null,
+      "provision": "wartość odtworzeniowa w ubezpieczeniach – bez potrącenia zużycia",
+      "url": "https://pl.wikipedia.org/wiki/Warto%C5%9B%C4%87_odtworzeniowa",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

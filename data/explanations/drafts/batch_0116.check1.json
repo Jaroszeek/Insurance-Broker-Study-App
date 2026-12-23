@@ -1,0 +1,85 @@
+{
+ "batch": 116,
+ "results": [
+  {
+   "id": "q_001110",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Rozporządzenie MI z 12.04.2002 (WT) utraciło moc 20.09.2026 (ELI DU/2022/1225: NOT_IN_FORCE, repealDate 2026-09-21); od 1.12.2026 obowiązuje rozporządzenie MFiG z 20.11.2026 (Dz.U. 2026 poz. 1579). Wyjaśnienie błędnej odpowiedzi opisuje akt z 2002 r. jako obowiązujący ('dotyczy projektowania...') i podaje go jako źródło (§ 2 ust. 1) sprawdzone 16.12.2026. Odpowiedź o2 pozostaje poprawna (w nowym akcie brak słów 'termowizj'/'podczerw').",
+   "suggestedFix": "whyOthersWrong.o3: 'Rozporządzenie z 12 kwietnia 2002 r. utraciło moc 20 września 2026 r.; od 1 grudnia 2026 r. warunki techniczne budynków określa rozporządzenie Ministra Finansów i Gospodarki z 20 listopada 2026 r. (Dz.U. 2026 poz. 1579). Akt z 2002 r. nie nakazywał badań termowizyjnych i nowy też tego nie robi (stare przepisy mogą być jeszcze stosowane przejściowo do niektórych inwestycji). Okresowe kontrole instalacji wynikają z art. 62 Prawa budowlanego, który nie wymaga termowizji.' W sources zastąpić URL aktu z 2002 r. / dodać https://eli.gov.pl/eli/DU/2026/1579 i zaktualizować notes; rozważyć lawChangeSuspected=true z notą (klucz bez zmian)."
+  },
+  {
+   "id": "q_001121",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o3 błędnie utożsamia opisane 'współubezpieczenie własnego majątku przez kilku przedsiębiorców' z ubezpieczeniem wzajemnym. TUW (art. 102 u.d.u.r.) to odrębny, licencjonowany zakład ubezpieczeń, a współubezpieczenie oznacza podział jednego ryzyka między kilku ubezpieczycieli; przedsiębiorcy nie są ubezpieczycielami.",
+   "suggestedFix": "o3: 'Współubezpieczenie to podział jednego ryzyka między kilku ubezpieczycieli, a nie sposób, w jaki firma sama ponosi swoje szkody. Wspólne przedsięwzięcie kilku firm rozkłada ryzyko na grupę (tak jak np. w towarzystwie ubezpieczeń wzajemnych), podczas gdy w pytaniu o samoubezpieczenie chodzi o zatrzymanie ryzyka przez jedno przedsiębiorstwo.'"
+  },
+  {
+   "id": "q_001144",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "HAZID 'przegląda wszystkie możliwe zagrożenia' to lekkie przejaskrawienie. Podane źródła nie definiują HAZID (en.wikipedia tylko go wymienia); odpowiedź mimo to jednoznaczna.",
+   "suggestedFix": "'przegląda możliwie pełny zakres zagrożeń'."
+  },
+  {
+   "id": "q_001159",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001236",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Przykład NAIC przy 'Moral Hazard' (mniejsza dbałość, bo ubezpieczyciel zapłaci) odpowiada temu, co wyjaśnienie nazywa hazardem motywacyjnym. Podział przyjęty w wyjaśnieniu jest zgodny z polską terminologią egzaminacyjną.",
+   "suggestedFix": "Opcjonalnie dodać, że w ekonomii i części literatury angielskiej 'moral hazard' rozumie się szerzej."
+  },
+  {
+   "id": "q_001251",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001275",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001313",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001318",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong.o1 twierdzi bezwarunkowo, że rysunek zagrożeń na planie to nie mapa ryzyka i że mapa ryzyka nie pokazuje położenia miejsc. To nieprawda jako twierdzenie ogólne: istnieją przestrzenne mapy ryzyka (np. mapy ryzyka powodziowego z Prawa wodnego).",
+   "suggestedFix": "o1: 'W zarządzaniu ryzykiem, o które tu chodzi, mapa ryzyka porządkuje zdarzenia według prawdopodobieństwa i skutków, a nie według położenia na planie obiektu. Nazwy tej używa się też dla map geograficznych (np. map ryzyka powodziowego), ale to inne narzędzie niż mapa ryzyka przedsiębiorstwa.' W whyCorrect zachować zastrzeżenie 'w zarządzaniu ryzykiem'."
+  },
+  {
+   "id": "q_001324",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "batch": 79,
+ "questions": [
+  {
+   "id": "q_000735",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Ubezpieczenie kredytu kupieckiego chroni sprzedawcę przed brakiem zapłaty za towary lub usługi sprzedane z odroczonym terminem płatności, gdy kupujący stanie się niewypłacalny, i co do zasady nie pokrywa jako odszkodowania kar umownych, odsetek ani dodatkowych kosztów sprzedawcy, np. transportu.",
+    "whyCorrect": "Kredyt kupiecki to odroczony termin zapłaty, który sprzedawca daje kupującemu za dostarczony towar lub usługę. Jego ubezpieczenie (ubezpieczenie należności handlowych) należy do grupy 14 działu II, czyli ubezpieczeń kredytu, w tym ogólnej niewypłacalności (załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Przykładowo OWU KUKE „Europolisa” (OWU to ogólne warunki ubezpieczenia) obejmują ryzyko całkowitego lub częściowego braku zapłaty należności, jeśli wynika on z prawnie stwierdzonej niewypłacalności kontrahenta (np. ogłoszenia upadłości), z faktycznie stwierdzonej niewypłacalności (bezskutecznej egzekucji) albo z braku zapłaty przez 90 dni od zgłoszenia sprawy do windykacji (§ 3 ust. 2); w pytaniu słowo „niewypłacalność” obejmuje w uproszczeniu także taki przedłużający się brak zapłaty, który OWU nazywają „opóźnieniem”. Te same OWU wyłączają tzw. należności uboczne: kary umowne, odsetki ustawowe i za opóźnienie, odszkodowania za zwłokę, a także różnice kursowe i koszty przelewów (§ 4 pkt 3–5). Jako odszkodowanie ubezpieczyciel pokrywa więc stratę na samej należności z faktury za towar lub usługę, gdy dłużnik nie płaci z tych powodów, a kar i odsetek nie pokrywa (koszty windykacji, czyli dochodzenia długu, oraz koszty sądowe w razie sporu z dłużnikiem rozliczają osobne postanowienia tych OWU, w określonych granicach – § 12).",
+    "whyOthersWrong": {
+     "o2": "Kary umowne i odsetki to należności uboczne, które OWU ubezpieczenia należności wyłączają z ochrony (np. § 4 pkt 3 OWU KUKE „Europolisa”). Ubezpieczyciel pokrywa należność główną, a nie dodatkowe roszczenia sprzedawcy wobec dłużnika.",
+     "o3": "Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane.",
+     "o4": "To ten sam zbyt szeroki zakres, tylko bez słowa „wyłącznie”. Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia krótkoterminowych należności – Europolisa, KUKE S.A. (Uchwała Nr 311/P/2020 z 10.12.2020 r., ze zmianami z Uchwały Nr 82/P/2023 z 27.02.2023 r.; wersja „Luty 2023 r.”)",
+      "slug": null,
+      "provision": "§ 1 (definicje „Należność”, „Szkoda”), § 2 ust. 1, § 3 ust. 1 i 2, § 4 pkt 3–5 i 15, § 12",
+      "url": "https://api.kuke.com.pl/file/download/03671417-8d32-11ee-975e-00abcd082070",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupa 14",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Usunięto zbyt szerokie twierdzenie, że żadne inne koszty nie są pokrywane: w streszczeniu dodano „co do zasady” i „jako odszkodowania”, a w uzasadnieniu wskazano osobne rozliczanie kosztów windykacji i sądowych (§ 12 OWU, sprawdzone w PDF); dodano § 12 do źródła. Odpowiedź bez zmian."
+  }
+ ]
+}

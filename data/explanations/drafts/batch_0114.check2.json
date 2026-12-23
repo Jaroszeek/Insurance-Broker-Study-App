@@ -1,0 +1,7 @@
+{"batch": 114, "results": [
+ {"id": "q_001131", "ok": true, "severity": "none", "answerUncertain": false, "problems": "none", "suggestedFix": ""},
+ {"id": "q_001141", "ok": true, "severity": "none", "answerUncertain": false, "problems": "none", "suggestedFix": ""},
+ {"id": "q_001180", "ok": true, "severity": "none", "answerUncertain": false, "problems": "none", "suggestedFix": ""},
+ {"id": "q_001210", "ok": false, "severity": "major", "answerUncertain": false, "problems": "Błędny przepis: franszyza redukcyjna 300 zł jest w § 4 ust. 8 OWU mienia od wszystkich ryzyk PZU, a nie w § 6 ust. 8 (§ 6 to wyłączenia odpowiedzialności). Błąd w whyCorrect i w sources[].provision.", "suggestedFix": "whyCorrect: „§ 6 ust. 8 OWU PZU” zastąpić „§ 4 ust. 8 OWU PZU”; w sources provision dla PZU: „§ 2 pkt 60; § 4 ust. 8; § 7 ust. 1 pkt 2 lit. a; § 19 ust. 13 pkt 1”."},
+ {"id": "q_001276", "ok": false, "severity": "major", "answerUncertain": false, "problems": "whyCorrect: tolerancja 120% z § 19 ust. 13 pkt 3 OWU PZU dotyczy wartości przedmiotu ubezpieczenia w dniu zawarcia umowy. Tekst pomija ten warunek i odnosi próg do wartości 26 mln zł oszacowanej po szkodzie, co sugeruje, że bada się ją na dzień szkody.", "suggestedFix": "Nawias: „(10% przy mieniu ubezpieczonym w wartości odtworzeniowej, § 16 ust. 2 OWU Chubb; w OWU PZU wartość w dniu zawarcia umowy nieprzekraczająca 120% sumy ubezpieczenia, § 19 ust. 13 pkt 3)”, a zdanie zakończyć: „więc przy założeniu, że wartość hali w dniu zawarcia umowy była taka sama, proporcja ma zastosowanie”."}
+]}

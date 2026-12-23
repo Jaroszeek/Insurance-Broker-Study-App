@@ -1,0 +1,85 @@
+{
+ "batch": 138,
+ "results": [
+  {
+   "id": "q_001261",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "1) Błędny przepis: odpowiedzialność deliktowa w związku z realizacją robót to § 9 ust. 1 OWU Warty C8392, nie § 11 ust. 1 (§ 11 to terytorialny zakres ochrony); tak samo w sources. 2) Odrzucenie opcji o sumie ubezpieczenia jest przedstawione jako pewne, a jest sporne: § 7 ust. 2 pkt 1 każe ustalać sumę robót jako Wartość odtworzeniową (O) na podstawie Kontraktu, a § 2 definiuje ją jako koszty odtworzenia mienia. Zdanie 'Nie jest to więc wycena kosztu odbudowy gotowego obiektu' przeczy tej definicji. Klucz KNF (cross liability) jest nadal najlepszą odpowiedzią, ale pytanie powinno być do sprawdzenia.",
+   "suggestedFix": "Zmienić '(§ 11 ust. 1)' na '(§ 9 ust. 1)' w whyCorrect i sources. o3, np.: 'Ta odpowiedź jest bliska praktyce, bo OWU Warty określają sumę dla robót jako wartość odtworzeniową, ale ustaloną na podstawie kontraktu i obejmującą m.in. materiały, maszyny do zamontowania, robociznę, transport i opłaty (§ 7 ust. 2 pkt 1). Punktem odniesienia jest więc pełna wartość kontraktu, a nie osobno wyceniony istniejący obiekt; za najtrafniejsze uznaje się stwierdzenie o odpowiedzialności wzajemnej.'"
+  },
+  {
+   "id": "q_001262",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001265",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Ostatnie zdanie whyCorrect jest nieprecyzyjne: 'posiadacz pojazdu zarejestrowanego w Polsce musi mieć ochronę przez cały okres rejestracji' pomija wyjątki z art. 23 ust. 1a (pojazdy historyczne, ryzyko umiejscowione w innym państwie UE), a 'pojazd zarejestrowany w innym państwie podlega systemowi ubezpieczeń tamtego państwa' myli: dla pojazdów zarejestrowanych za granicą polski obowiązek OC trwa przez cały czas ich pobytu w Polsce (art. 23 ust. 1a zd. 2; por. art. 27 ust. 1 pkt 3). Odpowiedź (rozwiązanie umowy, art. 33 pkt 7) poprawna.",
+   "suggestedFix": "Zastąpić ostatnie zdanie: 'Od tej chwili dotychczasowa umowa przestaje chronić, więc nie trzeba jej wypowiadać. Pojazd zarejestrowany za granicą, dopóki przebywa w Polsce, nadal musi być objęty ubezpieczeniem OC (art. 23 ust. 1a), ale nie na podstawie rozwiązanej umowy.'"
+  },
+  {
+   "id": "q_001267",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001270",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001272",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001274",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001281",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Regułę z art. 827 § 1 k.c. o winie umyślnej podano jako bezwzględną ('działa art. 827 § 1: ubezpieczyciel jest wolny od odpowiedzialności'; 'wina umyślna – nie'), a art. 827 § 2 k.c. pozwala w ubezpieczeniu OC ustalić inne zasady. Ustawa nie obejmuje szkód umyślnych z mocy prawa, ale nie wynika z niej bezwzględny zakaz. Odpowiedź poprawna.",
+   "suggestedFix": "W whyCorrect: 'Szkód umyślnych art. 11 ust. 2 nie wymienia, więc co do zasady stosuje się art. 827 § 1 k.c.: ubezpieczyciel nie odpowiada za szkodę wyrządzoną umyślnie (art. 827 § 2 k.c. pozwala w ubezpieczeniu OC ustalić inne zasady).' W o1 i o3 dodać 'co do zasady' / 'z mocy ustawy'."
+  },
+  {
+   "id": "q_001283",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001290",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "W uzasadnieniu opcji o progu przychodu zdanie 'zakaz z art. 44b ust. 1 dotyczy każdego doradcy podatkowego bez ochrony ubezpieczeniowej' jest błędne: zakaz dotyczy braku ochrony wynikającej z niedopełnienia obowiązku. Art. 44 ust. 3 nakłada obowiązek tylko na część doradców (i na podmioty ich zatrudniające), więc np. doradca zatrudniony bez obowiązku własnej polisy nie jest objęty zakazem. Odpowiedź poprawna.",
+   "suggestedFix": "o3: 'Ustawa nie przewiduje żadnego progu przychodu (np. 100 tys. zł); każdy doradca, który nie dopełnił ciążącego na nim obowiązku ubezpieczenia, nie może wykonywać czynności doradztwa w okresie braku ochrony (art. 44b ust. 1).'"
+  }
+ ]
+}

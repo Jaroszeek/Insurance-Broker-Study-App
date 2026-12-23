@@ -1,0 +1,45 @@
+{
+ "batch": 82,
+ "results": [
+  {
+   "id": "q_000734",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Tekst wyjaśnienia i odpowiedź o2 są poprawne (art. 509, 516, 353^1 KC; KSR pkt 3.4; hasła GUS sprawdzone). Błędny jest proponowany status key_disputed i klucz o1: to błąd mapowania w danych, nie błąd KNF. Arkusz 2020-02-04 I pyt. 97 (skan s. 22): klucz C = 'faktoring pełny, właściwy, bez regresu' = o2. Warianty arkuszy z '„z regresu,”' nie pasują dokładnie, a zachłanne dopasowanie w map_options (scripts/merge_questions.py) przypisało literze A id o2, więc C trafiło na o1. Drobne: adres https://eli.gov.pl/eli/DU/1964/93 zwraca dziś HTTP 500 (błąd serwera ELI; dotyczy całego projektu).",
+   "suggestedFix": "Bez zmian w tekście. Poprawić dane: optionOrder w wystąpieniach 2020-2023 ma być [o3,o4,o2,o1], officialOptionId i currentOptionId = o2 (to naprawa błędu importu, nie nadpisanie klucza KNF), status confirmed. Naprawić map_options (najpierw wszystkie dopasowania dokładne, potem najlepsze przybliżone) i sprawdzić inne pytania pod tym kątem."
+  },
+  {
+   "id": "q_000758",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Drobne: adres https://eli.gov.pl/eli/DU/1964/93 zwraca dziś HTTP 500 (błąd serwera ELI; dotyczy całego projektu).",
+   "suggestedFix": "Opcjonalnie zmienić url źródeł KC na https://eli.gov.pl/eli/DU/2026/795 (działa)."
+  },
+  {
+   "id": "q_000817",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Drobne: adres https://eli.gov.pl/eli/DU/1964/93 zwraca dziś HTTP 500 (błąd serwera ELI; dotyczy całego projektu).",
+   "suggestedFix": "Opcjonalnie zmienić url źródeł KC na https://eli.gov.pl/eli/DU/2026/795 (działa)."
+  },
+  {
+   "id": "q_000822",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Drobne: adres https://eli.gov.pl/eli/DU/1964/93 zwraca dziś HTTP 500 (błąd serwera ELI; dotyczy całego projektu).",
+   "suggestedFix": "Opcjonalnie zmienić url źródeł KC na https://eli.gov.pl/eli/DU/2026/795 (działa)."
+  },
+  {
+   "id": "q_000860",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Drobne: adres https://eli.gov.pl/eli/DU/1964/93 zwraca dziś HTTP 500 (błąd serwera ELI; dotyczy całego projektu).",
+   "suggestedFix": "Opcjonalnie zmienić url źródeł KC na https://eli.gov.pl/eli/DU/2026/795 (działa)."
+  }
+ ]
+}

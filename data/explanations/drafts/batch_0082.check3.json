@@ -1,0 +1,13 @@
+{
+ "batch": 82,
+ "results": [
+  {
+   "id": "q_000734",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Tekst wyjaśnienia i odpowiedź o2 są poprawne i kompletne (art. 353¹, 509 § 1, 516 KC w bibliotece; projekt KSR pkt 3.4 lit. a i b oraz hasła GUS 1604/1605 pobrane i zgodne; adresy źródeł działają; brak odwołań do liter). Błędny jest proponowany status key_disputed i klucz o1: to błąd mapowania opcji w danych, nie błąd KNF. Skan 2020-02-04 zest. I pyt. 97: C = 'faktoring pełny, właściwy, bez regresu' = o2. Opcja A ma literówkę 'z regresu', a zachłanne dopasowanie w map_options (scripts/merge_questions.py) przypisało jej o2, więc C trafiło na o1. data/questions_merged.json nadal ma officialOptionId=o1. Przy obecnym statusie uczeń zobaczyłby nieprawdziwą informację, że klucz KNF jest błędny.",
+   "suggestedFix": "Tekstu nie zmieniać. Naprawić map_options (najpierw wszystkie dopasowania dokładne, potem przybliżone), przebudować questions_merged.json (optionOrder wystąpień 2020-2023: [o3,o4,o2,o1], officialOptionId=o2 - naprawa błędu importu), usunąć werdykt key_disputed, status confirmed; sprawdzić inne pytania pod tym samym kątem."
+  }
+ ]
+}

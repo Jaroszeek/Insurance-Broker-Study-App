@@ -1,0 +1,510 @@
+{
+ "batch": 127,
+ "questions": [
+  {
+   "id": "q_001166",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Klucz KNF (ryzyko handlowe) odpowiada standardowej klasyfikacji w ubezpieczeniu kredytu kupieckiego: przewlekła zwłoka = niewypłacalność domniemana = ryzyko handlowe (poradnik PARP/Coface, s. 68–69: „Opisane w tej części zdarzenia zaliczamy do tzw. ryzyka handlowego z jednym wyłączeniem. Ryzykiem handlowym nie będzie zwłoka w zapłacie należności przez podmiot, który nie podlega prawu upadłościowemu”). Writer wybrał „handlowe i niehandlowe”, opierając się na tym, że rozporządzenie z 2024 r. (obowiązuje od 20.08.2024, sprawdzone w API ELI: IN_FORCE; zastąpiło rozporządzenie MF z 7.05.2010, t.j. Dz.U. 2020 poz. 2233, które miało ten sam podział) umieszcza opóźnienie dłużnika publicznego w ryzyku politycznym (§ 3 pkt 1–2). To trafna uwaga, ale dotyczy wyjątku zależnego od statusu dłużnika i tylko ubezpieczeń gwarantowanych przez Skarb Państwa; dlatego pewność średnia, a nie wysoka. Stan prawny w dniu egzaminu (2024-07-02, rozporządzenie z 2010 r.) i dziś jest w tym zakresie taki sam. Nowelizacja ustawy DU/2026/1668 (w życie 2026-12-26) nie zmienia definicji ryzyk, które są w rozporządzeniu. Rozporządzenia nie ma w bibliotece; przeczytano je w API ELI Sejmu.",
+   "explanation": {
+    "summary": "Przewlekła zwłoka, czyli długotrwały brak zapłaty przez kontrahenta po terminie płatności, należy w ubezpieczeniach kredytu do ryzyka handlowego.",
+    "whyCorrect": "W ubezpieczeniu należności od kontrahentów przewlekła zwłoka, czyli przedłużający się brak zapłaty po terminie, jest jednym ze zdarzeń, które wywołują szkodę. Ogólne warunki ubezpieczenia KUKE GAP (§ 3 ust. 3) wymieniają „opóźnienie (przewlekłą zwłokę) Kontrahenta w zapłacie Należności” wprost wśród zdarzeń określanych jako ryzyko handlowe, czyli związane z samym dłużnikiem. Podobnie rozporządzenie z 26 lipca 2024 r., wydane na potrzeby ubezpieczeń eksportowych gwarantowanych przez Skarb Państwa, zalicza do ryzyka handlowego opóźnienie w spełnieniu świadczenia przez dłużnika prywatnego i jego ewentualnego prywatnego poręczyciela lub gwaranta (§ 2 pkt 2). Ryzyko niehandlowe (polityczne) obejmuje natomiast m.in. decyzje władz, moratorium płatnicze, blokadę transferu pieniędzy czy wojnę.",
+    "whyOthersWrong": {
+     "o1": "Takie ryzyko istnieje i jest jednym z podstawowych zagrożeń, przed którymi chroni ubezpieczenie należności. Przewlekłą zwłokę wymieniają wprost np. OWU KUKE GAP (§ 3 ust. 3).",
+     "o2": "Ryzyko niehandlowe (polityczne) wiąże się przede wszystkim z działaniami władz i siłą wyższą, a zwykła zwłoka wynika z sytuacji lub postępowania dłużnika. Do ryzyka politycznego trafiają szczególne przypadki, np. opóźnienie dłużnika publicznego albo dłużnika z publicznym poręczycielem lub gwarantem (§ 3 pkt 1 i 2 rozporządzenia z 2024 r.).",
+     "o3": "Zasadą jest zaliczanie przewlekłej zwłoki do ryzyka handlowego. O kwalifikacji politycznej w szczególnych przypadkach przesądza publiczny status dłużnika lub poręczyciela albo przyczyna polityczna opóźnienia w transferze pieniędzy (§ 3 pkt 1, 2 i 6 rozporządzenia), więc są to wyjątki, a nie podwójna natura samej przewlekłej zwłoki."
+    },
+    "sources": [
+     {
+      "act": "KUKE S.A., Ogólne warunki ubezpieczenia nadwyżkowego krótkoterminowych należności – KUKE GAP (uchwała Zarządu nr 337/P/2025 z 8.12.2025 r.)",
+      "slug": null,
+      "provision": "§ 3 ust. 3 i 4",
+      "url": "https://api.kuke.com.pl/file/download/6e1b8da4-fbbd-11f0-9601-00abcd082070",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Technologii z dnia 26 lipca 2024 r. w sprawie określenia definicji ryzyka handlowego, politycznego i nierynkowego (Dz.U. 2024 poz. 1174)",
+      "slug": null,
+      "provision": "§ 2 pkt 2, § 3 pkt 1, 2, 5, 6 i 9",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1174/text.html",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_correct",
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (KUKE GAP § 3 ust. 3 i rozp. DU/2024/1174 §§ 2-3 zweryfikowane; drobna parafraza 'przyczyna polityczna' dla § 3 pkt 6 nie zmienia kwalifikacji)."
+    }
+   }
+  },
+  {
+   "id": "q_001169",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Specjalistyczne ubezpieczenie środowiskowe obejmuje także zanieczyszczenia powstające stopniowo, a nie tylko nagłe i przypadkowe, jak zwykłe ubezpieczenie OC działalności.",
+    "whyCorrect": "Zwykłe ubezpieczenie OC działalności wyłącza szkody wynikłe z zanieczyszczenia albo, po dokupieniu klauzuli, obejmuje je tylko wtedy, gdy przyczyna była nagła, niespodziewana i niezależna od woli ubezpieczającego (np. klauzula 10 OWU OC Chubb I/2026). Ubezpieczenie środowiskowe wypełnia tę lukę: obejmuje także zanieczyszczenia stopniowe, czyli powolne przenikanie substancji do gruntu lub wód przez dłuższy czas. Karta produktu Chubb wymienia ochronę „w przypadku nagłego, stopniowego i przypadkowego zanieczyszczenia”. OWU PPL I/2026 definiują stan zanieczyszczenia szeroko, m.in. jako wyciek, przeciek lub przedostanie się substancji do gruntu (pkt 2.14), bez wymogu nagłości. Dlatego szkody wynikłe ze stopniowej emisji zanieczyszczeń do gruntu spowodowanej działalnością ubezpieczonego są co do zasady objęte ochroną.",
+    "whyOthersWrong": {
+     "o1": "Koszty oczyszczenia własnego terenu to jeden z głównych elementów ubezpieczenia środowiskowego. OWU PPL Chubb w Sekcji 1 (pkt 3.1) pokrywają własne koszty działań naprawczych przy zanieczyszczeniu powstałym w ubezpieczonej lokalizacji lub pod nią. Ustawowa definicja szkody w powierzchni ziemi (zanieczyszczenie gleby lub ziemi, art. 6 pkt 11 lit. c ustawy o zapobieganiu szkodom w środowisku i ich naprawie) nie zależy od tego, do kogo należy grunt.",
+     "o2": "Szkody wyrządzone przez produkty wprowadzone do obrotu to zakres ubezpieczenia OC za produkt, a ubezpieczenia środowiskowe je wyłączają. OWU PPL Chubb (pkt 9.2) pozwalają odmówić wypłaty, gdy szkodę wyrządziły produkty wyprodukowane, sprzedane, dystrybuowane lub dostarczone przez ubezpieczonego.",
+     "o4": "Szkoda w gatunkach chronionych i chronionych siedliskach przyrodniczych to ustawowy rodzaj szkody w środowisku (art. 6 pkt 11 lit. a ustawy o zapobieganiu szkodom w środowisku i ich naprawie), a polisy środowiskowe obejmują koszty jej naprawy. OWU PPL Chubb zaliczają faunę, florę i ich siedliska do „środowiska” (pkt 2.11), a karta produktu wymienia „szkody w różnorodności biologicznej”."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce, Ogólne warunki ubezpieczenia z tytułu zanieczyszczenia środowiska naturalnego (PPL I/2026), obowiązujące od 13.02.2026",
+      "slug": null,
+      "provision": "pkt 2.11, pkt 2.14, pkt 3.1 (Sekcja 1), pkt 9.2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/products/environmental-liability/documents/pdf/ogolne-warunki-ubezpieczenia-ppl.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb, karta produktu „Ubezpieczenie z tytułu zanieczyszczenia środowiska naturalnego” (CPL)",
+      "slug": null,
+      "provision": "Kluczowa ochrona ubezpieczeniowa; Główne wyłączenia",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/products/environmental-liability/documents/pdf/chubb-cpl_factsheet_pl.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce, Ogólne warunki ubezpieczenia odpowiedzialności cywilnej (I/2026), obowiązujące od 13.02.2026",
+      "slug": null,
+      "provision": "§ 4 ust. 2 pkt 10; Załącznik nr 1, klauzula 10",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/products/liability-insurance/documents/pdf/ogolne-warunki-ubezpieczenia-oc.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 13 kwietnia 2007 r. o zapobieganiu szkodom w środowisku i ich naprawie",
+      "slug": "ustawa_szkody_w_srodowisku",
+      "provision": "art. 6 pkt 11 lit. a i c",
+      "url": "https://eli.gov.pl/eli/DU/2007/493",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (odpowiedź oparta na OWU i karcie produktu Chubb; zapisy zweryfikowane w PDF)."
+    }
+   }
+  },
+  {
+   "id": "q_001170",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Taryfy i wysokość składek we wszystkich ubezpieczeniach obowiązkowych, także w OC przedsiębiorców usługowo prowadzących księgi rachunkowe, ustala sam zakład ubezpieczeń.",
+    "whyCorrect": "Obowiązek zawarcia umowy OC przez przedsiębiorców usługowo prowadzących księgi rachunkowe wynika z art. 76h ust. 1 ustawy o rachunkowości. Szczegóły tego ubezpieczenia określa rozporządzenie Ministra Finansów z 6 listopada 2014 r. Jest to więc ubezpieczenie obowiązkowe w rozumieniu art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK, czyli ubezpieczenie wynikające z przepisów odrębnej ustawy. Zgodnie z art. 8 ust. 1 tej ustawy taryfy oraz wysokość składek za ubezpieczenia obowiązkowe ustala zakład ubezpieczeń. Rozporządzenie określa tylko zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (10 000 euro na jedno zdarzenie, § 4 ust. 1), a nie składki.",
+    "whyOthersWrong": {
+     "o1": "Komisja Nadzoru Finansowego nadzoruje zakłady ubezpieczeń, ale nie ustala im taryf. W ubezpieczeniach obowiązkowych taryfy ustala zakład ubezpieczeń (art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych).",
+     "o2": "Minister właściwy do spraw instytucji finansowych wydaje rozporządzenie określające zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (art. 76h ust. 2 ustawy o rachunkowości), ale nie ustala taryf. Te według art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych należą do zakładu ubezpieczeń.",
+     "o4": "Przepisy nie przyznają żadnemu stowarzyszeniu biur rachunkowych prawa do ustalania taryf. W ubezpieczeniach obowiązkowych ustala je zakład ubezpieczeń (art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 4, art. 8 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 76h ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 6 listopada 2014 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorców wykonujących działalność z zakresu usługowego prowadzenia ksiąg rachunkowych",
+      "slug": "rozp_2014_1616",
+      "provision": "§ 1, § 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2014/1616",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001175",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Writer wybrał kary administracyjne, ale oba sprawdzone aktualne OWU cyber (Warta C8401 od 17.05.2026, Chubb 2.2 z 13.02.2026) obejmują kary administracyjne w granicach dopuszczalnych przez prawo (Warta § 3 ust. 2 pkt 6; Chubb pkt 3.16 i 3.31), więc nie są one elementem, którego polisa „co do zasady nie obejmuje”. Ubezpieczalność kar Prezesa UODO nie jest w Polsce wprost uregulowana. Zastrzeżenie: zgubienie lub kradzież laptopa z danymi osobowymi może być „Naruszeniem danych” (Warta § 2 ust. 21 obejmuje kradzież i utratę danych osobowych), więc polisa cyber pokryje wtedy koszty reakcji (powiadomienia, informatyka śledcza) i odpowiedzialność wobec osób trzecich. Nie pokrywa natomiast samego sprzętu ani odtworzenia danych utraconych wraz ze sprzętem (koszty odzyskania danych tylko po Naruszeniu bezpieczeństwa, wyłączenia szkód w mieniu). Odpowiedź KNF opiera się na tym rozróżnieniu; stąd pewność średnia. Pytanie nie zależy od zmian prawa.",
+   "explanation": {
+    "summary": "Typowe ubezpieczenie cyber chroni przed skutkami incydentów związanych z danymi i systemami, ale nie pokrywa samego utraconego sprzętu ani co do zasady odtworzenia danych przepadłych tylko dlatego, że zaginął lub uległ zniszczeniu nośnik.",
+    "whyCorrect": "Koszty odzyskania danych są w polisie cyber powiązane z incydentem bezpieczeństwa, a nie z samą fizyczną utratą urządzenia. W OWU Warty C8401 są pokrywane, gdy poniesiono je w wyniku „Naruszenia bezpieczeństwa” (§ 3 ust. 2 pkt 4), czyli m.in. nieuprawnionego dostępu do systemu, ataku blokującego dostęp (DoS) lub złośliwego oprogramowania (§ 2 ust. 20). Te same OWU wyłączają utratę i kradzież rzeczy materialnych (§ 4), więc za sam laptop czy telefon polisa nie zapłaci. Trzeba jednak pamiętać, że skutki wycieku danych z utraconego sprzętu, np. powiadomienia i roszczenia osób trzecich, mogą być objęte, bo „Naruszenie danych” obejmuje także ich kradzież i utratę (§ 2 ust. 21), a dokładny zakres zależy od konkretnych OWU.",
+    "whyOthersWrong": {
+     "o1": "Ten koszt jest typowo objęty ochroną. W OWU Warty naruszenie danych obejmuje także nieuprawnione ujawnienie niepublicznych informacji osób trzecich, w tym tajemnic handlowych (§ 2 ust. 9 i 21), a ochrona odpowiedzialności obejmuje koszty roszczeń, czyli m.in. koszty obrony prawnej (§ 3 ust. 2 pkt 5, § 2 ust. 18). Podobnie Chubb obejmuje roszczenia związane z niepublicznymi informacjami korporacyjnymi osób trzecich (pkt 1.5 w związku z pkt 3.28 lit. B).",
+     "o2": "Typowa polisa cyber obejmuje takie kary, choć tylko w granicach, w jakich prawo pozwala je ubezpieczyć. OWU Warty przewidują zwrot zapłaconych kar administracyjnych nałożonych po naruszeniu danych „w zakresie prawnie dopuszczalnym” (§ 3 ust. 2 pkt 6), a OWU Chubb włączają kary administracyjne do odszkodowania w ramach odpowiedzialności za naruszenie prywatności (pkt 3.31). Ograniczenie wynika więc z prawa, a nie z tego, że polisa w ogóle nie przewiduje takiej ochrony.",
+     "o3": "To podstawowy element polisy cyber, czyli koszt reakcji na incydent. OWU Warty wymieniają koszty powiadomienia osób, których dane osobowe zostały naruszone (§ 2 ust. 51 pkt 4), a OWU Chubb koszty zawiadomienia konsumentów wymaganego przepisami o ochronie prywatności (pkt 3.20 lit. C). Obowiązek zawiadomienia takich osób, gdy naruszenie może powodować wysokie ryzyko dla ich praw lub wolności, wynika z art. 34 ust. 1 RODO."
+    },
+    "sources": [
+     {
+      "act": "TUiR „Warta” S.A., Ogólne warunki ubezpieczenia od zagrożeń w cyberprzestrzeni (cyber), symbol C8401, obowiązujące od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 9, 18, 20, 21 i 51 pkt 4; § 3 ust. 2 pkt 4, 5 i 6; § 4 ust. 2 i 24",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Cyber_C8401.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce, Ogólne Warunki Ubezpieczenia Cyber Enterprise Risk Management, wersja 2.2 (OWUCYBMA202602131300, 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "pkt 1.5, pkt 3.19, pkt 3.20 lit. C, pkt 3.28 lit. B, pkt 3.31, pkt 4.8, pkt 4.10",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-cyber.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO)",
+      "slug": "rodo",
+      "provision": "art. 34 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_correct",
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "Tekst zgodny z OWU Warty i Chubb i dostatecznie ostrożny. Sama odpowiedź sporna: skutki utraty danych z utraconego sprzętu mogą być objęte, a ubezpieczalność kar administracyjnych bywa kwestionowana; o4 opiera się na kluczu KNF. Zalecane needs_review."
+    }
+   }
+  },
+  {
+   "id": "q_001176",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W typowym ubezpieczeniu D&O osobą ubezpieczoną może być nie tylko członek zarządu lub rady nadzorczej, lecz także m.in. pracownik na stanowisku kierowniczym (np. compliance officer), główny księgowy oraz, w zakresie odpowiedzialności za ich działania, małżonek i spadkobierca.",
+    "whyCorrect": "Ogólne warunki ubezpieczeń D&O stosują szeroką definicję osoby ubezpieczonej. OWU Elite D&O Chubb (pkt 3.50) obejmują członków władz spółki, prokurentów, określonych pracowników (pkt 3.35) i wprost głównego księgowego, a także małżonka lub konkubenta oraz spadkobiercę w zakresie, w jakim z mocy prawa odpowiadają za działania ubezpieczonego. Podobnie OWU D&O Protect Colonnade obejmują osobę odpowiedzialną za księgi rachunkowe (§ 8 pkt 29 i 30) i chronią współmałżonków oraz spadkobierców (§ 6 ust. 6). Compliance officer, czyli osoba dbająca o zgodność działania spółki z przepisami, jest zwykle ubezpieczony, jeżeli pełni w spółce funkcję kierowniczą (lub, zależnie od OWU, nadzorczą). Pytanie jest sformułowane niezręcznie: słowo „wyłącznie” należy rozumieć tak, że do ochrony może wystarczyć pełnienie jednej z tych ról.",
+    "whyOthersWrong": {
+     "o1": "Compliance officer może być ubezpieczony, zwykle pod warunkiem pełnienia funkcji kierowniczej lub nadzorczej. Ograniczenie ochrony tylko do niego pomija jednak głównego księgowego oraz małżonków i spadkobierców.",
+     "o2": "Główny księgowy jest wprost wymieniony jako osoba ubezpieczona (np. OWU Elite D&O Chubb, pkt 3.50), ale nie jako jedyny. Ubezpieczony może być też pracownik odpowiedzialny za zgodność na stanowisku kierowniczym oraz małżonkowie i spadkobiercy członków władz.",
+     "o3": "Małżonkowie i spadkobiercy są chronieni w zakresie, w jakim odpowiadają za działania ubezpieczonego, np. z majątku wspólnego lub ze spadku. Ta odpowiedź pomija jednak głównego księgowego i osobę odpowiedzialną za zgodność, którzy też mogą być ubezpieczeni."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce, Elite D&O – Ogólne Warunki Ubezpieczenia (wchodzą w życie 15 września 2023 r.)",
+      "slug": null,
+      "provision": "pkt 3.35, pkt 3.50",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/owu-elite-do-202309.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Colonnade Insurance S.A. Oddział w Polsce, D&O Protect – Ogólne warunki ubezpieczenia odpowiedzialności władz spółki (zatwierdzone 18.06.2024, stosowane do umów od 24.06.2024)",
+      "slug": null,
+      "provision": "§ 6 ust. 6, § 8 pkt 29 i 30",
+      "url": "https://www.colonnade.pl/cdn/65b2eb68-cf8e-0106-94e7-7fcbfbaa6c5e/52f65087-cb5e-4247-923d-8cabb6896210/004_OWU_D_O_0502_2026_z.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001178",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Odpowiedzialność hotelu za utratę rzeczy wniesionych przez gościa można objąć ubezpieczeniem OC działalności dopiero po rozszerzeniu zakresu o szkody w mieniu znajdującym się w pieczy lub pod kontrolą ubezpieczonego.",
+    "whyCorrect": "Utrzymujący zarobkowo hotel odpowiada za utratę lub uszkodzenie rzeczy wniesionych przez gościa, chyba że szkoda wynikła z właściwości rzeczy, siły wyższej albo wyłącznie z winy poszkodowanego lub osób z nim związanych (art. 846 § 1 k.c.), a rzeczą wniesioną jest m.in. rzecz znajdująca się w hotelu w czasie pobytu gościa (art. 846 § 2 k.c.). Standardowy zakres OC działalności wyłącza jednak mienie w pieczy lub pod kontrolą ubezpieczonego (np. § 8 pkt 4 OWU OC Warty C7653). Można to zmienić rozszerzeniem: klauzula nr 4 Warty obejmuje szkody rzeczowe w takim mieniu, a szkoda rzeczowa to według tych OWU także utrata rzeczy (§ 2 pkt 14). Zakres klauzul trzeba jednak sprawdzić, bo np. klauzula 7 OWU OC Chubb obejmuje tylko uszkodzenie i zniszczenie, więc nie wystarczy na wypadek zaginięcia czy kradzieży; część ubezpieczycieli ma też osobną klauzulę OC hotelu za rzeczy gości (np. klauzula nr 15 TUW).",
+    "whyOthersWrong": {
+     "o2": "Rozszerzenie o OC za produkt dotyczy szkód wyrządzonych przez wadliwe produkty wprowadzone do obrotu przez ubezpieczonego. Utrata rzeczy gościa w pokoju hotelowym nie ma związku z produktem, więc takie rozszerzenie jej nie obejmie.",
+     "o3": "Standardowy zakres OC działalności wyłącza szkody w mieniu znajdującym się w pieczy lub pod kontrolą ubezpieczonego (np. OWU OC Warty, § 8 pkt 4). Bez rozszerzenia taka szkoda nie jest więc co do zasady pokryta.",
+     "o4": "Pokrycie jest możliwe, bo ubezpieczyciele oferują klauzule rozszerzające obejmujące także utratę rzeczy, np. klauzulę nr 4 Warty lub hotelową klauzulę nr 15 TUW („za utratę, zniszczenie lub uszkodzenie rzeczy wniesionych”)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 846 § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR „Warta” S.A., Ogólne warunki ubezpieczenia odpowiedzialności cywilnej działalności, symbol C7653, obowiązujące od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 2 pkt 14, § 8 pkt 4, Załącznik nr 1 klauzula nr 4",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_OC_dzialalnosci_C7653.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUW „TUW”, Ogólne warunki ubezpieczenia odpowiedzialności cywilnej WU-09.05, stosowane do umów od 17 kwietnia 2025 r.",
+      "slug": null,
+      "provision": "Klauzula nr 15 ust. 1",
+      "url": "https://tuw.pl/wp-content/uploads/2025/04/WU-09_05.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce, Ogólne warunki ubezpieczenia odpowiedzialności cywilnej (I/2026), obowiązujące od 13.02.2026",
+      "slug": null,
+      "provision": "Załącznik nr 1, klauzula 7 pkt 1",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/products/liability-insurance/documents/pdf/ogolne-warunki-ubezpieczenia-oc.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001181",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie maszyn od awarii obejmuje przede wszystkim nagłe szkody z przyczyn tkwiących w maszynie lub jej obsłudze, w tym z błędów projektowych i konstrukcyjnych, wad materiałowych i wadliwego wykonania.",
+    "whyCorrect": "Ubezpieczenie maszyn od awarii (Machinery Breakdown) chroni przede wszystkim przed nagłymi szkodami z przyczyn wewnętrznych i z błędów obsługi. OWU PZU maszyn od awarii (§ 3) wymieniają wprost wady produkcyjne, czyli błędy w projektowaniu lub konstrukcji, wadliwy materiał oraz niewykryte wady fabryczne. OWU Chubb (§ 5 ust. 1) również obejmują wady materiałowe i wykonawcze oraz błędy konstrukcyjne. Trzeba pamiętać, że szkody, za które odpowiada producent lub dostawca, np. w ramach gwarancji, są zwykle wyłączone (PZU § 4 pkt 6, Chubb § 7 ust. 1 pkt 2).",
+    "whyOthersWrong": {
+     "o1": "Słowo „wyłącznie” czyni tę odpowiedź błędną. Maszyny są chronione nie tylko w trakcie pracy i postoju, lecz także m.in. podczas demontażu, ponownego montażu, napraw, remontów i konserwacji (OWU PZU, § 2 ust. 4).",
+     "o2": "Noże, wiertła i inne części szybko zużywające się lub okresowo wymieniane są typowo wyłączone z ubezpieczenia (OWU PZU, § 4 pkt 3; OWU Chubb, § 7 ust. 1 pkt 9).",
+     "o3": "Wpadnięcie do wykopu to wypadek typowy dla maszyn pracujących na budowie, który w podziale rynkowym pokrywa ubezpieczenie maszyn i sprzętu budowlanego (CPM); np. OWU PZU dla maszyn budowlanych wymieniają go wprost (§ 5 ust. 2 pkt 1). Ubezpieczenie od awarii skupia się na przyczynach wewnętrznych i błędach obsługi maszyn zainstalowanych w miejscu ubezpieczenia, choć niektóre OWU są sformułowane szerzej."
+    },
+    "sources": [
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia maszyn, urządzeń i aparatów technicznych od awarii dla jednostek prowadzących działalność gospodarczą (uchwała UZ/432/2007, ze zmianami do UZ/215/2018 z 6.07.2018 r.)",
+      "slug": null,
+      "provision": "§ 2 ust. 3 i 4, § 3, § 4 pkt 3 i 6",
+      "url": "https://pzu.pl/_fileserver/item/1513611",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia maszyn i sprzętu budowlanego od uszkodzeń (uchwała UZ/432/2007, ze zmianami do UZ/215/2018 z 6.07.2018 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 2 pkt 1",
+      "url": "https://pzu.pl/_fileserver/item/1513653",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce, Ogólne Warunki Ubezpieczenia Maszyn i Urządzeń od Awarii (I/2026), stosowane do umów od 13.02.2026",
+      "slug": null,
+      "provision": "§ 5 ust. 1, § 7 ust. 1 pkt 2 i 9",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-maszyn-i-urzadzen-od-awarii.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001182",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe ubezpieczenie OC firmy audytorskiej obejmuje wszystkie szkody z ustawowego zakresu bez możliwości umownego ograniczenia odpowiedzialności zakładu ubezpieczeń, z wyjątkiem szkód wyłączonych w samym rozporządzeniu.",
+    "whyCorrect": "Rozporządzenie Ministra Rozwoju i Finansów z 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia OC firmy audytorskiej w § 2 ust. 3 stanowi, że ubezpieczenie obejmuje wszystkie szkody z zakresu opisanego w ust. 1, z zastrzeżeniem ust. 2, „bez możliwości umownego ograniczenia odpowiedzialności przez zakład ubezpieczeń”. To zastrzeżenie odsyła do zamkniętego katalogu wyłączeń w § 2 ust. 2. Wyłączone są szkody rzeczowe wyrządzone osobom bliskim, szkody wyrządzone po skreśleniu z listy firm audytorskich, kary umowne oraz szkody wskutek działań wojennych, rozruchów, zamieszek i aktów terroru. Umowa nie może więc dodatkowo zawężać odpowiedzialności zakładu ubezpieczeń, np. przez potrącanie z odszkodowania określonej kwoty.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie przewiduje żadnego procentowego progu, np. 15% należnego odszkodowania. § 2 ust. 3 wyklucza umowne ograniczenie odpowiedzialności zakładu ubezpieczeń w ogóle.",
+     "o2": "Strony nie mogą dowolnie ustalić kwoty ograniczenia, bo § 2 ust. 3 rozporządzenia wprost wyklucza umowne ograniczenie odpowiedzialności zakładu ubezpieczeń.",
+     "o4": "Rozporządzenie nie zawiera limitu 500 euro. Kwoty w euro podaje tylko przy minimalnych sumach gwarancyjnych (§ 3), a umowne ograniczenie odpowiedzialności wyklucza całkowicie (§ 2 ust. 3)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej",
+      "slug": "rozp_2017_2074",
+      "provision": "§ 2 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2074",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001183",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna obowiązkowego ubezpieczenia sponsora i badacza w badaniu klinicznym wyrobu lub badaniu działania wyrobu medycznego do diagnostyki in vitro zależy od liczby uczestników badania.",
+    "whyCorrect": "Rozporządzenie Ministra Finansów z 2 grudnia 2022 r. w sprawie obowiązkowego ubezpieczenia sponsora i badacza w związku z prowadzeniem badania klinicznego wyrobu lub badania działania wyrobu medycznego do diagnostyki in vitro w § 4 ust. 1 i 2 stanowi, że minimalna suma gwarancyjna „zależy od liczby uczestników danego badania”. Na jedno zdarzenie wynosi ona od 50 000 euro (do 10 uczestników) do 500 000 euro (ponad 100 uczestników). Na wszystkie zdarzenia wynosi od 250 000 euro do 2 500 000 euro. Suma gwarancyjna, czyli górna granica odpowiedzialności ubezpieczyciela, dotyczy okresu ubezpieczenia nie dłuższego niż 12 miesięcy i jest określona łącznie dla sponsora i badaczy (§ 4 ust. 3).",
+    "whyOthersWrong": {
+     "o1": "Liczba lekarzy biorących udział w badaniu nie jest kryterium. Minimalna suma gwarancyjna jest ustalana łącznie dla sponsora i wszystkich badaczy (§ 4 ust. 3), a jej wysokość zależy od liczby uczestników badania.",
+     "o2": "Całkowity koszt badania nie występuje wśród kryteriów z § 4 rozporządzenia. O wysokości minimalnej sumy gwarancyjnej decyduje wyłącznie liczba osób uczestniczących w badaniu.",
+     "o4": "Specjalizacja lekarza nadzorującego badanie nie wpływa na minimalną sumę gwarancyjną. Rozporządzenie odwołuje się tylko do liczby uczestników danego badania."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 2 grudnia 2022 r. w sprawie obowiązkowego ubezpieczenia sponsora i badacza w związku z prowadzeniem badania klinicznego wyrobu lub badania działania wyrobu medycznego do diagnostyki in vitro",
+      "slug": "rozp_2022_2563",
+      "provision": "§ 4 ust. 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2022/2563",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001185",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Kabotaż to przewóz między miejscami położonymi w jednym państwie, wykonywany przez przewoźnika z siedzibą w innym państwie.",
+    "whyCorrect": "Kabotaż to np. przewóz towaru przez polskiego przewoźnika między dwoma miastami w Niemczech. Ustawa o transporcie drogowym w art. 4 pkt 12 definiuje przewóz kabotażowy przez odesłanie do unijnych rozporządzeń nr 1072/2009 i 1073/2009, a w lit. c dodaje przewóz między miejscami w Polsce wykonywany przez przedsiębiorcę zagranicznego z siedzibą poza UE i EFTA. Spośród podanych możliwości tylko przewóz poza krajem siedziby przewoźnika opisuje kabotaż. Jego treść jest jednak uproszczona: oba punkty muszą leżeć w tym samym obcym państwie, a przewóz między dwoma różnymi obcymi państwami to nie kabotaż.",
+    "whyOthersWrong": {
+     "o1": "Dokument upoważniający do odbioru przesyłki w porcie docelowym to dokument przewozowy, np. konosament. Kabotaż nie jest dokumentem, lecz rodzajem przewozu.",
+     "o2": "Ustalenie wysokości strat awarii wspólnej i ich rozdzielenie to dyspasza, którą sporządza dyspaszer (art. 255 § 1 Kodeksu morskiego). Nie ma to związku z kabotażem.",
+     "o3": "Sformułowanie „pozaubezpieczeniowe naruszenie stosunku ubezpieczenia” nie odpowiada żadnemu pojęciu związanemu z kabotażem. Kabotaż to pojęcie z prawa przewozowego, opisujące rodzaj przewozu, a nie naruszenie umowy ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 6 września 2001 r. o transporcie drogowym",
+      "slug": "ustawa_transport_drogowy",
+      "provision": "art. 4 pkt 12",
+      "url": "https://eli.gov.pl/eli/DU/2001/1371",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 255 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

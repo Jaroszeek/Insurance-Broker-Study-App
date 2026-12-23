@@ -1,0 +1,241 @@
+{
+ "batch": 125,
+ "questions": [
+  {
+   "id": "q_001254",
+   "finalOptionId": "o4",
+   "explanation": {
+    "summary": "Na koniec 2022 r. zezwolenie na działalność w dziale II (pozostałe ubezpieczenia osobowe i majątkowe) miały 22 zakłady ubezpieczeń działające jako spółki akcyjne; pozostałe zakłady z zezwoleniem były towarzystwami ubezpieczeń wzajemnych.",
+    "whyCorrect": "Według Biuletynu Kwartalnego KNF za IV kwartał 2022 r. (tablica A.12) na 31 grudnia 2022 r. zezwolenie miało 29 zakładów ubezpieczeń działu II, czyli pozostałych ubezpieczeń osobowych i majątkowych. 22 z nich działały jako spółki akcyjne. Pozostałe 7 to towarzystwa ubezpieczeń wzajemnych (TUW, czyli zakłady, których członkami są ubezpieczeni): AGRO, Cuprum, Polski Gaz, PZUW, Saltus, TUW „TUW” i TUZ.",
+    "whyOthersWrong": {
+     "o1": "Liczba 34 przewyższa liczbę wszystkich zakładów działu II z zezwoleniem na koniec 2022 r. (29), więc samych spółek akcyjnych nie mogło być tyle.",
+     "o2": "Liczba 31 również jest większa niż liczba wszystkich zakładów działu II z zezwoleniem (29), łącznie z towarzystwami ubezpieczeń wzajemnych.",
+     "o3": "Liczba 26 nie zgadza się z danymi KNF: spośród 29 zakładów działu II z zezwoleniem 7 to towarzystwa ubezpieczeń wzajemnych, więc spółek akcyjnych było 22."
+    },
+    "sources": [
+     {
+      "act": "Komisja Nadzoru Finansowego, Biuletyn Kwartalny. Rynek ubezpieczeń IV/2022, część A",
+      "slug": null,
+      "provision": "tablica A.12 (zakłady ubezpieczeń działu II według kryteriów agregacji, stan na 31.12.2022)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ_2022.xlsx",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Wywód o liczbie spółek akcyjnych oparto na tablicy A.12 biuletynu KNF za IV kw. 2022 r. (29 zezwoleń: 22 SA, w tym PTR, i 7 TUW). Usunięto błędne wyliczenie z D.A.S. i raportu PIU oraz niesprawdzone dane z lat 2016-2019. Pewność: high."
+  },
+  {
+   "id": "q_001271",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Produkt ubezpieczeniowy może tworzyć nie tylko zakład ubezpieczeń, ale też broker ubezpieczeniowy i agent ubezpieczeniowy, a każdy z nich jako twórca co do zasady (poza produktami obejmującymi duże ryzyka) musi stosować proces zatwierdzania produktu.",
+    "whyCorrect": "Art. 11 ust. 1 ustawy o dystrybucji ubezpieczeń stanowi, że „zakład ubezpieczeń, broker ubezpieczeniowy oraz agent ubezpieczeniowy, którzy tworzą produkt ubezpieczeniowy”, stosują odpowiedni proces zatwierdzania produktu przed wprowadzeniem go do obrotu. Ten proces to tzw. nadzór nad produktem (POG): określenie rynku docelowego, czyli grupy klientów, dla których produkt jest przeznaczony, badanie ryzyk i dobór strategii dystrybucji. Obowiązków z art. 11 ust. 1–7 nie stosuje się jedynie do produktów obejmujących duże ryzyka, (art. 11 ust. 8). Ten sam katalog twórców powtarzają art. 11 ust. 3–5 oraz art. 8 ust. 4: ustandaryzowany dokument z informacjami o produkcie z działu II sporządza zakład ubezpieczeń, broker lub agent, który tworzy produkt. Zgodnie z art. 25 ust. 1 dyrektywy IDD dotyczy to zakładów i pośredników tworzących produkty. Według art. 3 rozporządzenia delegowanego (UE) 2017/2358 pośrednik jest twórcą, gdy pełni decyzyjną rolę w tworzeniu produktu, np. samodzielnie określa zakres ochrony, cenę czy rynek docelowy.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie zastrzega tworzenia produktów wyłącznie dla zakładu ubezpieczeń. Art. 11 ust. 1 ustawy o dystrybucji ubezpieczeń wymienia obok zakładu brokera i agenta ubezpieczeniowego jako możliwych twórców produktu.",
+     "o2": "Art. 11 ustawy o dystrybucji ubezpieczeń nie wymienia banku jako twórcy produktu ubezpieczeniowego; wskazuje zakład ubezpieczeń, brokera i agenta ubezpieczeniowego. Bank może co najwyżej działać jako agent ubezpieczeniowy, a samo bycie bankiem nie daje mu roli twórcy produktu.",
+     "o4": "Przepisy regulują tę kwestię wprost: art. 11 ustawy o dystrybucji ubezpieczeń, art. 25 dyrektywy IDD i rozporządzenie delegowane (UE) 2017/2358 w sprawie nadzoru nad produktem (POG)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 11 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 11 ust. 8",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 8 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (IDD)",
+      "slug": "dyrektywa_idd",
+      "provision": "art. 25 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie delegowane Komisji (UE) 2017/2358 z dnia 21 września 2017 r. (POG)",
+      "slug": "rozporzadzenie_pog",
+      "provision": "art. 3 ust. 1 i 2",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02017R2358-20220802",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Dodano wyjątek dla produktów obejmujących duże ryzyka (art. 11 ust. 8) w streszczeniu, uzasadnieniu i źródłach."
+  },
+  {
+   "id": "q_001277",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Warunkiem jest wcześniejsze złożenie reklamacji w zakładzie ubezpieczeń: do Rzecznika Finansowego idzie się, gdy zakład nie uwzględnił roszczeń albo nie wykonał w terminie tego, co w reklamacji uznał.",
+    "whyCorrect": "Reklamacja to wystąpienie klienta do zakładu ubezpieczeń, w którym zgłasza on zastrzeżenia do jego usług; jej tryb opisuje rozdział 2 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej. Zgodnie z art. 24 ust. 1 pkt 1 tej ustawy Rzecznik podejmuje czynności na wniosek klienta w sytuacji nieuwzględnienia jego roszczeń w trybie rozpatrywania reklamacji. Art. 17 ust. 1 pkt 1 i 2 mówi, że Rzecznik rozpatruje wnioski wniesione po nieuwzględnieniu roszczeń, a także dotyczące niewykonania w terminie czynności wynikających z reklamacji rozpatrzonej zgodnie z wolą klienta – w obu przypadkach reklamacja musi więc być wcześniej złożona. Także w pozasądowym postępowaniu w sprawie rozwiązania sporu Rzecznik odmawia rozpatrzenia sporu, jeśli klient nie wyczerpał drogi reklamacyjnej (art. 36 ust. 4 pkt 2).",
+    "whyOthersWrong": {
+     "o1": "Wniosek klienta o interwencję Rzecznika (art. 24) nie wymaga opłaty. Opłatę 50 zł art. 38 ust. 1 przewiduje tylko w odrębnym, pozasądowym postępowaniu w sprawie rozwiązania sporu, i to z możliwością zwolnienia. Nie jest to ogólny warunek rozpatrzenia skargi, a także w tym postępowaniu najpierw trzeba wyczerpać drogę reklamacyjną.",
+     "o2": "Ustawa nie wymaga, by klient najpierw zwrócił się do KNF. Organ nadzoru może sam złożyć wniosek do Rzecznika (art. 24 ust. 1 pkt 2), ale od klienta wymaga się wcześniejszej reklamacji w zakładzie ubezpieczeń, a nie skargi do nadzoru.",
+     "o4": "Reklamację składa się do podmiotu rynku finansowego, czyli do zakładu ubezpieczeń, a nie do rzecznika konsumentów. Ustawa nie uzależnia działań Rzecznika Finansowego od udziału powiatowego (miejskiego) rzecznika konsumentów."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 24 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 17 ust. 1 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 36 ust. 4 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 38 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Uwzględniono art. 17 ust. 1 pkt 2 (niewykonanie w terminie uznanej reklamacji): warunkiem jest wcześniejsza reklamacja, niekoniecznie jej nieuwzględnienie."
+  },
+  {
+   "id": "q_001279",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Według danych PIU składka przypisana brutto krajowych zakładów ubezpieczeń wyniosła w 2022 r. ogółem ok. 72,4 mld zł (21,5 mld zł w dziale I i 50,8 mld zł w dziale II).",
+    "whyCorrect": "Raport roczny PIU 2022 w zestawieniu „Składka przypisana brutto w tys. zł” (rozdz. 4.1.1) podaje dla 2022 r.: dział I (ubezpieczenia na życie) – 21 543 539 tys. zł, dział II (pozostałe osobowe i majątkowe) – 50 815 509 tys. zł, ogółem – 72 359 048 tys. zł, czyli po zaokrągleniu 72,4 mld zł. Składka przypisana brutto to kwota składek należnych z zawartych umów ubezpieczenia, bez pomniejszania o część przekazaną reasekuratorom. W 2021 r. wynosiła ona 69,2 mld zł, więc wzrosła o ok. 4,5% (dynamika 104,5%). Wzrost wynikał z wyższej składki w dziale II, bo w dziale I składka spadła.",
+    "whyOthersWrong": {
+     "o1": "Kwota 134,2 mld zł jest prawie dwukrotnie wyższa niż składka całego rynku w 2022 r. (72,4 mld zł). Nawet najwyższa w latach 2013–2022 realna składka (w cenach z 2022 r.), z 2017 r., wynosiła blisko 80,5 mld zł.",
+     "o2": "Kwota „93,9 mld PLN” również jest znacznie wyższa niż składka rynku w 2022 r., która wraz z działem I i działem II wyniosła 72,4 mld zł.",
+     "o4": "„50,8 mld PLN” to składka tylko działu II (ubezpieczenia majątkowe i pozostałe osobowe). Pytanie dotyczy składki ogółem, więc trzeba doliczyć jeszcze 21,5 mld zł z ubezpieczeń na życie (dział I)."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny PIU 2022",
+      "slug": null,
+      "provision": "rozdz. 4.1.1 „Składka ubezpieczeniowa”, tabela „Składka przypisana brutto w tys. zł” (Dział I, Dział II, Ogółem 2021–2022); rozdz. 3.5.1",
+      "url": "https://piu.org.pl/wp-content/uploads/2023/12/Raport-roczny-PIU-2022.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny PIU 2022 (wersja online)",
+      "slug": null,
+      "provision": "„Składka przypisana brutto”",
+      "url": "https://piu.org.pl/raportroczny2022/skladka-przypisana-brutto/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Poprawiono błąd liczbowy (134,2 mld zł to prawie dwukrotność, nie wielokrotność) i doprecyzowano, że 80,5 mld zł to wartość realna w cenach z 2022 r."
+  },
+  {
+   "id": "q_001299",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Funkcję aktuarialną w zakładzie ubezpieczeń może nadzorować wyłącznie aktuariusz.",
+    "whyCorrect": "Art. 67 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi: „Osobą nadzorującą funkcję aktuarialną w zakładzie ubezpieczeń i zakładzie reasekuracji może być wyłącznie aktuariusz”. Funkcja aktuarialna jest częścią systemu zarządzania zakładem; do jej zadań należy m.in. koordynowanie ustalania wartości rezerw techniczno-ubezpieczeniowych (art. 66). Aktuariusz to osoba fizyczna wykonująca czynności z zakresu matematyki ubezpieczeniowej, finansowej i statystyki, wpisana do rejestru aktuariuszy prowadzonego przez organ nadzoru (art. 68 ust. 1 i 2). Aktuariusza nadzorującego funkcję aktuarialną powołuje i odwołuje zarząd (art. 67 ust. 2).",
+    "whyOthersWrong": {
+     "o2": "Rękojmia prowadzenia spraw zakładu w sposób należyty to jeden z wymogów dla członków zarządu (art. 48 ust. 1 pkt 4); od osób nadzorujących inne kluczowe funkcje wymaga się rękojmi wykonywania zadań w sposób należyty (art. 48 ust. 3 pkt 2). Sama rękojmia nie wystarcza, bo funkcję aktuarialną może nadzorować wyłącznie aktuariusz.",
+     "o3": "Członek zarządu może nadzorować funkcję aktuarialną tylko wtedy, gdy jest aktuariuszem; art. 67 ust. 2 przewiduje taką sytuację. Samo członkostwo w zarządzie nie daje takiego uprawnienia.",
+     "o4": "Ustawa nie łączy nadzoru nad funkcją aktuarialną ze stanowiskiem prezesa zarządu. Decyduje status aktuariusza (art. 67 ust. 1)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 67 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 68 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 66",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 48 ust. 1 pkt 4 i ust. 3 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Rozróżniono rękojmię prowadzenia spraw zakładu (członkowie zarządu) od rękojmi należytego wykonywania zadań (inne kluczowe funkcje)."
+  },
+  {
+   "id": "q_001309",
+   "finalOptionId": "o2",
+   "explanation": {
+    "summary": "Funkcję organu odszkodowawczego, do którego poszkodowany z Polski zgłasza roszczenia za niektóre szkody komunikacyjne powstałe za granicą, pełni Polskie Biuro Ubezpieczycieli Komunikacyjnych (PBUK).",
+    "whyCorrect": "Art. 83 ust. 3 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych stanowi: „Funkcję organu odszkodowawczego pełni Polskie Biuro Ubezpieczycieli Komunikacyjnych”. Organ odszkodowawczy to instytucja, do której poszkodowany mający miejsce zamieszkania lub siedzibę w Polsce może zgłosić żądanie odszkodowawcze za zdarzenie za granicą spowodowane ruchem pojazdu (art. 83 ust. 1). Dotyczy to np. sytuacji, gdy zakład ubezpieczeń sprawcy nie ustanowił reprezentanta do spraw roszczeń albo reprezentant nie odpowiedział w terminie. Organ odszkodowawczy działa też wtedy, gdy w ciągu 60 dni nie zidentyfikowano zakładu ubezpieczeń sprawcy albo nie da się zidentyfikować pojazdu. Odpowiedź organu odszkodowawczego jest ostateczna, a poszkodowany może dalej dochodzić roszczeń w sądzie od zakładu ubezpieczeń sprawcy (art. 83c).",
+    "whyOthersWrong": {
+     "o1": "Komisja Nadzoru Finansowego jest organem nadzoru nad rynkiem finansowym i nie rozpatruje żądań odszkodowawczych poszkodowanych. Ustawa powierza funkcję organu odszkodowawczego PBUK (art. 83 ust. 3).",
+     "o3": "Ubezpieczeniowy Fundusz Gwarancyjny ma inne zadania: m.in. zaspokaja roszczenia za szkody w Polsce, gdy posiadacz pojazdu lub rolnik nie miał obowiązkowego OC, a gdy sprawcy szkody wyrządzonej pojazdem mechanicznym nie ustalono – za szkody na osobie, natomiast w mieniu tylko pod dodatkowymi warunkami (art. 98 ust. 1). Pełni też funkcję ośrodka informacji (art. 102 ust. 1). Funkcji organu odszkodowawczego ustawa mu nie przypisuje.",
+     "o4": "Rzecznik Finansowy chroni klientów podmiotów rynku finansowego, np. rozpatruje ich wnioski po nieuwzględnionej reklamacji. Nie jest organem odszkodowawczym, który przyjmuje i rozpatruje żądania odszkodowawcze za wypadki za granicą."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 83 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 83 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 83c",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 1 oraz art. 102 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Doprecyzowano zadania UFG z art. 98 ust. 1: brak OC sprawcy oraz ograniczenia przy nieustalonym sprawcy."
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "batch": 210,
+ "questions": [
+  {
+   "id": "q_002032",
+   "finalOptionId": "o2",
+   "explanation": {
+    "summary": "W ubezpieczeniu maszyn od awarii przy szkodzie całkowitej odszkodowanie ustala się według wartości rzeczywistej, czyli wartości nowej maszyny pomniejszonej o procent zużycia technicznego: 3,2 mln zł × (100% − 45%) = 1,76 mln zł.",
+    "whyCorrect": "Zasady ustalania odszkodowania w ubezpieczeniu maszyn nie wynikają z ustawy, lecz z ogólnych warunków ubezpieczenia (OWU). Na przykład w OWU PZU SA ubezpieczenia maszyn, urządzeń i aparatów technicznych od awarii (wersja obowiązująca od 15.09.2018 r.) § 15 ust. 5 lit. b stanowi, że przy szkodzie całkowitej wysokość szkody to koszt nabycia nowej maszyny tego samego rodzaju, typu i mocy produkcyjnej z potrąceniem procentowo określonego stopnia faktycznego zużycia do dnia szkody. Tak samo § 10 ust. 1 pkt 2 OWU PZU ubezpieczenia maszyn od uszkodzeń określa szkodę całkowitą jako wartość rzeczywistą maszyny, czyli wartość nowej maszyny pomniejszoną o stopień zużycia. Suma ubezpieczenia w wartości odtworzeniowej (3,2 mln zł) wyznacza górną granicę odpowiedzialności, ale przy całkowitym zniszczeniu odejmuje się zużycie 45%, więc 3,2 mln zł × 0,55 = 1,76 mln zł. Pełny koszt bez potrącenia zużycia (tzw. nowa za starą) dotyczy typowo szkód częściowych, gdzie pokrywa się koszt naprawy. Gdyby po szkodzie zostały pozostałości nadające się do dalszego użytku, kwotę tę należałoby jeszcze pomniejszyć o ich wartość (§ 15 ust. 6 lit. c tych OWU), ale pytanie o nich nie wspomina.",
+    "whyOthersWrong": {
+     "o1": "Przy szkodzie całkowitej podstawą nie jest pełna wartość odtworzeniowa (wartość nowej maszyny), lecz wartość rzeczywista, czyli wartość nowej maszyny pomniejszona o zużycie techniczne. Pozostałości odejmuje się dopiero od tak ustalonej kwoty, więc odjęcie samych pozostałości od wartości odtworzeniowej zawyżyłoby odszkodowanie o wartość zużycia (1,44 mln zł).",
+     "o3": "OWU nie odwołują się do wartości księgowej (ewidencyjnej) maszyny, która wynika z zasad rachunkowości i amortyzacji, a nie z faktycznego zużycia technicznego. Kwota 2,2 mln zł nie wynika też z danych podanych w pytaniu.",
+     "o4": "Obowiązek zabezpieczenia możliwości regresu (dochodzenia zwrotu od sprawcy szkody) istnieje i za jego naruszenie OWU mogą pozwalać na odmowę lub zmniejszenie odszkodowania, ale jego spełnienie nie daje prawa do wypłaty w wartości odtworzeniowej: przy szkodzie całkowitej nadal potrąca się zużycie. Roszczenie wobec sprawcy przechodzi na ubezpieczyciela z dniem zapłaty odszkodowania, do wysokości zapłaconej kwoty, jeżeli nie umówiono się inaczej (art. 828 § 1 Kodeksu cywilnego)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia maszyn, urządzeń i aparatów technicznych od awarii dla jednostek prowadzących działalność gospodarczą – PZU SA (uchwała nr UZ/432/2007 ze zm., ostatnia zmiana uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; obowiązujące od 15.09.2018 r.)",
+      "slug": null,
+      "provision": "§ 15 ust. 5 lit. b, § 15 ust. 6 lit. c, § 18 ust. 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1513611",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia maszyn od uszkodzeń – PZU SA (uchwała nr UZ/432/2007 ze zm., ostatnia zmiana uchwałą nr UZ/215/2018 z 6 lipca 2018 r.; obowiązujące od 15.09.2018 r.)",
+      "slug": null,
+      "provision": "§ 10 ust. 1 pkt 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1515499",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 828 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Poprawiono uzasadnienie błędnej opcji o regresie: obowiązek zabezpieczenia regresu istnieje (§ 18 ust. 2 OWU), dodano zastrzeżenie z art. 828 § 1 KC."
+  },
+  {
+   "id": "q_002037",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Ubezpieczenie od przerw w działalności (business interruption, w Polsce zwykle nazywane ubezpieczeniem utraty zysku) chroni wynik finansowy firmy, czyli utracony zysk i koszty stałe ponoszone mimo przestoju, a przez to jej przepływy pieniężne.",
+    "whyCorrect": "Ubezpieczenie BI nie pokrywa samej szkody w mieniu, lecz jej finansowe skutki: spadek obrotu i zysku w czasie, gdy firma po szkodzie nie może normalnie działać. Na przykład w Ogólnych warunkach ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 z 7 lipca 2026 r., obowiązujące od 28.07.2026 r.) § 3 ust. 1 stanowi, że przedmiotem ubezpieczenia jest przewidywany zysk brutto, który ubezpieczony osiągnąłby w okresie odszkodowawczym, gdyby jego działalność nie została przerwana lub zakłócona wskutek szkody w mieniu. Zysk brutto obejmuje także koszty stałe (§ 3 ust. 4), czyli koszty, które firma ponosi niezależnie od wielkości produkcji, np. czynsze czy wynagrodzenia. PZU opisuje cel tego produktu wprost: wyrównanie utraconych zysków, opłacenie kosztów stałych i utrzymanie płynności finansowej w razie przerwy w działalności. Ochrona wyniku finansowego i cash flow (przepływów pieniężnych) jest więc podstawową funkcją tego ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Aktywa materialne (budynki, maszyny, zapasy) chroni ubezpieczenie mienia, np. od ognia i innych żywiołów, a ubezpieczenie BI jest jego uzupełnieniem. Szkoda w mieniu jest tylko warunkiem uruchomienia ochrony BI (§ 3 ust. 3 OWU utraty zysku PZU), a odszkodowanie dotyczy utraconego zysku, nie wartości zniszczonego mienia.",
+     "o2": "Pozycja rynkowa i dobre imię (reputacja) firmy nie są przedmiotem ubezpieczenia BI. Ochrona finansowa w czasie przestoju może pośrednio pomóc utrzymać klientów, ale ubezpieczenie nie pokrywa utraty renomy jako takiej.",
+     "o4": "Roszczenia osób trzecich to domena ubezpieczeń odpowiedzialności cywilnej, a nie ubezpieczenia BI, przy czym za sam brak dostaw standardowe ubezpieczenie OC zwykle nie odpowiada bez specjalnego rozszerzenia. OWU utraty zysku PZU wprost wyłączają kary, kary umowne, grzywny i odszkodowania, które ubezpieczony musi zapłacić za niewywiązanie się z zobowiązań wskutek szkody w mieniu (§ 5 ust. 2 pkt 2)."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia utraty zysku – PZU SA (uchwała nr UZ/137/2026 z dnia 7 lipca 2026 r.; obowiązujące od 28.07.2026 r.)",
+      "slug": null,
+      "provision": "§ 3 ust. 1, 3 i 4; § 5 ust. 2 pkt 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – strona produktu „Ubezpieczenie utraty zysku”",
+      "slug": null,
+      "provision": "opis produktu (co można zyskać)",
+      "url": "https://www.pzu.pl/dla-firm-i-pracownikow/majatek-firmy-i-oc/majatek/ubezpieczenie-utraty-zysku",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Złagodzono twierdzenie o ochronie z OC: standardowe OC zwykle nie obejmuje samego braku dostaw."
+  },
+  {
+   "id": "q_002040",
+   "finalOptionId": "o2",
+   "explanation": {
+    "summary": "Kluby P&I to stowarzyszenia ubezpieczeń wzajemnych armatorów i czarterujących, które działają nie dla zysku, lecz na zasadzie wzajemności: członkowie wspólnie finansują swoje szkody.",
+    "whyCorrect": "Kluby P&I (Protection and Indemnity) ubezpieczają odpowiedzialność armatorów i czarterujących wobec osób trzecich związaną z eksploatacją statków. Według Międzynarodowej Grupy Klubów P&I (International Group of P&I Clubs) każdy klub jest niezależnym stowarzyszeniem ubezpieczeń wzajemnych działającym nie dla zysku (not-for-profit mutual insurance association), którego właścicielami są jego członkowie – armatorzy i czarterujący. Wzajemność oznacza, że ubezpieczeni są jednocześnie współwłaścicielami klubu: wpłacają składki do wspólnej puli, z której pokrywane są szkody członków. Kluby należące do Grupy dzielą też między sobą największe szkody. Dlatego podstawową zasadą działania klubów P&I jest zasada wzajemności.",
+    "whyOthersWrong": {
+     "o1": "Kluby P&I nie działają w celu osiągania zysku – Międzynarodowa Grupa Klubów P&I określa je jako stowarzyszenia „not-for-profit”. Ich celem jest zapewnienie członkom ochrony, a nie przynoszenie im zysku.",
+     "o3": "Jest odwrotnie: istotą klubu jest wzajemna odpowiedzialność członków, którzy wspólnie finansują szkody każdego z nich. Brak takiej wzajemnej odpowiedzialności przeczyłby samej idei klubu.",
+     "o4": "Kluby P&I działają według własnych regulaminów (Club Rules), które same wskazują prawo właściwe dla stosunku z członkiem. Polski Kodeks morski nie jest podstawą ich działalności."
+    },
+    "sources": [
+     {
+      "act": "International Group of P&I Clubs – About",
+      "slug": null,
+      "provision": "opis klubów należących do Grupy (independent, not-for-profit mutual insurance association)",
+      "url": "https://www.igpandi.org/about/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Usunięto nieprecyzyjne twierdzenie, że właściwe jest prawo państwa siedziby klubu."
+  },
+  {
+   "id": "q_002042",
+   "finalOptionId": "o2",
+   "explanation": {
+    "summary": "Ubezpieczenie według Institute War and Strikes Clauses (Hulls) wygasa automatycznie m.in. w razie rekwizycji statku, czyli jego przymusowego przejęcia przez państwo na własność lub do użytku.",
+    "whyCorrect": "Instytutowe klauzule wojenne i strajkowe dla ubezpieczenia kadłubów (Institute War and Strikes Clauses Hulls – Time, rynek londyński) zawierają w klauzuli 5 „Termination” postanowienia o zakończeniu ubezpieczenia. Niezależnie od tego, czy złożono wypowiedzenie, ubezpieczenie wygasa automatycznie w trzech przypadkach: wrogiej detonacji broni jądrowej, wybuchu wojny między wymienionymi w klauzuli mocarstwami oraz rekwizycji statku na własność lub do użytku. Rekwizycja to przymusowe przejęcie statku przez władzę państwową i jest jedynym z tych trzech przypadków wskazanym wśród odpowiedzi. W razie takiego automatycznego wygaśnięcia ubezpieczającemu przysługuje proporcjonalny zwrot składki.",
+    "whyOthersWrong": {
+     "o1": "Przy wybuchu wojny ubezpieczenie wygasa automatycznie tylko wtedy, gdy jest to wojna między wymienionymi w klauzuli mocarstwami: Wielką Brytanią, USA, Francją, ZSRR i Chińską Republiką Ludową. Nie każda wojna ma więc taki skutek, a ogłoszenie embarga nie jest w klauzuli 5 wymienione.",
+     "o3": "Wypowiedzenie (notice of cancellation) nie działa natychmiast: może je złożyć każda ze stron, ale skutek następuje dopiero po upływie 7 dni, a przed tym terminem strony mogą uzgodnić nowe warunki i przywrócić ochronę.",
+     "o4": "Klauzula 5 nie wymienia wejścia statku do portu w kraju objętym działaniami wojennymi jako przyczyny wygaśnięcia. Ryzyko wojenne jest właśnie przedmiotem tego ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Institute War and Strikes Clauses Hulls – Time, CL.281 (nieoficjalna reprodukcja tekstu)",
+      "slug": null,
+      "provision": "klauzula 5 „Termination” (5.1, 5.2.1–5.2.3, 5.3)",
+      "url": "https://masterasuransi.blogspot.com/2025/07/institute-war-and-strikes-clauses.html",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Dodano URL i zweryfikowano klauzulę 5 (nieoficjalna reprodukcja), wymieniono trzy przypadki automatycznego wygaśnięcia, usunięto zdanie bez podstawy w źródle."
+  },
+  {
+   "id": "q_002044",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Gdy państwo udziela pomocy po klęskach w uprawach, rolnik, który nie ubezpieczył co najmniej 50% upraw, dostaje ją co do zasady zmniejszoną o 50%.",
+    "whyCorrect": "Wysokość pomocy państwa po niekorzystnych zjawiskach klimatycznych zależy od tego, czy rolnik miał ubezpieczenie. Rozporządzenie Komisji (UE) 2022/2472 (określa, jaka pomoc publiczna w rolnictwie jest dozwolona bez zgłaszania jej Komisji) w art. 25 ust. 10 nakazuje zmniejszyć taką pomoc o co najmniej 50%, chyba że beneficjent ma ubezpieczenie obejmujące co najmniej 50% średniej rocznej produkcji lub dochodu. Polskie programy pomocy powtarzają tę zasadę, np. § 13zzzj ust. 15 rozporządzenia o zadaniach ARiMR (dodany w 2026 r., Dz.U. 2026 poz. 1327) pomniejsza pomoc o 50%, jeżeli co najmniej 50% powierzchni upraw w plonie głównym, bez wieloletnich użytków zielonych, nie było ubezpieczone od co najmniej jednego z określonych w przepisach ryzyk. Odrębnie rolnik, który uzyskał płatności bezpośrednie i nie spełnił obowiązku ubezpieczenia co najmniej 50% powierzchni upraw, płaci gminie 2 euro od 1 ha (art. 10c ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich), chyba że zachodzi wyjątek, np. nie zawarł umowy z powodu pisemnej odmowy zakładu ubezpieczeń (art. 10c ust. 8).",
+    "whyOthersWrong": {
+     "o1": "Opłata za brak obowiązkowego ubezpieczenia upraw rzeczywiście wynosi równowartość 2 euro od 1 ha (art. 10c ust. 7 ustawy), ale wnosi się ją na rzecz gminy właściwej ze względu na miejsce zamieszkania lub siedzibę rolnika (art. 10c ust. 9), a nie do Ubezpieczeniowego Funduszu Gwarancyjnego. Kontrolę prowadzi się tak jak przy obowiązkowym ubezpieczeniu budynków rolniczych (art. 10c ust. 11), czyli przez wójta (burmistrza, prezydenta miasta) i starostę (art. 84 ust. 4 ustawy o ubezpieczeniach obowiązkowych), a nie przez UFG.",
+     "o2": "Ustawa nie przewiduje utraty prawa do dopłat do składek w kolejnym roku jako sankcji za niezawarcie ubezpieczenia. Sankcją ustawową jest opłata 2 euro/ha (art. 10c ust. 6 i 7), a dopłaty przysługują do umów zawieranych z zakładami, które podpisały z ministrem umowy w sprawie dopłat (art. 10c ust. 5).",
+     "o4": "Obowiązek ubezpieczenia dotyczy rolnika, który uzyskał płatności bezpośrednie (art. 10c ust. 1), i nie przewiduje wyłączenia dla dużych gospodarstw. Nie zależy on od prawa do dopłat: rolnik może zawrzeć umowę także z zakładem, który nie ma z ministrem umowy w sprawie dopłat (art. 10c ust. 3 pkt 2)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Komisji (UE) 2022/2472 z dnia 14 grudnia 2022 r. uznające niektóre kategorie pomocy w sektorach rolnym i leśnym oraz na obszarach wiejskich za zgodne z rynkiem wewnętrznym",
+      "slug": null,
+      "provision": "art. 25 ust. 10",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32022R2472",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Rady Ministrów z dnia 13 października 2026 r. zmieniające rozporządzenie w sprawie szczegółowego zakresu i sposobów realizacji niektórych zadań Agencji Restrukturyzacji i Modernizacji Rolnictwa (Dz.U. 2026 poz. 1327)",
+      "slug": null,
+      "provision": "§ 1 pkt 13 (dodany § 13zzzj ust. 15)",
+      "url": "https://eli.gov.pl/eli/DU/2026/1327",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich",
+      "slug": "ustawa_ubezpieczenia_upraw",
+      "provision": "art. 10c ust. 1, 2, 3, 5, 6, 7, 8, 9 i 11",
+      "url": "https://eli.gov.pl/eli/DU/2005/1249",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 84 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Uzupełniono warunek płatności bezpośrednich i wyjątek z art. 10c ust. 8; nieaktualne brzmienie rozporządzenia z 2015 r. zastąpiono § 13zzzj ust. 15 (Dz.U. 2026 poz. 1327)."
+  },
+  {
+   "id": "q_002045",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Umowa gwarancji lub ubezpieczenia chroniąca środki klientów biura usług płatniczych nie może być zawarta na okres krótszy niż 12 miesięcy (art. 125 ust. 5 ustawy o usługach płatniczych).",
+    "whyCorrect": "Biuro usług płatniczych musi chronić środki pieniężne otrzymane od użytkowników w celu wykonania transakcji płatniczych (art. 125 ust. 1 ustawy o usługach płatniczych). Robi to, zawierając z bankiem albo zakładem ubezpieczeń spoza swojej grupy umowę gwarancji bankowej albo ubezpieczeniowej albo umowę ubezpieczenia (art. 125 ust. 2). Ubezpieczenie obejmuje zwrot wpłat użytkowników w razie niewykonania lub nienależytego wykonania transakcji płatniczej, do wysokości dokonanej wpłaty (art. 125 ust. 3). Art. 125 ust. 5 wprost stanowi, że umowa gwarancji albo ubezpieczenia nie może być zawarta na okres krótszy niż 12 miesięcy. Ustawa nie przewiduje wyjątku pozwalającego na krótszy okres.",
+    "whyOthersWrong": {
+     "o2": "Ustawa nie dopuszcza okresu krótszego niż 12 miesięcy, w tym okresu 6-miesięcznego. Art. 125 ust. 5 ustanawia sztywne minimum 12 miesięcy.",
+     "o3": "Nie ma wyjątku pozwalającego zawrzeć umowę na okres od 1 miesiąca: minimum wynosi 12 miesięcy (art. 125 ust. 5). Rozporządzenie wykonawcze nie skraca tego okresu, a dla umów dłuższych niż 12 miesięcy przewiduje zwiększenie minimalnej sumy gwarancyjnej, czyli najniższej dopuszczalnej sumy, do której odpowiada ubezpieczyciel (§ 3 ust. 2).",
+     "o4": "Ustawa wprost reguluje tę kwestię w art. 125 ust. 5, więc okres ubezpieczenia nie jest pozostawiony swobodnej woli stron. Strony mogą jedynie ustalić okres dłuższy niż 12 miesięcy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 19 sierpnia 2011 r. o usługach płatniczych",
+      "slug": "ustawa_uslugi_platnicze",
+      "provision": "art. 125 ust. 1, 2, 3 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2011/1175",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 24 września 2014 r. w sprawie obowiązkowego ubezpieczenia biur usług płatniczych wymaganego w związku z wykonywaniem transakcji płatniczych wynikających z umowy o świadczenie usług płatniczych (Dz.U. 2014 poz. 1309)",
+      "slug": "rozp_2014_1309",
+      "provision": "§ 3 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2014/1309",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Usunięto fałszywe twierdzenie, że rozporządzenie reguluje jedynie zwiększenie sumy gwarancyjnej."
+  }
+ ]
+}

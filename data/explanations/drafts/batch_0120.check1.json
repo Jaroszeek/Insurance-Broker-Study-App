@@ -1,0 +1,85 @@
+{
+ "batch": 120,
+ "results": [
+  {
+   "id": "q_001113",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001114",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001117",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "(1) whyOthersWrong o3 twierdzi, że wymiana sprzętu bywa dostępna 'jedynie jako rozszerzenie', a cytowana strona Hiscox wymienia w standardowym zakresie 'Repair or replacement of unusable parts if cyber events damage your equipment' (a 'damage to tangible property' to wyłączenie przy szkodach osobowych/odpowiedzialności). (2) whyCorrect przedstawia raport EIOPA 2018 jako potwierdzenie, że kary są w zakresie, tymczasem w tab. 1b 'Fines' zaznaczyło tylko 2 z 13 ankietowanych, a rys. 9 wymienia 'Regulatory fines' wśród wyłączeń; raport nie dotyczy też opłat PCI.",
+   "suggestedFix": "o3: 'Fizyczne uszkodzenie stacji roboczych to szkoda w mieniu, co do zasady obejmowana ubezpieczeniem mienia lub sprzętu elektronicznego. Polisy cyber zasadniczo wyłączają szkody materialne; niektóre przewidują wyjątek lub rozszerzenie na wymianę sprzętu unieruchomionego przez atak (tzw. bricking).' Usunąć z whyCorrect zdanie o EIOPA jako dowodzie na pokrycie kar (można dodać, że administracyjne i karne grzywny są zwykle wyłączane, a opłaty PCI bywają wyraźnie włączone i podlimitowane)."
+  },
+  {
+   "id": "q_001118",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: § 2 ust. 2 pkt 1 nie wyłącza ogólnie 'szkód majątkowych' wobec osób bliskich, lecz tylko polegające na uszkodzeniu, zniszczeniu lub utracie mienia (obejmuje też wspólnika będącego innym ubezpieczonym). Pkt 2 ma wyjątek pominięty w tekście: wyłączenie nie działa, gdy szkoda jest następstwem wykonywania zawodu przed skreśleniem lub zawieszeniem.",
+   "suggestedFix": "'Te same przepisy wyłączają też np. szkody polegające na uszkodzeniu, zniszczeniu lub utracie mienia wyrządzone osobom bliskim (§ 2 ust. 2 pkt 1) oraz szkody wyrządzone po skreśleniu z listy notariuszy lub w czasie zawieszenia, chyba że są następstwem wykonywania zawodu przed skreśleniem lub zawieszeniem (pkt 2).'"
+  },
+  {
+   "id": "q_001119",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "(1) 'Dopłata przysługuje, jeżeli stawki taryfowe nie przekraczają progów' jest nieprawdziwe: przy przekroczeniu progów dopłaty dla upraw nadal przysługują (art. 5 ust. 5 pkt 1, ust. 7a: proporcjonalnie obniżone; dla drzew, krzewów i truskawek ust. 5 i 7b). (2) Tekst sugeruje, że nowe brzmienie art. 5 ust. 2 z Dz.U. 2026 poz. 965 już działa ('dotychczasowe brzmienie', 'po nowelizacji dotyczy'), a wg art. 6 noweli stosuje się je dopiero od ogłoszenia pozytywnej decyzji KE.",
+   "suggestedFix": "Zastąpić zdanie o progach: 'Wysokość dopłaty zależy też od stawek taryfowych: po przekroczeniu ustawowych progów dopłata może być obniżona lub nie przysługiwać.' Dodać: 'Nowe brzmienie art. 5 ust. 2 stosuje się dopiero od ogłoszenia pozytywnej decyzji Komisji Europejskiej (art. 6 ustawy zmieniającej); poziom do 65% jest taki sam w obu wersjach.' W o1 i o2 pisać 'w brzmieniu sprzed nowelizacji' i 'w nowym brzmieniu (po decyzji KE)'."
+  },
+  {
+   "id": "q_001123",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001126",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Tekst podaje jako pewne, że standardowa umowa nie obejmuje ryzyk politycznych. Źródła tego nie rozstrzygają: cytowana strona KUKE mówi o ochronie niezależnie od tego, czy brak zapłaty wynika z problemów finansowych, 'decyzji politycznych czy siły wyższej', a standardowe polisy części agencji eksportowych obejmują ryzyko handlowe i polityczne łącznie. o1: skoro wojna jest ryzykiem politycznym, ryzyko wojenne przy tym rozumowaniu też nie jest objęte, czego tekst nie mówi wprost. o3: sprzeniewierzenie także nie jest chronione ubezpieczeniem kredytu, więc nie można go odrzucić jako fałszywego twierdzenia.",
+   "suggestedFix": "Zaznaczyć niepewność: 'Według klucza KNF, przy rozumieniu standardowej umowy jako typowej polisy komercyjnej obejmującej tylko ryzyko handlowe, poza ochroną są ryzyka polityczne. W praktyce część polis (np. KUKE) obejmuje także ryzyko polityczne.' W o1 i o3 napisać, że te ryzyka również mogą być poza polisą, ale egzamin oczekuje szerszej kategorii ryzyk politycznych (obejmującej wojnę). Pytanie oznaczyć needs_review."
+  },
+  {
+   "id": "q_001129",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o2: 'Jeżeli stadnina jest gospodarstwem rolnym, właściciel podlega ogólnemu OC rolników' jest za szerokie. Obowiązek OC rolników spoczywa na rolniku, czyli osobie fizycznej posiadającej gospodarstwo rolne (art. 2 ust. 1 pkt 12 i art. 44); spółka prowadząca stadninę mu nie podlega. Drobne: art. 53 ust. 2 przewiduje wydanie rozporządzenia w porozumieniu z ministrem właściwym ds. kultury fizycznej.",
+   "suggestedFix": "'Jeżeli stadninę prowadzi osoba fizyczna posiadająca gospodarstwo rolne w rozumieniu ustawy, podlega ona ogólnemu OC rolników, uregulowanemu w samej ustawie o ubezpieczeniach obowiązkowych.' W whyCorrect dodać 'w porozumieniu z ministrem właściwym do spraw kultury fizycznej'."
+  },
+  {
+   "id": "q_001133",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001136",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  }
+ ]
+}

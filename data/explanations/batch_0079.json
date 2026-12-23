@@ -1,0 +1,475 @@
+{
+ "batch": 79,
+ "questions": [
+  {
+   "id": "q_000729",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń musi uprzedzić poszkodowanego lub uprawnionego z OC rolników (a także z OC komunikacyjnego), że suma gwarancyjna może się wyczerpać, gdy łączne wypłaty przekroczą 80% tej sumy.",
+    "whyCorrect": "Zgodnie z art. 22a ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK zakład ubezpieczeń informuje poszkodowanego lub uprawnionego z umowy ubezpieczenia, o której mowa w art. 4 pkt 1 lub 2, że określona w umowie suma gwarancyjna może się wyczerpać. Obowiązek powstaje, gdy łączna kwota wypłaconych odszkodowań lub innych świadczeń przekroczy 80% tej sumy. Art. 4 pkt 2 tej ustawy to właśnie ubezpieczenie OC rolników z tytułu posiadania gospodarstwa rolnego (pkt 1 to OC posiadaczy pojazdów mechanicznych). Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela. Razem z tą informacją zakład musi pouczyć o możliwości pozwania na podstawie art. 357¹ Kodeksu cywilnego, czyli o prośbę do sądu o zmianę umowy z powodu nadzwyczajnej zmiany okoliczności, oraz o możliwości zgłoszenia do UFG roszczeń o rentę (art. 22a ust. 2). Taki sam obowiązek informacyjny z progiem 80% ma Ubezpieczeniowy Fundusz Gwarancyjny (art. 109 ust. 4).",
+    "whyOthersWrong": {
+     "o1": "Art. 22a ust. 1 nie przewiduje progu 5%. Informacja byłaby wtedy wysyłana niemal przy każdej wypłacie, a ustawa wymaga jej dopiero po przekroczeniu 80% sumy gwarancyjnej.",
+     "o2": "Ustawa nie zna progu 10% w tej sprawie. „Jedna dziesiąta” pojawia się w art. 88 ust. 2 pkt 2, ale chodzi tam o opłatę za brak OC rolników (jedna dziesiąta minimalnego wynagrodzenia), a nie o ostrzeżenie przed wyczerpaniem sumy gwarancyjnej.",
+     "o4": "Po przekroczeniu 100% suma gwarancyjna byłaby już wyczerpana, więc ostrzeżenie, że może się wyczerpać, przyszłoby za późno. Ustawa każe uprzedzić wcześniej, czyli po przekroczeniu 80% sumy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 22a ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 109 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o3 confirmed: art. 22a ust. 1 (80%), art. 4 pkt 1-2 and art. 109 ust. 4 read as claimed (t.j. DU/2026/783; DU/2025/1843 does not touch them); art. 88 ust. 2 pkt 2 (1/10 of minimum wage for OC rolników) is also right; ELI link works. Minor only: (1) the UFG sentence drops the statutory basis: art. 22a ust. 2 speaks of annuity claims 'na podstawie przepisów ustawy z dnia 19 lipca 2019 r. o szczególnych uprawnieniach osób poszkodowanych w przypadku wyczerpania sumy gwarancyjnej ustalonej na podstawie przepisów obowiązujących przed dniem 1 stycznia 2006 r.', so it is not a general UFG annuity; (2) grammar slip „o możliwości pozwania …, czyli o prośbę do sądu”, and art. 357[1] KC speaks of „nadzwyczajna zmiana stosunków”; (3) art. 88 ust. 2 pkt 2 is cited in the 10% entry but missing from sources."
+    }
+   }
+  },
+  {
+   "id": "q_000730",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Opłata za brak obowiązkowego ubezpieczenia budynków rolniczych wynosi jedną czwartą minimalnego wynagrodzenia za pracę, więc zależy od jego wysokości.",
+    "whyCorrect": "Według art. 88 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK kto nie zawarł wymaganej umowy ubezpieczenia obowiązkowego, musi wnieść opłatę. Art. 88 ust. 2 pkt 3 stanowi, że w ubezpieczeniu budynków rolniczych opłata wynosi równowartość jednej czwartej minimalnego wynagrodzenia za pracę ustalonego na podstawie ustawy o minimalnym wynagrodzeniu za pracę i obowiązuje w danym roku kalendarzowym. Kwotę zaokrągla się do pełnych 10 zł (art. 88 ust. 5). Tę opłatę wnosi się na rzecz gminy, w której leży gospodarstwo rolne (art. 88 ust. 8). Od minimalnego wynagrodzenia zależą też opłaty za brak OC komunikacyjnego i brak OC rolników (art. 88 ust. 2 pkt 1 i 2).",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie wiąże wysokości opłaty ze wskaźnikiem inflacji. Miarą jest minimalne wynagrodzenie za pracę (art. 88 ust. 2), a inflacja może co najwyżej pośrednio wpływać na jego wysokość.",
+     "o2": "Opłata nie zależy od wartości budynków ani od województwa. W całym kraju jest jednakowa i wynosi jedną czwartą minimalnego wynagrodzenia za pracę.",
+     "o4": "Przepisy o opłacie nie odwołują się do produktu krajowego brutto. Jedynym miernikiem jest minimalne wynagrodzenie za pracę."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 88 ust. 1, ust. 2 pkt 3, ust. 5 i 8",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified in t.j. DU/2026/783: art. 88 ust. 1, ust. 2 pkt 1-3 (1/4 of minimum wage for farm buildings), ust. 5 (rounding to full 10 zł), ust. 8 (payable to the gmina); DU/2025/1843 does not change art. 88. All three rejections correct; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000735",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie kredytu kupieckiego chroni sprzedawcę przed brakiem zapłaty za towary lub usługi sprzedane z odroczonym terminem płatności, gdy kupujący stanie się niewypłacalny, i co do zasady nie pokrywa jako odszkodowania kar umownych, odsetek ani dodatkowych kosztów sprzedawcy, np. transportu.",
+    "whyCorrect": "Kredyt kupiecki to odroczony termin zapłaty, który sprzedawca daje kupującemu za dostarczony towar lub usługę. Jego ubezpieczenie (ubezpieczenie należności handlowych) należy do grupy 14 działu II, czyli ubezpieczeń kredytu, w tym ogólnej niewypłacalności (załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Przykładowo OWU KUKE „Europolisa” (OWU to ogólne warunki ubezpieczenia) obejmują ryzyko całkowitego lub częściowego braku zapłaty należności, jeśli wynika on z prawnie stwierdzonej niewypłacalności kontrahenta (np. ogłoszenia upadłości), z faktycznie stwierdzonej niewypłacalności (bezskutecznej egzekucji) albo z braku zapłaty przez 90 dni od zgłoszenia sprawy do windykacji (§ 3 ust. 2); w pytaniu słowo „niewypłacalność” obejmuje w uproszczeniu także taki przedłużający się brak zapłaty, który OWU nazywają „opóźnieniem”. Te same OWU wyłączają tzw. należności uboczne: kary umowne, odsetki ustawowe i za opóźnienie, odszkodowania za zwłokę, a także różnice kursowe i koszty przelewów (§ 4 pkt 3–5). Jako odszkodowanie ubezpieczyciel pokrywa więc stratę na samej należności z faktury za towar lub usługę, gdy dłużnik nie płaci z tych powodów, a kar i odsetek nie pokrywa (koszty windykacji, czyli dochodzenia długu, oraz koszty sądowe w razie sporu z dłużnikiem rozliczają osobne postanowienia tych OWU, w określonych granicach – § 12).",
+    "whyOthersWrong": {
+     "o2": "Kary umowne i odsetki to należności uboczne, które OWU ubezpieczenia należności wyłączają z ochrony (np. § 4 pkt 3 OWU KUKE „Europolisa”). Ubezpieczyciel pokrywa należność główną, a nie dodatkowe roszczenia sprzedawcy wobec dłużnika.",
+     "o3": "Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane.",
+     "o4": "To ten sam zbyt szeroki zakres, tylko bez słowa „wyłącznie”. Szkodą jest tu tylko brak zapłaty należności z faktury za dostarczony towar lub usługę (§ 1, definicje „Należność” i „Szkoda”), a szkody niebędące bezpośrednim następstwem zdarzeń z § 3 są wyłączone (§ 4 pkt 15). Kary i odsetki to należności uboczne wyłączone z ochrony (§ 4 pkt 3), a dodatkowe koszty sprzedawcy, np. transportu, nie są osobno pokrywane."
+    },
+    "sources": [
+     {
+      "act": "Ogólne warunki ubezpieczenia krótkoterminowych należności – Europolisa, KUKE S.A. (Uchwała Nr 311/P/2020 z 10.12.2020 r., ze zmianami z Uchwały Nr 82/P/2023 z 27.02.2023 r.; wersja „Luty 2023 r.”)",
+      "slug": null,
+      "provision": "§ 1 (definicje „Należność”, „Szkoda”), § 2 ust. 1, § 3 ust. 1 i 2, § 4 pkt 3–5 i 15, § 12",
+      "url": "https://api.kuke.com.pl/file/download/03671417-8d32-11ee-975e-00abcd082070",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupa 14",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Drobne, bez wpływu na poprawność: w whyOthersWrong dla o3 i o4 odwołania „§ 1”, „§ 4 pkt 15”, „§ 4 pkt 3” nie nazywają dokumentu (chodzi o OWU KUKE „Europolisa”, wymienione tylko w whyCorrect i w wyjaśnieniu dla o2). Odpowiedź o1 zgodna z kluczem KNF; PDF OWU (§ 1, § 2, § 3, § 4 pkt 3-5 i 15, § 12) i załącznik dział II grupa 14 potwierdzają treść."
+    }
+   }
+  },
+  {
+   "id": "q_000738",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe OC podmiotu leczniczego obejmuje szkody po zabiegach chirurgii plastycznej lub kosmetycznych wykonanych z powodu wady wrodzonej, urazu, choroby lub jej leczenia, a nie obejmuje szkód w rzeczach.",
+    "whyCorrect": "Ten zakres wynika z rozporządzenia Ministra Finansów z 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC podmiotu wykonującego działalność leczniczą. Jego § 2 ust. 3 wprost stanowi, że ubezpieczenie OC obejmuje szkody będące następstwem zabiegów chirurgii plastycznej lub zabiegów kosmetycznych, jeśli są udzielane w przypadkach będących następstwem wady wrodzonej, urazu, choroby lub jej leczenia. Chodzi więc o zabiegi z powodów medycznych, a nie czysto estetycznych. Co do zasady ubezpieczenie obejmuje szkody wynikające z udzielania świadczeń zdrowotnych albo z niezgodnego z prawem zaniechania ich udzielenia (§ 1 i § 2 ust. 1). Zakresu tego nie można ograniczyć w umowie (§ 2 ust. 4).",
+    "whyOthersWrong": {
+     "o2": "§ 2 ust. 2 pkt 2 rozporządzenia wyłącza z ubezpieczenia szkody polegające na uszkodzeniu, zniszczeniu lub utracie rzeczy, więc np. zgubienie rzeczy pacjenta nie jest objęte tym obowiązkowym OC.",
+     "o3": "§ 2 ust. 2 pkt 1 rozporządzenia wyłącza szkody wyrządzone przez podmiot po pozbawieniu go prawa do prowadzenia działalności leczniczej lub w okresie zawieszenia tego prawa.",
+     "o4": "Zniszczenie rzeczy, tak samo jak ich uszkodzenie i utrata, jest wyłączone z ubezpieczenia na podstawie § 2 ust. 2 pkt 2 rozporządzenia."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą (t.j. Dz.U. 2025 poz. 272)",
+      "slug": "rozp_2019_866",
+      "provision": "§ 2 ust. 2 pkt 1 i 2, § 2 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2019/866",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o1 confirmed: § 2 ust. 3 of rozp. MF z 29.04.2019 (t.j. Dz.U. 2025 poz. 272, in force, no later amendments) is quoted almost verbatim; § 2 ust. 2 pkt 1 and 2 support all three rejections; § 2 ust. 4 as claimed. Minor wording only: (1) summary says „OC podmiotu leczniczego”; under art. 2 ust. 1 pkt 5 ustawy o działalności leczniczej „podmiot leczniczy” is only one kind of „podmiot wykonujący działalność leczniczą” (the other: professional practices of doctors, nurses, physiotherapists and laboratory diagnosticians), and the regulation covers all of them; (2) § 1, § 2 ust. 1 and § 2 ust. 4 are cited in the text but not listed in sources."
+    }
+   }
+  },
+  {
+   "id": "q_000739",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Szkody wyłączone z obowiązkowego OC podmiotu przeprowadzającego przeglądy techniczne jachtów komercyjnych wymienia rozporządzenie Ministra Rozwoju i Finansów z 13 stycznia 2017 r.",
+    "whyCorrect": "Art. 26 ust. 2a ustawy o bezpieczeństwie morskim nakłada na podmiot upoważniony do przeglądów technicznych jachtów komercyjnych obowiązek posiadania ubezpieczenia OC. Art. 26 ust. 2b upoważnia ministra właściwego do spraw instytucji finansowych, by w rozporządzeniu określił szczegółowy zakres tego ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną. Na tej podstawie wydano rozporządzenie Ministra Rozwoju i Finansów z 13 stycznia 2017 r. (Dz.U. 2017 poz. 141). Jego § 2 ust. 2 wymienia szkody nieobjęte ubezpieczeniem: szkody w rzeczach wyrządzone osobom bliskim, szkody wyrządzone po cofnięciu upoważnienia, kary umowne oraz szkody wynikłe z działań wojennych, rozruchów, zamieszek i aktów terroru. To samo wynika z art. 22 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK: zakres ubezpieczeń obowiązkowych wprowadzonych innymi ustawami określają odrębne przepisy.",
+    "whyOthersWrong": {
+     "o1": "Ustawa o takim tytule nie istnieje; zlepiono w nim nazwy dwóch ustaw: o działalności ubezpieczeniowej i reasekuracyjnej oraz o ubezpieczeniach obowiązkowych, UFG i PBUK. Ustawa o ubezpieczeniach obowiązkowych w art. 22 ust. 2 odsyła w tej sprawie do odrębnych przepisów i sama nie wylicza wyłączeń dla tego OC.",
+     "o2": "Zarządzenie Prezesa Rady Ministrów to akt wewnętrzny administracji, który nie może określać zakresu ubezpieczenia obowiązkowego. Art. 26 ust. 2b ustawy o bezpieczeństwie morskim przewiduje tu rozporządzenie ministra, a takie zarządzenie nie istnieje.",
+     "o3": "Ustawa nazywa się „o bezpieczeństwie morskim” (bez części o jachtach komercyjnych w tytule). Zawiera tylko obowiązek ubezpieczenia (art. 26 ust. 2a) i upoważnienie do wydania rozporządzenia (art. 26 ust. 2b), a katalogu wyłączonych szkód w niej nie ma."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 13 stycznia 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu upoważnionego do przeprowadzania przeglądów technicznych jachtów komercyjnych (Dz.U. 2017 poz. 141)",
+      "slug": "rozp_2017_141",
+      "provision": "§ 2 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/141",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 sierpnia 2011 r. o bezpieczeństwie morskim (t.j. Dz.U. 2026 poz. 529)",
+      "slug": "ustawa_bezpieczenstwo_morskie",
+      "provision": "art. 26 ust. 2a i 2b",
+      "url": "https://eli.gov.pl/eli/DU/2011/1368",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 22 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: rozp. Ministra Rozwoju i Finansów z 13.01.2017 (Dz.U. 2017 poz. 141, in force, no amendments) § 2 ust. 2 pkt 1-4 lists the excluded losses exactly as described; art. 26 ust. 2a and 2b ustawy o bezpieczeństwie morskim (t.j. DU/2026/529) and art. 22 ust. 2 ustawy o ubezpieczeniach obowiązkowych read as claimed; the sea safety act has no exclusion list. All three rejections correct; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000741",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zwykły posiadacz motoroweru zarejestrowanego na stałe, który nie jest pojazdem historycznym, zawiera umowę OC komunikacyjnego na 12 miesięcy, bo umowa krótkoterminowa go nie dotyczy.",
+    "whyCorrect": "Art. 26 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że umowę OC posiadaczy pojazdów mechanicznych zawiera się na 12 miesięcy, z zastrzeżeniem art. 27. Motorower jest pojazdem mechanicznym w rozumieniu art. 2 ust. 1 pkt 10 lit. a tej ustawy. Art. 27 ust. 1 dopuszcza umowę krótkoterminową (na czas krótszy niż 12 miesięcy) tylko w wymienionych przypadkach. Są to pojazdy zarejestrowane czasowo lub za granicą, pojazdy wolnobieżne, historyczne, do jazd testowych i zautomatyzowane, a pojazdy zarejestrowane na stałe tylko w sytuacji z ust. 2. Ust. 2 pozwala zawrzeć umowę na co najmniej 30 dni wyłącznie firmie, która zawodowo handluje pojazdami lub pośredniczy w ich sprzedaży, i tylko dla pojazdów przeznaczonych do sprzedaży. Zwykły posiadacz motoroweru zarejestrowanego na stałe, który nie jest pojazdem historycznym, nie mieści się w żadnym wyjątku, więc jego umowa musi być zawarta na 12 miesięcy.",
+    "whyOthersWrong": {
+     "o1": "Żaden przepis nie pozwala zwykłemu posiadaczowi motoroweru zarejestrowanego na stałe zawrzeć umowy na 7 dni. Tam, gdzie art. 27 określa najkrótszy czas umowy krótkoterminowej, wynosi on 30 dni (ust. 2, 3, 5 i 7) albo 3 miesiące dla pojazdów wolnobieżnych (ust. 4), a i te wyjątki tego motoroweru nie dotyczą.",
+     "o2": "Umowę na 30 dni można zawrzeć tylko w wyjątkach z art. 27, np. dla pojazdu zarejestrowanego czasowo, pojazdu historycznego albo przez handlarza dla pojazdów przeznaczonych do sprzedaży. Zwykły posiadacz motoroweru zarejestrowanego na stałe, który nie jest pojazdem historycznym, z tych wyjątków nie skorzysta.",
+     "o3": "Umowę na czas krótszy niż 12 miesięcy, np. na 180 dni, dla pojazdu zarejestrowanego na stałe może zawrzeć tylko przedsiębiorca handlujący pojazdami lub pośredniczący w ich sprzedaży, i tylko dla pojazdu przeznaczonego do kupna lub sprzedaży (art. 27 ust. 1 pkt 1 i ust. 2). Zwykły posiadacz motoroweru z tego wyjątku nie korzysta, więc zawiera umowę na 12 miesięcy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 26 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 1–5",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 10 lit. a",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Answer o4 confirmed: art. 26 ust. 1, art. 27 ust. 1-8 (incl. DU/2025/1843) and art. 2 ust. 1 pkt 10 lit. a support it; all three rejections correct. Minor wording only: whyCorrect (and the 30-day entry) says the dealer exception covers vehicles 'przeznaczonych do sprzedaży', while art. 27 ust. 2 says 'do kupna lub sprzedaży' (the 180-day entry quotes it fully)."
+    }
+   }
+  },
+  {
+   "id": "q_000744",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Sposób przeliczania na złote minimalnych sum gwarancyjnych w euro w OC organizatorów płatnych imprez masowych określa § 6 rozporządzenia Ministra Finansów z 11 marca 2010 r.",
+    "whyCorrect": "Art. 53 ust. 1 ustawy o bezpieczeństwie imprez masowych zobowiązuje organizatora imprezy masowej, na którą wstęp jest płatny, do zawarcia umowy ubezpieczenia OC. Art. 53 ust. 2 upoważnia ministra właściwego do spraw instytucji finansowych, by w rozporządzeniu określił m.in. minimalną sumę gwarancyjną, czyli najniższą sumę gwarancyjną, jaką można ustalić w umowie (suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela). Rozporządzenie Ministra Finansów z 11 marca 2010 r. podaje te sumy w euro (§ 4 i § 5). Jego § 6 stanowi, że kwoty te przelicza się po średnim kursie euro ogłoszonym przez NBP po raz pierwszy w roku, w którym zawarto umowę ubezpieczenia OC.",
+    "whyOthersWrong": {
+     "o1": "Konstytucja nie reguluje ubezpieczeń obowiązkowych ani przeliczania kwot z euro na złote. Takie szczegóły zawiera rozporządzenie wydane na podstawie ustawy.",
+     "o3": "Nie istnieje „ustawa Narodowego Banku Polskiego” w tej sprawie. NBP tylko ogłasza średni kurs euro, do którego odsyła § 6 rozporządzenia, a samą zasadę przeliczenia ustala rozporządzenie Ministra Finansów.",
+     "o4": "Ustawa o bezpieczeństwie imprez masowych wprowadza obowiązek ubezpieczenia (art. 53 ust. 1) i przekazuje ministrowi określenie minimalnej sumy gwarancyjnej (art. 53 ust. 2). Sama nie podaje kwot w euro ani zasad ich przeliczania."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 11 marca 2010 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej organizatorów imprez masowych (Dz.U. 2010 nr 54 poz. 323)",
+      "slug": "rozp_2010_323",
+      "provision": "§ 6",
+      "url": "https://eli.gov.pl/eli/DU/2010/323",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych (t.j. Dz.U. 2023 poz. 616)",
+      "slug": "ustawa_imprezy_masowe",
+      "provision": "art. 53 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2009/504",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: rozp. Dz.U. 2010 nr 54 poz. 323 § 4-6 and art. 53 ust. 1-2 ustawy o bezpieczeństwie imprez masowych; in force, DU/2026/875 does not touch art. 53. All three rejections correct; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000746",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Spośród wymienionych ubezpieczeń tylko w obowiązkowym OC zarządcy nieruchomości minimalna suma gwarancyjna jest wyrażona w euro (50 000 euro), a w ubezpieczeniach lotniczych podaje się ją w SDR.",
+    "whyCorrect": "Ustala to § 4 ust. 1 rozporządzenia Ministra Finansów z 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC zarządcy nieruchomości. Minimalna suma gwarancyjna wynosi tam równowartość w złotych 50 000 euro, w odniesieniu do jednego zdarzenia oraz do wszystkich zdarzeń w okresie ubezpieczenia nie dłuższym niż 12 miesięcy. Kwotę przelicza się po średnim kursie euro NBP ogłoszonym po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2). Natomiast rozporządzenie Ministra Finansów z 27 grudnia 2012 r. o OC przewoźników lotniczych, firm obsługi naziemnej i służb żeglugi powietrznej podaje wszystkie minimalne sumy w SDR. SDR (specjalne prawa ciągnienia) to jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego, którą także przelicza się po kursie NBP (§ 4–8).",
+    "whyOthersWrong": {
+     "o1": "W OC przewoźników lotniczych za szkody z opóźnienia w przewozie minimalne sumy podano w SDR: 4694 SDR na pasażera (opóźnienie w przewozie pasażera), 1131 SDR na pasażera (bagaż) i 19 SDR za kilogram towaru (§ 4 rozporządzenia z 27 grudnia 2012 r.).",
+     "o2": "Dla firm wykonujących obsługę naziemną minimalna suma wynosi 5 000 000 SDR albo 1 500 000 SDR, zależnie od rodzaju usług (§ 6 rozporządzenia z 27 grudnia 2012 r.). Jest więc podana w SDR, a nie w euro.",
+     "o4": "W OC przewoźników lotniczych za szkody w przewozie poczty minimalna suma wynosi 19 SDR za każdy kilogram poczty (§ 5 rozporządzenia z 27 grudnia 2012 r.), czyli też w SDR."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej zarządcy nieruchomości (Dz.U. 2019 poz. 802)",
+      "slug": "rozp_2019_802",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2019/802",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej (Dz.U. 2013 poz. 67)",
+      "slug": "rozp_2013_67",
+      "provision": "§ 4, § 5, § 6, § 8",
+      "url": "https://eli.gov.pl/eli/DU/2013/67",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: rozp. Dz.U. 2019 poz. 802 § 4 ust. 1-2 (50 000 euro, one event and all events in a period not longer than 12 months, NBP average euro rate); rozp. Dz.U. 2013 poz. 67 § 4 (4694 SDR, 1131 SDR, 19 SDR/kg), § 5 (19 SDR/kg of mail), § 6 (5 000 000 / 1 500 000 SDR), § 8 (NBP average SDR rate). Both regulations in force, no amendments. Form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000748",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna OC pośrednika w obrocie nieruchomościami (25 000 euro) dotyczy jednego zdarzenia i wszystkich zdarzeń w okresie ubezpieczenia nie dłuższym niż 12 miesięcy.",
+    "whyCorrect": "§ 4 ust. 1 rozporządzenia Ministra Finansów z 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC pośrednika w obrocie nieruchomościami ustala minimalną sumę gwarancyjną na równowartość w złotych 25 000 euro. Kwota ta dotyczy jednego zdarzenia oraz wszystkich zdarzeń w okresie ubezpieczenia nie dłuższym niż 12 miesięcy. Suma gwarancyjna to górna granica odpowiedzialności ubezpieczyciela, więc ten zapis nie pozwala rozłożyć jednej minimalnej sumy na okres dłuższy niż rok. Kwotę przelicza się po średnim kursie euro NBP ogłoszonym po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2).",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie nie odnosi minimalnej sumy do dowolnego okresu. § 4 ust. 1 wprost ogranicza go do okresu ubezpieczenia nie dłuższego niż 12 miesięcy.",
+     "o3": "Przepis mówi o okresie nie dłuższym niż 12 miesięcy, a nie 24 miesiące. Okres 24 miesięcy pozwoliłby na jedną minimalną sumę na dwa lata, czego rozporządzenie nie dopuszcza.",
+     "o4": "Rozporządzenie nie wspomina o 6 miesiącach. Minimalna suma odnosi się do okresu ubezpieczenia nie dłuższego niż 12 miesięcy, a połączenie „dowolnego okresu” z limitem 6 miesięcy jest wewnętrznie sprzeczne."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej pośrednika w obrocie nieruchomościami (Dz.U. 2019 poz. 804)",
+      "slug": "rozp_2019_804",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2019/804",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified: rozp. Dz.U. 2019 poz. 804 § 4 ust. 1 (25 000 euro, one event and all events „w okresie ubezpieczenia nie dłuższym niż 12 miesięcy”) and ust. 2 (NBP average euro rate announced first in the year of the contract); in force, no amendments. The guarantee sum is defined correctly here. All three rejections correct; form OK."
+    }
+   }
+  },
+  {
+   "id": "q_000756",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Za szkodę powstałą w związku z ruchem pojazdu uważa się także szkodę powstałą podczas wsiadania do pojazdu lub wysiadania z niego i w związku z tym.",
+    "whyCorrect": "Według art. 34 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK odszkodowanie z OC posiadaczy pojazdów mechanicznych przysługuje, gdy posiadacz lub kierujący odpowiada za szkodę wyrządzoną w związku z ruchem pojazdu. Art. 34 ust. 2 rozszerza to pojęcie na szkody powstałe podczas i w związku z wsiadaniem do pojazdu lub wysiadaniem z niego (pkt 1). Obejmuje też bezpośrednie załadowywanie lub rozładowywanie pojazdu (pkt 2) oraz jego zatrzymanie lub postój (pkt 3). Przykład: kierowca po zatrzymaniu samochodu, wysiadając, otwiera drzwi i uszkadza przejeżdżający rower; taka szkoda powstała w związku z ruchem pojazdu i jest objęta OC posiadacza samochodu.",
+    "whyOthersWrong": {
+     "o1": "Szkody polegające na zanieczyszczeniu lub skażeniu środowiska są wyłączone z OC posiadaczy pojazdów mechanicznych (art. 38 ust. 1 pkt 4).",
+     "o2": "Szkody polegające na utracie biżuterii są wyłączone z tego ubezpieczenia (art. 38 ust. 1 pkt 3), podobnie jak utrata gotówki, dokumentów czy zbiorów filatelistycznych.",
+     "o3": "Utrata papierów wartościowych także należy do szkód, za które zakład ubezpieczeń nie odpowiada (art. 38 ust. 1 pkt 3)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 34 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 38 ust. 1 pkt 3 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Verified in t.j. DU/2026/783: art. 34 ust. 1 and 2 pkt 1-3, art. 38 ust. 1 pkt 3 and 4; not changed by DU/2025/1843. Example with the driver is sound; form OK."
+    }
+   }
+  }
+ ]
+}

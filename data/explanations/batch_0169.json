@@ -1,0 +1,461 @@
+{
+ "batch": 169,
+ "questions": [
+  {
+   "id": "q_001580",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Utracony zysk po szkodzie w sprzęcie elektronicznym pokrywa ubezpieczenie ELoP (Electronic Loss of Profit), czyli ubezpieczenie utraty zysku wskutek szkody w sprzęcie elektronicznym, zawierane jako rozszerzenie ubezpieczenia samego sprzętu.",
+    "whyCorrect": "ELoP (ang. Electronic Loss of Profit) to ubezpieczenie szkody następczej, czyli straty finansowej, która powstaje dopiero dlatego, że uszkodzony sprzęt elektroniczny nie działa i firma nie może normalnie prowadzić działalności. Przykładem są Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego TUiR WARTA (symbol C8052, obowiązujące od 17 maja 2026 r.): Sekcja II to „Ubezpieczenie Utraty zysku brutto wskutek Szkody w Sprzęcie elektronicznym” i jest rozszerzeniem ochrony sprzętu z Sekcji I. Według § 10 ust. 1 tych OWU przedmiotem ubezpieczenia jest prognozowany zysk brutto, który firma osiągnęłaby, gdyby jej działalność nie została przerwana lub zakłócona wskutek szkody w mieniu. Według § 11 ust. 3 ochrona obejmuje utratę zysku w takim zakresie, w jakim ubezpieczono sam sprzęt elektroniczny. Szkoda majątkowa w sprzęcie jest więc pokrywana z ubezpieczenia sprzętu, a utracony zysk z rozszerzenia typu ELoP.",
+    "whyOthersWrong": {
+     "o2": "ALoP (ang. Advance Loss of Profit) dotyczy utraty zysku przy inwestycjach w trakcie budowy lub montażu, czyli zysku, który nie powstanie, bo nowy obiekt zostanie uruchomiony później. Nie chroni zysku utraconego po szkodzie w działającym już sprzęcie elektronicznym.",
+     "o3": "DSU (ang. Delay in Start-Up) również wiąże się z inwestycjami w trakcie budowy i z opóźnionym rozpoczęciem działalności. Nie służy do pokrywania utraty zysku po szkodzie w eksploatowanym sprzęcie elektronicznym.",
+     "o4": "MLoP (ang. Machinery Loss of Profit) to utrata zysku wskutek awarii maszyn. Według OWU Chubb (§ 1 ust. 2) można je zawrzeć tylko razem z ubezpieczeniem maszyn i urządzeń od awarii, a według § 3 chroni zysk utracony po szkodzie w maszynach lub urządzeniach wskazanych w polisie. Dla sprzętu elektronicznego rynek stosuje osobny odpowiednik, czyli ELoP."
+    },
+    "sources": [
+     {
+      "act": "TUiR WARTA S.A., Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego (symbol C8052), obowiązujące od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "Sekcja II; § 9 ust. 2 pkt 11; § 10 ust. 1; § 11 ust. 1 i 3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce, Ogólne Warunki Ubezpieczenia Utraty Zysku wskutek Awarii Maszyn (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 1 ust. 2; § 3",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-ubezpieczenia-utraty-zysku-wskutek-awarii-maszyn.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "A. Trendak-Deja, „Kiedy linia staje, zegar tyka. Jak uchronić fabrykę przed finansowym paraliżem”, xyz.pl, 11.08.2026 (wypowiedź brokera: ELoP dla infrastruktury IT, ALOP/DSU dla inwestycji w trakcie budowy)",
+      "slug": null,
+      "provision": "artykuł prasowy – źródło pomocnicze",
+      "url": "https://xyz.pl/kiedy-linia-staje-zegar-tyka-jak-uchronic-fabryke-przed-finansowym-paralizem/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzone: OWU WARTA C8052 (od 17.05.2026) – Sekcja II jako rozszerzenie Sekcji I, § 9 ust. 2 pkt 11, § 10 ust. 1, § 11 ust. 1 i 3 zgodne z opisem; OWU Chubb I/2026 § 1 ust. 2 (warunek zawarcia ubezpieczenia maszyn od awarii) i § 3 zgodne; artykuł xyz.pl (A. Trendak-Deja, 11.08.2026) istnieje i zawiera ELoP dla IT oraz ALOP/DSU dla inwestycji w budowie. Odpowiedź zgodna z kluczem KNF."
+    }
+   }
+  },
+  {
+   "id": "q_001582",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Opłatę likwidacyjną w ubezpieczeniu na życie z UFK nalicza zakład ubezpieczeń, bo to on określa w umowie tytuły i wysokość opłat oraz zasady ustalania wartości wykupu.",
+    "whyCorrect": "Ubezpieczenie na życie z UFK (ubezpieczeniowym funduszem kapitałowym) to ubezpieczenie, w którym składki są inwestowane w jednostki funduszu prowadzonego przez zakład ubezpieczeń. Według art. 23 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej to zakład ubezpieczeń określa w umowie m.in. zasady ustalania wartości całkowitego i częściowego wykupu (pkt 2) oraz tytuły i wysokość opłat pobieranych ze składek, z aktywów funduszu lub przez umorzenie jednostek uczestnictwa (pkt 5). Opłata likwidacyjna to potoczna lub umowna nazwa opłaty potrącanej przez zakład przy wcześniejszym rozwiązaniu umowy lub wykupie. Nie jest terminem ustawowym, ale mieści się w opłatach z art. 23 ust. 1 pkt 5. Dodatkowo art. 17 ust. 1 pkt 3 i 4 zobowiązuje zakład do wskazania we wzorcu umowy, które postanowienia określają koszty i obciążenia potrącane m.in. przez umorzenie jednostek oraz wartość wykupu. Opłatę nalicza i potrąca więc zakład ubezpieczeń.",
+    "whyOthersWrong": {
+     "o1": "Agent ubezpieczeniowy jedynie dystrybuuje ubezpieczenie w imieniu zakładu. Nie prowadzi rachunku jednostek UFK i nie potrąca z niego opłat, bo opłaty określa i pobiera zakład ubezpieczeń.",
+     "o3": "Klient (ubezpieczający) ponosi ekonomiczny ciężar opłaty, bo zmniejsza ona wypłacaną mu wartość wykupu. Sam jej jednak nie nalicza: robi to zakład ubezpieczeń według zasad z umowy.",
+     "o4": "Broker ubezpieczeniowy działa w imieniu klienta i nie jest stroną umowy ubezpieczenia. Nie zarządza funduszem i nie pobiera opłat z wartości polisy, więc nie nalicza opłaty likwidacyjnej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 23 ust. 1 pkt 2 i 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 17 ust. 1 pkt 3 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 23 ust. 1 pkt 2 i 5 oraz art. 17 ust. 1 pkt 3 i 4 UDUiR (t.j. Dz.U. 2025 poz. 1526) brzmią zgodnie z opisem; późniejsze zmiany (DU/2026/176, 644, 846) nie dotyczą art. 17 ust. 1 ani art. 23."
+    }
+   }
+  },
+  {
+   "id": "q_001584",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Skutki braku obowiązkowego OC przedsiębiorcy świadczącego usługi ochrony osób i mienia określa ustawa o ochronie osób i mienia: organ koncesyjny (czyli organ wydający państwowe zezwolenie na tę działalność) cofa koncesję albo zmienia jej zakres, gdy przedsiębiorca nie zawarł tej umowy.",
+    "whyCorrect": "Obowiązek ubezpieczenia OC przedsiębiorcy wykonującego usługi ochrony osób i mienia wynika z art. 21a ust. 1 ustawy o ochronie osób i mienia. Ta sama ustawa określa skutek niespełnienia obowiązku. Według art. 22 ust. 2 pkt 3 organ koncesyjny cofa koncesję albo zmienia jej zakres, gdy przedsiębiorca nie zawarł umowy ubezpieczenia, o której mowa w art. 21a ust. 1. Koncesja to wymagane przez państwo zezwolenie na prowadzenie tej działalności, więc jej cofnięcie oznacza utratę prawa do prowadzenia działalności ochroniarskiej, a zmiana zakresu koncesji zmienia to, co przedsiębiorcy wolno w ramach tej działalności robić. To ubezpieczenie jest obowiązkowe na podstawie odrębnej ustawy (art. 4 pkt 4 ustawy o ubezpieczeniach obowiązkowych), dlatego jego sankcję zawiera właśnie ta odrębna ustawa.",
+    "whyOthersWrong": {
+     "o1": "Ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK przewiduje opłatę za brak ubezpieczenia (art. 88), ale tylko dla OC posiadaczy pojazdów mechanicznych, OC rolników i ubezpieczenia budynków rolniczych. Ubezpieczenia obowiązkowe z innych ustaw, takie jak OC firm ochrony, wymienia jedynie w art. 4 pkt 4 i nie ustala dla nich sankcji.",
+     "o3": "Rozporządzenie Ministra Finansów z 9 grudnia 2013 r. w sprawie tego ubezpieczenia określa tylko szczegółowy zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną (§ 1). Nie reguluje skutków niezawarcia umowy, bo te wynikają z ustawy.",
+     "o4": "Prezes Rady Ministrów nie wydał takiego rozporządzenia. Rozporządzenie w sprawie tego ubezpieczenia wydał Minister Finansów na podstawie art. 21a ust. 2 ustawy o ochronie osób i mienia, a i tak nie reguluje ono skutków braku ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 sierpnia 1997 r. o ochronie osób i mienia (t.j. Dz.U. 2025 poz. 532)",
+      "slug": "ustawa_ochrona_osob_mienia",
+      "provision": "art. 21a ust. 1 i 2; art. 22 ust. 2 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/1997/740",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 4; art. 88 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 9 grudnia 2013 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy wykonującego działalność gospodarczą w zakresie usług ochrony osób i mienia (Dz.U. 2013 poz. 1550)",
+      "slug": "rozp_2013_1550",
+      "provision": "§ 1",
+      "url": "https://eli.gov.pl/eli/DU/2013/1550",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzone w tekstach: art. 21a ust. 1-2 i art. 22 ust. 2 pkt 3 ustawy o ochronie osób i mienia (DU/2026/815 ich nie zmienia), art. 4 pkt 4 i art. 88 ust. 1-2 ustawy o ubezpieczeniach obowiązkowych, § 1 rozp. MF z 9.12.2013. Poprawka summary z check1 wprowadzona. Odpowiedź zgodna z kluczem KNF."
+    }
+   }
+  },
+  {
+   "id": "q_001587",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalną sumę gwarancyjną obowiązkowego OC nadzorcy układu i nadzorcy sądowego określa rozporządzenie Ministra Finansów z 23 grudnia 2019 r. dotyczące OC doradców restrukturyzacyjnych.",
+    "whyCorrect": "Nadzorca układu i nadzorca sądowy to funkcje pełnione w postępowaniu restrukturyzacyjnym przez osobę z licencją doradcy restrukturyzacyjnego albo przez uprawnioną spółkę handlową. Ich obowiązkowe OC reguluje rozporządzenie Ministra Finansów z dnia 23 grudnia 2019 r. (Dz.U. 2019 poz. 2527), wydane na podstawie art. 17a ust. 2 ustawy o licencji doradcy restrukturyzacyjnego. Według § 1 rozporządzenie określa zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną. Według § 4 ust. 1 pkt 2 minimalna suma gwarancyjna dla nadzorcy układu i nadzorcy sądowego wynosi od 10 000 do 500 000 euro i zależy od wartości masy układowej oraz majątku dłużnika. Kwoty przelicza się na złote według średniego kursu euro NBP ogłoszonego po raz pierwszy w roku zawarcia umowy (§ 4 ust. 3).",
+    "whyOthersWrong": {
+     "o2": "Rozporządzenie w tej sprawie wydał Minister Finansów jako minister kierujący działem „instytucje finansowe”, a nie Minister Gospodarki. Minister Gospodarki nie ustala minimalnych sum gwarancyjnych tego ubezpieczenia.",
+     "o3": "Wytyczne Urzędu KNF nie są źródłem powszechnie obowiązującego prawa i nie ustalają minimalnych sum gwarancyjnych ubezpieczeń obowiązkowych. Tę kwestię reguluje rozporządzenie ministra.",
+     "o4": "Zarządzenie ministra jest aktem wewnętrznym, który obowiązuje tylko podległe mu jednostki, więc nie może nakładać obowiązków na ubezpieczonych i zakłady ubezpieczeń. Minimalną sumę gwarancyjną określa rozporządzenie Ministra Finansów, a nie zarządzenie Ministra Sprawiedliwości."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 23 grudnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej osoby posiadającej licencję doradcy restrukturyzacyjnego oraz spółki handlowej, pełniących funkcję w postępowaniu restrukturyzacyjnym, upadłościowym lub egzekucyjnym (Dz.U. 2019 poz. 2527)",
+      "slug": "rozp_2019_2527",
+      "provision": "§ 1; § 4 ust. 1 pkt 2; § 4 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2019/2527",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Rozporządzenie MF z 23.12.2019 (Dz.U. 2019 poz. 2527) w mocy, bez zmian (ELI: obowiązujący); podstawa art. 17a ust. 2 ustawy o licencji doradcy restrukturyzacyjnego i przypis o MF kierującym działem „instytucje finansowe” potwierdzone we wstępie; § 4 ust. 1 pkt 2 (10 000–500 000 euro) i § 4 ust. 3 (kurs NBP z pierwszego ogłoszenia w roku zawarcia umowy) zgodne."
+    }
+   }
+  },
+  {
+   "id": "q_001590",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Odpowiedzialność przewoźnika w międzynarodowym przewozie drogowym towarów określa Konwencja CMR, sporządzona w Genewie 19 maja 1956 r.",
+    "whyCorrect": "Konwencja o umowie międzynarodowego przewozu drogowego towarów (CMR) obowiązuje w Polsce od ratyfikacji ogłoszonej w Dz.U. 1962 nr 49 poz. 238. Według art. 1 ust. 1 stosuje się ją do każdej odpłatnej umowy przewozu towarów pojazdami drogowymi, gdy miejsce przyjęcia towaru i miejsce przeznaczone do jego wydania leżą w dwóch różnych państwach, z których co najmniej jedno jest stroną konwencji. Rozdział IV konwencji (art. 17 i następne) reguluje odpowiedzialność przewoźnika. Według art. 17 ust. 1 przewoźnik odpowiada za całkowite lub częściowe zaginięcie towaru, jego uszkodzenie od przyjęcia do wydania oraz za opóźnienie w dostawie. Według art. 41 nieważne są postanowienia umowy, które bezpośrednio lub pośrednio odbiegają od konwencji.",
+    "whyOthersWrong": {
+     "o2": "Konwencja COTIF dotyczy międzynarodowego przewozu kolejowego, a nie drogowego. Nie reguluje odpowiedzialności przewoźnika drogowego.",
+     "o3": "Reguły Hasko-Visbijskie dotyczą morskiego przewozu ładunków na podstawie konosamentu (dokumentu przewozu morskiego). Nie mają zastosowania do transportu drogowego.",
+     "o4": "Reguły Yorku-Antwerpii nie regulują odpowiedzialności przewoźnika. To stosowane w żegludze morskiej zasady rozliczania awarii wspólnej, czyli podziału nadzwyczajnych strat i kosztów poniesionych dla ratowania statku i ładunku."
+    },
+    "sources": [
+     {
+      "act": "Konwencja o umowie międzynarodowego przewozu drogowego towarów (CMR), sporządzona w Genewie dnia 19 maja 1956 r. (Dz.U. 1962 nr 49 poz. 238); tekst urzędowy angielski: United Nations Treaty Series, vol. 399, nr 5742",
+      "slug": "konwencja_cmr",
+      "provision": "art. 1 ust. 1; art. 17 ust. 1; art. 41 ust. 1",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20399/volume-399-I-5742-English.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Treść art. 1 ust. 1, art. 17 ust. 1 i art. 41 ust. 1 sprawdzona w UNTS vol. 399 nr 5742 – zgodna; URL działa. Drobne: art. 41 ust. 1 zaczyna się od „z zastrzeżeniem art. 40” (porozumienia między przewoźnikami), czego wyjaśnienie nie wspomina – bez wpływu na odpowiedź."
+    }
+   }
+  },
+  {
+   "id": "q_001591",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Instytutowa klauzula klasyfikacyjna (Institute Classification Clause) stosuje się do ubezpieczeń ładunków w transporcie morskim i uzależnia stawki oraz warunki od tego, jakim statkiem przewożony jest ładunek.",
+    "whyCorrect": "Institute Classification Clause (CL.354, wersja z 01/01/2001, prawa autorskie International Underwriting Association of London) to klauzula londyńskiego rynku ubezpieczeń morskich. W pkt 1 stanowi, że ubezpieczenie i stawki składki za transport morski uzgodnione w polisie lub umowie generalnej (open cover) dotyczą tylko ładunków przewożonych statkami z własnym napędem mechanicznym, o stalowej konstrukcji, sklasyfikowanymi przez towarzystwo klasyfikacyjne będące członkiem lub członkiem stowarzyszonym IACS (Międzynarodowego Stowarzyszenia Towarzystw Klasyfikacyjnych), a dla statków pływających wyłącznie w żegludze przybrzeżnej danego państwa także przez tzw. National Flag Society, czyli krajowe towarzystwo klasyfikacyjne w rozumieniu pkt 4 klauzuli. Towarzystwo klasyfikacyjne to instytucja nadzorująca stan techniczny statków. Ładunki przewożone innymi statkami trzeba niezwłocznie zgłosić ubezpieczycielowi w celu uzgodnienia stawki i warunków. Pkt 2 przewiduje dodatkową składkę za ładunki na starszych statkach (co do zasady masowce i statki kombinowane powyżej 10 lat oraz inne statki powyżej 15 lat, z wyjątkami dla niektórych statków pływających regularnie między określonymi portami). Klauzula dotyczy więc ubezpieczenia ładunku (cargo) w transporcie morskim, a nie ubezpieczenia samych jednostek pływających.",
+    "whyOthersWrong": {
+     "o2": "Jachty śródlądowe ubezpiecza się w ramach casco jednostek pływających, a nie ubezpieczenia ładunku. Klauzula klasyfikacyjna dotyczy ładunków przewożonych statkami morskimi.",
+     "o3": "Ubezpieczenie jachtu pełnomorskiego to ubezpieczenie samej jednostki (casco), a nie przewożonego ładunku. Klauzula klasyfikacyjna ocenia statek tylko jako przewoźnika ubezpieczonego ładunku.",
+     "o4": "Statki powietrzne, w tym z napędem tłokowym, nie są objęte tą klauzulą. Dotyczy ona ładunków przewożonych statkami morskimi o stalowej konstrukcji i własnym napędzie."
+    },
+    "sources": [
+     {
+      "act": "Institute Classification Clause 01/01/2001 (CL.354), International Underwriting Association of London – tekst opublikowany przez If P&C Insurance",
+      "slug": null,
+      "provision": "pkt 1.1–1.2 (Qualifying Vessels); pkt 2 (Age Limitation); pkt 4 (National Flag Society)",
+      "url": "https://www.if.lt/globalassets/lt/taisykles/kroviniu/institute-classification-clause-cl.354.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. URL działa (HTTP 200); tekst CL.354 z PDF potwierdza pkt 1.1-1.2, pkt 2 (masowce i statki kombinowane >10 lat, inne >15 lat, wyjątki 2.1-2.2) i pkt 4. Poprawki z check2 wprowadzone. Odpowiedź zgodna z kluczem KNF, pozostałe trzy opcje omówione, brak odwołań do liter."
+    }
+   }
+  },
+  {
+   "id": "q_001593",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy zbyciu pojazdu nie ma obowiązku wypowiadania umowy Auto-Casco, bo według Kodeksu cywilnego prawa z umowy mogą przejść na nabywcę, a jeśli nie przejdą, umowa wygasa z mocy prawa.",
+    "whyCorrect": "Auto-Casco (AC) to dobrowolne ubezpieczenie majątkowe samego pojazdu, więc stosuje się do niego ogólne przepisy Kodeksu cywilnego o ubezpieczeniach majątkowych. Według art. 823 § 1 KC w razie zbycia przedmiotu ubezpieczenia prawa z umowy mogą być przeniesione na nabywcę; wymaga to zgody ubezpieczyciela, chyba że umowa lub OWU stanowią inaczej. Według art. 823 § 3 KC, jeżeli prawa nie zostały przeniesione na nabywcę, stosunek ubezpieczenia wygasa z chwilą przejścia przedmiotu ubezpieczenia na nabywcę. Umowa kończy się więc albo przechodzi na nabywcę bez jakiegokolwiek wypowiedzenia. Żaden przepis nie nakłada na zbywcę ani nabywcę obowiązku wypowiedzenia AC w określonym terminie.",
+    "whyOthersWrong": {
+     "o1": "Żaden przepis nie przewiduje obowiązku wypowiedzenia AC po 30 dniach od zbycia pojazdu. Los umowy AC przy zbyciu rozstrzyga art. 823 KC: przeniesienie praw na nabywcę albo wygaśnięcie umowy.",
+     "o2": "Termin 15 dni od zbycia nie wynika z przepisów o AC. Kodeks cywilny w ogóle nie wymaga tu wypowiedzenia, bo umowa przechodzi na nabywcę albo wygasa z mocy prawa (art. 823 KC).",
+     "o3": "Nie ma obowiązku wypowiadania AC w dniu zawarcia umowy sprzedaży pojazdu. Jeśli prawa z umowy nie zostaną przeniesione na nabywcę, umowa wygasa sama z chwilą przejścia pojazdu na nabywcę (art. 823 § 3 KC). Nawet przy obowiązkowym OC posiadacza pojazdu nabywca może wypowiedzieć umowę, ale nie musi tego robić (art. 31 ust. 1 ustawy o ubezpieczeniach obowiązkowych)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 823 § 1 i § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 31 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 823 § 1 i § 3 KC (t.j. Dz.U. 2026 poz. 795) brzmią zgodnie z opisem; art. 31 ust. 1 ustawy o ubezpieczeniach obowiązkowych (brzmienie od 10.09.2025) potwierdza prawo, a nie obowiązek wypowiedzenia OC przez nabywcę. Zmiana KC DU/2026/507 (od 2028) nie dotyczy tych przepisów."
+    }
+   }
+  },
+  {
+   "id": "q_001594",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie NNW kierowcy i pasażerów to ubezpieczenie osobowe, które chroni osoby jadące pojazdem przed następstwami nieszczęśliwych wypadków komunikacyjnych, czyli uszkodzeniem ciała, rozstrojem zdrowia lub śmiercią.",
+    "whyCorrect": "NNW to ubezpieczenie następstw nieszczęśliwych wypadków, czyli ubezpieczenie osobowe. Według art. 805 § 2 pkt 2 KC przy ubezpieczeniu osobowym ubezpieczyciel wypłaca umówioną kwotę lub inne świadczenie, gdy w życiu osoby ubezpieczonej zajdzie przewidziany w umowie wypadek. Art. 829 § 1 pkt 2 KC wskazuje, że ubezpieczenie następstw nieszczęśliwych wypadków dotyczy uszkodzenia ciała, rozstroju zdrowia lub śmierci wskutek nieszczęśliwego wypadku. To ten sam opis, który zawiera prawidłowa odpowiedź. W wersji „kierowcy i pasażerów” chronione są osoby jadące ubezpieczonym pojazdem, a zdarzeniem jest wypadek komunikacyjny. Ustawa o działalności ubezpieczeniowej zalicza takie ubezpieczenia do działu II grupy 1 (ubezpieczenia wypadku, w tym przewóz osób), a nie do ubezpieczeń casco pojazdów (grupa 3).",
+    "whyOthersWrong": {
+     "o1": "Straty wynikające ze szkody w samochodzie pokrywa ubezpieczenie Auto-Casco, czyli ubezpieczenie majątkowe pojazdu (dział II grupa 3 załącznika do ustawy o działalności ubezpieczeniowej). NNW nie dotyczy samego pojazdu, tylko ludzi.",
+     "o3": "NNW jest ubezpieczeniem osobowym i nie obejmuje szkód w mieniu. Według art. 829 § 1 pkt 2 KC dotyczy ono uszkodzenia ciała, rozstroju zdrowia lub śmierci, a szkody w mieniu pokrywają ubezpieczenia majątkowe (np. AC) albo OC sprawcy.",
+     "o4": "NNW chroni konkretne osoby objęte ubezpieczeniem, czyli kierowcę i pasażerów ubezpieczonego pojazdu. Ochrona interesów osób trzecich, które poszkodował ubezpieczony, to zadanie ubezpieczenia OC, a nie NNW."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 805 § 2 pkt 2; art. 829 § 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II grupa 1 pkt 4 oraz grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., strona produktu „Ubezpieczenie NNW samochodu” (opis zakresu: trwały uszczerbek na zdrowiu lub śmierć kierowcy albo pasażera w wypadku komunikacyjnym)",
+      "slug": null,
+      "provision": "opis produktu na stronie ubezpieczyciela",
+      "url": "https://www.warta.pl/ubezpieczenie-nnw-samochodu/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Art. 805 § 2 pkt 2 i art. 829 § 1 pkt 2 KC zgodne. Drobne: nawias „(ubezpieczenia wypadku, w tym przewóz osób)” wygląda jak nazwa grupy 1, a jej nazwa to „Ubezpieczenia wypadku, w tym wypadku przy pracy i choroby zawodowej”; „przewóz osób” to pkt 4 tej grupy. Ustawa nie wymienia NNW kierowcy i pasażerów z nazwy, więc „zalicza” to przypisanie interpretacyjne."
+    }
+   }
+  },
+  {
+   "id": "q_001597",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu D&O co do zasady nie mogą być objęte kary i grzywny karne, w tym wymierzone na podstawie Kodeksu karnego skarbowego, bo uważa się je za nieubezpieczalne.",
+    "whyCorrect": "Ubezpieczenie D&O (ang. Directors and Officers) chroni członków zarządu i rady nadzorczej przed roszczeniami związanymi z pełnieniem funkcji. Kary i grzywny orzekane za przestępstwa i wykroczenia skarbowe mają charakter karny i powinny dotknąć sprawcę osobiście, dlatego uznaje się je za niepodlegające ubezpieczeniu. Przykładowo OWU Odpowiedzialności Członków Władz TUiR WARTA (symbol C8212, obowiązujące od 17 maja 2026 r.) w pkt 2.6 definiują kary administracyjne i wyłączają z nich jako niepodlegające ubezpieczeniu kary i grzywny z prawa karnego (w tym prawa wykroczeń) oraz z naruszenia prawa podatkowego, „w tym nakładane na podstawie Kodeksu karnego skarbowego”. Pkt 4.7.2 tych OWU dodatkowo wyłącza zdarzenia nieubezpieczalne w świetle obowiązującego prawa. Ubezpieczyciel może natomiast pokryć koszty obrony w takim postępowaniu, ale nie samą grzywnę.",
+    "whyOthersWrong": {
+     "o1": "Szkody związane z naruszeniem praw pracowniczych (np. dyskryminacja, mobbing, bezprawne zwolnienie) mogą być objęte ochroną D&O. W OWU WARTA C8212 jest to odrębny zakres ochrony (pkt 3.1.4).",
+     "o2": "Kary i grzywny administracyjne (np. nakładane przez organy nadzoru) mogą być objęte D&O, jeśli prawo dopuszcza ich ubezpieczenie. OWU WARTA C8212 przewidują ich pokrycie w pkt 3.1.3, a wyłączają tylko kary uznane za nieubezpieczalne, jak grzywny karne i karnoskarbowe.",
+     "o4": "Koszty obrony to podstawowy element D&O, a nie wyłączenie. W OWU WARTA C8212 należą do ochrony prawnej (pkt 3.1.2, definicja w pkt 2.8), a według pkt 3.1.3 ust. 3 ubezpieczyciel pokrywa koszty ochrony prawnej nawet wtedy, gdy samej kary nie pokrywa."
+    },
+    "sources": [
+     {
+      "act": "TUiR WARTA S.A., Ogólne Warunki Ubezpieczenia Odpowiedzialności Członków Władz D&O (symbol C8212), obowiązujące od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "pkt 2.6; pkt 2.8; pkt 3.1.2; pkt 3.1.3; pkt 3.1.4; pkt 4.7.2",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Odpowiedzialnosci_Czlonkow_Wladz_C8212.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. OWU WARTA C8212 (od 17.05.2026) sprawdzone: pkt 2.6 wyłącza z Kar i Grzywien Administracyjnych kary karne (w tym wykroczenia) i podatkowe „w tym nakładane na podstawie Kodeksu karnego skarbowego”; pkt 2.8, 3.1.2, 3.1.3 (z ust. 3), 3.1.4 i 4.7.2 zgodne z opisem. Odpowiedź zgodna z kluczem KNF; opis kar administracyjnych odpowiednio zastrzeżony („jeśli prawo dopuszcza”)."
+    }
+   }
+  },
+  {
+   "id": "q_001598",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Konwencja montrealska z 28 maja 1999 r. ma pierwszeństwo przed wszelkimi innymi przepisami stosowanymi do międzynarodowego przewozu lotniczego, w tym przed Konwencją warszawską i protokołami, które ją zmieniały.",
+    "whyCorrect": "Art. 55 Konwencji montrealskiej („Stosunek do innych dokumentów konwencji warszawskiej”) stanowi, że konwencja ma pierwszeństwo stosowania przed wszelkimi przepisami stosowanymi do międzynarodowego przewozu lotniczego. Dotyczy to stosunków między państwami stronami Konwencji montrealskiej, które są jednocześnie stronami wcześniejszych umów z tzw. systemu warszawskiego (pkt 1 lit. a–e). Na tej liście są wprost: Konwencja warszawska z 1929 r., Protokół haski z 1955 r., Konwencja z Guadalajary z 1961 r., Protokół gwatemalski z 1971 r. oraz Protokoły montrealskie z 1975 r. Pierwszeństwo dotyczy także przewozu na terytorium państwa strony, które jest stroną jednego lub więcej z tych dokumentów (pkt 2). Konwencja nie przewiduje żadnego wyjątku na korzyść tych wcześniejszych umów.",
+    "whyOthersWrong": {
+     "o2": "Konwencja warszawska nie jest wyjątkiem od pierwszeństwa. Przeciwnie, art. 55 pkt 1 Konwencji montrealskiej wymienia ją wprost wśród dokumentów, przed którymi Konwencja montrealska ma pierwszeństwo.",
+     "o3": "Konwencja warszawska zmieniona Protokołem haskim również nie jest wyjątkiem. Zarówno Konwencję warszawską, jak i Protokół haski z 1955 r. art. 55 pkt 1 wymienia wśród dokumentów, przed którymi Konwencja montrealska ma pierwszeństwo.",
+     "o4": "Protokół z Gwatemali z 1971 r. nie jest wyjątkiem. Art. 55 pkt 1 Konwencji montrealskiej wymienia go wprost wśród dokumentów, przed którymi konwencja ma pierwszeństwo."
+    },
+    "sources": [
+     {
+      "act": "Konwencja o ujednoliceniu niektórych prawideł dotyczących międzynarodowego przewozu lotniczego, sporządzona w Montrealu dnia 28 maja 1999 r. (Dz.U. 2007 nr 37 poz. 235)",
+      "slug": "konwencja_montrealska",
+      "provision": "art. 55 pkt 1 lit. a–e i pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2007/235",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Art. 55 pkt 1 lit. a–e i pkt 2 (Dz.U. 2007 nr 37 poz. 235) zgodne z opisem. Drobne: summary pomija, że pierwszeństwo dotyczy stosunków między państwami stronami Konwencji montrealskiej (zastrzeżenie jest w whyCorrect)."
+    }
+   }
+  }
+ ]
+}

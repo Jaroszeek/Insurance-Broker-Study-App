@@ -1,0 +1,552 @@
+{
+ "batch": 207,
+ "questions": [
+  {
+   "id": "q_001993",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zgodnie z art. 3 rozporządzenia wykonawczego Komisji (UE) 2017/1469 dokument IPID po wydrukowaniu ma standardowo dwie strony formatu A4, a tylko wyjątkowo najwyżej trzy.",
+    "whyCorrect": "Dokument zawierający informacje o produkcie ubezpieczeniowym (tzw. IPID – krótka, ujednolicona karta produktu dla ubezpieczeń innych niż na życie) ma narzuconą długość. Art. 3 rozporządzenia wykonawczego Komisji (UE) 2017/1469 stanowi wprost, że dokument ten „składa się – po wydrukowaniu – z dwóch stron w formacie A4”. Dopiero w sytuacjach wyjątkowych, gdy potrzeba więcej miejsca, może mieć maksymalnie trzy strony A4. Twórca produktu, który korzysta z trzech stron, musi na wniosek właściwego organu wykazać, że więcej miejsca było rzeczywiście potrzebne. Standardem są więc dwie strony A4.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie przewiduje jednostronicowego dokumentu jako standardu. Art. 3 wskazuje jako standard dwie strony A4, a nie jedną.",
+     "o3": "Rozporządzenie posługuje się wyłącznie formatem A4, nie A5. Trzy strony są dopuszczalne tylko wyjątkowo i tylko w formacie A4, a nie jako standard.",
+     "o4": "Cztery strony przekraczają nawet wyjątkowe maksimum, które wynosi trzy strony A4. Standardem są dwie strony A4."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie wykonawcze Komisji (UE) 2017/1469 z dnia 11 sierpnia 2017 r. ustanawiające ustandaryzowany format prezentacji dokumentu zawierającego informacje o produkcie ubezpieczeniowym",
+      "slug": "rozporzadzenie_ipid",
+      "provision": "art. 3",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32017R1469",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001997",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "PBUK sporządza roczne sprawozdanie z działalności, a po jego zatwierdzeniu przez Walne Zgromadzenie Członków przedstawia je ministrowi właściwemu do spraw instytucji finansowych i organowi nadzoru (art. 140 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).",
+    "whyCorrect": "Polskie Biuro Ubezpieczycieli Komunikacyjnych (PBUK) to instytucja z osobowością prawną, do której obowiązkowo należą zakłady ubezpieczeń prowadzące OC komunikacyjne; zajmuje się m.in. dokumentami ubezpieczeniowymi ważnymi za granicą (Zielona Karta) i szkodami wyrządzonymi w Polsce przez pojazdy zagraniczne (art. 120–122 ustawy). Zgodnie z art. 140 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK Biuro w terminie 4 miesięcy od zakończenia roku obrotowego sporządza roczne sprawozdanie z działalności, które bada biegły rewident. Sprawozdanie zatwierdza Walne Zgromadzenie Członków Biura w terminie 6 miesięcy od zakończenia roku obrotowego (art. 140 ust. 2). Zatwierdzone sprawozdanie Biuro przedstawia ministrowi właściwemu do spraw instytucji finansowych oraz organowi nadzoru, czyli KNF (art. 140 ust. 3). Ta odpowiedź niemal dosłownie powtarza więc treść ustawy.",
+    "whyOthersWrong": {
+     "o1": "Ustawa określa jedynie, że siedzibą Biura jest Warszawa (art. 120 ust. 2), i nie przewiduje żadnej sieci oddziałów wojewódzkich. Twierdzenie o centrali i 15 oddziałach nie ma podstawy w ustawie.",
+     "o2": "Przepis o nadzorze ministra właściwego do spraw instytucji finansowych (według kryterium legalności i zgodności ze statutem) dotyczy Ubezpieczeniowego Funduszu Gwarancyjnego (art. 96 ust. 4), a nie PBUK. Wobec Biura minister ma określone w ustawie uprawnienia, m.in. zatwierdza jego statut po zasięgnięciu opinii organu nadzoru (art. 139 ust. 3), ogłasza ten statut w Dzienniku Urzędowym Ministra Finansów (art. 139 ust. 4), otrzymuje sprawozdanie roczne (art. 140 ust. 3), określa w rozporządzeniu warunki i tryb składania tego sprawozdania (art. 140 ust. 4) i może nałożyć karę pieniężną za niedopełnienie obowiązków z art. 125 ust. 1 (art. 126).",
+     "o3": "Art. 84 ust. 2 wymienia podmioty obowiązane do kontroli posiadania OC komunikacyjnego (Policja, organy celne, Straż Graniczna, organy rejestrujące pojazdy, Inspekcja Transportu Drogowego) oraz uprawnione do niej (m.in. Ubezpieczeniowy Fundusz Gwarancyjny). PBUK nie ma wśród nich, a UFG jest do kontroli tylko uprawniony, nie obowiązany."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 140 ust. 1–4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 120 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 96 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 139 ust. 3 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 84 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 126",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001999",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Reprezentant do spraw roszczeń może wykonywać czynności na rzecz więcej niż jednego zakładu ubezpieczeń (art. 80 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).",
+    "whyCorrect": "Reprezentant do spraw roszczeń to pełnomocnik zakładu ubezpieczeń OC komunikacyjnego, ustanowiony w innym państwie UE niż państwo siedziby zakładu, który w imieniu i na rachunek tego zakładu rozpatruje i zaspokaja roszczenia osób poszkodowanych w wypadkach za granicą (definicja w art. 3 ust. 1 pkt 36 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Art. 80 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi wprost: „Reprezentant do spraw roszczeń może wykonywać czynności na rzecz więcej niż jednego zakładu ubezpieczeń”. Ustawa nie wprowadza żadnego limitu liczby reprezentowanych zakładów. Przepis ten wdraża art. 21 ust. 3 dyrektywy 2009/103/WE, zgodnie z którym przedstawiciel może działać na rzecz jednego lub większej liczby zakładów ubezpieczeń.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie ogranicza reprezentanta do jednego zakładu ubezpieczeń. Art. 80 ust. 1 wprost pozwala mu działać na rzecz więcej niż jednego zakładu.",
+     "o2": "Żaden przepis nie ustala limitu dwóch zakładów. Art. 80 ust. 1 mówi ogólnie o „więcej niż jednym” zakładzie, bez górnej granicy.",
+     "o3": "Ustawa nie przewiduje limitu pięciu zakładów. Art. 80 ust. 1 nie zawiera żadnej górnej granicy liczby reprezentowanych zakładów."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 80 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 36",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/103/WE z dnia 16 września 2009 r. w sprawie ubezpieczenia od odpowiedzialności cywilnej za szkody powstałe w związku z ruchem pojazdów mechanicznych i egzekwowania obowiązku ubezpieczania od takiej odpowiedzialności",
+      "slug": "dyrektywa_komunikacyjna",
+      "provision": "art. 21 ust. 3",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0103-20231223",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002007",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "UFG jest obowiązany zaspokoić roszczenie w terminie 30 dni od dnia otrzymania akt szkody od zakładu ubezpieczeń lub syndyka upadłości (art. 109 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).",
+    "whyCorrect": "Roszczenia wobec Ubezpieczeniowego Funduszu Gwarancyjnego (np. gdy sprawca nie miał OC albo nie ustalono jego tożsamości) zgłasza się przez dowolny zakład ubezpieczeń działający w grupach obejmujących obowiązkowe OC posiadaczy pojazdów mechanicznych lub OC rolników; zakład w ciągu 30 dni prowadzi postępowanie wyjaśniające i przesyła zebraną dokumentację do Funduszu (art. 108 ust. 1 i 2). Następnie, zgodnie z art. 109 ust. 1, Fundusz jest obowiązany zaspokoić roszczenie w terminie 30 dni, licząc od dnia otrzymania akt szkody od zakładu ubezpieczeń lub syndyka upadłości. To jest termin podstawowy. Dopiero gdy w tym czasie nie da się wyjaśnić okoliczności potrzebnych do ustalenia odpowiedzialności lub wysokości świadczenia, świadczenie spełnia się w ciągu 14 dni od ich wyjaśnienia, a bezsporną część – nadal w terminie 30 dni (art. 109 ust. 2).",
+    "whyOthersWrong": {
+     "o1": "14 dni to termin dodatkowy, liczony od dnia wyjaśnienia okoliczności, gdy ustalenie odpowiedzialności lub wysokości świadczenia w terminie podstawowym było niemożliwe (art. 109 ust. 2). Nie jest to termin podstawowy liczony od otrzymania akt szkody.",
+     "o3": "Art. 109 nie przewiduje dla UFG terminu 60 dni. Termin 60 dni występuje w ustawie w innym kontekście – np. dla organu odszkodowawczego przy wypadkach za granicą (art. 83b ust. 1).",
+     "o4": "Podstawowy termin wynosi 30 dni, a nie 90. Dłuższy termin (3 miesiące) dotyczy tylko szczególnej kategorii roszczeń – z umów OC zawartych z zakładem z innego państwa UE, wobec którego wszczęto postępowanie upadłościowe albo likwidacyjne (art. 98 ust. 2a w zw. z art. 109 ust. 1a)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 109 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 109 ust. 1a i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 108 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 83b ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "whyCorrect podaje 30 dni dla zakładu ubezpieczeń bez zaznaczenia, że to termin zasadniczy (art. 108 ust. 3 pozwala go przedłużyć, najdłużej do 90 dni od zgłoszenia). Termin UFG i odpowiedź są poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_002041",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W 2017 r. składka przypisana brutto w dziale I (ubezpieczenia na życie) wyniosła według UKNF 24,56 mld zł, czemu spośród podanych wartości odpowiada 24,5 mld zł.",
+    "whyCorrect": "Składka przypisana brutto to suma składek należnych z umów ubezpieczenia za dany okres, przed odliczeniem części oddanej reasekuratorom. Dział I to ubezpieczenia na życie. W raporcie Urzędu KNF o sektorze ubezpieczeń za 2017 r. (Warszawa, 29 maja 2018 r., s. 6) podano, że składka przypisana brutto zakładów ubezpieczeń na życie wyniosła 24,56 mld zł i była o 3,00% wyższa niż w 2016 r. Polska Izba Ubezpieczeń w opracowaniu „Ubezpieczenia w liczbach 2017” podaje w zaokrągleniu 24,6 mld zł. Spośród wariantów tylko 24,5 mld zł jest zbliżone do tej wartości; pozostałe odbiegają od niej o co najmniej 1,4 mld zł. Dla porównania cały rynek zebrał 62,35 mld zł, a dział II – 37,79 mld zł.",
+    "whyOthersWrong": {
+     "o1": "Kwota 29,5 mld zł jest o około 5 mld zł wyższa niż faktyczna składka działu I w 2017 r. (24,56 mld zł według UKNF).",
+     "o2": "Kwota 31,5 mld zł nie odpowiada składce działu I w 2017 r., która wyniosła 24,56 mld zł. Nie jest to też wartość działu II (37,79 mld zł).",
+     "o3": "Kwota 26 mld zł jest zawyżona o około 1,4 mld zł względem danych UKNF (24,56 mld zł); dział I w 2017 r. nie osiągnął tego poziomu."
+    },
+    "sources": [
+     {
+      "act": "Urząd Komisji Nadzoru Finansowego, raport o sektorze ubezpieczeń po IV kwartale 2017 r. (Warszawa, 29 maja 2018 r.), rozdz. 2.1.1, „Składka zakładów ubezpieczeń na życie (dział I)”",
+      "slug": null,
+      "provision": "s. 5–6",
+      "url": "https://intranet.knf.gov.pl/knf/pl/komponenty/img/Raport%20sektor%20ubezpiecze%C5%84%20IVQ%202017_61945.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, „Ubezpieczenia w liczbach 2017. Rynek ubezpieczeń w Polsce”, rozdz. IV „Składka przypisana brutto”",
+      "slug": null,
+      "provision": "s. 8",
+      "url": "https://piu.org.pl/wp-content/uploads/2018/04/ubezpieczenia-w-liczbach-2017.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002054",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Największy ubezpieczyciel działu I, PZU Życie SA, miał w 2017 r. 34,86% (w zaokrągleniu 34,9%) składki przypisanej brutto tego działu.",
+    "whyCorrect": "Udział w rynku mierzy się tu składką przypisaną brutto danego zakładu w stosunku do składki całego działu I (ubezpieczeń na życie). Według tabeli 1 raportu Urzędu KNF o sektorze ubezpieczeń za 2017 r. (s. 6) liderem działu I było PZU Życie SA z udziałem 34,86% (w 2016 r. – 33,69%). Raport Polskiej Izby Ubezpieczeń za 2017 r. podaje w zaokrągleniu 34,9%, czyli o 1,17 p.p. więcej niż rok wcześniej. Wartość ta po zaokrągleniu dokładnie odpowiada wariantowi 34,9%.",
+    "whyOthersWrong": {
+     "o1": "Żaden ubezpieczyciel działu I nie miał w 2017 r. 41,1% rynku. Lider (PZU Życie) miał 34,86%, a drugi w kolejności zakład (Open Life) – 9,58%.",
+     "o2": "Około 44% to w przybliżeniu łączny udział dwóch największych zakładów działu I (34,86% + 9,58% ≈ 44,4%), a nie samego lidera.",
+     "o3": "Wartość 37,4% nie odpowiada danym za 2017 r. Udział PZU Życie wynosił 34,86% według UKNF i 34,9% według PIU."
+    },
+    "sources": [
+     {
+      "act": "Urząd Komisji Nadzoru Finansowego, raport o sektorze ubezpieczeń po IV kwartale 2017 r. (Warszawa, 29 maja 2018 r.), Tabela 1 „Zakłady ubezpieczeń działu I o największych udziałach w rynku”",
+      "slug": null,
+      "provision": "s. 6, Tabela 1",
+      "url": "https://intranet.knf.gov.pl/knf/pl/komponenty/img/Raport%20sektor%20ubezpiecze%C5%84%20IVQ%202017_61945.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, „Raport Polskiej Izby Ubezpieczeń 2017 r.”, Rysunek 29 „Udziały rynkowe zakładów Działu I w Polsce w 2017 r.”",
+      "slug": null,
+      "provision": "s. 62–63",
+      "url": "https://piu.org.pl/wp-content/uploads/2021/03/Raport-Roczny-PIU-2017.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002057",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W 2017 r. trzy największe zakłady działu I (PZU Życie, Open Life, Aviva) miały łącznie około 52% składki przypisanej brutto tego działu, czemu spośród podanych wartości najbliżej odpowiada 52,5%.",
+    "whyCorrect": "Według tabeli 1 raportu Urzędu KNF o sektorze ubezpieczeń za 2017 r. (s. 6) trzy największe zakłady działu I miały udziały: PZU Życie SA – 34,86%, Open Life TU Życie S.A. – 9,58% i Aviva TUnŻ S.A. – 7,65%, czyli łącznie około 52,1%. Raport Polskiej Izby Ubezpieczeń za 2017 r. również podaje, że składki trzech największych zakładów stanowiły 52,1% rynku działu I (pięciu największych – 63,9%). Żadne z tych źródeł nie podaje dokładnie 52,5%, ale jest to jedyny wariant bliski rzeczywistej wartości – pozostałe są niższe o ponad 4 punkty procentowe. Prawdopodobnie autor pytania korzystał z innego zestawienia lub innego zaokrąglenia.",
+    "whyOthersWrong": {
+     "o1": "Wartość 47,8% jest wyraźnie niższa od udziału trzech liderów w 2017 r. (około 52,1%). Zbliżony poziom (około 48%) miały trzy największe zakłady rok wcześniej, w 2016 r. (33,69% + 8,11% + 6,20%).",
+     "o3": "Około 44,4% to łączny udział tylko dwóch największych zakładów (PZU Życie i Open Life) w 2017 r., a nie trzech.",
+     "o4": "Wartość 42,1% jest o około 10 punktów procentowych niższa niż faktyczny udział trzech największych zakładów działu I w 2017 r. (około 52,1%)."
+    },
+    "sources": [
+     {
+      "act": "Urząd Komisji Nadzoru Finansowego, raport o sektorze ubezpieczeń po IV kwartale 2017 r. (Warszawa, 29 maja 2018 r.), Tabela 1 „Zakłady ubezpieczeń działu I o największych udziałach w rynku”",
+      "slug": null,
+      "provision": "s. 6, Tabela 1",
+      "url": "https://intranet.knf.gov.pl/knf/pl/komponenty/img/Raport%20sektor%20ubezpiecze%C5%84%20IVQ%202017_61945.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, „Raport Polskiej Izby Ubezpieczeń 2017 r.”, Rysunek 29 i komentarz „Składki trzech największych zakładów stanowiły 52,1% rynku”",
+      "slug": null,
+      "provision": "s. 62–63",
+      "url": "https://piu.org.pl/wp-content/uploads/2021/03/Raport-Roczny-PIU-2017.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002077",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zgodnie z art. 16 ust. 5 ustawy o dystrybucji ubezpieczeń klientowi brokera będącemu osobą prawną lub spółką bez osobowości prawnej odpowiedź na reklamację przekazuje się w postaci papierowej lub na innym trwałym nośniku (czyli takim, który pozwala ją przechować i odtworzyć w niezmienionej postaci).",
+    "whyCorrect": "Art. 16 ust. 2 ustawy o dystrybucji ubezpieczeń nakazuje brokerowi ubezpieczeniowemu odpowiedzieć w terminie 30 dni na reklamację klienta będącego osobą prawną lub spółką bez osobowości prawnej „w zakresie niezwiązanym z udzielaną ochroną ubezpieczeniową”, czyli gdy reklamacja dotyczy usługi samego brokera, a nie np. decyzji ubezpieczyciela o odszkodowaniu. Formę odpowiedzi określa art. 16 ust. 5: „Odpowiedź na reklamację przekazuje się klientowi w postaci papierowej lub na innym trwałym nośniku”. Trwały nośnik to materiał lub narzędzie, które pozwala przechowywać skierowaną do klienta informację przez czas odpowiedni do jej celu i odtworzyć ją w niezmienionej postaci (np. plik PDF wysłany e-mailem); ustawa odsyła tu do definicji z art. 2 pkt 4 ustawy o prawach konsumenta (art. 3 ust. 1 pkt 19 ustawy o dystrybucji ubezpieczeń). Gdy klientem brokera jest osoba fizyczna, stosuje się natomiast art. 5 ustawy o rozpatrywaniu reklamacji, który wymaga odpowiedzi „na piśmie” w postaci papierowej albo elektronicznej, zależnie od formy reklamacji i wniosku klienta.",
+    "whyOthersWrong": {
+     "o2": "Art. 16 ust. 5, który dotyczy klientów będących osobami prawnymi i spółkami bez osobowości prawnej, nie dopuszcza dowolnej formy elektronicznej, tylko trwały nośnik – np. komunikat wyświetlony jedynie na stronie internetowej, którego nie da się zachować w niezmienionej postaci, nie spełnia tego wymogu. Forma „papierowa albo elektroniczna” wynika z art. 5 ustawy o rozpatrywaniu reklamacji, który dotyczy klientów będących osobami fizycznymi, a nie z przepisu, który odtwarza pytanie.",
+     "o3": "Ustawa nie przewiduje odpowiedzi telefonicznej, nawet nagrywanej za zgodą klienta – odpowiedź musi być utrwalona w postaci papierowej lub na trwałym nośniku. To, że reklamację można w pewnych przypadkach złożyć ustnie przez telefon, nie oznacza, że tak samo można na nią odpowiedzieć.",
+     "o4": "Art. 16 ust. 5 traktuje postać papierową i inny trwały nośnik jako równorzędne i nie uzależnia użycia trwałego nośnika od wyraźnej zgody klienta. Warunek „wyraźnej zgody” nie wynika z ustawy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 16 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 16 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 19",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta",
+      "slug": "ustawa_prawa_konsumenta",
+      "provision": "art. 2 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2014/827",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 5 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 2 pkt 1 lit. e i pkt 3 lit. l",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002081",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W 2017 r. składka przypisana brutto w dziale II wzrosła względem 2016 r. o około 17,7% (głównie przez podwyżki cen OC komunikacyjnego), czemu spośród podanych wartości najbliżej odpowiada 17,4%.",
+    "whyCorrect": "Dział II to pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe (m.in. OC komunikacyjne, autocasco, ubezpieczenia mienia). Według raportu Urzędu KNF o sektorze ubezpieczeń za 2017 r. (s. 5 i 8) składka przypisana brutto działu II wyniosła 37,79 mld zł i była o 17,73% (o 5,69 mld zł) wyższa niż w 2016 r.; największy przyrost dotyczył OC komunikacyjnego (o 3,15 mld zł) i autocasco (o 1,08 mld zł). Raport Polskiej Izby Ubezpieczeń za 2017 r. podaje wzrost o 18,0%. Żadne z tych źródeł nie podaje dokładnie 17,4%, ale jest to jedyny wariant bliski faktycznej dynamice – pozostałe wskazują wzrost kilkuprocentowy albo spadek.",
+    "whyOthersWrong": {
+     "o1": "Wzrost o 4,2% jest kilkukrotnie niższy od faktycznego (około 17,7%). O kilka procent (o 3,00%) wzrosła w 2017 r. składka działu I, a nie działu II.",
+     "o2": "Składka działu II w 2017 r. nie spadła, lecz wyraźnie wzrosła – o 5,69 mld zł, do 37,79 mld zł.",
+     "o3": "Wartość 7,5% jest znacznie niższa od faktycznego wzrostu (17,73% według UKNF); nawet cały rynek, łącznie z działem I, urósł o 11,45%."
+    },
+    "sources": [
+     {
+      "act": "Urząd Komisji Nadzoru Finansowego, raport o sektorze ubezpieczeń po IV kwartale 2017 r. (Warszawa, 29 maja 2018 r.), rozdz. 2.1.1, „Składka zakładów ubezpieczeń pozostałych osobowych i majątkowych (dział II)”",
+      "slug": null,
+      "provision": "s. 5 i 8",
+      "url": "https://intranet.knf.gov.pl/knf/pl/komponenty/img/Raport%20sektor%20ubezpiecze%C5%84%20IVQ%202017_61945.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, „Raport Polskiej Izby Ubezpieczeń 2017 r.”, rozdz. 3 „Analiza rynku ubezpieczeń”, omówienie Działu II (przy Rysunku 28)",
+      "slug": null,
+      "provision": "s. 62",
+      "url": "https://piu.org.pl/wp-content/uploads/2021/03/Raport-Roczny-PIU-2017.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_002083",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Nadzór nad działalnością Urzędu Komisji Nadzoru Finansowego, którego organem jest KNF, sprawuje Prezes Rady Ministrów (art. 3 ust. 3 ustawy o nadzorze nad rynkiem finansowym).",
+    "whyCorrect": "Zgodnie z art. 3 ust. 1 ustawy o nadzorze nad rynkiem finansowym Urząd Komisji Nadzoru Finansowego jest państwową osobą prawną, która obsługuje Komisję i jej Przewodniczącego. Art. 3 ust. 4 pkt 1 wskazuje, że organem Urzędu jest m.in. Komisja Nadzoru Finansowego, właściwa w sprawach nadzoru nad rynkiem finansowym. Art. 3 ust. 3 stanowi: „Nadzór nad działalnością Urzędu Komisji sprawuje Prezes Rady Ministrów”; w pierwotnym brzmieniu ustawy z 2006 r. przepis mówił wprost o nadzorze nad „działalnością Komisji”, więc odpowiedź się nie zmieniła. Silną pozycję premiera potwierdzają też inne przepisy: Prezes Rady Ministrów powołuje Przewodniczącego KNF na pięcioletnią kadencję (art. 7 ust. 1) i nadaje Urzędowi statut (art. 14).",
+    "whyOthersWrong": {
+     "o1": "Ustawa o nadzorze nad rynkiem finansowym nie wskazuje Komitetu Stabilności Finansowej jako podmiotu nadzorującego KNF. Art. 3 ust. 3 powierza ten nadzór Prezesowi Rady Ministrów.",
+     "o3": "Minister Finansów nie sprawuje nadzoru nad KNF; art. 3 ust. 3 wskazuje Prezesa Rady Ministrów.",
+     "o4": "KNF nie działa poza wszelkim nadzorem – ustawa wprost przewiduje nadzór Prezesa Rady Ministrów nad działalnością Urzędu Komisji, którego organem jest KNF (art. 3 ust. 3 i ust. 4 pkt 1). Samodzielność KNF w wydawaniu decyzji nadzorczych nie oznacza braku jakiegokolwiek nadzoru."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 3 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 3 ust. 1 i ust. 4 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 7 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

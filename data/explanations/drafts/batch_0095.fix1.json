@@ -1,0 +1,135 @@
+{
+ "batch": 95,
+ "questions": [
+  {
+   "id": "q_000847",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Poziom ufności 85% w okresie jednego roku to kalibracja minimalnego wymogu kapitałowego (MCR), a kapitałowy wymóg wypłacalności (SCR) liczy się przy znacznie wyższym poziomie 99,5%.",
+    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to najniższa kwota dopuszczonych podstawowych środków własnych, poniżej której ubezpieczeni byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Zgodnie z art. 271 ust. 5 tej ustawy funkcję liniową, według której oblicza się MCR, kalibruje się według wartości narażonej na ryzyko (VaR, czyli straty, której z określonym prawdopodobieństwem nie przekroczy się w danym okresie) zmiany podstawowych środków własnych na poziomie ufności 85% w okresie jednego roku. Oznacza to, że kapitał w wysokości MCR z prawdopodobieństwem 85% wystarczy na pokrycie strat w najbliższym roku, a ryzyko, że straty go przekroczą, wynosi 15%, czyli dokładnie tyle, ile opisuje pytanie. To samo przewiduje art. 129 ust. 1 lit. c dyrektywy Wypłacalność II.",
+    "whyOthersWrong": {
+     "o2": "Kapitałowy wymóg wypłacalności kalibruje się znacznie ostrzej, na poziomie ufności 99,5% w okresie jednego roku (art. 249 ust. 5 ustawy, art. 101 ust. 3 dyrektywy Wypłacalność II). Straty przekraczające SCR mają więc prawdopodobieństwo 0,5% w skali roku (średnio raz na 200 lat), a nie 15%.",
+     "o3": "Rezerwy techniczno-ubezpieczeniowe dla celów wypłacalności to suma najlepszego oszacowania (oczekiwanej, dzisiejszej wartości przyszłych przepływów pieniężnych z umów) i marginesu ryzyka (art. 225 ust. 1 i 2 ustawy), czyli wycena zobowiązań zakładu, a nie wymóg kapitałowy. Nie kalibruje się ich na poziomie ufności 85%; są jedynie jedną ze zmiennych, od których zależy MCR (art. 271 ust. 3 pkt 1).",
+     "o4": "Rezerwy techniczno-ubezpieczeniowe dla celów rachunkowości przeznacza się na pokrycie bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów (art. 277 ust. 1 ustawy). Nie są kalibrowane na poziomie ufności 85% i nie są wymogiem kapitałowym; w systemie wypłacalności kapitał na nieoczekiwane straty określają wymogi SCR i MCR."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 271 ust. 2 i ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 271 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 225 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 277 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 129 ust. 1 lit. c",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 101 ust. 3",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "o4: usunięto zbyt kategoryczne twierdzenie, że rezerwy rachunkowe nie są na żadnym poziomie ufności i nie służą pokryciu nieoczekiwanych strat (istnieje rezerwa na wyrównanie szkodowości, art. 277 ust. 3 pkt 4); o3: poprawiono definicję (art. 225 ust. 1 i 2)."
+  },
+  {
+   "id": "q_001016",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Zakład ubezpieczeń co najmniej raz w roku publicznie ujawnia sprawozdanie o wypłacalności i kondycji finansowej (SFCR), a przepisy o działalności ubezpieczeniowej nie nakładają na niego takiego obowiązku wobec pozostałych wymienionych dokumentów.",
+    "whyCorrect": "Zgodnie z art. 284 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej zakład ubezpieczeń i zakład reasekuracji co najmniej raz w roku ujawniają sprawozdanie o wypłacalności i kondycji finansowej (SFCR). Sprawozdanie zawiera m.in. opis działalności i wyników, systemu zarządzania, profilu ryzyka, zasad wyceny oraz zarządzania kapitałem, w tym wysokość kapitałowego wymogu wypłacalności i minimalnego wymogu kapitałowego (art. 285 ust. 1). Zakład ujawnia je nie później niż w ciągu 14 tygodni po zakończeniu roku obrotowego kończącego się między 30 czerwca a 31 grudnia (art. 291). Obowiązek ten wynika z art. 51 dyrektywy Wypłacalność II, który nakazuje coroczne publiczne ujawnianie tego sprawozdania.",
+    "whyOthersWrong": {
+     "o2": "Dodatkowe sprawozdanie finansowe i statystyczne zakład przedstawia organowi nadzoru (art. 336 ust. 1 ustawy), a sam go publicznie nie ujawnia. Wyjątkiem co do części danych są informacje o skargach, które zakład przekazuje również Rzecznikowi Finansowemu, a ujawnia je Rzecznik (art. 336 ust. 2).",
+     "o3": "Przepisy o wypłacalności obowiązujące dziś nie wymagają publikowania opisu scenariuszy zmian klimatu; dyrektywa (UE) 2025/2, stosowana od 30 stycznia 2027 r., wprowadza analizę takich scenariuszy w ramach własnej oceny ryzyka i wypłacalności, a w SFCR zakład ma m.in. wskazać, czy ma istotną ekspozycję na ryzyka klimatyczne i czy podjął działania. Informacje o ryzykach klimatycznych mogą się już pojawiać w sprawozdawczości zrównoważonego rozwoju (część sprawozdania z działalności) na podstawie ustawy o rachunkowości, ale dotyczy ona tylko niektórych jednostek, m.in. dużych, a nie każdego zakładu ubezpieczeń.",
+     "o4": "Własna ocena ryzyka i wypłacalności (ORSA, wewnętrzna ocena profilu ryzyka i potrzeb kapitałowych zakładu) jest narzędziem zarządzania. O jej wynikach zakład informuje organ nadzoru (art. 63 ust. 8 ustawy), a przepisy nie każą ogłaszać jej publicznie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 284 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 285 ust. 1 i art. 291",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 63 ust. 8",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 336 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 51 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2025/2 z dnia 27 listopada 2024 r. w sprawie zmiany dyrektywy 2009/138/WE",
+      "slug": "dyrektywa_2025_2_solvency",
+      "provision": "art. 1 pkt 24 (art. 45a) i pkt 25 (art. 51 ust. 1b lit. e), art. 4 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32025L0002",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 63q ust. 1 pkt 4, art. 63r ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "o3 i summary: zawężono do przepisów o wypłacalności/działalności ubezpieczeniowej, dodano sprawozdawczość zrównoważonego rozwoju (art. 63q, 63r UoR) i pełniejszy opis przyszłego SFCR; o2: informacje o skargach ujawnia Rzecznik Finansowy (art. 336 ust. 2); art. 291 zapisany dokładnie."
+  }
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "batch": 95,
+ "questions": [
+  {
+   "id": "q_000847",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "needs_review",
+   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Odpowiedź o1 (MCR) poprawna, zgodna z kluczem; przepisy i liczby potwierdzone. Błąd w whyCorrect: zdanie 'To samo przewiduje art. 129 ust. 1 lit. c dyrektywy' stoi bezpośrednio po zdaniu o korytarzu 25-45% SCR i dolnym progu kwotowym, więc uczący się przypisze te zasady do lit. c. Art. 129 ust. 1 lit. c dotyczy tylko kalibracji funkcji liniowej na poziomie 85% (próg to lit. d, korytarz to art. 129 ust. 3).",
+   "explanation": {
+    "summary": "Poziom ufności 85% w okresie jednego roku to kalibracja minimalnego wymogu kapitałowego (MCR), a kapitałowy wymóg wypłacalności (SCR) liczy się przy znacznie wyższym poziomie 99,5%.",
+    "whyCorrect": "Minimalny wymóg kapitałowy (MCR) to najniższa kwota dopuszczonych podstawowych środków własnych, poniżej której ubezpieczeni byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Zgodnie z art. 271 ust. 5 tej ustawy funkcję liniową, według której oblicza się MCR, kalibruje się według wartości narażonej na ryzyko (VaR, czyli straty, której z określonym prawdopodobieństwem nie przekroczy się w danym okresie) zmiany podstawowych środków własnych na poziomie ufności 85% w okresie jednego roku. Ten poziom ufności odpowiada 15% prawdopodobieństwu przekroczenia w skali roku (100% minus 85%), o którym mówi pytanie. Ostateczna kwota MCR musi jednak mieścić się w przedziale 25-45% kapitałowego wymogu wypłacalności (SCR) i nie może być niższa od ustawowego dolnego progu kwotowego, więc nie zawsze wynika wprost z poziomu 85% (art. 272 ust. 1 i art. 273 ust. 1 i 2 ustawy). To samo przewiduje art. 129 ust. 1 lit. c dyrektywy Wypłacalność II.",
+    "whyOthersWrong": {
+     "o2": "Kapitałowy wymóg wypłacalności kalibruje się znacznie ostrzej, na poziomie ufności 99,5% w okresie jednego roku (art. 249 ust. 5 ustawy, art. 101 ust. 3 dyrektywy Wypłacalność II). Straty przekraczające SCR mają więc prawdopodobieństwo 0,5% w skali roku (średnio raz na 200 lat), a nie 15%.",
+     "o3": "Rezerwy techniczno-ubezpieczeniowe dla celów wypłacalności to suma najlepszego oszacowania (oczekiwanej, dzisiejszej wartości przyszłych przepływów pieniężnych z umów) i marginesu ryzyka (art. 225 ust. 1 i 2 ustawy), czyli wycena zobowiązań zakładu, a nie wymóg kapitałowy. Nie kalibruje się ich na poziomie ufności 85%; są jedynie jedną ze zmiennych, od których zależy MCR (art. 271 ust. 3 pkt 1).",
+     "o4": "Rezerwy techniczno-ubezpieczeniowe dla celów rachunkowości przeznacza się na pokrycie bieżących i przyszłych zobowiązań, jakie mogą wyniknąć z zawartych umów (art. 277 ust. 1 ustawy). Nie są kalibrowane na poziomie ufności 85% i nie są wymogiem kapitałowym; w systemie wypłacalności kapitał na nieoczekiwane straty określają wymogi SCR i MCR."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 271 ust. 2 i ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 272 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 273 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 271 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 225 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 277 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 129 ust. 1 lit. c",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 101 ust. 3",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": false,
+     "severity": "major",
+     "problems": "Odpowiedź o1 (MCR) poprawna, zgodna z kluczem; przepisy i liczby potwierdzone. Błąd w whyCorrect: zdanie 'To samo przewiduje art. 129 ust. 1 lit. c dyrektywy' stoi bezpośrednio po zdaniu o korytarzu 25-45% SCR i dolnym progu kwotowym, więc uczący się przypisze te zasady do lit. c. Art. 129 ust. 1 lit. c dotyczy tylko kalibracji funkcji liniowej na poziomie 85% (próg to lit. d, korytarz to art. 129 ust. 3)."
+    }
+   }
+  },
+  {
+   "id": "q_000881",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Wskaźnik mieszany (combined ratio) łączy szkodowość i koszty działalności w relacji do składki, dlatego jedną liczbą pokazuje rentowność podstawowej działalności ubezpieczeniowej i pozwala ją porównywać między zakładami.",
+    "whyCorrect": "Wskaźnik mieszany (combined ratio, CR, nazywany też wskaźnikiem zespolonym lub szkodowo-kosztowym) łączy wskaźnik szkodowości, czyli odszkodowania i świadczenia wraz ze zmianą rezerw szkodowych w relacji do składki, z udziałem kosztów działalności (akwizycji i administracji) w składce. Polska Izba Ubezpieczeń opisuje go jako stosunek wypłacanych przez ubezpieczyciela świadczeń oraz ponoszonych przez niego kosztów do zbieranej składki. Ponieważ obejmuje jednocześnie szkody i koszty i jest wyrażony w procentach składki, syntetycznie pokazuje, czy sama działalność ubezpieczeniowa (bez wyniku z inwestycji) przynosi zysk, niezależnie od wielkości zakładu. Dzięki temu nadaje się do porównań między zakładami i rynkami; na przykład S. Wieteska zestawia wartości CR poszczególnych polskich zakładów oraz CR ubezpieczeń komunikacyjnych w Europie. Wskaźnik ten nie jest zdefiniowany w ustawie; to narzędzie analizy rynku.",
+    "whyOthersWrong": {
+     "o1": "Wskaźnik mieszany obejmuje nie tylko szkodowość, ale też koszty działalności zakładu. Samą szkodowość mierzy odrębny wskaźnik szkodowości, więc słowo „wyłącznie” czyni to stwierdzenie fałszywym.",
+     "o2": "Koszty działalności (akwizycji i administracji) to tylko jeden składnik wskaźnika mieszanego; drugim jest szkodowość. Wskaźnik nie służy więc określaniu „wyłącznie” kosztów.",
+     "o4": "Jest odwrotnie: wskaźnik powyżej 100% oznacza, że szkody i koszty przewyższają składkę, czyli zakład traci na podstawowej działalności. Zarabia na niej, gdy wskaźnik jest niższy niż 100%."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń – Słowniczek: Combined ratio",
+      "slug": null,
+      "provision": "hasło „Combined ratio”",
+      "url": "https://piu.org.pl/slowniczek/combined-ratio/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "S. Wieteska, Tendencje kształtowania się współczynnika combined ratio w wybranych zakładach ubezpieczeń majątkowych i życiowych w Polsce w latach 2002–2010, Acta Universitatis Lodziensis. Folia Oeconomica 296, 2013",
+      "slug": null,
+      "provision": "pkt 1–3 oraz tab. 3 (s. 137–143)",
+      "url": "https://doi.org/10.18778/0208-6018.296.11",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 25 (definicja współczynnika szkodowości)",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Pytanie pozaprawne. Odpowiedź o3 jest jednoznaczna po eliminacji: dwie odpowiedzi mają fałszywe słowo „wyłącznie”, a próg 100% w czwartej jest odwrócony. Słowniczek PIU (piu.org.pl/slowniczek/combined-ratio/) sprawdzony: CR to stosunek świadczeń i kosztów do składki; poniżej 100% zakład zarabia, powyżej traci. Artykuł S. Wieteski sprawdzony (Folia Oeconomica 296, 2013, s. 137–146, DOI działa): CR = szkodowość + udział kosztów w składce, porównania zakładów (tab. 1–2) i CR komunikacyjny w Europie (tab. 3). § 2 ust. 1 pkt 25 rozporządzenia MF z 12.04.2016 (definicja współczynnika szkodowości) istnieje; nowela DU/2025/1894 go nie zmienia. Ustawa nie zawiera pojęcia „combined ratio”. whyCorrect ma 5 zdań, bez odwołań do liter."
+    }
+   }
+  },
+  {
+   "id": "q_000882",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej nazywa ryzykiem operacyjnym możliwość poniesienia straty wynikającą z błędnych procesów wewnętrznych, działań personelu lub systemów albo zdarzeń zewnętrznych.",
+    "whyCorrect": "Definicja z pytania to dosłowne brzmienie art. 3 ust. 1 pkt 40 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: ryzyko operacyjne to możliwość poniesienia straty wynikająca z niewłaściwych lub błędnych procesów wewnętrznych, z działań personelu lub systemów lub ze zdarzeń zewnętrznych. Chodzi np. o błąd lub nadużycie pracownika, awarię systemu informatycznego czy pożar w siedzibie zakładu. Ryzyko operacyjne musi być pokryte kapitałowym wymogiem wypłacalności (art. 249 ust. 6 pkt 6) i obejmuje także ryzyko prawne (art. 249 ust. 7). Taką samą definicję zawiera art. 13 pkt 33 dyrektywy Wypłacalność II.",
+    "whyOthersWrong": {
+     "o2": "Ryzyko rynkowe to możliwość straty wynikająca z wahań poziomu i zmienności rynkowych cen aktywów, zobowiązań i instrumentów finansowych (art. 3 ust. 1 pkt 42 ustawy), np. ze spadku kursów akcji. Nie dotyczy błędów procesów, personelu ani systemów.",
+     "o3": "Ustawa nie definiuje „ryzyka biznesowego”. Co więcej, art. 249 ust. 7 wyłącza z ryzyka operacyjnego ryzyko wynikające z decyzji strategicznych i ryzyko reputacji, więc ryzyko związane ze strategią biznesową nie odpowiada definicji z pytania.",
+     "o4": "Ryzyko płynności to możliwość niezrealizowania lokat i innych aktywów w celu uregulowania zobowiązań finansowych w momencie, gdy stają się wymagalne (art. 3 ust. 1 pkt 41 ustawy). Chodzi o brak środków na czas, a nie o błędy procesów czy personelu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 40",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 41 i 42",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 6 pkt 6 i ust. 7",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 13 pkt 33",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Treść pytania to dosłownie art. 3 ust. 1 pkt 40 UDUiR (ryzyko operacyjne). Sprawdzone: art. 3 ust. 1 pkt 41 i 42, art. 249 ust. 6 pkt 6 i ust. 7 UDUiR oraz art. 13 pkt 33 dyrektywy Wypłacalność II. Późniejsze zmiany nie dotyczą tych przepisów. UDUiR nie zawiera pojęcia „ryzyko biznesowe” (sprawdzone wyszukiwaniem). Uzasadnienia dla pozostałych trzech odpowiedzi są poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_000901",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według rozporządzenia o szczególnych zasadach rachunkowości zakładów ubezpieczeń koszty likwidacji szkód są częścią rezerwy na niewypłacone odszkodowania i świadczenia, a tę część tworzy się odrębnie dla każdej grupy ubezpieczeń.",
+    "whyCorrect": "Zgodnie z § 36 ust. 1 rozporządzenia Ministra Finansów z 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji rezerwę na niewypłacone odszkodowania i świadczenia tworzy się w wysokości przewidywanych przyszłych wypłat za szkody, które już zaszły, „powiększonej o koszty likwidacji szkód”. Koszty likwidacji szkód to wydatki zakładu związane z ustaleniem i obsługą szkody, np. ekspertyzy i praca likwidatorów. § 36 ust. 4 wprost mówi o „części rezerwy, która dotyczy kosztów likwidacji szkód”, i nakazuje tworzyć ją odrębnie dla każdej grupy ubezpieczeń. Rezerwa na koszty likwidacji szkód jest więc częścią rezerwy na niewypłacone odszkodowania i świadczenia, wymienionej w § 31 ust. 1 pkt 3 rozporządzenia oraz w art. 277 ust. 3 pkt 3 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Nowelizacja rozporządzenia z 30 grudnia 2025 r. (Dz.U. 2025 poz. 1894) nie zmieniła tych przepisów.",
+    "whyOthersWrong": {
+     "o1": "Rezerwa na premie i rabaty dla ubezpieczonych to odrębny rodzaj rezerwy (§ 31 ust. 1 pkt 7 rozporządzenia) na kwoty należne ubezpieczonym jako udział w zyskach lub zwroty. Nie ma związku z kosztami obsługi szkód.",
+     "o3": "Ta pozycja w zapisie pytania nie zawiera żadnej treści (widnieje w niej tylko przecinek), więc nie wskazuje żadnej rezerwy i nie może być prawidłowa. Przepisy przypisują koszty likwidacji szkód rezerwie na niewypłacone odszkodowania i świadczenia.",
+     "o4": "Rezerwa ubezpieczeń na życie, gdy ryzyko lokaty ponosi ubezpieczający, to odrębny rodzaj rezerwy (§ 31 ust. 1 pkt 6 rozporządzenia), odpowiadający wartości lokat w ubezpieczeniach z funduszem kapitałowym. Nie służy pokryciu kosztów likwidacji szkód."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+      "slug": null,
+      "provision": "§ 36 ust. 1 i ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+      "slug": null,
+      "provision": "§ 31 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 30 grudnia 2025 r. zmieniające rozporządzenie w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2025 poz. 1894)",
+      "slug": null,
+      "provision": "§ 1",
+      "url": "https://eli.gov.pl/eli/DU/2025/1894",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 277 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź o2 poprawna. Sprawdzone w tekście DU/2016/562 z api.sejm.gov.pl: § 36 ust. 1 (rezerwa „powiększona o koszty likwidacji szkód”) i ust. 4 („Część rezerwy, która dotyczy kosztów likwidacji szkód…”), § 31 ust. 1 pkt 3, 6 i 7 oraz art. 277 ust. 3 UDUiR. Nowela DU/2025/1894 (Minister Finansów i Gospodarki, 30.12.2025, w życie 1.01.2026) zmienia § 2 pkt 30–30g, § 19, § 22 i § 29, nie zmienia § 31, § 36 ani § 44. Bliźniacze pytanie q_001773 (2022) ma klucz KNF wskazujący tę samą rezerwę. Treść „,” w o3 to wada druku arkusza KNF, a nie błąd OCR: oba warianty arkusza 2025-02-11 mają adnotację w data/ocr/*/merged_vision.json. Wyjaśnienie dla o3 jest więc rzetelne; nieprecyzyjna jest tylko notatka autora („prawdopodobnie błąd odczytu/OCR”). Drobne: w o1 opis „kwoty należne ubezpieczonym jako udział w zyskach lub zwroty” to parafraza. § 44 ust. 1 mówi o przewidywanych kwotach, o które zgodnie z umową zostaną powiększone przyszłe świadczenia lub pomniejszone przyszłe składki. Parafraza jest zgodna z unijnym pojęciem premii i rabatów, nie wprowadza w błąd, ale lepiej trzymać się brzmienia przepisu."
+    }
+   }
+  },
+  {
+   "id": "q_000934",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń oblicza kapitałowy wymóg wypłacalności według formuły standardowej albo według formuły standardowej z częściowym modelem wewnętrznym, albo przy zastosowaniu pełnego modelu wewnętrznego.",
+    "whyCorrect": "Art. 249 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej przewiduje trzy alternatywne sposoby obliczania kapitałowego wymogu wypłacalności (SCR, czyli kapitału na pokrycie nieoczekiwanych strat): według formuły standardowej, według formuły standardowej i przy zastosowaniu częściowego modelu wewnętrznego albo przy zastosowaniu pełnego modelu wewnętrznego. Formuła standardowa to jednolita metoda obliczeń określona w przepisach, a model wewnętrzny to własny model ryzyka zakładu, który musi zatwierdzić w drodze decyzji organ nadzoru (art. 258 ust. 1). Model częściowy obejmuje tylko wybrane moduły ryzyka lub obszary działalności, a resztę liczy się formułą standardową (art. 258 ust. 2 i 3). Prawidłowa odpowiedź wymienia wszystkie trzy warianty dokładnie tak jak ten przepis. Podobnie art. 100 dyrektywy Wypłacalność II stanowi, że SCR oblicza się zgodnie ze standardową formułą lub przy zastosowaniu modelu wewnętrznego.",
+    "whyOthersWrong": {
+     "o1": "Formuła standardowa to tylko jedna z trzech dopuszczalnych metod. Ustawa pozwala też stosować częściowy albo pełny model wewnętrzny zatwierdzony przez organ nadzoru (art. 249 ust. 1 i art. 258 ust. 1), więc słowo „wyłącznie” jest błędne.",
+     "o2": "Połączenie formuły standardowej z częściowym modelem wewnętrznym to tylko jeden z trzech wariantów. Ustawa dopuszcza też samą formułę standardową oraz pełny model wewnętrzny (art. 249 ust. 1 pkt 1 i 3), więc ograniczenie do tego jednego wariantu jest błędne.",
+     "o3": "Pełny model wewnętrzny jest dopuszczalny, ale nie jest jedyną metodą. Ustawa przewiduje też formułę standardową oraz formułę standardową z częściowym modelem wewnętrznym (art. 249 ust. 1 pkt 1 i 2)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 258 ust. 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 100 akapit drugi",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Treść odpowiedzi o4 to dosłownie art. 249 ust. 1 pkt 1–3 UDUiR. Sprawdzone: art. 258 ust. 1–3 (zatwierdzenie modelu decyzją organu nadzoru, zakres modelu częściowego) i art. 100 akapit drugi dyrektywy 2009/138/WE. Przepisy obowiązują; późniejsze zmiany ich nie dotyczą. Uzasadnienia dla pozostałych trzech odpowiedzi poprawne, z właściwymi punktami art. 249 ust. 1."
+    }
+   }
+  },
+  {
+   "id": "q_000967",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W dyrektywie Wypłacalność II ryzyko koncentracji to każde ryzyko z możliwością poniesienia tak dużej straty, że zagrożona może być wypłacalność lub sytuacja finansowa zakładu.",
+    "whyCorrect": "Art. 13 pkt 35 dyrektywy 2009/138/WE (Wypłacalność II) stanowi, że „ryzyko koncentracji” oznacza każde ryzyko z możliwością poniesienia tak dużej straty, że zagrożona może być wypłacalność lub sytuacja finansowa zakładu ubezpieczeń lub zakładu reasekuracji. Chodzi o skupienie ekspozycji, np. duże zaangażowanie w jednego emitenta, jeden region lub jeden rodzaj ryzyka, przez które jedno niekorzystne zdarzenie może zagrozić całemu zakładowi. Polska ustawa o działalności ubezpieczeniowej i reasekuracyjnej przenosi to pojęcie w art. 3 ust. 1 pkt 38: ekspozycje na ryzyko, w przypadku których wysokość potencjalnej straty może zagrażać wypłacalności lub sytuacji finansowej zakładu. Dyrektywa (UE) 2025/2, stosowana od 30 stycznia 2027 r., nie zmienia tej definicji.",
+    "whyOthersWrong": {
+     "o1": "To definicja ryzyka ubezpieczeniowego z art. 13 pkt 30 dyrektywy. Dotyczy niewłaściwych założeń przy wycenie i tworzeniu rezerw, a nie skupienia ekspozycji, które zagraża wypłacalności.",
+     "o2": "To definicja ryzyka operacyjnego z art. 13 pkt 33 dyrektywy: strata z powodu błędnych procesów wewnętrznych, działań personelu, systemów lub zdarzeń zewnętrznych.",
+     "o4": "To definicja ryzyka płynności z art. 13 pkt 34 dyrektywy: niemożność spieniężenia lokat i innych aktywów na czas, aby uregulować wymagalne zobowiązania."
+    },
+    "sources": [
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 13 pkt 30, 33, 34 i 35",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 38",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2025/2 z dnia 27 listopada 2024 r. w sprawie zmiany dyrektywy 2009/138/WE",
+      "slug": "dyrektywa_2025_2_solvency",
+      "provision": "art. 1 pkt 5 (zmiany art. 13 dyrektywy 2009/138/WE)",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32025L0002",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź o3 to dosłownie art. 13 pkt 35 dyrektywy 2009/138/WE; pozostałe odpowiedzi to dosłownie pkt 30, 33 i 34. Wszystkie sprawdzone w wersji skonsolidowanej. Art. 3 ust. 1 pkt 38 UDUiR zgodny. Dyrektywa 2025/2 (art. 1 pkt 5) zmienia w art. 13 inne punkty (7, 10a, 15, 16, 18, 19, 22, 25, 27, 41 i nast.), nie pkt 30–35; stosowanie od 30.01.2027 (art. 4 ust. 1) potwierdzone."
+    }
+   }
+  },
+  {
+   "id": "q_001016",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń co najmniej raz w roku publicznie ujawnia sprawozdanie o wypłacalności i kondycji finansowej (SFCR), a przepisy o działalności ubezpieczeniowej nie nakładają na niego takiego obowiązku wobec pozostałych wymienionych dokumentów.",
+    "whyCorrect": "Zgodnie z art. 284 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej zakład ubezpieczeń i zakład reasekuracji co najmniej raz w roku ujawniają sprawozdanie o wypłacalności i kondycji finansowej (SFCR). Sprawozdanie zawiera m.in. opis działalności i wyników, systemu zarządzania, profilu ryzyka, zasad wyceny oraz zarządzania kapitałem, w tym wysokość kapitałowego wymogu wypłacalności i minimalnego wymogu kapitałowego (art. 285 ust. 1). Zakład ujawnia je nie później niż w ciągu 14 tygodni po zakończeniu roku obrotowego kończącego się między 30 czerwca a 31 grudnia (art. 291). Obowiązek ten wynika z art. 51 dyrektywy Wypłacalność II, który nakazuje coroczne publiczne ujawnianie tego sprawozdania.",
+    "whyOthersWrong": {
+     "o2": "Dodatkowe sprawozdanie finansowe i statystyczne zakład przedstawia organowi nadzoru (art. 336 ust. 1 ustawy), a sam go publicznie nie ujawnia. Wyjątkiem co do części danych są informacje o skargach, które zakład przekazuje również Rzecznikowi Finansowemu, a ujawnia je Rzecznik (art. 336 ust. 2).",
+     "o3": "Przepisy o wypłacalności obowiązujące dziś nie wymagają publikowania opisu scenariuszy zmian klimatu; dyrektywa (UE) 2025/2, stosowana od 30 stycznia 2027 r., wprowadza analizę takich scenariuszy w ramach własnej oceny ryzyka i wypłacalności, a w SFCR zakład ma m.in. wskazać, czy ma istotną ekspozycję na ryzyka klimatyczne i czy podjął działania. Informacje o ryzykach klimatycznych mogą się już pojawiać w sprawozdawczości zrównoważonego rozwoju (część sprawozdania z działalności) na podstawie ustawy o rachunkowości, ale dotyczy ona tylko niektórych jednostek, m.in. dużych, a nie każdego zakładu ubezpieczeń.",
+     "o4": "Własna ocena ryzyka i wypłacalności (ORSA, wewnętrzna ocena profilu ryzyka i potrzeb kapitałowych zakładu) jest narzędziem zarządzania. O jej wynikach zakład informuje organ nadzoru (art. 63 ust. 8 ustawy), a przepisy nie każą ogłaszać jej publicznie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 284 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 285 ust. 1 i art. 291",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 63 ust. 8",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 336 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 51 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2025/2 z dnia 27 listopada 2024 r. w sprawie zmiany dyrektywy 2009/138/WE",
+      "slug": "dyrektywa_2025_2_solvency",
+      "provision": "art. 1 pkt 24 (art. 45a) i pkt 25 (art. 51 ust. 1b lit. e), art. 4 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32025L0002",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 29 września 1994 r. o rachunkowości (t.j. Dz.U. 2026 poz. 522)",
+      "slug": "ustawa_rachunkowosc",
+      "provision": "art. 63q ust. 1 pkt 4, art. 63r ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1994/591",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone: art. 284 ust. 1, 285 ust. 1, 291, 63 ust. 8, 336 ust. 1-2 UDUiR, art. 51 dyrektywy 2009/138/WE, art. 45a i 51 ust. 1b lit. e po dyrektywie 2025/2, art. 63q i 63r UoR; odpowiedź o1 poprawna, zgodna z kluczem. Tylko drobne: w o3 można dodać, że analiza scenariuszy dotyczy zakładów z istotną ekspozycją (z wyłączeniem małych i niezłożonych); w o2 zwrot 'Wyjątkiem co do części danych' jest niezgrabny."
+    }
+   }
+  },
+  {
+   "id": "q_001059",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W dyrektywie Wypłacalność II ryzyko ubezpieczeniowe to ryzyko straty lub niekorzystnej zmiany wartości zobowiązań ubezpieczeniowych w związku z niewłaściwymi założeniami dotyczącymi wyceny i tworzenia rezerw.",
+    "whyCorrect": "Art. 13 pkt 30 dyrektywy 2009/138/WE (Wypłacalność II) stanowi, że „ryzyko ubezpieczeniowe” oznacza ryzyko straty lub niekorzystnej zmiany wartości zobowiązań ubezpieczeniowych w związku z niewłaściwymi założeniami dotyczącymi wyceny i tworzenia rezerw. Chodzi o sytuację, w której składki lub rezerwy skalkulowano przy błędnych założeniach, np. co do częstotliwości i wysokości szkód, śmiertelności czy kosztów, przez co zobowiązania wobec klientów okazują się wyższe niż przewidywano. Ryzyko ubezpieczeniowe (osobno w ubezpieczeniach innych niż na życie, na życie i zdrowotnych) musi być pokryte kapitałowym wymogiem wypłacalności (art. 101 ust. 4 dyrektywy). W polskiej ustawie o działalności ubezpieczeniowej i reasekuracyjnej odpowiada mu ryzyko aktuarialne (art. 3 ust. 1 pkt 43).",
+    "whyOthersWrong": {
+     "o2": "To definicja ryzyka operacyjnego z art. 13 pkt 33 dyrektywy: strata z powodu błędnych procesów wewnętrznych, działań personelu, systemów lub zdarzeń zewnętrznych, a nie z powodu złych założeń taryfowych czy rezerwowych.",
+     "o3": "To definicja ryzyka koncentracji z art. 13 pkt 35 dyrektywy: ryzyko tak dużej straty, że zagrożona może być wypłacalność zakładu, wynikające ze skupienia ekspozycji.",
+     "o4": "To definicja ryzyka płynności z art. 13 pkt 34 dyrektywy: niemożność spieniężenia lokat i innych aktywów na czas, aby uregulować wymagalne zobowiązania."
+    },
+    "sources": [
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 13 pkt 30, 33, 34 i 35",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 101 ust. 4",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 43",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź o1 to dosłownie art. 13 pkt 30 dyrektywy 2009/138/WE i jest zgodna z kluczem KNF. Sprawdzone: art. 101 ust. 4 lit. a–c dyrektywy, art. 3 ust. 1 pkt 43 UDUiR (ryzyko aktuarialne) oraz pkt 33–35 dyrektywy w uzasadnieniach pozostałych odpowiedzi. Dyrektywa 2025/2 nie zmienia pkt 30–35. Drobne: w o3 dopisek „wynikające ze skupienia ekspozycji” nie należy do brzmienia art. 13 pkt 35, a jest podany jako część definicji („To definicja…: …”). Merytorycznie zgadza się z art. 3 ust. 1 pkt 38 UDUiR („ekspozycje na ryzyko…”)."
+    }
+   }
+  },
+  {
+   "id": "q_001150",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej nazywa ryzykiem operacyjnym możliwość poniesienia straty wynikającą z błędnych procesów wewnętrznych, działań personelu lub systemów albo zdarzeń zewnętrznych.",
+    "whyCorrect": "Definicja z pytania to dosłowne brzmienie art. 3 ust. 1 pkt 40 ustawy o działalności ubezpieczeniowej i reasekuracyjnej: ryzyko operacyjne to możliwość poniesienia straty wynikająca z niewłaściwych lub błędnych procesów wewnętrznych, z działań personelu lub systemów lub ze zdarzeń zewnętrznych. Chodzi np. o błąd lub nadużycie pracownika, awarię systemu informatycznego czy pożar w siedzibie zakładu. Ryzyko operacyjne musi być pokryte kapitałowym wymogiem wypłacalności (art. 249 ust. 6 pkt 6). Taką samą definicję zawiera art. 13 pkt 33 dyrektywy Wypłacalność II.",
+    "whyOthersWrong": {
+     "o1": "Ryzyko rynkowe to możliwość straty wynikająca z wahań poziomu i zmienności rynkowych cen aktywów, zobowiązań i instrumentów finansowych (art. 3 ust. 1 pkt 42 ustawy), np. ze spadku kursów akcji. Nie dotyczy błędów procesów, personelu ani systemów.",
+     "o2": "Ryzyko aktuarialne to możliwość straty lub niekorzystnej zmiany wartości zobowiązań z zawartych umów w związku z niewłaściwymi założeniami dotyczącymi wyceny składek i tworzenia rezerw (art. 3 ust. 1 pkt 43 ustawy). Chodzi o błędne założenia taryfowe i rezerwowe, a nie o procesy, personel czy zdarzenia zewnętrzne.",
+     "o4": "Ryzyko prawne nie ma w ustawie odrębnej definicji; zgodnie z art. 249 ust. 7 jest częścią ryzyka operacyjnego. To więc tylko jeden z jego elementów, a nie nazwa całej definicji z pytania."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 40",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 42 i 43",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 6 pkt 6 i ust. 7",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 13 pkt 33",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Treść pytania to dosłownie art. 3 ust. 1 pkt 40 UDUiR, więc odpowiedź o3 (ryzyko operacyjne) jest zgodna z kluczem KNF. Sprawdzone: art. 3 ust. 1 pkt 42 i 43, art. 249 ust. 6 pkt 6 i ust. 7 UDUiR oraz art. 13 pkt 33 dyrektywy. UDUiR nie definiuje ryzyka prawnego (jedyne wystąpienie to art. 249 ust. 7). Uzasadnienia dla pozostałych trzech odpowiedzi poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_001162",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Kapitałowy wymóg wypłacalności (SCR) odpowiada takiej wysokości dopuszczonych środków własnych, która pozwala zakładowi pokryć znaczne, nieoczekiwane straty i daje ubezpieczonym wystarczającą pewność wypłaty świadczeń.",
+    "whyCorrect": "Opis z pytania odpowiada motywowi 62 dyrektywy Wypłacalność II: kapitałowy wymóg wypłacalności powinien odzwierciedlać taką wysokość dopuszczalnych środków własnych, jaka umożliwia zakładom pokrycie znacznych strat, a ubezpieczającym i beneficjentom daje wystarczającą pewność, że płatności zostaną zrealizowane, gdy staną się wymagalne. Zgodnie z art. 101 ust. 3 dyrektywy SCR pokrywa nieoczekiwane straty i odpowiada wartości narażonej na ryzyko (VaR) podstawowych środków własnych na poziomie ufności 99,5% w okresie jednego roku; w Polsce przenosi to art. 249 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Zakład musi posiadać dopuszczone środki własne co najmniej w wysokości SCR (art. 239 ust. 1 ustawy). W latach egzaminów (2021–2024) obowiązywał już ten sam system Wypłacalność II, stosowany w Polsce od 1 stycznia 2016 r.",
+    "whyOthersWrong": {
+     "o2": "Margines wypłacalności to pojęcie dawnego systemu (Wypłacalność I) z ustawy o działalności ubezpieczeniowej z 2003 r. (art. 146 ust. 1), uchylonej z dniem 1 stycznia 2016 r. Obecne przepisy, oparte na dyrektywie Wypłacalność II, zastąpiły go kapitałowym wymogiem wypłacalności.",
+     "o3": "Minimalny wymóg kapitałowy to niższy próg: kwota dopuszczonych podstawowych środków własnych, poniżej której ubezpieczeni byliby narażeni na niedopuszczalny poziom ryzyka (art. 271 ust. 2 ustawy), kalibrowana na poziomie ufności tylko 85%. Wyznacza granicę bezpieczeństwa, a nie poziom pozwalający pokryć znaczne straty.",
+     "o4": "Kapitał gwarancyjny i jego minimalna wysokość to także pojęcia dawnego systemu z ustawy z 2003 r. (art. 146 ust. 2), uchylonej z dniem 1 stycznia 2016 r. W obecnym systemie wypłacalności nie występują."
+    },
+    "sources": [
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "motyw 62",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32009L0138",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 101 ust. 3",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 239 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 271 ust. 2 i ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o działalności ubezpieczeniowej (t.j. Dz.U. 2015 poz. 1206) – akt uchylony z dniem 1 stycznia 2016 r.",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa_2003",
+      "provision": "art. 146 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1151",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Odpowiedź o1 (SCR) zgodna z kluczem KNF. Motyw 62 dyrektywy 2009/138/WE sprawdzony w Dz.Urz. UE L 335/7 (wydanie PL) – brzmienie zgodne z cytatem. Sprawdzone też: art. 101 ust. 3 dyrektywy (tylko nieoczekiwane straty, VaR 99,5%), art. 249 ust. 5, art. 239 ust. 1, art. 271 ust. 2 i 5 UDUiR. W ustawie z 2003 r. art. 146 ust. 1 (margines wypłacalności) i ust. 2 (kapitał gwarancyjny, minimalna wysokość kapitału gwarancyjnego) brzmią zgodnie z opisem; ustawa uchylona art. 503 UDUiR z dniem 1.01.2016 (art. 504). W obecnej UDUiR margines wypłacalności występuje tylko w przepisach przejściowych."
+    }
+   }
+  }
+ ]
+}

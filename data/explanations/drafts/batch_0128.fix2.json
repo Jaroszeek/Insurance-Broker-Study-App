@@ -1,0 +1,72 @@
+{
+ "batch": 128,
+ "questions": [
+  {
+   "id": "q_001194",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "W ubezpieczeniu CAR/EAR suma ubezpieczenia mienia (robót kontraktowych) powinna co do zasady odpowiadać całkowitej wartości kontraktu.",
+    "whyCorrect": "CAR (Contractors' All Risks) to ubezpieczenie ryzyk budowlanych, a EAR (Erection All Risks) – ryzyk montażowych; ich część majątkowa obejmuje wykonywane roboty kontraktowe. Według dokumentu roboczego IMIA (Międzynarodowego Stowarzyszenia Ubezpieczycieli Technicznych) o adekwatności sumy ubezpieczenia w polisie CAR/EAR suma ubezpieczenia zwykle odpowiada cenie, którą inwestor płaci wykonawcom za roboty, powiększonej o wartość odtworzeniową materiałów i urządzeń dostarczonych przez inwestora (ang. free issue materials), jeśli nie są już w sumie ujęte. Umowy o roboty budowlane zwykle wymagają ubezpieczenia pełnej wartości kontraktu, a ubezpieczenie na pierwsze ryzyko (suma ustalona poniżej pełnej wartości) lub z limitem często wymaga zgody m.in. finansujących. Składkę liczy się od wartości kontraktu i rozlicza po ukończeniu robót według ostatecznej ceny kontraktowej. Zaniżenie sumy grozi niedoubezpieczeniem (sumą niższą od rzeczywistej wartości), a jeśli warunki przewidują zasadę proporcji, także proporcjonalnym zmniejszeniem odszkodowania.",
+    "whyOthersWrong": {
+     "o2": "Odpowiedzialność wzajemna (cross liability), czyli traktowanie każdego ubezpieczonego tak, jakby miał odrębną polisę, aby mógł dochodzić roszczeń od innych współubezpieczonych, wymaga rozszerzenia ochrony. Dokument IMIA o OC w CAR/EAR omawia ją jako rozszerzenie ochrony (klauzulę dodatkową).",
+     "o3": "Jest odwrotnie: polisy CAR praktycznie zawsze zawierają wyłączenie szkód wynikłych z wad projektu (a także wad materiałów i wykonawstwa). Zakres ochrony można stopniowo rozszerzać standardowymi klauzulami DE1–DE5 lub LEG1–LEG3, ale nie jest on objęty ochroną zawsze w podstawowym zakresie.",
+     "o4": "Nie ma typowej zasady, że skutki błędów projektowych są włączone do umowy z limitem 10% wartości projektu. Ochronę w tym zakresie określa wybrana klauzula projektowa (DE1–DE5 lub LEG1–LEG3), które różnią się zakresem wyłączenia, a nie stałym limitem procentowym."
+    },
+    "sources": [
+     {
+      "act": "IMIA, „Adequacy of Sum Insured”, dokument IMIA WGP 105 (17)",
+      "slug": null,
+      "provision": "rozdz. 3 „The theory” (s. 3–4): suma ubezpieczenia w polisie CAR/EAR zwykle odpowiada cenie płaconej wykonawcom, a materiały i urządzenia dostarczone przez inwestora (free issue materials) należy doliczyć, jeśli nie są w niej ujęte; składka liczona od ostatecznej ceny kontraktowej; s. 5 „Under Insurance / Average Clauses”: proporcjonalne zmniejszenie odszkodowania tylko przy takim zapisie w warunkach",
+      "url": "https://www.imia.com/wp-content/uploads/2023/09/IMIA-WGP-105-17-Adequacy-of-Sum-Insured-Final.c.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA, „EAR/CAR Third Party Liability, Existing and Surrounding Property”, dokument IMIA WGP 040 (05)",
+      "slug": null,
+      "provision": "slajdy 18–19 „Cover Extensions – Cross Liability”",
+      "url": "https://www.imia.com/wp-content/uploads/2025/03/IMIA-WGP-040-05-Presentation-TPL-EAR-CAR-IMIA-WGP_Paper.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA, „Boundaries Between CAR and PI Insurance”, dokument IMIA WGP 140 (26)",
+      "slug": null,
+      "provision": "s. 13–15: polisy CAR zawierają wyłączenie szkód wynikłych z wad projektu; standardowe klauzule DE1–DE5 i LEG1–LEG3 o stopniowo szerszym zakresie ochrony",
+      "url": "https://www.imia.com/wp-content/uploads/2026/10/IMIA-WGP-140-26-Boundaries-Between-CAR-and-PI-Insurance.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "whyCorrect: poprawiono definicję niedoubezpieczenia (redukcja proporcjonalna tylko, gdy przewidują ją warunki; IMIA WGP 105 (17), s. 5) i złagodzono zdanie o zgodzie finansujących zgodnie ze źródłem (s. 3)."
+  },
+  {
+   "id": "q_001199",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Konstrukcyjna szkoda całkowita zachodzi w każdej z trzech sytuacji opisanych w pytaniu (nieunikniona szkoda całkowita, zbyt drogi ratunek, zbyt drogi ratunek z naprawą), przy czym jest to uproszczone ujęcie angielskiej ustawy Marine Insurance Act 1906, a klauzule kadłubowe ITC Hulls progiem kosztowym czynią wartość ubezpieczoną w polisie.",
+    "whyCorrect": "Warunki rynku londyńskiego (m.in. klauzule Institute Time Clauses – Hulls) opierają się na angielskiej ustawie Marine Insurance Act 1906, której sekcja 60 opisuje konstrukcyjną szkodę całkowitą, czyli przypadek, gdy statek istnieje, ale traktuje się go jak utracony. Według sekcji 60 ust. 1 zachodzi ona, gdy statek zostaje rozsądnie porzucony, bo jego rzeczywista szkoda całkowita wydaje się nieunikniona albo nie da się go przed nią uchronić bez wydatku przewyższającego wartość, jaką miałby po poniesieniu tego wydatku. Sekcja 60 ust. 2 dodaje m.in. przypadek uszkodzonego statku, którego koszt naprawy (z uwzględnieniem przyszłych operacji ratowniczych) przewyższyłby wartość po naprawie (pkt (ii)), oraz przypadek ubezpieczonego pozbawionego posiadania statku, gdy koszt jego odzyskania przewyższyłby wartość po odzyskaniu (pkt (i)(b)). Trzy sytuacje z pytania to uproszczone ujęcie tych przesłanek i wystarcza którakolwiek z nich. Umowa może jednak zmienić próg: według klauzul ITC Hulls (kl. 19.1 i 19.2) za wartość statku po naprawie przyjmuje się wartość ubezpieczoną, a koszt odzyskania lub naprawy musi ją przekroczyć.",
+    "whyOthersWrong": {
+     "o2": "Zbyt wysoki koszt ratunku jest przesłanką z Marine Insurance Act 1906 (sekcja 60 ust. 1), ale w klauzulach ITC Hulls próg stanowi wartość ubezpieczona, a nie wartość uratowanego statku. Nie jest to też jedyna przesłanka: pełna odpowiedź obejmuje także koszt ratunku z naprawą i nieuniknioną szkodę całkowitą.",
+     "o3": "Koszt ratunku i naprawy wyższy od wartości naprawionego statku jest przesłanką z ustawy (sekcja 60 ust. 2 pkt (ii)), przy czym w klauzulach ITC Hulls porównuje się go z wartością ubezpieczoną. Jest to jednak tylko jedna z przesłanek; pełna odpowiedź obejmuje też sam zbyt wysoki koszt ratunku i nieuniknioną szkodę całkowitą.",
+     "o4": "Brak szans na uratowanie statku, gdy szkody całkowitej jeszcze nie stwierdzono, odpowiada przesłance z sekcji 60 ust. 1 (rzeczywista szkoda całkowita wydaje się nieunikniona, a statek zostaje rozsądnie porzucony). Nie jest to jednak jedyna przesłanka; pełna odpowiedź obejmuje także obie przesłanki kosztowe."
+    },
+    "sources": [
+     {
+      "act": "Marine Insurance Act 1906 (Wielka Brytania), 6 Edw. 7 c. 41",
+      "slug": null,
+      "provision": "section 60 (1) i (2)(i)(b), (ii)",
+      "url": "https://www.legislation.gov.uk/ukpga/Edw7/6/41/section/60",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Institute Time Clauses (Hulls) 1.10.83",
+      "slug": null,
+      "provision": "kl. 19.1 i 19.2 „Constructive Total Loss”",
+      "url": "https://www.mapfre.com.tr/insurance-en/media/institutetimeclauses.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "whyCorrect: dodano s. 60(2)(i)(b) i zaznaczono, że warianty z pytania to uproszczenie; summary, o2, o3: dodano zastrzeżenie o progu wartości ubezpieczonej z ITC Hulls kl. 19.2. Uwaga recenzenta przyjęta częściowo: koszt ratunku ponad wartość uratowanego statku ma podstawę także w s. 60(1) (wydatek na uchronienie przed szkodą całkowitą przewyższający wartość po jego poniesieniu), więc to przypisanie pozostawiono; s. 60(2)(i)(b) dotyczy tylko utraty posiadania."
+  }
+ ]
+}

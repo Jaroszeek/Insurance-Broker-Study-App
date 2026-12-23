@@ -1,0 +1,37 @@
+{
+  "batch": 146,
+  "questions": [
+    {
+      "id": "q_001361",
+      "finalOptionId": "o3",
+      "verdict": "uncertain",
+      "lawChange": null,
+      "explanation": {
+        "summary": "Klauzula mienia w transporcie może zastąpić osobne ubezpieczenie cargo (ubezpieczenie ładunku), ale według klucza KNF nie daje ochrony od wszystkich ryzyk, czyli od każdego zdarzenia, którego umowa wprost nie wyłącza.",
+        "whyCorrect": "Żaden przepis nie określa treści takiej klauzuli, więc jest to kwestia praktyki rynkowej i warunków konkretnej umowy. Dodatek transportowy w polisie dla firm obejmuje zwykle tylko zdarzenia wymienione z nazwy. Na przykład w OWU (ogólnych warunkach ubezpieczenia) „Generali, z myślą o firmie” (§ 46) mienie w transporcie jest chronione m.in. od wypadku środka transportu, pożaru i innych wskazanych żywiołów, rabunku oraz kradzieży z włamaniem, bez wariantu od wszystkich ryzyk. Pełny zakres jest typowy dla rozbudowanych ubezpieczeń cargo, choć na rynku zdarzają się też rozwiązania w pakietach firmowych, które go przewidują, dlatego tej reguły nie należy traktować jako bezwzględnej.",
+        "whyOthersWrong": {
+          "o1": "Kradzież z włamaniem i rabunek można włączyć do ochrony mienia w transporcie; np. OWU „Generali, z myślą o firmie” wymienia je wprost wśród objętych zdarzeń (§ 46).",
+          "o2": "Taka ochrona nie musi ograniczać się do transportu wewnętrznego; np. w OWU „Generali, z myślą o firmie” mienie w transporcie jest chronione w Unii Europejskiej oraz m.in. w Wielkiej Brytanii, Szwajcarii i Norwegii.",
+          "o4": "Korzystanie z zawodowego, zewnętrznego przewoźnika nie jest warunkiem: ochrona może dotyczyć także przewozu własnymi pojazdami, a w przytoczonych OWU Generali decyduje to, że mienie jest przewożone na ryzyko ubezpieczającego (§ 44)."
+        },
+        "sources": [
+          {
+            "act": "Generali T.U. S.A. – Ogólne Warunki Ubezpieczenia dla małych i średnich przedsiębiorstw „Generali, z myślą o firmie” (obowiązujące od 21 maja 2026 r.)",
+            "slug": null,
+            "url": "https://www.sgb.pl/wp-content/uploads/2026/05/OWU_Generali_z_mysla_o_firmie_obowiazujace_od_21_05_2026.pdf",
+            "provision": "Ubezpieczenie mienia w transporcie, § 43–46 i § 48; § 23 ust. 7 (mienie w transporcie w granicach UE oraz Wielkiej Brytanii, Szwajcarii, Liechtensteinu, Islandii i Norwegii)",
+            "checkedOn": "2026-12-16"
+          },
+          {
+            "act": "PZU SA – Ogólne warunki kompleksowego ubezpieczenia PZU Doradca (wersja od 22.03.2025)",
+            "slug": null,
+            "provision": "§ 31 i § 32 ust. 3–6",
+            "url": "https://www.asist.pl/wp-content/uploads/2025/12/PZU-Doradca-OWU-od-22.03.2025.pdf",
+            "checkedOn": "2026-12-16"
+          }
+        ]
+      },
+      "notes": "needs_review. Klucz KNF (o3) zachowany, ale nie da się go potwierdzić jako reguły bezwzględnej: PZU Doradca (§ 32 ust. 6) ma w pakiecie firmowym „zakres pełny” dla mienia w transporcie krajowym (formuła wszystkich ryzyk), a archiwalne OWU Generali mienia od wszystkich ryzyk (30.07.2021–19.01.2022, klauzula 16) miały klauzulę transportową od wszystkich zdarzeń losowych poza wyłączonymi (https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_30_07_2021_do_19_01_2022_9a770c0ef1.pdf). Wybór o2 (tylko transport wewnętrzny) nie ma lepszego oparcia: OWU Generali dla MŚP obejmują także przewóz zagraniczny w Europie. Nie znaleziono podręcznikowego źródła klucza. Nie sprawdzono, czy po 22.03.2025 PZU wydał nowszą wersję OWU Doradca."
+    }
+  ]
+}

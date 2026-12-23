@@ -1,0 +1,21 @@
+{
+ "batch": 95,
+ "results": [
+  {
+   "id": "q_000847",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Odpowiedź o1 (MCR) poprawna, zgodna z kluczem; art. 271 ust. 2, 3, 5, art. 249 ust. 5, art. 225, art. 277 ust. 1 UDUiR oraz art. 101 ust. 3 i art. 129 ust. 1 lit. c dyrektywy sprawdzone. Błąd w whyCorrect: zdanie 'kapitał w wysokości MCR z prawdopodobieństwem 85% wystarczy na pokrycie strat..., ryzyko przekroczenia wynosi 15%, dokładnie tyle' jest nieścisłe. 85% to poziom kalibracji funkcji liniowej, a sam MCR musi mieścić się w przedziale 25-45% SCR (art. 273 ust. 1) i nie może być niższy od dolnego progu kwotowego (art. 272 ust. 1, art. 273 ust. 2). Faktyczna kwota MCR może więc odpowiadać zupełnie innemu prawdopodobieństwu niż 85%.",
+   "suggestedFix": "Zdanie 'Oznacza to, że...' zastąpić np.: 'Ten poziom ufności odpowiada 15% prawdopodobieństwu przekroczenia w skali roku, o którym mówi pytanie; ostateczna kwota MCR musi jednak mieścić się w przedziale 25-45% SCR i nie może być niższa od ustawowego progu kwotowego (art. 272 i 273 ustawy).' Dodać art. 272 ust. 1 i art. 273 do sources."
+  },
+  {
+   "id": "q_001016",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Sprawdzone: art. 284 ust. 1, 285 ust. 1, 291, 63 ust. 8, 336 ust. 1-2 UDUiR, art. 51 dyrektywy 2009/138/WE, art. 45a i 51 ust. 1b lit. e po dyrektywie 2025/2, art. 63q i 63r UoR; odpowiedź o1 poprawna, zgodna z kluczem. Tylko drobne: w o3 można dodać, że analiza scenariuszy dotyczy zakładów z istotną ekspozycją (z wyłączeniem małych i niezłożonych); w o2 zwrot 'Wyjątkiem co do części danych' jest niezgrabny.",
+   "suggestedFix": "Opcjonalnie: o3 '...wprowadza dla zakładów z istotną ekspozycją (poza małymi i niezłożonymi) analizę takich scenariuszy...'; o2 'Publicznie ujawniane są tylko informacje o skargach: zakład przekazuje je Rzecznikowi Finansowemu, który je ogłasza (art. 336 ust. 2).'"
+  }
+ ]
+}

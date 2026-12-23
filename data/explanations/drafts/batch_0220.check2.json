@@ -1,0 +1,37 @@
+{
+ "batch": 220,
+ "results": [
+  {
+   "id": "q_002111",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002116",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002117",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "whyOthersWrong.o4 utożsamia franszyzę redukcyjną z potrąceniem liczonym od sumy ubezpieczenia. To błędna definicja: franszyza redukcyjna to każde pomniejszenie odszkodowania (kwotowe lub procentowe), także liczone od wartości szkody. Ponadto: według obecnego prawa żadna opcja nie pasuje w pełni (art. 6 ust. 2 uchylony od 1.09.2026, ust. 3: potrącenie 10-35% sumy ubezpieczenia), więc status powinien być needs_review, nie confirmed.",
+   "suggestedFix": "o4: 'W brzmieniu sprzed nowelizacji z 2018 r. ustawa przewidywała tylko jedno pomniejszenie wypłaty (nie więcej niż 10% wartości szkód), tu nazywane udziałem własnym, obok progów szkody (franszyzy integralnej). Nie przewidywała dodatkowo, obok niego, odrębnej franszyzy redukcyjnej.' Ustawić needs_review (lawChangeSuspected)."
+  },
+  {
+   "id": "q_002118",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Drobne: whyCorrect nie mówi wprost, że klauzula Collision Liability w polisie casco standardowo pokrywa 3/4 odpowiedzialności kolizyjnej (wynika to tylko pośrednio z 1/4 po stronie P&I).",
+   "suggestedFix": "Opcjonalnie: '...ubezpieczyciel casco pokrywa (standardowo w trzech czwartych) odszkodowania...'."
+  }
+ ]
+}

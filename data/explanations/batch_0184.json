@@ -1,0 +1,552 @@
+{
+ "batch": 184,
+ "questions": [
+  {
+   "id": "q_001757",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych KNF składka z Działu II, czyli z ubezpieczeń majątkowych i pozostałych osobowych, ulokowana w 2020 r. przez brokerów wyniosła ok. 7,95 mld zł, a więc w przybliżeniu 7,9 mld zł.",
+    "whyCorrect": "Urząd KNF co roku wydaje raport o stanie rynku brokerskiego. Raport powstaje na podstawie sprawozdań, które brokerzy składają do celów nadzoru. W „Raporcie o stanie rynku brokerskiego w 2021 roku” (tabela 12) podano wartość składki ulokowanej przez brokerów w zakładach ubezpieczeń w 2020 r.: 7 954 232 379 zł w Dziale II i 2 980 643 339 zł w Dziale I. Dział II obejmuje m.in. ubezpieczenia komunikacyjne, majątkowe i OC, czyli obszar, w którym brokerzy działają najczęściej. Kwota ok. 7,95 mld zł w przybliżeniu odpowiada 7,9 mld zł i żadna inna z podanych wartości nie jest do niej zbliżona. Łączna składka ulokowana przez brokerów w obu działach wyniosła w 2020 r. ok. 10,9 mld zł.",
+    "whyOthersWrong": {
+     "o2": "Kwota ok. 9,9 mld zł przewyższa dane KNF dla Działu II (ok. 7,95 mld zł) o ok. 2 mld zł. Jest bliższa łącznej składce brokerów z obu działów (ok. 10,9 mld zł) niż składce z samego Działu II.",
+     "o3": "Kwota ok. 11,2 mld zł jest wyższa niż cała składka ulokowana przez brokerów w 2020 r. w Dziale I i Dziale II razem (ok. 10,9 mld zł według KNF), więc nie może dotyczyć samego Działu II.",
+     "o4": "Kwota ok. 12,9 mld zł przekracza całą składkę pozyskaną przez brokerów w 2020 r. w obu działach (ok. 10,9 mld zł), a więc tym bardziej składkę z samego Działu II."
+    },
+    "sources": [
+     {
+      "act": "Urząd Komisji Nadzoru Finansowego, Raport o stanie rynku brokerskiego w 2021 roku",
+      "slug": null,
+      "provision": "rozdz. 5, Tabela 12. Wartość składki ulokowanej za pośrednictwem brokerów w zakładach ubezpieczeń w 2020 oraz 2021 roku (s. 16)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_z_dzialalnosci_%20brokerskiej_2021.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Liczby sprawdzone w raporcie UKNF o rynku brokerskim w 2021 r. (tabela 12, s. 16): w 2020 r. Dział II 7 954 232 379 zł, Dział I 2 980 643 339 zł, razem 10 905 034 658 zł. Odpowiedź zgodna z kluczem KNF. Drobne zastrzeżenie: pytanie dotyczy „składki przypisanej brutto pozyskanej przez brokerów”, a tekst opiera się na „składce ulokowanej” ze sprawozdań brokerów i nie wyjaśnia, jak te dwie miary się mają do siebie. Kwota 7,954 mld zł po zaokrągleniu daje raczej 8,0 niż 7,9. Wybór jest jednak jednoznaczny, bo pozostałe opcje są daleko. Uzasadnienia przy błędnych opcjach są poprawne (9,9 jest bliżej 10,9 niż 7,95)."
+    }
+   }
+  },
+  {
+   "id": "q_001762",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Nadzór w Polsce jest zintegrowany, bo jeden organ (KNF) nadzoruje banki, ubezpieczenia, rynek kapitałowy i emerytalny, a nad zakładami ubezpieczeń jest to nadzór ostrożnościowy oparty na podejściu prospektywnym i bazującym na ocenie ryzyka.",
+    "whyCorrect": "Art. 330 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej mówi wprost, że nadzór nad zakładem ubezpieczeń i zakładem reasekuracji „opiera się na podejściu prospektywnym i bazującym na ocenie ryzyka”. Prospektywny oznacza tu nadzór patrzący w przyszłość, czyli oceniający, czy zakład poradzi sobie z przyszłymi zobowiązaniami. Bazujący na ocenie ryzyka oznacza, że nadzór skupia się na najważniejszych zagrożeniach. Jest to nadzór ostrożnościowy, czyli dbający o bezpieczeństwo finansowe zakładu. Według art. 329 ust. 2 obejmuje on m.in. wymogi wypłacalności, rezerwy techniczno-ubezpieczeniowe, aktywa, środki własne i ocenę zarządzania ryzykiem, a ma chronić ubezpieczających, ubezpieczonych i uprawnionych. Nadzór jest także zintegrowany: art. 1 ust. 2 ustawy o nadzorze nad rynkiem finansowym łączy w jeden nadzór m.in. nadzór bankowy, emerytalny, ubezpieczeniowy i nad rynkiem kapitałowym, a sprawuje go jeden organ, czyli Komisja Nadzoru Finansowego (art. 3 ust. 4 pkt 1 tej ustawy).",
+    "whyOthersWrong": {
+     "o1": "Nadzór publikacyjny, nazywany też systemem jawności, to historyczny model, w którym państwo wymaga od ubezpieczycieli głównie publikowania sprawozdań i nie nadzoruje ich na bieżąco. W Polsce działalność ubezpieczeniowa wymaga zezwolenia organu nadzoru (art. 7 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej) i jest stale nadzorowana, więc to określenie nie pasuje.",
+     "o2": "W modelu normatywnym ustawa określa warunki działalności, a każdy, kto je spełni, może działać bez indywidualnego zezwolenia i bez stałego nadzoru merytorycznego. Polski system wymaga zezwolenia KNF i stałej oceny ryzyka zakładu, więc wykracza poza ten model.",
+     "o3": "Nadzór sektorowy oznacza osobne organy dla poszczególnych sektorów. Tak było w Polsce wcześniej (m.in. Komisja Nadzoru Ubezpieczeń i Funduszy Emerytalnych oraz Komisja Nadzoru Bankowego), ale ustawa o nadzorze nad rynkiem finansowym zniosła te organy i przekazała ich zadania KNF (art. 65–67). Obecny nadzór jest więc zintegrowany, a nie sektorowy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 330 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 329 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 7 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 1 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 3 ust. 4 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
+      "slug": "ustawa_nadzor_rynek_finansowy",
+      "provision": "art. 65 ust. 1, art. 66 i art. 67",
+      "url": "https://eli.gov.pl/eli/DU/2006/1119",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Przepisy sprawdzone: art. 330 ust. 1 u.d.u.r. (cytat „opiera się na podejściu prospektywnym i bazującym na ocenie ryzyka” poprawny), art. 329 ust. 2 (zakres nadzoru streszczony poprawnie), art. 7 ust. 1 (wymóg zezwolenia), art. 1 ust. 2 u.n.r.f. (nadzór bankowy, emerytalny, ubezpieczeniowy, nad rynkiem kapitałowym itd.), art. 3 ust. 4 pkt 1 (KNF jako organ właściwy w sprawach nadzoru), art. 65–67 (zniesienie KPWiG, KNUiFE, KNB i przejęcie ich zadań przez KNF). Późniejsze nowelizacje tych przepisów nie zmieniają. Odpowiedź zgodna z kluczem. Drobiazg: nazwanie nadzoru publikacyjnego „historycznym modelem” to uproszczenie doktrynalne, bez wpływu na poprawność."
+    }
+   }
+  },
+  {
+   "id": "q_001769",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń jako podmiot rynku finansowego co roku, w ciągu 45 dni od końca roku kalendarzowego, przekazuje Rzecznikowi Finansowemu sprawozdanie o rozpatrywaniu reklamacji i o sprawach sądowych klientów.",
+    "whyCorrect": "Art. 33 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej nakłada ten obowiązek na każdy podmiot rynku finansowego. Podmiot corocznie, w terminie 45 dni od zakończenia roku kalendarzowego, przekazuje Rzecznikowi sprawozdanie dotyczące rozpatrywania reklamacji. Sprawozdanie obejmuje też liczbę spraw, w których klienci poszli do sądu, bo reklamacji nie rozpatrzono zgodnie z ich wolą. Zawiera m.in. liczbę reklamacji, uznane i nieuwzględnione roszczenia, wartość roszczeń z pozwów oraz kwoty zasądzone na rzecz klientów. Krajowy i zagraniczny zakład ubezpieczeń (także oddział) jest podmiotem rynku finansowego według art. 2 pkt 3 lit. f tej ustawy. Słowo „Rzecznik” oznacza w niej Rzecznika Finansowego (art. 11), czyli instytucję chroniącą klientów rynku finansowego.",
+    "whyOthersWrong": {
+     "o1": "Art. 33 wskazuje jako adresata tego sprawozdania Rzecznika Finansowego, a nie Komisję Nadzoru Finansowego. KNF otrzymuje od zakładów inne sprawozdania nadzorcze, ale nie to roczne sprawozdanie reklamacyjne.",
+     "o3": "Prezes UOKiK chroni zbiorowe interesy konsumentów, ale przepis o terminie 45 dni nie przewiduje wysyłania mu sprawozdania reklamacyjnego. Adresatem jest wyłącznie Rzecznik Finansowy.",
+     "o4": "Ustawa nie każe wysyłać sprawozdania naraz do KNF, Rzecznika Finansowego i UOKiK. Art. 33 wskazuje tylko jednego adresata, czyli Rzecznika Finansowego."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 33",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 2 pkt 3 lit. f",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 11",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 33 ustawy o reklamacjach (45 dni, adresat Rzecznik, zakres sprawozdania), art. 2 pkt 3 lit. f i art. 11 zweryfikowane. Nowelizacje DU/2026/1098 i DU/2026/1206 zmieniają tylko art. 2 pkt 1 lit. c i pkt 3 lit. b, nie art. 33. Uzasadnienia przy błędnych opcjach są poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_001772",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy UFG działa z naruszeniem prawa lub statutu, nadzorujący go minister właściwy do spraw instytucji finansowych może zażądać usunięcia nieprawidłowości albo wnioskować do właściwego organu UFG o odwołanie odpowiedzialnego członka Zarządu, ale sam go nie zawiesza ani nie odwołuje.",
+    "whyCorrect": "Według art. 96 ust. 4 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych nadzór nad UFG sprawuje minister właściwy do spraw instytucji finansowych. Minister ocenia przy tym legalność działań i ich zgodność ze statutem. Art. 96 ust. 5 wymienia uprawnienia ministra na wypadek stwierdzenia, że zadania Funduszu są wykonywane z naruszeniem prawa lub statutu. Minister może zażądać usunięcia nieprawidłowości w wyznaczonym terminie (pkt 1) albo wnioskować do właściwego organu Funduszu o odwołanie członka Zarządu odpowiedzialnego za nieprawidłowości (pkt 2). Treść tej odpowiedzi niemal dosłownie powtarza pkt 2. O odwołaniu decyduje więc organ UFG, a minister może tylko o nie wnioskować.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie pozwala ministrowi zawiesić członka Zarządu UFG. Uprawnienia z art. 96 ust. 5 to tylko żądanie usunięcia nieprawidłowości i wniosek o odwołanie.",
+     "o2": "Minister nie odwołuje członka Zarządu sam. Zgodnie z art. 96 ust. 5 pkt 2 może tylko wystąpić z wnioskiem o odwołanie do właściwego organu Funduszu, który podejmuje decyzję.",
+     "o4": "Minister ma w tej sprawie konkretne kompetencje: art. 96 ust. 5 pozwala mu żądać usunięcia nieprawidłowości i wnioskować o odwołanie odpowiedzialnego członka Zarządu. Twierdzenie, że nie ma żadnych uprawnień, jest więc fałszywe."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 96 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 96 ust. 5 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 96 ust. 4 i 5 pkt 1–2 ustawy o ubezpieczeniach obowiązkowych sprawdzone dosłownie. Ustawa nie daje ministrowi uprawnienia do zawieszania ani odwoływania członka Zarządu UFG. Nowelizacja DU/2025/1843 nie zmienia art. 96. Wszystkie uzasadnienia przy błędnych opcjach są poprawne."
+    }
+   }
+  },
+  {
+   "id": "q_001778",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W 2020 r. trzy największe zakłady ubezpieczeń na życie (Dział I) miały razem ok. 60% rynku mierzonego składką przypisaną brutto.",
+    "whyCorrect": "Według Raportu rocznego PIU za 2020 r. składki trzech największych zakładów Działu I stanowiły 59,7% rynku, a pięciu największych 69,1%. Sam lider, PZU Życie, miał 42,2% rynku mierzonego składką, przy łącznej składce Działu I ok. 20,7 mld zł. Dane KNF są z tym spójne: po III kwartale 2020 r. PZU Życie miało 42,35%, Aviva 9,27%, a Nationale-Nederlanden 7,90% rynku, czyli razem ok. 59,5%. Wynik 59,7% w przybliżeniu odpowiada 60%. Pokazuje to dużą koncentrację rynku ubezpieczeń na życie w Polsce.",
+    "whyOthersWrong": {
+     "o1": "37% to mniej niż udział samego lidera, PZU Życie (ok. 42%), więc nie może to być łączny udział trzech największych zakładów.",
+     "o2": "Ok. 42% to udział samego PZU Życie w 2020 r. (42,2% według PIU). Po dodaniu dwóch kolejnych zakładów udział trzech największych sięga ok. 60%.",
+     "o3": "54% to wartość zaniżona, bo według PIU trzy największe zakłady Działu I miały w 2020 r. 59,7% rynku mierzonego składką. Podobna liczba (55,9%) dotyczy udziału trzech największych zakładów w aktywach, a nie w składce."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny 2020",
+      "slug": null,
+      "provision": "rozdz. 3.7 Rynek ubezpieczeń w Polsce w latach 2019-2020 (s. 68–69): udział trzech największych zakładów Działu I w składce 59,7%, PZU Życie 42,2%",
+      "url": "https://piu.org.pl/wp-content/uploads/2021/12/Raport-roczny-PIU-2020.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Urząd Komisji Nadzoru Finansowego, Raport o stanie sektora ubezpieczeń po III kwartale 2020 roku",
+      "slug": null,
+      "provision": "Koncentracja sektora ubezpieczeń działu I, Tabela 1. Zakłady ubezpieczeń działu I o największych udziałach w rynku w III kw. 2019 i 2020 r.",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_sektor_ubezpieczen_III_kw_2020_72458.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzone w Raporcie rocznym PIU 2020 (rozdz. 3.7.1, s. 68–69): udział trzech największych zakładów Działu I w składce 59,7%, pięciu największych 69,1%, PZU Życie 42,2%, składka Działu I 20,7 mld zł, udział trzech największych w aktywach 55,9%. Sprawdzone też w raporcie UKNF po III kw. 2020 (tabela 1): 42,35% + 9,27% + 7,90% = 59,52%. Odpowiedź zgodna z kluczem."
+    }
+   }
+  },
+  {
+   "id": "q_001784",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przed zawarciem umowy broker ubezpieczeniowy musi podać klientowi wysokość honorarium płaconego bezpośrednio przez klienta (a gdy to niemożliwe, sposób jego wyliczenia), natomiast o innych formach wynagrodzenia, w tym o prowizji zawartej w składce, informuje tylko co do ich rodzaju.",
+    "whyCorrect": "Art. 32 ust. 1 pkt 6 ustawy o dystrybucji ubezpieczeń nakazuje brokerowi poinformować klienta o charakterze, czyli rodzaju, wynagrodzenia otrzymywanego w związku z proponowaną umową. Broker podaje więc, czy dostaje honorarium płacone bezpośrednio przez klienta, prowizję dowolnego rodzaju uwzględnioną w składce, inny rodzaj wynagrodzenia, czy ich połączenie. Obowiązek podania kwoty dotyczy tylko honorarium. Zgodnie z art. 32 ust. 1 pkt 7 broker informuje o wysokości honorarium płaconego bezpośrednio przez klienta, a gdy nie da się jej podać, o metodzie jej wyliczenia. Wysokości prowizji zawartej w składce broker nie musi podawać, wystarczy poinformować, że ją otrzymuje.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie wymaga podania kwoty każdego rodzaju wynagrodzenia. Broker ujawnia rodzaj wynagrodzenia (art. 32 ust. 1 pkt 6), a kwotę podaje tylko przy honorarium płaconym bezpośrednio przez klienta (pkt 7).",
+     "o3": "Przy prowizji uwzględnionej w składce broker informuje tylko o tym, że ją otrzymuje (zgodnie z art. 32 ust. 1 pkt 6 lit. b ustawy), a nie o jej wysokości. Przy ubezpieczeniach na życie z grupy 3 działu I dochodzi obowiązek podania wskaźnika kosztów dystrybucji (art. 32 ust. 2), ale nie jest to obowiązek podania kwoty prowizji.",
+     "o4": "Przepisy nie przewidują progu 10% składki, od którego broker musiałby ujawniać wysokość prowizji. Prowizję zawartą w składce broker ujawnia tylko co do jej rodzaju, bez względu na jej poziom."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 32 ust. 1 pkt 6 i 7",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 32 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 32 ust. 1 pkt 6 lit. a–d i pkt 7 oraz ust. 2 ustawy o dystrybucji ubezpieczeń zweryfikowane. Kwotę podaje się tylko przy honorarium płaconym przez klienta. Przy prowizji ujawnia się wyłącznie jej rodzaj, a w grupie 3 działu I dodatkowo wskaźnik kosztów dystrybucji. Próg 10% występuje w ustawie tylko przy akcjach i udziałach (pkt 5), nie przy prowizji. Nowelizacja DU/2026/644 (od 2030 r.) nie dotyczy art. 32."
+    }
+   }
+  },
+  {
+   "id": "q_001785",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustandaryzowany dokument zawierający informacje o produkcie ubezpieczeniowym (tzw. karta produktu, IPID) jest obowiązkowy dla produktów obejmujących ryzyka z działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, czyli dla ubezpieczeń innych niż na życie.",
+    "whyCorrect": "Art. 8 ust. 4 ustawy o dystrybucji ubezpieczeń stanowi, że informacje o proponowanym produkcie, którego przedmiotem są ryzyka z działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej, przekazuje się w postaci ustandaryzowanego dokumentu. Dokument ten sporządza twórca produktu, czyli zakład ubezpieczeń, broker lub agent. Art. 8 ust. 5 i 6 określają jego cechy i treść, np. tytuł „Dokument zawierający informacje o produkcie ubezpieczeniowym”. Przepis wdraża art. 20 ust. 5 dyrektywy IDD, który dotyczy ubezpieczeń innych niż na życie. Sam ustandaryzowany format prezentacji (układ, nagłówki, ikony, długość 2–3 stron A4) określa rozporządzenie wykonawcze Komisji (UE) 2017/1469, m.in. w art. 3 i 4 oraz w załączniku. Dział II załącznika obejmuje pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe.",
+    "whyOthersWrong": {
+     "o1": "Grupa 3 działu I to ubezpieczenia na życie związane z ubezpieczeniowym funduszem kapitałowym albo z indeksami, czyli produkty inwestycyjne. Nie obejmuje ich art. 8 ust. 4 ustawy o dystrybucji ubezpieczeń. Dla takich produktów stosuje się inny dokument, czyli dokument zawierający kluczowe informacje (KID) według rozporządzenia PRIIP.",
+     "o2": "Dział I to ubezpieczenia na życie, a obowiązek ustandaryzowanej karty produktu (art. 8 ust. 4 ustawy o dystrybucji ubezpieczeń, art. 20 ust. 5 dyrektywy IDD) dotyczy ubezpieczeń innych niż na życie, czyli działu II.",
+     "o4": "Taki format istnieje. Obowiązek wynika z art. 8 ust. 4–6 ustawy o dystrybucji ubezpieczeń, a szczegółowy wzór prezentacji z rozporządzenia wykonawczego Komisji (UE) 2017/1469."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 8 ust. 4–6",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (IDD)",
+      "slug": "dyrektywa_idd",
+      "provision": "art. 20 ust. 5 i 6",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie wykonawcze Komisji (UE) 2017/1469 z dnia 11 sierpnia 2017 r. ustanawiające ustandaryzowany format prezentacji dokumentu zawierającego informacje o produkcie ubezpieczeniowym",
+      "slug": "rozporzadzenie_ipid",
+      "provision": "art. 1, art. 3, art. 4 ust. 1 i załącznik",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:32017R1469",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik – dział I grupa 3 oraz dział II",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1286/2014 (PRIIP)",
+      "slug": "rozporzadzenie_priips",
+      "provision": "art. 5 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02014R1286-20240109",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Przepisy zweryfikowane: art. 8 ust. 4–6 u.d.u. (dział II, twórca produktu, tytuł dokumentu), art. 20 ust. 5–6 IDD (ubezpieczenia inne niż na życie), rozporządzenie 2017/1469 (art. 3: 2 strony A4, wyjątkowo 3; art. 4: układ i nagłówki; załącznik), załącznik do u.d.u.r. (dział I grupa 3, dział II). Opis KID z PRIIP przy grupie 3 jest trafny. Drobiazg: określenie „tzw. karta produktu” jest potoczne. Ta sama nazwa była wcześniej używana dla produktów z UFK (grupa 3), co może lekko mylić, ale nie wpływa na poprawność."
+    }
+   }
+  },
+  {
+   "id": "q_001786",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych PIU składka przypisana brutto z ubezpieczeń autocasco (AC) wyniosła w Polsce w 2020 r. ok. 8,8 mld zł.",
+    "whyCorrect": "W publikacji Polskiej Izby Ubezpieczeń „Ubezpieczenia w liczbach 2020” (s. 11) podano, że składka przypisana brutto w Dziale II wyniosła 42,7 mld zł. Z tego 8,8 mld zł przypadło na ubezpieczenia Auto Casco, a 14,6 mld zł na OC komunikacyjne. Autocasco (AC) to dobrowolne ubezpieczenie samego pojazdu od uszkodzenia, zniszczenia lub kradzieży; należy do grupy 3 działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Ubezpieczenia komunikacyjne dały łącznie 23,4 mld zł (14,6 + 8,8). Raport roczny PIU za 2020 r. dodaje, że składki w grupie AC wzrosły o 1,5% w porównaniu z 2019 r.",
+    "whyOthersWrong": {
+     "o1": "Ok. 12,1 mld zł to znacznie więcej niż składka AC według PIU (8,8 mld zł). Kwota ta nie odpowiada też OC komunikacyjnemu, które w 2020 r. przyniosło 14,6 mld zł.",
+     "o2": "Ok. 10,2 mld zł to wartość zawyżona o ok. 1,4 mld zł w porównaniu z danymi PIU (8,8 mld zł składki AC w 2020 r.).",
+     "o4": "Ok. 6,8 mld zł to wartość zaniżona w porównaniu z danymi PIU (8,8 mld zł). W tej samej publikacji pojawia się liczba 6 803, ale oznacza średni koszt jednej szkody AC w złotych, a nie składkę w miliardach."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, Ubezpieczenia w liczbach 2020. Rynek ubezpieczeń w Polsce",
+      "slug": null,
+      "provision": "rozdz. C. Ubezpieczenia komunikacyjne, s. 11 (składka Auto Casco 8,8 mld zł, OC komunikacyjne 14,6 mld zł); rozdz. VII. Autocasco, s. 15 (średni koszt szkody 6 803 zł)",
+      "url": "https://piu.org.pl/wp-content/uploads/2021/06/Ubezpieczenia-w-liczbach-2020.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny 2020",
+      "slug": null,
+      "provision": "rozdz. 3.7.1 Składka przypisana brutto (wzrost składek w grupie AC o 1,5% w 2020 r.)",
+      "url": "https://piu.org.pl/wp-content/uploads/2021/12/Raport-roczny-PIU-2020.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik – dział II grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Sprawdzone w „Ubezpieczenia w liczbach 2020” (PIU): s. 11 – Dział II 42,7 mld zł, w tym AC 8,8 mld zł i OC komunikacyjne 14,6 mld zł, komunikacja razem 23,4 mld zł; s. 15 – średni koszt szkody AC 6 803 zł. W Raporcie rocznym PIU 2020 jest wzrost składki AC o 1,5%. AC należy do grupy 3 działu II załącznika do u.d.u.r. Odpowiedź zgodna z kluczem."
+    }
+   }
+  },
+  {
+   "id": "q_001787",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Uprawniony do odszkodowania od UFG zgłasza roszczenie przez dowolny zakład ubezpieczeń prowadzący obowiązkowe ubezpieczenia OC posiadaczy pojazdów mechanicznych i OC rolników, a zakład nie może odmówić przyjęcia zgłoszenia.",
+    "whyCorrect": "Art. 108 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że uprawniony do odszkodowania zgłasza roszczenia do Funduszu przez którykolwiek zakład ubezpieczeń prowadzący działalność w grupach obejmujących ubezpieczenia obowiązkowe z art. 4 pkt 1 i 2. Chodzi o OC posiadaczy pojazdów mechanicznych i OC rolników. Zakład ubezpieczeń nie może odmówić przyjęcia zgłoszenia szkody. Według art. 108 ust. 2 zakład w ciągu 30 dni ustala, czy roszczenie jest zasadne i w jakiej wysokości. Następnie niezwłocznie przesyła dokumentację do UFG i powiadamia o tym zgłaszającego. Ten tryb dotyczy szkód, które pokrywa UFG, np. gdy nie ustalono tożsamości sprawcy (art. 98 ust. 1).",
+    "whyOthersWrong": {
+     "o1": "Rzecznik Finansowy pomaga klientom w sporach z podmiotami rynku finansowego, ale nie pośredniczy w zgłaszaniu roszczeń do UFG. Ustawa wskazuje do tego zakład ubezpieczeń prowadzący OC komunikacyjne i OC rolników.",
+     "o3": "Minister właściwy do spraw instytucji finansowych nadzoruje UFG pod względem legalności i zgodności ze statutem (art. 96 ust. 4), ale nie przyjmuje zgłoszeń szkód. Roszczenia zgłasza się przez zakład ubezpieczeń (art. 108 ust. 1).",
+     "o4": "Urząd KNF obsługuje organ nadzoru nad rynkiem finansowym i nie przyjmuje roszczeń poszkodowanych. Art. 108 ust. 1 przewiduje zgłoszenie przez zakład ubezpieczeń."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 108 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 96 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Art. 108 ust. 1–2, art. 4 pkt 1–2, art. 96 ust. 4 i art. 98 ust. 1 ustawy o ubezpieczeniach obowiązkowych zweryfikowane. Nowelizacja DU/2025/1843 ich nie zmienia. Odpowiedź zgodna z kluczem, uzasadnienia przy błędnych opcjach poprawne. Drobiazg: zdanie „zakład w ciągu 30 dni ustala…” pomija wyjątek z art. 108 ust. 3, który pozwala przesłać dokumentację później, najpóźniej w 90 dni. Nie ma to znaczenia dla pytania."
+    }
+   }
+  },
+  {
+   "id": "q_001796",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych KNF za 2020 r. agenci i brokerzy pozyskali razem ok. 36,4 mld zł składki w Dziale II: ok. 28,5 mld zł agenci i ok. 7,9 mld zł brokerzy.",
+    "whyCorrect": "Według „Biuletynu rocznego. Rynek ubezpieczeń 2020” KNF, cytowanego przez Forsal.pl, agenci ubezpieczeniowi zebrali w 2020 r. 28,52 mld zł składki brutto z ubezpieczeń majątkowych (Dział II). Cały przypis Działu II wyniósł wtedy 42,68 mld zł. Według raportu KNF o stanie rynku brokerskiego (tabela 12) brokerzy ulokowali w 2020 r. w Dziale II ok. 7,95 mld zł składki. Suma ok. 28,5 i ok. 7,9 mld zł daje ok. 36,4 mld zł, czyli ok. 85% składki Działu II. Pokazuje to, że pośrednicy, a zwłaszcza agenci, dominują w sprzedaży ubezpieczeń majątkowych.",
+    "whyOthersWrong": {
+     "o1": "Ok. 25,4 mld zł to mniej niż sama składka zebrana przez agentów w Dziale II (28,52 mld zł), więc nie może to być suma dla agentów i brokerów.",
+     "o2": "Ok. 32,4 mld zł to wartość zaniżona o ok. 4 mld zł. Składka agentów (ok. 28,5 mld zł) i brokerów (ok. 7,9 mld zł) daje razem ok. 36,4 mld zł.",
+     "o4": "Ok. 39,4 mld zł to ok. 92% całego przypisu Działu II (42,68 mld zł) i ok. 3 mld zł więcej niż suma danych KNF dla agentów i brokerów. Pozostała część składki pochodzi m.in. ze sprzedaży bezpośredniej zakładów i z reasekuracji czynnej."
+    },
+    "sources": [
+     {
+      "act": "Forsal.pl, R. Skibińska, „Sprzedaż ubezpieczeń stoi agentami” (17.11.2021) – omówienie danych KNF „Biuletyn roczny. Rynek ubezpieczeń 2020”",
+      "slug": null,
+      "provision": "dane za 2020 r.: składka agentów z ubezpieczeń majątkowych 28,52 mld zł, cały przypis Działu II 42,68 mld zł, składka pozyskana przez brokerów w obu działach 10,702 mld zł",
+      "url": "https://forsal.pl/finanse/artykuly/8291929,sprzedaz-ubezpieczen-stoi-agentami.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Urząd Komisji Nadzoru Finansowego, Raport o stanie rynku brokerskiego w 2021 roku",
+      "slug": null,
+      "provision": "rozdz. 5, Tabela 12 (składka ulokowana przez brokerów w Dziale II w 2020 r.: 7 954 232 379 zł)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_z_dzialalnosci_%20brokerskiej_2021.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny 2020",
+      "slug": null,
+      "provision": "rozdz. 3.7.1 Składka przypisana brutto (Dział II w 2020 r.: 42,7 mld zł)",
+      "url": "https://piu.org.pl/wp-content/uploads/2021/12/Raport-roczny-PIU-2020.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Dane sprawdzone. Forsal.pl (17.11.2021) powołuje się na Biuletyn roczny KNF „Rynek ubezpieczeń 2020”: agenci 28,52 mld zł w ubezpieczeniach majątkowych, cały przypis 42,68 mld zł, brokerzy 10,702 mld zł w obu działach. Raport UKNF o rynku brokerskim (tabela 12) podaje dla brokerów w Dziale II 7,954 mld zł. Odpowiedź zgodna z kluczem. Drobne zastrzeżenie: tekst sumuje dane z dwóch różnych źródeł (sprawozdania zakładów i sprawozdania brokerów) i tego nie sygnalizuje. Dokładna suma to 36,47 mld zł, co raczej zaokrągla się do 36,5. Wybór jest jednak jednoznaczny. Źródło prasowe zamiast samego Biuletynu jest dopuszczalne przy danych nieprawnych."
+    }
+   }
+  }
+ ]
+}

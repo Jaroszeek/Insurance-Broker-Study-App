@@ -1,0 +1,13 @@
+{
+ "batch": 220,
+ "results": [
+  {
+   "id": "q_002117",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "Przepisy, daty, progi i linki zweryfikowane (art. 6 w Dz.U. 2017 poz. 2047, 2019 poz. 477, 2025 poz. 251; art. 1 pkt 4, art. 6 i 7 Dz.U. 2026 poz. 965; decyzja KE z 1.10.2026). Błąd: zdanie 'Według obecnego prawa żadna z odpowiedzi nie jest więc w pełni trafna' jest nieuzasadnione i sprzeczne z resztą tekstu. Dziś art. 6 ust. 2 (progi, czyli franszyza integralna) jest uchylony i zostaje tylko pomniejszenie o 10–35% sumy ubezpieczenia (ust. 3); wyjaśnienie samo nazywa takie pomniejszenie udziałem własnym, więc odpowiedź 'wyłącznie udział własny' (o2) jest dziś co najmniej najbliższa prawa. Tekst nie mówi, czemu miałaby nie być trafna, a whyOthersWrong.o2 odrzuca ją wyłącznie na podstawie dawnego brzmienia ('nie ograniczała się'). Uczeń nie dowie się, jaki jest obecny stan. Klucz o1 opisuje nieobowiązujące prawo, więc status 'confirmed' byłby błędny (needs_review albo changed_by_law na o2 po drugiej kontroli).",
+   "suggestedFix": "Ostatnie zdanie whyCorrect: 'Według obecnego prawa ustawa nie przewiduje już progu szkody (franszyzy integralnej), a jedynie obowiązkowe pomniejszenie odszkodowania, więc najbliższa obecnym przepisom jest odpowiedź mówiąca wyłącznie o udziale własnym; ustawa nie używa jednak tej nazwy.' whyOthersWrong.o2: dodać, że zarzut dotyczy brzmienia, na którym opiera się klucz, a po zmianach z 2026 r. ta odpowiedź najlepiej oddaje ustawę. Rozważyć lawChange: changed_by_law, currentOptionId o2 (Dz.U. 2026 poz. 965, decyzja KE z 1.10.2026)."
+  }
+ ]
+}

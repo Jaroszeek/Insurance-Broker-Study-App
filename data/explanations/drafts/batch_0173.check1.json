@@ -1,0 +1,85 @@
+{
+ "batch": 173,
+ "results": [
+  {
+   "id": "q_001655",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Wynik poprawny (15 000 zł przy konsumpcji sumy). Zmniejszanie sumy o wypłaty wynika z OWU, nie z k.c.; tekst mówi tylko 'w praktyce', a żadne z cytowanych źródeł nie potwierdza konsumpcji.",
+   "suggestedFix": "Dopisać 'zwykle na mocy OWU' i dodać źródło: InterRisk OWU Bezpieczna Inwestycja+ (zasada konsumpcji sumy ubezpieczenia), https://interrisk.pl/wp-content/uploads/2026/10/OWU-Bezpieczna-Inwestycja-obowiazujace-od-10.-2026.pdf"
+  },
+  {
+   "id": "q_001662",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001675",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Treść poprawna, ale jedyne źródło (art. 824 § 1 k.c.) nie opisuje systemu pierwszego ryzyka.",
+   "suggestedFix": "Dodać źródło OWU z definicją, np. https://interrisk.pl/wp-content/uploads/2026/10/OWU-Bezpieczna-Inwestycja-obowiazujace-od-10.-2026.pdf (definicja 'Ubezpieczenie na pierwsze ryzyko')."
+  },
+  {
+   "id": "q_001680",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o2 twierdzi kategorycznie, że franszyza nie wpływa na częstotliwość drobnych szkód. Franszyzie przypisuje się też funkcję prewencyjną (ubezpieczający, który sam pokrywa drobne szkody, bardziej uważa), więc zdanie jest nieuprawnione i może wprowadzać w błąd.",
+   "suggestedFix": "o2: 'Franszyza może pośrednio skłaniać do większej ostrożności, ale nie to jest jej typowym celem wskazywanym w tym pytaniu: działa przede wszystkim na liczbę zgłaszanych i likwidowanych szkód i związane z tym koszty, a samych zdarzeń nie eliminuje.'"
+  },
+  {
+   "id": "q_001736",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Summary i whyCorrect przedstawiają kulancję jako po prostu ugodę zawieraną z obawy przed procesem. Cytowane źródła (PIU, Infor.pl, Wikipedia) definiują ją szerzej: także wypłaty marketingowe/społeczne przy braku odpowiedzialności, bez sporu i ugody. Uczeń nauczy się zbyt wąskiej definicji. o2: 'nie pojawia się w definicjach kulancji' to niesprawdzalne uogólnienie.",
+   "suggestedFix": "Summary: 'Kulancja to dobrowolna wypłata mimo braku pewnego obowiązku; jej typową postacią jest szczególna ugoda, w której zakład obawiający się procesu płaci więcej, niż wynikałoby z postępowania.' W whyCorrect dodać zdanie, że kulancją nazywa się też wypłaty marketingowe lub społeczne przy braku odpowiedzialności (zachować limit 6 zdań). o2: usunąć zdanie o definicjach, zostawić: 'Kulancja niczego nie narusza...'."
+  },
+  {
+   "id": "q_001763",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001783",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Summary: 'traci nadwyżkę ... i musi ją zwrócić' sugeruje, że zawsze jest co zwracać; zwrot dotyczy tylko kwoty już wypłaconej (whyCorrect to wyjaśnia). Cytowane źródła (art. 824[1] § 1, Wikipedia o nieruchomościach) nie potwierdzają samego obowiązku reinwestycji.",
+   "suggestedFix": "Summary: '..., a jeśli tego nie zrobi, odszkodowanie ogranicza się do wartości rzeczywistej (wypłaconą już nadwyżkę trzeba zwrócić).' Dodać źródło OWU: PZU, mienie od wszystkich ryzyk, § 14 ust. 8 (brak odbudowy w 12 miesięcy = wartość rzeczywista), https://pzu.pl/_fileserver/item/1543017"
+  },
+  {
+   "id": "q_001788",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Kluczowa teza (brak proporcji przy sumie wg wartości księgowej brutto) nie ma źródła: art. 28 ustawy o rachunkowości jej nie dotyczy. Podana jako pewna reguła, choć są OWU stanowiące inaczej: PZU mienie od ognia dla MŚP (https://www.pzu.pl/_fileserver/item/1505268, § 23 ust. 2) obniża wysokość szkody w proporcji wartość księgowa brutto / odtworzeniowa, co daje właśnie 113 207 zł. Pominięto też typową tolerancję niedoubezpieczenia (530 000 zł to 106% sumy, mniej niż 110%). o4: 'należy się bez dodatkowych warunków' jest zbyt kategoryczne.",
+   "suggestedFix": "whyCorrect: wskazać, że zwykle niedoubezpieczenie ocenia się według tego samego rodzaju wartości, który był podstawą sumy (tu księgowej brutto), a wiele OWU i tak nie stosuje proporcji, gdy wartość nie przekracza np. 110% sumy; zaznaczyć, że niektóre OWU liczą inaczej i trzeba sprawdzić umowę. Dodać źródło: https://pzu.pl/_fileserver/item/1543017 (§ 16 ust. 3-4). o1: 'byłoby właściwe przy sumie wg wartości odtworzeniowej bez tolerancji albo przy szczególnej klauzuli OWU'. o4: zamiast 'bez dodatkowych warunków' napisać, że pytanie nie daje podstaw do warunku naprawy w 30 dni."
+  },
+  {
+   "id": "q_001794",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "o2: 'Suma gwarancyjna to pojęcie z ubezpieczeń OC' jest fałszywym zawężeniem: ustawa o ubezpieczeniach obowiązkowych mówi też o sumie gwarancyjnej w umowie gwarancji ubezpieczeniowej (art. 23 ust. 4), a ustawa o usługach płatniczych o sumie gwarancyjnej gwarancji ubezpieczeniowej.",
+   "suggestedFix": "o2: zastąpić ostatnie zdanie: 'Także przy gwarancji sumą gwarancyjną nazywa się najwyższą kwotę, do której odpowiada gwarant, a nie zabezpieczenie żądane od klienta; pytanie dotyczy terminu w ubezpieczeniu OC.'"
+  },
+  {
+   "id": "q_001807",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect błędnie streszcza art. 68 ust. 1 pkt 2: przepis dotyczy ustalania szkody na podstawie kosztorysu i każe uwzględnić faktyczne zużycie 'od dnia rozpoczęcia odpowiedzialności zakładu ubezpieczeń do dnia powstania szkody', a nie całe zużycie budynku. Pominięcie tego zastrzeżenia zmienia sens.",
+   "suggestedFix": "Zdanie: 'Art. 68 ust. 1 pkt 2 dodaje, że przy szkodzie liczonej według kosztorysu i sumie ustalonej według wartości rzeczywistej uwzględnia się również faktyczne zużycie budynku od początku ochrony do dnia szkody.'"
+  }
+ ]
+}

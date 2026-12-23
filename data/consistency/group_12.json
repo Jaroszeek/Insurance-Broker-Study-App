@@ -27,10 +27,83 @@
      "2026-05-05"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o3",
+    "status": "needs_review",
+    "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
+    "explanation": {
+     "summary": "W ujęciu przyjętym tu za Risk & Insurance i polisoteka.pl MPL (Maximum Possible Loss, maksymalna możliwa szkoda) pomija działanie tryskaczy, ale uwzględnia oddzielenie budynków odległością, więc przy odstępie 80 m każdy budynek jest odrębnym ryzykiem, a MPL to wartość droższego z nich – 100 mln zł.",
+     "whyCorrect": "Maximum Possible Loss to scenariusz najgorszego przypadku: Risk & Insurance przyrównuje ją do MFL (Maximum Foreseeable Loss, maksymalnej przewidywalnej szkody), w której tryskacze nie działają, straż nie dojeżdża, a pożar zatrzymuje dopiero znacząca ściana oddzielenia przeciwpożarowego lub odstęp między budynkami, a polisoteka.pl opisuje MPL/MFL jako całkowitą niesprawność zabezpieczeń, przy której zostają tylko bariery bierne (budowlane). Dlatego pełne wyposażenie hali w tryskacze nie obniża MPL i trzeba przyjąć, że hala może spłonąć w całości (100 mln zł). O tym, czy jeden pożar może objąć oba budynki, decyduje ich oddzielenie: według wytycznych niemieckich ubezpieczycieli VdS 2234 (pkt 3.3) budynki o wysokości od 5 do 20 m są oddzielone przestrzennie i tworzą odrębne kompleksy (grupy budynków oddzielone od innych), gdy odstęp między nimi jest co najmniej równy wysokości wyższego budynku. Także przepisy budowlane uznają pas wolnego terenu za granicę strefy pożarowej (części zabudowy wydzielonej tak, by pożar nie przeszedł dalej), jeśli nie jest węższy niż wymagana odległość między budynkami z § 283 ust. 1–7 (§ 238 ust. 1 warunków technicznych); podstawowe odległości z tabeli w § 283 ust. 1 wynoszą najwyżej 20 m, a po zwiększeniach z ust. 2 i 4 – najwyżej 80 m, więc odstęp 80 m spełnia ten warunek. Odległość 80 m jest czterokrotnie większa od wysokości wyższego budynku (20 m), więc jeden pożar obejmie najwyżej jeden budynek, a MPL równa się wartości droższego z nich: 100 mln zł.",
+     "whyOthersWrong": {
+      "o1": "75 mln zł nie odpowiada wartości żadnego budynku ani ich sumie (to połowa łącznej wartości), a MPL zakłada całkowite zniszczenie największego oddzielonego obiektu, a nie szkodę częściową.",
+      "o2": "Suma obu budynków byłaby właściwa, gdyby ogień mógł przejść z jednego budynku na drugi, a przy odstępie 80 m budynki są skutecznie oddzielone. Uwaga: dr P. Sikora w komentarzach do egzaminów przyjmuje, że w MPL zawodzą także zabezpieczenia bierne, w tym odległość między budynkami – przy takiej definicji wynik wynosiłby 150 mln zł, dlatego pytanie jest sporne.",
+      "o4": "50 mln zł to wartość samego biurowca – wynik, który wyszedłby przy założeniu, że tryskacze uratują halę, czyli przy szacowaniu szkody z działającymi zabezpieczeniami. W MPL tryskaczy nie bierze się pod uwagę, więc decyduje droższa hala."
+     },
+     "sources": [
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "definicje MFL i MPL (Maximum Possible Loss „more akin to the MFL”)",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polisoteka – Słownik ubezpieczeniowy",
+       "slug": null,
+       "provision": "hasło „Possible Maximum Loss” – tabela „PML vs EML vs NLE” (wiersz MPL/MFL)",
+       "url": "https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VdS Schadenverhütung, VdS 2234 „Brand- und Komplextrennwände. Merkblatt für die Anordnung und Ausführung”, wyd. 2012-07 (06), z uzupełnieniem VdS 2234-S1:2018-01",
+       "slug": null,
+       "provision": "pkt 3.3 „Komplex” (oddzielenie przestrzenne budynków o wysokości 5–20 m przy odstępie równym wysokości wyższego budynku)",
+       "url": "https://vds.de/fileadmin/Website_Content_Images/VdS_Publikationen/vds_2234_web.pdf",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+       "slug": null,
+       "provision": "§ 238 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/2026/1579",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+       "slug": null,
+       "provision": "§ 283 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/2026/1579",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+       "slug": null,
+       "provision": "§ 283 ust. 2",
+       "url": "https://eli.gov.pl/eli/DU/2026/1579",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+       "slug": null,
+       "provision": "§ 283 ust. 4",
+       "url": "https://eli.gov.pl/eli/DU/2026/1579",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+       "slug": null,
+       "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (MPL – całkowita zawodność zabezpieczeń aktywnych i pasywnych, w tym odległości między budynkami)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+       "slug": null,
+       "provision": "część „PML – po raz drugi” (Possible Maximum Loss – nie działa ani bierne, ani czynne zabezpieczenie)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -59,10 +132,62 @@
      "2026-05-05"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
-    "statusNote": null,
-    "explanation": null,
+    "currentOptionId": "o4",
+    "status": "needs_review",
+    "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+    "explanation": {
+     "summary": "W ujęciu VersicherungsWiki i komentarzy do egzaminu brokerskiego EML (Estimated Maximum Loss, szacowana maksymalna szkoda) zakłada normalne okoliczności i działające zabezpieczenia, więc hala w pełni chroniona tryskaczami nie spłonie w całości, a największą szkodą jest zniszczenie biurowca – 50 mln zł.",
+     "whyCorrect": "Według austriackiej VersicherungsWiki Estimated Maximum Loss to największa szkoda, jakiej trzeba się spodziewać przy normalnych okolicznościach i działających środkach ograniczania szkód – np. gdy tryskacze (automatyczna instalacja gaśnicza) w czasie pożaru wykonują swoje zadanie; podobnie, jako scenariusz z działaniem wszystkich zabezpieczeń, czynnych (urządzeń, które muszą zadziałać, jak tryskacze) i biernych (rozwiązań budowlanych, jak ściany oddzielenia i odstępy), ujmuje EML dr P. Sikora w komentarzach do egzaminu brokerskiego. W tym ujęciu hala w całości wyposażona w tryskacze nie ulegnie całkowitemu zniszczeniu, bo instalacja ograniczy pożar. Biurowiec nie ma tryskaczy, więc pożar może go zniszczyć w całości – 50 mln zł. Budynki dzieli 50 m, czyli więcej niż wysokość wyższego z nich (20 m), a według wytycznych niemieckich ubezpieczycieli VdS 2234 (pkt 3.3) budynki o wysokości od 5 do 20 m są oddzielone przestrzennie, gdy odstęp między nimi jest co najmniej równy wysokości wyższego budynku, więc ogień nie przejdzie z jednego na drugi. Największa szacowana szkoda z jednego pożaru wynosi zatem 50 mln zł.",
+     "whyOthersWrong": {
+      "o1": "150 mln zł zakładałoby, że pożar obejmie oba budynki i że tryskacze w hali nie zadziałają; przy odstępie 50 m i działających zabezpieczeniach żaden z tych warunków nie jest spełniony.",
+      "o2": "100 mln zł to całkowite zniszczenie hali, czyli wynik przy pominięciu tryskaczy – tak liczy się maksymalną możliwą szkodę (MPL), a w przyjętym tu ujęciu EML zakłada działanie zabezpieczeń. Uwaga: część źródeł definiuje EML inaczej – Risk & Insurance jako scenariusz zbliżony do MFL (Maximum Foreseeable Loss, w którym tryskacze nie działają), a polisoteka.pl jako częściową lub całkowitą awarię zabezpieczeń; przy takiej definicji wynik wynosiłby 100 mln zł, dlatego pytanie jest sporne.",
+      "o3": "75 mln zł nie wynika z danych zadania (to połowa łącznej wartości obu budynków); nic w treści nie uzasadnia szkody obejmującej część hali i część biurowca."
+     },
+     "sources": [
+      {
+       "act": "VersicherungsWIKI – Plattform für Versicherungswissen (Austria)",
+       "slug": null,
+       "provision": "hasło „EML – Estimated Maximum Loss”",
+       "url": "https://www.versicherungswiki.at/eml/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
+       "slug": null,
+       "provision": "część „PML – po raz drugi” (EML – działają wszystkie zabezpieczenia)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "P. Sikora, „Błędy w teście z dnia 24.02.2026 r.”, blog.drpawelsikora.pl, 16.03.2026",
+       "slug": null,
+       "provision": "część „Prawdo-podobne, czy prawdo-niepodobne” (EML – prawidłowe działanie zabezpieczeń aktywnych i pasywnych)",
+       "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-z-dnia-24-02-2026-r/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
+       "slug": null,
+       "provision": "definicje EML, MFL i MPL (porównanie konwencji)",
+       "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Polisoteka – Słownik ubezpieczeniowy",
+       "slug": null,
+       "provision": "hasło „Possible Maximum Loss” – tabela „PML vs EML vs NLE” (wiersze EML i MPL/MFL)",
+       "url": "https://polisoteka.pl/slownik-ubezpieczeniowy/possible-maximum-loss",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "VdS Schadenverhütung, VdS 2234 „Brand- und Komplextrennwände. Merkblatt für die Anordnung und Ausführung”, wyd. 2012-07 (06), z uzupełnieniem VdS 2234-S1:2018-01",
+       "slug": null,
+       "provision": "pkt 3.3 „Komplex” (oddzielenie przestrzenne budynków o wysokości 5–20 m przy odstępie równym wysokości wyższego budynku)",
+       "url": "https://vds.de/fileadmin/Website_Content_Images/VdS_Publikationen/vds_2234_web.pdf",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -92,11 +217,28 @@
     "examDates": [
      "2024-09-17"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o1",
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Hazard fizyczny to zespół warunków o charakterze fizycznym (cechy przedmiotu ubezpieczenia i otoczenia), które zwiększają prawdopodobieństwo powstania straty lub jej rozmiar.",
+     "whyCorrect": "W teorii ubezpieczeń hazard, czyli zespół warunków i okoliczności zwiększających ryzyko szkody, dzieli się na fizyczny, moralny, motywacyjny i prawny. Encyklopedia Zarządzania (hasło „Ryzyko ubezpieczeniowe”, oparte na polskich podręcznikach ubezpieczeń) definiuje hazard fizyczny jako warunki zewnętrzne (o charakterze pozapodmiotowym) lub cechy fizyczne, które mają bezpośredni wpływ na nasilenie przyczyn strat. Przykłady to palna konstrukcja budynku, składowanie łatwopalnych materiałów czy położenie na terenie zalewowym. Opis „zespołu warunków o charakterze fizycznym zwiększających prawdopodobieństwo wystąpienia straty” jest więc definicją hazardu fizycznego.",
+     "whyOthersWrong": {
+      "o2": "Wtórne postawy motywacyjne wywołane faktem istnienia ochrony ubezpieczeniowej (np. obojętność, niedbalstwo) to hazard motywacyjny (ang. morale hazard), a nie fizyczny.",
+      "o3": "Zespół warunków o charakterze podmiotowym, wyrażający się w negatywnych tendencjach charakteru ubezpieczonego (np. nieuczciwości), to hazard moralny. Dotyczy człowieka, a nie fizycznych cech ryzyka.",
+      "o4": "Zespół warunków prawnych wpływających na powstanie i zakres odpowiedzialności to hazard prawny. Jego źródłem są przepisy i orzecznictwo, a nie fizyczne cechy przedmiotu ubezpieczenia."
+     },
+     "sources": [
+      {
+       "act": "Encyklopedia Zarządzania (mfiles.pl), hasło „Ryzyko ubezpieczeniowe” (aut. U. Jabłońska, M. Postawa; bibliografia m.in. J. Monkiewicz (red.), Podstawy ubezpieczeń, Poltext 2003; W. Ronka-Chmielowiec (red.), Ubezpieczenia, C.H. Beck 2016)",
+       "slug": null,
+       "provision": "sekcja „Czynniki ryzyka ubezpieczeniowego” – kategorie hazardu (fizyczny, moralny, motywacyjny)",
+       "url": "https://mfiles.pl/pl/index.php/Ryzyko_ubezpieczeniowe",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -124,11 +266,28 @@
     "examDates": [
      "2024-07-02"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o3",
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Hazard moralny to negatywne cechy charakteru ubezpieczonego (np. nieuczciwość), które zwiększają ryzyko powstania szkody lub jej rozmiar.",
+     "whyCorrect": "Hazard to okoliczność, która zwiększa prawdopodobieństwo lub rozmiar szkody. W teorii ubezpieczeń rozróżnia się hazard fizyczny, moralny, motywacyjny i prawny. Hazard moralny ma charakter podmiotowy, czyli tkwi w osobie ubezpieczonego: w jego nieuczciwości i skłonności do celowego wywoływania lub zawyżania szkód. Słownik ubezpieczeniowy NAIC definiuje go jako cechy osobowości, które zwiększają prawdopodobieństwo strat. Przykładami są umyślne spowodowanie szkody w celu uzyskania odszkodowania albo zawyżanie jej rozmiaru.",
+     "whyOthersWrong": {
+      "o1": "Warunki o charakterze fizycznym (np. palna konstrukcja budynku, składowanie materiałów łatwopalnych, zły stan instalacji) to hazard fizyczny, a nie moralny.",
+      "o2": "Postawy wywołane samym faktem posiadania ubezpieczenia – obojętność i niedbałość („i tak zapłaci ubezpieczyciel”) – to hazard motywacyjny. Słownik NAIC opisuje go jako niedbalstwo lub lekceważenie ze strony ubezpieczonego, a nie jako nieuczciwość.",
+      "o4": "Warunki prawne, od których zależy powstanie i zakres odpowiedzialności (np. przepisy, orzecznictwo sądów), tworzą hazard prawny. Nie dotyczą one cech charakteru ubezpieczonego."
+     },
+     "sources": [
+      {
+       "act": "NAIC (National Association of Insurance Commissioners) – Consumer Glossary, hasła „Hazard”, „Moral Hazard”, „Morale Hazard”",
+       "slug": null,
+       "provision": "hasła: Hazard; Moral Hazard; Morale Hazard",
+       "url": "https://content.naic.org/consumer_glossary",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -162,11 +321,56 @@
      "2025-09-09",
      "2026-12-01"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o1",
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Dyspaszer to specjalista, który ustala, czy zaszła awaria wspólna, oblicza jej straty i rozdziela je między statek, ładunek i fracht, sporządzając dokument zwany dyspaszą.",
+     "whyCorrect": "Awaria wspólna to nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego niebezpieczeństwa (art. 250 § 1 Kodeksu morskiego) – np. wyrzucenie części ładunku za burtę, aby statek nie zatonął. Straty te rozdziela się między statek, ładunek i fracht w stosunku do ich rzeczywistej wartości (art. 252 § 1). Zgodnie z art. 255 § 1 Kodeksu morskiego ustalenia, czy zachodzi awaria wspólna, obliczenia wysokości jej strat i ich rozdzielenia (czyli dyspaszy) dokonuje dyspaszer na zlecenie armatora, stosując – w braku umowy stron – zasady powszechnie przyjęte w międzynarodowym obrocie morskim (art. 255 § 2). Dyspaszę może sporządzać tylko dyspaszer wpisany na listę prowadzoną przez Prezesa Krajowej Izby Gospodarczej (art. 255 § 1a). Rolą dyspaszera jest więc właśnie rozliczanie szkód z awarii wspólnej.",
+     "whyOthersWrong": {
+      "o2": "Szkody z zanieczyszczenia środowiska w transporcie morskim to kwestia odpowiedzialności cywilnej sprawcy (najczęściej armatora) i jej ubezpieczenia, a nie awarii wspólnej. Kodeks morski powierza dyspaszerowi wyłącznie rozliczenie awarii wspólnej (art. 255).",
+      "o3": "Odpowiedzialność cywilna armatora wobec osób trzecich (np. za zderzenie statków) rozliczana jest według zasad odpowiedzialności odszkodowawczej, zwykle w ramach ubezpieczenia OC armatora, a nie w postępowaniu dyspaszerskim. Dyspasza dotyczy podziału strat poniesionych dla wspólnego ratunku statku, ładunku i frachtu.",
+      "o4": "Awaria wspólna i dyspaszer to instytucje prawa morskiego (Kodeks morski, tytuł VII „Wypadki morskie”, dział I „Awaria wspólna”). Szkody w ładunku w transporcie lądowym rozlicza się w ramach ubezpieczenia cargo i odpowiedzialności przewoźnika, bez udziału dyspaszera."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+       "slug": "kodeks_morski",
+       "provision": "art. 255 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+       "slug": "kodeks_morski",
+       "provision": "art. 255 § 1a",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+       "slug": "kodeks_morski",
+       "provision": "art. 255 § 2",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+       "slug": "kodeks_morski",
+       "provision": "art. 250 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+       "slug": "kodeks_morski",
+       "provision": "art. 252 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -194,11 +398,49 @@
     "examDates": [
      "2020-02-04"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o3",
+    "currentOptionId": "o3",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Dyspaszer to specjalista, który ustala, czy zaszła awaria wspólna, oblicza jej straty i rozdziela je między statek, ładunek i fracht (sporządza dyspaszę).",
+     "whyCorrect": "Awarię wspólną stanowią nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego niebezpieczeństwa (art. 250 § 1 Kodeksu morskiego). Straty te rozdziela się między statek, ładunek i fracht w stosunku do ich wartości (art. 252 § 1). Zgodnie z art. 255 § 1 Kodeksu morskiego ustalenia, czy zachodzi awaria wspólna, obliczenia wysokości strat i ich rozdzielenia, czyli dyspaszy, dokonuje dyspaszer na zlecenie armatora. Szczegółowego rozliczenia dyspaszer dokonuje według zasad powszechnie przyjętych w międzynarodowym obrocie morskim, jeśli strony nie umówiły się inaczej (art. 255 § 2), w praktyce zwykle według Reguł York-Antwerpia. Rolą dyspaszera jest więc rozliczanie szkód z awarii wspólnej.",
+     "whyOthersWrong": {
+      "o1": "Kodeks morski nie powierza dyspaszerowi rozliczania szkód z zanieczyszczenia środowiska. Jego zadaniem jest dyspasza, czyli rozliczenie awarii wspólnej (art. 255 § 1).",
+      "o2": "Szkody z tytułu odpowiedzialności cywilnej armatorów wobec osób trzecich rozlicza się według zasad odpowiedzialności i ubezpieczenia OC (np. w klubach P&I), a nie w postępowaniu dyspaszerskim. Dyspaszer rozlicza wyłącznie awarię wspólną.",
+      "o4": "Awaria wspólna i dyspasza to instytucje żeglugi morskiej (Tytuł VII Kodeksu morskiego „Wypadki morskie”). Dyspaszer nie rozlicza szkód w ładunkach przewożonych transportem lądowym."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 255 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 255 § 2",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 250 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 252 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -229,10 +471,41 @@
      "2026-12-01"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Uznanie przez rolnika roszczenia poszkodowanego bez uprzedniej zgody ubezpieczyciela nie ma skutków prawnych wobec tego ubezpieczyciela.",
+     "whyCorrect": "Art. 21 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że zaspokojenie lub uznanie przez osobę objętą obowiązkowym ubezpieczeniem OC z art. 4 pkt 1 i 2 (czyli OC posiadaczy pojazdów mechanicznych i OC rolników) roszczenia o naprawienie wyrządzonej przez nią szkody nie ma skutków prawnych względem zakładu ubezpieczeń lub Polskiego Biura Ubezpieczycieli Komunikacyjnych, które nie wyraziły na to uprzednio zgody. Uznanie roszczenia to przyznanie przez sprawcę wobec poszkodowanego, że roszczenie o naprawienie szkody mu przysługuje – co do samej zasady odpowiedzialności, a czasem także co do kwoty. Przepis chroni ubezpieczyciela przed sytuacją, w której rolnik zgadza się z roszczeniem, a koszt ma ponieść zakład ubezpieczeń. Ubezpieczyciel samodzielnie bada więc zasadność i wysokość roszczenia, a uznanie dokonane bez jego wcześniejszej zgody go nie wiąże.",
+     "whyOthersWrong": {
+      "o2": "Ustawa przesądza odwrotnie: bez uprzedniej zgody ubezpieczyciela uznanie roszczenia nie wywołuje wobec niego skutków prawnych (art. 21 ust. 1). Skutki wobec ubezpieczyciela mogłoby mieć tylko uznanie, na które wcześniej się zgodził.",
+      "o3": "Przepis nie uzależnia skutków uznania od klauzuli w umowie ubezpieczenia, tylko od tego, czy ubezpieczyciel wcześniej wyraził zgodę na uznanie (art. 21 ust. 1). W opisanej sytuacji ubezpieczyciel takiej zgody nie wyraził, więc uznanie nie ma wobec niego skutków prawnych.",
+      "o4": "Krąg poszkodowanych nie ma tu znaczenia: art. 21 ust. 1 dotyczy każdego roszczenia o naprawienie szkody wyrządzonej przez osobę objętą ubezpieczeniem OC rolników. Art. 446 Kodeksu cywilnego reguluje roszczenia po śmierci poszkodowanego wskutek uszkodzenia ciała lub rozstroju zdrowia (m.in. odszkodowanie i zadośćuczynienie dla najbliższych członków rodziny zmarłego), ale nie tworzy wyjątku od wymogu uprzedniej zgody ubezpieczyciela."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. z 2026 r. poz. 783)",
+       "slug": "ustawa_ubezpieczenia_obowiazkowe",
+       "provision": "art. 21 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/2003/1152",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. z 2026 r. poz. 783)",
+       "slug": "ustawa_ubezpieczenia_obowiazkowe",
+       "provision": "art. 4 pkt 1 i 2",
+       "url": "https://eli.gov.pl/eli/DU/2003/1152",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 446 § 1–4",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -261,10 +534,41 @@
      "2026-05-05"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Uznanie przez rolnika roszczenia poszkodowanego bez uprzedniej zgody ubezpieczyciela nie ma skutków prawnych wobec tego ubezpieczyciela (art. 21 ust. 1 ustawy o ubezpieczeniach obowiązkowych).",
+     "whyCorrect": "Zgodnie z art. 21 ust. 1 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych zaspokojenie lub uznanie przez osobę objętą ubezpieczeniem obowiązkowym OC, o którym mowa w art. 4 pkt 1 i 2, roszczenia o naprawienie wyrządzonej przez nią szkody nie ma skutków prawnych względem zakładu ubezpieczeń (lub PBUK), który nie wyraził na to uprzednio zgody. Art. 4 pkt 2 tej ustawy to właśnie ubezpieczenie OC rolników z tytułu posiadania gospodarstwa rolnego. Uznanie roszczenia oznacza, że sprawca przyznaje poszkodowanemu prawo do odszkodowania (np. w określonej kwocie). Przepis chroni ubezpieczyciela przed sytuacją, w której sprawca – np. w porozumieniu z poszkodowanym – przesądzałby za niego o zasadności i wysokości odszkodowania. Ubezpieczyciel sam ustala swoją odpowiedzialność, a uznanie dokonane bez jego wcześniejszej zgody go nie wiąże.",
+     "whyOthersWrong": {
+      "o1": "Ustawa przesądza coś przeciwnego: takie uznanie „nie ma skutków prawnych” względem ubezpieczyciela, który nie wyraził uprzednio zgody (art. 21 ust. 1). Rolnik może złożyć takie oświadczenie, ale nie wiąże ono ubezpieczyciela odpowiadającego za niego.",
+      "o2": "Art. 21 ust. 1 nie przewiduje żadnego wyjątku zależnego od tego, kim jest poszkodowany. Art. 446 Kodeksu cywilnego dotyczy roszczeń, gdy poszkodowany zmarł (np. odszkodowania i zadośćuczynienia dla najbliższych członków jego rodziny), i nie ma związku ze skutkami uznania roszczenia przez sprawcę.",
+      "o3": "Ustawa nie uzależnia skutków uznania od klauzuli w umowie – rozstrzyga o nich art. 21 ust. 1: bez uprzedniej zgody ubezpieczyciela uznanie nie ma wobec niego skutków, a w pytaniu założono, że zgody nie było. Warunki OC rolników wynikają z ustawy, a umowę ubezpieczenia obowiązkowego zawartą z naruszeniem jej przepisów uważa się za zawartą zgodnie z nimi (art. 6)."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+       "slug": "ustawa_ubezpieczenia_obowiazkowe",
+       "provision": "art. 21 ust. 1",
+       "url": "https://eli.gov.pl/eli/DU/2003/1152",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+       "slug": "ustawa_ubezpieczenia_obowiazkowe",
+       "provision": "art. 4 pkt 2; art. 6",
+       "url": "https://eli.gov.pl/eli/DU/2003/1152",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+       "slug": "kodeks_cywilny",
+       "provision": "art. 446",
+       "url": "https://eli.gov.pl/eli/DU/1964/93",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ],
@@ -295,10 +599,69 @@
      "2026-12-01"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o4",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Gdy zderzenie statków nastąpiło przypadkowo, wskutek siły wyższej (zdarzenia zewnętrznego, którego nie można było przewidzieć i któremu nie można było zapobiec) albo z przyczyny, której nie da się ustalić, każdy ponosi szkodę, której sam doznał.",
+     "whyCorrect": "Art. 260 § 1 Kodeksu morskiego stanowi: jeżeli zderzenie nastąpiło wskutek przypadku lub siły wyższej albo jeżeli przyczyny nie można ustalić, szkodę ponosi ten, kto jej doznał. Wynika to z tego, że statek odpowiada za szkodę wyrządzoną wskutek zderzenia tylko wtedy, gdy zderzenie nastąpiło z jego winy (art. 258 § 1) – gdy nikomu nie można przypisać winy, nie ma podstawy, by przerzucić szkodę na drugi statek. Zasada ta obowiązuje także wtedy, gdy statki lub jeden z nich były w czasie zderzenia zakotwiczone (art. 260 § 2). Jeżeli armator ma ubezpieczenie statku (tzw. casco), w razie zderzenia ubezpieczyciel odpowiada za szkodę w samym statku (art. 323), więc własną stratę armator może pokryć z tego ubezpieczenia.",
+     "whyOthersWrong": {
+      "o1": "Kodeks morski nie uzależnia ponoszenia szkody od tonażu statku. Przy zderzeniu bez winy każdy ponosi własną szkodę (art. 260 § 1).",
+      "o2": "Przepis nie porównuje wysokości szkód – każdy ze statków ponosi swoją szkodę, a nie tylko ten, który ucierpiał bardziej. Nie istnieje reguła, według której statek z większą szkodą pokrywa także szkodę drugiego.",
+      "o3": "Podział szkody według proporcji Kodeks morski przewiduje tylko wtedy, gdy zderzenie nastąpiło z winy kilku statków – każdy odpowiada wtedy w stosunku do stopnia swojej winy, a gdy stopień winy jest jednakowy albo nie da się go ustalić, statki odpowiadają w równych częściach (art. 259 § 1). Rozdział strat proporcjonalnie do wartości statku, ładunku i frachtu (wynagrodzenia za przewóz) to z kolei zasada awarii wspólnej, czyli nadzwyczajnych poświęceń lub wydatków poniesionych rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa (art. 250 § 1 i art. 252 § 1), a nie zderzenia statków."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. z 2023 r. poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 260 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. z 2023 r. poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 260 § 2",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. z 2023 r. poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 258 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. z 2023 r. poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 259 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. z 2023 r. poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 323",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. z 2023 r. poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 250 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski (t.j. Dz.U. z 2023 r. poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 252 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -327,10 +690,34 @@
      "2025-02-11"
     ],
     "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "currentOptionId": "o1",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Jeżeli zderzenie statków nastąpiło wskutek przypadku lub siły wyższej albo jego przyczyny nie można ustalić, szkodę ponosi ten, kto jej doznał (art. 260 § 1 Kodeksu morskiego).",
+     "whyCorrect": "Kodeks morski w dziale o zderzeniu statków opiera odpowiedzialność na winie: statek odpowiada za szkodę wyrządzoną zderzeniem z jego winy (art. 258 § 1), a przy winie kilku statków każdy odpowiada w stosunku do stopnia swojej winy (art. 259 § 1). Gdy winy nie ma, bo zderzenie było przypadkiem lub skutkiem siły wyższej, albo gdy przyczyny nie da się ustalić, art. 260 § 1 stanowi wprost: „szkodę ponosi ten, kto jej doznał”. Każdy poszkodowany pokrywa więc własną szkodę i nie może żądać odszkodowania od drugiego statku. Według art. 260 § 2 ta sama zasada obowiązuje także wtedy, gdy statki lub jeden z nich stały w czasie zderzenia na kotwicy.",
+     "whyOthersWrong": {
+      "o2": "Kodeks morski nie obciąża szkodą statku o większym tonażu (pojemności). Wielkość statku nie ma znaczenia; przy zderzeniu przypadkowym lub o nieustalonej przyczynie każdy ponosi własną szkodę (art. 260 § 1).",
+      "o3": "Przepis nie przenosi całej szkody na tego, kto doznał szkody większej. Każdy ponosi swoją szkodę, niezależnie od tego, czyja jest wyższa.",
+      "o4": "Proporcjonalny podział szkody według wartości statków przypomina zasady awarii wspólnej (rozkładu kosztów nadzwyczajnej ofiary między uczestników wyprawy morskiej), ale nie dotyczy zderzenia. Przy zderzeniu zawinionym przez kilka statków dzieli się odpowiedzialność według stopnia winy (art. 259 § 1), a przy zderzeniu przypadkowym nikt nie odpowiada za cudzą szkodę."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 260 § 1 i 2",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      },
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski (t.j. Dz.U. 2023 poz. 1309)",
+       "slug": "kodeks_morski",
+       "provision": "art. 258 § 1, art. 259 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    },
    {
@@ -358,11 +745,28 @@
     "examDates": [
      "2021-05-25"
     ],
-    "officialOptionId": null,
-    "currentOptionId": null,
-    "status": null,
+    "officialOptionId": "o2",
+    "currentOptionId": "o2",
+    "status": "confirmed",
     "statusNote": null,
-    "explanation": null,
+    "explanation": {
+     "summary": "Gdy zderzenie statków nastąpiło wskutek przypadku lub siły wyższej albo nie da się ustalić jego przyczyny, szkodę ponosi ten, kto jej doznał (art. 260 § 1 Kodeksu morskiego).",
+     "whyCorrect": "Art. 260 § 1 Kodeksu morskiego stanowi: „Jeżeli zderzenie nastąpiło wskutek przypadku lub siły wyższej albo jeżeli przyczyny nie można ustalić, szkodę ponosi ten, kto jej doznał”. Siła wyższa to zdarzenie zewnętrzne, którego nie dało się przewidzieć ani mu zapobiec (np. gwałtowny sztorm). Skoro nie można przypisać winy żadnemu statkowi, nie ma podstawy, by przerzucić szkodę na drugą stronę, więc każdy poszkodowany pokrywa własną szkodę (np. z własnego ubezpieczenia). Zgodnie z art. 260 § 2 ta zasada obowiązuje także wtedy, gdy statki lub jeden z nich były w czasie zderzenia zakotwiczone.",
+     "whyOthersWrong": {
+      "o1": "Kodeks morski nie uzależnia ponoszenia szkody od tonażu (wielkości) statku. Przy zderzeniu przypadkowym lub o nieustalonej przyczynie liczy się tylko to, kto szkody doznał (art. 260 § 1).",
+      "o3": "Podział szkody między statki przewiduje art. 259 § 1, ale tylko przy zderzeniu z winy kilku statków, i to według stopnia winy, a nie wartości statków. Przy przypadku, sile wyższej lub nieustalonej przyczynie szkody się nie dzieli, bo każdy ponosi własną.",
+      "o4": "Przepis nie porównuje wielkości szkód. Każdy poszkodowany ponosi swoją szkodę, niezależnie od tego, czy jest ona większa czy mniejsza od szkody drugiej strony."
+     },
+     "sources": [
+      {
+       "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+       "slug": "kodeks_morski",
+       "provision": "art. 260 § 1 i 2; art. 259 § 1",
+       "url": "https://eli.gov.pl/eli/DU/2001/1545",
+       "checkedOn": "2026-12-16"
+      }
+     ]
+    },
     "lawChange": null
    }
   ]

@@ -1,0 +1,69 @@
+{
+ "batch": 220,
+ "results": [
+  {
+   "id": "q_002095",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Tylko styl: w whyCorrect 'ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK po przejściu...' czyta się jak zdanie o UFG i PBUK. Treść art. 31 ust. 1 i 2 i odpowiedź potwierdzone.",
+   "suggestedFix": "Skrócić do: 'Zgodnie z art. 31 ust. 1 ustawy o ubezpieczeniach obowiązkowych po przejściu lub przeniesieniu własności pojazdu...'"
+  },
+  {
+   "id": "q_002099",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": true,
+   "problems": "Treść zgodna z art. 3 ust. 2 pkt 11a (dziś 1 kwietnia; zmiana Dz.U. 2024 poz. 1836, w t.j. 2019 poz. 477 było 15 kwietnia). Żadna opcja nie jest dziś poprawna, klucz odpowiada stanowi z egzaminu, więc needs_review. Drobne: art. 10c ust. 10 dotyczy odpowiedniego stosowania przepisów o umowie ubezpieczenia i nie jest potrzebny do stosowania definicji z art. 3.",
+   "suggestedFix": "Można usunąć fragment o art. 10c ust. 10; oznaczyć pytanie jako do sprawdzenia / nieaktualne."
+  },
+  {
+   "id": "q_002107",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Drobne: definicja z art. 3 ust. 6 obejmuje także rachunek u jednego innego dostawcy, a tekst mówi 'u innych dostawców'. Art. 117a ust. 3, 4, 7 potwierdzone.",
+   "suggestedFix": "'...o rachunkach płatniczych prowadzonych u innego dostawcy lub dostawców'."
+  },
+  {
+   "id": "q_002111",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o1 wprowadza w błąd: porozumienie montrealskie z 1966 r. (CAB 18900) przewiduje limit 75 000 USD łącznie z kosztami prawnymi ALBO 58 000 USD bez tych kosztów (gdy sąd zasądza je osobno). Kwota 58 000 USD jest więc limitem z tego porozumienia; tekst sugeruje, że nim nie jest. Źródło: tekst porozumienia, np. https://downloads.regulations.gov/DOT-OST-1995-236-0785/attachment_1.pdf (potwierdzone przez wyszukiwarkę; pobranie bezpośrednie zwraca 403).",
+   "suggestedFix": "o1: '58 000 USD to występujący w tym samym porozumieniu z 1966 r. limit bez kosztów postępowania i zastępstwa prawnego, stosowany, gdy sąd zasądza te koszty osobno. Podstawowy limit, obejmujący koszty, o który chodzi w pytaniu, to 75 000 USD.' W whyCorrect dodać, że 75 000 USD obejmuje koszty prawne."
+  },
+  {
+   "id": "q_002116",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: nieprawdziwe uogólnienie, że okres wyczekiwania spotyka się w ubezpieczeniach osobowych i utraty zysku, 'a nie w ubezpieczeniach mienia od utraty lub uszkodzenia'. Karencja występuje w ubezpieczeniach mienia (np. od powodzi), a obowiązkowe ubezpieczenie upraw ma ustawowe 14 dni (art. 10c ust. 4 pkt 2). Cytowane §§ OWU WARTA C8032 potwierdzone, odpowiedź o4 dobrze uzasadniona.",
+   "suggestedFix": "Zastąpić zdanie: 'Okres wyczekiwania (karencja) to czas, w którym ochrona jeszcze nie działa lub strata nie jest liczona; w podstawowym ubezpieczeniu maszyn budowlanych CPM się go nie stosuje.'"
+  },
+  {
+   "id": "q_002117",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "1) Skutek nowelizacji z 2026 r. podany nieściśle: art. 6 ust. 2 uchylono od 1.09.2026, ale nowy art. 6 ust. 3 (10-35% sumy ubezpieczenia) stosuje się dopiero od dnia ogłoszenia pozytywnej decyzji KE (art. 6 ustawy Dz.U. 2026 poz. 965; decyzja wg prasy branżowej z 1.10.2026), nie od 1.09. 2) Dzień egzaminu (26.02.2019): obowiązywała już nowelizacja Dz.U. 2018 poz. 2124 (od 10.11.2018) z potrąceniem 20/25/30% sumy ubezpieczenia przy suszy, stosowanym od notyfikacji decyzji KE; whyCorrect opisuje brzmienie sprzed niej jako 'z czasu egzaminu' i nie wspomina o tym zastrzeżeniu (jest tylko w o4). Żadna opcja nie pasuje do obecnego prawa (brak franszyzy integralnej), więc needs_review.",
+   "suggestedFix": "whyCorrect: powiedzieć, że odpowiedź odpowiada brzmieniu sprzed nowelizacji z 2018 r., która w dniu egzaminu już weszła w życie, lecz jej stosowanie zależało od decyzji KE. Ostatnie zdanie: 'od 1 września 2026 r. uchylono progi z art. 6 ust. 2, a nowe potrącenie 10-35% sumy ubezpieczenia (art. 6 ust. 3) stosuje się od dnia ogłoszenia pozytywnej decyzji Komisji Europejskiej'. Analogicznie poprawić summary."
+  },
+  {
+   "id": "q_002118",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'casco ... jest ubezpieczeniem majątkowym, a nie ubezpieczeniem odpowiedzialności cywilnej' - w polskim prawie OC także należy do ubezpieczeń majątkowych (art. 821-824 i 822 k.c., dział II), więc przeciwstawienie jest błędne i mylące. Gard Rule 36 i odpowiedź o2 potwierdzone.",
+   "suggestedFix": "'Ubezpieczenie casco kadłuba i maszyn chroni sam statek przed utratą lub uszkodzeniem, czyli jest ubezpieczeniem mienia, a co do zasady nie obejmuje odpowiedzialności cywilnej.'"
+  },
+  {
+   "id": "q_002122",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": true,
+   "problems": "none (wyłączenie z § 31 ust. 3 pkt 3 OWU ERGO Hestii potwierdzone; praktyka rynkowa niejednolita, np. WARTA obejmuje DoS, więc needs_review).",
+   "suggestedFix": ""
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "batch": 148,
+ "questions": [
+  {
+   "id": "q_001383",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W Incoterms 2020 regułę DAT (Delivered at Terminal) przemianowano na DPU (Delivered at Place Unloaded), bo miejscem dostawy może być dowolne miejsce, a nie tylko terminal.",
+    "whyCorrect": "Incoterms to opracowane przez Międzynarodową Izbę Handlową (ICC) reguły określające, kiedy ryzyko i koszty przechodzą ze sprzedającego na kupującego. ICC wprost podaje, że w wydaniu 2020 „DAT became DPU”, czyli Delivered at Terminal zmieniono na Delivered at Place Unloaded. Uzasadnieniem jest to, że miejscem przeznaczenia może być każde miejsce, nie tylko terminal. Nowa nazwa podkreśla też jedyną różnicę między DPU a DAP: przy DPU sprzedający rozładowuje towar, przy DAP – nie. Wydanie 2020 zastąpiło Incoterms 2010 z dniem 1 stycznia 2020 r.",
+    "whyOthersWrong": {
+     "o1": "DAP (Delivered at Place) to odrębna reguła, która istniała już w Incoterms 2010 i została zachowana w wydaniu 2020. Przy DAP sprzedający nie rozładowuje towaru, więc nie jest to nowa nazwa dawnej reguły DAT.",
+     "o2": "DDP (Delivered Duty Paid) to reguła, w której sprzedający ponosi także cło i formalności importowe; istniała już wcześniej i nie zastąpiła reguły DAT.",
+     "o4": "Stwierdzenie, że żadna z podanych nazw nie jest właściwa, jest błędne, bo ICC wprost wskazuje, że DAT przemianowano na DPU (Delivered at Place Unloaded)."
+    },
+    "sources": [
+     {
+      "act": "ICC – Incoterms® 2020 (strona Międzynarodowej Izby Handlowej)",
+      "slug": null,
+      "provision": "opis zmian Incoterms 2020 względem 2010 („DAT became DPU”)",
+      "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001385",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Konosament to dokument przewozu morskiego wystawiany przez przewoźnika, który potwierdza przyjęcie ładunku i uprawnia do jego odbioru, ale nie jest dokumentem ubezpieczenia ładunku.",
+    "whyCorrect": "Według art. 129 § 1 Kodeksu morskiego konosament wydaje załadowcy, na jego żądanie, przewoźnik po przyjęciu ładunku na statek, a nie ubezpieczyciel. Art. 131 § 1 stanowi, że konosament jest dowodem przyjęcia ładunku na statek w celu przewozu i dokumentem legitymującym (czyli uprawniającym) do dysponowania ładunkiem i do jego odbioru. Dokumenty ubezpieczenia morskiego są czymś innym: polisę lub zaświadczenie o ubezpieczeniu wystawia ubezpieczyciel (art. 294 § 1 i art. 311 § 3 Kodeksu morskiego). Art. 308 § 2 każe do przenoszenia polisy stosować odpowiednio przepisy o przenoszeniu konosamentu, co pokazuje, że to dwa odrębne dokumenty. Konosament nie jest więc certyfikatem ubezpieczenia ładunku.",
+    "whyOthersWrong": {
+     "o1": "Konosament jest dokumentem przewozu morskiego, wystawianym przez przewoźnika i potwierdzającym przyjęcie ładunku do przewozu (art. 129–131 Kodeksu morskiego), i w tym szerokim, potocznym znaczeniu bywa nazywany morskim listem przewozowym. W ścisłej terminologii handlowej morski list przewozowy (ang. sea waybill) to jednak inny dokument: niezbywalny, czyli nie można go przenieść na inną osobę, a towar wydaje się wskazanemu w nim odbiorcy bez okazania dokumentu. Jednoznacznie konosament nie jest natomiast certyfikatem ubezpieczenia ładunku.",
+     "o2": "Konosament ma cechy papieru wartościowego, czyli dokumentu, z którym związane są prawa i który trzeba posiadać, by je wykonywać. Może być imienny, na zlecenie lub na okaziciela i przenosi się go przelewem, indosem (pisemnym przeniesieniem na dokumencie) albo przez wydanie (art. 134–135 Kodeksu morskiego). To te same sposoby, które Kodeks cywilny przewiduje dla papierów wartościowych (art. 921[8], 921[9] i 921[12] k.c.).",
+     "o3": "Art. 131 § 1 Kodeksu morskiego wprost stanowi, że konosament jest dokumentem legitymującym (czyli uprawniającym) do dysponowania ładunkiem i do jego odbioru, więc służy do odbioru przesyłki w porcie przeznaczenia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 129 § 1, art. 131 § 1, art. 134 § 1, art. 135",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 294 § 1, art. 308 § 2, art. 311 § 3",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 921[8], art. 921[9], art. 921[12], art. 921[16]",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Wallenius Wilhelmsen – „What is a Sea Waybill?”",
+      "slug": null,
+      "provision": "odpowiedź FAQ: sea waybill jest niezbywalny, ładunek wydaje się wskazanemu odbiorcy",
+      "url": "https://www.walleniuswilhelmsen.com/ocean-support/faq/what-is-a-sea-waybill",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001387",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie sprzętu elektronicznego od wszystkich ryzyk obejmuje przede wszystkim sprzęt stacjonarny w miejscu ubezpieczenia, a sprzęt przenośny używany poza tym miejscem można dodatkowo objąć ochroną klauzulą.",
+    "whyCorrect": "Ubezpieczenie „od wszystkich ryzyk” obejmuje każdą nagłą i nieprzewidzianą szkodę, której ogólne warunki ubezpieczenia (OWU) wyraźnie nie wyłączają. W OWU sprzętu elektronicznego InterRisk (§ 15 ust. 4 i 6) ochrona dotyczy sprzętu zainstalowanego w miejscu ubezpieczenia wskazanym w polisie. Według § 15 ust. 7 przenośny sprzęt elektroniczny może zostać objęty ochroną przez włączenie klauzuli nr 101/1, pod warunkiem ubezpieczenia także sprzętu stacjonarnego. Klauzula 101/1 obejmuje szkody w przenośnym sprzęcie elektronicznym używanym poza miejscem ubezpieczenia na terenie Polski. Za dodatkową składką ochronę można rozszerzyć poza Polskę (§ 15 ust. 8, klauzula 102). Umowa może więc objąć zarówno sprzęt stacjonarny, jak i przenośny poza miejscem ubezpieczenia.",
+    "whyOthersWrong": {
+     "o1": "Skutki wirusów komputerowych i ataków hakerów zwykle nie są objęte podstawowym zakresem; w OWU InterRisk koszty usunięcia skutków działania wirusów komputerowych lub działalności hakerów są wprost wyłączone (§ 3 ust. 5 pkt 4). Takie ryzyka pokrywa się odrębnym ubezpieczeniem cybernetycznym.",
+     "o2": "Ubezpieczenie sprzętu elektronicznego to ubezpieczenie mienia: obejmuje sam sprzęt, dane i oprogramowanie oraz koszty dodatkowe ubezpieczającego (Działy I–III OWU). Nie jest ubezpieczeniem odpowiedzialności cywilnej, więc nie obejmuje roszczeń osób trzecich za utratę lub ujawnienie danych.",
+     "o4": "Sumę ubezpieczenia ustala się odrębnie dla każdego urządzenia według wartości odtworzeniowej albo księgowej brutto, czyli w systemie sum stałych (§ 18 ust. 2–3 OWU). Gdy wartość sprzętu wzrośnie, ubezpieczający musi to zgłosić i dopłacić składkę, inaczej stosuje się zasadę proporcji (§ 18 ust. 5–6). System sum zmiennych stosuje się zwykle do mienia o zmiennej wartości, np. zapasów."
+    },
+    "sources": [
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia sprzętu elektronicznego (uchwała Zarządu nr 01/20/01/2026 z 20.01.2026, obowiązujące od 02.2026)",
+      "slug": null,
+      "provision": "§ 3 ust. 5 pkt 4, § 15 ust. 4 i 6–8, § 18 ust. 2–6, klauzula nr 101/1",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-sprzetu-elektronicznego-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001391",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie domu od ognia i innych zdarzeń losowych zwykle obejmuje podstawowy pakiet ryzyk FLEXA, czyli pożar, uderzenie pioruna, wybuch i upadek statku powietrznego.",
+    "whyCorrect": "FLEXA to przyjęty w praktyce skrót od angielskich nazw czterech podstawowych ryzyk: Fire (pożar), Lightning (uderzenie pioruna), EXplosion (wybuch) i Aircraft (upadek statku powietrznego). Oznacza podstawowy zakres ubezpieczenia mienia od ognia. Te same cztery zdarzenia tworzą np. zakres podstawowy w OWU mienia od ognia i innych zdarzeń losowych InterRisk (§ 5 ust. 3), a szersze warianty dokładają kolejne zdarzenia, np. huragan, grad czy zalanie. Ubezpieczenie domu od ognia i innych zdarzeń losowych pokrywa więc ryzyka FLEXA.",
+    "whyOthersWrong": {
+     "o1": "Obowiązkowe jest tylko ubezpieczenie budynków wchodzących w skład gospodarstwa rolnego od ognia i innych zdarzeń losowych (art. 4 pkt 3 i art. 59 ustawy o ubezpieczeniach obowiązkowych). Ubezpieczenie zwykłego domu jest dobrowolne, więc nie jest „zawsze” obowiązkowe.",
+     "o2": "Umowa nie powstaje z mocy prawa przy płaceniu podatku od nieruchomości. Nawet w obowiązkowym ubezpieczeniu budynków rolniczych rolnik sam musi zawrzeć umowę (art. 59), a obowiązek powstaje z dniem pokrycia budynku dachem (art. 60), a nie przy zapłacie podatku.",
+     "o3": "Minister Finansów nie ustala corocznie maksymalnej stawki składki. Wysokość składki ustala zakład ubezpieczeń po ocenie ryzyka (art. 33 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), a w ubezpieczeniach obowiązkowych taryfy i składki także ustala zakład ubezpieczeń (art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 3, art. 8 ust. 1, art. 59, art. 60",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 33 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "EIB S.A. – Słownik ubezpieczeń (hasło „FLEXA”)",
+      "slug": null,
+      "provision": "hasło „FLEXA”",
+      "url": "https://www.eib.com.pl/slownik-ubezpieczen",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "InterRisk TU S.A. Vienna Insurance Group – Ogólne warunki ubezpieczenia mienia od ognia i innych zdarzeń losowych (uchwała Zarządu nr 01/20/01/2026, obowiązujące od 02.2026)",
+      "slug": null,
+      "provision": "§ 5 ust. 3",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-ognia-i-innych-zdarzen-losowych-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001392",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozporządzenie Ministra Finansów z 11 marca 2010 r. określa szczegółowy zakres obowiązkowego ubezpieczenia OC organizatorów odpłatnych imprez masowych, termin powstania obowiązku i minimalną sumę gwarancyjną.",
+    "whyCorrect": "Zgodnie z § 1 rozporządzenia określa ono szczegółowy zakres obowiązkowego ubezpieczenia odpowiedzialności cywilnej organizatorów imprez masowych, na które wstęp jest odpłatny, za szkody wyrządzone osobom w nich uczestniczącym. Określa też termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną, czyli najniższą kwotę, do której ubezpieczyciel musi odpowiadać. Zakres ochrony i wyłączenia opisuje § 2, termin powstania obowiązku § 3, a minimalne sumy gwarancyjne § 4–6. Taki zakres rozporządzenia wynika z upoważnienia w art. 53 ust. 2 ustawy o bezpieczeństwie imprez masowych.",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie zawiera zasad kontroli spełnienia obowiązku ubezpieczenia; obejmuje tylko zakres ubezpieczenia, termin powstania obowiązku, minimalne sumy gwarancyjne i przepisy przejściowe. Na podstawie ustawy organ wydający zezwolenie może zażądać dokumentu potwierdzającego zawarcie umowy ubezpieczenia (art. 27 pkt 2 ustawy o bezpieczeństwie imprez masowych).",
+     "o2": "Rozporządzenie nie określa wysokości składki. Taryfy i składki w ubezpieczeniach obowiązkowych ustala zakład ubezpieczeń (art. 8 ust. 1 ustawy o ubezpieczeniach obowiązkowych).",
+     "o4": "Rozporządzenie nie reguluje konsekwencji niezawarcia umowy ubezpieczenia. Upoważnienie z art. 53 ust. 2 ustawy obejmuje tylko szczegółowy zakres ubezpieczenia, termin powstania obowiązku i minimalną sumę gwarancyjną."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 11 marca 2010 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej organizatorów imprez masowych",
+      "slug": "rozp_2010_323",
+      "provision": "§ 1, § 2, § 3, § 4–6",
+      "url": "https://eli.gov.pl/eli/DU/2010/323",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 20 marca 2009 r. o bezpieczeństwie imprez masowych",
+      "slug": "ustawa_imprezy_masowe",
+      "provision": "art. 53 ust. 1 i 2, art. 27 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2009/504",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 8 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001395",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": "Klucz KNF potwierdzony treścią FBUB 2010 § 1 Nr. 2 lit. a (strata liczona do chwili, od której już nie powstaje, najdłużej do końca Haftzeit). Writer wybrał opcję o odtworzeniu zdolności produkcyjnych z niską pewnością i bez źródła. Nie znaleziono źródła, które nazywa niemieckie warunki „modelem kontynentalnym” i zestawia oba modele; to utożsamienie opiera się na ogólnym rozumieniu terminu, więc pewność jest średnia.",
+   "explanation": {
+    "summary": "W ubezpieczeniu od przerw w działalności okres odszkodowawczy zaczyna się z chwilą szkody materialnej i trwa tak długo, jak szkoda ta wpływa na wyniki finansowe firmy, nie dłużej jednak niż umowny maksymalny okres odszkodowawczy.",
+    "whyCorrect": "Model kontynentalny wywodzi się z praktyki niemieckiej, a niemieckie wzorcowe warunki FBUB 2010 (§ 1 Nr. 2 lit. a) nakazują liczyć utracony zysk i koszty stałe do chwili, od której strata z przerwy już nie powstaje, najdłużej do końca umówionego okresu odpowiedzialności (niem. Haftzeit). Według § 1 Nr. 3 tych warunków okres ten biegnie od wystąpienia szkody w mieniu i wynosi 12 miesięcy, jeśli nie umówiono się inaczej. O zakończeniu wypłat decyduje więc ustanie finansowych skutków szkody, a limit z umowy wyznacza tylko granicę. Podobnie okres odszkodowawczy definiują polskie ogólne warunki ubezpieczenia, np. Chubb (I/2023, definicja „okres odszkodowawczy”).",
+    "whyOthersWrong": {
+     "o1": "Czas zapisany w umowie to tylko górna granica. Jeśli skutki finansowe szkody ustaną wcześniej, okres odszkodowawczy też kończy się wcześniej.",
+     "o3": "Samo odtworzenie zdolności produkcyjnych (np. naprawa hali i maszyn) nie musi kończyć strat, bo odzyskanie klientów i dawnych obrotów może trwać dłużej. Niemieckie warunki wzorcowe wiążą koniec z ustaniem straty w zysku i kosztach, a nie z przywróceniem możliwości produkcji.",
+     "o4": "Termin ostatecznej wypłaty zależy od przebiegu likwidacji szkody i nie wyznacza czasu, za który liczy się stratę."
+    },
+    "sources": [
+     {
+      "act": "GDV – Allgemeine Feuer-Betriebsunterbrechungs-Versicherungs-Bedingungen (FBUB 2010), wersja 01.04.2014, niewiążące warunki wzorcowe",
+      "slug": null,
+      "provision": "§ 1 Nr. 2 lit. a oraz § 1 Nr. 3",
+      "url": "https://www.gdv.de/resource/blob/6120/d2a8cb775954aeec493dffecbef9efad/01-allgemeine-feuer-betriebsunterbrechungs-versicherungs-bedingungen-fbub-2010--data.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb – Ogólne warunki ubezpieczenia utraty zysku (I/2023)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 11 (okres odszkodowawczy)",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/products/property-damage-insurance/documents/pdf/owu_bi_i_2023.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_correct",
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001400",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe ubezpieczenie OC podmiotu wykonującego działalność leczniczą dotyczy wszystkich takich podmiotów, w tym diagnostów laboratoryjnych w grupowej praktyce, pielęgniarek w indywidualnej specjalistycznej praktyce i fizjoterapeutów praktykujących wyłącznie w miejscu wezwania.",
+    "whyCorrect": "Podmiotem wykonującym działalność leczniczą jest nie tylko podmiot leczniczy, np. przychodnia czy szpital, ale też lekarz, pielęgniarka, fizjoterapeuta lub diagnosta laboratoryjny wykonujący zawód w ramach praktyki zawodowej (art. 2 ust. 1 pkt 5 ustawy o działalności leczniczej). Pielęgniarka w indywidualnej specjalistycznej praktyce musi spełniać warunki z art. 19 ust. 1, w tym zawrzeć umowę ubezpieczenia OC (art. 19 ust. 1 pkt 7 i ust. 2). Fizjoterapeuta w indywidualnej praktyce wyłącznie w miejscu wezwania musi spełniać m.in. warunek z art. 19a ust. 1 pkt 5, czyli mieć OC (art. 19a ust. 2). Diagności laboratoryjni mogą działać w formie spółki cywilnej jako grupowa praktyka (art. 5 ust. 2 pkt 4 lit. b ustawy), a jej wspólnicy muszą spełniać warunki z art. 19b ust. 1, w tym zawrzeć umowę OC (art. 19b ust. 1 pkt 5 i ust. 3). Rozporządzenie Ministra Finansów z 29 kwietnia 2019 r. określa minimalne sumy gwarancyjne dla każdej z tych grup (§ 3 ust. 1 pkt 5, 7 i 10), więc obowiązek obejmuje wszystkie trzy wymienione grupy.",
+    "whyOthersWrong": {
+     "o1": "Diagności laboratoryjni w spółce cywilnej rzeczywiście podlegają temu obowiązkowi, ale słowo „jedynie” jest błędne. Ten sam obowiązek mają m.in. pielęgniarki i fizjoterapeuci w praktykach zawodowych oraz podmioty lecznicze.",
+     "o2": "Pielęgniarki w indywidualnej specjalistycznej praktyce muszą mieć OC (art. 19 ust. 1 pkt 7 i ust. 2), ale obowiązek nie dotyczy „wyłącznie” ich. Obejmuje wszystkie podmioty wykonujące działalność leczniczą, w tym diagnostów i fizjoterapeutów.",
+     "o3": "Fizjoterapeuci w indywidualnej praktyce wyłącznie w miejscu wezwania również muszą mieć OC (art. 19a ust. 2 w zw. z ust. 1 pkt 5), ale nie są „jedynymi” zobowiązanymi. Obowiązek dotyczy także pozostałych wymienionych grup."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 kwietnia 2011 r. o działalności leczniczej",
+      "slug": "ustawa_dzialalnosc_lecznicza",
+      "provision": "art. 2 ust. 1 pkt 5, art. 5 ust. 2 pkt 2–4, art. 19 ust. 1 pkt 7 i ust. 2, art. 19a ust. 1 pkt 5 i ust. 2, art. 19b ust. 1 pkt 5 i ust. 3, art. 25 ust. 1 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2011/654",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą",
+      "slug": "rozp_2019_866",
+      "provision": "§ 1, § 3 ust. 1 pkt 5, 7 i 10",
+      "url": "https://eli.gov.pl/eli/DU/2019/866",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001401",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczenie szkód w środowisku obejmuje także odpowiedzialność administracyjną firmy, czyli koszty działań zapobiegawczych i naprawczych, które musi ona ponieść na podstawie ustawy o zapobieganiu szkodom w środowisku i ich naprawie.",
+    "whyCorrect": "Ustawa o zapobieganiu szkodom w środowisku i ich naprawie nakłada na podmiot korzystający ze środowiska obowiązek podjęcia działań naprawczych po wystąpieniu szkody w środowisku (art. 9 ust. 2 pkt 2). Działania naprawcze to wszelkie działania służące naprawie lub zastąpieniu zniszczonych elementów przyrody, np. remediacja, czyli usunięcie, zmniejszenie, kontrolowanie lub ograniczanie rozprzestrzeniania się substancji powodujących ryzyko w glebie, ziemi i wodach gruntowych (art. 6 pkt 3 i 9b ustawy oraz art. 3 pkt 31b Prawa ochrony środowiska). Koszty tych działań co do zasady ponosi podmiot korzystający ze środowiska (art. 22 ust. 1), chyba że wykaże wyjątek z art. 22 ust. 2 (np. szkodę spowodował inny wskazany podmiot mimo zastosowania właściwych środków bezpieczeństwa), a jeśli działania przeprowadzi organ, żąda on od tego podmiotu zwrotu kosztów (art. 23 ust. 1). To odpowiedzialność administracyjna wobec państwa, a nie cywilna wobec poszkodowanego. Specjalistyczne ubezpieczenie szkód w środowisku obejmuje właśnie tę odpowiedzialność. Przykładowo w OWU PZU przedmiotem ubezpieczenia jest odpowiedzialność administracyjna za szkodę w środowisku, a ochrona obejmuje koszty działań zapobiegawczych i naprawczych (§ 3 ust. 1 pkt 2 i ust. 2 pkt 2).",
+    "whyOthersWrong": {
+     "o1": "Ustawowa szkoda w środowisku obejmuje gatunki chronione i chronione siedliska przyrodnicze, wody oraz powierzchnię ziemi (art. 6 pkt 11), a nie ogólnie „ziemię, wodę i powietrze”. PZU wyjaśnia, że szkody związane z zanieczyszczeniem powietrza nie są objęte jego OWU, a moment objęcia ochroną to tam zgłoszenie po raz pierwszy roszczenia w okresie ubezpieczenia lub w okresie dodatkowym, o ile ma zastosowanie (§ 2 pkt 29), a nie samo wyrządzenie szkody w tym okresie.",
+     "o2": "Klauzula środowiskowa w ogólnym OC firmy obejmuje zwykle tylko odpowiedzialność cywilną wobec osób trzecich za szkody wynikłe z emisji. Odrębne ubezpieczenie szkód w środowisku obejmuje dodatkowo odpowiedzialność administracyjną, czyli koszty działań zapobiegawczych i naprawczych (§ 3 ust. 1–2 OWU PZU), więc oba produkty nie są tożsame.",
+     "o4": "Ochrona nie musi ograniczać się do terenów cudzych. Np. OWU PZU (§ 3 ust. 3) obejmują też szkodę w środowisku na gruntach własnych ubezpieczonego, jeśli wskazano je w umowie, a obowiązek naprawy z ustawy dotyczy szkody bez względu na to, czyj jest grunt."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 13 kwietnia 2007 r. o zapobieganiu szkodom w środowisku i ich naprawie",
+      "slug": "ustawa_szkody_w_srodowisku",
+      "provision": "art. 6 pkt 3, 9b i 11, art. 9 ust. 2, art. 21, art. 22 ust. 1 i 2, art. 23 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2007/493",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 27 kwietnia 2001 r. - Prawo ochrony środowiska (t.j. Dz.U. 2026 poz. 1453)",
+      "slug": null,
+      "provision": "art. 3 pkt 31b",
+      "url": "https://eli.gov.pl/eli/DU/2001/627",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU S.A. – Ogólne warunki ubezpieczenia odpowiedzialności za szkody w środowisku (uchwała Zarządu nr UZ/2/2023 z 10.01.2023)",
+      "slug": null,
+      "provision": "§ 2 pkt 22 i 29, § 3 ust. 1–3",
+      "url": "https://www.pzu.pl/_fileserver/item/1544493",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU S.A. – „PZU dla Biznesu Korporacyjnego. Ubezpieczenie odpowiedzialności za szkody w środowisku – pytania i odpowiedzi”",
+      "slug": null,
+      "provision": "pytanie 13 (zanieczyszczenie powietrza)",
+      "url": "https://www.pzu.pl/_fileserver/item/1546097",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU S.A. – strona produktu „Ubezpieczenie odpowiedzialności za szkody w środowisku”",
+      "slug": null,
+      "provision": "opis zakresu (odpowiedzialność administracyjna, cywilna, koszty obrony; grunty własne)",
+      "url": "https://www.pzu.pl/dla-firm-i-pracownikow/majatek-firmy-i-oc/odpowiedzialnosc-cywilna/ubezpieczenie-odpowiedzialnosci-za-szkody-w-srodowisku",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001405",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Trigger claims made, przy którym ochronę uruchamia zgłoszenie roszczenia w okresie ubezpieczenia, jest typowy dla dobrowolnego ubezpieczenia OC członków zarządu (D&O), a obowiązkowe ubezpieczenia OC opierają się na zdarzeniu w okresie ubezpieczenia.",
+    "whyCorrect": "Trigger to zdarzenie, które przesądza, z której polisy (z którego okresu) pokrywa się szkodę. Przy triggerze claims made liczy się chwila zgłoszenia roszczenia w okresie ubezpieczenia, a nie chwila popełnienia błędu. Kodeks cywilny pozwala stronom na taki układ: domyślnie OC obejmuje zdarzenia z okresu ubezpieczenia (art. 822 § 2 k.c.), ale strony mogą umówić się, że umowa obejmie szkody zgłoszone w okresie ubezpieczenia (art. 822 § 3 k.c.). Z tej swobody korzysta zwłaszcza dobrowolne ubezpieczenie D&O (Directors and Officers), bo roszczenia wobec członków zarządu często pojawiają się długo po decyzji. Warta wskazuje, że co do zasady polisa D&O z triggerem claims made obejmuje także sprawy sprzed zawarcia umowy, ale trzeba sprawdzić m.in. datę retroaktywną (od kiedy liczą się działania objęte ochroną) i datę ciągłości.",
+    "whyOthersWrong": {
+     "o2": "Obowiązkowe OC podmiotu wykonującego działalność leczniczą obejmuje szkody wyrządzone działaniem lub zaniechaniem, które miało miejsce w okresie trwania ochrony (§ 2 ust. 1 rozporządzenia z 29 kwietnia 2019 r.). Jest to więc trigger zdarzenia (act committed), a nie zgłoszenia roszczenia; potwierdza to też art. 9a ustawy o ubezpieczeniach obowiązkowych.",
+     "o3": "Ubezpieczenie OC posiadaczy pojazdów mechanicznych obejmuje szkody wyrządzone przez kierującego w okresie trwania odpowiedzialności ubezpieczeniowej (art. 35 ust. 1 ustawy o ubezpieczeniach obowiązkowych), a każde obowiązkowe OC obejmuje szkody ze zdarzeń w okresie ubezpieczenia (art. 9a). Liczy się więc zdarzenie, nie zgłoszenie roszczenia.",
+     "o4": "Ubezpieczenie OC rolników obejmuje szkody wyrządzone w okresie trwania ochrony ubezpieczeniowej (art. 51 ustawy o ubezpieczeniach obowiązkowych) oraz – jak każde obowiązkowe OC – szkody ze zdarzenia w okresie ubezpieczenia (art. 9a). Nie stosuje się tu triggera claims made."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 822 § 2 i § 3",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 9a, art. 35 ust. 1, art. 51",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 29 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu wykonującego działalność leczniczą",
+      "slug": "rozp_2019_866",
+      "provision": "§ 2 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/866",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Warta – „Mity o D&O – wnioski z Akademii Brokera” (Warta dla Korporacji, 24.11.2026)",
+      "slug": null,
+      "provision": "fragment o triggerze claims made w polisie D&O",
+      "url": "https://www.warta.pl/korpo/artykul/mity-o-do-wnioski-z-akademii-brokera/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "EIB S.A. – Słownik ubezpieczeń (hasło „claims made”)",
+      "slug": null,
+      "provision": "hasło „claims made”",
+      "url": "https://www.eib.com.pl/slownik-ubezpieczen",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001407",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gmina ma ustawowy obowiązek zapewnić, stosownie do posiadanych sił i środków, ubezpieczenie od następstw nieszczęśliwych wypadków (NNW) strażakom ratownikom ochotniczych straży pożarnych podczas wykonywania powierzonych zadań.",
+    "whyCorrect": "Zgodnie z art. 10 ust. 1 pkt 2 ustawy o ochotniczych strażach pożarnych gmina, w ramach zadania własnego w zakresie ochrony przeciwpożarowej, zapewnia, stosownie do posiadanych sił i środków, ubezpieczenie strażaków ratowników OSP i kandydatów na strażaków ratowników. Obejmuje ono także członków i opiekunów młodzieżowych i dziecięcych drużyn pożarniczych, może mieć formę grupową i dotyczy OC oraz NNW podczas wykonywania powierzonych zadań. NNW to ubezpieczenie, które wypłaca świadczenie przy uszczerbku na zdrowiu lub śmierci w wyniku wypadku. Ubezpieczenie jest warunkiem udziału w akcjach: zgodnie z art. 8 pkt 2 w działaniach ratowniczych może uczestniczyć tylko strażak OSP, który ma aktualne ubezpieczenie, o którym mowa w art. 10 ust. 1 pkt 2. Przed 2022 r. podobny obowiązek gminy wynikał z art. 32 ust. 3 pkt 2 ustawy o ochronie przeciwpożarowej.",
+    "whyOthersWrong": {
+     "o1": "W ramach prac interwencyjnych bezrobotnego zatrudnia pracodawca na podstawie umowy ze starostą, który zwraca mu część kosztów wynagrodzeń, nagród i składek na ubezpieczenia społeczne (art. 135 ust. 1 ustawy z 20 marca 2025 r. o rynku pracy i służbach zatrudnienia). Przepis ten nie nakłada na gminę obowiązku ubezpieczenia OC takich osób.",
+     "o2": "Skazani wykonujący nieodpłatną, kontrolowaną pracę na cele społeczne są objęci ubezpieczeniem NNW, nie OC, a wydatki na nie ponosi Skarb Państwa, nie gmina (art. 56a § 1 Kodeksu karnego wykonawczego).",
+     "o4": "Grupowe ubezpieczenie na życie pracowników samorządowych jest dobrowolne; żaden przepis nie nakłada na gminę obowiązku jego zawarcia."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (t.j. Dz.U. 2025 poz. 244)",
+      "slug": null,
+      "provision": "art. 8 pkt 2, art. 10 ust. 1 pkt 2",
+      "url": "https://eli.gov.pl/eli/DU/2021/2490",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 6 czerwca 1997 r. - Kodeks karny wykonawczy (t.j. Dz.U. 2026 poz. 1307)",
+      "slug": null,
+      "provision": "art. 56a § 1",
+      "url": "https://eli.gov.pl/eli/DU/1997/557",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 20 marca 2025 r. o rynku pracy i służbach zatrudnienia (t.j. Dz.U. 2026 poz. 1575)",
+      "slug": null,
+      "provision": "art. 135 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2025/620",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej (t.j. Dz.U. 2021 poz. 869 – brzmienie sprzed 1.01.2022)",
+      "slug": null,
+      "provision": "art. 32 ust. 3 pkt 2",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2021/869/text.html",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "batch": 96,
+ "questions": [
+  {
+   "id": "q_000919",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Suma prewencyjna (przezorna) to dodatkowa kwota, która po szkodzie podwyższa sumę ubezpieczenia obiektu, w którym wykryto niedoubezpieczenie; jeśli wystarcza na pokrycie całego niedoboru, odszkodowania nie zmniejsza się proporcjonalnie.",
+    "whyCorrect": "Budynek ubezpieczono na 500.000 zł, a w dniu pożaru był wart 800.000 zł, więc wystąpiło niedoubezpieczenie (suma ubezpieczenia niższa od wartości mienia) o 300.000 zł. Bez dodatkowych ustaleń odszkodowanie zmniejszono by według zasady proporcji, czyli w stosunku sumy ubezpieczenia do wartości mienia (np. § 28 OWU mienia od wszystkich ryzyk Generali): 80.000 × 500.000/800.000 = 50.000 zł. Suma prewencyjna służy jednak właśnie do pokrycia takiego niedoubezpieczenia i trafia do tych obiektów, w których po szkodzie stwierdzono niedoubezpieczenie – tak stanowi np. klauzula 4 ust. 2–3 OWU mienia od wszystkich ryzyk Generali oraz § 5 ust. 5 OWU sprzętu elektronicznego Warty (C8052). Szkodę poniósł tylko ten jeden budynek, więc może on skorzystać z sumy prewencyjnej aż do 500.000 zł; do wyrównania niedoboru wystarcza 300.000 zł, a suma ubezpieczenia (500.000 + 300.000 = 800.000 zł) zrównuje się z wartością budynku. Zasada proporcji nie obniża więc odszkodowania i wynosi ono pełne 80.000 zł, czyli tyle, ile szkoda – o ile nie umówiono się inaczej, więcej być nie może (art. 824¹ § 1 k.c.).",
+    "whyOthersWrong": {
+     "o1": "To wynik samej zasady proporcji (500.000/800.000 × 80.000 zł), czyli rozliczenie tak, jakby sumy prewencyjnej w ogóle nie było. Pomija ono, że suma prewencyjna została ustanowiona właśnie po to, by pokryć niedoubezpieczenie.",
+     "o2": "Tę kwotę otrzymuje się, dzieląc sumę prewencyjną po równo na 5 obiektów (po 100.000 zł) i dodając do budynku tylko 100.000 zł: 600.000/800.000 × 80.000 zł. Suma prewencyjna nie jest jednak z góry dzielona między obiekty – przydziela się ją po szkodzie tym obiektom, w których stwierdzono niedoubezpieczenie, a tu szkodę poniósł tylko jeden budynek.",
+     "o4": "To odwrócona proporcja (80.000 × 800.000/500.000 zł). O ile nie umówiono się inaczej, odszkodowanie nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), a szkoda wynosi 80.000 zł."
+    },
+    "sources": [
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "Klauzula 4 Prewencyjnej sumy ubezpieczenia, ust. 1–4",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 28",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A. – Ogólne Warunki Ubezpieczenia Sprzętu elektronicznego, symbol C8052 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 5",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Dodano zastrzeżenie „o ile nie umówiono się inaczej” przy art. 824¹ § 1 k.c. (whyCorrect i błędna opcja). Odpowiedź bez zmian."
+  },
+  {
+   "id": "q_000930",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "W systemie na pierwsze ryzyko (limit ustalony niezależnie od wartości całego mienia) szkodę mieszczącą się w limicie pokrywa się w pełnej wysokości, bez zasady proporcji.",
+    "whyCorrect": "Limit 200.000 zł na kradzież z włamaniem ustalono w systemie na pierwsze ryzyko, czyli kwotę odpowiedzialności przyjęto niezależnie od całkowitej wartości zapasów, np. w oparciu o szacowaną maksymalną szkodę (§ 2 ust. 14 OWU mienia od wszystkich ryzyk Chubb). OWU przewidują takie limity właśnie dla kradzieży z włamaniem, rabunku i wandalizmu (§ 7 ust. 5 OWU Chubb). Przy takim limicie nie bada się niedoubezpieczenia (sytuacji, w której suma ubezpieczenia jest niższa od wartości mienia): § 16 ust. 2 OWU Chubb wprost wyłącza zasadę proporcji, czyli zmniejszanie odszkodowania w stosunku sumy ubezpieczenia do wartości mienia, dla zdarzeń, dla których ustalono limit odpowiedzialności w systemie na pierwsze ryzyko. To, że zapasy są warte 1.000.000 zł, nie wpływa więc na wypłatę. Szkoda 20.000 zł mieści się w limicie 200.000 zł, a pytanie nie przewiduje żadnej kwoty potrącanej z odszkodowania (franszyzy ani udziału własnego), dlatego odszkodowanie wynosi 20.000 zł.",
+    "whyOthersWrong": {
+     "o1": "Ta kwota nie wynika z żadnej reguły rozliczenia: w pytaniu nie ma franszyzy ani udziału własnego, a szkoda w całości mieści się w limicie, więc ubezpieczyciel nie ma podstaw, by wypłacić tylko 1.000 zł.",
+     "o2": "To wynik zastosowania zasady proporcji (200.000/1.000.000 × 20.000 zł). W systemie na pierwsze ryzyko proporcji się nie stosuje – właśnie po to ustala się limit niezależnie od wartości całego mienia.",
+     "o4": "To wysokość limitu, a nie odszkodowanie. Limit jest tylko górną granicą odpowiedzialności, a wypłata – o ile nie umówiono się inaczej – nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), która wynosi 20.000 zł."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 14",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 7 ust. 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 16 ust. 2",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Dodano zastrzeżenie „o ile nie umówiono się inaczej” przy art. 824¹ § 1 k.c. Odpowiedź bez zmian."
+  },
+  {
+   "id": "q_000998",
+   "finalOptionId": "o3",
+   "explanation": {
+    "summary": "Franszyza integralna wyłącza odpowiedzialność tylko za szkody nie większe niż ustalony próg; gdy szkoda go przekracza, odszkodowanie wypłaca się w pełnej wysokości, bez potrącenia.",
+    "whyCorrect": "Franszyza integralna to ustalona kwota, do której ubezpieczyciel nie odpowiada, a po jej przekroczeniu wypłaca należne odszkodowanie w całości – tak definiuje ją § 2 pkt 4 OWU sprzętu elektronicznego TUW „TUW” (WU-27.02). Te same OWU stosują ją w § 5 ust. 6: towarzystwo nie odpowiada za szkody, których wartość nie przekracza 400 zł. W pytaniu szkoda częściowa wynosi 1.500 zł, czyli przekracza próg 300 zł. Franszyzy integralnej się więc nie odejmuje i odszkodowanie wynosi pełne 1.500 zł. Tym różni się ona od franszyzy redukcyjnej, którą odejmuje się od każdego odszkodowania (§ 2 pkt 5 tych OWU).",
+    "whyOthersWrong": {
+     "o1": "300 zł to wysokość progu franszyzy, a nie odszkodowanie. Próg decyduje tylko o tym, czy ubezpieczyciel w ogóle płaci, a nie o kwocie wypłaty.",
+     "o2": "Tak wyglądałoby rozliczenie przy franszyzie redukcyjnej, którą odejmuje się od każdego odszkodowania (1.500 − 300). Franszyza integralna po przekroczeniu progu niczego nie pomniejsza.",
+     "o4": "Franszyzy nigdy nie dolicza się do odszkodowania. O ile nie umówiono się inaczej, odszkodowanie nie może też przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), która wynosi 1.500 zł."
+    },
+    "sources": [
+     {
+      "act": "TUW „TUW” – Ogólne warunki ubezpieczenia sprzętu elektronicznego WU-27.02 (uchwała Zarządu nr 141/25 z 16 kwietnia 2025 r., dla umów od 17 kwietnia 2025 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 4 i 5",
+      "url": "https://tuw.pl/wp-content/uploads/2025/04/WU-27.02-1.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUW „TUW” – Ogólne warunki ubezpieczenia sprzętu elektronicznego WU-27.02 (uchwała Zarządu nr 141/25 z 16 kwietnia 2025 r., dla umów od 17 kwietnia 2025 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 6",
+      "url": "https://tuw.pl/wp-content/uploads/2025/04/WU-27.02-1.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Dodano zastrzeżenie „o ile nie umówiono się inaczej” przy art. 824¹ § 1 k.c.; OWU TUW WU-27.01 zastąpiono aktualnym WU-27.02 (§ 2 pkt 4–5, § 5 ust. 6); usunięto nieużyte źródło InterRisk. Odpowiedź bez zmian."
+  },
+  {
+   "id": "q_001023",
+   "finalOptionId": "o1",
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu odszkodowanie zmniejsza się w stosunku sumy ubezpieczenia do wartości mienia, a następnie pomniejsza o procentowy udział własny.",
+    "whyCorrect": "Budynek ubezpieczono na 12 mln zł, a jego wartość odtworzeniowa (koszt odbudowy w tym samym standardzie) wynosi 16 mln zł, więc suma ubezpieczenia pokrywa tylko 75% wartości. Zgodnie z zasadą proporcji odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia w dniu szkody (np. § 16 ust. 2 OWU Chubb, § 28 OWU Generali): 8 mln × 12/16 = 6 mln zł. Udział własny 5% to określona procentowo część, o którą pomniejsza się wyliczone odszkodowanie – działa jak procentowa franszyza redukcyjna (por. § 2 ust. 18 i § 16 ust. 5 OWU Chubb). 6 mln − 5% (0,3 mln) = 5,7 mln zł. Ten sam wynik daje odjęcie 5% od szkody przed zastosowaniem proporcji: (8 − 0,4) × 12/16 = 5,7 mln zł.",
+    "whyOthersWrong": {
+     "o2": "To odszkodowanie po zastosowaniu proporcji, ale bez potrącenia udziału własnego 5%, który zgodnie z umową pomniejsza wypłatę.",
+     "o3": "Tu odjęto udział własny (8 mln − 5%), ale pominięto niedoubezpieczenie: suma ubezpieczenia 12 mln zł jest niższa od wartości budynku 16 mln zł, więc odszkodowanie trzeba jeszcze zmniejszyć proporcjonalnie.",
+     "o4": "To pełna wysokość szkody – pomija zarówno niedoubezpieczenie, jak i udział własny."
+    },
+    "sources": [
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 16 ust. 2 i 5",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 18",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 28",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Ujednoznaczniono podstawę naliczania udziału własnego; usunięto mylący przykład „10% wartości szkody” z OWU sprzętu elektronicznego Generali i jego źródło. Odpowiedź bez zmian."
+  },
+  {
+   "id": "q_001073",
+   "finalOptionId": "o2",
+   "explanation": {
+    "summary": "Gdy suma ubezpieczenia jest niższa od wartości mienia, odszkodowanie za szkodę częściową zmniejsza się w stosunku sumy ubezpieczenia do wartości mienia (zasada proporcji).",
+    "whyCorrect": "Budynek ubezpieczono na 20 mln zł w wartości odtworzeniowej (czyli według kosztu odbudowy w tym samym standardzie), a w toku likwidacji szkody (ustalania jej przez ubezpieczyciela) jego wartość oszacowano na 32 mln zł, więc wystąpiło niedoubezpieczenie. W ubezpieczeniu od ognia i innych zdarzeń losowych OWU przewidują wtedy zasadę proporcji: odszkodowanie zmniejsza się w takiej proporcji, w jakiej w dniu szkody suma ubezpieczenia pozostaje do wartości przedmiotu (np. § 27 OWU od ognia i innych zdarzeń losowych Generali). Odszkodowanie wynosi więc 8 mln × 20/32 = 5 mln zł. Szkoda jest częściowa i niższa od sumy ubezpieczenia, więc suma ubezpieczenia – która, jeżeli nie umówiono się inaczej, stanowi górną granicę odpowiedzialności (art. 824 § 1 k.c.) – nie ogranicza tu dodatkowo wypłaty.",
+    "whyOthersWrong": {
+     "o1": "Ta kwota nie wynika z prawidłowej proporcji: stosunek sumy ubezpieczenia do wartości budynku (20/32, czyli 62,5%) zastosowany do szkody 8 mln zł daje 5 mln zł, a nie 2 mln zł.",
+     "o3": "To pełna wysokość szkody. Taką kwotę wypłacono by, gdyby suma ubezpieczenia odpowiadała wartości budynku; przy niedoubezpieczeniu zasada proporcji obniża odszkodowanie.",
+     "o4": "O ile nie umówiono się inaczej, odszkodowanie nie może być wyższe od poniesionej szkody (art. 824¹ § 1 k.c.), a szkoda wynosi 8 mln zł."
+    },
+    "sources": [
+     {
+      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia od ognia i innych zdarzeń losowych (obowiązują od 20 stycznia 2022 r.)",
+      "slug": null,
+      "provision": "§ 27",
+      "url": "https://www.generali.pl/media/OWU_mienia_od_ognia_i_innych_zdarzen_losowych_od_20_01_2022_151b441cfe.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824¹ § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "changes": "Dodano zastrzeżenie „o ile nie umówiono się inaczej” przy art. 824 § 1 i art. 824¹ § 1 k.c. Odpowiedź bez zmian."
+  }
+ ]
+}

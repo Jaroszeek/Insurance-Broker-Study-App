@@ -1,0 +1,85 @@
+{
+ "batch": 134,
+ "results": [
+  {
+   "id": "q_001278",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "(1) PZU: pominięto warunek z pkt 2 lit. b klauzuli (średnia miesięczna wartość zapasów co najmniej 300 000 zł); tekst sugeruje, że wystarczy zmienność wartości. (2) Sumy zmienne podane jako pewny system typowy, choć w PZU (§ 7 ust. 1 pkt 1 lit. b) środki obrotowe idą co do zasady na sumy stałe, a zmienne to klauzula dodatkowa; Generali: opcja ('mogą zostać'). (3) Zdanie, że stan zapasów zmienia się z dnia na dzień, przypisane § 2 pkt 13 OWU Chubb, który tego nie mówi. (4) 'Takiego systemu nie ma' dla 'solidarnie na sumy stałe' oparte tylko na OWU Chubb i art. 366 KC - zbyt kategoryczne.",
+   "suggestedFix": "Napisać, że sumy zmienne to system przewidziany specjalnie dla środków obrotowych o zmiennej wartości, ale w wielu OWU jest to opcja/klauzula, a domyślnie stosuje się sumy stałe; w PZU dodać warunek 300 000 zł; § 2 pkt 13 cytować tylko dla definicji; o3: 'cytowane OWU nie znają takiego systemu'. Status: do sprawdzenia."
+  },
+  {
+   "id": "q_001289",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "o3: kolizja dwóch pojazdów to również chwila powstania szkody, więc także pasuje do loss occurrence. Twierdzenie, że odpowiada raczej regule z art. 822 § 2 KC, jest mylące (§ 2 to trigger zdarzenia, § 3 'szkody powstałe' też obejmuje kolizję). Wyższość mostu wynika tylko z rozdzielenia przyczyny i szkody w czasie, a tekst przedstawia to jako pewne.",
+   "suggestedFix": "o3: 'Przy kolizji zdarzenie i szkoda następują jednocześnie, więc polisę wskazałby tak samo trigger zdarzenia (art. 822 § 2 KC), jak i szkody powstałej (§ 3). Nie jest to błędny przykład powstania szkody, ale nie pokazuje, czym loss occurrence różni się od innych triggerów; most to pokazuje.'"
+  },
+  {
+   "id": "q_001301",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001314",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001329",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Tekst nie zaznacza, że ochrona dotyczy kradzieży z włamaniem lub rabunku (kradzież zwykła jest zwykle wyłączona); o1 wspomina o wyłączeniu tylko ogólnie.",
+   "suggestedFix": "Dodać: 'zakładając, że chodzi o kradzież objętą ochroną, np. z włamaniem'."
+  },
+  {
+   "id": "q_001330",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001342",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001360",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001386",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": true,
+   "problems": "(1) 'Zużycie techniczne uwzględnia się dopiero przy wartości rzeczywistej albo przy rezygnacji z naprawy' jest nieprawdziwe jako reguła: Compensa Firma (§ 7, § 39) i Generali (§ 9 ust. 1 pkt 3) nie dopuszczają/nie stosują wartości odtworzeniowej przy zużyciu ponad 50%, a tu zużycie wynosi 10 x 10% = 100%. (2) Pytanie nie mówi, że maszynę ubezpieczono w wartości odtworzeniowej; to założenie, a tekst przedstawia je i wynik jako pewne ('jest tylko pułapką').",
+   "suggestedFix": "Napisać wprost, że odpowiedź zakłada ubezpieczenie w wartości odtworzeniowej bez limitu zużycia (tak OWU ognia Chubb i PZU); wiele OWU przy zużyciu ponad 50% wypłaca tylko wartość rzeczywistą. Usunąć 'dopiero' i 'tylko pułapką'. Status: do sprawdzenia."
+  },
+  {
+   "id": "q_001388",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'a odrębnym rodzajem jest ubezpieczenie odpowiedzialności cywilnej' - błąd: OC jest rodzajem ubezpieczenia majątkowego (art. 822 leży w dziale o ubezpieczeniach majątkowych KC), a nie odrębnym rodzajem obok niego.",
+   "suggestedFix": "'...interes majątkowy, który nie jest sprzeczny z prawem i daje się ocenić w pieniądzu; szczególnym rodzajem ubezpieczenia majątkowego jest ubezpieczenie odpowiedzialności cywilnej (art. 822 § 1 KC).'"
+  }
+ ]
+}

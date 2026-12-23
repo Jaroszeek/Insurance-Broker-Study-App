@@ -1,0 +1,552 @@
+{
+ "batch": 174,
+ "questions": [
+  {
+   "id": "q_001661",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych KNF na 31 grudnia 2021 r. jedynym zakładem ubezpieczeń na życie prowadzącym reasekurację czynną (czyli przyjmującym ryzyko do reasekuracji od innych ubezpieczycieli) był AVIVA TUnŻ S.A.",
+    "whyCorrect": "Reasekuracja czynna oznacza, że zakład ubezpieczeń sam występuje w roli reasekuratora i przejmuje część ryzyka od innego ubezpieczyciela. W Biuletynie Kwartalnym KNF „Rynek ubezpieczeń 4/2021” (część A, tablica A.2 „Zakłady ubezpieczeń na życie według prowadzonej działalności”, stan na 31.12.2021) kolumna „Reasekuracja czynna” jest zaznaczona wyłącznie przy AVIVA TUnŻ S.A., a w wierszu „Razem” tej kolumny KNF podaje liczbę 1. Wszystkie pozostałe zakłady działu I prowadziły tylko działalność bezpośrednią, czyli same zawierały umowy z klientami. W biuletynie rocznym KNF za 2021 r. (tablica II.2) ten sam zakład figuruje już pod nazwą TU Allianz Życie Polska S.A., bo 1 lipca 2022 r. Aviva TUnŻ przejęła dawną TU Allianz Życie Polska i przyjęła jej nazwę; na koniec 2021 r. spółka nazywała się jednak AVIVA TUnŻ S.A.",
+    "whyOthersWrong": {
+     "o1": "Zakład, który na koniec 2021 r. nosił nazwę TU Allianz Życie Polska S.A., nie ma w tablicy KNF zaznaczonej reasekuracji czynnej – prowadził tylko działalność bezpośrednią. Nazwę tę dopiero od lipca 2022 r. nosi dawna Aviva TUnŻ, czyli zakład, który faktycznie prowadził reasekurację czynną.",
+     "o2": "PZU Życie S.A. jest największym ubezpieczycielem na życie, ale według tablicy KNF na koniec 2021 r. prowadził wyłącznie działalność bezpośrednią (grupy 1–5), bez reasekuracji czynnej.",
+     "o3": "Metlife TUnŻiR S.A. (od sierpnia 2022 r. NNLife TUnŻiR S.A.) ma w nazwie słowo „reasekuracji”, lecz według danych KNF na koniec 2021 r. reasekuracji czynnej nie prowadził – zaznaczono u niego tylko działalność bezpośrednią."
+    },
+    "sources": [
+     {
+      "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, część A – Informacje o zakładach ubezpieczeń (plik A_informacje_IVQ2021.xlsx)",
+      "slug": null,
+      "provision": "tablica A.2 „Zakłady ubezpieczeń na życie według prowadzonej działalności”, stan na 31.12.2021, kolumna „Reasekuracja czynna”",
+      "url": "https://www.knf.gov.pl/publikacje_i_opracowania/dane_statystyczne?articleId=77507&p_id=18",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Biuletyn roczny. Rynek ubezpieczeń 2021, część II – Informacje o krajowych zakładach ubezpieczeń (plik II_informacje_ZU_2021_79445.xlsx)",
+      "slug": null,
+      "provision": "tablica II.2 „Zakłady ubezpieczeń na życie według prowadzonej działalności” wraz z przypisem o połączeniu Aviva TUnŻ S.A. z TU Allianz Życie Polska S.A. (wpis do KRS 01.07.2022)",
+      "url": "https://www.knf.gov.pl/publikacje_i_opracowania/dane_statystyczne?articleId=79449&p_id=18",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001676",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Polskie Biuro Ubezpieczycieli Komunikacyjnych (PBUK) ma z mocy ustawy osobowość prawną, a jego siedzibą jest Warszawa.",
+    "whyCorrect": "Zgodnie z art. 120 ust. 1 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych PBUK jest instytucją wykonującą zadania określone w tej ustawie. Art. 120 ust. 2 wprost stanowi: „Biuro ma osobowość prawną. Siedzibą Biura jest miasto stołeczne Warszawa.” Osobowość prawna oznacza, że Biuro samo, we własnym imieniu, nabywa prawa, zaciąga zobowiązania oraz może pozywać i być pozywane. Członkami Biura są obowiązkowo zakłady ubezpieczeń wykonujące w Polsce ubezpieczenie OC posiadaczy pojazdów mechanicznych (art. 121 ust. 1 i 4). Do zadań PBUK należy m.in. wystawianie dokumentów ubezpieczeniowych ważnych w innych państwach oraz likwidacja szkód spowodowanych w Polsce przez pojazdy zarejestrowane za granicą (art. 122 ust. 1).",
+    "whyOthersWrong": {
+     "o1": "PBUK nie jest spółką, a tym bardziej spółką z udziałem Skarbu Państwa: to ustawowa instytucja, której członkami są zakłady ubezpieczeń prowadzące ubezpieczenie OC komunikacyjne (art. 121 ust. 1), a przynależność do niej jest dla nich obowiązkowa (art. 121 ust. 4).",
+     "o3": "Ustawa wskazuje jedynie, że siedzibą Biura jest Warszawa (art. 120 ust. 2), i nie przewiduje żadnej sieci 15 oddziałów regionalnych – ta liczba nie ma oparcia w przepisach.",
+     "o4": "PBUK nie jest fundacją: nie powstaje z woli fundatora ani z wydzielonego przez niego majątku, lecz jest utworzoną ustawą instytucją zrzeszającą ubezpieczycieli OC komunikacyjnego (art. 120–121 ustawy)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 120 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 121 ust. 1 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 122 ust. 1 pkt 1 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001677",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "key_disputed",
+   "statusNote": "Klucz KNF wygląda na błędny, choć przepisy się nie zmieniły. Wyjaśnienie opisuje odpowiedź zgodną z przepisami.",
+   "reviewNote": "Pytanie statystyczne, nie prawne – prawo się nie zmieniło. Odczyt KNF (pobrane xlsx, 2026-12-19): tabl. A.1 (4/2021) – prowadzące działalność 25, SA 23, TUW 2 (tak samo „posiadające zezwolenie”); rocznik 2021 tabl. II.1 – prowadzące działalność SA 23, TUW 2; „posiadające zezwolenie” SA 24 + TUW 2 przy sumie 25 (wewnętrzna niespójność tablicy KNF), ale nadal nie 28. Dział II (tabl. A.12): 30 zakładów, SA 23, TUW 7. Żadna opcja (32/28/27/26) nie odpowiada danym KNF, więc klucz (28) wygląda na błędny. Skan/OCR: oba wystąpienia (2023-05-09 zestaw I nr 44, zestaw II nr 27) mają opcje 32/28/27/26 i klucz B – to nie błąd odczytu. finalOptionId pozostawiono przy kluczu KNF (o2), bo żadna opcja nie jest poprawna, a wybór 26 przez piszącego to tylko „wartość najbliższa”, bez źródła; aplikacja i tak zalicza klucz KNF przy statusie key_disputed, a wyjaśnienie podaje faktyczne dane (23). Możliwe źródło klucza (przypuszczenie): klucz q_001629 przyjmuje 30 zakładów na życie na koniec 2021 r. (faktycznie 30 to liczba zakładów działu II); 30 − 2 TUW = 28. Do decyzji użytkownika: rozważyć wyłączenie pytania z egzaminu losowego. Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu.",
+   "explanation": {
+    "summary": "Według opublikowanych danych KNF na 31 grudnia 2021 r. w formie spółki akcyjnej działały 23 krajowe zakłady ubezpieczeń na życie (na 25 wszystkich), więc żadna z podanych liczb nie zgadza się z tymi danymi, choć klucz KNF wskazuje 28.",
+    "whyCorrect": "Klucz KNF do egzaminu z 9 maja 2023 r. wskazuje liczbę 28 i tę odpowiedź aplikacja zalicza, ale opublikowane dane KNF jej nie potwierdzają. W Biuletynie Kwartalnym KNF „Rynek ubezpieczeń 4/2021” (tablica A.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2021) wykazano 25 zakładów ubezpieczeń na życie, czyli zakładów działu I, z czego 23 to spółki akcyjne, a 2 to towarzystwa ubezpieczeń wzajemnych (TUW – zakład, którego właścicielami są jego członkowie, a nie akcjonariusze): Polski Gaz TUW na Życie i TUW Rejent-Life. Biuletyn roczny KNF za 2021 r. (tablica II.1) podaje dla zakładów prowadzących działalność te same liczby: 25 zakładów, w tym 23 spółki akcyjne. Liczby 28 nie ma w żadnej z tych tablic; nie jest to też liczba spółek akcyjnych w dziale II (ubezpieczenia majątkowe i pozostałe osobowe), bo tam również było ich 23 (tablica A.12). Jeśli pytanie pojawi się na egzaminie w tym brzmieniu, klucz KNF uznaje 28, ale faktyczny stan rynku to 23 spółki akcyjne wśród 25 zakładów na życie.",
+    "whyOthersWrong": {
+     "o1": "Liczba 32 przekracza nawet łączną liczbę wszystkich zakładów ubezpieczeń na życie na koniec 2021 r. (25 według tablicy A.1 KNF), więc spółek akcyjnych nie mogło być tyle. To odwrócone cyfry faktycznej liczby 23 – łatwo o taką pomyłkę.",
+     "o3": "Liczba 27 jest większa niż łączna liczba 25 zakładów na życie na koniec 2021 r., a według KNF spółek akcyjnych było wśród nich 23. Tej liczby nie wskazuje też klucz KNF.",
+     "o4": "Liczba 26 również przekracza liczbę wszystkich zakładów działu I na koniec 2021 r. (25) i nie zgadza się z danymi KNF (23 spółki akcyjne). Jest najbliżej faktycznych danych, ale klucz KNF jej nie uznaje."
+    },
+    "sources": [
+     {
+      "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, część A – Informacje o zakładach ubezpieczeń (plik A_informacje_IVQ2021.xlsx)",
+      "slug": null,
+      "provision": "tablica A.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2021, wiersze „Zakłady prowadzące działalność” i „Zakłady posiadające zezwolenie”, kolumny „Spółka akcyjna” (23) i „TUW” (2)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, część A – Informacje o zakładach ubezpieczeń (plik A_informacje_IVQ2021.xlsx)",
+      "slug": null,
+      "provision": "tablica A.12 „Zakłady ubezpieczeń pozostałych osobowych i majątkowych według kryteriów agregacji”, stan na 31.12.2021, wiersz „Zakłady prowadzące działalność”, kolumny „Spółka akcyjna” (23) i „TUW” (7)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ2021.xlsx",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Biuletyn roczny. Rynek ubezpieczeń 2021, część II – Informacje o krajowych zakładach ubezpieczeń (plik II_informacje_ZU_2021_79445.xlsx)",
+      "slug": null,
+      "provision": "tablica II.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, stan na 31.12.2021, wiersz „Zakłady prowadzące działalność”, kolumna „Spółka akcyjna” (23)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/II_informacje_ZU_2021_79445.xlsx",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": "key_disputed",
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Dane KNF potwierdzone (A.1: 23 SA z 25; II.1: 23 prowadzące, 24 z zezwoleniem): żadna opcja nie odpowiada danym, klucz 28 nie ma oparcia. Drobne: zdanie w o1 o 'odwróconych cyfrach, łatwo o taką pomyłkę' to niepoparta spekulacja."
+    }
+   }
+  },
+  {
+   "id": "q_001686",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "IDD (Insurance Distribution Directive) to dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 w sprawie dystrybucji ubezpieczeń.",
+    "whyCorrect": "Skrót IDD pochodzi od angielskiej nazwy Insurance Distribution Directive, czyli dyrektywy o dystrybucji ubezpieczeń. Chodzi o dyrektywę Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (wersja przekształcona); dyrektywa to akt prawa UE, który państwa członkowskie muszą wdrożyć do swoich przepisów. Zgodnie z jej art. 1 ust. 1 ustanawia ona zasady podejmowania i prowadzenia działalności w zakresie dystrybucji produktów ubezpieczeniowych i reasekuracyjnych w Unii, czyli reguły dla agentów, brokerów i zakładów ubezpieczeń oferujących ubezpieczenia. W Polsce wdrożyła ją ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń, co wskazuje odnośnik 1 pkt 1 do tytułu tej ustawy.",
+    "whyOthersWrong": {
+     "o1": "IDD nie dotyczy funduszy gwarancyjnych ubezpieczycieli – reguluje dystrybucję ubezpieczeń, czyli sposób ich oferowania i sprzedaży klientom (art. 1 ust. 1 dyrektywy 2016/97).",
+     "o3": "Wypłacalność ubezpieczycieli reguluje inna dyrektywa – 2009/138/WE w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej, zwana Wypłacalność II (Solvency II), a nie IDD.",
+     "o4": "IDD nie jest ani „propozycją”, ani regulacją klauzul abuzywnych (niedozwolonych postanowień umownych): to dyrektywa o dystrybucji ubezpieczeń przyjęta 20 stycznia 2016 r."
+    },
+    "sources": [
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (wersja przekształcona)",
+      "slug": "dyrektywa_idd",
+      "provision": "tytuł oraz art. 1 ust. 1",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "odnośnik 1 pkt 1 do tytułu ustawy",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE z dnia 25 listopada 2009 r. w sprawie podejmowania i prowadzenia działalności ubezpieczeniowej i reasekuracyjnej (Wypłacalność II)",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "tytuł",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001688",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych PIU składka przypisana brutto z ubezpieczeń działu II (pozostałych osobowych i majątkowych) stanowiła w 2021 r. około 68% wszystkich składek w Polsce.",
+    "whyCorrect": "Składka przypisana brutto to suma składek należnych z umów ubezpieczenia za dany okres, przed odliczeniem części przekazanej reasekuratorom. Według Polskiej Izby Ubezpieczeń (Raport roczny PIU 2021 oraz arkusz „4.1.1 Składka” w pliku „Statystyki 2021”) w 2021 r. składka przypisana brutto w dziale II wyniosła ok. 47,1 mld zł, w dziale I (ubezpieczenia na życie) ok. 22,1 mld zł, a łącznie ok. 69,2 mld zł. Udział działu II to 47 094 875 tys. zł / 69 222 365 tys. zł ≈ 68,0%, czyli po zaokrągleniu 68%. Zgodne są z tym dane KNF, według których zakłady działu I zebrały ok. 32% składki przypisanej brutto całego sektora (biuletyn roczny KNF 2021, tablica II.6).",
+    "whyOthersWrong": {
+     "o1": "72% to za dużo – przy składce działu II ok. 47,1 mld zł i składce ogółem ok. 69,2 mld zł udział ten wynosił ok. 68%.",
+     "o3": "54% wyraźnie zaniża udział działu II; oznaczałoby to, że ubezpieczenia na życie mają prawie połowę rynku, a w 2021 r. miały tylko ok. 32% (22,1 mld zł z 69,2 mld zł).",
+     "o4": "39% byłoby możliwe tylko wtedy, gdyby dział II był mniejszy od działu I, a w 2021 r. było odwrotnie: dział II zebrał ok. 47,1 mld zł, a dział I ok. 22,1 mld zł."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, Statystyki 2021 (plik Statystyki-2021.xlsx do Raportu rocznego PIU 2021)",
+      "slug": null,
+      "provision": "arkusz „4.1.1 Składka” – składka przypisana brutto w 2021 r.: Dział I, Dział II, Ogółem",
+      "url": "https://piu.org.pl/wp-content/uploads/2022/08/Statystyki-2021.xlsx",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny PIU 2021",
+      "slug": null,
+      "provision": "rozdział 3 „Analiza rynku ubezpieczeń” – składki przypisane brutto Działu I (22,1 mld PLN) i Działu II (47,1 mld PLN) w 2021 r.",
+      "url": "https://piu.org.pl/wp-content/uploads/2023/01/Raport-roczny-PIU-2021.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Biuletyn roczny. Rynek ubezpieczeń 2021, część II – Informacje o krajowych zakładach ubezpieczeń",
+      "slug": null,
+      "provision": "tablica II.6 „Struktura składki przypisanej brutto zakładów ubezpieczeń na życie” – udział działu I w składce ogółem w 2021 r.",
+      "url": "https://www.knf.gov.pl/publikacje_i_opracowania/dane_statystyczne?articleId=79449&p_id=18",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001700",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych PIU składka przypisana brutto z ubezpieczeń działu II (pozostałych osobowych i majątkowych) stanowiła w 2021 r. około 68% wszystkich składek w Polsce.",
+    "whyCorrect": "Składka przypisana brutto to suma składek należnych z umów ubezpieczenia za dany okres, przed odliczeniem części przekazanej reasekuratorom. Według Polskiej Izby Ubezpieczeń (Raport roczny PIU 2021 oraz arkusz „4.1.1 Składka” w pliku „Statystyki 2021”) w 2021 r. składka przypisana brutto w dziale II wyniosła ok. 47,1 mld zł, w dziale I (ubezpieczenia na życie) ok. 22,1 mld zł, a łącznie ok. 69,2 mld zł. Udział działu II to 47 094 875 tys. zł / 69 222 365 tys. zł ≈ 68,0%, czyli po zaokrągleniu 68%. Zgodne są z tym dane KNF, według których zakłady działu I zebrały ok. 32% składki przypisanej brutto całego sektora (biuletyn roczny KNF 2021, tablica II.6).",
+    "whyOthersWrong": {
+     "o1": "72% to za dużo – przy składce działu II ok. 47,1 mld zł i składce ogółem ok. 69,2 mld zł udział ten wynosił ok. 68%.",
+     "o3": "54% wyraźnie zaniża udział działu II; oznaczałoby to, że ubezpieczenia na życie mają prawie połowę rynku, a w 2021 r. miały tylko ok. 32% (22,1 mld zł z 69,2 mld zł).",
+     "o4": "39% byłoby możliwe tylko wtedy, gdyby dział II był mniejszy od działu I, a w 2021 r. było odwrotnie: dział II zebrał ok. 47,1 mld zł, a dział I ok. 22,1 mld zł."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, Statystyki 2021 (plik Statystyki-2021.xlsx do Raportu rocznego PIU 2021)",
+      "slug": null,
+      "provision": "arkusz „4.1.1 Składka” – składka przypisana brutto w 2021 r.: Dział I, Dział II, Ogółem",
+      "url": "https://piu.org.pl/wp-content/uploads/2022/08/Statystyki-2021.xlsx",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny PIU 2021",
+      "slug": null,
+      "provision": "rozdział 3 „Analiza rynku ubezpieczeń” – składki przypisane brutto Działu I (22,1 mld PLN) i Działu II (47,1 mld PLN) w 2021 r.",
+      "url": "https://piu.org.pl/wp-content/uploads/2023/01/Raport-roczny-PIU-2021.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Biuletyn roczny. Rynek ubezpieczeń 2021, część II – Informacje o krajowych zakładach ubezpieczeń",
+      "slug": null,
+      "provision": "tablica II.6 „Struktura składki przypisanej brutto zakładów ubezpieczeń na życie” – udział działu I w składce ogółem w 2021 r.",
+      "url": "https://www.knf.gov.pl/publikacje_i_opracowania/dane_statystyczne?articleId=79449&p_id=18",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001703",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy postępowanie przed Rzecznikiem Finansowym nie kończy się polubownie, z jego przebiegu sporządza się protokół, a Rzecznik sporządza opinię z oceną prawną stanu faktycznego (od 2023 r. na wniosek strony).",
+    "whyCorrect": "Pozasądowe postępowanie przed Rzecznikiem Finansowym służy polubownemu rozwiązaniu sporu klienta z podmiotem rynku finansowego (art. 35 i art. 39 ustawy o rozpatrywaniu reklamacji…), więc Rzecznik nie rozstrzyga sporu władczo. Z przebiegu postępowania sporządza się protokół z informacją m.in. o sposobie zakończenia sporu, którego odpis doręcza się stronom w ciągu 7 dni (art. 41 ust. 1). Według art. 40 ust. 1 w razie braku polubownego zakończenia postępowania Rzecznik na wniosek strony sporządza opinię, zawierającą w szczególności ocenę prawną stanu faktycznego (wymóg wniosku obowiązuje od 1 stycznia 2023 r.). Wniosek składa się w terminie 14 dni od doręczenia protokołu (art. 40 ust. 2), a opinia powstaje w ciągu 30 dni od wpływu wniosku, z możliwością przedłużenia o 30 dni w postępowaniach szczególnie skomplikowanych pod względem prawnym lub o obszernym materiale dowodowym (art. 40 ust. 4). Odpowiedź o protokole i opinii jest więc najbliższa ustawie, choć słowa o załączaniu opinii odpowiadają przepisom sprzed 2023 r. – dziś przepisy nie przewidują dołączania opinii do protokołu.",
+    "whyOthersWrong": {
+     "o1": "Rzecznik Finansowy nie wydaje w tym postępowaniu decyzji administracyjnej rozstrzygającej spór – postępowanie ma charakter polubowny, a przy braku porozumienia kończy się protokołem i ewentualnie opinią (art. 40–41 ustawy).",
+     "o3": "Brak polubownego zakończenia sporu nie prowadzi do umorzenia postępowania: ustawa przewiduje wtedy sporządzenie protokołu z przebiegu postępowania (art. 41 ust. 1) i – na wniosek strony – opinii Rzecznika (art. 40 ust. 1).",
+     "o4": "Rzecznik nie przekazuje sprawy Komisji Nadzoru Finansowego; spór kończy się w ramach jego własnego postępowania protokołem, który jest dokumentem urzędowym (art. 41 ust. 2), oraz ewentualnie opinią (art. 40)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 40 ust. 1, 2 i 4",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 41 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 35 i art. 39",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 1 grudnia 2022 r. o zmianie ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o Rzeczniku Finansowym oraz niektórych innych ustaw (Dz.U. 2022 poz. 2640)",
+      "slug": null,
+      "provision": "art. 1 pkt 18 i 19, art. 40",
+      "url": "https://eli.gov.pl/eli/DU/2022/2640",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Obwieszczenie Marszałka Sejmu RP z dnia 17 listopada 2021 r. – tekst jednolity ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego i o Rzeczniku Finansowym (Dz.U. 2022 poz. 187), brzmienie sprzed 1.01.2023",
+      "slug": null,
+      "provision": "art. 40 oraz art. 41 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2022/187",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001714",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przed zawarciem umowy ubezpieczenia na życie z ubezpieczeniowym funduszem kapitałowym agent i broker muszą dodatkowo poinformować klienta o wysokości wskaźnika kosztów dystrybucji związanych z proponowaną umową.",
+    "whyCorrect": "Grupa 3 działu I załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej to ubezpieczenia na życie związane z ubezpieczeniowym funduszem kapitałowym (UFK – funduszem, w który inwestowana jest część składki) oraz ubezpieczenia, w których świadczenie zależy od indeksów lub innych wartości bazowych. Dla agenta ubezpieczeniowego art. 22 ust. 2 ustawy o dystrybucji ubezpieczeń stanowi, że przed zawarciem takiej umowy „informuje klienta również o wysokości wskaźnika kosztów dystrybucji związanych z proponowaną umową”, a identyczny obowiązek brokera ubezpieczeniowego przewiduje art. 32 ust. 2 tej ustawy. Wskaźnik kosztów dystrybucji to wyrażony procentowo iloraz przyjętych przy tworzeniu produktu kosztów akwizycji (pozyskania umowy) dla danej umowy oraz sumy należnych składek z tej umowy w rekomendowanym minimalnym okresie jej trwania (art. 3 ust. 1 pkt 21). Słowo „również” oznacza, że jest to informacja dodatkowa wobec ogólnych obowiązków informacyjnych agenta (art. 22 ust. 1) i brokera (art. 32 ust. 1).",
+    "whyOthersWrong": {
+     "o1": "Obowiązek informowania o posiadanych akcjach lub udziałach zakładu ubezpieczeń dotyczy każdej umowy, nie tylko ubezpieczeń z UFK, i odnosi się do pakietu uprawniającego co najmniej do 10% głosów, a nie 5% (art. 22 ust. 4 dla agenta, art. 32 ust. 1 pkt 5 dla brokera).",
+     "o3": "Ustawa o dystrybucji ubezpieczeń nie nakłada obowiązku informowania klienta o wpisie do rejestru dłużników; agent podaje natomiast klientowi numer wpisu do rejestru agentów (art. 22 ust. 1 pkt 4).",
+     "o4": "Ustawa nie zna kategorii „agenta oferującego ubezpieczenia równoległe” – mówi o agencie oferującym ubezpieczenia uzupełniające, a informację o tym, że jest się takim agentem, przekazuje się przed zawarciem każdej umowy (art. 22 ust. 1 pkt 3), a nie dodatkowo przy umowach z UFK."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 22 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 32 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 21",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 22 ust. 1 pkt 3 i 4, art. 22 ust. 4, art. 32 ust. 1 pkt 5",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział I, grupa 3",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Drobne: summary wymienia tylko ubezpieczenia z UFK, a grupa 3 obejmuje też świadczenia oparte o indeksy lub inne wartości bazowe (whyCorrect to uzupełnia). Art. 3 ust. 1 pkt 21, art. 22 ust. 1, 2, 4, art. 32 ust. 1 pkt 5 i ust. 2 oraz odpowiedź o2 zweryfikowane."
+    }
+   }
+  },
+  {
+   "id": "q_001719",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych KNF na koniec 2021 r. działalność prowadziło 16 zakładów ubezpieczeń pozostałych osobowych i majątkowych (dział II) z przeważającym udziałem kapitału zagranicznego.",
+    "whyCorrect": "W Biuletynie Kwartalnym KNF „Rynek ubezpieczeń 4/2021” (część A, tablica A.12 „Zakłady ubezpieczeń pozostałych osobowych i majątkowych według kryteriów agregacji”, stan na 31.12.2021) w wierszu „Zakłady prowadzące działalność” podano 30 zakładów, w tym 14 z przeważającym kapitałem krajowym i 16 z przeważającym kapitałem zagranicznym. Przeważający udział oznacza tu ponad 50% kapitału zakładowego (objaśnienie pod tablicą KNF). Te same liczby zawiera tablica II.14 biuletynu rocznego KNF za 2021 r. W wierszu „Zakłady posiadające zezwolenie” KNF podaje 17, bo dolicza zakład z zezwoleniem, który nie prowadził już działalności (D.A.S. TU Ochrony Prawnej S.A. w likwidacji), ale tej liczby nie ma wśród odpowiedzi.",
+    "whyOthersWrong": {
+     "o1": "18 przekracza dane KNF – nawet po doliczeniu zakładu w likwidacji zakładów działu II z przewagą kapitału zagranicznego było 17, a prowadzących działalność 16.",
+     "o3": "14 to liczba zakładów działu II z przeważającym kapitałem krajowym na koniec 2021 r., a nie zagranicznym.",
+     "o4": "12 zaniża dane KNF: na koniec 2021 r. zakładów działu II z przewagą kapitału zagranicznego prowadzących działalność było 16."
+    },
+    "sources": [
+     {
+      "act": "KNF, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2021, część A – Informacje o zakładach ubezpieczeń (plik A_informacje_IVQ2021.xlsx)",
+      "slug": null,
+      "provision": "tablica A.12 „Zakłady ubezpieczeń pozostałych osobowych i majątkowych według kryteriów agregacji”, stan na 31.12.2021, kolumna „Przeważający zagraniczny”",
+      "url": "https://www.knf.gov.pl/publikacje_i_opracowania/dane_statystyczne?articleId=77507&p_id=18",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Biuletyn roczny. Rynek ubezpieczeń 2021, część II – Informacje o krajowych zakładach ubezpieczeń (plik II_informacje_ZU_2021_79445.xlsx)",
+      "slug": null,
+      "provision": "tablica II.14 „Zakłady ubezpieczeń pozostałych osobowych i majątkowych według kryteriów agregacji”, stan na 31.12.2021",
+      "url": "https://www.knf.gov.pl/publikacje_i_opracowania/dane_statystyczne?articleId=79449&p_id=18",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001728",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ubezpieczeniowy Fundusz Gwarancyjny musi sporządzić roczne sprawozdanie z działalności w terminie 4 miesięcy od zakończenia roku obrotowego.",
+    "whyCorrect": "Zgodnie z art. 119 ust. 1 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych Fundusz jest obowiązany, w terminie 4 miesięcy od zakończenia roku obrotowego (czyli okresu, za który się rozlicza), sporządzić roczne sprawozdanie z działalności. Sprawozdanie to podlega badaniu przez biegłego rewidenta, czyli niezależnego audytora. Następnie zatwierdza je Zgromadzenie Członków Funduszu w terminie 6 miesięcy od zakończenia roku obrotowego (art. 119 ust. 2), a zatwierdzone sprawozdanie Fundusz przedstawia m.in. ministrowi właściwemu do spraw instytucji finansowych i organowi nadzoru (art. 119 ust. 3).",
+    "whyOthersWrong": {
+     "o1": "Termin 1 miesiąca jest za krótki – art. 119 ust. 1 daje Funduszowi 4 miesiące od zakończenia roku obrotowego na sporządzenie sprawozdania, które musi jeszcze zbadać biegły rewident.",
+     "o3": "6 miesięcy to termin na zatwierdzenie sprawozdania przez Zgromadzenie Członków Funduszu (art. 119 ust. 2), a nie na jego sporządzenie.",
+     "o4": "Stwierdzenie, że UFG w ogóle nie sporządza rocznego sprawozdania z działalności, jest sprzeczne z art. 119 ust. 1, który taki obowiązek wprost nakłada."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 119 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 119 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  }
+ ]
+}

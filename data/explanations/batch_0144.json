@@ -1,0 +1,664 @@
+{
+ "batch": 144,
+ "questions": [
+  {
+   "id": "q_001397",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Klauzula Leeway łagodzi skutki niedoubezpieczenia w ubezpieczeniu na sumy stałe: ubezpieczyciel nie stosuje zasady proporcji (obniżenia odszkodowania w stosunku sumy ubezpieczenia do wartości mienia), dopóki rzeczywista wartość mienia nie przekracza umówionego procentu sumy ubezpieczenia, na przykład 120% albo 130%.",
+    "whyCorrect": "Zasada proporcji polega na zmniejszeniu odszkodowania w takim stosunku, w jakim suma ubezpieczenia pozostaje do rzeczywistej wartości mienia, i dotyczy mienia ubezpieczonego na sumy stałe, czyli w systemie, w którym suma ubezpieczenia ma odpowiadać pełnej wartości mienia (np. OWU Warty C8182 § 13 ust. 8, OWU Warty C8052 § 7 ust. 11). Klauzula Leeway jest wyjątkiem od tej zasady: według analizy Rzecznika Finansowego wskazuje się w niej dopuszczalną procentową różnicę między wartością mienia a sumą ubezpieczenia, w której granicach zakład ubezpieczeń nie stosuje zasady proporcji. Przykładowa klauzula z dokumentacji zamówienia publicznego stanowi, że proporcję stosuje się tylko do mienia, którego wartość odtworzeniowa w dniu szkody przekracza 130% sumy ubezpieczenia; podobną tolerancję 130% zawierają OWU Warty C8182 § 13 ust. 9 pkt 1. Skoro Leeway łagodzi zasadę proporcji, ma zastosowanie tam, gdzie ta zasada działa, czyli w ubezpieczeniach na sumy stałe.",
+    "whyOthersWrong": {
+     "o1": "Leeway nie wskazuje kwoty szkody, tylko dopuszczalną procentową różnicę między wartością mienia a sumą ubezpieczenia. Próg wysokości szkody, poniżej którego nie stosuje się proporcji (np. 10 000 zł w OWU PZU § 19 ust. 13 pkt 2 albo 50 000 zł w OWU Warty C8182 § 13 ust. 9 pkt 3), to odrębne postanowienie OWU.",
+     "o2": "W ubezpieczeniu na pierwsze ryzyko sumę ustala się niezależnie od pełnej wartości mienia, na poziomie przewidywanej maksymalnej szkody, i zasady proporcji w ogóle się tam nie stosuje (OWU PZU § 19 ust. 13 pkt 1). Klauzula łagodząca zasadę proporcji nie jest więc cechą tego systemu.",
+     "o3": "Tolerancję typu Leeway stosuje się także w ubezpieczeniu sprzętu elektronicznego: OWU Warty C8052 § 7 ust. 11 pkt 2 wyłączają zasadę proporcji, jeśli wartość sprzętu ubezpieczonego w wartości odtworzeniowej nie przekracza w dniu szkody 130% sumy ubezpieczenia."
+    },
+    "sources": [
+     {
+      "act": "Rzecznik Finansowy, „Ubezpieczenia w czasie inflacji” (analiza, wrzesień 2023)",
+      "slug": null,
+      "provision": "pkt 12 „Zasada proporcji – czym jest i czy może być stosowana przez zakłady ubezpieczeń?” (s. 15)",
+      "url": "https://rf.gov.pl/wp-content/uploads/2024/04/Ubezpieczenia-w-czasie-inflacji.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Załącznik nr 9 do zapytania ofertowego – Spis klauzul (dokumentacja zamówienia na ubezpieczenie mienia, opublikowana w serwisie gov.pl)",
+      "slug": null,
+      "provision": "Klauzula Leeway",
+      "url": "https://www.gov.pl/attachment/e746dd6d-3d20-47a5-8af7-3883cb56f7d0",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 38–39, § 13 ust. 8–9",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia sprzętu elektronicznego, symbol C8052 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 10–12",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 ze zmianami z uchwały nr UZ/296/2023; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 60–61, § 19 ust. 11 i 13",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź i cytaty (Warta C8182 § 13 ust. 8–9, C8052 § 7 ust. 11, PZU § 19 ust. 13) potwierdzone. Drobiazgi: w o1 zdanie 'Leeway nie wskazuje kwoty szkody' jest zbyt kategoryczne (wg notatek autora część klauzul Leeway łączy tolerancję wartości z progiem szkody); zasada proporcji w Warcie dotyczy też sum zmiennych."
+    }
+   }
+  },
+  {
+   "id": "q_001398",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy suma ubezpieczenia mienia ubezpieczonego na sumy stałe jest niższa od jego wartości (niedoubezpieczenie), odszkodowanie za szkodę częściową zmniejsza się według zasady proporcji: szkoda × suma ubezpieczenia ÷ wartość mienia.",
+    "whyCorrect": "Wyposażenie ubezpieczono na 40 000 zł według wartości odtworzeniowej (kosztu nabycia nowego mienia tego samego rodzaju), a okazało się warte 60 000 zł, więc suma pokrywa tylko 2/3 wartości (niedoubezpieczenie). Zadanie sprawdza ogólną zasadę proporcji przy braku wyłączeń: 15 000 zł × 40 000 / 60 000 = 10 000 zł. Zasada ta wynika z umowy i ogólnych warunków ubezpieczenia (OWU), np. OWU PZU mienia od wszystkich ryzyk § 19 ust. 11, które nie stosują jej tylko przy szkodzie do 10 000 zł lub niedoszacowaniu w granicach 120% sumy (ust. 13) – tu oba progi są przekroczone. Trzeba jednak pamiętać, że obecne OWU Warty C8182 (§ 13 ust. 9 pkt 3) i Generali (ust. 6.2.2 pkt 4) nie redukują szkód do 50 000 zł, więc przy takiej umowie należałoby się 15 000 zł.",
+    "whyOthersWrong": {
+     "o2": "15 000 zł to pełna wartość szkody, należna przy braku niedoubezpieczenia albo gdy umowa wyłącza proporcję (np. dla szkód do 50 000 zł w OWU Warty C8182 i Generali). Zadanie nie wspomina o takim wyłączeniu i sprawdza samą zasadę proporcji, dlatego szkodę trzeba zmniejszyć.",
+     "o3": "40 000 zł to suma ubezpieczenia, czyli górna granica odpowiedzialności, a nie kwota należna. Wypłata do pełnej sumy mogłaby wchodzić w grę tylko przy szkodzie co najmniej jej równej, a tu szkoda częściowa wynosi 15 000 zł.",
+     "o4": "60 000 zł to wartość całego wyposażenia. Taka wypłata przekraczałaby zarówno sumę ubezpieczenia (art. 824 § 1 k.c.), jak i rzeczywistą szkodę (art. 824[1] § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 ze zmianami z uchwały nr UZ/296/2023; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 11–13",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 13 ust. 8–9",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A., Ogólne Warunki Kompleksowego Ubezpieczenia Mienia (obowiązujące od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "ust. 6.2.1–6.2.2",
+      "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rzecznik Finansowy, „Ubezpieczenia w czasie inflacji” (analiza, wrzesień 2023)",
+      "slug": null,
+      "provision": "pkt 12 „Zasada proporcji – czym jest i czy może być stosowana przez zakłady ubezpieczeń?” (s. 15)",
+      "url": "https://rf.gov.pl/wp-content/uploads/2024/04/Ubezpieczenia-w-czasie-inflacji.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Obliczenie, art. 824 i 824[1] k.c. oraz PZU § 19 ust. 11-13, Warta § 13 ust. 9 pkt 3, Generali ust. 6.2.2 pkt 4 potwierdzone i ujawnione w tekście. Odpowiedź sporna: wg dwóch obecnych OWU (Warta, Generali) należałoby się 15 000 zł. Drobiazg: PZU ocenia niedoubezpieczenie wg wartości z dnia zawarcia umowy, a pytanie podaje wycenę po szkodzie."
+    }
+   }
+  },
+  {
+   "id": "q_001402",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Underwriter to pracownik zakładu ubezpieczeń, który ocenia zgłaszane do ubezpieczenia ryzyko i na tej podstawie decyduje o jego przyjęciu, warunkach ochrony oraz cenie (składce) oferowanego pokrycia.",
+    "whyCorrect": "Underwriting to według materiałów Polskiej Izby Ubezpieczeń proces oceny ryzyka przy ubezpieczeniach zawieranych na warunkach niestandardowych lub z sumami przekraczającymi limity jednostek terenowych, wymagających indywidualnego kwotowania, czyli wyceny. Underwriter szacuje ryzyko i przelicza składkę tak, by była adekwatna do przyjmowanego ryzyka, a przy tym decyduje, na jakich warunkach (klauzule, limity, franszyzy, czyli umowne ograniczenia odpowiedzialności dotyczące drobnych szkód lub części szkody) ochrona zostanie udzielona. Wycena oferowanego pokrycia ubezpieczeniowego jest więc typowym zadaniem underwritera. Ustawa o działalności ubezpieczeniowej i reasekuracyjnej odróżnia politykę przyjmowania ryzyka do ubezpieczenia (underwriting) od funkcji aktuarialnej, która tylko wyraża o niej opinię (art. 66 ust. 2 pkt 7).",
+    "whyOthersWrong": {
+     "o1": "Ustalanie wartości rezerw techniczno-ubezpieczeniowych (środków odkładanych na pokrycie przyszłych zobowiązań wobec ubezpieczonych) należy do funkcji aktuarialnej (art. 66 ust. 2 pkt 1 i 10 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), którą nadzoruje aktuariusz, a nie underwriter.",
+     "o2": "Awaria wspólna to nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa (art. 250 § 1 Kodeksu morskiego). Obliczenie jej strat i ich podział, czyli sporządzenie dyspaszy, należy do dyspaszera, a nie do underwritera (art. 255 § 1 Kodeksu morskiego).",
+     "o3": "Zastępowanie ubezpieczyciela przy likwidacji szkód w innym państwie to rola jego przedstawiciela do likwidacji szkód, np. reprezentanta do spraw roszczeń w ubezpieczeniu OC posiadaczy pojazdów mechanicznych (z wyłączeniem OC przewoźnika), który rozpatruje i zaspokaja roszczenia w imieniu zakładu ubezpieczeń (art. 3 ust. 1 pkt 36 ustawy o działalności ubezpieczeniowej i reasekuracyjnej; art. 81 ustawy o ubezpieczeniach obowiązkowych). Nie jest to zadanie underwritera, który ocenia i wycenia ryzyko."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, „Underwriting ubezpieczeń majątkowych (non-life) – koncepcje podejścia do audytu”, Seminarium audytowe, Warszawa, 30 listopada 2023 r.",
+      "slug": null,
+      "provision": "slajd 3 „Definicje”",
+      "url": "https://piu.org.pl/wp-content/uploads/2023/12/Seminarium%20audytowe%202023%20-%20Program%20audytu%20procesu%20underwritingu%20w%20ubezpieczeniach%20maj%C4%85tkowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "CUK Ubezpieczenia, słownik pojęć – hasło „Underwriter”",
+      "slug": null,
+      "provision": "hasło „Underwriter”",
+      "url": "https://cuk.pl/slownik/Underwriter",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 66 ust. 2 pkt 1, 7 i 10",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 3 ust. 1 pkt 36",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 255 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 81",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 250 § 1",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001406",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Jeśli mienie ubezpieczone według wartości odtworzeniowej nie zostanie odbudowane, odszkodowanie ustala się według wartości rzeczywistej, czyli wartości odtworzeniowej pomniejszonej o zużycie techniczne.",
+    "whyCorrect": "Budynek ubezpieczono na 30 mln zł, czyli w pełnej wartości odtworzeniowej (koszcie odbudowy do stanu nowego), więc nie ma niedoubezpieczenia. Skoro nie został odbudowany, odszkodowanie ustala się według wartości rzeczywistej: 30 mln zł × (100% − 20%) = 24 mln zł (OWU PZU mienia od wszystkich ryzyk § 19 ust. 4–5, OWU Warty C8182 § 13 ust. 3; OWU Generali ust. 8.10.2 dają ubezpieczycielowi prawo do takiego ograniczenia, gdy w ciągu 3 lat nie podjęto odtworzenia). Część OWU potrąca dodatkowo wartość pozostałości (PZU § 19 ust. 2 pkt 2, Warta § 13 ust. 7 pkt 1), co dałoby 23 mln zł, a takiej odpowiedzi nie ma. Inne potrącają je tylko, gdy przekraczają 10% wartości mienia sprzed szkody (Generali ust. 8.8), a 1 mln zł tego progu nie przekracza. Spośród podanych wariantów zasadom rozliczenia odpowiada więc 24 mln zł przy szkodzie całkowitej i braku franszyz oraz udziałów własnych (części szkody, którą zgodnie z umową pokrywa sam ubezpieczony).",
+    "whyOthersWrong": {
+     "o1": "19 mln zł to 80% wartości księgowej brutto (25 mln × 80% = 20 mln) minus pozostałości 1 mln. Budynek ubezpieczono jednak według wartości odtworzeniowej, więc zużycie techniczne odejmuje się od wartości odtworzeniowej (30 mln), a nie od wartości księgowej.",
+     "o3": "25 mln zł to wartość księgowa brutto, czyli wartość początkowa z ewidencji środków trwałych. Nie jest ona podstawą rozliczenia, bo sumę ubezpieczenia ustalono według wartości odtworzeniowej, a przy braku odbudowy wypłaca się wartość rzeczywistą.",
+     "o4": "29 mln zł (30 mln minus 1 mln pozostałości) odpowiada rozliczeniu w pełnej wartości odtworzeniowej, czyli tak, jakby budynek odbudowano. Klauzula Leeway (tolerancja niewielkiego zaniżenia sumy ubezpieczenia, w której granicach nie stosuje się zasady proporcji) łagodzi jedynie skutki niedoubezpieczenia – tu go nie ma (suma równa wartości odtworzeniowej) – i nie zmienia zasady, że bez odbudowy odszkodowanie liczy się według wartości rzeczywistej."
+    },
+    "sources": [
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 ze zmianami z uchwały nr UZ/296/2023; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 74 i 85, § 19 ust. 2 pkt 2, § 19 ust. 4–5",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 57, § 13 ust. 2–3 i 7–9",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A., Ogólne Warunki Kompleksowego Ubezpieczenia Mienia (obowiązujące od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "ust. 8.8, 8.10.2 i 17.15",
+      "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "24 mln, PZU § 19 ust. 2 pkt 2 i 4-5, Warta § 13 ust. 3 i 7, Generali ust. 8.8 i 8.10.2 potwierdzone; rozbieżność 23/24 mln ujawniona (stąd niepewność). Drobiazg: summary formułuje regułę bez zastrzeżenia 'zgodnie z OWU' (Generali daje tylko prawo ograniczenia po 3 latach, co whyCorrect wyjaśnia)."
+    }
+   }
+  },
+  {
+   "id": "q_001440",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W ubezpieczeniu na pierwsze ryzyko ubezpieczyciel pokrywa szkodę w pełnej wysokości, bez obniżania jej w stosunku sumy do wartości mienia (zasady proporcji), ale najwyżej do ustalonej sumy (limitu); nadwyżkę ponad limit ponosi ubezpieczony.",
+    "whyCorrect": "Ubezpieczenie na pierwsze ryzyko to system, w którym sumę lub limit ustala się niezależnie od pełnej wartości mienia, na poziomie szacowanej maksymalnej szkody (OWU PZU § 2 pkt 60, OWU Warty C8182 § 2 pkt 38, OWU Generali ust. 17.11). W tym systemie nie stosuje się zasady proporcji, czyli zmniejszania odszkodowania w stosunku sumy ubezpieczenia do pełnej wartości mienia (OWU PZU § 19 ust. 13 pkt 1, OWU Generali ust. 6.2.2 pkt 1), więc każda szkoda do wysokości limitu jest pokrywana w całości. Limit jest jednak górną granicą odpowiedzialności (art. 824 § 1 k.c.; OWU PZU § 19 ust. 1). Szkoda ze stłuczenia wynosi 14 000 zł, a limit 10 000 zł, więc odszkodowanie wynosi 10 000 zł, a pozostałe 4 000 zł pokrywa sam ubezpieczony.",
+    "whyOthersWrong": {
+     "o1": "4 000 zł to nadwyżka szkody ponad limit (14 000 − 10 000), którą ponosi ubezpieczony, a nie kwota należna od ubezpieczyciela.",
+     "o2": "7 300 zł sugeruje proporcjonalne obniżenie odszkodowania, a w ubezpieczeniu na pierwsze ryzyko zasady proporcji się nie stosuje. Szkoda do wysokości limitu jest płatna w całości.",
+     "o4": "14 000 zł to pełna szkoda. Przekracza ona limit 10 000 zł, który stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 ze zmianami z uchwały nr UZ/296/2023; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 60, § 7 ust. 8, § 19 ust. 1 i ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 38, § 9 ust. 1–3",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A., Ogólne Warunki Kompleksowego Ubezpieczenia Mienia (obowiązujące od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "ust. 6.2.2 pkt 1 i 17.11",
+      "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001446",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przy niedoubezpieczeniu w ubezpieczeniu na sumy stałe odszkodowanie za szkodę częściową wylicza się według zasady proporcji: szkoda × suma ubezpieczenia ÷ rzeczywista wartość mienia.",
+    "whyCorrect": "Magazyn ubezpieczono na 15 mln zł według wartości odtworzeniowej, a jego rzeczywista wartość odtworzeniowa wynosi 20 mln zł – suma pokrywa 75% wartości, czyli występuje niedoubezpieczenie. Zgodnie z zasadą proporcji odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia (np. OWU PZU § 19 ust. 11, OWU Warty C8182 § 13 ust. 8, OWU Generali ust. 6.2.1). Rachunek: 2,8 mln zł × 15 / 20 = 2,1 mln zł. Nawet typowa klauzula Leeway 130% (postanowienie wyłączające proporcję, gdy wartość mienia nie przekracza 130% sumy ubezpieczenia) by tu nie pomogła, bo 20 mln to około 133% sumy ubezpieczenia (por. OWU Warty C8182 § 13 ust. 9 pkt 1), a progi drobnych szkód (10–50 tys. zł) są dużo niższe niż 2,8 mln zł.",
+    "whyOthersWrong": {
+     "o1": "1,56 mln zł nie wynika z proporcji 15 do 20 – zaniża odszkodowanie poniżej kwoty należnej (2,8 mln × 0,75 = 2,1 mln zł).",
+     "o3": "2,2 mln zł nie odpowiada stosunkowi sumy ubezpieczenia do wartości mienia (75%) zastosowanemu do szkody 2,8 mln zł, który daje 2,1 mln zł.",
+     "o4": "3,73 mln zł to wynik odwrócenia proporcji (2,8 mln × 20 / 15). Taka kwota przekracza rzeczywistą szkodę, a odszkodowanie nie może być wyższe od szkody (art. 824[1] § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 ze zmianami z uchwały nr UZ/296/2023; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 19 ust. 11–13",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 13 ust. 8–9",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A., Ogólne Warunki Kompleksowego Ubezpieczenia Mienia (obowiązujące od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "ust. 6.2.1–6.2.2",
+      "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001459",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Franszyza redukcyjna to ogólny mechanizm pomniejszania odszkodowania o ustaloną w umowie wartość, który w ubezpieczeniach transportowych według przyjętego tu rozumienia egzaminacyjnego ma odsiewać ubytki naturalne i drobne szkody wynikające z natury ładunku.",
+    "whyCorrect": "OWU Warty dla ładunków w transporcie (C4594 § 2 pkt 4 i § 12 ust. 4) określają franszyzę redukcyjną jako wartość ustaloną procentowo, kwotowo lub kwotowo-procentowo, o którą każdorazowo pomniejsza się odszkodowanie, a OWU Generali cargo (§ 2 pkt 10) – jako kwotę. Skoro jest odejmowana od każdej wypłaty, drobne straty, takie jak ubytek wagi wskutek parowania czy wysychania, pozostają po stronie ubezpieczonego. Taki cel, z przykładem parowania wody w transporcie, podaje też artykuł poradnikowy G. Kocurek. Przepis prawa tego celu nie określa, a dzisiejsze OWU cargo wyłączają ubytki naturalne i skutki naturalnych właściwości ładunku także osobnymi postanowieniami (Warta § 7 ust. 1 pkt 2–3; Generali § 7 ust. 1 pkt 1.2 i 1.4).",
+    "whyOthersWrong": {
+     "o1": "Udział ubezpieczonego w szkodzie może zachęcać do dbałości o ładunek i bywa to wskazywane jako jedna z funkcji franszyz. W tym pytaniu chodzi jednak o cel typowy dla transportu, czyli pozostawienie po stronie ubezpieczonego ubytków wynikających z natury ładunku, na które jego staranność ma niewielki wpływ.",
+     "o2": "Franszyza redukcyjna zmniejsza odszkodowanie wypłacane przez ubezpieczyciela jego klientowi i nie ma wpływu na odpowiedzialność przewoźnika wobec właściciela ładunku. Ograniczenia odpowiedzialności przewoźnika wynikają z prawa przewozowego i konwencji międzynarodowych (np. CMR), a nie z umowy ubezpieczenia cargo.",
+     "o4": "Franszyza jest z góry ustaloną w umowie kwotą lub procentem odejmowanym od odszkodowania (OWU Warty C4594 § 12 ust. 4) i nie zależy od kosztów likwidacji szkody, które ponosi ubezpieczyciel."
+    },
+    "sources": [
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia ładunków w transporcie (CARGO), symbol C4594 (stosowane do umów zawieranych od 19 października 2025 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 4, § 7 ust. 1 pkt 2–3, § 12 ust. 4",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_ladunkow_w_transporcie_CARGO_C4594.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A., Ogólne Warunki Ubezpieczenia Mienia w Transporcie (CARGO) (obowiązujące od 20 stycznia 2022 r., z Aneksem nr 1 z 2025 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 10, § 7 ust. 1 pkt 1.2 i 1.4, § 23 ust. 5",
+      "url": "https://www.generali.pl/media/OWU_Ubezpieczenie_mienia_w_transporcie_Cargo_z_Aneksem_nr_1_37cdd2c2b5.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "G. Kocurek, „Franszyza integralna i redukcyjna a umowa ubezpieczenia”, Poradnik Przedsiębiorcy (2019, aktualizacja 2022)",
+      "slug": null,
+      "provision": "część o franszyzie redukcyjnej",
+      "url": "https://poradnikprzedsiebiorcy.pl/-franszyza-integralna-i-redukcyjna-a-umowa-ubezpieczenia",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "OWU Warty C4594 (§ 2 pkt 4, § 7 ust. 1 pkt 2-3, § 12 ust. 4), Generali cargo (§ 2 pkt 10, § 7 ust. 1 pkt 1.2 i 1.4) i artykuł Kocurek potwierdzone. Cel z klucza jest przedstawiony jako rozumienie egzaminacyjne; odpowiedź o zwiększeniu zaangażowania w prewencję pozostaje dyskusyjna."
+    }
+   }
+  },
+  {
+   "id": "q_001469",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Prewencyjna (przezorna) suma ubezpieczenia to dodatkowa kwota, którą po szkodzie dolicza się do sumy ubezpieczenia tego przedmiotu, w którym stwierdzono niedoubezpieczenie, aby ograniczyć lub usunąć skutki zasady proporcji (obniżenia odszkodowania w stosunku sumy ubezpieczenia do wartości mienia).",
+    "whyCorrect": "Budynek ubezpieczono na 500 000 zł, a w dniu szkody wart jest 800 000 zł, więc występuje niedoubezpieczenie i bez dodatkowej klauzuli odszkodowanie zmniejszałoby się według zasady proporcji, czyli w stosunku sumy ubezpieczenia do wartości (OWU Warty C8182 § 13 ust. 8). Prewencyjna suma ubezpieczenia to według Rzecznika Finansowego dodatkowa kwota kompensująca niedoszacowanie głównej sumy dla poszczególnych składników mienia; OWU kierują ją do tych przedmiotów, w których po szkodzie stwierdzono niedoubezpieczenie (OWU Warty C8052 § 5 ust. 5, OWU Warty C8182 § 9 ust. 7, OWU Generali Klauzula nr 13). Suma prewencyjna 500 000 zł ustalona wspólnie dla 10 obiektów nie jest więc dzielona po równo między wszystkie budynki, tylko trafia do budynku dotkniętego szkodą, w którym wystąpiło niedoubezpieczenie. Po jej doliczeniu suma ubezpieczenia budynku może wzrosnąć nawet do 1 000 000 zł, a więc z nadwyżką pokrywa jego wartość 800 000 zł (wystarczy 300 000 zł z sumy prewencyjnej). Niedoubezpieczenie znika, proporcji się nie stosuje i odszkodowanie równa się szkodzie: 70 000 zł.",
+    "whyOthersWrong": {
+     "o2": "43 750 zł to wynik zasady proporcji bez sumy prewencyjnej (70 000 × 500 000 / 800 000). Pomija on klauzulę, która podnosi sumę ubezpieczenia niedoubezpieczonego budynku.",
+     "o3": "48 125 zł wychodzi, gdy sumę prewencyjną podzieli się po równo na 10 obiektów (po 50 000 zł) i liczy proporcję od 550 000 zł. Klauzule nie przewidują takiego podziału – sumę prewencyjną przydziela się przedmiotom, w których po szkodzie stwierdzono niedoubezpieczenie.",
+     "o4": "112 000 zł to wynik odwróconej proporcji (70 000 × 800 000 / 500 000). Przekracza rzeczywistą szkodę, a odszkodowanie nie może być wyższe od szkody (art. 824[1] § 1 k.c.)."
+    },
+    "sources": [
+     {
+      "act": "Rzecznik Finansowy, „Ubezpieczenia w czasie inflacji” (analiza, wrzesień 2023)",
+      "slug": null,
+      "provision": "pkt 12 – klauzula sumy przezornej (prewencyjnej) (s. 15)",
+      "url": "https://rf.gov.pl/wp-content/uploads/2024/04/Ubezpieczenia-w-czasie-inflacji.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia sprzętu elektronicznego, symbol C8052 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 5 ust. 5",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Sprzetu_elektronicznego_C8052.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 9 ust. 7, § 13 ust. 8",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A., Ogólne Warunki Kompleksowego Ubezpieczenia Mienia (obowiązujące od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "Załącznik nr 1, Klauzula nr 13 „Prewencyjna suma ubezpieczenia”",
+      "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001473",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Klauzula likwidacyjna pozwala rozliczyć szkodę w mieniu ubezpieczonym według wartości księgowej brutto tak, jakby było ubezpieczone w wartości odtworzeniowej: koszt naprawy wypłaca się w pełni do sumy ubezpieczenia, bez redukcji proporcjonalnych, pomniejszony tylko o udział własny (umówioną część szkody, którą pokrywa sam ubezpieczony).",
+    "whyCorrect": "Wartość księgowa brutto to wartość początkowa środka trwałego z ewidencji, tu 500 000 zł wobec wartości odtworzeniowej (kosztu odtworzenia w stanie nowym) 1 000 000 zł. Bez klauzuli likwidacyjnej wynik zależy od ogólnych warunków ubezpieczenia (OWU): Chubb ogranicza szkodę częściową do części wartości księgowej odpowiadającej stopniowi uszkodzenia (§ 19 ust. 3, po udziale własnym 90 000 zł), a Warta C8182 płaci pełny koszt bez proporcji, jeśli suma równa się wartości ewidencyjnej (§ 13 ust. 2 i ust. 9 pkt 4, po udziale własnym 350 000 zł). Klauzula likwidacyjna stanowi natomiast, że odszkodowanie wypłaca się w pełnej wysokości kosztów naprawy do sumy ubezpieczenia, a postanowienia o proporcjonalnej lub innej redukcji nie mają zastosowania. Szkoda 360 000 zł mieści się w sumie 500 000 zł, więc po odjęciu udziału własnego 10 000 zł wypłata wynosi 350 000 zł niezależnie od różnic między OWU.",
+    "whyOthersWrong": {
+     "o1": "100 000 zł to 20% wartości księgowej brutto, czyli limit dla szkody częściowej przyjęty np. w OWU Chubb, ale bez odjęcia udziału własnego 10 000 zł. Nie jest to też reguła obowiązująca we wszystkich OWU.",
+     "o2": "170 000 zł wynika z proporcji wartości księgowej do odtworzeniowej (360 000 zł × 50%) po odjęciu udziału własnego, a taką regułę zawierają np. OWU PZU dla małych i średnich przedsiębiorców z 2008 r. ze zmianami (§ 23 ust. 2). Pytanie nie wskazuje tych warunków, a inne OWU liczą taką szkodę inaczej, więc kwoty tej nie można uznać za wynik ogólny.",
+     "o3": "190 000 zł to 20% wartości odtworzeniowej minus udział własny, czyli przyjęcie, że udział zniszczonego elementu wyznacza wypłatę liczoną od wartości odtworzeniowej. Suma ubezpieczenia opiera się jednak na wartości księgowej, a z klauzulą likwidacyjną wypłaca się koszt naprawy 360 000 zł pomniejszony o udział własny."
+    },
+    "sources": [
+     {
+      "act": "Załącznik nr 9 do zapytania ofertowego – Spis klauzul (dokumentacja zamówienia na ubezpieczenie mienia, opublikowana w serwisie gov.pl)",
+      "slug": null,
+      "provision": "Klauzula likwidacyjna",
+      "url": "https://www.gov.pl/attachment/e746dd6d-3d20-47a5-8af7-3883cb56f7d0",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Chubb, Ogólne Warunki Ubezpieczenia Mienia od Ognia i Innych Zdarzeń Losowych (I/2026)",
+      "slug": null,
+      "provision": "§ 19 ust. 3, § 20 ust. 1, 2 i 4",
+      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-ognia-i-innych-zdarzen-losowych.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., „Jak wyeliminować zasadę proporcji z umowy ubezpieczenia?” (materiał z webinaru, październik 2022)",
+      "slug": null,
+      "provision": "slajdy 5–7 (wartość księgowa brutto a wartość odtworzeniowa)",
+      "url": "https://www.warta.pl/documents/dokumenty_warta_korpo/jak-wyeliminowac-zasade-proporcji_material-z-webinaru_vf-1.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 13 ust. 2 i ust. 9 pkt 4",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów dla małych i średnich przedsiębiorców (uchwała nr UZ/562/2008 ze zmianami do UZ/393/2015)",
+      "slug": null,
+      "provision": "§ 23 ust. 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1505268",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "350 000 zł z klauzulą, Chubb § 19 ust. 3, Warta § 13 ust. 2 i 9 pkt 4, PZU MŚP § 23 ust. 2 i treść klauzuli (gov.pl) potwierdzone. Pytanie nie wskazuje OWU, a bez klauzuli wynik zależy od warunków, co tekst ujawnia."
+    }
+   }
+  },
+  {
+   "id": "q_001481",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Limit kradzieżowy na pierwsze ryzyko (ustalony niezależnie od pełnej wartości mienia), wyrażony procentem sumy ubezpieczenia danej kategorii mienia, wyznacza górną granicę wypłaty; szkoda mieszcząca się w limicie jest pokrywana w całości, bez proporcjonalnego obniżania.",
+    "whyCorrect": "Limit 20% dla wyposażenia oznacza górną granicę odpowiedzialności za kradzież liczoną jako procent sumy ubezpieczenia tej kategorii mienia; tak ujmują to OWU, np. OWU Warty C8182 § 10 ust. 1 (limity kradzieżowe w wysokości 20% łącznej sumy ubezpieczenia poszczególnych kategorii mienia). Jeśli łączna wartość, a więc i suma ubezpieczenia wyposażenia, wynosi co najmniej 40 000 zł, limit wynosi co najmniej 8 000 zł (20% × 40 000 zł), więc szkoda 8 000 zł mieści się w nim w całości. Limit ustalono na pierwsze ryzyko, czyli niezależnie od pełnej wartości mienia, a w tym systemie zasady proporcji (zmniejszania odszkodowania w stosunku sumy ubezpieczenia do wartości mienia) się nie stosuje (OWU PZU § 19 ust. 13 pkt 1, OWU Generali ust. 6.2.2 pkt 1). Odszkodowanie wynosi więc 8 000 zł – tyle, ile szkoda, bo wyższe być nie może (art. 824[1] § 1 k.c.).",
+    "whyOthersWrong": {
+     "o1": "1 600 zł to 20% samej szkody. Myli to limit odpowiedzialności, czyli procent sumy ubezpieczenia wyznaczający maksymalną wypłatę, z procentowym obniżeniem odszkodowania.",
+     "o2": "2 000 zł odpowiadałoby limitowi tylko przy wyposażeniu wartym 10 000 zł. Warunek „nie przekroczyła 40 000 zł” obejmuje też wartości, przy których limit jest wyższy (np. przy 40 000 zł wynosi 8 000 zł), więc stwierdzenie jest fałszywe.",
+     "o3": "6 400 zł to szkoda obniżona o 20% (8 000 × 80%), czyli rozliczenie proporcjonalne. W ubezpieczeniu na pierwsze ryzyko proporcji się nie stosuje, a przy wyposażeniu wartym co najmniej 40 000 zł limit (co najmniej 8 000 zł) pokrywa całą szkodę."
+    },
+    "sources": [
+     {
+      "act": "TUiR WARTA S.A., Ogólne warunki ubezpieczenia mienia i utraty zysku brutto, symbol C8182 (obowiązują od 17 maja 2026 r.)",
+      "slug": null,
+      "provision": "§ 2 pkt 38, § 9 ust. 1–4, § 10 ust. 1",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Mienia_i_utraty_zysku_brutto_C8182.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr UZ/333/2020 ze zmianami z uchwały nr UZ/296/2023; do ofert od 18.11.2023 r.)",
+      "slug": null,
+      "provision": "§ 7 ust. 1 pkt 2 lit. a, § 19 ust. 13 pkt 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1549134",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Generali T.U. S.A., Ogólne Warunki Kompleksowego Ubezpieczenia Mienia (obowiązujące od 13 lutego 2026 r.)",
+      "slug": null,
+      "provision": "ust. 6.2.2 pkt 1 i 17.11",
+      "url": "https://www.generali.pl/media/OWU_Kompleksowe_ubezpieczenie_mienia_13022026_c11cf1763f.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824[1] § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "'łączna wartość, a więc i suma ubezpieczenia wyposażenia' to założenie (wyposażenie ubezpieczone na pełną wartość), sformułowane jak wynikanie."
+    }
+   }
+  }
+ ]
+}

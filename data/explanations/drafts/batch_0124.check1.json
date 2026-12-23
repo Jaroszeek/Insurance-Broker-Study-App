@@ -1,0 +1,85 @@
+{
+ "batch": 124,
+ "results": [
+  {
+   "id": "q_001158",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary: \"tylko przy ubezpieczeniu na życie z ubezpieczeniowym funduszem kapitałowym (grupa 3)\" zawęża grupę 3; art. 32 ust. 2 obejmuje całą grupę 3, także ubezpieczenia na życie ze świadczeniem opartym na indeksach lub innych wartościach bazowych (bez UFK). Odpowiedź i przepisy poprawne.",
+   "suggestedFix": "summary: \"... broker podaje wysokość wskaźnika kosztów dystrybucji przy ubezpieczeniu na życie z grupy 3 działu I, czyli m.in. przy ubezpieczeniu z ubezpieczeniowym funduszem kapitałowym.\""
+  },
+  {
+   "id": "q_001168",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "(1) \"Oba punkty łączy spójnik «lub», więc KNF wybiera, kogo ukarać\" sugeruje, że karę może dostać tylko jeden z nich; \"lub\" (alternatywa zwykła) nie wyklucza ukarania obu. (2) \"w sprawach trudniejszych – najpóźniej 90 dni\" pomija wyjątek z art. 14 ust. 2: limit 90 dni nie obowiązuje, gdy ustalenie odpowiedzialności lub wysokości odszkodowania zależy od toczącego się postępowania karnego lub cywilnego.",
+   "suggestedFix": "\"Oba punkty łączy spójnik «lub», więc kara może dotyczyć członka organu zarządzającego albo zakładu, a spójnik ten nie wyklucza ukarania obu.\" oraz \"w sprawach trudniejszych co do zasady najpóźniej 90 dni, chyba że rozstrzygnięcie zależy od toczącego się postępowania karnego lub cywilnego\"."
+  },
+  {
+   "id": "q_001177",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001190",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Zdanie \"Gdy reprezentant nie dotrzyma obowiązku, poszkodowany może zwrócić się do organu odszkodowawczego, którym jest PBUK\" jest zbyt ogólne: art. 83 ust. 1 dotyczy tylko poszkodowanych mających miejsce zamieszkania lub siedzibę w Polsce (szkoda za granicą), a organ nie rozpatruje żądania, gdy wytoczono powództwo przeciwko ubezpieczycielowi sprawcy (ust. 2). Poszkodowani z innych państw nie zwracają się do PBUK na tej podstawie.",
+   "suggestedFix": "\"Poszkodowany mieszkający w Polsce, któremu reprezentant nie odpowiedział w tym trybie, może zwrócić się do organu odszkodowawczego, czyli Polskiego Biura Ubezpieczycieli Komunikacyjnych, o ile nie pozwał ubezpieczyciela sprawcy (art. 83).\""
+  },
+  {
+   "id": "q_001192",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Błędna definicja: składka przypisana brutto to nie \"suma składek należnych z umów zawartych w danym okresie\". Obejmuje kwoty należne w danym okresie, także z umów zawartych wcześniej (np. kolejne składki na życie), przed potrąceniem udziału reasekuratorów. Kwoty PIU (11,0 / 15,0 / 26,0 / 22,5) zweryfikowane w PDF, s. 10.",
+   "suggestedFix": "\"Składka przypisana brutto to składki należne za dany okres z umów ubezpieczenia (także zawartych wcześniej), przed potrąceniem udziału reasekuratorów.\""
+  },
+  {
+   "id": "q_001193",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_001201",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "Uproszczenia: reasekuracja to ochrona dla zakładu ubezpieczeń, ale też zakładu reasekuracji (retrocesja); agent oferujący ubezpieczenia uzupełniające to agent na podstawie umowy agencyjnej, wpisany do rejestru, nie każdy przedsiębiorca dokładający ubezpieczenie.",
+   "suggestedFix": "\"Reasekuracja to w uproszczeniu ubezpieczenie ryzyka przejętego przez ubezpieczyciela lub reasekuratora\"; o2: \"czyli agent, dla którego sprzedaż ubezpieczeń uzupełniających jego towary lub usługi jest działalnością uboczną\"."
+  },
+  {
+   "id": "q_001216",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o3: \"Ustawa nie obejmuje tą ochroną zarówno osób fizycznych, jak i prawnych\" po polsku czyta się jako \"nie obejmuje ani osób fizycznych, ani prawnych\", co przeczy poprawnej odpowiedzi.",
+   "suggestedFix": "o3: \"Ochrona nie przysługuje obu tym grupom: art. 98 ust. 3 zastrzega wypłaty wyłącznie dla osób fizycznych, więc osoby prawne są z niej wyłączone.\""
+  },
+  {
+   "id": "q_001221",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "\"Ośrodek informacji to m.in. rejestr umów...\" – ośrodek informacji to funkcja UFG, w ramach której prowadzi on rejestr i gromadzi dane (art. 102).",
+   "suggestedFix": "\"Jako ośrodek informacji UFG prowadzi m.in. rejestr umów OC komunikacyjnego i autocasco oraz gromadzi dane o szkodach.\""
+  },
+  {
+   "id": "q_001232",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "\"czyli poniżej 1% składki działu I\" wyliczone z kwot zaokrąglonych do 0,1 mld zł (0,2/21,5 = 0,93%), więc precyzja jest pozorna. Kwoty zweryfikowane w PDF PIU, s. 8.",
+   "suggestedFix": "\"czyli około 1% składki działu I\"."
+  }
+ ]
+}

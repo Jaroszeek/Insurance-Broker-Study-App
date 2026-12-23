@@ -1,0 +1,85 @@
+{
+ "batch": 211,
+ "results": [
+  {
+   "id": "q_002004",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o1: definicja TUW 'zakładu, którego ubezpieczeni są zarazem członkami' jest nieprecyzyjna: członkostwo wiąże się z zawarciem umowy (ubezpieczający), a statut może dopuszczać ubezpieczanie osób niebędących członkami (art. 111 ust. 1-2 u.d.u.r.). Ponadto art. 113 ust. 4 przytoczony bez warunku 'chyba że statut przewiduje nieograniczony udział członków w pokryciu straty'.",
+   "suggestedFix": "Zdefiniować TUW jako zakład ubezpieczający co do zasady swoich członków na zasadzie wzajemności (statut może dopuszczać także nieczłonków, art. 111 ust. 2); przy art. 113 ust. 4 dodać warunek albo usunąć ten przykład."
+  },
+  {
+   "id": "q_002008",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'Wraz z prawami na nabywcę przechodzą także obowiązki zbywcy' podane bezwarunkowo; art. 823 § 2 k.c. ma zastrzeżenie 'chyba że strony za zgodą ubezpieczyciela umówiły się inaczej'.",
+   "suggestedFix": "Dodać: '..., chyba że strony za zgodą ubezpieczyciela umówiły się inaczej; mimo to zbywca odpowiada solidarnie...'."
+  },
+  {
+   "id": "q_002009",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002010",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'Kodeks nie przypisuje dokumentowi ubezpieczenia innych funkcji' jest fałszywe jako uogólnienie: dokument ma też znaczenie z art. 811 (treść umowy przy polisie odbiegającej od oferty) i art. 813 § 2 (termin zapłaty składki). W o1 pominięto 'jeżeli nie umówiono się inaczej' przy art. 813 § 2.",
+   "suggestedFix": "Zastąpić: 'Dokument ubezpieczenia nie jest z mocy Kodeksu ani pokwitowaniem zapłaty składki, ani dowodem, że ochrona w danej chwili trwa.' W o1 dodać 'jeżeli nie umówiono się inaczej'."
+  },
+  {
+   "id": "q_002013",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002017",
+   "ok": true,
+   "severity": "minor",
+   "answerUncertain": false,
+   "problems": "o3: 'Ubezpieczyciel jest wolny od odpowiedzialności bez wyjątków tylko wtedy, gdy ... umyślnie' bez zawężenia do ubezpieczenia mienia (w OC art. 827 § 2 dopuszcza inne zasady; whyCorrect o tym wspomina).",
+   "suggestedFix": "'W ubezpieczeniu mienia art. 827 § 1 nie dopuszcza wyjątków jedynie przy szkodzie wyrządzonej umyślnie.'"
+  },
+  {
+   "id": "q_002021",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'Kluczowy jest zawsze dzień następny: ani dzień zawarcia umowy, ani dzień zapłaty nie jest jeszcze objęty ochroną' – art. 814 § 1 jest dyspozytywny, strony mogą ustalić ochronę już od dnia zawarcia; 'zawsze' wprowadza w błąd. o1: 'doręczenie dokumentu ma znaczenie tylko dla ustalenia chwili zawarcia umowy' – nieprawda (np. art. 813 § 2 – termin zapłaty składki, art. 811).",
+   "suggestedFix": "'W regule kodeksowej (gdy nie umówiono się inaczej) liczy się dzień następny...'; 'Doręczenie polisy w regule kodeksowej nie wyznacza początku ochrony'; w o1 usunąć słowo 'tylko' wraz z uogólnieniem, np. 'art. 809 § 2 wiąże z doręczeniem domniemaną chwilę zawarcia umowy, a nie początek ochrony'."
+  },
+  {
+   "id": "q_002027",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": ""
+  },
+  {
+   "id": "q_002029",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "summary: 'jak każdego roszczenia, biegnie od dnia ... wymagalności' jest fałszywe (np. art. 120 § 2 k.c. – roszczenia o zaniechanie; art. 442[1] – delikty). Dotyczy to także roszczenia poszkodowanego z OC (art. 819 § 3), którego wyjaśnienie w ogóle nie zastrzega.",
+   "suggestedFix": "summary: 'Przedawnienie roszczeń z umowy ubezpieczenia biegnie co do zasady od dnia, w którym roszczenie stało się wymagalne (art. 120 § 1 k.c.).' W whyCorrect dodać, że roszczenie poszkodowanego z OC przedawnia się według zasad właściwych dla czynu niedozwolonego lub niewykonania zobowiązania (art. 819 § 3)."
+  },
+  {
+   "id": "q_002039",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyCorrect: 'Przepis dotyczy wszystkich umów ubezpieczenia' jest nieprawdziwe: nie obejmuje umów negocjowanych (art. 812 § 8) ani ubezpieczeń morskich i reasekuracji (art. 820). W o1 'sprzeciw wobec polisy odbiegającej od oferty' – chodzi tylko o odstępstwa na niekorzyść ubezpieczającego (art. 811 § 1).",
+   "suggestedFix": "'Przepis obejmuje także ubezpieczenie na życie; przy zmianie OWU ... (art. 830 § 4 k.c.).' W o1: 'odbiegającej od oferty na niekorzyść ubezpieczającego'."
+  }
+ ]
+}

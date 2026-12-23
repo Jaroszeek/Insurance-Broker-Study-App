@@ -1,0 +1,85 @@
+{
+ "batch": 125,
+ "results": [
+  {
+   "id": "q_001233",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": "none"
+  },
+  {
+   "id": "q_001248",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": "none"
+  },
+  {
+   "id": "q_001254",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Liczba 22 jest poprawna, ale wywód z whyCorrect jest błędny. Biuletyn Kwartalny KNF IV/2022, część A, tablica A.12, podaje 29 zakładów działu II z zezwoleniem: 22 SA i 7 TUW. Wśród 22 SA jest wymieniona PTR S.A., a nie ma D.A.S. SA. Twierdzenie, że 22 to 21 spółek z zestawienia PIU (bez PTR) plus D.A.S., a PTR KNF liczy osobno, jest sprzeczne z tym źródłem. Notatka o braku źródła KNF jest nieaktualna.",
+   "suggestedFix": "whyCorrect oprzeć na tablicy A.12: 'Według Biuletynu Kwartalnego KNF za IV kwartał 2022 r. (tablica A.12) na 31 grudnia 2022 r. zezwolenie miało 29 zakładów ubezpieczeń działu II. 22 z nich działały jako spółki akcyjne, a 7 jako towarzystwa ubezpieczeń wzajemnych (TUW, czyli zakłady, których członkami są ubezpieczeni). Były to: AGRO, Cuprum, Polski Gaz, PZUW, Saltus, TUW „TUW” i TUZ.' Dodać źródło https://www.knf.gov.pl/knf/pl/komponenty/img/A_informacje_IVQ_2022.xlsx. W o2 liczbę wszystkich zakładów (29 z zezwoleniem) uzgodnić z tym źródłem. Zaktualizować notes, confidence: high."
+  },
+  {
+   "id": "q_001255",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": "none"
+  },
+  {
+   "id": "q_001271",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Streszczenie mówi bez zastrzeżeń, że każdy twórca produktu 'musi stosować proces zatwierdzania produktu', a whyCorrect nie wspomina o wyjątku. Art. 11 ust. 8 ustawy o dystrybucji ubezpieczeń wyłącza ust. 1-7 dla produktów obejmujących duże ryzyka.",
+   "suggestedFix": "Streszczenie: '...; co do zasady (poza produktami obejmującymi duże ryzyka, art. 11 ust. 8) każdy z nich jako twórca musi stosować proces zatwierdzania produktu.' Dodać art. 11 ust. 8 do źródeł."
+  },
+  {
+   "id": "q_001277",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "Streszczenie mówi, że Rzecznik zajmuje się sprawą klienta 'dopiero wtedy', gdy reklamacja nie została uwzględniona. Art. 17 ust. 1 pkt 2 przewiduje też wnioski o niewykonanie czynności wynikających z reklamacji rozpatrzonej zgodnie z wolą klienta w terminie (art. 9 pkt 4). Warunkiem jest więc wcześniejsza reklamacja, a niekoniecznie jej nieuwzględnienie.",
+   "suggestedFix": "Streszczenie: 'Warunkiem jest wcześniejsze złożenie reklamacji w zakładzie ubezpieczeń; do Rzecznika idzie się, gdy zakład nie uwzględnił roszczeń albo nie wykonał w terminie uznanej reklamacji.' W whyCorrect przy art. 17 dodać pkt 2, a w o2 zamiast 'wystarczy nieuwzględniona reklamacja' napisać o wcześniejszej reklamacji."
+  },
+  {
+   "id": "q_001279",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "W whyOthersWrong o1 jest błąd liczbowy: 134,2 mld zł nie 'wielokrotnie' przekracza składkę rynku (72,4 mld zł), tylko niecałe dwukrotnie (ok. 1,85 raza). Drobne: 80,5 mld zł to wartość realna w cenach z 2022 r.",
+   "suggestedFix": "o1: 'Kwota 134,2 mld zł jest prawie dwukrotnie wyższa niż składka całego rynku w 2022 r. (72,4 mld zł). Nawet najwyższa w latach 2013-2022 realna składka (w cenach z 2022 r.), z 2017 r., wynosiła blisko 80,5 mld zł.'"
+  },
+  {
+   "id": "q_001299",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o2 przypisuje osobom nadzorującym inne kluczowe funkcje (art. 48 ust. 3) wymóg 'rękojmi należytego prowadzenia spraw'. Art. 48 ust. 3 pkt 2 wymaga od nich rękojmi wykonywania zadań w sposób należyty. Rękojmia prowadzenia spraw zakładu dotyczy członków zarządu (art. 48 ust. 1 pkt 4).",
+   "suggestedFix": "o2: 'Rękojmia prowadzenia spraw zakładu w sposób należyty to jeden z wymogów dla członków zarządu (art. 48 ust. 1 pkt 4); od osób nadzorujących inne kluczowe funkcje wymaga się rękojmi należytego wykonywania zadań (art. 48 ust. 3). Sama rękojmia nie wystarcza, bo funkcję aktuarialną może nadzorować wyłącznie aktuariusz.'"
+  },
+  {
+   "id": "q_001309",
+   "ok": false,
+   "severity": "major",
+   "answerUncertain": false,
+   "problems": "whyOthersWrong o3 mówi, że UFG zaspokaja roszczenia z OC za szkody w Polsce, gdy nie ustalono sprawcy, bez ograniczeń. Art. 98 ust. 1 pkt 1-2 obejmuje wtedy szkody na osobie, a szkody w mieniu tylko przy jednoczesnej śmierci lub rozstroju zdrowia trwającym ponad 14 dni. Dotyczy to pojazdów mechanicznych. Pominięto też główny przypadek: brak ubezpieczenia sprawcy (pkt 3).",
+   "suggestedFix": "o3: 'Ubezpieczeniowy Fundusz Gwarancyjny ma inne zadania: m.in. wypłaca świadczenia za szkody w Polsce, gdy posiadacz pojazdu lub rolnik nie miał obowiązkowego OC, a przy nieustalonym sprawcy wypadku drogowego co do zasady za szkody na osobie (art. 98 ust. 1), oraz pełni funkcję ośrodka informacji (art. 102 ust. 1). Funkcji organu odszkodowawczego ustawa mu nie przypisuje.'"
+  },
+  {
+   "id": "q_001310",
+   "ok": true,
+   "severity": "none",
+   "answerUncertain": false,
+   "problems": "none",
+   "suggestedFix": "none"
+  }
+ ]
+}

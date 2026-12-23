@@ -1,0 +1,477 @@
+{
+ "batch": 101,
+ "questions": [
+  {
+   "id": "q_000924",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "needs_review",
+   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza. Wybrana odpowiedź jest najlepiej uzasadniona, ale traktuj ją ostrożnie.",
+   "reviewNote": "Sprawdzający: odpowiedź najlepiej uzasadniona, lecz niepewna – none (KUKE § 5 ust. 1: 15% i § 4–6, definicje ICISA i Coface oraz Atradius „do 90%” potwierdzone; brak klucza KNF i źródła nazywającego udział w zysku regułą, więc needs_review zasadne)",
+   "explanation": {
+    "summary": "W ubezpieczeniu należności (ubezpieczeniu kredytu kupieckiego, czyli ochronie przed niezapłaceniem faktur przez kontrahentów) ubezpieczyciele stosują różne formy nagradzania ubezpieczającego za dobry wynik polisy, np. zwrot części składki przy niskiej szkodowości, czyli udział ubezpieczającego w „zysku” z umowy.",
+    "whyCorrect": "Ubezpieczenie należności jest ubezpieczeniem, w którym ryzyko dzieli się między ubezpieczyciela i ubezpieczającego: ubezpieczyciel wypłaca odszkodowanie, ale ubezpieczający ponosi udział własny w szkodzie (np. w ogólnych warunkach KUKE „Europolisa” § 5 ust. 1 udział własny wynosi 15%, a Atradius podaje, że pokrywa szkody z tytułu nieściągalnych należności do 90%). Drugą stroną tego partnerskiego układu są mechanizmy, które nagradzają ubezpieczającego, gdy jego portfel należności generuje mało szkód. Przykładem jest „bonus za bezszkodowość” opisany przez Coface: procent zapłaconej składki, powiązany ze współczynnikiem szkodowości (relacją szkód do składki), zwracany ubezpieczającemu, jeżeli w okresie polisy nie wystąpiła szkoda. Międzynarodowe stowarzyszenie ubezpieczycieli kredytu (ICISA) opisuje też „udział w zysku” (profit share) jako uzgodnienie, w którym ubezpieczający może odzyskać część składki, zwykle zależnie od szkodowości. Takie klauzule nie występują we wszystkich OWU (ogólnych warunkach ubezpieczenia) i bywają ustalane indywidualnie, ale spośród podanych odpowiedzi tylko ta opisuje rozwiązania faktycznie stosowane na rynku.",
+    "whyOthersWrong": {
+     "o1": "Zakład ubezpieczeń osiąga wynik z różnicy między składkami a wypłatami i kosztami (oraz z lokat). Umowne formy udziału w zysku (udział w zysku, bonusy) opisuje się jako zwrot lub obniżkę składki na rzecz ubezpieczającego, a nie jako korzyść przyznawaną ubezpieczycielowi.",
+     "o2": "To zakład ubezpieczeń wypłaca odszkodowanie za niezapłacone należności, czyli bierze na siebie część straty, więc nie można mówić o braku jego udziału w stracie. Ubezpieczający zachowuje udział własny (np. 15% szkody), a poza tym ochronę ograniczają limity kredytowe (maksymalna kwota ochrony dla danego kontrahenta), franszyza (próg, do którego szkody nie są wypłacane) i wyłączenia.",
+     "o4": "Twierdzenie o braku jakiejkolwiek formy udziału w zysku dla ubezpieczającego jest sprzeczne z praktyką rynkową – ubezpieczyciele należności oferują np. bonus za bezszkodowość, czyli zwrot części składki zależny od szkodowości polisy."
+    },
+    "sources": [
+     {
+      "act": "ICISA (International Credit Insurance & Surety Association) – Catalogue of Credit Insurance Terminology, 2nd edition, 2009",
+      "slug": null,
+      "provision": "hasła „Profit share” i „No claims bonus”, s. 58",
+      "url": "https://fcibglobal.com/wp-content/uploads/2024/01/trade-credit-insurance.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Coface Poland – Słownik pojęć: „Bonus za bezszkodowość”",
+      "slug": null,
+      "provision": "hasło „Bonus za bezszkodowość”",
+      "url": "https://www.coface.pl/slownik-pojec/bonus-za-bezszkodowosc",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KUKE S.A. – Ogólne warunki ubezpieczenia krótkoterminowych należności – Europolisa (Uchwała Nr 311/P/2020 z 10.12.2020, ze zmianami Uchwałą Nr 82/P/2023 z 27.02.2023)",
+      "slug": null,
+      "provision": "§ 4, § 5 ust. 1, 3 i 5, § 6",
+      "url": "https://kuke.com.pl/wp-content/uploads/2026/03/Ogolne-Warunki-Ubezpieczenia.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Atradius Polska – opis produktu Atradius Modula (ubezpieczenie należności)",
+      "slug": null,
+      "provision": "opis zakresu ochrony („Pokrycie szkód z tytułu nieściągalnych należności do 90%”)",
+      "url": "https://atradius.pl/our-solutions/credit-insurance/modula",
+      "checkedOn": "2026-12-16"
+     }
+    ],
+    "nonLegal": true
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o3",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (KUKE § 5 ust. 1: 15% i § 4–6, definicje ICISA i Coface oraz Atradius „do 90%” potwierdzone; brak klucza KNF i źródła nazywającego udział w zysku regułą, więc needs_review zasadne)"
+    }
+   }
+  },
+  {
+   "id": "q_000926",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Zakład ubezpieczeń wypłaca odszkodowanie lub świadczenie z ubezpieczenia obowiązkowego (także zadośćuczynienie z OC posiadaczy pojazdów) na podstawie uznania roszczenia uprawnionego, zawartej z nim ugody albo prawomocnego orzeczenia sądu – żadne przepisy nie ustalają „taryfy” zadośćuczynień.",
+    "whyCorrect": "Zgodnie z art. 13 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK zakład ubezpieczeń wypłaca odszkodowanie lub świadczenie z tytułu ubezpieczenia obowiązkowego na podstawie uznania roszczenia uprawnionego w wyniku ustaleń, zawartej z nim ugody, prawomocnego orzeczenia sądu (lub w trybie ustawy o prawach pacjenta). Zadośćuczynienie (pieniężna rekompensata za krzywdę, czyli cierpienie psychiczne) za śmierć osoby najbliższej wynika z art. 446 § 4 Kodeksu cywilnego, który mówi o „odpowiedniej sumie” – jej wysokość ustala się indywidualnie w każdej sprawie. Z OC posiadaczy pojazdów wypłaca się ją w granicach odpowiedzialności cywilnej sprawcy, do wysokości sumy gwarancyjnej (art. 36 ust. 1 tej ustawy). Nie ma więc żadnych urzędowych stawek – kwota wynika z uznania roszczenia przez ubezpieczyciela, ugody albo wyroku sądu.",
+    "whyOthersWrong": {
+     "o2": "Żadne rozporządzenie Ministra Sprawiedliwości nie określa wysokości zadośćuczynienia za śmierć osoby najbliższej. Art. 446 § 4 Kodeksu cywilnego mówi o „odpowiedniej sumie”, ustalanej indywidualnie, a nie według tabel.",
+     "o3": "Minister Finansów wydaje rozporządzenia o zakresie i minimalnych sumach gwarancyjnych niektórych ubezpieczeń obowiązkowych, ale nie ustala kwot zadośćuczynień. Minimalne sumy gwarancyjne OC komunikacyjnego zapisano zresztą wprost w ustawie (art. 36 ust. 1). Suma gwarancyjna ustalona w umowie (nie niższa od tych kwot) wyznacza tylko górną granicę odpowiedzialności, a nie stawkę świadczenia.",
+     "o4": "Komisja Nadzoru Finansowego nie ustala wysokości świadczeń odszkodowawczych. Wypłata następuje na zasadach z art. 13 ust. 1 ustawy o ubezpieczeniach obowiązkowych: uznanie roszczenia, ugoda albo prawomocne orzeczenie sądu."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 13 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 36 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 446 § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (art. 13 ust. 1–2 i art. 36 ust. 1 ustawy o ubezpieczeniach obowiązkowych oraz art. 446 § 4 KC sprawdzone w bibliotece)"
+    }
+   }
+  },
+  {
+   "id": "q_000927",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Rozszerzenie OC działalności o szkody w rzeczach znajdujących się w pieczy ubezpieczonego (powierzonych mu do naprawy, czyszczenia, serwisu, przechowania) jest potrzebne przede wszystkim firmom usługowym, bo to one przyjmują cudze rzeczy, by wykonać na nich usługę.",
+    "whyCorrect": "Standardowe ubezpieczenie OC działalności wyłącza szkody w cudzych rzeczach, które ubezpieczony ma w swojej pieczy (pod swoją opieką i kontrolą). Przykładowo OWU odpowiedzialności cywilnej ogólnej PZU (uchwała nr UZ/31/2025 z 11 marca 2025 r.) w § 13 ust. 1 pkt 4 i 5 wyłączają szkody w mieniu ruchomym powierzonym do obróbki, naprawy, czyszczenia, konserwacji, serwisowania lub innych podobnych usług oraz w mieniu przechowywanym lub chronionym przez ubezpieczonego. Ochronę tę przywraca się klauzulami dodatkowymi: § 18 (ryzyko dodatkowe nr 9 – mienie powierzone w celu wykonania usługi) i § 19 (ryzyko dodatkowe nr 10 – mienie przechowywane lub chronione). PZU opisuje je jako ochronę rzeczy, „które ktoś powierzył Twojej firmie, abyś je np.: naprawił, wyczyścił, chronił lub przechowywał”. Takie czynności są typowe dla działalności usługowej (warsztaty, serwisy, pralnie, przechowalnie, firmy ochrony), dlatego broker powinien rekomendować to rozszerzenie przede wszystkim firmie usługowej.",
+    "whyOthersWrong": {
+     "o1": "Firma prowadząca głównie działalność biurową z reguły nie przyjmuje cudzych rzeczy do naprawy, obróbki czy przechowania. Ryzyko szkód w rzeczach powierzonych jest u niej marginalne, więc to rozszerzenie nie jest dla niej priorytetem.",
+     "o2": "Firma produkcyjna wytwarza przede wszystkim własne wyroby z własnych materiałów. Jej typowe ryzyka to OC za produkt i szkody wyrządzone na zewnątrz, a nie szkody w cudzych rzeczach pozostających w jej pieczy – chyba że wykonuje usługową obróbkę powierzonych materiałów, ale to już element usługi.",
+     "o3": "Firma handlowa sprzedaje głównie towary, które są jej własnością, więc ich uszkodzenie jest szkodą we własnym mieniu (do ubezpieczenia mienia), a nie odpowiedzialnością cywilną wobec innych. Rzeczy klientów w jej pieczy pojawiają się rzadko."
+    },
+    "sources": [
+     {
+      "act": "PZU SA – Ogólne warunki ubezpieczenia odpowiedzialności cywilnej ogólnej (uchwała nr UZ/31/2025 Zarządu PZU SA z dnia 11 marca 2025 r., dla ofert od 22.03.2025)",
+      "slug": null,
+      "provision": "§ 13 ust. 1 pkt 4 i 5; § 18 ust. 1; § 19 ust. 1",
+      "url": "https://www.pzu.pl/_fileserver/item/1558937",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU SA – strona produktu „Ubezpieczenie odpowiedzialności cywilnej ogólne”",
+      "slug": null,
+      "provision": "sekcja klauzul dodatkowych („Zniszczenie rzeczy”, „Mienie powierzone”)",
+      "url": "https://www.pzu.pl/dla-firm-i-pracownikow/majatek-firmy-i-oc/odpowiedzialnosc-cywilna/oc-ogolne",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000931",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Minimalna suma gwarancyjna obowiązkowego OC podmiotu przeprowadzającego eksperyment medyczny jest określona w euro: 50 000 euro dla eksperymentu leczniczego i 100 000 euro dla eksperymentu badawczego, przeliczanych na złote.",
+    "whyCorrect": "Według § 4 ust. 1 rozporządzenia Ministra Finansów, Funduszy i Polityki Regionalnej z 23 grudnia 2020 r. minimalna suma gwarancyjna (najniższa dopuszczalna górna granica odpowiedzialności ubezpieczyciela; umowa może przewidywać wyższą) tego ubezpieczenia, w okresie ubezpieczenia nie dłuższym niż 12 miesięcy, w odniesieniu do jednego zdarzenia oraz wszystkich zdarzeń, wynosi równowartość w złotych 50 000 euro przy eksperymencie leczniczym i 100 000 euro przy eksperymencie badawczym. Zgodnie z § 4 ust. 2 kwoty te przelicza się według kursu średniego euro ogłoszonego przez NBP po raz pierwszy w roku, w którym zawarto umowę. Waluta odniesienia to zatem euro.",
+    "whyOthersWrong": {
+     "o1": "SDR (specjalne prawa ciągnienia, jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego) nie występuje w tym rozporządzeniu. Rozporządzenie posługuje się wyłącznie równowartością w złotych kwot w euro.",
+     "o2": "Frank szwajcarski nie jest walutą odniesienia sumy gwarancyjnej w tym ubezpieczeniu. Rozporządzenie wskazuje euro i kurs średni euro ogłaszany przez NBP.",
+     "o3": "Dolar amerykański nie występuje w przepisach o tym ubezpieczeniu. Minimalne sumy gwarancyjne wyrażono w euro (50 000 euro i 100 000 euro)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Finansów, Funduszy i Polityki Regionalnej z dnia 23 grudnia 2020 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej podmiotu przeprowadzającego eksperyment medyczny",
+      "slug": "rozp_2020_2412",
+      "provision": "§ 4 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2020/2412",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o4",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (§ 4 ust. 1–2 rozporządzenia DU/2020/2412 sprawdzony, bez zmian)"
+    }
+   }
+  },
+  {
+   "id": "q_000937",
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Utratę zysku z powodu opóźnienia inwestycji budowlanej pokrywa ubezpieczenie DSU (Delay in Start-Up, opóźnienie rozpoczęcia działalności), a gdy przyczyną opóźnienia jest szkoda w ładunku w transporcie – jego morska/transportowa odmiana MDSU (Marine Delay in Start-Up).",
+    "whyCorrect": "DSU (zwane też ALoP – Advance Loss of Profits) chroni inwestora przed utratą przychodów lub zysku brutto, gdy oddanie inwestycji do użytku opóźnia się wskutek szkody objętej ochroną; IMIA (międzynarodowe stowarzyszenie ubezpieczycieli technicznych) opisuje je jako odszkodowanie za odroczone przychody z powodu opóźnienia ukończenia robót poza przewidywaną datę rozpoczęcia działalności. Standardowe DSU/ALoP jest jednak powiązane z ubezpieczeniem budowy lub montażu (CAR/EAR) i – jak wskazuje IMIA – nie obejmuje transportu poza placem budowy: ochrona zaczyna się dopiero po rozładunku na budowie. Ryzyko opóźnienia spowodowanego szkodą w ładunku w drodze pokrywają ubezpieczyciele transportowi w ramach ubezpieczenia skutków szkód morskich/transportowych, czyli MDSU (Marine DSU). Dlatego właściwą odpowiedzią jest para DSU/MDSU – rodzina ubezpieczeń utraty zysku z powodu opóźnienia inwestycji, w której opisany przypadek obejmuje część „morską” (MDSU).",
+    "whyOthersWrong": {
+     "o1": "BI (Business Interruption, ubezpieczenie utraty zysku wskutek przerwy w działalności) dotyczy działającego już przedsiębiorstwa, którego mienie uległo szkodzie. Nie chroni przed opóźnieniem uruchomienia inwestycji, która jeszcze nie przynosi przychodów.",
+     "o2": "ELoP (Electronic Loss of Profit) to ubezpieczenie utraty zysku wskutek szkody w sprzęcie elektronicznym, np. w infrastrukturze IT działającego przedsiębiorstwa. Nie dotyczy opóźnienia inwestycji ani szkód w ładunku w transporcie; to ryzyko pokrywa MDSU.",
+     "o3": "MLoP (Machinery Loss of Profits) to ubezpieczenie utraty zysku wskutek awarii maszyn w działającym przedsiębiorstwie, czyli ochrona „operacyjna”, a nie inwestycyjna. Nie dotyczy opóźnienia budowy spowodowanego uszkodzeniem ładunku w transporcie."
+    },
+    "sources": [
+     {
+      "act": "IMIA (International Association of Engineering Insurers), D. Göbel, R. Glückler – New Developments in Advance Loss of Profits (ALoP), IMIA WGP 6-53 (96)",
+      "slug": null,
+      "provision": "rozdz. „Insured Risks”, pkt 2 „Marine Risks”; rozdz. „Insured Property/Site”, pkt 2 i „Indemnity Conditions”, pkt 4 (MLoP jako ubezpieczenie operacyjne)",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/New-Development-in-Advance-Loss-of-Profits-Insurance-WGP-06_53-96.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "IMIA, O. Treceno (Swiss Re) – Extension of the Period for Delay in Start Up Cover (DSU), IMIA WGP 25 (02)E",
+      "slug": null,
+      "provision": "„Basic Principles” (cel ochrony DSU)",
+      "url": "https://www.imia.com/wp-content/uploads/2023/08/wgp2502E.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "XYZ.pl – „Kiedy linia staje, zegar tyka. Jak uchronić fabrykę przed finansowym paraliżem” (artykuł z wypowiedziami brokera)",
+      "slug": null,
+      "provision": "fragment o „Electronic Loss of Profit (ELoP) dla infrastruktury IT”",
+      "url": "https://xyz.pl/kiedy-linia-staje-zegar-tyka-jak-uchronic-fabryke-przed-finansowym-paralizem/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "medium",
+    "nonLegal": true,
+    "solver2": "o4",
+    "solver2Confidence": "medium",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (IMIA WGP 6-53 „Marine Risks”, IMIA WGP 25 „Basic Principles” i artykuł XYZ.pl sprawdzone)"
+    }
+   }
+  },
+  {
+   "id": "q_000938",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "FLEXA to skrót od angielskich nazw czterech podstawowych ryzyk ubezpieczenia ogniowego: Fire (pożar), Lightning (uderzenie pioruna), EXplosion (wybuch) i Aircraft (upadek statku powietrznego).",
+    "whyCorrect": "Nazwa FLEXA powstała z pierwszych liter angielskich słów: Fire, Lightning, EXplosion, Aircraft. Oznacza podstawowy, wąski zakres ubezpieczenia ogniowego mienia na zasadzie ryzyk nazwanych (chronione są tylko zdarzenia wymienione w umowie): pożar, uderzenie pioruna, wybuch i upadek statku powietrznego. Zakres ten można rozszerzać o inne zdarzenia, np. powódź czy grad, a szczegóły zależą od OWU (ogólnych warunków ubezpieczenia) danego zakładu.",
+    "whyOthersWrong": {
+     "o2": "Zestaw: upadek pojazdu powietrznego, pożar i uderzenie pioruna jest niepełny – brakuje wybuchu (litera „EX” – Explosion), który należy do zakresu FLEXA.",
+     "o3": "Powódź i grad nie należą do zakresu FLEXA; to tzw. ryzyka żywiołowe, którymi zakres ogniowy rozszerza się dodatkowo. Brakuje tu także wybuchu i upadku statku powietrznego.",
+     "o4": "Siła wyższa i wypadek pojazdu nie są ryzykami FLEXA. Skrót obejmuje wyłącznie pożar, uderzenie pioruna, wybuch i upadek statku powietrznego."
+    },
+    "sources": [
+     {
+      "act": "UNIQA – „FLEXA – zakres ubezpieczenia nieruchomości. Co oznacza?”",
+      "slug": null,
+      "provision": "sekcja „FLEXA – co to jest?”",
+      "url": "https://www.uniqa.pl/porady-nieruchomosci/flexa-zakres-ubezpieczenia-nieruchomosci-co-oznacza/",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (źródło UNIQA potwierdza Fire, Lightning, EXplosion, Aircraft)"
+    }
+   }
+  },
+  {
+   "id": "q_000939",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W obowiązkowym ubezpieczeniu upraw (np. truskawek) odpowiedzialność zakładu ubezpieczeń za szkody od przymrozków wiosennych zaczyna się po upływie 14 dni od dnia zawarcia umowy.",
+    "whyCorrect": "Art. 10c ust. 4 ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich określa początek odpowiedzialności zakładu ubezpieczeń w obowiązkowym ubezpieczeniu upraw wymienionych w art. 3 ust. 1 pkt 1, do których należą truskawki. Według art. 10c ust. 4 pkt 2 przy ryzykach powodzi, suszy, gradu i przymrozków wiosennych odpowiedzialność rozpoczyna się po upływie 14 dni od dnia zawarcia umowy ubezpieczenia obowiązkowego. Ten okres karencji (czas, w którym ochrona jeszcze nie działa) zapobiega zawieraniu umów dopiero wtedy, gdy zapowiadane jest zagrożenie. Same przymrozki wiosenne ustawa definiuje w art. 3 ust. 2 pkt 11a jako szkody od spadku temperatury poniżej 0°C w okresie od 1 kwietnia do 30 czerwca.",
+    "whyOthersWrong": {
+     "o1": "Początek ochrony od dnia następnego po zawarciu umowy, nie wcześniej niż po zapłacie składki, to ogólna zasada z art. 814 § 1 Kodeksu cywilnego, stosowana „jeżeli nie umówiono się inaczej”. Dla obowiązkowego ubezpieczenia upraw od przymrozków wiosennych przepis szczególny (art. 10c ust. 4 pkt 2 ustawy) przewiduje 14-dniową karencję.",
+     "o3": "Ochrona od dnia zawarcia umowy, pod warunkiem zawarcia jej do 1 grudnia, dotyczy ryzyka ujemnych skutków przezimowania (art. 10c ust. 4 pkt 3), a nie przymrozków wiosennych.",
+     "o4": "Ustawa nie wiąże początku ochrony z wiosennym ruszeniem wegetacji. Wiąże go z datą zawarcia umowy (14 dni później), a przymrozki wiosenne definiuje datami: od 1 kwietnia do 30 czerwca."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich",
+      "slug": "ustawa_ubezpieczenia_upraw",
+      "provision": "art. 10c ust. 4 pkt 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2005/1249",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich",
+      "slug": "ustawa_ubezpieczenia_upraw",
+      "provision": "art. 3 ust. 1 pkt 1 i ust. 2 pkt 11a",
+      "url": "https://eli.gov.pl/eli/DU/2005/1249",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 814 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Sprawdzone i poprawne: art. 10c ust. 4 pkt 2 i 3, art. 3 ust. 1 pkt 1 i ust. 2 pkt 11a ustawy oraz art. 814 § 1 KC. Zmiana DU/2026/965 nie dotyczy art. 10c ani definicji przymrozków, a truskawki nadal są w art. 3 ust. 1 pkt 1. Drobna uwaga: pytanie podaje inny (wcześniejszy) tytuł ustawy („o dopłatach do ubezpieczeń…”), a wyjaśnienie używa obecnego tytułu, nie wspominając, że to ta sama ustawa."
+    }
+   }
+  },
+  {
+   "id": "q_000940",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Gdy po zawarciu umowy OC rolników posiadanie gospodarstwa przechodzi na inną osobę, prawa i obowiązki rolnika z tej umowy przechodzą na nowego posiadacza.",
+    "whyCorrect": "Art. 47 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że jeżeli po zawarciu przez rolnika umowy ubezpieczenia OC rolników posiadanie gospodarstwa rolnego przeszło na inną osobę, prawa i obowiązki rolnika wynikające z tej umowy przechodzą na tę osobę. Umowa trwa dalej i rozwiązuje się z upływem 12 miesięcy, na które ją zawarto, chyba że nowy posiadacz wypowie ją na piśmie. Dzięki temu gospodarstwo nie pozostaje ani przez chwilę bez obowiązkowej ochrony. Wyjątek z art. 47 ust. 3 dotyczy przekazania tylko części gospodarstwa stanowiącej odrębne gospodarstwo – wtedy nowy posiadacz musi zawrzeć własną umowę.",
+    "whyOthersWrong": {
+     "o2": "Umowa nie rozwiązuje się z mocy prawa przy zmianie posiadacza. Przechodzi na nowego posiadacza i trwa do końca 12-miesięcznego okresu, chyba że ten ją wypowie (art. 47 ust. 2).",
+     "o3": "Przepisy nie dają zakładowi ubezpieczeń prawa odstąpienia od umowy z powodu zmiany posiadacza gospodarstwa. Prawo wypowiedzenia ma osoba obejmująca gospodarstwo w posiadanie, a nie ubezpieczyciel.",
+     "o4": "Ustawa nie przewiduje zawieszenia umowy OC rolników do czasu potwierdzenia danych nowego posiadacza. Prawa i obowiązki przechodzą na nową osobę bez przerwy w ochronie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 47 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_000941",
+   "officialOptionId": null,
+   "currentOptionId": "o1",
+   "status": "needs_review",
+   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+   "reviewNote": "Niska pewność odpowiedzi przy braku klucza KNF – źródła nie rozstrzygają jednoznacznie.",
+   "explanation": {
+    "summary": "Instytutowe Klauzule Ładunkowe (C) z 2009 r. (najwęższy z trzech standardowych zakresów ubezpieczenia ładunku A, B, C) obejmują wymienione w nich ryzyka morskie, takie jak pożar, wejście statku na mieliznę czy poświęcenie w awarii wspólnej, ale wyłączają szkody spowodowane opóźnieniem.",
+    "whyCorrect": "Institute Cargo Clauses (C) to angielskie standardowe warunki ubezpieczenia ładunku o zakresie nazwanych ryzyk: ochrona obejmuje tylko zdarzenia wymienione w klauzulach, m.in. pożar lub wybuch, wejście statku na mieliznę, osadzenie na dnie, zatonięcie lub wywrócenie, kolizję oraz poświęcenie w ramach awarii wspólnej (celowe poświęcenie części ładunku lub statku dla ratowania wspólnej wyprawy) i wyrzucenie ładunku za burtę. Wszystkie trzy wersje klauzul (A, B i C) zawierają natomiast wyłączenie ogólne straty, szkody lub wydatku spowodowanego opóźnieniem, nawet jeśli samo opóźnienie wynikło z ryzyka objętego ochroną (wyjątkiem są koszty awarii wspólnej i ratownictwa, które klauzule pokrywają osobno). Wyłączenie obejmuje także fizyczne uszkodzenie ładunku spowodowane opóźnieniem, np. zepsucie się towaru. Spośród podanych przyczyn tylko opóźnienie nie jest objęte zakresem ICC (C).",
+    "whyOthersWrong": {
+     "o2": "Pożar (wraz z wybuchem) należy do podstawowych ryzyk nazwanych w ICC (C), więc szkody w ładunku spowodowane pożarem są objęte ochroną.",
+     "o3": "Szkody wynikające z poświęcenia w awarii wspólnej, czyli celowego poświęcenia mienia dla ratowania wspólnej wyprawy morskiej, są wprost objęte ICC (C).",
+     "o4": "Wejście statku na mieliznę (stranding), obok osadzenia na dnie, zatonięcia lub wywrócenia, jest jednym z ryzyk nazwanych w ICC (C), więc takie szkody są pokryte."
+    },
+    "sources": [
+     {
+      "act": "Institute Cargo Clauses (C) 1/1/09 (CL384), w zbiorze klauzul instytutowych opublikowanym przez TT Club",
+      "slug": null,
+      "provision": "kl. 1.1.1, 1.1.2, 1.2.1, 2 i 4.5 (s. 31)",
+      "url": "https://www.ttclub.com/fileadmin/uploads/tt-club/Documents/ICC.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ],
+    "nonLegal": true
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "low",
+    "nonLegal": true,
+    "solver2": "o1",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Drobne: w summary „ryzyka morskie” zawęża opis, bo ICC (C) obejmuje też wywrócenie/wykolejenie pojazdu lądowego (kl. 1.1.3). Odpowiedź i klauzule 1.1.1, 1.1.2, 1.2.1, 2, 4.5 (CL384) potwierdzone; status może być confirmed."
+    }
+   }
+  },
+  {
+   "id": "q_000946",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Obowiązkowe ubezpieczenie budynków rolniczych obejmuje zamknięty katalog zdarzeń losowych z art. 67 ust. 1 ustawy o ubezpieczeniach obowiązkowych, a upadku drzewa w tym katalogu nie ma.",
+    "whyCorrect": "Art. 67 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK przyznaje odszkodowanie za szkody w budynkach rolniczych powstałe wskutek: ognia, huraganu, powodzi, podtopienia, deszczu nawalnego, gradu, opadów śniegu, uderzenia pioruna, eksplozji, obsunięcia się ziemi, tąpnięcia, lawiny lub upadku statku powietrznego. Jest to katalog zamknięty, a upadek drzewa nie został w nim wymieniony. Upadek drzewa nie jest więc samodzielnym zdarzeniem w tym katalogu: ubezpieczenie obowiązkowe pokryje szkodę tylko wtedy, gdy drzewo przewróciło się wskutek zdarzenia z katalogu (np. huraganu), a w pozostałych przypadkach potrzebne jest ubezpieczenie dobrowolne. Pozostałe zdarzenia z odpowiedzi mieszczą się w katalogu lub w ustawowych definicjach z art. 67 ust. 2.",
+    "whyOthersWrong": {
+     "o1": "Grad jest wprost wymieniony w art. 67 ust. 1, a art. 67 ust. 2 pkt 6 definiuje go jako szkody powstałe wskutek opadu atmosferycznego składającego się z bryłek lodu.",
+     "o3": "Lawina błotna mieści się w ustawowej definicji lawiny: art. 67 ust. 2 pkt 12 obejmuje gwałtowne zsuwanie się lub staczanie ze zboczy górskich lub falistych mas śniegu, lodu, skał, kamieni, ziemi lub błota.",
+     "o4": "Upadek statku powietrznego jest wymieniony w art. 67 ust. 1 i zdefiniowany w art. 67 ust. 2 pkt 13 (katastrofa lub przymusowe lądowanie samolotu lub innego obiektu latającego, a także upadek ich części lub ładunku)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 67 ust. 1 oraz ust. 2 pkt 6, 12 i 13",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": "o2",
+    "solver2Confidence": "high",
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (art. 67 ust. 1 i ust. 2 pkt 6, 12, 13 sprawdzone; DU/2025/1843 nie zmienia art. 67)"
+    }
+   }
+  }
+ ]
+}

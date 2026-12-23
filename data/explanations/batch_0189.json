@@ -1,0 +1,454 @@
+{
+ "batch": 189,
+ "questions": [
+  {
+   "id": "q_001800",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych KNF na koniec 2020 r. w rejestrze brokerów było łącznie 1465 brokerów (osób fizycznych i prawnych).",
+    "whyCorrect": "Komisja Nadzoru Finansowego (KNF, urząd nadzorujący rynek ubezpieczeń) prowadzi rejestr brokerów i co roku publikuje raport o stanie rynku brokerskiego. W „Raporcie o stanie rynku brokerskiego w 2021 roku” KNF podaje, że ogólna liczba zarejestrowanych brokerów na dzień 31 grudnia 2021 r. wyniosła 1483, „tj. o 18 podmiotów więcej niż w roku 2020”. Wynika z tego, że na koniec 2020 r. zarejestrowanych było 1483 − 18 = 1465 brokerów. Potwierdza to podany w tym samym raporcie wzrost liczby brokerów „o nieco ponad 1,2%” w stosunku do 2020 r. (1465 × 1,012 ≈ 1483). Liczba ta obejmuje łącznie brokerów będących osobami fizycznymi i osobami prawnymi.",
+    "whyOthersWrong": {
+     "o1": "Liczba 1230 jest wyraźnie niższa od wynikającej z danych KNF liczby 1465 zarejestrowanych brokerów na koniec 2020 r.",
+     "o2": "Liczba 1310 nie zgadza się z danymi KNF – na koniec 2020 r. zarejestrowanych było 1465 brokerów, czyli o ok. 150 więcej.",
+     "o4": "Liczba 1720 jest zawyżona – nawet rok później, na koniec 2021 r., KNF odnotowała tylko 1483 zarejestrowanych brokerów."
+    },
+    "sources": [
+     {
+      "act": "Komisja Nadzoru Finansowego, Raport o stanie rynku brokerskiego w 2021 roku (wprowadzenie oraz rozdział „Liczba brokerów w Polsce”)",
+      "slug": null,
+      "provision": "Wprowadzenie i rozdział 1 „Liczba brokerów w Polsce” (s. 2 i 6)",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport_z_dzialalnosci_%20brokerskiej_2021.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź poprawna i zgodna z kluczem KNF. Raport KNF za 2021 r. (PDF pobrany i odczytany) podaje dosłownie: 1483 brokerów na 31.12.2021, „o 18 podmiotów więcej niż w roku 2020”, wzrost „o nieco ponad 1,2%”. Wynik 1483 − 18 = 1465 zgadza się też z tabelami raportu za 2021 r.: 50 + 3 nowe zezwolenia − 35 wykreśleń = +18. Uwaga tylko stylistyczna: nawias „KNF, urząd nadzorujący rynek ubezpieczeń” jest nieścisły. KNF to organ nadzoru nad całym rynkiem finansowym, a urzędem jest UKNF."
+    }
+   }
+  },
+  {
+   "id": "q_001814",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Organami UFG są wyłącznie Zgromadzenie Członków Funduszu, Rada Funduszu i Zarząd Funduszu – ustawa nie przewiduje komisji rewizyjnej.",
+    "whyCorrect": "Zgodnie z art. 115 ust. 1 ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych organami Ubezpieczeniowego Funduszu Gwarancyjnego (UFG) są: 1) Zgromadzenie Członków Funduszu, 2) Rada Funduszu, 3) Zarząd Funduszu. Jest to zamknięty katalog i nie ma w nim komisji rewizyjnej. Dlatego „Komisja Rewizyjna UFG” jest jedynym z wymienionych podmiotów, który nie jest organem Funduszu. Art. 115 ust. 2 dodaje, że w skład Rady Funduszu wchodzą, poza członkami określonymi w statucie, przedstawiciel ministra właściwego do spraw instytucji finansowych oraz przedstawiciel organu nadzoru (KNF).",
+    "whyOthersWrong": {
+     "o1": "Zarząd Funduszu jest organem UFG – wymienia go art. 115 ust. 1 pkt 3 ustawy.",
+     "o2": "Rada Funduszu jest organem UFG – wymienia ją art. 115 ust. 1 pkt 2 ustawy; ust. 2 tego artykułu określa częściowo jej skład.",
+     "o4": "Zgromadzenie Członków Funduszu jest organem UFG – wymienia je art. 115 ust. 1 pkt 1 ustawy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 115 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 115 ust. 1 (Zgromadzenie Członków, Rada, Zarząd Funduszu) i ust. 2 (skład Rady) sprawdzone w t.j. Dz.U. 2026 poz. 783. Nowelizacja Dz.U. 2025 poz. 1843 nie zmienia art. 115."
+    }
+   }
+  },
+  {
+   "id": "q_001818",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "W wykazie KNF oddziałów zakładów ubezpieczeń pośrednich (reasekuracji) widnieje polski oddział RGA International Reinsurance Company Designated Activity Company z Irlandii.",
+    "whyCorrect": "KNF publikuje w serwisie „Podmioty rynku ubezpieczeniowego” wykaz „Oddziały zakładów ubezpieczeń pośrednich (reasekuracji)”. Reasekuracja to ubezpieczenie zakładu ubezpieczeń (ubezpieczyciel przenosi część ryzyka na reasekuratora), dlatego nazywa się ją ubezpieczeniem pośrednim. W tym wykazie figuruje „RGA International Reinsurance Company Designated Activity Company spółka z ograniczoną odpowiedzialnością Oddział w Polsce” z adresem al. Jana Pawła II 19 w Warszawie. Państwem macierzystym jest Irlandia, a nadzór nad tą spółką sprawuje Central Bank of Ireland. Według wykazu oddział prowadzi reasekurację w dziale I (ubezpieczenia na życie) i w dziale II (pozostałe ubezpieczenia osobowe i majątkowe). W grudniu 2026 r. był to jedyny podmiot w tym wykazie.",
+    "whyOthersWrong": {
+     "o2": "SCOR Europe SE (Francja) nie figuruje w wykazie KNF oddziałów zakładów reasekuracji zarejestrowanych w Polsce. Sama obecność zagranicznego reasekuratora na polskim rynku nie oznacza, że ma on tu oddział.",
+     "o3": "SiriusPoint International Försäkringsaktiebolag (Szwecja) nie figuruje w wykazie KNF oddziałów zakładów ubezpieczeń pośrednich (reasekuracji) w Polsce.",
+     "o4": "Swiss Re International SE nie figuruje w wykazie KNF oddziałów zakładów ubezpieczeń pośrednich (reasekuracji) w Polsce; jedynym oddziałem z tego wykazu jest oddział RGA z Irlandii."
+    },
+    "sources": [
+     {
+      "act": "Komisja Nadzoru Finansowego – Podmioty rynku ubezpieczeniowego: Oddziały zakładów ubezpieczeń pośrednich (reasekuracji)",
+      "slug": null,
+      "provision": "wykaz oddziałów zakładów ubezpieczeń pośrednich (reasekuracji)",
+      "url": "https://www.knf.gov.pl/podmioty/Podmioty_rynku_ubezpieczeniowego/oddzialy_zakladow_ubezpieczen_posrednich",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź poprawna. Wykaz KNF „Oddziały zakładów ubezpieczeń pośrednich (reasekuracji)” sprawdzony 2026-12-19. Jedyna pozycja to oddział RGA International Reinsurance Company DAC (Al. Jana Pawła II 19, Irlandia, Central Bank of Ireland, reasekuracja działów I i II). Komunikaty PIU z lat 2009–2010 potwierdzają, że oddział RGA działał w Polsce już wtedy, więc także w dniu egzaminu (2022). Uwaga drobna: zdanie „reasekuracja to ubezpieczenie zakładu ubezpieczeń” to uproszczenie z podręczników. Reasekurator może też przekazywać ryzyko innemu reasekuratorowi (retrocesja). Nie wpływa to na odpowiedź."
+    }
+   }
+  },
+  {
+   "id": "q_001820",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Organ odszkodowawczy udziela odpowiedzi na żądanie i wypłaca odszkodowanie lub jego bezsporną część nie wcześniej niż po upływie 60 dni od dnia otrzymania żądania odszkodowawczego.",
+    "whyCorrect": "Organ odszkodowawczy to instytucja zaspokajająca roszczenia z obowiązkowego OC posiadaczy pojazdów mechanicznych, gdy do zdarzenia doszło w państwie UE innym niż państwo zamieszkania poszkodowanego albo w państwie trzecim (państwie spoza UE, którego biuro narodowe, czyli krajowa organizacja ubezpieczycieli komunikacyjnych, należy do Systemu Zielonej Karty), a szkoda powstała w związku z ruchem pojazdu ubezpieczonego i zarejestrowanego w państwie UE (art. 2 ust. 1 pkt 7 ustawy); w Polsce tę funkcję pełni Polskie Biuro Ubezpieczycieli Komunikacyjnych (art. 83 ust. 3). Zgodnie z art. 83b ust. 3 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK organ odszkodowawczy udziela odpowiedzi na zgłoszone żądanie odszkodowawcze i wypłaca odszkodowanie lub jego bezsporną część nie wcześniej niż po upływie 60 dni od dnia otrzymania żądania. W ciągu tych 60 dni organ podejmuje czynności w celu ustalenia odpowiedzialności za szkodę i wysokości odszkodowania (art. 83b ust. 1). Odstępuje od tych czynności, jeżeli przed upływem tego terminu zakład ubezpieczeń sprawcy lub jego reprezentant do spraw roszczeń udzieli poszkodowanemu odpowiedzi (art. 83b ust. 2).",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie przewiduje dla organu odszkodowawczego terminu 14 dni. Art. 83b ust. 3 wymaga odczekania co najmniej 60 dni od otrzymania żądania.",
+     "o2": "30 dni to za krótko: przed upływem 60 dni od otrzymania żądania organ odszkodowawczy nie może ani udzielić odpowiedzi, ani wypłacić odszkodowania (art. 83b ust. 3).",
+     "o4": "Termin 180 dni nie występuje w art. 83b – ustawa wskazuje 60 dni. Dłuższy termin, 3 miesiące, ustawa przewiduje na odpowiedź reprezentanta do spraw roszczeń (art. 82 ust. 1), ale i on nie wynosi 180 dni."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 83b ust. 1–3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 2 ust. 1 pkt 7 i 9, art. 82 ust. 1, art. 83 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none"
+    }
+   }
+  },
+  {
+   "id": "q_001826",
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Ustawa o reklamacjach zalicza do podmiotów rynku finansowego m.in. zakłady ubezpieczeń (krajowe, zagraniczne, główne oddziały i oddziały), UFG, PBUK oraz brokerów ubezpieczeniowych.",
+    "whyCorrect": "Art. 2 pkt 3 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej zawiera długą listę podmiotów rynku finansowego, m.in. banki, instytucje płatnicze i fundusze inwestycyjne. Z rynku ubezpieczeniowego wymienia: krajowy zakład ubezpieczeń, zagraniczny zakład ubezpieczeń, główny oddział i oddział w rozumieniu ustawy o działalności ubezpieczeniowej i reasekuracyjnej (lit. f), Ubezpieczeniowy Fundusz Gwarancyjny i Polskie Biuro Ubezpieczycieli Komunikacyjnych (lit. i) oraz brokera ubezpieczeniowego (lit. l). Lit. l wymienia obok brokera także agentów działających na rzecz więcej niż jednego zakładu ubezpieczeń w zakresie tego samego działu ubezpieczeń, z zastrzeżeniem, że chodzi o zakres niezwiązany z udzielaną ochroną ubezpieczeniową. Ponieważ katalog jest szeroki, prawidłowe jest tylko sformułowanie zaczynające się od „m.in.”, które wymienia wszystkie te grupy łącznie.",
+    "whyOthersWrong": {
+     "o1": "Słowo „tylko” jest błędne: zakłady ubezpieczeń, główne oddziały i oddziały to tylko jedna pozycja katalogu (art. 2 pkt 3 lit. f). Ustawa obejmuje też m.in. UFG i PBUK (lit. i), brokerów (lit. l), banki i fundusze inwestycyjne.",
+     "o2": "UFG i PBUK rzeczywiście są podmiotami rynku finansowego (art. 2 pkt 3 lit. i), ale nie jedynymi. Katalog obejmuje też m.in. zakłady ubezpieczeń (lit. f) i brokerów ubezpieczeniowych (lit. l).",
+     "o3": "Brokerzy ubezpieczeniowi są podmiotami rynku finansowego (art. 2 pkt 3 lit. l), ale nie jedynymi. Ustawa obejmuje też m.in. zakłady ubezpieczeń (lit. f) oraz UFG i PBUK (lit. i)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 2 pkt 3 lit. f, i, l",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o4",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 2 pkt 3 lit. a–c, f, i, l sprawdzone w t.j. Dz.U. 2026 poz. 823. Nowelizacje Dz.U. 2026 poz. 1098 (art. 2 pkt 1 lit. c) i 1206 (art. 2 pkt 3 lit. b) wchodzą w życie w 2027 r. i nie dotyczą lit. f, i, l. Opis zastrzeżenia z lit. l nie przesądza, czy dotyczy ono także brokera, i to jest uczciwe wobec niejasnej składni przepisu."
+    }
+   }
+  },
+  {
+   "id": "q_001832",
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Przed zawarciem umowy ubezpieczenia dystrybutor ubezpieczeń określa wymagania i potrzeby klienta na podstawie informacji uzyskanych od klienta.",
+    "whyCorrect": "Art. 8 ust. 1 ustawy o dystrybucji ubezpieczeń stanowi, że przed zawarciem umowy ubezpieczenia lub umowy gwarancji ubezpieczeniowej dystrybutor ubezpieczeń określa, „na podstawie uzyskanych od klienta informacji”, jego wymagania i potrzeby. Jednocześnie podaje on klientowi w zrozumiałej formie obiektywne informacje o produkcie, tak by klient mógł podjąć świadomą decyzję. Dystrybutorem ubezpieczeń jest zakład ubezpieczeń, agent ubezpieczeniowy, agent oferujący ubezpieczenia uzupełniające albo broker ubezpieczeniowy (art. 3 ust. 1 pkt 8). Przepis nie wymaga żadnej szczególnej formy pozyskania informacji, np. ankiety. Proponowana umowa ma być następnie zgodna z wymaganiami i potrzebami klienta (art. 8 ust. 3).",
+    "whyOthersWrong": {
+     "o2": "Art. 8 ust. 1 nie mówi o „udokumentowanej analizie potrzeb klienta dokonanej z inicjatywy dystrybutora”. Podstawą są informacje uzyskane od klienta, a dodatkowe elementy (inicjatywa dystrybutora, udokumentowana analiza) nie wynikają z tego przepisu.",
+     "o3": "Przepis nie wymaga, by informacje od klienta zbierać w formie ankiety. Dodanie obowiązkowej ankiety zmienia treść art. 8 ust. 1, który mówi po prostu o informacjach uzyskanych od klienta.",
+     "o4": "Twierdzenie, że prawidłowe nie jest ani określenie potrzeb na podstawie informacji od klienta, ani udokumentowana analiza z inicjatywy dystrybutora, ani ankieta, jest błędne. Wariant „na podstawie uzyskanych od klienta informacji” odpowiada dosłownie art. 8 ust. 1 ustawy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 8 ust. 1 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 8",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o1",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 8 ust. 1 i 3 oraz art. 3 ust. 1 pkt 8 sprawdzone w t.j. Dz.U. 2026 poz. 12. Odpowiedź dosłownie odpowiada art. 8 ust. 1. Wyjaśnienie do opcji „żadna z powyższych” opisuje ją przez treść, bez odwołań do liter."
+    }
+   }
+  },
+  {
+   "id": "q_001839",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Produkt ubezpieczeniowy może tworzyć zakład ubezpieczeń, broker ubezpieczeniowy oraz agent ubezpieczeniowy.",
+    "whyCorrect": "Art. 11 ust. 1 ustawy o dystrybucji ubezpieczeń nakłada obowiązki na „zakład ubezpieczeń, broker ubezpieczeniowy oraz agent ubezpieczeniowy, którzy tworzą produkt ubezpieczeniowy”. Muszą oni stosować odpowiedni proces zatwierdzania produktu (nadzór nad produktem, przed wprowadzeniem go do obrotu) i dokonywać przeglądu tego procesu. W ramach tego procesu twórca produktu określa m.in. rynek docelowy, czyli grupę klientów, dla których produkt jest przeznaczony (art. 11 ust. 3). Podobnie art. 8 ust. 4 mówi o dokumencie z informacjami o produkcie, sporządzanym przez „zakład ubezpieczeń, brokera ubezpieczeniowego lub agenta ubezpieczeniowego, którzy tworzą produkt ubezpieczeniowy”. Ustawa wprost zakłada więc, że twórcą produktu może być każdy z tych trzech podmiotów.",
+    "whyOthersWrong": {
+     "o1": "Ustawa nie zastrzega tworzenia produktów wyłącznie dla zakładów ubezpieczeń. Art. 11 ust. 1 i art. 8 ust. 4 wymieniają jako twórców produktu także brokera i agenta ubezpieczeniowego.",
+     "o2": "To ujęcie pomija agenta ubezpieczeniowego, którego art. 11 ust. 1 wymienia obok zakładu ubezpieczeń i brokera jako możliwego twórcę produktu ubezpieczeniowego.",
+     "o4": "Przepisy regulują tę kwestię: art. 11 ustawy o dystrybucji ubezpieczeń szczegółowo określa obowiązki zakładu ubezpieczeń, brokera i agenta, którzy tworzą produkt ubezpieczeniowy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 11 ust. 1 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 8 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "minor",
+     "problems": "Odpowiedź poprawna. Art. 11 ust. 1 i 3 oraz art. 8 ust. 4 sprawdzone. Uwaga drobna: art. 8 ust. 4 dotyczy tylko ustandaryzowanego dokumentu o produkcie z działu II, a wyjaśnienie tego nie mówi. Nawias „(nadzór nad produktem, przed wprowadzeniem go do obrotu)” jest niezręczny. Proces zatwierdzania obejmuje też istotne zmiany produktu."
+    }
+   }
+  },
+  {
+   "id": "q_001848",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według KNF w 2019 r. umowy grupowe dały ok. 40% składki przypisanej brutto zakładów ubezpieczeń na życie (ok. 8,44 mld zł z ok. 21,27 mld zł).",
+    "whyCorrect": "W Biuletynie Kwartalnym „Rynek ubezpieczeń IV/2019” (część D, tablica D.1a) KNF podaje składkę przypisaną brutto krajowych zakładów ubezpieczeń na życie w podziale na sposób zawarcia umowy: indywidualne i grupowe. Składka przypisana brutto to składka należna z zawartych umów, liczona przed uwzględnieniem reasekuracji. Za 2019 r. składka z umów indywidualnych wyniosła ok. 12 821 mln zł, a z umów grupowych ok. 8 445 mln zł, razem ok. 21 266 mln zł. Udział umów grupowych to więc 8 445 / 21 266 ≈ 39,7%, czyli około 40%.",
+    "whyOthersWrong": {
+     "o1": "Około 30% to wyraźnie mniej niż wynikające z danych KNF ok. 39,7% udziału umów grupowych w 2019 r.",
+     "o3": "Połowę składki umowy grupowe dawałyby, gdyby dorównywały indywidualnym. Tymczasem w 2019 r. przeważały umowy indywidualne (ok. 12,8 mld zł wobec ok. 8,4 mld zł z umów grupowych).",
+     "o4": "Około 60% (dokładnie ok. 60,3%) to udział umów indywidualnych, a nie grupowych, czyli odwrotność prawidłowej proporcji."
+    },
+    "sources": [
+     {
+      "act": "Komisja Nadzoru Finansowego, Biuletyn Kwartalny. Rynek ubezpieczeń 4/2019 – część D „Sprawozdanie statystyczne”",
+      "slug": null,
+      "provision": "Tablica D.1a – składka przypisana brutto, ubezpieczenia na życie, za okres 01.01.–31.12.2019",
+      "url": "https://www.knf.gov.pl/publikacje_i_opracowania/dane_statystyczne?articleId=69306&p_id=18",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Komisja Nadzoru Finansowego, Biuletyn Kwartalny. Rynek ubezpieczeń IV/2019, część D (plik XLSX)",
+      "slug": null,
+      "provision": "Tablica D.1a, wiersz „Składka przypisana brutto – Ogółem”: indywidualne 12 821 497 tys. zł, grupowe 8 444 890 tys. zł",
+      "url": "https://www.knf.gov.pl/knf/en/komponenty/img/D_sprawozdanie_statystyczne_IVQ2019_69316.xlsx",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Plik XLSX KNF (Biuletyn IV/2019, część D, Tabl. D.1a) pobrany i odczytany. Składka przypisana brutto ogółem: umowy indywidualne 12 821 497 tys. zł, grupowe 8 444 890 tys. zł. Udział grupowych to 39,7%, a indywidualnych 60,3%. Suma zgadza się z danymi PIU dla działu I (21 266 390 tys. zł)."
+    }
+   }
+  },
+  {
+   "id": "q_001852",
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Podmiot rynku finansowego odpowiada na reklamację bez zbędnej zwłoki, nie później niż w terminie 30 dni od dnia jej otrzymania.",
+    "whyCorrect": "Art. 6 ustawy o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej stanowi, że odpowiedzi na reklamację należy udzielić bez zbędnej zwłoki, jednak nie później niż w terminie 30 dni od dnia otrzymania reklamacji. Do zachowania terminu wystarczy wysłanie odpowiedzi przed jego upływem. Reklamacja to wystąpienie klienta, w którym zgłasza on zastrzeżenia do usług podmiotu rynku finansowego (art. 2 pkt 2). Termin można wydłużyć tylko w szczególnie skomplikowanych przypadkach: podmiot musi wtedy wyjaśnić klientowi przyczynę opóźnienia, wskazać okoliczności do ustalenia i podać przewidywany termin odpowiedzi, nie dłuższy niż 60 dni od otrzymania reklamacji (art. 7). Jeżeli podmiot nie dotrzyma terminu, reklamację uważa się za rozpatrzoną zgodnie z wolą klienta (art. 8).",
+    "whyOthersWrong": {
+     "o1": "Samo „bez zbędnej zwłoki” jest niepełne: poza wymogiem działania bez zbędnej zwłoki ustawa wyznacza też maksymalny termin 30 dni od otrzymania reklamacji (art. 6).",
+     "o2": "Ustawa nie przewiduje 14-dniowego terminu na odpowiedź na reklamację. Podstawowy termin wynosi 30 dni (art. 6).",
+     "o4": "60 dni to termin wyjątkowy, dopuszczalny tylko w szczególnie skomplikowanych przypadkach i po poinformowaniu klienta o przyczynie opóźnienia (art. 7 pkt 3). Zasadą jest termin 30 dni."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 6",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 5 sierpnia 2015 r. o rozpatrywaniu reklamacji przez podmioty rynku finansowego, o Rzeczniku Finansowym i o Funduszu Edukacji Finansowej (t.j. Dz.U. 2026 poz. 823)",
+      "slug": "ustawa_reklamacje_rzecznik_finansowy",
+      "provision": "art. 2 pkt 2, art. 7, art. 8",
+      "url": "https://eli.gov.pl/eli/DU/2015/1348",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o3",
+    "writerConfidence": "high",
+    "nonLegal": false,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none. Art. 2 pkt 2, art. 6, 7, 8 sprawdzone w t.j. Dz.U. 2026 poz. 823 (30 dni; wystarczy wysłanie odpowiedzi; do 60 dni w szczególnie skomplikowanych przypadkach; fikcja pozytywnego rozpatrzenia). Nowelizacje z 2027 r. nie zmieniają art. 6–8."
+    }
+   }
+  },
+  {
+   "id": "q_001856",
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "reviewNote": null,
+   "explanation": {
+    "summary": "Według danych PIU składka przypisana brutto z ubezpieczeń OC komunikacyjnych w 2019 r. wyniosła ok. 14,9 mld zł, czyli około 15 mld zł.",
+    "whyCorrect": "Polska Izba Ubezpieczeń (PIU) w danych do Raportu rocznego 2019 (plik „Statystyki 2019”, arkusz „Składka”) podaje składkę przypisaną brutto w dziale II według grup ryzyka. Grupa 10 działu II to ubezpieczenia odpowiedzialności cywilnej wynikającej z posiadania i użytkowania pojazdów lądowych z napędem własnym, łącznie z ubezpieczeniem odpowiedzialności przewoźnika (załącznik do ustawy o działalności ubezpieczeniowej i reasekuracyjnej); w praktyce to przede wszystkim obowiązkowe OC posiadaczy pojazdów mechanicznych, czyli OC komunikacyjne. W 2019 r. składka w tej grupie wyniosła 14 924 336 tys. zł, tj. ok. 14,9 mld zł (w 2018 r. ok. 15,2 mld zł). Spośród podanych wartości najbliższa jest więc kwota około 15 mld zł. OC komunikacyjne stanowiło ok. 35% składki działu II.",
+    "whyOthersWrong": {
+     "o1": "17 mld zł to wartość zawyżona: według PIU składka OC komunikacyjnego w 2019 r. nie przekroczyła 15 mld zł (ok. 14,9 mld zł).",
+     "o3": "13,5 mld zł to wartość zaniżona o ok. 1,4 mld zł względem danych PIU (ok. 14,9 mld zł w 2019 r.).",
+     "o4": "12,5 mld zł to wartość zaniżona o ok. 2,4 mld zł względem danych PIU (ok. 14,9 mld zł w 2019 r.)."
+    },
+    "sources": [
+     {
+      "act": "Polska Izba Ubezpieczeń, Raport roczny 2019 – dane statystyczne „Statystyki 2019” (XLSX)",
+      "slug": null,
+      "provision": "arkusz „Składka”, tabela „Składka przypisana brutto w tys. zł wg grup ryzyka w Dziale II”, Grupa X",
+      "url": "https://piu.org.pl/wp-content/uploads/2021/03/Statystyki-2019.xlsx",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Polska Izba Ubezpieczeń – Raporty roczne PIU (strona z materiałami za 2019 r.)",
+      "slug": null,
+      "provision": "Raport roczny PIU 2019 i pliki z danymi",
+      "url": "https://piu.org.pl/raport-roczny-piu/",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupa 10",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null,
+   "review": {
+    "writer": "o2",
+    "writerConfidence": "high",
+    "nonLegal": true,
+    "solver2": null,
+    "solver2Confidence": null,
+    "verdict": null,
+    "lastCheck": {
+     "ok": true,
+     "severity": "none",
+     "problems": "none (sprawdzono w pliku PIU Statystyki-2019.xlsx: grupa X działu II 2019 = 14 924 336 tys. zł, 2018 = 15 180 182 tys. zł, udział 35,1%; grupa 10 zgodna z załącznikiem do ustawy)"
+    }
+   }
+  }
+ ]
+}
