@@ -28,7 +28,7 @@ keyless = [e for e in expl.values() if not e.get("officialOptionId")]
 sessions = sorted({o["examDate"] for q in merged.values() for o in q["occurrences"]})
 
 L = ["# Broker KNF – nauka: raport końcowy", "",
-     f"Stan na {max(sessions) if sessions else ''} (ostatnia sesja KNF); stan prawny wyjaśnień: 2026-12-16. Wersja aplikacji 1.0.0.", "",
+     f"Stan na {max(sessions) if sessions else ''} (ostatnia sesja KNF); stan prawny wyjaśnień: 16–23 grudnia 2026 r. (data sprawdzenia przy każdym źródle). Wersja aplikacji 1.0.0.", "",
      "## Podsumowanie", "",
      "| Miara | Wartość |", "|---|---|",
      f"| Pliki testów KNF | {len(manifest['files'])} ({len(sessions)} sesji × zestawy I i II, {sessions[0]} – {sessions[-1]}) |",
@@ -47,12 +47,12 @@ L += ["## Jak powstały dane", "",
       "1. **Pobranie** – wszystkie testy dla brokerów ubezpieczeniowych ze strony KNF (skany PDF), z sumami SHA-256 (`data/manifest.json`).",
       "2. **Odczyt** – każda strona odczytana przez agenta AI i niezależnie przez Tesseract; każda różnica rozstrzygnięta przez agenta patrzącego na skan; "
       "klucz odczytany trzema niezależnymi metodami (piksele + 2 odczyty wizualne), zgodność 100%; kontrola 100 losowych pytań bez błędów sensu.",
-      "3. **Scalanie** – te same pytania z różnych sesji połączone (klucze porównane po treści: 0 rozbieżności), przypisanie do 22 działów z rozporządzenia (Dz.U. 2019 poz. 879).",
+      "3. **Scalanie** – te same pytania z różnych sesji połączone (klucze porównane po treści; ponowna kontrola 4000 wystąpień kluczy wykryła i usunęła 1 błąd przypisania, q_000734), przypisanie do 22 działów z rozporządzenia (Dz.U. 2019 poz. 879).",
       "4. **Biblioteka prawa** – teksty jednolite aktów (ISAP/ELI, EUR-Lex) z datą stanu prawnego, późniejszymi zmianami i statusem obowiązywania na dziś (`research/law/INDEX.md`).",
       "5. **Wyjaśnienia** – dla każdej paczki 10 pytań: piszący ustala odpowiedź bez znajomości klucza; drugi niezależny rozwiązujący (pytania bez klucza); "
-      "spór → rozstrzygający; sprawdzający na najmocniejszym modelu (Claude Fable 5.2) otwiera przepisy i próbuje obalić wyjaśnienie; do 2 rund poprawek; "
-      "zmiana prawa wymaga zgody drugiego niezależnego sprawdzającego. Status nadaje skrypt, nie agent. `officialOptionId` (klucz KNF) nigdy nie jest zmieniany.",
-      "6. **Kontrole końcowe** – spójność pytań pokrewnych, porównanie spornych kluczy ze skanem, audyt 150 losowych pytań przez świeżych agentów.", ""]
+      "spór → rozstrzygający; osobny agent sprawdzający otwiera przepisy i próbuje obalić wyjaśnienie; do 2 rund poprawek; "
+      "zmiana prawa wymaga zgody drugiego niezależnego sprawdzającego. Status nadaje skrypt, nie agent. Agenci nie mogą zmienić `officialOptionId` (klucz KNF).",
+      "6. **Kontrole końcowe** – spójność pytań pokrewnych, porównanie spornych kluczy ze skanem, audyt 150 losowych pytań; po pierwszym audycie dodatkowo ponowne rozstrzygnięcie 228 ryzykownych pytań (z niezależną weryfikacją) i przegląd aktualności 1087 potwierdzonych pytań z kluczem.", ""]
 
 # calibration: blind writer vs KNF key, per topic
 cal = defaultdict(lambda: [0, 0])
@@ -70,7 +70,7 @@ L += ["## Wyjaśnienia – liczby", "",
       f"({100 * sum(v[0] for v in cal.values()) / max(1, sum(v[1] for v in cal.values())):.1f}%). Różnice rozstrzygał osobny agent (zmiana prawa / błąd klucza / klucz poprawny).",
       f"- Pytania bez klucza KNF: {len(keyless)}; z nich `confirmed` (zgodne dwa niezależne ślepe rozwiązania + kontrola): {sum(1 for e in keyless if e['status'] == 'confirmed')}, "
       f"`needs_review`: {sum(1 for e in keyless if e['status'] == 'needs_review')}.",
-      f"- Kontrola zaliczona w rundzie: 1 – {rounds.get(1, 0)}, 2 (po 1 poprawce) – {rounds.get(2, 0)}, 3 (po 2 poprawkach) – {rounds.get(3, 0)}.", "",
+      f"- Ostatnia runda kontroli (liczba pytań): 1 – {rounds.get(1, 0)}, 2 (po 1 poprawce) – {rounds.get(2, 0)}, 3 (po 2 poprawkach) – {rounds.get(3, 0)}.", "",
       "| Dział | Nazwa | Pytań | confirmed | changed_by_law | key_disputed | obsolete | needs_review | piszący = klucz KNF |",
       "|---|---|---|---|---|---|---|---|---|"]
 by_topic = defaultdict(Counter)
@@ -102,8 +102,10 @@ for path, title in (("data/consistency/summary.json", "Spójność pytań pokrew
 if aud:
     L += ["## Audyt", "",
           f"Próba: {aud['n']} losowych pytań z bazy końcowej (ziarno w `data/audit/sample.json`). Każde pytanie: świeży agent odpowiada bez wglądu w aplikację, "
-          f"potem świeży agent na najmocniejszym modelu ocenia odpowiedź, status i wyjaśnienie. Zgodność ślepej odpowiedzi z aplikacją: {aud['blindAgreement']}.", "",
+          f"potem inny świeży agent ocenia odpowiedź, status i wyjaśnienie. Zgodność ślepej odpowiedzi z aplikacją: {aud['blindAgreement']}.", "",
           "| Ocena | Liczba |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(aud["verdicts"].items())] + [""]
+    a1 = J("data/audit/summary_round1.json")
+    L += [f"To drugi audyt. **Pierwszy nie przeszedł**: {a1['verdicts'].get('substantive_error', 0)}/{a1['reviewed']} = {100 * a1['errorRate']:.1f}% przy progu poniżej 2%. Błędy z pierwszego audytu:", ""] + [f"- {x['id']}: {x['details'][:330].rsplit(' ', 1)[0]}…" for x in a1["errors"]] + ["", "Poprawiono całą klasę podobnych pytań, a nie tylko te trzy, i wylosowano nową próbę (7 z 150 pytań się powtórzyło). Drobne uwagi z drugiego audytu też poprawiono.", ""]
     if aud["errors"]:
         L += ["Błędy merytoryczne wskazane przez audyt i ich obsługa:", ""] + [f"- {x['id']} ({x['status']}): {x['details'][:400]}" for x in aud["errors"]] + [""]
 

@@ -71,7 +71,7 @@ p, li {text-align: left;}
 code {font-family: plex; color: #334155;}
 table {border-collapse: collapse; margin: 6pt 0;}
 th, td {border: 0.5pt solid #94A3B8; padding: 3pt 5pt; font-size: 9pt;}
-th {background-color: #E2E8F0;}
+th {}
 blockquote {color: #334155; margin-left: 12pt;}
 a {color: #1D4ED8;}
 """

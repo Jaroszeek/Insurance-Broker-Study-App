@@ -3,48 +3,38 @@
  "reviewed": 150,
  "missing": [],
  "verdicts": {
-  "correct": 143,
-  "minor_issue": 4,
-  "substantive_error": 3
+  "correct": 147,
+  "minor_issue": 3
  },
- "errorRate": 0.02,
- "blindAgreement": "146/150",
+ "errorRate": 0.0,
+ "blindAgreement": "149/150",
  "strata": {
-  "z kluczem KNF": {
-   "n": 80,
-   "correct": 77,
-   "minor_issue": 2,
-   "substantive_error": 1
-  },
   "bez klucza KNF": {
-   "n": 67,
-   "correct": 66,
+   "n": 63,
+   "correct": 61,
+   "minor_issue": 2
+  },
+  "z kluczem KNF": {
+   "n": 78,
+   "correct": 77,
    "minor_issue": 1
+  },
+  "z kluczem KNF, key_disputed": {
+   "n": 1,
+   "correct": 1
   },
   "bez klucza KNF, needs_review": {
-   "n": 2,
-   "substantive_error": 2
+   "n": 3,
+   "correct": 3
   },
   "z kluczem KNF, needs_review": {
-   "n": 1,
-   "minor_issue": 1
+   "n": 3,
+   "correct": 3
+  },
+  "z kluczem KNF, obsolete": {
+   "n": 2,
+   "correct": 2
   }
  },
- "errors": [
-  {
-   "id": "q_001808",
-   "status": "confirmed",
-   "details": "Art. 94 ust. 1 unijnego kodeksu celnego: gwarant nie wymaga zatwierdzenia, jeżeli jest instytucją kredytową, finansową lub zakładem ubezpieczeń akredytowanym w Unii zgodnie z przepisami unijnymi. Oficjalna strona MF (https://www.podatki.gov.pl/clo/gwaranci-celni/, aktualizacja 15.12.2025) wymienia wprost dwie grupy gwarantów: zatwierdzanych (wykaz z art. 52 Prawa celnego) i niewymagających zatwierdzenia, w tym ubezpieczycieli akredytowanych w UE. Odpowiedź z klucza ('wyłącznie zakład ubezpieczeń na wykazie ustalonym przez Ministra Finansów') jest więc dziś fałszywa. Wykaz prowadzi też od 1.06.2021 Szef KAS (Dz.U. 2021 poz. 802, art. 1 pkt 2 lit. a), a nie Minister Finansów. Najbliższa obowiązującemu prawu jest o1 (tak samo odpowiedział audytor na ślepo). Status 'confirmed' bez noty jest błędny: należy ustawić currentOptionId o1 i status changed_by_law (albo co najmniej key_disputed z notą). officialOptionId pozostaje o3. Wyjaśnienie zawiera fałszywe twierdzenie, że unijne zwolnienie 'nie wynika z samej krajowej licencji'. Zezwolenie KNF wydane zgodnie z przepisami unijnymi (Wypłacalność II) jest właśnie taką akredytacją. Zdanie, że 'wyłącznie' dotyczy tylko krajowego wykazu, nie ratuje odpowiedzi o3. Przepisy art. 52 ust. 1-4 i 6 są poza tym przytoczone poprawnie."
-  },
-  {
-   "id": "q_000678",
-   "status": "needs_review",
-   "details": "Answer o3 is correct (art. 812 § 4 KC). The 'why wrong' text for o4 makes an overbroad false claim: non-payment of a subsequent instalment (art. 814 § 3) 'może co najwyżej spowodować ustanie odpowiedzialności ubezpieczyciela'. In personal insurance, art. 830 § 2 KC goes further: unless otherwise agreed, the contract is deemed terminated by the policyholder if the premium or an instalment is unpaid despite a prior demand with an additional deadline. Fix: drop the 'co najwyżej' sentence, or limit it to art. 814 and add art. 830 § 2 (also to sources). This is the defect the last checker flagged (batch_0076.check3), and it is still in the published text. A smaller point: the 7 days in art. 814 § 3 run from receipt of the demand. The needs_review status with its caution note is fair."
-  },
-  {
-   "id": "q_000543",
-   "status": "needs_review",
-   "details": "Answer o2 (28 000) is correct, but the status is wrong. The app shows needs_review with the note 'Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.' The KNF 2024 activity report (rozdz. 11.2.2.1, tabela 45) states unambiguously that 28 365 agents were registered on 31.12.2024. It also gives 30 467, 29 092 and 28 060 for 2021-2023, 94 ancillary agents and 174 512 OFWCA, all matching the explanation. The note is therefore false and contradicts the explanation, so a learner would doubt a certain fact. It should be status confirmed with statusNote null. The likely cause is that the second blind solver could not fetch the report; the checker (batch_0057.check2) had already found no basis for needs_review. The explanation itself is correct."
-  }
- ]
+ "errors": []
 }

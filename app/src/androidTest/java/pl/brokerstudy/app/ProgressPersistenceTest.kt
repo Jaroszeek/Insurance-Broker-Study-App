@@ -68,4 +68,24 @@ class ProgressPersistenceTest {
         }
         qdb.close(); pdb.close()
     }
+
+    /** Only answered, non-obsolete exam questions count towards progress and reviews. */
+    @Test
+    fun finishedExamRecordsOnlyAnsweredActiveQuestions() = runTest {
+        ctx.deleteDatabase("t3_questions.db")
+        val qdb = QuestionDatabase.create(ctx, "t3_questions.db")
+        val pdb = androidx.room.Room.inMemoryDatabaseBuilder(ctx, ProgressDatabase::class.java).build()
+        val repo = Repository(qdb.dao(), pdb.dao())
+        val session = repo.sessions().first { s -> repo.load(qdb.dao().session(s.examDate, s.examSet).map { it.questionId }).any { it.status == "obsolete" } }
+        val id = repo.startSessionExam(session.examDate, session.examSet)
+        val items = repo.exam(id)!!.items
+        val obsolete = items.first { it.question.status == "obsolete" }
+        val active = items.first { it.question.status == "confirmed" }
+        repo.select(id, obsolete.position, obsolete.scoring)
+        repo.select(id, active.position, active.scoring)
+        assertEquals(2, repo.finishExam(id)!!.score)
+        assertEquals(listOf(active.question.id), pdb.dao().all().map { it.questionId })
+        qdb.close(); pdb.close()
+        ctx.deleteDatabase("t3_questions.db")
+    }
 }

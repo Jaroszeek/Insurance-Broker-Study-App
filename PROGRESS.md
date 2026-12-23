@@ -14,8 +14,8 @@ Plik stanu prac. Po przerwaniu sesji wznów od pierwszego etapu, który nie jest
 | 5 | Biblioteka prawa | GOTOWY | każdy akt: źródło, data, status |
 | 6 | Próbka wyjaśnień | GOTOWY 2026-12-16 (2 iteracje, docs/RAPORT_ETAP6.md) | 30 pytań bez błędów merytorycznych |
 | 7 | Aplikacja | GOTOWY | testy+lint, emulator API 35, zrzuty obu motywów |
-| 8 | Wyjaśnienia (30 agentów) | WYJAŚNIENIA GOTOWE 222/222 paczek (2033 confirmed, 80 needs_review, 8 key_disputed, 2 changed_by_law); spójność i skany gotowe, poprawki w data/explanations/corrections.json; audyt 1 (seed 20261223): 3/150 = 2,0% – NIEZALICZONY (próg <2%); trwa ponowne rozstrzyganie 214 ryzykownych pytań (resolve.js, make_resolve.py), potem audyt 2 na nowej próbie | 100% pytań, audyt 150 < 2% błędów |
-| 9 | Wydanie | przygotowane: keystore poza repo, APK release (R8) działa | podpisany APK, release v1.0.0, docs/REVIEW.md |
+| 8 | Wyjaśnienia (30 agentów) | GOTOWY: 2123/2123; audyt 1 = 3/150 (niezaliczony) → poprawki klasy błędów → audyt 2 (seed 777001) = 0/150 | 100% pytań, audyt 150 < 2% błędów |
+| 9 | Wydanie | GOTOWY: release v1.0.0 (APK + PDF), docs/REVIEW.md, docs/RAPORT_KONCOWY.pdf, przejście na emulatorze (scripts/walk.py) | podpisany APK, release v1.0.0, docs/REVIEW.md |
 
 ## Decyzje
 

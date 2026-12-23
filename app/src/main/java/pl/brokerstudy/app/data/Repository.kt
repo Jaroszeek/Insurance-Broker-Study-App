@@ -176,7 +176,9 @@ class Repository(
         val result = result(v)
         if (v.exam.finishedAt == null) {
             progress.finish(examId, clock(), result.score)
-            v.items.forEach { recordAnswer(it.question.id, it.selected == it.scoring) }
+            // Unanswered questions were not practised; obsolete ones never enter reviews or statistics.
+            v.items.filter { it.selected != null && Scoring.eligibleForPractice(it.question.status) }
+                .forEach { recordAnswer(it.question.id, it.selected == it.scoring) }
         }
         return result
     }
