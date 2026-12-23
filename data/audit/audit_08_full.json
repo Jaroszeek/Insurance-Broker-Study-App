@@ -1,191 +1,25 @@
 {
  "questions": [
   {
-   "id": "q_001023",
-   "topic": "II.1",
-   "text": "Budynek produkcyjno-magazynowy ubezpieczono od wszystkich ryzyk na sumę ubezpieczenia równą 12 mln zł (wartość odtworzeniowa) z udziałem własnym 5%. Po pożarze budynek wyceniono na 16 mln zł, a szkodę częściową na 8 mln zł. Odszkodowanie wyniesie:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "5,7 mln zł"
-    },
-    {
-     "id": "o2",
-     "text": "6 mln zł"
-    },
-    {
-     "id": "o3",
-     "text": "7,6 mln zł"
-    },
-    {
-     "id": "o4",
-     "text": "8 mln zł"
-    }
-   ],
-   "officialOptionId": "o1",
-   "currentOptionId": "o1",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "Przy niedoubezpieczeniu odszkodowanie zmniejsza się w stosunku sumy ubezpieczenia do wartości mienia, a następnie pomniejsza o procentowy udział własny.",
-    "whyCorrect": "Budynek ubezpieczono na 12 mln zł, a jego wartość odtworzeniowa (koszt odbudowy w tym samym standardzie) wynosi 16 mln zł, więc suma ubezpieczenia pokrywa tylko 75% wartości. Zgodnie z zasadą proporcji odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości mienia w dniu szkody (np. § 16 ust. 2 OWU Chubb, § 28 OWU Generali): 8 mln × 12/16 = 6 mln zł. Udział własny 5% to określona procentowo część, o którą pomniejsza się wyliczone odszkodowanie – działa jak procentowa franszyza redukcyjna (por. § 2 ust. 18 i § 16 ust. 5 OWU Chubb). 6 mln − 5% (0,3 mln) = 5,7 mln zł. Ten sam wynik daje odjęcie 5% od szkody przed zastosowaniem proporcji: (8 − 0,4) × 12/16 = 5,7 mln zł.",
-    "whyOthersWrong": {
-     "o2": "To odszkodowanie po zastosowaniu proporcji, ale bez potrącenia udziału własnego 5%, który zgodnie z umową pomniejsza wypłatę.",
-     "o3": "Tu odjęto udział własny (8 mln − 5%), ale pominięto niedoubezpieczenie: suma ubezpieczenia 12 mln zł jest niższa od wartości budynku 16 mln zł, więc odszkodowanie trzeba jeszcze zmniejszyć proporcjonalnie.",
-     "o4": "To pełna wysokość szkody – pomija zarówno niedoubezpieczenie, jak i udział własny."
-    },
-    "sources": [
-     {
-      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
-      "slug": null,
-      "provision": "§ 16 ust. 2 i 5",
-      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
-      "slug": null,
-      "provision": "§ 2 ust. 18",
-      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Generali T.U. S.A. – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (obowiązują od 20 stycznia 2022 r.)",
-      "slug": null,
-      "provision": "§ 28",
-      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_000673",
-   "topic": "I.9",
-   "text": "Oświadczenie ubezpieczonego składane stronie umowy ubezpieczenia na życie zawartej na cudzy rachunek, że ubezpieczony chce skorzystać z zastrzeżenia na jego rzecz ochrony ubezpieczeniowej powinno obejmować także:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "sumę ubezpieczenia"
-    },
-    {
-     "id": "o2",
-     "text": "sumę ubezpieczenia i składkę"
-    },
-    {
-     "id": "o3",
-     "text": "sumę ubezpieczenia i zakres ochrony"
-    },
-    {
-     "id": "o4",
-     "text": "sumę ubezpieczenia, zakres ochrony i składkę"
-    }
-   ],
-   "officialOptionId": null,
-   "currentOptionId": "o1",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "W ubezpieczeniu na życie na cudzy rachunek oświadczenie ubezpieczonego, że chce skorzystać z ochrony, powinno obejmować także wysokość sumy ubezpieczenia (art. 829 § 2 k.c.).",
-    "whyCorrect": "Umowa na cudzy rachunek to umowa, w której ubezpieczający (np. pracodawca) ubezpiecza inną osobę – ubezpieczonego. Według art. 829 § 2 Kodeksu cywilnego w umowie ubezpieczenia na życie zawartej na cudzy rachunek odpowiedzialność ubezpieczyciela rozpoczyna się nie wcześniej niż następnego dnia po tym, gdy ubezpieczony oświadczył stronie wskazanej w umowie, że chce skorzystać z zastrzeżenia na jego rzecz ochrony ubezpieczeniowej. Ten sam przepis stanowi, że oświadczenie powinno obejmować także wysokość sumy ubezpieczenia. Ustawa wymienia tylko ten jeden dodatkowy element – nie wymaga, by oświadczenie obejmowało składkę czy zakres ochrony.",
-    "whyOthersWrong": {
-     "o2": "Art. 829 § 2 k.c. wymaga, by oświadczenie obejmowało wysokość sumy ubezpieczenia, ale nie wspomina o składce. Składkę płaci ubezpieczający, a ubezpieczyciel może jej żądać wyłącznie od niego (art. 808 § 2 k.c.).",
-     "o3": "Art. 829 § 2 k.c. wymienia jako element oświadczenia tylko wysokość sumy ubezpieczenia; zakresu ochrony przepis nie wymienia.",
-     "o4": "Ta odpowiedź dodaje do sumy ubezpieczenia także zakres ochrony i składkę, których art. 829 § 2 k.c. nie wymienia. Ustawa wymaga, by oświadczenie obejmowało jedynie (oprócz woli skorzystania z ochrony) wysokość sumy ubezpieczenia."
-    },
-    "sources": [
-     {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 829 § 2",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 808 § 2",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_002090",
+   "id": "q_001752",
    "topic": "II.6",
-   "text": "Potencjalny wykonawca robót budowalnych przedstawił polisę ubezpieczenia OC \"ogólnego\" na daną kwotę i związaną z prowadzoną przez siebie działalnością. Czy polisa taka zabezpiecza wszystkie interesy inwestora?",
+   "text": "Dyspasza:",
    "options": [
     {
      "id": "o1",
-     "text": "dla zabezpieczenia interesów inwestora niezbędne jest zawarcie dedykowanego ubezpieczenia OC w odniesieniu do tej konkretnej budowy"
+     "text": "jako rodzaj rozliczenia przedawnia się z upływem trzech lat od dnia zakończenia podróży"
     },
     {
      "id": "o2",
-     "text": "tylko w sytuacji, gdy suma gwarancyjna będzie co najmniej równa wartości inwestycji"
+     "text": "to dokument zawierający rozliczenie wszystkich wydatków poniesionych przez strony Awarii Wspólnej"
     },
     {
      "id": "o3",
-     "text": "pod warunkiem że przedmiot robót był wpisany jako rodzaj działalności prowadzonej przez wykonawcę"
+     "text": "to dokument potwierdzający uprawnienia dyspaszera do wykonywania swoich działań"
     },
     {
      "id": "o4",
-     "text": "żadna odpowiedź nie jest prawidłowa"
-    }
-   ],
-   "officialOptionId": "o4",
-   "currentOptionId": "o4",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "Żadne ubezpieczenie OC, ani ogólne, ani zawarte dla konkretnej budowy, nie zabezpiecza wszystkich interesów inwestora, bo obejmuje tylko odpowiedzialność wykonawcy za szkody w granicach umowy i sumy gwarancyjnej.",
-    "whyCorrect": "Przez umowę ubezpieczenia OC ubezpieczyciel zobowiązuje się do zapłacenia określonego w umowie odszkodowania za szkody wyrządzone osobom trzecim, wobec których odpowiedzialność ponosi ubezpieczający albo ubezpieczony (art. 822 § 1 Kodeksu cywilnego). Ogólne warunki OC zwykle nie obejmują kar umownych, roszczeń o należyte wykonanie umowy ani uprawnień z rękojmi i gwarancji (np. PZU, § 12 ust. 5 i 6), a suma gwarancyjna, czyli górny limit wypłat, jest w nich ograniczona (np. PZU, § 30). Inwestor potrzebuje więc także innych zabezpieczeń, np. ubezpieczenia robót budowlanych od szkód w samym obiekcie i gwarancji należytego wykonania, dlatego żadna z pozostałych odpowiedzi nie jest prawidłowa.",
-    "whyOthersWrong": {
-     "o1": "Polisa OC dla konkretnej budowy daje osobną sumę gwarancyjną i lepiej dopasowany zakres, ale sama nie zabezpiecza wszystkich interesów inwestora, np. należytego i terminowego wykonania robót.",
-     "o2": "Suma gwarancyjna równa wartości inwestycji nie rozszerza zakresu polisy ani nie usuwa wyłączeń, a w typowych warunkach (np. PZU, § 30 ust. 1) jest wspólna dla wszystkich wypadków w okresie ubezpieczenia.",
-     "o3": "Zgłoszenie robót jako rodzaju działalności jest warunkiem objęcia ich ochroną, ale nie usuwa wyłączeń ani limitu sumy gwarancyjnej."
-    },
-    "sources": [
-     {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 822 § 1",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ogólne warunki ubezpieczenia odpowiedzialności cywilnej ogólnej PZU SA (uchwała nr UZ/31/2025 z 11 marca 2025 r.)",
-      "slug": null,
-      "provision": "§ 12 ust. 5 i 6; § 30 ust. 1 i 3",
-      "url": "https://www.pzu.pl/_fileserver/item/1558937",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_001337",
-   "topic": "I.10",
-   "text": "Podstawowy termin na zaspokojenie roszczeń przez Ubezpieczeniowy Fundusz Gwarancyjny, po otrzymaniu akt szkody od zakładu ubezpieczeń, wynosi:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "7 dni"
-    },
-    {
-     "id": "o2",
-     "text": "30 dni"
-    },
-    {
-     "id": "o3",
-     "text": "90 dni"
-    },
-    {
-     "id": "o4",
-     "text": "180 dni"
+     "text": "to wezwanie do zapłaty kosztów Awarii Wspólnej"
     }
    ],
    "officialOptionId": "o2",
@@ -193,86 +27,72 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Ubezpieczeniowy Fundusz Gwarancyjny ma 30 dni na zaspokojenie roszczenia, licząc od dnia otrzymania akt szkody od zakładu ubezpieczeń (lub syndyka).",
-    "whyCorrect": "Art. 109 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że Fundusz jest obowiązany zaspokoić roszczenie, o którym mowa w art. 98 ust. 1–2, w terminie 30 dni od dnia otrzymania akt szkody od zakładu ubezpieczeń lub syndyka upadłości. Chodzi m.in. o szkody spowodowane przez nieznanego sprawcę lub przez nieubezpieczonego posiadacza pojazdu. Poszkodowany zgłasza takie roszczenie przez którykolwiek zakład ubezpieczeń działający w grupach obejmujących obowiązkowe OC posiadaczy pojazdów mechanicznych lub OC rolników, a ten przekazuje akta do Funduszu (art. 108 ust. 1 i 2). Jeśli w tym terminie nie da się wyjaśnić okoliczności, świadczenie wypłaca się w ciągu 14 dni od ich wyjaśnienia, a bezsporną część i tak w terminie 30 dni (art. 109 ust. 2). Podstawowy termin to więc 30 dni.",
+    "summary": "Dyspasza to rozliczenie awarii wspólnej sporządzane przez dyspaszera: ustala, czy zaszła awaria wspólna, oblicza straty i rozdziela je między statek, ładunek i fracht.",
+    "whyCorrect": "Awarię wspólną stanowią nadzwyczajne poświęcenia lub wydatki poniesione rozmyślnie i rozsądnie w celu ratowania statku, ładunku i frachtu ze wspólnego dla nich niebezpieczeństwa (art. 250 § 1 Kodeksu morskiego). Zgodnie z art. 255 § 1 Kodeksu morskiego ustalenia, czy zachodzi awaria wspólna, obliczenia wysokości strat awarii wspólnej i ich rozdzielenia (dyspasza) dokonuje dyspaszer na zlecenie armatora. Straty rozdziela się między statek, ładunek i fracht w stosunku do ich rzeczywistej wartości w miejscu i czasie zakończenia podróży (art. 252 § 1). Dyspasza jest więc rozliczeniem strat i wydatków uczestników awarii wspólnej, i to w uproszczeniu opisuje ta odpowiedź.",
     "whyOthersWrong": {
-     "o1": "Termin 7 dni ustawa przewiduje dla innych obowiązków, np. dla przekazywania i aktualizacji danych w UFG przez zakłady ubezpieczeń (art. 105 ust. 2 i 4), a nie dla wypłaty świadczenia przez Fundusz.",
-     "o3": "Trzy miesiące (ok. 90 dni) pojawiają się w szczególnym przypadku z art. 109 ust. 1a i 1b (upadłość lub likwidacja zakładu z siedzibą w UE, art. 98 ust. 2a): Fundusz ma 3 miesiące od zgłoszenia roszczenia do zakładu ubezpieczeń na złożenie oświadczenia o wysokości uznanego świadczenia albo udzielenie odpowiedzi, a po przyjęciu oświadczenia do 3 miesięcy na wypłatę. Nie jest to termin liczony od otrzymania akt szkody.",
-     "o4": "Ustawa nie przewiduje 180 dni jako podstawowego terminu zaspokojenia roszczeń przez UFG. Podstawowy termin z art. 109 ust. 1 wynosi 30 dni."
+     "o1": "Przedawnieniu nie ulega dyspasza, lecz roszczenie z awarii wspólnej, i to z upływem dwóch, a nie trzech lat od dnia zakończenia podróży (art. 256 § 1 Kodeksu morskiego). Bieg przedawnienia przerywa zgłoszenie roszczenia wyznaczonemu dyspaszerowi, a po takiej przerwie przedawnienie biegnie na nowo od dnia doręczenia dyspaszy (art. 256 § 2).",
+     "o3": "Dyspasza nie potwierdza uprawnień dyspaszera. Prawo do jej sporządzania daje wpis na listę dyspaszerów prowadzoną przez Prezesa Krajowej Izby Gospodarczej (art. 255 § 1a).",
+     "o4": "Dyspasza nie jest wezwaniem do zapłaty. Jest rozliczeniem, które ustala wysokość strat awarii wspólnej i udziały poszczególnych uczestników w ich pokryciu (art. 255 § 1)."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
-      "slug": "ustawa_ubezpieczenia_obowiazkowe",
-      "provision": "art. 109 ust. 1, 1a, 1b i 2",
-      "url": "https://eli.gov.pl/eli/DU/2003/1152",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
-      "slug": "ustawa_ubezpieczenia_obowiazkowe",
-      "provision": "art. 108 ust. 1 i 2",
-      "url": "https://eli.gov.pl/eli/DU/2003/1152",
-      "checkedOn": "2026-12-16"
+      "act": "Ustawa z dnia 18 września 2001 r. – Kodeks morski",
+      "slug": "kodeks_morski",
+      "provision": "art. 250 § 1, art. 252 § 1, art. 255 § 1 i 1a, art. 256 § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2001/1545",
+      "checkedOn": "2026-12-23"
      }
     ]
    },
    "lawChange": null
   },
   {
-   "id": "q_001330",
-   "topic": "II.1",
-   "text": "Przy ustalaniu wysokości odszkodowania zasada proporcji:",
+   "id": "q_000692",
+   "topic": "I.10",
+   "text": "Przed zawarciem umowy ubezpieczenia dystrybutor ubezpieczeń określa, na podstawie uzyskanych od klienta informacji, jego wymagania i potrzeby oraz podaje w zrozumiałej formie obiektywne informacje o produkcie ubezpieczeniowym, w celu:",
    "options": [
     {
      "id": "o1",
-     "text": "stanowi, że w przypadku niedoubezpieczenia, odszkodowanie pozostaje w takim stosunku do szkody, w jakim jest przyjęta suma ubezpieczenia do wartości przedmiotu ubezpieczenia"
+     "text": "umożliwienia klientowi podjęcia świadomej decyzji"
     },
     {
      "id": "o2",
-     "text": "ma zastosowanie w ramach ubezpieczenia mienia od wszystkich ryzyk wyłącznie w systemie na pierwsze ryzyko"
+     "text": "udokumentowania do celów nadzorczych procesu sprzedaży ubezpieczenia"
     },
     {
      "id": "o3",
-     "text": "stanowi, że w przypadku niedoubezpieczenia, wysokość szkody zostaje obniżona o z góry ustalony procent lub kwotę"
+     "text": "zapobieżenia naruszaniu interesów ubezpieczających, ubezpieczonych lub uprawnionych z umów ubezpieczenia"
     },
     {
      "id": "o4",
-     "text": "wywołuje skutki, gdy mamy do czynienia z ubezpieczeniem w pełnej wartości"
+     "text": "zagwarantowania uczciwego procesu sprzedaży ubezpieczenia"
     }
    ],
-   "officialOptionId": "o1",
+   "officialOptionId": null,
    "currentOptionId": "o1",
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Zasada proporcji oznacza, że przy niedoubezpieczeniu odszkodowanie zmniejsza się w takim stosunku, w jakim suma ubezpieczenia pozostaje do wartości przedmiotu ubezpieczenia.",
-    "whyCorrect": "Niedoubezpieczenie występuje, gdy suma ubezpieczenia jest niższa od wartości ubezpieczonego mienia. Wtedy według OWU odszkodowanie zmniejsza się w takiej proporcji, w jakiej w dniu szkody suma ubezpieczenia pozostaje do wartości przedmiotu (§ 28 OWU mienia od wszystkich ryzyk Generali). Podobnie stanowią § 39 ust. 3 pkt 1 OWU Compensa Firma, który nazywa to wprost „zasadą proporcji”, oraz § 16 ust. 2 OWU mienia od wszystkich ryzyk Chubb. Przykład: mienie warte 100 000 zł ubezpieczono na 80 000 zł, a szkoda wynosi 10 000 zł, więc odszkodowanie to 10 000 × 80 000 / 100 000 = 8000 zł. Zasada ta wynika z ogólnych warunków ubezpieczenia, a nie z Kodeksu cywilnego, i ubezpieczyciele często łagodzą ją klauzulami tolerancji.",
+    "summary": "Określenie wymagań i potrzeb klienta oraz podanie mu obiektywnych informacji o produkcie służy temu, by klient mógł podjąć świadomą decyzję.",
+    "whyCorrect": "Art. 8 ust. 1 ustawy o dystrybucji ubezpieczeń nakłada ten obowiązek na każdego dystrybutora ubezpieczeń (agenta, brokera i sam zakład ubezpieczeń) przed zawarciem umowy. Dystrybutor ustala wymagania i potrzeby klienta na podstawie informacji od niego. Podaje mu też w zrozumiałej formie obiektywne informacje o produkcie. Przepis wprost wskazuje, że robi to „w celu umożliwienia klientowi podjęcia świadomej decyzji”.",
     "whyOthersWrong": {
-     "o2": "Jest odwrotnie: proporcję stosuje się w systemie sum stałych (i według OWU Generali również sum zmiennych), a w systemie pierwszego ryzyka jest ona wyłączona (§ 16 ust. 2 OWU Chubb, § 28 OWU Generali).",
-     "o3": "Obniżenie szkody o z góry ustalony procent lub kwotę to franszyza redukcyjna (§ 2 pkt 18 OWU Chubb), a nie zasada proporcji. Proporcja zależy od relacji sumy ubezpieczenia do wartości mienia, której nie da się ustalić z góry.",
-     "o4": "Przy ubezpieczeniu w pełnej wartości suma ubezpieczenia równa się wartości mienia, więc stosunek wynosi 1 i odszkodowanie nie jest obniżane. Zasada proporcji działa tylko przy niedoubezpieczeniu."
+     "o2": "Badanie potrzeb i informowanie klienta mają służyć klientowi przy wyborze ochrony. Art. 8 ust. 1 nie podaje jako celu dokumentowania sprzedaży dla nadzoru.",
+     "o3": "Ochrona interesów ubezpieczających, ubezpieczonych i uprawnionych jest ogólną ideą przepisów o dystrybucji, ale art. 8 ust. 1 nie wskazuje jej jako celu tego obowiązku. Przepis mówi wyłącznie o umożliwieniu klientowi podjęcia świadomej decyzji.",
+     "o4": "Uczciwość sprzedaży wynika z innej normy: art. 7 ust. 1 każe dystrybutorowi działać uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klienta. Celem badania potrzeb i przekazania informacji z art. 8 ust. 1 jest jednak umożliwienie świadomej decyzji."
     },
     "sources": [
      {
-      "act": "Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk Generali T.U. S.A. (uchwała nr GNL/ob./7/12/2021 z 17.12.2021, obowiązują od 20.01.2022)",
-      "slug": null,
-      "provision": "§ 28",
-      "url": "https://www.generali.pl/media/OWU_mienia_od_wszystkich_ryzyk_od_20_01_2022_bb6373a058.pdf",
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 8 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ogólne warunki ubezpieczenia Compensa Firma, Compensa TU S.A. Vienna Insurance Group (uchwała nr 5/10/2025 z 08.10.2025, stosowane od 17.10.2025; z Aneksem nr 1 stosowanym od 13.02.2026)",
-      "slug": null,
-      "provision": "§ 39 ust. 3 pkt 1",
-      "url": "https://www.compensa.pl/app/uploads/2026/02/owu_compensa_firma_aneks_12022026.pdf",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), Chubb European Group SE Oddział w Polsce",
-      "slug": null,
-      "provision": "§ 2 pkt 18, § 16 ust. 2",
-      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 7 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -280,25 +100,106 @@
    "lawChange": null
   },
   {
-   "id": "q_000027",
-   "topic": "I.5",
-   "text": "Jeżeli w umowie zastrzeżono karę umowną, odszkodowania wyższego niż wysokość kary umownej:",
+   "id": "q_000681",
+   "topic": "I.7",
+   "text": "Na podstawie ustawy o dystrybucji ubezpieczeń, klient udziela brokerowi ubezpieczeniowemu pełnomocnictwa do wykonywania czynności brokerskich w zakresie ubezpieczeń w imieniu klienta w formie:",
    "options": [
     {
      "id": "o1",
-     "text": "można dochodzić zawsze"
+     "text": "dokumentowej"
     },
     {
      "id": "o2",
-     "text": "można dochodzić tylko jeżeli poszkodowany jest konsumentem"
+     "text": "pisemnej"
     },
     {
      "id": "o3",
-     "text": "nie można dochodzić w żadnych okolicznościach"
+     "text": "dowolnej (ustawa nie przewiduje szczególnej formy)"
     },
     {
      "id": "o4",
-     "text": "nie można dochodzić, chyba że strony umowy postanowiły inaczej"
+     "text": "aktu notarialnego"
+    }
+   ],
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Pełnomocnictwa do wykonywania czynności brokerskich w swoim imieniu klient udziela brokerowi ubezpieczeniowemu w formie pisemnej.",
+    "whyCorrect": "Art. 27 ust. 1 ustawy o dystrybucji ubezpieczeń stanowi: „Klient udziela brokerowi ubezpieczeniowemu, w formie pisemnej, pełnomocnictwa do wykonywania czynności brokerskich w zakresie ubezpieczeń w imieniu klienta”. Forma pisemna oznacza złożenie własnoręcznego podpisu na dokumencie obejmującym treść oświadczenia (art. 78 § 1 Kodeksu cywilnego); jest jej równoważna forma elektroniczna, czyli oświadczenie opatrzone kwalifikowanym podpisem elektronicznym (art. 78¹ k.c.). Broker udostępnia dokument pełnomocnictwa zakładowi ubezpieczeń przy pierwszej czynności brokerskiej (art. 27 ust. 2). Ustawa nie zastrzega tej formy pod rygorem nieważności (czyli z sankcją nieważności czynności dokonanej bez niej), więc jej niezachowanie samo nie unieważnia pełnomocnictwa (art. 73 § 1 k.c.) – wymaganą przez ustawę formą pozostaje jednak forma pisemna.",
+    "whyOthersWrong": {
+     "o1": "Forma dokumentowa (dowolny dokument pozwalający ustalić, kto złożył oświadczenie, np. e-mail – art. 77² k.c.) jest słabsza od pisemnej i nie spełnia wymogu art. 27 ust. 1, który wprost wskazuje formę pisemną. Ustawa przewiduje formę dokumentową w innym miejscu – dla oświadczenia klienta o rezygnacji z porady brokera (art. 32 ust. 1 pkt 4).",
+     "o3": "Ustawa przewiduje szczególną formę: art. 27 ust. 1 wprost wymaga formy pisemnej, więc nie jest prawdą, że forma jest dowolna.",
+     "o4": "Ustawa nie wymaga aktu notarialnego – wystarczy forma pisemna (art. 27 ust. 1). Akt notarialny jest formą surowszą, której przepisy w tym przypadku nie przewidują."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 27 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 32 ust. 1 pkt 4",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 78 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 78[1] § 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 77[2]",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 73 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_000223",
+   "topic": "II.2",
+   "text": "Instalacja tryskaczowa, system sygnalizacji pożarowej oraz pompy i hydranty wewnętrzne to przykłady zabezpieczeń przeciwpożarowych:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "pasywnych, ograniczających bierne rozprzestrzenianie się ognia"
+    },
+    {
+     "id": "o2",
+     "text": "organizacyjnych, wynikających z instrukcji bezpieczeństwa pożarowego"
+    },
+    {
+     "id": "o3",
+     "text": "konstrukcyjnych, stanowiących element struktury budynku"
+    },
+    {
+     "id": "o4",
+     "text": "aktywnych - w odróżnieniu od zabezpieczeń pasywnych, takich jak ściany oddzielenia przeciwpożarowego"
     }
    ],
    "officialOptionId": null,
@@ -306,26 +207,33 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Gdy w umowie zastrzeżono karę umowną, wierzyciel nie może żądać odszkodowania wyższego niż kara, chyba że strony postanowiły w umowie inaczej.",
-    "whyCorrect": "Kara umowna to określona w umowie suma, którą dłużnik zapłaci za niewykonanie lub nienależyte wykonanie zobowiązania niepieniężnego (art. 483 § 1 k.c.). Zgodnie z art. 484 § 1 zd. 2 Kodeksu cywilnego „żądanie odszkodowania przenoszącego wysokość zastrzeżonej kary nie jest dopuszczalne, chyba że strony inaczej postanowiły”. Zasadą jest więc, że kara umowna wyznacza górną granicę odszkodowania. Przepis jest jednak względny (dyspozytywny), czyli strony mogą go zmienić – mogą w umowie zastrzec prawo do dochodzenia odszkodowania przewyższającego karę.",
+    "summary": "Instalacja tryskaczowa, system sygnalizacji pożarowej, pompy i hydranty wewnętrzne to zabezpieczenia aktywne, czyli urządzenia, które muszą zadziałać (wykryć lub gasić pożar), w odróżnieniu od pasywnych elementów budynku, takich jak ściany oddzielenia przeciwpożarowego.",
+    "whyCorrect": "Zabezpieczenia aktywne to urządzenia i instalacje, które w razie pożaru muszą się uruchomić – samoczynnie albo ręcznie – aby wykryć ogień, zaalarmować lub go zwalczać. Rozporządzenie o ochronie przeciwpożarowej budynków (§ 2 ust. 1 pkt 9) wymienia wśród „urządzeń przeciwpożarowych”, służących do wykrywania, zwalczania pożaru lub ograniczania jego skutków, m.in. stałe urządzenia gaśnicze (takie jak tryskacze), urządzenia systemu sygnalizacji pożarowej, hydranty wewnętrzne i pompy w pompowniach przeciwpożarowych – czyli dokładnie elementy z pytania. Zabezpieczenia pasywne działają inaczej: są częścią konstrukcji budynku i ograniczają pożar samą swoją obecnością, np. ściany oddzielenia przeciwpożarowego wyznaczające strefy pożarowe (§ 238 ust. 1 rozporządzenia w sprawie warunków technicznych z 2026 r.). Tak samo rozdziela je PZU w poradniku „Ryzyko pożaru”: osobno wydzielenia konstrukcyjne, osobno system sygnalizacji pożaru, hydranty i stałe urządzenia gaśnicze.",
     "whyOthersWrong": {
-     "o1": "Art. 484 § 1 k.c. co do zasady wyklucza żądanie odszkodowania przewyższającego karę umowną. Wyższego odszkodowania można dochodzić tylko wtedy, gdy strony tak postanowiły, a nie zawsze.",
-     "o2": "Przepis o karze umownej nie uzależnia możliwości dochodzenia wyższego odszkodowania od tego, czy poszkodowany jest konsumentem. Jedynym wyjątkiem jest odmienne postanowienie stron (art. 484 § 1 k.c.).",
-     "o3": "To zbyt kategoryczne: art. 484 § 1 k.c. pozwala stronom postanowić inaczej, a wtedy wierzyciel może dochodzić odszkodowania przewyższającego karę umowną."
+     "o1": "Zabezpieczenia pasywne to elementy budowlane, które ograniczają pożar bez uruchamiania czegokolwiek, np. ściany i stropy oddzielenia przeciwpożarowego. Wymienione urządzenia muszą zadziałać, więc nie są pasywne.",
+     "o2": "Zabezpieczenia organizacyjne to działania ludzi i procedury, np. kontrole bezpieczeństwa, zakaz palenia czy instrukcje postępowania. Tryskacze, system sygnalizacji, pompy i hydranty to urządzenia techniczne, a nie procedury.",
+     "o3": "Zabezpieczenia konstrukcyjne to elementy samej struktury budynku, np. ściany oddzielenia przeciwpożarowego o określonej odporności ogniowej. Wymienione instalacje są w budynku montowane, ale nie stanowią jego konstrukcji i działają dopiero po uruchomieniu."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 484 § 1",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 czerwca 2010 r. w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów (t.j. Dz.U. 2023 poz. 822, zm. Dz.U. 2024 poz. 1716 i Dz.U. 2026 poz. 1276)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 9",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2023/822/text.pdf",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 483 § 1",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "act": "Rozporządzenie Ministra Finansów i Gospodarki z dnia 20 listopada 2026 r. w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych (Dz.U. 2026 poz. 1579)",
+      "slug": null,
+      "provision": "§ 238 ust. 1",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1579/text.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "PZU, „Ryzyko pożaru – poradnik dla przedsiębiorców” (materiał marketingowy, 2024)",
+      "slug": null,
+      "provision": "rozdz. I pkt 1–2 oraz części II–V (SSP, hydranty, agregaty, stałe urządzenia gaśnicze)",
+      "url": "https://pzu.pl/_fileserver/item/1548185",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -333,25 +241,85 @@
    "lawChange": null
   },
   {
-   "id": "q_001815",
-   "topic": "II.6",
-   "text": "Konsekwencją nie zawarcia umowy obowiązkowego ubezpieczenia odpowiedzialności cywilnej przez komornika sądowego zgodnie z przepisami właściwego rozporządzenia Ministra Finansów w tej sprawie jest:",
+   "id": "q_002009",
+   "topic": "I.9",
+   "text": "W ubezpieczeniach dobrowolnych w myśl przepisów Kodeksu cywilnego w przypadku przedterminowego wygaśnięcia stosunku ubezpieczenia zwrot składki ubezpieczeniowej:",
    "options": [
     {
      "id": "o1",
-     "text": "odwołanie komornika sądowego z zajmowanego stanowiska przez Ministra Sprawiedliwości"
+     "text": "należy się wówczas, gdy w okresie trwania ochrony ubezpieczeniowej ubezpieczyciel nie wypłacił świadczenia ani nie jest do takiej wypłaty zobowiązany"
     },
     {
      "id": "o2",
-     "text": "fakultatywne zawieszenie komornika w czynnościach komorniczych"
+     "text": "należy się za okres niewykorzystanej ochrony ubezpieczeniowej"
     },
     {
      "id": "o3",
-     "text": "przeniesienie komornika sądowego do innego rewiru"
+     "text": "należy się tylko w przypadku, gdy do rozwiązania umowy doszło wskutek odstąpienia lub wypowiedzenia przez ubezpieczającego"
     },
     {
      "id": "o4",
-     "text": "obowiązek wniesienia opłaty karnej w wysokości 1 000 zł."
+     "text": "należy się, jeżeli ubezpieczyciel uzyskał zysk z inwestowania rezerwy składek"
+    }
+   ],
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Gdy stosunek ubezpieczenia wygaśnie przed końcem okresu, na jaki zawarto umowę, ubezpieczającemu przysługuje zwrot składki za okres niewykorzystanej ochrony (art. 813 § 1 k.c.).",
+    "whyCorrect": "Zgodnie z art. 813 § 1 k.c. składkę oblicza się za czas trwania odpowiedzialności ubezpieczyciela, czyli za okres, w którym udziela on ochrony. W przypadku wygaśnięcia stosunku ubezpieczenia przed upływem okresu, na jaki została zawarta umowa, ubezpieczającemu przysługuje zwrot składki za okres niewykorzystanej ochrony ubezpieczeniowej. Przepis nie uzależnia zwrotu od przyczyny wygaśnięcia, od tego, kto zakończył umowę, ani od tego, czy wcześniej wypłacono świadczenie. Postanowienia OWU lub umowy sprzeczne z przepisami Kodeksu o umowie ubezpieczenia są nieważne, chyba że Kodeks przewiduje wyjątek (art. 807 § 1 k.c.).",
+    "whyOthersWrong": {
+     "o1": "Art. 813 § 1 k.c. nie uzależnia zwrotu składki od tego, czy ubezpieczyciel wypłacił świadczenie lub jest do wypłaty zobowiązany. Jedynym kryterium jest niewykorzystany okres ochrony.",
+     "o3": "Zwrot przysługuje przy każdym przedterminowym wygaśnięciu stosunku ubezpieczenia, np. także wtedy, gdy umowa wygasa po zbyciu ubezpieczonej rzeczy (art. 823 § 3 k.c.), a nie tylko przy odstąpieniu lub wypowiedzeniu przez ubezpieczającego.",
+     "o4": "Zwrot składki nie zależy od wyników inwestycyjnych ubezpieczyciela ani od zysku z rezerw, które tworzy. Art. 813 § 1 k.c. wiąże zwrot wyłącznie z niewykorzystanym okresem ochrony."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 813 § 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 807 § 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 823 § 3",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_001447",
+   "topic": "II.2",
+   "text": "Podczas audytu inżynieryjnego dla celów ubezpieczeniowych (ubezpieczenie mienia) inżynier ryzyka najczęściej prosi o udostępnienie:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "m.in. instrukcji bezpieczeństwa pożarowego, ostatnich protokołów badania zabezpieczeń przeciwpożarowych oraz przeglądów instalacji"
+    },
+    {
+     "id": "o2",
+     "text": "bilansu, rachunku zysków i strat oraz ewidencji środków trwałych"
+    },
+    {
+     "id": "o3",
+     "text": "m.in. projektu budowlanego obiektu, pozwolenia na budowę oraz protokołu odbioru obiektu"
+    },
+    {
+     "id": "o4",
+     "text": "pozwolenia środowiskowego"
     }
    ],
    "officialOptionId": "o1",
@@ -359,33 +327,40 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Komornika, który nie zawarł obowiązkowej umowy ubezpieczenia OC albo z własnej winy je utracił, Minister Sprawiedliwości z urzędu odwołuje ze stanowiska.",
-    "whyCorrect": "Art. 37 ust. 1 ustawy o komornikach sądowych nakłada na komornika obowiązek zawarcia umowy ubezpieczenia OC za szkody wyrządzone przy wykonywaniu czynności komorniczych, a jego zakres, termin powstania obowiązku i minimalną sumę gwarancyjną określa rozporządzenie wydane na podstawie art. 37 ust. 4. Spełnienie obowiązku kontroluje prezes sądu rejonowego, który w razie braku ubezpieczenia niezwłocznie informuje o tym Ministra Sprawiedliwości (art. 37 ust. 2–3). Zgodnie z art. 19 ust. 1 pkt 4 Minister Sprawiedliwości z urzędu odwołuje, w drodze decyzji, komornika, który nie zawarł umowy ubezpieczenia OC zgodnie z tymi przepisami lub utracił to ubezpieczenie z zawinionych przez siebie przyczyn. Sformułowanie „odwołuje” oznacza obowiązek ministra, a nie jego swobodny wybór.",
+    "summary": "Audyt inżynieryjny w ubezpieczeniu mienia ocenia przede wszystkim ochronę przeciwpożarową i stan techniczny obiektu, dlatego inżynier ryzyka prosi zwykle o instrukcję bezpieczeństwa pożarowego, protokoły badań zabezpieczeń przeciwpożarowych i przeglądów instalacji.",
+    "whyCorrect": "Audyt inżynieryjny (ocena ryzyka na miejscu, prowadzona przez inżyniera ryzyka) ma ustalić, jak duże jest ryzyko szkody w mieniu – przede wszystkim pożarowej – i jak skutecznie obiekt jest chroniony. Najlepiej pokazują to dokumenty opisujące bieżący stan ochrony, przede wszystkim instrukcja bezpieczeństwa pożarowego, którą zgodnie z § 6 ust. 1 rozporządzenia MSWiA z 7 czerwca 2010 r. w sprawie ochrony przeciwpożarowej budynków muszą mieć m.in. obiekty produkcyjne, magazynowe i użyteczności publicznej (z wyjątkiem małych obiektów bez strefy zagrożenia wybuchem, np. budynków lub ich części będących odrębną strefą pożarową o kubaturze brutto do 1000 m3 – § 6 ust. 8); zawiera ona warunki ochrony przeciwpożarowej, zagrożenie wybuchem, wyposażenie w urządzenia przeciwpożarowe i gaśnice oraz plany obiektu. Ten sam akt w § 3 ust. 2 i 3 wymaga przeglądów technicznych i konserwacji urządzeń przeciwpożarowych i gaśnic nie rzadziej niż raz w roku. Z kolei art. 62 ust. 1 Prawa budowlanego nakazuje okresowe kontrole obiektu, m.in. coroczne sprawdzenie instalacji gazowych i przewodów kominowych oraz co najmniej raz na 5 lat badanie instalacji elektrycznej i piorunochronnej. Protokoły z tych przeglądów pokazują inżynierowi, czy zabezpieczenia działają i czy usterki są usuwane, co bezpośrednio wpływa na ocenę ryzyka i warunki ubezpieczenia.",
     "whyOthersWrong": {
-     "o2": "Fakultatywne zawieszenie w czynnościach (art. 18 ust. 2 pkt 4) jest tylko środkiem tymczasowym, który minister może zastosować na czas postępowania o odwołanie komornika. Nie jest to właściwa konsekwencja braku OC, lecz co najwyżej krok przed obowiązkowym odwołaniem z art. 19 ust. 1 pkt 4.",
-     "o3": "Ustawa o komornikach sądowych nie wiąże z brakiem ubezpieczenia OC przeniesienia komornika do innego rewiru. Za ten brak grozi odwołanie ze stanowiska (art. 19 ust. 1 pkt 4).",
-     "o4": "Ustawa o komornikach nie przewiduje opłaty karnej 1 000 zł. Opłatę za brak ubezpieczenia ustawa o ubezpieczeniach obowiązkowych przewiduje dla OC posiadaczy pojazdów mechanicznych, OC rolników i ubezpieczenia budynków rolniczych (art. 88), a skutki braku ubezpieczeń zawodowych określają ustawy szczególne (art. 22 ust. 3)."
+     "o2": "Bilans, rachunek zysków i strat oraz ewidencja środków trwałych to dokumenty finansowe; mogą pomóc przy ustalaniu sum ubezpieczenia lub ocenie kondycji klienta, ale nie mówią nic o zabezpieczeniach i stanie technicznym obiektu, które są przedmiotem audytu inżynieryjnego.",
+     "o3": "Projekt budowlany, pozwolenie na budowę i protokół odbioru dokumentują stan z czasu budowy i formalną legalność obiektu, a nie bieżący stan zabezpieczeń i instalacji, dlatego nie są dokumentami, o które inżynier ryzyka prosi najczęściej.",
+     "o4": "Pozwolenie środowiskowe dotyczy oddziaływania działalności na środowisko i ma znaczenie raczej przy ocenie ryzyka odpowiedzialności za szkody w środowisku; nie służy ocenie ryzyka szkód w mieniu, na której skupia się audyt dla ubezpieczenia mienia."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 22 marca 2018 r. o komornikach sądowych",
-      "slug": "ustawa_komornicy_sadowi",
-      "provision": "art. 19 ust. 1 pkt 4",
-      "url": "https://eli.gov.pl/eli/DU/2018/771",
+      "act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 czerwca 2010 r. w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów (t.j. Dz.U. 2023 poz. 822)",
+      "slug": null,
+      "provision": "§ 6 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2010/719",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 22 marca 2018 r. o komornikach sądowych",
-      "slug": "ustawa_komornicy_sadowi",
-      "provision": "art. 37 ust. 1–4, art. 18 ust. 2 pkt 4",
-      "url": "https://eli.gov.pl/eli/DU/2018/771",
+      "act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 czerwca 2010 r. w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów (t.j. Dz.U. 2023 poz. 822)",
+      "slug": null,
+      "provision": "§ 6 ust. 8",
+      "url": "https://eli.gov.pl/eli/DU/2010/719",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
-      "slug": "ustawa_ubezpieczenia_obowiazkowe",
-      "provision": "art. 22 ust. 3, art. 88 ust. 1–2",
-      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "act": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 7 czerwca 2010 r. w sprawie ochrony przeciwpożarowej budynków, innych obiektów budowlanych i terenów (t.j. Dz.U. 2023 poz. 822)",
+      "slug": null,
+      "provision": "§ 3 ust. 2 i 3",
+      "url": "https://eli.gov.pl/eli/DU/2010/719",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 7 lipca 1994 r. – Prawo budowlane",
+      "slug": "prawo_budowlane",
+      "provision": "art. 62 ust. 1 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/1994/414",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -393,79 +368,25 @@
    "lawChange": null
   },
   {
-   "id": "q_002122",
-   "topic": "II.6",
-   "text": "Którego z poniższych elementów nie pokryje standardowe cyber-ubezpieczenie?",
+   "id": "q_001237",
+   "topic": "II.1",
+   "text": "Odszkodowanie w ubezpieczeniu maszyn od awarii (MB), gdzie franszyza integralna jest równa 2.000 zł, w przypadku szkody częściowej równej 5.000 zł, wyniesie:",
    "options": [
     {
      "id": "o1",
-     "text": "utraconego zysku wynikającego z przestoju firmy/ubezpieczonego"
+     "text": "2.000 zł"
     },
     {
      "id": "o2",
-     "text": "kosztów obrony prawnej i odszkodowania w przypadku roszczeń o ujawnienie danych osobowych"
+     "text": "3.000 zł"
     },
     {
      "id": "o3",
-     "text": "zapłaconego okupu w celu odblokowania systemu"
+     "text": "5.000 zł"
     },
     {
      "id": "o4",
-     "text": "roszczenia powstałego w wyniku odmowy dostępu do usług ubezpieczonego świadczonych na rzecz osób trzecich"
-    }
-   ],
-   "officialOptionId": "o4",
-   "currentOptionId": "o4",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "W ujęciu przyjętym w tym pytaniu standardowe cyber-ubezpieczenie nie obejmuje roszczeń wynikających z tego, że osobom trzecim odmówiono dostępu do usług, które świadczy im ubezpieczony.",
-    "whyCorrect": "Takie wyłączenie zawierają OWU (ogólne warunki ubezpieczenia) od Ryzyk Cybernetycznych ERGO Hestii: w § 31 ust. 3 pkt 3 ochrona odpowiedzialności cywilnej nie obejmuje szkód powstałych w wyniku odmowy dostępu do usług ubezpieczonego świadczonych na rzecz osób trzecich. Chodzi o sytuację, w której klient ubezpieczonego ponosi stratę, bo nie może skorzystać z jego usługi, np. po ataku na systemy. Nie jest to jednak reguła dla całego rynku: np. OWU Cyber WARTY obejmują odpowiedzialność za naruszenie bezpieczeństwa, w tym za atak typu „odmowa dostępu” (DoS, czyli zablokowanie dostępu do systemu), dlatego zawsze trzeba sprawdzić warunki konkretnej polisy.",
-    "whyOthersWrong": {
-     "o1": "Utracony zysk z powodu przestoju wywołanego atakiem należy do typowego zakresu polis cyber, np. ERGO Hestia obejmuje go w ubezpieczeniu utraty zysku (§ 37 ust. 1), a WARTA jako stratę z tytułu przerwy w działalności (§ 3 ust. 2 pkt 2).",
-     "o2": "Roszczenia o ujawnienie danych osobowych to trzon odpowiedzialności cywilnej w polisie cyber: obejmuje ona odszkodowania dla poszkodowanych oraz koszty obrony, np. w OWU ERGO Hestii (§ 30) i WARTY (§ 3 ust. 2 pkt 5).",
-     "o3": "Zapłacony okup można objąć ochroną: WARTA uwzględnia go w stracie z tytułu cyberwymuszenia, a ERGO Hestia pozwala dodać go klauzulą kosztów okupu, w obu przypadkach za uprzednią zgodą ubezpieczyciela. Bez takiego postanowienia umowy okup bywa jednak wyłączony (ERGO Hestia, § 31 ust. 4)."
-    },
-    "sources": [
-     {
-      "act": "Ogólne warunki ubezpieczenia od Ryzyk Cybernetycznych STU ERGO Hestia SA, kod MP/OW172/2503, z 1 kwietnia 2025 r.",
-      "slug": null,
-      "provision": "§ 30; § 31 ust. 3 pkt 3 i ust. 4; § 37 ust. 1; klauzula nr 2001 (koszty okupu)",
-      "url": "https://cdn.bsbox.pl/files/hestia/NjM7MDA_/ce2a666450f1ef48b44d5695c814f50d_documents.pdf",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ogólne warunki ubezpieczenia od zagrożeń w cyberprzestrzeni (cyber) TUiR WARTA S.A., symbol C8401, obowiązujące od 17 maja 2026 r.",
-      "slug": null,
-      "provision": "§ 2 ust. 20 i 42; § 3 ust. 2 pkt 2, 3 i 5",
-      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Cyber_C8401.pdf",
-      "checkedOn": "2026-12-16"
-     }
-    ],
-    "nonLegal": true
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_001758",
-   "topic": "II.6",
-   "text": "Sumę ubezpieczenia w przypadku ubezpieczenia Auto-Casco ustala się na podstawie",
-   "options": [
-    {
-     "id": "o1",
-     "text": "cenników ustalanych przez Ministra Finansów w formie Rozporządzenia"
-    },
-    {
-     "id": "o2",
-     "text": "ceny fakturowej lub umownej w przypadku pojazdów używanych"
-    },
-    {
-     "id": "o3",
-     "text": "wartości rynkowej opartej np. o wycenę Audatex"
-    },
-    {
-     "id": "o4",
-     "text": "uzgodnienia pomiędzy ubezpieczającym a zakładem ubezpieczeń"
+     "text": "wszystkie odpowiedzi są nieprawidłowe"
     }
    ],
    "officialOptionId": "o3",
@@ -473,33 +394,26 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Sumę ubezpieczenia w autocasco ustala się na podstawie wartości rynkowej pojazdu, którą ubezpieczyciele odczytują z katalogów notowań cen samochodów (tzw. systemów eksperckich).",
-    "whyCorrect": "Autocasco (AC) to dobrowolne ubezpieczenie samego pojazdu od uszkodzenia, zniszczenia lub kradzieży, a suma ubezpieczenia jest według art. 824 § 1 Kodeksu cywilnego górną granicą odpowiedzialności ubezpieczyciela. Ponieważ co do zasady (o ile nie umówiono się inaczej) wypłata nie może być wyższa od poniesionej szkody (art. 824¹ § 1 k.c.), suma ubezpieczenia powinna odpowiadać wartości pojazdu; gdy wartość mienia po zawarciu umowy spadnie, ubezpieczający może żądać jej odpowiedniego zmniejszenia (art. 824 § 2 k.c.). OWU przekładają to na konkretną regułę: w OWU PZU Auto (uchwała Zarządu PZU SA nr UZ/5/2026 z 20 stycznia 2026 r.) suma ubezpieczenia pojazdu „powinna odpowiadać wartości pojazdu” (§ 3 ust. 3), a wartość pojazdu to wartość rynkowa ustalana według cen danej marki, modelu i typu notowanych w systemach eksperckich, z uwzględnieniem m.in. rocznika, przebiegu, wyposażenia i stanu technicznego – § 2 pkt 56 lit. a OWU. Nazwa katalogu w tej odpowiedzi jest tylko przykładem („np.”), a to, z jakiego systemu korzysta ubezpieczyciel, zależy od jego OWU (PZU wskazuje Eurotax lub Info-Ekspert). Istotą tej odpowiedzi jest to, że podstawą sumy ubezpieczenia w AC jest wartość rynkowa pojazdu.",
+    "summary": "Franszyza integralna wyłącza tylko szkody nieprzekraczające jej kwoty, więc szkoda większa od progu (5 000 zł przy franszyzie 2 000 zł) jest pokrywana w całości.",
+    "whyCorrect": "Franszyza integralna (warunkowa) oznacza wyłączenie odpowiedzialności ubezpieczyciela za szkody, których wartość nie przekracza kwoty określonej w umowie (§ 2 ust. 1 pkt 6 OWU mienia od wszystkich ryzyk InterRisk z 2026 r.). Szkoda 5 000 zł przekracza próg 2 000 zł, więc ubezpieczyciel za nią odpowiada, a szkoda wyższa od progu może być wypłacona w pełnej wysokości (słownik ubezpieczeniowy Warty, hasło „Franszyza integralna”). Franszyzy integralnej nie potrąca się z odszkodowania – OWU przewidują potrącenie tylko franszyzy redukcyjnej (§ 18 ust. 4 tych OWU), której w pytaniu nie ma. Dlatego w ubezpieczeniu maszyn od awarii (MB, machinery breakdown) odszkodowanie wyniesie pełne 5 000 zł.",
     "whyOthersWrong": {
-     "o1": "Przepisy nie przewidują urzędowych cenników pojazdów wydawanych przez Ministra Finansów w rozporządzeniu na potrzeby autocasco. AC jest ubezpieczeniem dobrowolnym, a wartość pojazdu ustala się według rynkowych notowań cen, zgodnie z OWU ubezpieczyciela.",
-     "o2": "Cena z faktury bywa podstawą tylko przy pojeździe fabrycznie nowym: w OWU PZU Auto liczy się faktura VAT wystawiona nie dawniej niż 6 miesięcy przed zawarciem umowy, i to tylko wtedy, gdy nie jest niższa od notowań rynkowych – § 2 pkt 56 lit. c OWU. Przy pojeździe używanym cena zapłacona w umowie kupna nie decyduje; liczy się jego aktualna wartość rynkowa.",
-     "o4": "Sumę ubezpieczenia rzeczywiście wpisuje się do umowy (art. 824 § 1 k.c. mówi o sumie „ustalonej w umowie”), ale pytanie dotyczy podstawy, na której się ją ustala. Ta podstawa nie jest dowolna: suma powinna odpowiadać wartości rynkowej pojazdu (np. § 3 ust. 3 OWU PZU Auto), więc porozumienie stron to tylko forma zapisania sumy w umowie, a nie miara jej wyliczenia."
+     "o1": "2 000 zł to wysokość progu franszyzy integralnej, a nie kwota odszkodowania; po przekroczeniu progu ubezpieczyciel pokrywa całą szkodę.",
+     "o2": "3 000 zł (5 000 zł − 2 000 zł) to wynik potrącenia franszyzy, właściwy dla franszyzy redukcyjnej (bezwarunkowej), a nie integralnej.",
+     "o4": "Twierdzenie, że żadna z podanych kwot nie jest poprawna, jest błędne, bo wśród nich jest prawidłowe odszkodowanie w pełnej wysokości szkody, czyli 5 000 zł."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 824 § 1 i § 2",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 824¹ § 1",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ogólne warunki ubezpieczeń PZU Auto, ustalone uchwałą Zarządu PZU SA nr UZ/5/2026 z dnia 20 stycznia 2026 r.",
+      "act": "InterRisk TU SA Vienna Insurance Group – Ogólne warunki ubezpieczenia mienia od wszystkich ryzyk (uchwała nr 01/20/01/2026 z 20.01.2026 r., obowiązujące od 02.2026)",
       "slug": null,
-      "provision": "§ 3 ust. 3; § 2 pkt 56 lit. a i c",
-      "url": "https://www.pzu.pl/_fileserver/item/1568389",
+      "provision": "§ 2 ust. 1 pkt 6 i 7; § 18 ust. 4",
+      "url": "https://interrisk.pl/wp-content/uploads/2026/02/OWU-mienia-od-wszystkich-ryzyk-od-02.2026.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "TUiR Warta SA – Słownik ubezpieczeniowy, hasło „Franszyza integralna”",
+      "slug": null,
+      "provision": "hasło „Franszyza integralna”",
+      "url": "https://www.warta.pl/slownik/franszyza-integralna/",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -507,25 +421,78 @@
    "lawChange": null
   },
   {
-   "id": "q_002047",
-   "topic": "I.5",
-   "text": "W przypadku zawarcia umowy pod wpływem błędu co do treści czynności prawnej uprawnienie do uchylenia się od skutków prawnych oświadczenia woli wygasa:",
+   "id": "q_000821",
+   "topic": "II.6",
+   "text": "Umowa krótkoterminowego ubezpieczenia OC posiadaczy pojazdów mechanicznych nie może być zawarta w odniesieniu do pojazdu mechanicznego:",
    "options": [
     {
      "id": "o1",
-     "text": "z upływem roku od wywołania błędu"
+     "text": "zarejestrowanego czasowo"
     },
     {
      "id": "o2",
-     "text": "z upływem roku od wykrycia błędu"
+     "text": "będącego pojazdem do jazd testowych"
     },
     {
      "id": "o3",
-     "text": "z upływem roku od zawarcia czynności prawnej"
+     "text": "będącego pojazdem historycznym"
     },
     {
      "id": "o4",
-     "text": "z upływem roku od objawienia się skutków błędu"
+     "text": "żadna z odpowiedzi a-c nie jest prawidłowa"
+    }
+   ],
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Krótkoterminowe ubezpieczenie OC komunikacyjne (zawierane na mniej niż 12 miesięcy) wolno zawrzeć m.in. dla pojazdu zarejestrowanego czasowo, pojazdu do jazd testowych i pojazdu historycznego, więc żaden z tych pojazdów nie jest z niego wykluczony.",
+    "whyCorrect": "Art. 27 ust. 1 ustawy o ubezpieczeniach obowiązkowych wylicza pojazdy, dla których można zawrzeć umowę OC posiadaczy pojazdów mechanicznych na czas krótszy niż 12 miesięcy (umowę ubezpieczenia krótkoterminowego). Na liście są wprost: pojazd zarejestrowany czasowo (pkt 2), pojazd historyczny (pkt 5) i pojazd do jazd testowych (pkt 6). Dalsze przepisy określają minimalny czas niektórych takich umów: dla pojazdu zarejestrowanego czasowo nie krótszy niż okres tej rejestracji, ale co najmniej 30 dni (art. 27 ust. 3), a dla pojazdu historycznego co najmniej 30 dni (art. 27 ust. 5). Skoro wszystkie trzy wymienione pojazdy mogą być objęte umową krótkoterminową, prawidłowe jest stwierdzenie, że żadna z tych trzech sytuacji jej nie wyklucza.",
+    "whyOthersWrong": {
+     "o1": "Pojazd zarejestrowany czasowo to jeden z podstawowych przypadków, w których umowę krótkoterminową wolno zawrzeć (art. 27 ust. 1 pkt 2). Umowa trwa wtedy co najmniej tyle, ile czasowa rejestracja, i nie krócej niż 30 dni (art. 27 ust. 3).",
+     "o2": "Pojazd do jazd testowych (niezarejestrowany wcześniej w Polsce ani za granicą, używany przez podmiot uprawniony na podstawie decyzji o profesjonalnej rejestracji, art. 2 ust. 1 pkt 10a) jest wprost wymieniony w art. 27 ust. 1 pkt 6 wśród pojazdów, dla których można zawrzeć umowę krótkoterminową.",
+     "o3": "Pojazd historyczny (np. zabytkowy albo mający co najmniej 40 lat) jest wymieniony w art. 27 ust. 1 pkt 5. Umowę krótkoterminową można dla niego zawrzeć na co najmniej 30 dni (art. 27 ust. 5)."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 1 pkt 2, 5 i 6",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 27 ust. 3 i 5; art. 2 ust. 1 pkt 10a i 11",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-23"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_001040",
+   "topic": "I.6",
+   "text": "Fundusz prewencyjny, który może być tworzony przez zakład ubezpieczeń w ciężar kosztów, nie może przekraczać:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "1% odszkodowań i innych świadczeń na udziale własnym w ostatnim roku obrotowym"
+    },
+    {
+     "id": "o2",
+     "text": "1% składki przypisanej na udziale własnym w ostatnim roku obrotowym"
+    },
+    {
+     "id": "o3",
+     "text": "1,5% składki zarobionej na udziale własnym w ostatnim roku obrotowym"
+    },
+    {
+     "id": "o4",
+     "text": "1,5% składki przypisanej brutto w ostatnim roku obrotowym"
     }
    ],
    "officialOptionId": "o2",
@@ -533,33 +500,86 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Uprawnienie do uchylenia się od skutków oświadczenia woli złożonego pod wpływem błędu wygasa z upływem roku od wykrycia błędu (art. 88 § 2 KC).",
-    "whyCorrect": "Błąd to mylne wyobrażenie o rzeczywistości; jeżeli dotyczy treści czynności prawnej i jest istotny, pozwala uchylić się od skutków oświadczenia woli, ale gdy złożono je innej osobie – tylko wtedy, gdy wywołała ona błąd (choćby bez winy), wiedziała o nim lub mogła go z łatwością zauważyć, co nie dotyczy czynności nieodpłatnych (art. 84 KC). Uchylenie się następuje przez oświadczenie złożone drugiej stronie na piśmie (art. 88 § 1 KC). Zgodnie z art. 88 § 2 KC uprawnienie to wygasa w razie błędu z upływem roku od jego wykrycia (a w razie groźby – z upływem roku od ustania stanu obawy). Termin liczy się więc od chwili, gdy osoba działająca w błędzie uświadomiła sobie pomyłkę, a nie od zawarcia umowy. Po upływie tego roku uprawnienie wygasa, a umowa pozostaje wiążąca.",
+    "summary": "Fundusz prewencyjny tworzy się w wysokości nieprzekraczającej 1% składki przypisanej na udziale własnym w ostatnim roku obrotowym (art. 278 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
+    "whyCorrect": "Art. 278 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej pozwala zakładom ubezpieczeń i zakładom reasekuracji tworzyć w ciężar kosztów fundusz prewencyjny, czyli środki przeznaczone na działania zapobiegające powstawaniu szkód. Art. 278 ust. 2 ogranicza jego wysokość: fundusz jest tworzony „w wysokości nieprzekraczającej 1 % składki przypisanej na udziale własnym w ostatnim roku obrotowym”. Składka przypisana to składki należne z zawartych umów, niezależnie od tego, czy je zapłacono, a „na udziale własnym” oznacza wielkość po uwzględnieniu udziału reasekuratorów (§ 2 ust. 1 pkt 15 i 18 rozporządzenia w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji). Limit liczy się więc od składki przypisanej netto (po reasekuracji), a nie od odszkodowań, składki zarobionej czy składki brutto.",
     "whyOthersWrong": {
-     "o1": "Przepis nie liczy terminu od chwili wywołania błędu (np. przez drugą stronę), bo osoba działająca w błędzie zwykle wtedy jeszcze o nim nie wie. Art. 88 § 2 KC wiąże początek rocznego terminu z wykryciem błędu.",
-     "o3": "Roczny termin nie biegnie od zawarcia umowy; gdyby tak było, uprawnienie mogłoby wygasnąć, zanim błąd w ogóle wyjdzie na jaw. Art. 88 § 2 KC liczy go od wykrycia błędu.",
-     "o4": "Kodeks nie odwołuje się do chwili, w której ujawniły się skutki błędu. Decydujące jest wykrycie samego błędu (art. 88 § 2 KC)."
+     "o1": "Procent (1%) się zgadza, ale podstawa jest błędna: limit liczy się od składki przypisanej na udziale własnym, a nie od odszkodowań i innych świadczeń.",
+     "o3": "Błędny jest zarówno procent, jak i podstawa: ustawa przewiduje 1%, a nie 1,5%, i liczy go od składki przypisanej, a nie od składki zarobionej (czyli składki skorygowanej o zmianę rezerwy składek).",
+     "o4": "Limit wynosi 1%, a nie 1,5%, i jest liczony od składki na udziale własnym (po odliczeniu udziału reasekuratorów), a nie od składki przypisanej brutto (przed tym odliczeniem)."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 88 § 2",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 278 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 88 § 1",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "act": "Rozporządzenie Ministra Finansów z dnia 12 kwietnia 2016 r. w sprawie szczególnych zasad rachunkowości zakładów ubezpieczeń i zakładów reasekuracji (Dz.U. 2016 poz. 562)",
+      "slug": null,
+      "provision": "§ 2 ust. 1 pkt 15, 17 i 18",
+      "url": "https://eli.gov.pl/eli/DU/2016/562",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_001670",
+   "topic": "I.6",
+   "text": "Zakład ubezpieczeń może przetwarzać dane ubezpieczonych lub uprawnionych z umowy ubezpieczenia w celu oceny ryzyka ubezpieczeniowego lub wykonania umowy ubezpieczenia, bez wyraźnej zgody osoby, której dane dotyczą, dotyczące:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "zdrowia"
+    },
+    {
+     "id": "o2",
+     "text": "seksualności lub orientacji seksualnej"
+    },
+    {
+     "id": "o3",
+     "text": "danych genetycznych"
+    },
+    {
+     "id": "o4",
+     "text": "danych biometrycznych"
+    }
+   ],
+   "officialOptionId": "o1",
+   "currentOptionId": "o1",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Ustawa o działalności ubezpieczeniowej i reasekuracyjnej pozwala zakładowi ubezpieczeń przetwarzać bez zgody osoby tylko jedną szczególną kategorię danych: dane dotyczące zdrowia, w celu oceny ryzyka lub wykonania umowy.",
+    "whyCorrect": "RODO co do zasady zakazuje przetwarzania szczególnych kategorii danych (art. 9 ust. 1), chyba że zachodzi jeden z wyjątków z art. 9 ust. 2, np. wyraźna zgoda osoby (lit. a); kilka innych wyjątków pozwala przetwarzać takie dane na podstawie przepisów prawa Unii lub państwa członkowskiego, ale tylko w określonych tam celach i na wskazanych w RODO warunkach, np. ze względu na ważny interes publiczny z odpowiednimi zabezpieczeniami (lit. g). Taką podstawę daje art. 41 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Zgodnie z nim zakład ubezpieczeń przetwarza dane dotyczące zdrowia ubezpieczonych lub uprawnionych z umowy, zawarte w umowach lub w oświadczeniach składanych przed zawarciem umowy. Robi to w celu oceny ryzyka ubezpieczeniowego lub wykonania umowy, w zakresie niezbędnym ze względu na cel i rodzaj ubezpieczenia. Ponieważ podstawą jest przepis ustawy, nie trzeba do tego wyraźnej zgody osoby. Ustawa nie daje takiej podstawy dla innych danych wrażliwych.",
+    "whyOthersWrong": {
+     "o2": "Dane o seksualności lub orientacji seksualnej są szczególną kategorią z art. 9 ust. 1 RODO, a ustawa o działalności ubezpieczeniowej i reasekuracyjnej nie upoważnia zakładu do ich przetwarzania bez zgody. Art. 41 ust. 1 obejmuje tylko dane dotyczące zdrowia.",
+     "o3": "Dane genetyczne nie są objęte art. 41 ust. 1 ustawy, więc ich przetwarzanie wymagałoby innej podstawy z art. 9 ust. 2 RODO, np. wyraźnej zgody. Ustawa wręcz ogranicza ich pozyskiwanie: art. 37 ust. 1 pozwala zakładowi żądać badań lekarskich, ale z wyłączeniem badań genetycznych.",
+     "o4": "Dane biometryczne (np. odciski palców używane do identyfikacji) to szczególna kategoria z art. 9 ust. 1 RODO, a ustawa nie daje zakładowi podstawy do przetwarzania ich bez zgody w celu oceny ryzyka lub wykonania umowy."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 41 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 84 § 1 i 2",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 37 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO)",
+      "slug": "rodo",
+      "provision": "art. 9 ust. 1 i ust. 2 lit. a i g",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
       "checkedOn": "2026-12-16"
      }
     ]

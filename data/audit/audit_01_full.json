@@ -1,45 +1,59 @@
 {
  "questions": [
   {
-   "id": "q_002080",
-   "topic": "I.6",
-   "text": "Według ogólnego rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 o ochronie danych (tzw. RODO), dana osobowa jest daną biometryczną jeżeli:",
+   "id": "q_000181",
+   "topic": "I.7",
+   "text": "Nadzór nad działalnością brokerów ubezpieczeniowych i brokerów reasekuracyjnych sprawuje:",
    "options": [
     {
      "id": "o1",
-     "text": "dotyczy określonej cechy fizycznej, fizjologicznej lub behawioralnej osoby fizycznej"
+     "text": "zakład ubezpieczeń lub zakład reasekuracji, z którym broker współpracuje"
     },
     {
      "id": "o2",
-     "text": "wynika ze specjalnego przetwarzania technicznego"
+     "text": "Minister Finansów"
     },
     {
      "id": "o3",
-     "text": "umożliwia lub potwierdza jednoznaczną identyfikację osoby fizycznej"
+     "text": "Komisja Nadzoru Finansowego"
     },
     {
      "id": "o4",
-     "text": "spełnia wszystkie powyżej wymienione warunki jednocześnie"
+     "text": "Stowarzyszenie Polskich Brokerów Ubezpieczeniowych i Reasekuracyjnych"
     }
    ],
-   "officialOptionId": "o4",
-   "currentOptionId": "o4",
+   "officialOptionId": null,
+   "currentOptionId": "o3",
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Dane biometryczne w RODO to dane osobowe, które łącznie wynikają ze specjalnego przetwarzania technicznego, dotyczą cech fizycznych, fizjologicznych lub behawioralnych i umożliwiają lub potwierdzają jednoznaczną identyfikację osoby.",
-    "whyCorrect": "Art. 4 pkt 14 RODO definiuje dane biometryczne jako dane osobowe, które wynikają ze specjalnego przetwarzania technicznego, dotyczą cech fizycznych, fizjologicznych lub behawioralnych osoby fizycznej oraz umożliwiają lub potwierdzają jednoznaczną identyfikację tej osoby. Elementy definicji są połączone spójnikiem „oraz”, więc muszą wystąpić jednocześnie. Przykładami wskazanymi w przepisie są wizerunek twarzy i dane daktyloskopijne (odciski palców). Dlatego poprawna jest odpowiedź, że dana jest biometryczna wtedy, gdy spełnia wszystkie trzy warunki naraz: dotyczy cech fizycznych, fizjologicznych lub behawioralnych, wynika ze specjalnego przetwarzania technicznego i umożliwia lub potwierdza jednoznaczną identyfikację osoby.",
+    "summary": "Nadzór nad działalnością brokerów ubezpieczeniowych i brokerów reasekuracyjnych sprawuje organ nadzoru, czyli Komisja Nadzoru Finansowego (KNF).",
+    "whyCorrect": "Zgodnie z art. 62 ust. 2 pkt 3 ustawy o dystrybucji ubezpieczeń organ nadzoru sprawuje nadzór nad działalnością brokerów ubezpieczeniowych i brokerów reasekuracyjnych. Art. 3 ust. 1 pkt 12 tej ustawy wyjaśnia, że „organ nadzoru” to Komisja Nadzoru Finansowego. KNF wydaje brokerom zezwolenia (art. 34 ust. 1), może kontrolować ich działalność (art. 70 ust. 1) i otrzymuje od nich sprawozdania z działalności brokerskiej (art. 81 ust. 1). Tym broker różni się od agenta, którego działalność nadzoruje przede wszystkim zakład ubezpieczeń, na rzecz którego agent działa.",
     "whyOthersWrong": {
-     "o1": "Samo to, że dana dotyczy cechy fizycznej, fizjologicznej lub behawioralnej, nie wystarcza. Musi ona jeszcze wynikać ze specjalnego przetwarzania technicznego i umożliwiać lub potwierdzać jednoznaczną identyfikację osoby (art. 4 pkt 14 RODO).",
-     "o2": "Specjalne przetwarzanie techniczne to tylko jeden z trzech warunków z art. 4 pkt 14 RODO. Dane muszą też dotyczyć cech fizycznych, fizjologicznych lub behawioralnych i umożliwiać lub potwierdzać jednoznaczną identyfikację osoby.",
-     "o3": "Jednoznaczną identyfikację umożliwia wiele danych osobowych, które nie są biometryczne (np. numer PESEL). Aby dane były biometryczne, muszą też wynikać ze specjalnego przetwarzania technicznego i dotyczyć cech fizycznych, fizjologicznych lub behawioralnych."
+     "o1": "Zakład ubezpieczeń nadzoruje działalność agenta ubezpieczeniowego, który działa na jego rzecz (art. 26 ustawy o dystrybucji ubezpieczeń), a nie brokera. Broker działa w imieniu lub na rzecz klienta i nie może pozostawać w stałym stosunku umownym z zakładem ubezpieczeń (art. 30 ust. 1 pkt 2).",
+     "o2": "Minister właściwy do spraw instytucji finansowych wydaje rozporządzenia wykonawcze, np. o obowiązkowym ubezpieczeniu OC brokera (art. 28 ust. 4) i o sprawozdaniu z działalności brokerskiej (art. 81 ust. 3). Nie sprawuje jednak nadzoru nad brokerami, bo ustawa powierza go KNF.",
+     "o4": "Stowarzyszenie Polskich Brokerów Ubezpieczeniowych i Reasekuracyjnych to organizacja branżowa zrzeszająca brokerów, a nie organ państwa. Ustawa nie daje mu żadnych uprawnień nadzorczych; nadzór należy do KNF."
     },
     "sources": [
      {
-      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych (RODO)",
-      "slug": "rodo",
-      "provision": "art. 4 pkt 14",
-      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 62 ust. 2 pkt 3",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 12",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 26",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -47,25 +61,78 @@
    "lawChange": null
   },
   {
-   "id": "q_000281",
-   "topic": "I.9",
-   "text": "Do renty z umowy ubezpieczenia:",
+   "id": "q_001426",
+   "topic": "II.6",
+   "text": "Wymagana regulacjami prawnymi minimalna suma gwarancyjna ubezpieczenia przewoźnika kolejowego wykonującego przewozy wyłącznie po infrastrukturze kolejowej dotyczy:",
    "options": [
     {
      "id": "o1",
-     "text": "nie stosuje się przepisów Kodeksu cywilnego o rencie"
+     "text": "okresu ubezpieczenia nie dłuższego niż 18 miesięcy"
     },
     {
      "id": "o2",
-     "text": "stosuje się przepisy Kodeksu cywilnego o rencie"
+     "text": "okresu ubezpieczenia nie dłuższego niż 12 miesięcy"
     },
     {
      "id": "o3",
-     "text": "stosuje się odpowiednio przepisy Kodeksu cywilnego o rencie"
+     "text": "dowolnego okresu ubezpieczenia"
     },
     {
      "id": "o4",
-     "text": "stosuje się przepisy Kodeksu cywilnego o rencie w zakresie niesprzecznym z przepisami o umowie ubezpieczenia"
+     "text": "okresu ubezpieczenia nie dłuższego niż 24 miesiące"
+    }
+   ],
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Minimalną sumę gwarancyjną ubezpieczenia przewoźnika kolejowego określono dla okresu ubezpieczenia nie dłuższego niż 12 miesięcy, w odniesieniu do jednego i wszystkich zdarzeń.",
+    "whyCorrect": "Przewoźnik kolejowy ubiegający się o licencję musi wykazać zabezpieczenie finansowe odpowiedzialności cywilnej, czyli zawartą umowę ubezpieczenia OC albo umowę gwarancji ubezpieczeniowej (art. 46 ust. 10 ustawy o transporcie kolejowym). Na podstawie art. 46 ust. 12 tej ustawy wydano rozporządzenie Ministra Rozwoju i Finansów z 25 maja 2017 r. w sprawie ubezpieczenia przewoźnika kolejowego (Dz.U. 2017 poz. 1033). Jego § 3 ust. 1 stanowi, że minimalna suma gwarancyjna (czyli najniższa dopuszczalna wysokość sumy gwarancyjnej – górnej granicy odpowiedzialności ubezpieczyciela), w okresie ubezpieczenia nie dłuższym niż 12 miesięcy, w odniesieniu do jednego zdarzenia i wszystkich zdarzeń objętych umową wynosi równowartość w złotych: 100 000 euro dla przewoźnika wykonującego przewozy wyłącznie po liniach wąskotorowych, 250 000 euro dla przewoźnika wykonującego przewozy wyłącznie po infrastrukturze kolejowej, której jest zarządcą, oraz 2 500 000 euro dla pozostałych przewoźników. Okres 12 miesięcy dotyczy każdej z tych kategorii, także przewoźnika opisanego w pytaniu. Kwoty w euro przelicza się według kursu średniego NBP ogłoszonego po raz pierwszy w roku zawarcia umowy (§ 3 ust. 2).",
+    "whyOthersWrong": {
+     "o1": "Rozporządzenie nie posługuje się okresem 18 miesięcy – minimalną sumę gwarancyjną określa dla okresu ubezpieczenia nie dłuższego niż 12 miesięcy (§ 3 ust. 1).",
+     "o3": "Minimalna suma gwarancyjna nie odnosi się do dowolnego okresu ubezpieczenia – § 3 ust. 1 rozporządzenia wiąże ją z okresem nie dłuższym niż 12 miesięcy.",
+     "o4": "Okres 24 miesięcy nie występuje w rozporządzeniu; wskazany w nim okres to najwyżej 12 miesięcy (§ 3 ust. 1)."
+    },
+    "sources": [
+     {
+      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 25 maja 2017 r. w sprawie ubezpieczenia przewoźnika kolejowego (Dz.U. 2017 poz. 1033)",
+      "slug": null,
+      "provision": "§ 3 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2017/1033",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 28 marca 2003 r. o transporcie kolejowym (t.j. Dz.U. 2026 poz. 1324)",
+      "slug": null,
+      "provision": "art. 46 ust. 10 i 12",
+      "url": "https://eli.gov.pl/eli/DU/2003/789",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_000674",
+   "topic": "I.10",
+   "text": "W marcu 2025 r. Komisja Nadzoru Finansowego jednogłośnie zatwierdziła przeniesienie całości portfela ubezpieczeń pomiędzy:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "Polski Gaz Towarzystwem Ubezpieczeń Wzajemnych w likwidacji a Powszechnym Zakładem Ubezpieczeń S.A."
+    },
+    {
+     "id": "o2",
+     "text": "Polski Gaz Towarzystwem Ubezpieczeń Wzajemnych w likwidacji a T.U.i R WARTA S.A."
+    },
+    {
+     "id": "o3",
+     "text": "Towarzystwem Ubezpieczeń Wzajemnych MEDICUM w likwidacji a TUW PZUW"
+    },
+    {
+     "id": "o4",
+     "text": "Towarzystwem Ubezpieczeń Wzajemnych MEDICUM w likwidacji a Powszechnym Zakładem Ubezpieczeń S.A."
     }
    ],
    "officialOptionId": null,
@@ -73,99 +140,39 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Do renty wypłacanej z umowy ubezpieczenia nie stosuje się przepisów Kodeksu cywilnego o rencie.",
-    "whyCorrect": "Art. 805 § 3 k.c. stanowi wprost: „Do renty z umowy ubezpieczenia nie stosuje się przepisów kodeksu niniejszego o rencie”. Renta jest jedną z form świadczenia w ubezpieczeniu osobowym (art. 805 § 2 pkt 2 k.c.), czyli wypłatą okresową zamiast jednorazowej kwoty. Przepisy o umowie renty (art. 903 i nast. k.c.) dotyczą odrębnej umowy, w której jedna strona zobowiązuje się do świadczeń okresowych na rzecz drugiej. Ustawodawca wyłączył je całkowicie, więc zasady wypłaty renty ubezpieczeniowej wynikają z przepisów o umowie ubezpieczenia, z samej umowy i z ogólnych warunków ubezpieczenia.",
+    "summary": "KNF jednogłośnie zatwierdziła przeniesienie całości portfela ubezpieczeń Polski Gaz TUW w likwidacji do Powszechnego Zakładu Ubezpieczeń S.A. (PZU SA), wynikające z umowy o przeniesienie portfela z 20 marca 2025 r.",
+    "whyCorrect": "Portfel ubezpieczeń to zbiór umów ubezpieczenia zakładu wraz z wynikającymi z nich prawami i obowiązkami; zakład może umową przenieść całość lub część portfela na inny zakład ubezpieczeń, ale przeniesienie wymaga zatwierdzenia przez organ nadzoru (art. 298 ust. 1 i 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), a KNF zatwierdza je w drodze decyzji (art. 302). W komunikacie o decyzjach podjętych na posiedzeniu 25 lipca 2025 r. KNF podała, że „jednogłośnie zatwierdziła przeniesienie całości portfela ubezpieczeń pomiędzy Polski Gaz Towarzystwem Ubezpieczeń Wzajemnych w likwidacji z siedzibą w Warszawie i Powszechnym Zakładem Ubezpieczeń Spółką Akcyjną z siedzibą w Warszawie, wynikające z umowy o Przeniesienie Portfela Ubezpieczeń z 20 marca 2025 roku”. Uwaga na daty: marzec 2025 r. to data umowy między towarzystwami, a sama decyzja KNF zapadła 25 lipca 2025 r., więc pytanie łączy datę umowy z zatwierdzeniem. Portfel przeszedł na PZU SA 1 sierpnia 2025 r. i od tego dnia całość praw i obowiązków z umów ubezpieczenia i gwarancji ubezpieczeniowych Polski Gaz TUW przysługuje PZU SA. Polski Gaz TUW jest w dobrowolnej likwidacji od 1 listopada 2024 r. i nie oferuje już ubezpieczeń.",
     "whyOthersWrong": {
-     "o2": "Art. 805 § 3 k.c. wyklucza stosowanie przepisów Kodeksu cywilnego o rencie do renty z umowy ubezpieczenia, więc nie stosuje się ich wprost.",
-     "o3": "Stosowanie „odpowiednie” oznacza stosowanie przepisów z koniecznymi modyfikacjami, a art. 805 § 3 k.c. wyłącza je całkowicie i nie zawiera żadnego odesłania.",
-     "o4": "Kodeks nie przewiduje stosowania przepisów o rencie nawet w zakresie niesprzecznym z przepisami o umowie ubezpieczenia – art. 805 § 3 k.c. wyłącza je bez zastrzeżeń."
+     "o2": "Komunikat KNF wskazuje jako zakład przejmujący portfel Polski Gaz TUW w likwidacji Powszechny Zakład Ubezpieczeń S.A., a nie T.U.i R. WARTA S.A. Polski Gaz TUW potwierdza na swojej stronie, że prawa i obowiązki z jego umów przeszły na PZU SA.",
+     "o3": "Zatwierdzone przez KNF przeniesienie całości portfela dotyczyło Polski Gaz TUW w likwidacji jako zakładu przekazującego i PZU SA jako zakładu przejmującego. Ani TUW MEDICUM w likwidacji, ani TUW PZUW nie były stronami tej decyzji.",
+     "o4": "PZU SA rzeczywiście przejęło w 2025 r. cały portfel towarzystwa w likwidacji, ale było to Polski Gaz TUW, a nie TUW MEDICUM. Komunikat KNF wymienia jako zakład przekazujący wyłącznie Polski Gaz Towarzystwo Ubezpieczeń Wzajemnych w likwidacji."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 805 § 3",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "act": "Komisja Nadzoru Finansowego – Komunikat ws. decyzji podjętych przez Komisję Nadzoru Finansowego 25 lipca 2025 roku",
+      "slug": null,
+      "provision": "pkt 4",
+      "url": "https://www.knf.gov.pl/komunikacja/komunikaty?articleId=94583&p_id=18",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 805 § 2 pkt 2",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 903",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_000423",
-   "topic": "I.10",
-   "text": "Produkt ubezpieczeniowy zapewniający wartość w dniu zapadalności lub wartość wykupu, w przypadku gdy ta wartość w dniu zapadalności lub wartość wykupu jest całkowicie lub częściowo narażona, bezpośrednio lub pośrednio, na wahania rynków, to:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "detaliczny produkt zbiorowego inwestowania"
-    },
-    {
-     "id": "o2",
-     "text": "ubezpieczeniowy produkt inwestycyjny"
-    },
-    {
-     "id": "o3",
-     "text": "ubezpieczenie na życie lub dożycie"
-    },
-    {
-     "id": "o4",
-     "text": "ubezpieczenie ryzyk finansowych"
-    }
-   ],
-   "officialOptionId": null,
-   "currentOptionId": "o2",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "Produkt ubezpieczeniowy, którego wartość w dniu zapadalności lub wartość wykupu jest narażona na wahania rynków, to ubezpieczeniowy produkt inwestycyjny (IBIP).",
-    "whyCorrect": "Pytanie dosłownie przytacza definicję z art. 4 pkt 2 rozporządzenia (UE) nr 1286/2014 (PRIIP): ubezpieczeniowy produkt inwestycyjny to produkt ubezpieczeniowy zapewniający wartość w dniu zapadalności lub wartość wykupu, gdy ta wartość jest całkowicie lub częściowo narażona, bezpośrednio lub pośrednio, na wahania rynków. Bardzo podobną definicję zawiera art. 2 ust. 1 pkt 17 dyrektywy (UE) 2016/97 w sprawie dystrybucji ubezpieczeń (IDD), która dodatkowo wyłącza z niej m.in. ubezpieczenia inne niż na życie oraz ubezpieczenia na życie wypłacające świadczenie wyłącznie w razie śmierci lub inwalidztwa. Wartość wykupu to kwota wypłacana przy wcześniejszym rozwiązaniu umowy, a dzień zapadalności to koniec okresu umowy. Typowe przykłady to ubezpieczenia na życie z ubezpieczeniowym funduszem kapitałowym (UFK) i ubezpieczenia, w których świadczenie zależy od indeksów lub innych wartości bazowych (dział I, grupa 3 załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej).",
-    "whyOthersWrong": {
-     "o1": "Detaliczny produkt zbiorowego inwestowania (PRIP) to według art. 4 pkt 1 rozporządzenia PRIIP inwestycja, w której kwota do zwrotu zależy od wartości referencyjnych lub od zmian wartości aktywów, których inwestor bezpośrednio nie kupił. Nie musi to być produkt ubezpieczeniowy, a definicja z pytania dotyczy właśnie produktu ubezpieczeniowego.",
-     "o3": "„Ubezpieczenie na życie lub dożycie” to określenie rodzaju umowy ubezpieczenia na życie (dział I załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej; tak używa go np. art. 26 ust. 1), w której świadczenie przysługuje w razie śmierci ubezpieczonego albo dożycia przez niego określonego terminu. Sama ta nazwa nie opisuje narażenia wartości na wahania rynków: wiele takich umów ma z góry ustalone świadczenie i nie jest produktem inwestycyjnym. Jeśli zaś wartość wypłaty zależy od rynków (np. przy UFK), umowa taka jest właśnie ubezpieczeniowym produktem inwestycyjnym, czyli pojęciem z pytania.",
-     "o4": "Ubezpieczenia ryzyk finansowych to grupa 16 działu II załącznika, czyli ubezpieczenie inne niż na życie (obejmuje np. ryzyko utraty zatrudnienia, niewystarczającego dochodu czy utraty zysków). Takie ubezpieczenie nie zapewnia wartości w dniu zapadalności ani wartości wykupu, a dyrektywa IDD wprost wyłącza produkty inne niż ubezpieczenia na życie z definicji ubezpieczeniowego produktu inwestycyjnego (art. 2 ust. 1 pkt 17 lit. a tej dyrektywy)."
-    },
-    "sources": [
-     {
-      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) nr 1286/2014 z dnia 26 listopada 2014 r. w sprawie dokumentów zawierających kluczowe informacje, dotyczących detalicznych produktów zbiorowego inwestowania i ubezpieczeniowych produktów inwestycyjnych (PRIIP)",
-      "slug": "rozporzadzenie_priips",
-      "provision": "art. 4 pkt 1 i 2",
-      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02014R1286-20240109",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (IDD)",
-      "slug": "dyrektywa_idd",
-      "provision": "art. 2 ust. 1 pkt 17 lit. a i b",
-      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+      "act": "Polski Gaz TUW w likwidacji – strona główna (informacja o przeniesieniu portfela ubezpieczeń na PZU SA w dniu 1 sierpnia 2025 r. oraz o otwarciu likwidacji 1 listopada 2024 r.)",
+      "slug": null,
+      "provision": "komunikaty na stronie głównej",
+      "url": "https://www.polskigaztuw.pl/",
       "checkedOn": "2026-12-16"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "załącznik, dział I, grupa 3; dział II, grupa 16",
+      "provision": "art. 298 ust. 1 i 2",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
       "checkedOn": "2026-12-16"
      },
      {
       "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 26 ust. 1",
+      "provision": "art. 302",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
       "checkedOn": "2026-12-16"
      }
@@ -174,25 +181,25 @@
    "lawChange": null
   },
   {
-   "id": "q_000416",
-   "topic": "I.1",
-   "text": "Pierwszy niepaństwowy zakład ubezpieczeń powstały na bazie ustawy o ubezpieczeniach majątkowych i osobowych z 1984 roku zorganizowany był w formie:",
+   "id": "q_001315",
+   "topic": "I.12",
+   "text": "Zgodnie z systemem wypłacalności zakładów ubezpieczeń, kapitałowy wymóg wypłacalności gwarantuje, że zakład ubezpieczeń będzie w stanie wypełniać swoje zobowiązania przez najbliższe 12 miesięcy z prawdopodobieństwem:",
    "options": [
     {
      "id": "o1",
-     "text": "zakładu spółdzielczego"
+     "text": "99,50%"
     },
     {
      "id": "o2",
-     "text": "spółki akcyjnej"
+     "text": "98%"
     },
     {
      "id": "o3",
-     "text": "zakładu ubezpieczeń wzajemnych"
+     "text": "96%"
     },
     {
      "id": "o4",
-     "text": "korporacji"
+     "text": "90%"
     }
    ],
    "officialOptionId": "o1",
@@ -200,26 +207,93 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Pierwszym niepaństwowym zakładem ubezpieczeń utworzonym na podstawie ustawy z 1984 r. był Zakład Ubezpieczeń „Westa”, zarejestrowany w maju 1988 r. jako spółdzielnia ubezpieczeniowa.",
-    "whyCorrect": "Ustawa z 20 września 1984 r. o ubezpieczeniach majątkowych i osobowych zniosła prawny monopol PZU i „Warty”, ale jako niepaństwowe formy dopuściła tylko spółdzielczy zakład ubezpieczeń tworzony za zgodą Ministra Finansów (art. 20) oraz spółkę z co najmniej 51-procentowym udziałem Skarbu Państwa (art. 21 ust. 1 w pierwotnym brzmieniu). Prof. Jerzy Handschke w „Wiadomościach Ubezpieczeniowych” (PIU) wskazuje, że monopol w praktyce złamano dopiero w maju 1988 r., gdy zarejestrowano Zakład Ubezpieczeń „Westa” o statusie spółdzielni ubezpieczeniowej. Pierwszy niepaństwowy zakład powstały na gruncie tej ustawy był więc zakładem spółdzielczym.",
+    "summary": "Kapitałowy wymóg wypłacalności (SCR) odpowiada wartości narażonej na ryzyko podstawowych środków własnych na poziomie ufności 99,5% w okresie jednego roku.",
+    "whyCorrect": "Art. 249 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że kapitałowy wymóg wypłacalności odpowiada wartości narażonej na ryzyko zmiany podstawowych środków własnych zakładu na poziomie ufności 99,5% w okresie jednego roku. Wartość narażona na ryzyko (VaR) to taka wielkość straty, której z określonym prawdopodobieństwem nie przekroczy się w danym okresie. Oznacza to, że zakład mający środki własne co najmniej równe temu wymogowi powinien z prawdopodobieństwem 99,5% przetrwać najbliższy rok i wywiązać się ze zobowiązań, czyli niewypłacalność grozi mu statystycznie raz na 200 lat. To samo przewiduje art. 101 ust. 3 dyrektywy Wypłacalność II. Sformułowanie pytania, że wymóg „gwarantuje” wypełnianie zobowiązań z danym prawdopodobieństwem, jest uproszczeniem, ale chodzi właśnie o ten poziom ufności.",
     "whyOthersWrong": {
-     "o2": "Jedyna działająca wtedy obok PZU spółka akcyjna – TUiR „Warta” S.A. – istniała już przed wejściem ustawy w życie (art. 64 ust. 1 wymienia ją jako zakład prowadzący działalność w dniu wejścia ustawy w życie), więc nie powstała na jej podstawie. Pierwszy nowy zakład niepaństwowy, „Westa”, był spółdzielnią.",
-     "o3": "Ustawa z 1984 r. nie przewidywała formy zakładu (towarzystwa) ubezpieczeń wzajemnych – znała tylko zakłady państwowe, spółdzielcze (art. 20) i spółki z udziałem Skarbu Państwa (art. 21). Formę towarzystwa ubezpieczeń wzajemnych, obok spółki akcyjnej, przyjęto dopiero przy reformie z 1990 r.",
-     "o4": "„Korporacja” nie była formą prawną zakładu ubezpieczeń w ustawie z 1984 r., która znała tylko zakład państwowy, spółdzielczy i spółkę z udziałem Skarbu Państwa. Określenie to kojarzy się raczej z Korporacją Lloyd's."
+     "o2": "98% to poziom niższy niż wymagany; ani ustawa (art. 249 ust. 5), ani dyrektywa (art. 101 ust. 3) nie przewidują go dla kapitałowego wymogu wypłacalności – obowiązuje 99,5%.",
+     "o3": "96% nie występuje w przepisach o kapitałowym wymogu wypłacalności; wymóg ten kalibruje się na poziomie ufności 99,5% w okresie jednego roku.",
+     "o4": "90% jest znacznie poniżej wymaganego poziomu 99,5%. Dla porównania nawet minimalny wymóg kapitałowy, czyli niższy próg interwencji nadzoru, kalibruje się na poziomie 85% (art. 271 ust. 5 ustawy), a nie 90%."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 20 września 1984 r. o ubezpieczeniach majątkowych i osobowych (Dz.U. 1984 nr 45 poz. 242) – akt uchylony",
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 249 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 271 ust. 5",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Dyrektywa Parlamentu Europejskiego i Rady 2009/138/WE (Wypłacalność II) – wersja skonsolidowana 02009L0138-20250117",
+      "slug": "dyrektywa_solvency_ii",
+      "provision": "art. 101 ust. 3",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02009L0138-20250117",
+      "checkedOn": "2026-12-23"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_000234",
+   "topic": "II.6",
+   "text": "Ze względu na ryzyko niewypłacalności kontrahenta mamy dwa podstawowe rodzaje faktoringu. Są to:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "faktoring pełny (właściwy / z regresem) i faktoring niepełny (niewłaściwy / z regresem)"
+    },
+    {
+     "id": "o2",
+     "text": "faktoring pełny (niewłaściwy / bez regresu) i faktoring niepełny (właściwy / z regresem)"
+    },
+    {
+     "id": "o3",
+     "text": "faktoring pełny (właściwy / z regresem) i faktoring niepełny (niewłaściwy / bez regresu)"
+    },
+    {
+     "id": "o4",
+     "text": "faktoring pełny (właściwy / bez regresu) i faktoring niepełny (niewłaściwy / z regresem)"
+    }
+   ],
+   "officialOptionId": null,
+   "currentOptionId": "o4",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Ze względu na to, kto ponosi ryzyko niewypłacalności odbiorcy, wyróżnia się faktoring pełny (właściwy, bez regresu) i faktoring niepełny (niewłaściwy, z regresem).",
+    "whyCorrect": "Faktoring to wykup przez faktora (firmę faktoringową lub bank) należności przedsiębiorcy (faktoranta) od jego odbiorców. W faktoringu pełnym faktor przejmuje ryzyko niewypłacalności odbiorcy – jeśli odbiorca nie zapłaci, faktor nie może żądać zwrotu pieniędzy od faktoranta, czyli nie ma regresu (prawa zwrotnego dochodzenia zapłaty). W faktoringu niepełnym ryzyko zostaje u faktoranta: gdy odbiorca nie zapłaci, faktoranta obciąża obowiązek zwrotu otrzymanej zaliczki, czyli faktor działa z regresem. Taki podział (pełny – bez regresu, niepełny – z regresem) przedstawia poradnik Polskiego Związku Faktorów „Faktoring w rachunkowości”. Faktoring pełny nazywa się też właściwym, a niepełny – niewłaściwym (np. e-prawnik.pl), a słownik pojęć GUS opisuje faktoring bez regresu jako bezzwrotne przejęcie przez faktora ryzyka wypłacalności dłużnika.",
+    "whyOthersWrong": {
+     "o1": "Ten wariant przypisuje regres obu rodzajom faktoringu, więc nie oddaje różnicy w rozkładzie ryzyka, która jest podstawą podziału. Faktoring pełny (właściwy) z definicji działa bez regresu, bo ryzyko niewypłacalności odbiorcy przejmuje faktor.",
+     "o2": "Ten wariant zamienia nazwy: faktoring pełny, bez regresu, to faktoring właściwy, a nie niewłaściwy, a faktoring niepełny, z regresem, to faktoring niewłaściwy, a nie właściwy.",
+     "o3": "Ten wariant odwraca kluczową cechę: przypisuje regres faktoringowi pełnemu, a jego brak – niepełnemu. W rzeczywistości w faktoringu pełnym faktor przejmuje ryzyko i nie ma regresu do faktoranta, a w niepełnym regres występuje."
+    },
+    "sources": [
+     {
+      "act": "Polski Związek Faktorów (we współpracy z EY) – poradnik „Faktoring w rachunkowości, czyli jak księgować finansowanie firm na podstawie faktur”",
       "slug": null,
-      "provision": "art. 20, art. 21 ust. 1, art. 64 ust. 1",
-      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19840450242",
+      "provision": "rozdz. „Rodzaje faktoringu…”: Faktoring pełny (bez regresu); Faktoring niepełny (z regresem)",
+      "url": "https://kuke-finance.pl/wp-content/uploads/2021/04/pzf-faktoring-w-rachunkowosci-poradnik.pdf",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "J. Handschke, „Polskie doświadczenie w formowaniu i rozwoju rynku ubezpieczeń – wybrane aspekty”, Wiadomości Ubezpieczeniowe 3/2009 (Polska Izba Ubezpieczeń)",
+      "act": "e-prawnik.pl – Rodzaje faktoringu ze względu na umiejscowienie ryzyka niewypłacalności dłużnika",
       "slug": null,
-      "provision": "s. 57, pkt 2 „Zasady organizacyjno-prawne rynku ubezpieczeń w Polsce”",
-      "url": "https://piu.org.pl/public/upload/ibrowser/Wiadomosci%20Ubezpieczeniowe/numer3/WU03_09handschke.pdf",
+      "provision": "faktoring pełny/niepełny (właściwy/niewłaściwy)",
+      "url": "https://e-prawnik.pl/naleznosci/faktoring/vademecum/rodzaje-faktoringu-ze-wzgledu-na-umiejscowienia-ryzyka-niewyplacalnosci-dluznika-i-ze-wzgledu-na-m.html",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "GUS – Słownik pojęć stosowanych w statystyce publicznej: „Faktoring bez regresu” (za: K. Kreczmańska-Gigol, Faktoring w teorii i w praktyce, Onepress 2007)",
+      "slug": null,
+      "provision": "hasło „Faktoring bez regresu”",
+      "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/1604,pojecie.html",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -227,44 +301,139 @@
    "lawChange": null
   },
   {
-   "id": "q_000482",
-   "topic": "I.6",
-   "text": "Zastosowanie przez zakład ubezpieczeń kryterium płci w kalkulowaniu składek ubezpieczeniowych i świadczeń jest:",
+   "id": "q_000401",
+   "topic": "I.10",
+   "text": "Według danych KNF, na koniec roku 2024, liczba krajowych zakładów prowadzących działalność w zakresie ubezpieczeń na życie wynosiła:",
    "options": [
     {
      "id": "o1",
-     "text": "zakazane"
+     "text": "13"
     },
     {
      "id": "o2",
-     "text": "dozwolone, ale nie może prowadzić do różnicowania składek ubezpieczeniowych i świadczeń poszczególnych osób"
+     "text": "17"
     },
     {
      "id": "o3",
-     "text": "dozwolone i może prowadzić do różnicowania składek ubezpieczeniowych i świadczeń poszczególnych osób"
+     "text": "20"
     },
     {
      "id": "o4",
-     "text": "przepisy prawa nie regulują tej kwestii"
+     "text": "24"
     }
    ],
    "officialOptionId": null,
-   "currentOptionId": "o2",
+   "currentOptionId": "o3",
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Zakład ubezpieczeń może uwzględnić płeć w kalkulacji, ale nie może to prowadzić do różnicowania składek i świadczeń poszczególnych osób.",
-    "whyCorrect": "Art. 34 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że zastosowanie przez zakład ubezpieczeń kryterium płci w kalkulowaniu składek ubezpieczeniowych i świadczeń nie może prowadzić do różnicowania składek ubezpieczeniowych i świadczeń poszczególnych osób. Przepis nie zakazuje więc samego uwzględnienia płci w obliczeniach. Zakazuje jednak skutku w postaci różnych składek lub świadczeń dla konkretnych osób tylko z powodu płci. W praktyce kobieta i mężczyzna o takim samym profilu ryzyka muszą otrzymać taką samą składkę i takie samo świadczenie (tzw. taryfy uniseks).",
+    "summary": "Według danych KNF na koniec 2024 r. działalność w zakresie ubezpieczeń na życie (dział I) prowadziło 20 krajowych zakładów ubezpieczeń.",
+    "whyCorrect": "Biuletyn roczny KNF „Rynek ubezpieczeń 2024” zawiera w części II (Informacje o krajowych zakładach ubezpieczeń) Tablicę II.1 „Zakłady ubezpieczeń na życie według kryteriów agregacji”, według stanu na 31.12.2024. Tablica wymienia z nazwy 20 zakładów, a w wierszu „Zakłady prowadzące działalność” podaje liczbę 20. Tę samą sumę, 20 zakładów, pokazuje Tablica II.2 o zakładach na życie według prowadzonej działalności. Dział I to ubezpieczenia na życie według załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej. W sprawozdaniu z działalności UKNF i KNF za 2024 r. podano, że KNF nadzorowała 21 zakładów działu I, ale w przypisie dodano, że jeden z nich był w likwidacji. Działalność prowadziło więc 20 zakładów.",
     "whyOthersWrong": {
-     "o1": "Ustawa nie zakazuje samego zastosowania kryterium płci. Zabrania jedynie, by prowadziło ono do różnicowania składek i świadczeń poszczególnych osób (art. 34 ust. 1).",
-     "o3": "Art. 34 ust. 1 wprost wyklucza, aby uwzględnienie płci prowadziło do różnicowania składek i świadczeń poszczególnych osób.",
-     "o4": "Kwestię tę reguluje wprost art. 34 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej."
+     "o1": "13 to nie liczba wszystkich zakładów na życie. W tej samej tablicy KNF tyle zakładów na życie miało przeważający kapitał zagraniczny, a pozostałe 7 przeważający kapitał krajowy.",
+     "o2": "Liczby 17 nie potwierdzają dane KNF za 2024 r. Zestawienie KNF wymienia z nazwy 20 działających zakładów ubezpieczeń na życie.",
+     "o4": "Liczba 24 jest za wysoka. Na koniec 2024 r. KNF wykazywała 20 działających zakładów na życie (21 nadzorowanych, w tym jeden w likwidacji)."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej",
+      "act": "KNF, Biuletyn roczny. Rynek ubezpieczeń 2024 – Część II: Informacje o krajowych zakładach ubezpieczeń (plik XLSX)",
+      "slug": null,
+      "provision": "Tablica II.1 i Tablica II.2, stan na 31.12.2024",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/II_informacje_2024_94899.xlsx",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KNF, Biuletyn roczny. Rynek ubezpieczeń 2024 (strona publikacji)",
+      "slug": null,
+      "provision": "lista części biuletynu (część II)",
+      "url": "https://www.knf.gov.pl/?articleId=94897&p_id=18",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Sprawozdanie z działalności Urzędu Komisji Nadzoru Finansowego oraz Komisji Nadzoru Finansowego w 2024 roku",
+      "slug": null,
+      "provision": "pkt 11.1 Podstawowe informacje (s. 79), przypis 34",
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Sprawozdanie_UKNF_KNF_2024_94423.pdf",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_001512",
+   "topic": "I.9",
+   "text": "Zmiana ogólnych warunków ubezpieczenia na życie w trakcie trwania umowy jest:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "niedopuszczalna"
+    },
+    {
+     "id": "o2",
+     "text": "dopuszczalna w przypadkach wskazanych w umowie"
+    },
+    {
+     "id": "o3",
+     "text": "dopuszczalna w przypadkach wskazanych w przepisach prawa"
+    },
+    {
+     "id": "o4",
+     "text": "dopuszczalna w przypadkach, w których organ nadzoru wydał zalecenie nakazujące zmianę"
+    }
+   ],
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Ubezpieczyciel może jednostronnie zmienić ogólne warunki ubezpieczenia na życie w trakcie umowy tylko w przypadkach wskazanych w ustawie.",
+    "whyCorrect": "Art. 830 § 4 Kodeksu cywilnego nakazuje przy zmianie ogólnych warunków ubezpieczenia na życie (OWU, czyli wzorca umowy przygotowanego przez ubezpieczyciela) w czasie trwania umowy stosować odpowiednio art. 830 § 3 i art. 812 § 8 KC. Według art. 830 § 3 KC ubezpieczyciel może wypowiedzieć umowę ubezpieczenia na życie jedynie w wypadkach wskazanych w ustawie, więc tak samo ograniczona jest jednostronna zmiana OWU. Nie dotyczy to zmiany uzgodnionej przez obie strony, np. aneksem (zmianę warunków za zgodą stron przewiduje art. 20 ust. 2 ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Przy zmianie OWU ubezpieczyciel musi też pisemnie przedstawić różnice (odpowiednio stosowany art. 812 § 8 KC). Zmieniony wzorzec wiąże, jeżeli zachowano wymagania z art. 384 KC (w szczególności doręczono go), a ubezpieczający nie wypowiedział umowy w najbliższym terminie wypowiedzenia (art. 384[1] KC).",
+    "whyOthersWrong": {
+     "o1": "Zmiana nie jest całkowicie wykluczona. Art. 830 § 4 KC wprost reguluje zmianę OWU na życie w czasie trwania umowy, a ubezpieczyciel może jej dokonać w przypadkach wskazanych w ustawie.",
+     "o2": "Wypowiedzenie z ważnych powodów określonych w umowie lub OWU przewiduje art. 812 § 5 KC, a § 9 stosuje go do zmiany OWU. Przy ubezpieczeniu na życie obowiązuje jednak przepis szczególny (art. 830 § 4 w zw. z § 3 KC), który dla jednostronnej zmiany wymaga przypadku wskazanego w ustawie.",
+     "o4": "Komisja Nadzoru Finansowego może wydawać zakładom ubezpieczeń zalecenia (art. 361 ustawy o działalności ubezpieczeniowej i reasekuracyjnej), ale Kodeks cywilny nie czyni zalecenia podstawą do zmiany OWU w trwającej umowie na życie. Decyduje art. 830 § 4 w zw. z § 3 KC, czyli przypadki wskazane w ustawie."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 830 § 3 i § 4",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 812 § 5, § 8 i § 9",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384[1]",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 384 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
       "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 34 ust. 1",
+      "provision": "art. 361 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "art. 20 ust. 2",
       "url": "https://eli.gov.pl/eli/DU/2015/1844",
       "checkedOn": "2026-12-16"
      }
@@ -273,145 +442,25 @@
    "lawChange": null
   },
   {
-   "id": "q_000686",
-   "topic": "II.2",
-   "text": "W ocenie ryzyka pożarowego PML (Probable Maximum Loss) oznacza:",
+   "id": "q_001368",
+   "topic": "II.6",
+   "text": "Zakres ubezpieczenia cyber zwyczajowo pokrywa:",
    "options": [
     {
      "id": "o1",
-     "text": "całkowitą wartość mienia narażonego na ryzyko pożaru"
+     "text": "utratę danych wskutek kradzieży sprzętu elektronicznego"
     },
     {
      "id": "o2",
-     "text": "prawdopodobną maksymalną szkodę przy założeniu prawidłowego działania systemów zabezpieczeń"
+     "text": "utratę danych wskutek fizycznego uszkodzenia sprzętu"
     },
     {
      "id": "o3",
-     "text": "maksymalną możliwą szkodę przy założeniu całkowitej awarii wszystkich zabezpieczeń"
+     "text": "finansowe skutki spadku sprzedaży spowodowanego atakiem cybernetycznym"
     },
     {
      "id": "o4",
-     "text": "optymalne warunki i pełną sprawność wszystkich zabezpieczeń wykluczające prawdopodobieństwo powstania szkody"
-    }
-   ],
-   "officialOptionId": null,
-   "currentOptionId": "o2",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "W ujęciu słownika Polskiej Izby Ubezpieczeń PML (Probable Maximum Loss) to najwyższa prawdopodobna szkoda przy normalnym funkcjonowaniu zainstalowanych zabezpieczeń, a nie wartość całego mienia ani szkoda przy awarii wszystkich zabezpieczeń.",
-    "whyCorrect": "Słownik pojęć Polskiej Izby Ubezpieczeń (PIU) definiuje PML jako najwyższą prawdopodobną szkodę, która może zaistnieć, uwzględniając normalne funkcjonowanie zainstalowanych zabezpieczeń: ścian ogniowych, tryskaczy (automatycznej instalacji gaśniczej) i czasu reakcji straży pożarnej. Tej definicji niemal dosłownie odpowiada opis prawdopodobnej maksymalnej szkody przy założeniu prawidłowego działania systemów zabezpieczeń. Definicje PML nie są jednak jednolite: austriacka encyklopedia VersicherungsWiki i M. Korn („Risk & Insurance”, 2018) wiążą PML z niekorzystnymi okolicznościami, np. awarią instalacji tryskaczowej, a scenariusz z działającymi zabezpieczeniami nazywają odpowiednio EML (Estimated Maximum Loss) i NLE (Normal Loss Expectancy). Dr P. Sikora, omawiając to pytanie (egzamin z 9.09.2025 r.), zauważył, że wcześniejsze pytania egzaminacyjne zakładały w PML awarię zabezpieczeń aktywnych, takich jak tryskacze, a opis z działającymi wszystkimi zabezpieczeniami pasowałby raczej do EML, choć brzmi jak definicja PIU. W innych pytaniach, zwłaszcza rachunkowych, trzeba więc sprawdzać, którego ujęcia PML wymaga treść, ale tutaj ta odpowiedź jest najlepiej uzasadniona, bo pozostałe trzy opisy nie pasują do PML przy żadnej z tych definicji.",
-    "whyOthersWrong": {
-     "o1": "Całkowita wartość mienia narażonego na pożar to ekspozycja, którą M. Korn nazywa sumą narażoną (Amount Subject), a nie szacunek szkody. PML może być od niej niższy, bo uwzględnia zabezpieczenia i oddzielenia pożarowe; równa się jej tylko wtedy, gdy nic nie ogranicza pożaru.",
-     "o3": "Ten opis sam nazywa się „maksymalną możliwą szkodą”, czyli tłumaczeniem Maximum Possible Loss (MPL) – scenariusza najgorszego, a nie prawdopodobnego. PML, jak wskazuje jego nazwa i definicja PIU, dotyczy szkody prawdopodobnej, przy uwzględnieniu istniejących zabezpieczeń.",
-     "o4": "Opis optymalnych warunków i pełnej sprawności zabezpieczeń, które wykluczają powstanie szkody, nie jest żadną miarą szkody. PML szacuje wielkość szkody, która może się zdarzyć, a nie zakłada, że szkody w ogóle nie będzie."
-    },
-    "sources": [
-     {
-      "act": "Polska Izba Ubezpieczeń, Słownik pojęć, hasło „PML (Probable Maximum Loss)”",
-      "slug": null,
-      "provision": "hasło „PML (Probable Maximum Loss)”",
-      "url": "https://piu.org.pl/glossary/pml-probable-maximum-loss/",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „PML – Probable Maximum Loss”",
-      "slug": null,
-      "provision": "hasło „PML – Probable Maximum Loss” (niekorzystne, ale nie skrajne okoliczności; przykład awarii instalacji tryskaczowej)",
-      "url": "https://www.versicherungswiki.at/pml/",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "VersicherungsWiki – Plattform für Versicherungswissen (Austria), hasło „EML – Estimated Maximum Loss”",
-      "slug": null,
-      "provision": "hasło „EML – Estimated Maximum Loss” (działające środki ograniczające szkodę, przykład z tryskaczami, „Normalschaden”)",
-      "url": "https://www.versicherungswiki.at/eml/",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "M. Korn, „6 Fire Loss Scenarios to Review Before It's Too Late”, Risk & Insurance, 23.05.2018",
-      "slug": null,
-      "provision": "definicje NLE, PML, MFL, EML, MPL i AS",
-      "url": "https://riskandinsurance.com/6-fire-loss-scenarios-to-review-before-its-too-late/",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "P. Sikora, „Błędy w teście egzaminacyjnym z dnia 09.09.2025 r.”, blog.drpawelsikora.pl, 23.09.2025",
-      "slug": null,
-      "provision": "część „PML – po raz drugi” (omówienie pytania nr 35)",
-      "url": "https://blog.drpawelsikora.pl/bledy-w-tescie-egzaminacyjnym-z-dnia-09-09-2025-r/",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_001122",
-   "topic": "I.9",
-   "text": "Jeżeli ubezpieczający w momencie zawierania umowy ubezpieczenia wiedział, że zajście wypadku w okresie poprzedzającym zawarcie umowy nie było możliwe, umowa:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "jest nieważna"
-    },
-    {
-     "id": "o2",
-     "text": "jest nieważna, ale może być konwalidowana za zgodą ubezpieczyciela"
-    },
-    {
-     "id": "o3",
-     "text": "jest bezskuteczna odnośnie okresu poprzedzajacego zawarcie umowy"
-    },
-    {
-     "id": "o4",
-     "text": "jest bezskuteczna wobec ubezpieczyciela"
-    }
-   ],
-   "officialOptionId": "o3",
-   "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "Objęcie ubezpieczeniem okresu sprzed zawarcia umowy jest bezskuteczne, jeżeli którakolwiek ze stron wiedziała (lub mogła się dowiedzieć), że wypadek zaszedł albo że odpadła możliwość jego zajścia w tym okresie.",
-    "whyCorrect": "Art. 806 § 2 Kodeksu cywilnego dotyczy tzw. ochrony wstecznej, czyli objęcia ubezpieczeniem okresu poprzedzającego zawarcie umowy. Takie objęcie jest bezskuteczne, jeżeli w chwili zawarcia umowy którakolwiek ze stron wiedziała lub przy zachowaniu należytej staranności mogła się dowiedzieć, że wypadek zaszedł lub że odpadła możliwość jego zajścia w tym okresie. Wiedza ubezpieczającego, że wypadek w okresie wstecznym nie mógł się zdarzyć, mieści się w tej hipotezie. Sankcja dotyczy tylko okresu sprzed zawarcia umowy: umowa w pozostałym zakresie, czyli na okres po jej zawarciu, pozostaje ważna i skuteczna.",
-    "whyOthersWrong": {
-     "o1": "Nieważność całej umowy przewiduje art. 806 § 1 tylko wtedy, gdy zajście przewidzianego w umowie wypadku w ogóle nie jest możliwe. Tu niemożliwy był wypadek jedynie w okresie wstecznym, więc art. 806 § 2 przewiduje łagodniejszą sankcję: bezskuteczność objęcia ochroną tego okresu.",
-     "o2": "Umowa nie jest nieważna, a przepisy o umowie ubezpieczenia nie przewidują tu jej „konwalidacji”, czyli uzdrowienia przez zgodę ubezpieczyciela. Skutek wynika z mocy ustawy: bezskuteczne jest tylko objęcie ochroną okresu sprzed zawarcia umowy (art. 806 § 2).",
-     "o4": "Bezskuteczność nie dotyczy całej umowy ani nie działa tylko wobec ubezpieczyciela. Art. 806 § 2 odnosi ją wyłącznie do objęcia ubezpieczeniem okresu poprzedzającego zawarcie umowy, a ochrona na okres po zawarciu umowy pozostaje skuteczna."
-    },
-    "sources": [
-     {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 806 § 1 i § 2",
-      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_002103",
-   "topic": "I.6",
-   "text": "W zakresie ubezpieczeń na życie, w których świadczenie jest ustalane w oparciu o określone indeksy lub inne wartości bazowe obowiązki informacyjne zakładu ubezpieczeń wobec klienta nie obejmują informacji o:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "sposobie rozliczenia się stron umowy w sytuacji, gdy w ocenie zakładu ubezpieczeń istotnie zmieniona została metoda ustalania wartości indeksu lub innej wartości bazowej"
-    },
-    {
-     "id": "o2",
-     "text": "gwarantowanej wysokości świadczeń, jeżeli umowa przewiduje gwarantowaną wysokość świadczeń"
-    },
-    {
-     "id": "o3",
-     "text": "źródłach informacji o wartościach indeksów lub innych wartościach bazowych stosowanych do ustalania wartości świadczeń z umowy ubezpieczenia"
-    },
-    {
-     "id": "o4",
-     "text": "istotnych powiązaniach kapitałowych pomiędzy zakładem ubezpieczeń a podmiotem odpowiedzialnym za utworzenie indeksu lub innej wartości bazowej"
+     "text": "koszty zarządzania kryzysowego związanego z atakiem cybernetycznym"
     }
    ],
    "officialOptionId": "o4",
@@ -419,72 +468,33 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Przy ubezpieczeniu na życie, w którym świadczenie zależy od indeksów lub innych wartości bazowych, zakład ubezpieczeń musi podać informacje wymienione w zamkniętym katalogu art. 24 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej, a katalog ten nie obejmuje powiązań kapitałowych zakładu z twórcą indeksu.",
-    "whyCorrect": "Art. 24 ust. 1 ustawy o działalności ubezpieczeniowej i reasekuracyjnej wylicza w pkt 1–9, o czym zakład ubezpieczeń informuje w umowie ubezpieczenia na życie, w której wysokość świadczenia ustala się w oparciu o indeksy lub inne wartości bazowe (wartość bazowa to np. kurs akcji, cena surowca czy stopa procentowa, od której zależy świadczenie). Są tam m.in. aktywa, w które inwestowana jest składka, same indeksy, zasady ustalania świadczeń i wykupu, gwarantowana wysokość świadczeń, terminy i źródła informacji o wartościach indeksów, opłaty oraz sposób rozliczania się stron, gdy ustalenie wartości świadczenia nie jest możliwe z powodu niemożliwości ustalenia wartości indeksu lub innej wartości bazowej albo gdy w ocenie zakładu istotnie zmieniono metodę jej ustalania. W tym wykazie nie ma obowiązku informowania o istotnych powiązaniach kapitałowych pomiędzy zakładem ubezpieczeń a podmiotem, który utworzył indeks lub inną wartość bazową. Dlatego właśnie tej informacji obowiązki informacyjne z art. 24 ust. 1 nie obejmują i to jest prawidłowa odpowiedź na pytanie sformułowane przez zaprzeczenie („nie obejmują”).",
+    "summary": "Typowe ubezpieczenie cyber pokrywa koszty reakcji na atak, w tym koszty public relations i zarządzania kryzysowego, a nie fizyczne szkody w sprzęcie ani ogólny spadek sprzedaży.",
+    "whyCorrect": "Ubezpieczenie cyber chroni przedsiębiorcę przed skutkami incydentów w systemach informatycznych, np. włamań, wycieków danych czy ataków ransomware, i prawie zawsze zawiera moduł reakcji na incydent, czyli opłacenie ekspertów pomagających opanować zdarzenie. Przykładowo w Ogólnych warunkach ubezpieczenia od zagrożeń w cyberprzestrzeni (cyber) TUiR „Warta” S.A., symbol C8401, obowiązujących od 17 maja 2026 r., § 3 ust. 2 pkt 1 obejmuje ochroną „Usługi reagowania na naruszenie”. Według definicji z § 2 ust. 51 pkt 7 tych OWU obejmują one m.in. „koszty public relations i zarządzania kryzysowego bezpośrednio związane z łagodzeniem szkód wyrządzonych Ubezpieczonej organizacji”. Zarządzanie kryzysowe to działania ograniczające skutki ataku, np. komunikacja z klientami, mediami i urzędami oraz ochrona reputacji firmy. Dlatego koszty zarządzania kryzysowego po ataku cybernetycznym należą do zwyczajowego zakresu ubezpieczenia cyber.",
     "whyOthersWrong": {
-     "o1": "Informacja o sposobie rozliczenia się stron, gdy w ocenie zakładu ubezpieczeń istotnie zmieniona została metoda ustalania wartości indeksu lub innej wartości bazowej, jest wprost wymagana przez art. 24 ust. 1 pkt 8 lit. b ustawy. Należy więc do obowiązków informacyjnych, a pytanie pyta o to, czego one nie obejmują.",
-     "o2": "Informację o gwarantowanej wysokości świadczeń, jeżeli warunki umowy przewidują taką gwarancję, zakład ubezpieczeń musi podać na podstawie art. 24 ust. 1 pkt 4 ustawy. Jest to zatem element obowiązków informacyjnych.",
-     "o3": "Informacja o źródłach informacji o wartościach indeksów lub innych wartościach bazowych stosowanych do ustalania wartości świadczeń jest wymieniona w art. 24 ust. 1 pkt 6 ustawy. Zakład ubezpieczeń ma więc obowiązek ją przekazać."
+     "o1": "Kradzież sprzętu elektronicznego to szkoda w mieniu, którą zwykle obejmuje ubezpieczenie mienia lub sprzętu elektronicznego, a nie cyber. W OWU Warty koszty odzyskania danych przysługują, gdy utrata danych wynika z „Naruszenia bezpieczeństwa”, czyli zawiedzenia zabezpieczeń komputerowych (§ 3 ust. 2 pkt 4 w zw. z § 2 ust. 17 i 20), a straty z utraty, w tym kradzieży, dóbr materialnych są wyłączone (§ 4 ust. 24). Jeśli skradzione urządzenie zawierało dane osobowe, polisa cyber może pokryć koszty reakcji na wyciek, ale sama kradzież sprzętu nie jest typowym zdarzeniem objętym ubezpieczeniem cyber.",
+     "o2": "Fizyczne uszkodzenie sprzętu i wynikająca z niego utrata danych to klasyczny zakres ubezpieczenia sprzętu elektronicznego, a nie cyber. OWU cyber Warty wyłączają straty wynikające z „fizycznego uszkodzenia lub zniszczenia dóbr materialnych” (§ 4 ust. 2), a koszty odzyskania danych wiążą z naruszeniem zabezpieczeń komputerowych, nie z awarią fizyczną urządzenia.",
+     "o3": "Polisa cyber może pokryć utracony dochód, ale tylko w ramach straty z tytułu przerwy w działalności spowodowanej naruszeniem bezpieczeństwa i dopiero po upływie okresu wyczekiwania (czasu od przerwania działalności, po którym zaczyna działać ochrona; § 2 ust. 28 i 41 OWU Warty). Sam ogólny spadek sprzedaży po ataku nie jest zwyczajowym elementem ochrony: strata z przerwy w działalności nie obejmuje strat z „niekorzystnych warunków biznesowych” ani „utraty rynku lub jakichkolwiek innych strat następczych”."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
-      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 24 ust. 1",
-      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001844",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_000113",
-   "topic": "II.2",
-   "text": "Hurtownia ma stany magazynowe zmieniające się w ciągu roku od 2 do 10 mln zł. Optymalnym rozwiązaniem, ograniczającym ryzyko niedoubezpieczenia i nadpłaty składki, będzie:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "polisa na sumy stałe z sumą równą maksymalnemu stanowi zapasów"
-    },
-    {
-     "id": "o2",
-     "text": "kilka następujących po sobie polis krótkoterminowych"
-    },
-    {
-     "id": "o3",
-     "text": "polisa obrotowa (z deklaracją) – ustalony limit oraz składka rozliczana według okresowych deklaracji wartości zapasów"
-    },
-    {
-     "id": "o4",
-     "text": "polisa na pierwsze ryzyko z sumą równą średniemu stanowi zapasów"
-    }
-   ],
-   "officialOptionId": null,
-   "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "Przy zapasach mocno wahających się w ciągu roku najlepsza jest polisa obrotowa z deklaracjami (w OWU nazywana ubezpieczeniem na sumy zmienne): limit ustala się na najwyższy przewidywany stan, a składkę rozlicza według zgłaszanych, rzeczywistych stanów zapasów.",
-    "whyCorrect": "W tym systemie suma ubezpieczenia jest ustalana na poziomie przewidywanej maksymalnej wartości zapasów, więc nawet przy stanie 10 mln zł nie grozi niedoubezpieczenie, czyli sytuacja, w której suma ubezpieczenia jest niższa od wartości mienia, a odszkodowanie zostaje proporcjonalnie obniżone. Składka nie jest jednak liczona od maksimum przez cały rok: przy zawarciu umowy płaci się składkę zaliczkową, a po zakończeniu okresu ubezpieczenia rozlicza się ją na podstawie raportu ubezpieczającego o średnich miesięcznych stanach zapasów. Przykładowo Chubb w OWU Mienia od Wszystkich Ryzyk (I/2026) definiuje „system ubezpieczenia na sumy zmienne” w § 2 pkt 16, dopuszcza go dla środków obrotowych w § 7 ust. 3, a zasady rozliczenia składki opisuje w § 11 ust. 2. Warto pamiętać, że w tych OWU składka zaliczkowa nie podlega zwrotowi (§ 11 ust. 2 pkt 3) – ubezpieczający dopłaca różnicę, gdy średnie stany okażą się wyższe od założonych, dlatego zaliczkę ustala się rozsądnie, a nie od maksimum.",
-    "whyOthersWrong": {
-     "o1": "Polisa na sumy stałe z sumą równą maksymalnemu stanowi chroni przed niedoubezpieczeniem, ale składka jest iloczynem stawki i sumy ubezpieczenia (§ 11 ust. 1 OWU Chubb), więc ubezpieczający płaci przez cały rok od 10 mln zł, choć przez większość czasu zapasy są niższe. To właśnie nadpłata składki, której pytanie każe uniknąć.",
-     "o2": "Kilka następujących po sobie polis krótkoterminowych nie dopasowuje się samoczynnie do bieżących stanów: jeżeli zapasy wzrosną w trakcie trwania którejś z nich, suma może okazać się za niska. Każda polisa wymaga też osobnego zawarcia, a całość zależy od trafnego przewidzenia wahań.",
-     "o4": "W systemie pierwszego ryzyka nie stosuje się proporcjonalnego obniżenia odszkodowania (§ 16 ust. 2 OWU Chubb), ale suma ubezpieczenia – jeżeli nie umówiono się inaczej – stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Przy sumie równej średniemu stanowi, a zapasach sięgających 10 mln zł, większa szkoda zostanie pokryta tylko do wysokości tej sumy; ponadto w tych OWU system pierwszego ryzyka przewidziano tylko dla wybranych kategorii mienia, a nie dla środków obrotowych (§ 7 ust. 4)."
-    },
-    "sources": [
-     {
-      "act": "Chubb European Group SE, Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13.02.2026 r.",
+      "act": "Ogólne warunki ubezpieczenia od zagrożeń w cyberprzestrzeni (cyber), TUiR „Warta” S.A., symbol C8401, obowiązujące od 17 maja 2026 r.",
       "slug": null,
-      "provision": "§ 2 pkt 14–16, § 7 ust. 1, 3 i 4, § 11 ust. 1 i 2, § 16 ust. 2",
-      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
+      "provision": "§ 3 ust. 2 pkt 1 i pkt 4",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Cyber_C8401.pdf",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 824 § 1",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "act": "Ogólne warunki ubezpieczenia od zagrożeń w cyberprzestrzeni (cyber), TUiR „Warta” S.A., symbol C8401, obowiązujące od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 2 ust. 17, ust. 20, ust. 28, ust. 41 i ust. 51 pkt 7",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Cyber_C8401.pdf",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ogólne warunki ubezpieczenia od zagrożeń w cyberprzestrzeni (cyber), TUiR „Warta” S.A., symbol C8401, obowiązujące od 17 maja 2026 r.",
+      "slug": null,
+      "provision": "§ 4 ust. 2 i ust. 24",
+      "url": "https://www.warta.pl/documents/oferta_dla_firmy/WARTA_OWU_Cyber_C8401.pdf",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -492,25 +502,92 @@
    "lawChange": null
   },
   {
-   "id": "q_001396",
-   "topic": "I.9",
-   "text": "Jeżeli odszkodowanie lub świadczenie nie przysługuje lub przysługuje w innej wysokości niż określona w zgłoszonym roszczeniu, zakład ubezpieczeń informuje o tym osobę występującą z roszczeniem:",
+   "id": "q_001787",
+   "topic": "I.10",
+   "text": "Uprawniony do odszkodowania od Ubezpieczeniowego Funduszu Gwarancyjnego zgłasza swoje roszczenie do UFG poprzez:",
    "options": [
     {
      "id": "o1",
-     "text": "telefonicznie"
+     "text": "Rzecznika Finansowego"
     },
     {
      "id": "o2",
-     "text": "w postaci dokumentu elektronicznego"
+     "text": "którykolwiek zakład ubezpieczeń wykonujący działalność w zakresie grup obejmujących ubezpieczenia OC posiadaczy pojazdów mechanicznych i OC rolników"
     },
     {
      "id": "o3",
-     "text": "na piśmie"
+     "text": "ministra właściwego do spraw instytucji finansowych"
     },
     {
      "id": "o4",
-     "text": "w dowolny sposób"
+     "text": "Urząd Komisji Nadzoru Finansowego"
+    }
+   ],
+   "officialOptionId": "o2",
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Uprawniony do odszkodowania od UFG zgłasza roszczenie przez dowolny zakład ubezpieczeń prowadzący obowiązkowe ubezpieczenia OC posiadaczy pojazdów mechanicznych i OC rolników, a zakład nie może odmówić przyjęcia zgłoszenia.",
+    "whyCorrect": "Art. 108 ust. 1 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że uprawniony do odszkodowania zgłasza roszczenia do Funduszu przez którykolwiek zakład ubezpieczeń prowadzący działalność w grupach obejmujących ubezpieczenia obowiązkowe z art. 4 pkt 1 i 2. Chodzi o OC posiadaczy pojazdów mechanicznych i OC rolników. Zakład ubezpieczeń nie może odmówić przyjęcia zgłoszenia szkody. Według art. 108 ust. 2 zakład w ciągu 30 dni ustala, czy roszczenie jest zasadne i w jakiej wysokości. Następnie niezwłocznie przesyła dokumentację do UFG i powiadamia o tym zgłaszającego. Ten tryb dotyczy szkód, które pokrywa UFG, np. gdy nie ustalono tożsamości sprawcy (art. 98 ust. 1).",
+    "whyOthersWrong": {
+     "o1": "Rzecznik Finansowy pomaga klientom w sporach z podmiotami rynku finansowego, ale nie pośredniczy w zgłaszaniu roszczeń do UFG. Ustawa wskazuje do tego zakład ubezpieczeń prowadzący OC komunikacyjne i OC rolników.",
+     "o3": "Minister właściwy do spraw instytucji finansowych nadzoruje UFG pod względem legalności i zgodności ze statutem (art. 96 ust. 4), ale nie przyjmuje zgłoszeń szkód. Roszczenia zgłasza się przez zakład ubezpieczeń (art. 108 ust. 1).",
+     "o4": "Urząd KNF obsługuje organ nadzoru nad rynkiem finansowym i nie przyjmuje roszczeń poszkodowanych. Art. 108 ust. 1 przewiduje zgłoszenie przez zakład ubezpieczeń."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 108 ust. 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 4 pkt 1 i 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 96 ust. 4",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 98 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_001549",
+   "topic": "II.6",
+   "text": "Które z obowiązkowych ubezpieczeń odpowiedzialności cywilnej określonej grupy podmiotów, przy określaniu wysokości minimalnej sumy gwarancyjnej odnosi się do SDR-ów:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "obowiązkowe ubezpieczenie odpowiedzialności cywilnej przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego"
+    },
+    {
+     "id": "o2",
+     "text": "obowiązkowe ubezpieczenie biur usług płatniczych wymagane w związku z wykonywaniem transakcji płatniczych wynikających z umowy o świadczenie usług płatniczych"
+    },
+    {
+     "id": "o3",
+     "text": "obowiązkowe ubezpieczenie odpowiedzialności cywilnej przedsiębiorców wykonujących obsługę naziemną za szkody powstałe w związku z prowadzoną przez siebie działalnością lotniczą"
+    },
+    {
+     "id": "o4",
+     "text": "obowiązkowe ubezpieczenie odpowiedzialności cywilnej rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych za szkody wyrządzone w związku z uzgadnianiem projektów urządzeń przeciwpożarowych"
     }
    ],
    "officialOptionId": "o3",
@@ -518,33 +595,40 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "O odmowie wypłaty albo o świadczeniu niższym niż żądane zakład ubezpieczeń informuje osobę zgłaszającą roszczenie na piśmie, z uzasadnieniem i pouczeniem o drodze sądowej.",
-    "whyCorrect": "Art. 29 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej stanowi, że jeżeli odszkodowanie lub świadczenie nie przysługuje albo przysługuje w innej wysokości niż w zgłoszonym roszczeniu, zakład ubezpieczeń informuje o tym na piśmie osobę występującą z roszczeniem. Przy umowie na cudzy rachunek informuje też ubezpieczonego, jeśli to nie on zgłosił roszczenie. W piśmie zakład wskazuje okoliczności i podstawę prawną, które uzasadniają całkowitą lub częściową odmowę. Informacja musi też zawierać pouczenie o możliwości dochodzenia roszczeń przed sądem. Przepis nie daje innej formy do wyboru. Inaczej jest w art. 29 ust. 1, gdzie o potrzebnych dokumentach można informować „na piśmie lub w inny sposób, na który osoba ta wyraziła zgodę”.",
+    "summary": "Do SDR odwołuje się minimalna suma gwarancyjna obowiązkowego OC przedsiębiorców wykonujących obsługę naziemną w lotnictwie, a pozostałe wymienione ubezpieczenia określają ją w euro (lub procentem obrotu z minimum w euro).",
+    "whyCorrect": "SDR (ang. Special Drawing Rights, specjalne prawa ciągnienia) to jednostka rozrachunkowa Międzynarodowego Funduszu Walutowego, typowa dla lotnictwa i transportu międzynarodowego. Rozporządzenie Ministra Finansów z 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia OC przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej (Dz.U. 2013 poz. 67) w § 6 ustala minimalną sumę gwarancyjną dla przedsiębiorców obsługi naziemnej na równowartość w złotych 5 000 000 SDR albo 1 500 000 SDR, zależnie od rodzaju usług wymienionych w art. 176 Prawa lotniczego. Zgodnie z § 8 kwoty te przelicza się po średnim kursie SDR ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy. Spośród wymienionych ubezpieczeń tylko to odwołuje się do SDR.",
     "whyOthersWrong": {
-     "o1": "Rozmowa telefoniczna nie spełnia wymogu informacji na piśmie. Nie utrwala też uzasadnienia odmowy ani pouczenia o drodze sądowej, których wymaga art. 29 ust. 5 ustawy.",
-     "o2": "Art. 29 ust. 5 ustawy wymaga informacji „na piśmie” i nie przewiduje dokumentu elektronicznego jako równorzędnej możliwości. Postać elektroniczną ustawa przewiduje gdzie indziej, np. dla udostępniania na żądanie dokumentów szkody (art. 29 ust. 7).",
-     "o4": "Ustawa nie pozostawia zakładowi ubezpieczeń wyboru sposobu informowania o odmowie lub obniżeniu świadczenia: wymaga informacji na piśmie (art. 29 ust. 5 ustawy o działalności ubezpieczeniowej i reasekuracyjnej)."
+     "o1": "Minimalna suma gwarancyjna OC przedsiębiorcy prowadzącego działalność w zakresie rzeczoznawstwa majątkowego to równowartość w złotych 25 000 euro (§ 4 ust. 1 rozporządzenia z 26 kwietnia 2019 r., Dz.U. 2019 poz. 805), a więc odniesienie do euro, nie do SDR.",
+     "o2": "Minimalna suma gwarancyjna ubezpieczenia biura usług płatniczych to 0,6% łącznej kwoty transakcji płatniczych z 12 miesięcy przed zawarciem umowy, nie mniej niż równowartość w złotych 1200 euro (§ 3 ust. 1 rozporządzenia z 24 września 2014 r., Dz.U. 2014 poz. 1309), czyli odniesienie do euro, nie do SDR.",
+     "o4": "Minimalna suma gwarancyjna OC rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych to równowartość w złotych 50 000 euro (§ 4 ust. 1 rozporządzenia z 4 stycznia 2016 r., Dz.U. 2016 poz. 47), a więc odniesienie do euro, nie do SDR."
     },
     "sources": [
      {
-      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
-      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 29 ust. 5",
-      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "act": "Rozporządzenie Ministra Finansów z dnia 27 grudnia 2012 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przewoźników lotniczych, przedsiębiorców wykonujących obsługę naziemną oraz instytucji zapewniających służby żeglugi powietrznej (Dz.U. 2013 poz. 67)",
+      "slug": "rozp_2013_67",
+      "provision": "§ 6 i § 8",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20130000067",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
-      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 29 ust. 1",
-      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego (Dz.U. 2019 poz. 805)",
+      "slug": "rozp_2019_805",
+      "provision": "§ 4 ust. 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20190000805",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
-      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
-      "provision": "art. 29 ust. 7",
-      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "act": "Rozporządzenie Ministra Finansów z dnia 24 września 2014 r. w sprawie obowiązkowego ubezpieczenia biur usług płatniczych wymaganego w związku z wykonywaniem transakcji płatniczych wynikających z umowy o świadczenie usług płatniczych (Dz.U. 2014 poz. 1309)",
+      "slug": "rozp_2014_1309",
+      "provision": "§ 3 ust. 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140001309",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Rozporządzenie Ministra Finansów z dnia 4 stycznia 2016 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej rzeczoznawcy do spraw zabezpieczeń przeciwpożarowych (Dz.U. 2016 poz. 47)",
+      "slug": "rozp_2016_47",
+      "provision": "§ 4 ust. 1",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160000047",
       "checkedOn": "2026-12-16"
      }
     ]

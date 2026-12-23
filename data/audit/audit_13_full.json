@@ -1,25 +1,266 @@
 {
  "questions": [
   {
-   "id": "q_001225",
+   "id": "q_000553",
    "topic": "II.6",
-   "text": "Utrata zysku brutto ubezpieczonego spowodowana szkodą w mieniu jego dostawcy (ang. Contingency Business Interruption) co do zasady:",
+   "text": "Stronami umowy gwarancji ubezpieczeniowej są co najmniej:",
    "options": [
     {
      "id": "o1",
-     "text": "jest pokryta standardowym zakresem ubezpieczenia od przerw w działalności (ang. Business Interruption)"
+     "text": "zakład ubezpieczeń, dłużnik, zobowiązany i bank"
     },
     {
      "id": "o2",
-     "text": "jest możliwa do pokrycia ubezpieczeniem od przerw w działalności (ang. Business Interruption) w drodze specjalnego rozszerzenia"
+     "text": "zakład ubezpieczeń, dłużnik i zobowiązany"
     },
     {
      "id": "o3",
-     "text": "nie jest możliwa do pokrycia zakresem ubezpieczenia od przerw w działalności (ang. Business Interruption)"
+     "text": "zakład ubezpieczeń, beneficjent i zobowiązany"
     },
     {
      "id": "o4",
-     "text": "jest możliwa do pokrycia polisą majątkową typu All Risks"
+     "text": "zakład ubezpieczeń, beneficjent, zobowiązany i bank"
+    }
+   ],
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "W gwarancji ubezpieczeniowej uczestniczą co najmniej trzy podmioty: zakład ubezpieczeń (gwarant), beneficjent (osoba, na rzecz której wystawiono gwarancję) i zobowiązany (zleceniodawca, którego zobowiązanie gwarancja zabezpiecza).",
+    "whyCorrect": "Gwarancja ubezpieczeniowa to pisemne zobowiązanie zakładu ubezpieczeń (gwaranta), że zapłaci beneficjentowi określoną kwotę, jeśli zobowiązany nie wykona swojego zobowiązania. Jest to odrębna grupa ubezpieczeń majątkowych – grupa 15 działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej. Przepisy wprost posługują się pojęciami zleceniodawcy i beneficjenta gwarancji, np. art. 6 ust. 1 i art. 12a ustawy o ubezpieczeniach gwarantowanych przez Skarb Państwa. Z kolei art. 3 ust. 1 pkt 10 lit. b ustawy o dystrybucji ubezpieczeń uznaje za klienta zleceniodawcę gwarancji. Zleceniodawca to właśnie zobowiązany (dłużnik beneficjenta), który zleca zakładowi ubezpieczeń wystawienie gwarancji. Minimalny skład to więc zakład ubezpieczeń, beneficjent i zobowiązany.",
+    "whyOthersWrong": {
+     "o1": "„Dłużnik” i „zobowiązany” to w gwarancji ta sama osoba (zleceniodawca), więc nie są to dwie odrębne strony. Brakuje za to beneficjenta, bez którego gwarancja nie ma sensu, a bank nie jest potrzebny, bo gwarancji ubezpieczeniowej udziela zakład ubezpieczeń.",
+     "o2": "Brakuje beneficjenta, czyli podmiotu, na rzecz którego wystawiono gwarancję i który może żądać zapłaty. „Dłużnik” i „zobowiązany” oznaczają tu tę samą stronę, więc zestaw ten opisuje w praktyce tylko dwa podmioty.",
+     "o4": "Bank nie jest koniecznym uczestnikiem gwarancji ubezpieczeniowej – gwarantem jest zakład ubezpieczeń (grupa 15 działu II załącznika do ustawy o działalności ubezpieczeniowej i reasekuracyjnej). Bank jest gwarantem przy gwarancji bankowej, a nie ubezpieczeniowej."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 września 2015 r. o działalności ubezpieczeniowej i reasekuracyjnej (t.j. Dz.U. 2025 poz. 1526)",
+      "slug": "ustawa_dzialalnosc_ubezpieczeniowa",
+      "provision": "załącznik, dział II, grupa 15",
+      "url": "https://eli.gov.pl/eli/DU/2015/1844",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 7 lipca 1994 r. o ubezpieczeniach gwarantowanych przez Skarb Państwa (t.j. Dz.U. 2026 poz. 146)",
+      "slug": "ustawa_ubezpieczenia_eksportowe",
+      "provision": "art. 6 ust. 1, art. 12a",
+      "url": "https://eli.gov.pl/eli/DU/1994/398",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
+      "slug": "ustawa_dystrybucja_ubezpieczen",
+      "provision": "art. 3 ust. 1 pkt 10 lit. b",
+      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "KUKE S.A. – Gwarancje ubezpieczeniowe (strona produktu, FAQ)",
+      "slug": null,
+      "provision": "opis gwarancji: gwarant, beneficjent, klient (wnioskodawca)",
+      "url": "https://kuke.com.pl/rozwiazania/gwarancje-ubezpieczeniowe",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_000680",
+   "topic": "I.10",
+   "text": "Zasady gospodarki finansowej Polskiego Biura Ubezpieczycieli Komunikacyjnych (PBUK) określa:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "ustawa o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych"
+    },
+    {
+     "id": "o2",
+     "text": "Porozumienie Wielostronne, regulujące wzajemne stosunki pomiędzy biurami narodowymi"
+    },
+    {
+     "id": "o3",
+     "text": "statut PBUK"
+    },
+    {
+     "id": "o4",
+     "text": "Konstytucja RP"
+    }
+   ],
+   "officialOptionId": null,
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Zasady gospodarki finansowej Polskiego Biura Ubezpieczycieli Komunikacyjnych określa statut PBUK.",
+    "whyCorrect": "Art. 139 ust. 2 ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK stanowi, że statut uchwalany przez Walne Zgromadzenie Członków Biura określa szczegółowe zasady i tryb wnoszenia składek, zadania, organizację i zasady działania Biura „oraz zasady gospodarki finansowej Biura”. Statut i jego zmiany zatwierdza decyzją minister właściwy do spraw instytucji finansowych, po zasięgnięciu opinii organu nadzoru (art. 139 ust. 3). Minister ogłasza je w swoim dzienniku urzędowym (art. 139 ust. 4). Ustawa wyznacza tylko ramy, np. że koszty działalności Biura pokrywają składki jego członków (art. 138 ust. 1), a szczegółowe zasady gospodarki finansowej odsyła do statutu.",
+    "whyOthersWrong": {
+     "o1": "Ustawa o ubezpieczeniach obowiązkowych, UFG i PBUK nie określa sama zasad gospodarki finansowej PBUK. W art. 139 ust. 2 przekazuje to statutowi Biura.",
+     "o2": "Porozumienie Wielostronne reguluje współpracę biur narodowych różnych państw w międzynarodowym systemie ubezpieczeń komunikacyjnych, np. wzajemne rozliczenia szkód. Nie określa zasad gospodarki finansowej PBUK jako polskiej instytucji.",
+     "o4": "Konstytucja RP nie zawiera przepisów o PBUK ani o jego finansach. Te sprawy regulują ustawa i, na jej podstawie, statut Biura."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 139 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 139 ust. 3",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 138 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_000649",
+   "topic": "II.6",
+   "text": "Ubezpieczenie CAR: wartość kontraktu 20 mln zł, suma ubezp. 22 mln zł (z 10% buforem). Szkoda w robotach wykończeniowych 3 mln zł. Udział własny 10% min. 50 000 zł. Odszkodowanie będzie wynosić:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "3 mln zł"
+    },
+    {
+     "id": "o2",
+     "text": "2,7 mln zł"
+    },
+    {
+     "id": "o3",
+     "text": "2,95 mln zł"
+    },
+    {
+     "id": "o4",
+     "text": "2,5 mln zł"
+    }
+   ],
+   "officialOptionId": null,
+   "currentOptionId": "o2",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Suma ubezpieczenia wyższa od wartości kontraktu wyklucza niedoubezpieczenie, więc od szkody 3 mln zł odejmuje się tylko udział własny 10% (300 000 zł, bo przewyższa minimum 50 000 zł), co daje 2,7 mln zł.",
+    "whyCorrect": "W ubezpieczeniu CAR (wszystkich ryzyk budowy) suma ubezpieczenia robót nie powinna być niższa od pełnej wartości robót kontraktowych po zakończeniu budowy, w tym materiałów dostarczonych przez inwestora, bo inaczej odszkodowanie zmniejsza się proporcjonalnie (Memo 1 do sekcji 1 wzorcowej polisy Munich Re). Tu suma 22 mln zł przewyższa wartość kontraktu 20 mln zł, więc proporcji się nie stosuje, a szkoda 3 mln zł mieści się w sumie ubezpieczenia, która, jeżeli nie umówiono się inaczej, stanowi górną granicę odpowiedzialności ubezpieczyciela (art. 824 § 1 k.c.). Ubezpieczyciel nie płaci natomiast udziału własnego, czyli części szkody, którą w każdym zdarzeniu ponosi sam ubezpieczony (wyłączenie „deductible” w sekcji 1). Udział własny to 10% szkody, czyli 300 000 zł, a ponieważ kwota ta przewyższa minimum 50 000 zł, stosuje się ją, a nie minimum. Odszkodowanie wynosi więc 3 000 000 – 300 000 = 2 700 000 zł.",
+    "whyOthersWrong": {
+     "o1": "Wypłata pełnych 3 mln zł pomija udział własny, którego ubezpieczyciel nie pokrywa w żadnym zdarzeniu.",
+     "o3": "Kwota 2,95 mln zł powstaje po odjęciu tylko minimalnych 50 000 zł. Minimum działa jednak wyłącznie wtedy, gdy 10% szkody jest mniejsze od 50 000 zł, a tu 10% wynosi 300 000 zł.",
+     "o4": "Kwota 2,5 mln zł oznaczałaby potrącenie 500 000 zł, czego nie uzasadnia ani udział własny (300 000 zł), ani proporcja: suma ubezpieczenia przewyższa wartość kontraktu, więc niedoubezpieczenia nie ma."
+    },
+    "sources": [
+     {
+      "act": "Munich Re, Contractors’ all risks policy (wzorcowe warunki CAR), publikacja IMIA",
+      "slug": null,
+      "provision": "Section 1 – „the deductible stated in the Schedule”; Provisions applying to Section 1, Memo 1 – Sums insured",
+      "url": "https://www.imia.com/wp-content/uploads/2023/07/CAR_pol.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 824 § 1",
+      "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-23"
+     }
+    ],
+    "nonLegal": true
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_001119",
+   "topic": "II.6",
+   "text": "Wysokość dopłat ze środków budżetu państwa do składek z tytułu zawarcia przez producentów rolnych z zakładami ubezpieczeń umów ubezpieczenia upraw rolnych wynosi:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "15%"
+    },
+    {
+     "id": "o2",
+     "text": "25%"
+    },
+    {
+     "id": "o3",
+     "text": "50%"
+    },
+    {
+     "id": "o4",
+     "text": "65%"
+    }
+   ],
+   "officialOptionId": "o4",
+   "currentOptionId": "o4",
+   "status": "needs_review",
+   "statusNote": "To wyjaśnienie wymagało więcej niż dwóch rund poprawek. Obecna wersja przeszła dodatkową niezależną kontrolę, ale w razie wątpliwości sprawdź wskazany przepis.",
+   "explanation": {
+    "summary": "Dopłaty z budżetu państwa do składek z umów ubezpieczenia upraw rolnych wynoszą do 65% składki.",
+    "whyCorrect": "Art. 5 ust. 2 ustawy z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich przewiduje dopłaty do składek za ubezpieczenie upraw „do 65 % składki”, więc jest to górna granica dopłaty. Przepis obowiązuje w brzmieniu nadanym nowelizacją z 11 czerwca 2026 r., ponieważ Komisja Europejska 1 października 2026 r. wydała pozytywną decyzję o zmianie programu pomocy, od której ogłoszenia zależało stosowanie nowych zasad. Dopłata zależy też od stawek taryfowych (ceny ochrony wyrażonej jako procent sumy ubezpieczenia): po przekroczeniu 15% lub 25% sumy ubezpieczenia, zależnie od rodzaju uprawy, może obejmować tylko część składki (art. 5 ust. 5). Wysokość dopłat na dany rok określa w rozporządzeniu Rada Ministrów (art. 5 ust. 10).",
+    "whyOthersWrong": {
+     "o1": "15% to nie wysokość dopłaty, lecz próg stawki taryfowej, czyli ceny ochrony jako procentu sumy ubezpieczenia, np. dla upraw zbóż, rzepaku czy ziemniaków (art. 5 ust. 2 pkt 1 lit. a).",
+     "o2": "25% również nie jest wysokością dopłaty, lecz progiem stawki taryfowej dla tytoniu, warzyw gruntowych, drzew i krzewów owocowych oraz truskawek (art. 5 ust. 2 pkt 1 lit. b).",
+     "o3": "Ustawa nie wskazuje 50% jako wysokości dopłaty do ubezpieczenia upraw; art. 5 ust. 2 przewiduje do 65% składki."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 11 czerwca 2026 r. o zmianie ustawy o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (Dz.U. 2026 poz. 965)",
+      "slug": "ustawa_ubezpieczenia_upraw",
+      "provision": "art. 1 pkt 3 (nowe brzmienie art. 5 ust. 2 i 5), art. 6 i 7",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/965/text.pdf",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 7 lipca 2005 r. o ubezpieczeniach upraw rolnych i zwierząt gospodarskich (t.j. Dz.U. 2025 poz. 251)",
+      "slug": "ustawa_ubezpieczenia_upraw",
+      "provision": "art. 5 ust. 10",
+      "url": "https://eli.gov.pl/eli/DU/2005/1249",
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Decyzja Komisji Europejskiej C(2026) 7066 final z 1.10.2026, pomoc państwa SA.124370 (2026/N) – Polska",
+      "slug": null,
+      "provision": "pkt 3 „Wniosek” (brak zastrzeżeń wobec zmiany programu)",
+      "url": "https://www.gov.pl/attachment/1579c2c4-905d-40a6-accb-9b033d08a79f",
+      "checkedOn": "2026-12-23"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_001788",
+   "topic": "II.1",
+   "text": "Oblicz odszkodowanie w oparciu o stosowane zwykle zasady. Maszyna została ubezpieczona w zakresie FLEXA na sumę 500 000 zł według wartości księgowej brutto. Jej wartość nowa w dniu szkody wynosi 530 000 zł. Szkoda w wyniku ognia wynosi 120 000 zł.",
+   "options": [
+    {
+     "id": "o1",
+     "text": "113 207 zł"
+    },
+    {
+     "id": "o2",
+     "text": "120 000 zł"
+    },
+    {
+     "id": "o3",
+     "text": "120 000 zł, ale tylko przy zastosowaniu sumy prewencyjnej w umowie ubezpieczenia"
+    },
+    {
+     "id": "o4",
+     "text": "odszkodowanie może zostać wypłacone w wartości odtworzeniowej, ale pod warunkiem naprawy w ciągu 30 dni"
     }
    ],
    "officialOptionId": "o2",
@@ -27,33 +268,33 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Utrata zysku wskutek szkody w mieniu dostawcy (Contingent Business Interruption) nie mieści się w standardowym ubezpieczeniu od przerw w działalności, ale można ją objąć ochroną specjalnym rozszerzeniem, np. klauzulą dostawców i odbiorców.",
-    "whyCorrect": "Ubezpieczenie od przerw w działalności (Business Interruption, ubezpieczenie utraty zysku) chroni zysk brutto utracony dlatego, że działalność przerwała szkoda w mieniu samego ubezpieczonego, objęta jego ubezpieczeniem mienia. Np. OWU PZU utraty zysku udzielają ochrony wyłącznie wtedy, gdy przerwa wynika ze szkody w mieniu powstałej w miejscu ubezpieczenia, za którą PZU odpowiada z umowy ubezpieczenia mienia (§ 3 ust. 3), i wyłączają szkody w mieniu nieobjętym tą umową (§ 5 ust. 1 pkt 2); podobnie OWU Compensa (§ 13 ust. 1, § 15 ust. 1 pkt 1). Mienie dostawcy nie jest mieniem ubezpieczonego, więc w standardzie taka strata nie jest pokryta. Ryzyko to można jednak dokupić: OWU Compensa mienia oraz utraty zysku zawierają w Załączniku nr 3 Klauzulę dostawców i odbiorców Ubezpieczającego, na podstawie której – za dodatkową składką – zakład odpowiada za utratę zysku brutto wynikłą z przerwy spowodowanej szkodami w mieniu kontrahentów (dostawców lub odbiorców) wskutek wymienionych w niej zdarzeń, np. pożaru, powodzi czy huraganu. Tak właśnie działa ochrona CBI – jako specjalne rozszerzenie polisy BI.",
+    "summary": "Niedoubezpieczenie ocenia się co do zasady według tego rodzaju wartości, który przyjęto za podstawę sumy ubezpieczenia, więc przy sumie według wartości księgowej brutto sama wyższa wartość nowa nie obniża odszkodowania za szkodę 120 000 zł.",
+    "whyCorrect": "Wartość księgowa brutto to wartość początkowa z ewidencji środków trwałych (z ewentualnymi przeszacowaniami), bez odjęcia amortyzacji, i przyjmujemy, że suma 500 000 zł jej odpowiada, więc niedoubezpieczenia (sumy niższej od wartości mienia) nie ma. Na przykład OWU PZU Doradca każą ustalać wysokość szkody w maszynie ubezpieczonej według wartości księgowej brutto właśnie według tej wartości (§ 50 ust. 1 pkt 2), a szkoda 120 000 zł mieści się w sumie ubezpieczenia. Te same OWU nie obniżają odszkodowania proporcjonalnie, gdy wartość mienia w dniu zawarcia umowy nie przekracza 120% sumy (§ 51 ust. 14 pkt 3) – nawet 530 000 zł to tylko 106% sumy, choć to wartość z dnia szkody. Trzeba jednak sprawdzać konkretną umowę, bo niektóre, zwłaszcza starsze, OWU przy wartości księgowej niższej od odtworzeniowej (nowej) pomniejszały szkodę w tej proporcji.",
     "whyOthersWrong": {
-     "o1": "Standardowy zakres ubezpieczenia od przerw w działalności obejmuje tylko przerwy spowodowane szkodą w mieniu ubezpieczonego, objętą jego polisą majątkową (np. OWU PZU utraty zysku § 3 ust. 3 i § 5 ust. 1 pkt 2). Szkoda u dostawcy wymaga dodatkowej klauzuli.",
-     "o3": "To nieprawda – rynek oferuje takie rozszerzenie, np. Klauzulę dostawców i odbiorców Ubezpieczającego w OWU Compensa mienia oraz utraty zysku. Ochrona jest więc możliwa, tylko nie w standardzie.",
-     "o4": "Polisa majątkowa typu All Risks (od wszystkich ryzyk) pokrywa fizyczne szkody w mieniu samego ubezpieczonego, a nie utracony zysk, i to jeszcze wskutek szkody w cudzym mieniu. OWU wprost wyłączają z ubezpieczenia mienia straty następcze, takie jak utrata zysku (np. OWU Compensa § 6 ust. 9); utratę zysku ubezpiecza się odrębnie w ubezpieczeniu od przerw w działalności."
+     "o1": "Kwota 113 207 zł to wynik zasady proporcji: 120 000 × 500 000 / 530 000. Byłaby właściwa przy sumie ustalonej według wartości odtworzeniowej bez tolerancji niedoubezpieczenia albo przy szczególnej klauzuli OWU, a zwykłe zasady nie porównują sumy księgowej z wartością nową.",
+     "o3": "Pełna wypłata nie wymaga żadnej „sumy prewencyjnej” w umowie. Wynika z tego, że suma ubezpieczenia odpowiada przyjętej podstawie wyceny, czyli wartości księgowej brutto.",
+     "o4": "Maszynę ubezpieczono według wartości księgowej brutto, a nie odtworzeniowej, i pytanie nie daje żadnych podstaw do warunku naprawy w ciągu 30 dni. Terminy naprawy lub odtworzenia mienia określają konkretne OWU (np. w PZU Doradca jest to 12 miesięcy)."
     },
     "sources": [
      {
-      "act": "Ogólne warunki ubezpieczenia utraty zysku PZU SA (uchwała nr UZ/137/2026 z 7 lipca 2026 r.; od 28.07.2026 r.)",
+      "act": "PZU SA, Ogólne warunki kompleksowego ubezpieczenia PZU Doradca (uchwała nr UZ/333/2020 z 1 grudnia 2020 r., ze zm. UZ/296/2023, UZ/31/2025 i UZ/77/2026 z 27 kwietnia 2026 r.)",
       "slug": null,
-      "provision": "§ 3 ust. 3; § 5 ust. 1 pkt 2",
-      "url": "https://www.pzu.pl/_fileserver/item/1573076",
+      "provision": "§ 50 ust. 1 pkt 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1570044",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ogólne warunki ubezpieczenia mienia oraz utraty zysku Compensa TU SA VIG (uchwała Zarządu nr 14/03/2025 z 31.03.2025 r.; w życie od 01.04.2025 r.)",
+      "act": "PZU SA, Ogólne warunki kompleksowego ubezpieczenia PZU Doradca (uchwała nr UZ/333/2020 z 1 grudnia 2020 r., ze zm. UZ/296/2023, UZ/31/2025 i UZ/77/2026 z 27 kwietnia 2026 r.)",
       "slug": null,
-      "provision": "Załącznik nr 3 – Klauzula dostawców i odbiorców Ubezpieczającego, ust. 1",
-      "url": "https://www.compensa.pl/app/uploads/2026/09/owu_mienie_utrata_zysku_01_04_2025_prawka_02092026.pdf",
+      "provision": "§ 51 ust. 12–14",
+      "url": "https://www.pzu.pl/_fileserver/item/1570044",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ogólne warunki ubezpieczenia mienia oraz utraty zysku Compensa TU SA VIG (uchwała Zarządu nr 14/03/2025 z 31.03.2025 r.; w życie od 01.04.2025 r.)",
+      "act": "PZU SA, Ogólne warunki ubezpieczenia mienia od ognia i innych żywiołów dla małych i średnich przedsiębiorców (uchwała nr UZ/562/2008, ze zm. do UZ/393/2015) – starszy wzorzec, przykład odmiennej zasady",
       "slug": null,
-      "provision": "§ 6 ust. 9; § 13 ust. 1; § 15 ust. 1 pkt 1",
-      "url": "https://www.compensa.pl/app/uploads/2026/09/owu_mienie_utrata_zysku_01_04_2025_prawka_02092026.pdf",
+      "provision": "§ 23 ust. 2",
+      "url": "https://www.pzu.pl/_fileserver/item/1505268",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -61,52 +302,52 @@
    "lawChange": null
   },
   {
-   "id": "q_000543",
-   "topic": "I.10",
-   "text": "Alternatywą do korzystania z usług brokerskich jest korzystanie z usług agentów ubezpieczeniowych. Według danych KNF, na koniec roku 2024, zarejestrowanych było (w zaokrągleniu do pełnych tysięcy):",
+   "id": "q_000163",
+   "topic": "II.6",
+   "text": "Wymagana regulacjami prawnymi minimalna suma gwarancyjna obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego dotyczy:",
    "options": [
     {
      "id": "o1",
-     "text": "26 000 agentów"
+     "text": "dowolnego okresu ubezpieczenia"
     },
     {
      "id": "o2",
-     "text": "28 000 agentów"
+     "text": "okresu ubezpieczenia nie dłuższego niż 12 miesięcy"
     },
     {
      "id": "o3",
-     "text": "32 000 agentów"
+     "text": "okresu ubezpieczenia nie dłuższego niż 24 miesiące"
     },
     {
      "id": "o4",
-     "text": "41 000 agentów"
+     "text": "okresu ubezpieczenia nie dłuższego niż 48 miesięcy"
     }
    ],
    "officialOptionId": null,
    "currentOptionId": "o2",
-   "status": "needs_review",
-   "statusNote": "Źródła nie rozstrzygają tego jednoznacznie, a KNF nie opublikowała klucza.",
+   "status": "confirmed",
+   "statusNote": null,
    "explanation": {
-    "summary": "Według KNF na 31 grudnia 2024 r. w rejestrze agentów ubezpieczeniowych było wpisanych 28 365 agentów, czyli w zaokrągleniu 28 tysięcy.",
-    "whyCorrect": "Dane podaje Sprawozdanie z działalności UKNF oraz KNF w 2024 roku (rozdz. 11.2.2.1 „Agenci ubezpieczeniowi”, tabela 45): według stanu na 31 grudnia 2024 r. w rejestrze wpisanych było ogółem 28 365 agentów, w tym 94 agentów oferujących ubezpieczenia uzupełniające (to przedsiębiorcy, dla których dystrybucja ubezpieczeń jest działalnością uboczną i którzy przy tym m.in. nie są instytucjami kredytowymi, np. bankami, ani firmami inwestycyjnymi oraz dystrybuują wyłącznie ubezpieczenia uzupełniające dostarczane towary lub świadczone usługi – art. 3 ust. 1 pkt 1 ustawy o dystrybucji ubezpieczeń). Po zaokrągleniu do pełnych tysięcy daje to 28 000. Liczba ta dotyczy agentów, czyli podmiotów wpisanych do rejestru; nie należy jej mylić z liczbą osób fizycznych wykonujących czynności agencyjne (OFWCA), których we wpisach agentów ujawniono 174 512. Dla porównania KNF podaje 30 467 agentów w 2021 r., 29 092 w 2022 r. i 28 060 w 2023 r.",
+    "summary": "Minimalna suma gwarancyjna obowiązkowego OC przedsiębiorcy wykonującego czynności rzeczoznawstwa majątkowego (równowartość 25 000 euro) odnosi się do jednego zdarzenia oraz do wszystkich zdarzeń w okresie ubezpieczenia nie dłuższym niż 12 miesięcy.",
+    "whyCorrect": "Zasadę tę określa § 4 ust. 1 rozporządzenia Ministra Finansów z 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia OC przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego (Dz.U. 2019 poz. 805). Suma gwarancyjna to ustalona w umowie górna granica odpowiedzialności ubezpieczyciela w ubezpieczeniu OC; rozporządzenie wyznacza tylko jej najniższą dopuszczalną wysokość (minimalną sumę gwarancyjną), a w umowie można przyjąć sumę wyższą. Zgodnie z § 4 ust. 1 minimalna suma gwarancyjna „w odniesieniu do jednego zdarzenia oraz do wszystkich zdarzeń w okresie ubezpieczenia nie dłuższym niż 12 miesięcy” wynosi równowartość w złotych 25 000 euro. Minimum musi więc być dostępne w ramach okresu ubezpieczenia trwającego najwyżej 12 miesięcy, a nie rozłożone na dłuższy okres. Kwotę przelicza się na złote po kursie średnim euro ogłoszonym przez NBP po raz pierwszy w roku zawarcia umowy (§ 4 ust. 2). Rozporządzenie nie było zmieniane i obowiązuje w tym brzmieniu.",
     "whyOthersWrong": {
-     "o1": "26 tysięcy nie odpowiada danym KNF – na koniec 2024 r. agentów było 28 365, a w latach 2021–2024 ich liczba ani razu nie spadła do ok. 26 tys.",
-     "o3": "32 tysiące to za dużo – nawet w 2021 r. KNF wykazywała 30 467 agentów, a na koniec 2024 r. było ich 28 365.",
-     "o4": "41 tysięcy znacznie przekracza dane KNF (28 365 agentów na koniec 2024 r.); nie odpowiada też liczbie osób wykonujących czynności agencyjne, których było ok. 174,5 tys."
+     "o1": "Rozporządzenie wyraźnie ogranicza okres, do którego odnosi się minimalna suma gwarancyjna – nie może on przekraczać 12 miesięcy. Przy „dowolnym” okresie jedna minimalna suma mogłaby obejmować wszystkie zdarzenia z kilku lat i ochrona poszkodowanych byłaby słabsza.",
+     "o3": "Przepis nie przewiduje okresu 24 miesięcy; granicą jest 12 miesięcy. Suma odniesiona do okresu 24-miesięcznego nie spełniałaby wymogu minimalnej sumy gwarancyjnej.",
+     "o4": "Przepis nie przewiduje okresu 48 miesięcy; minimalna suma dotyczy okresu ubezpieczenia nie dłuższego niż 12 miesięcy. Odniesienie jej do czterech lat oznaczałoby czterokrotnie niższą ochronę w przeliczeniu na rok."
     },
     "sources": [
      {
-      "act": "Sprawozdanie z działalności Urzędu Komisji Nadzoru Finansowego oraz Komisji Nadzoru Finansowego w 2024 roku (KNF, 2025)",
-      "slug": null,
-      "provision": "rozdz. 11.1 oraz rozdz. 11.2.2.1 „Agenci ubezpieczeniowi”, tabela 45",
-      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Sprawozdanie_UKNF_KNF_2024_94423.pdf",
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego (Dz.U. 2019 poz. 805)",
+      "slug": "rozp_2019_805",
+      "provision": "§ 4 ust. 1",
+      "url": "https://eli.gov.pl/eli/DU/2019/805",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
-      "slug": "ustawa_dystrybucja_ubezpieczen",
-      "provision": "art. 3 ust. 1 pkt 1",
-      "url": "https://eli.gov.pl/eli/DU/2017/2486",
+      "act": "Rozporządzenie Ministra Finansów z dnia 26 kwietnia 2019 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej przedsiębiorcy prowadzącego działalność w zakresie czynności rzeczoznawstwa majątkowego (Dz.U. 2019 poz. 805)",
+      "slug": "rozp_2019_805",
+      "provision": "§ 4 ust. 2",
+      "url": "https://eli.gov.pl/eli/DU/2019/805",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -114,179 +355,59 @@
    "lawChange": null
   },
   {
-   "id": "q_000930",
-   "topic": "II.1",
-   "text": "W ubezpieczeniu mienia od wszystkich ryzyk ochroną na wypadek kradzieży z włamaniem objęto zapasy o wartości 1.000.000 zł i ustalono limit 200.000 zł (system na pierwsze ryzyko). W przypadku kradzieży o wartości 20.000 zł odszkodowanie wyniesie:",
+   "id": "q_001132",
+   "topic": "I.10",
+   "text": "Produkt ubezpieczeniowy może tworzyć:",
    "options": [
     {
      "id": "o1",
-     "text": "1.000 zł"
+     "text": "wyłącznie zakład ubezpieczeń"
     },
     {
      "id": "o2",
-     "text": "4.000 zł"
+     "text": "wyłącznie zakład ubezpieczeń i bank"
     },
     {
      "id": "o3",
-     "text": "20.000 zł"
+     "text": "zakład ubezpieczeń, broker ubezpieczeniowy oraz agent ubezpieczeniowy"
     },
     {
      "id": "o4",
-     "text": "200.000 zł"
+     "text": "ustawa o dystrybucji ubezpieczeń nie reguluje tej kwestii"
     }
    ],
-   "officialOptionId": null,
+   "officialOptionId": "o3",
    "currentOptionId": "o3",
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "W systemie na pierwsze ryzyko (limit ustalony niezależnie od wartości całego mienia) szkodę mieszczącą się w limicie pokrywa się w pełnej wysokości, bez zasady proporcji.",
-    "whyCorrect": "Limit 200.000 zł na kradzież z włamaniem ustalono w systemie na pierwsze ryzyko, czyli kwotę odpowiedzialności przyjęto niezależnie od całkowitej wartości zapasów, np. w oparciu o szacowaną maksymalną szkodę (§ 2 ust. 14 OWU mienia od wszystkich ryzyk Chubb). OWU przewidują takie limity właśnie dla kradzieży z włamaniem, rabunku i wandalizmu (§ 7 ust. 5 OWU Chubb). Przy takim limicie nie bada się niedoubezpieczenia (sytuacji, w której suma ubezpieczenia jest niższa od wartości mienia): § 16 ust. 2 OWU Chubb wprost wyłącza zasadę proporcji, czyli zmniejszanie odszkodowania w stosunku sumy ubezpieczenia do wartości mienia, dla zdarzeń, dla których ustalono limit odpowiedzialności w systemie na pierwsze ryzyko. To, że zapasy są warte 1.000.000 zł, nie wpływa więc na wypłatę. Szkoda 20.000 zł mieści się w limicie 200.000 zł, a pytanie nie przewiduje żadnej kwoty potrącanej z odszkodowania (franszyzy ani udziału własnego), dlatego odszkodowanie wynosi 20.000 zł.",
+    "summary": "Według ustawy o dystrybucji ubezpieczeń produkt ubezpieczeniowy może tworzyć zakład ubezpieczeń, a także broker ubezpieczeniowy i agent ubezpieczeniowy.",
+    "whyCorrect": "Art. 11 ust. 1 ustawy z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń stanowi, że „zakład ubezpieczeń, broker ubezpieczeniowy oraz agent ubezpieczeniowy, którzy tworzą produkt ubezpieczeniowy”, stosują proces zatwierdzania produktu przed wprowadzeniem go do obrotu (tzw. POG – nadzór nad produktem i jego zarządzanie). Ten sam krąg twórców powtarzają art. 11 ust. 3–5 oraz art. 8 ust. 4, według którego dokument z informacjami o produkcie obejmującym ryzyka z działu II (ubezpieczenia majątkowe i pozostałe osobowe, a nie na życie) sporządza zakład ubezpieczeń, broker lub agent, „którzy tworzą produkt ubezpieczeniowy”. Rozporządzenie delegowane (UE) 2017/2358 (art. 3) wyjaśnia, że pośrednik jest twórcą, gdy pełni decyzyjną rolę w opracowaniu produktu, np. samodzielnie ustala zakres ochrony, cenę i rynek docelowy. Ochrony nadal udziela zakład ubezpieczeń, ale twórcą (współtwórcą) produktu może być także broker lub agent.",
     "whyOthersWrong": {
-     "o1": "Ta kwota nie wynika z żadnej reguły rozliczenia: w pytaniu nie ma franszyzy ani udziału własnego, a szkoda w całości mieści się w limicie, więc ubezpieczyciel nie ma podstaw, by wypłacić tylko 1.000 zł.",
-     "o2": "To wynik zastosowania zasady proporcji (200.000/1.000.000 × 20.000 zł). W systemie na pierwsze ryzyko proporcji się nie stosuje – właśnie po to ustala się limit niezależnie od wartości całego mienia.",
-     "o4": "To wysokość limitu, a nie odszkodowanie. Limit jest tylko górną granicą odpowiedzialności, a wypłata – o ile nie umówiono się inaczej – nie może przekroczyć poniesionej szkody (art. 824¹ § 1 k.c.), która wynosi 20.000 zł."
-    },
-    "sources": [
-     {
-      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
-      "slug": null,
-      "provision": "§ 2 ust. 14",
-      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
-      "slug": null,
-      "provision": "§ 7 ust. 5",
-      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Chubb European Group SE Oddział w Polsce – Ogólne Warunki Ubezpieczenia Mienia od Wszystkich Ryzyk (I/2026), stosowane do umów zawieranych od 13 lutego 2026 r.",
-      "slug": null,
-      "provision": "§ 16 ust. 2",
-      "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-mienia-od-wszystkich-ryzyk.pdf",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny",
-      "slug": "kodeks_cywilny",
-      "provision": "art. 824¹ § 1",
-      "url": "https://eli.gov.pl/eli/DU/1964/93",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_000714",
-   "topic": "II.6",
-   "text": "Na podstawie regulacji ustawowych Minister Finansów uregulował we właściwym rozporządzeniu szczegółowy zakres obowiązkowego ubezpieczenia odpowiedzialności cywilnej:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "sterników motorowodnych użytkujących silniki zaburtowe spalinowe o mocy przekraczającej 50 KM"
-    },
-    {
-     "id": "o2",
-     "text": "trenerów psów uznanych za rasy niebezpieczne"
-    },
-    {
-     "id": "o3",
-     "text": "operatorów wyciągów narciarskich"
-    },
-    {
-     "id": "o4",
-     "text": "rzeczników patentowych oraz osób świadczących na terytorium Rzeczypospolitej Polskiej usługi transgraniczne"
-    }
-   ],
-   "officialOptionId": null,
-   "currentOptionId": "o4",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "Minister Finansów wydał rozporządzenie z 20 lipca 2011 r. w sprawie obowiązkowego OC rzeczników patentowych oraz osób świadczących w Polsce usługi transgraniczne; pozostałych wymienionych ubezpieczeń żadne rozporządzenie nie reguluje.",
-    "whyCorrect": "Rozporządzenie Ministra Finansów z dnia 20 lipca 2011 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej rzeczników patentowych oraz osób świadczących na terytorium Rzeczypospolitej Polskiej usługi transgraniczne (Dz.U. 2011 nr 165 poz. 986) wydano na podstawie art. 16 ust. 3 ustawy o rzecznikach patentowych. Jego § 1 stanowi, że określa ono szczegółowy zakres obowiązkowego ubezpieczenia OC za szkody wyrządzone przy świadczeniu pomocy w sprawach własności przemysłowej, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną. § 3 ust. 2 osobno określa, kiedy obowiązek powstaje u osoby świadczącej w Polsce usługi transgraniczne, a § 4 ust. 1 ustala minimalną sumę gwarancyjną na równowartość 50 000 euro. Rozporządzenie nadal obowiązuje.",
-    "whyOthersWrong": {
-     "o1": "Nie ma rozporządzenia Ministra Finansów o obowiązkowym OC sterników motorowodnych, w tym używających silników o mocy ponad 50 KM; takiego ubezpieczenia obowiązkowego nie ma wśród aktów wykonawczych o obowiązkowym OC.",
-     "o2": "Nie ma rozporządzenia Ministra Finansów o obowiązkowym OC trenerów psów ras uznanych za niebezpieczne – to wymyślona kategoria, której nie regulują przepisy o ubezpieczeniach obowiązkowych.",
-     "o3": "Minister Finansów nie wydał rozporządzenia o obowiązkowym OC operatorów wyciągów narciarskich; wśród rozporządzeń o obowiązkowych ubezpieczeniach OC nie ma takiego aktu."
-    },
-    "sources": [
-     {
-      "act": "Rozporządzenie Ministra Finansów z dnia 20 lipca 2011 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej rzeczników patentowych oraz osób świadczących na terytorium Rzeczypospolitej Polskiej usługi transgraniczne (Dz.U. 2011 nr 165 poz. 986)",
-      "slug": "rozp_2011_986",
-      "provision": "§ 1; § 3 ust. 2; § 4 ust. 1",
-      "url": "https://eli.gov.pl/eli/DU/2011/986",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_000651",
-   "topic": "I.8",
-   "text": "Zgodnie z ustawą o dystrybucji ubezpieczeń, agent ubezpieczeniowy, wykonując dystrybucję ubezpieczeń, postępuje zgodnie z najlepiej pojętym interesem:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "własnym (tj. agenta ubezpieczeniowego)"
-    },
-    {
-     "id": "o2",
-     "text": "osobistym"
-    },
-    {
-     "id": "o3",
-     "text": "klientów"
-    },
-    {
-     "id": "o4",
-     "text": "zakładu ubezpieczeń"
-    }
-   ],
-   "officialOptionId": null,
-   "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "Każdy dystrybutor ubezpieczeń, w tym agent ubezpieczeniowy, postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów.",
-    "whyCorrect": "Zasadę tę wyraża art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń: dystrybutor ubezpieczeń, wykonując dystrybucję ubezpieczeń, postępuje uczciwie, rzetelnie i profesjonalnie, zgodnie z najlepiej pojętym interesem klientów. Agent ubezpieczeniowy jest dystrybutorem ubezpieczeń (art. 3 ust. 1 pkt 8 tej ustawy), więc obowiązek ten dotyczy go tak samo jak brokera czy zakładu ubezpieczeń, choć działa on w imieniu lub na rzecz zakładu ubezpieczeń. Klientem jest m.in. osoba poszukująca ochrony ubezpieczeniowej, ubezpieczający lub ubezpieczony (art. 3 ust. 1 pkt 10). Art. 7 ust. 2 dodaje, że sposób wynagradzania dystrybutora nie może być sprzeczny z obowiązkiem działania w najlepiej pojętym interesie klientów. Przepis wdraża art. 17 ust. 1 dyrektywy IDD (unijnej dyrektywy w sprawie dystrybucji ubezpieczeń).",
-    "whyOthersWrong": {
-     "o1": "Ustawa nie pozwala agentowi kierować się przede wszystkim własnym interesem. Art. 7 ust. 2 ustawy o dystrybucji ubezpieczeń zakazuje nawet takich ustaleń dotyczących wynagrodzenia czy celów sprzedaży, które zachęcałyby do proponowania umowy gorzej odpowiadającej potrzebom klienta.",
-     "o2": "Interes osobisty agenta to w praktyce jego własny interes. Art. 7 ust. 1 ustawy o dystrybucji ubezpieczeń wskazuje wyłącznie najlepiej pojęty interes klientów.",
-     "o4": "Choć agent działa w imieniu lub na rzecz zakładu ubezpieczeń (art. 4 ust. 3 ustawy o dystrybucji ubezpieczeń), art. 7 ust. 1 nakazuje mu przy dystrybucji kierować się najlepiej pojętym interesem klientów, a nie zakładu. Ten sam obowiązek ciąży zresztą na samym zakładzie ubezpieczeń jako dystrybutorze."
+     "o1": "Ustawa nie zastrzega tworzenia produktów tylko dla zakładów ubezpieczeń – art. 11 ust. 1 wprost wymienia także brokera ubezpieczeniowego i agenta ubezpieczeniowego.",
+     "o2": "Ustawa nie wymienia banku jako odrębnej kategorii twórcy produktu ubezpieczeniowego; bank może uczestniczyć w dystrybucji ubezpieczeń jako pośrednik, np. agent. Takie ujęcie pomija ponadto brokera i agenta, których wymienia art. 11 ust. 1.",
+     "o4": "Ustawa o dystrybucji ubezpieczeń reguluje tę kwestię wprost: art. 11 wskazuje, kto tworzy produkt ubezpieczeniowy i jakie ma wtedy obowiązki."
     },
     "sources": [
      {
       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
       "slug": "ustawa_dystrybucja_ubezpieczen",
-      "provision": "art. 7 ust. 1",
+      "provision": "art. 11 ust. 1",
       "url": "https://eli.gov.pl/eli/DU/2017/2486",
       "checkedOn": "2026-12-16"
      },
      {
       "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
       "slug": "ustawa_dystrybucja_ubezpieczen",
-      "provision": "art. 7 ust. 2",
+      "provision": "art. 8 ust. 4",
       "url": "https://eli.gov.pl/eli/DU/2017/2486",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń (t.j. Dz.U. 2026 poz. 12)",
-      "slug": "ustawa_dystrybucja_ubezpieczen",
-      "provision": "art. 3 ust. 1 pkt 8 i 10",
-      "url": "https://eli.gov.pl/eli/DU/2017/2486",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Dyrektywa Parlamentu Europejskiego i Rady (UE) 2016/97 z dnia 20 stycznia 2016 r. w sprawie dystrybucji ubezpieczeń (IDD)",
-      "slug": "dyrektywa_idd",
-      "provision": "art. 17 ust. 1",
-      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016L0097-20241009",
+      "act": "Rozporządzenie delegowane Komisji (UE) 2017/2358 z dnia 21 września 2017 r. (wymogi w zakresie nadzoru nad produktem i zarządzania produktem – POG)",
+      "slug": "rozporzadzenie_pog",
+      "provision": "art. 3 ust. 1 i 2",
+      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02017R2358-20220802",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -294,191 +415,25 @@
    "lawChange": null
   },
   {
-   "id": "q_000602",
-   "topic": "II.6",
-   "text": "Regulacje wyznaczające katalog szkód wyłączających odpowiedzialność zakładu ubezpieczeń w obowiązkowym ubezpieczeniu odpowiedzialności cywilnej firmy audytorskiej zostały zawarte w przepisach:",
+   "id": "q_001749",
+   "topic": "I.10",
+   "text": "Poziom wkaźnika zatrzymania składki dla roku 2020 dla ubezpieczeń życiowych dla Polski osiągnął prawie (dane KNF za 2020 r.):",
    "options": [
     {
      "id": "o1",
-     "text": "ustawy o sprawozdaniach finansowych firm audytorskich"
+     "text": "67,0%"
     },
     {
      "id": "o2",
-     "text": "kodeksu postępowania cywilnego"
+     "text": "77,0%"
     },
     {
      "id": "o3",
-     "text": "ustawy o dystrybucji ubezpieczeń"
+     "text": "87,0%"
     },
     {
      "id": "o4",
-     "text": "rozporządzenia Ministra Rozwoju i Finansów w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej"
-    }
-   ],
-   "officialOptionId": null,
-   "currentOptionId": "o4",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "Katalog szkód wyłączonych z obowiązkowego ubezpieczenia OC firmy audytorskiej zawiera § 2 ust. 2 rozporządzenia Ministra Rozwoju i Finansów z 7 listopada 2017 r.",
-    "whyCorrect": "Art. 53 ust. 6 ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym upoważnia ministra właściwego do spraw instytucji finansowych do określenia w rozporządzeniu szczegółowego zakresu tego ubezpieczenia oraz minimalnej sumy gwarancyjnej. Na tej podstawie wydano rozporządzenie Ministra Rozwoju i Finansów z 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia OC firmy audytorskiej. Jego § 2 ust. 2 wymienia szkody nieobjęte ubezpieczeniem: szkody rzeczowe wyrządzone osobom bliskim, szkody wyrządzone po skreśleniu z listy firm audytorskich, kary umowne oraz szkody wynikłe z działań wojennych, rozruchów, zamieszek i aktów terroru. Zgodnie z § 2 ust. 3 poza tymi wyłączeniami zakład ubezpieczeń nie może umownie ograniczyć swojej odpowiedzialności.",
-    "whyOthersWrong": {
-     "o1": "Nie ma ustawy „o sprawozdaniach finansowych firm audytorskich”. Obowiązek ubezpieczenia OC firmy audytorskiej wynika z ustawy o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym (art. 53), a wyłączenia określa wydane na jej podstawie rozporządzenie.",
-     "o2": "Kodeks postępowania cywilnego reguluje postępowanie przed sądami w sprawach cywilnych; nie określa zakresu ani wyłączeń żadnego obowiązkowego ubezpieczenia OC.",
-     "o3": "Ustawa o dystrybucji ubezpieczeń reguluje działalność dystrybutorów ubezpieczeń (np. agentów i brokerów), a nie ubezpieczenie OC firm audytorskich."
-    },
-    "sources": [
-     {
-      "act": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 7 listopada 2017 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej firmy audytorskiej (Dz.U. 2017 poz. 2074)",
-      "slug": "rozp_2017_2074",
-      "provision": "§ 2 ust. 2 i 3",
-      "url": "https://eli.gov.pl/eli/DU/2017/2074",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 11 maja 2017 r. o biegłych rewidentach, firmach audytorskich oraz nadzorze publicznym",
-      "slug": "ustawa_biegli_rewidenci",
-      "provision": "art. 53 ust. 6",
-      "url": "https://eli.gov.pl/eli/DU/2017/1089",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_000808",
-   "topic": "I.6",
-   "text": "Ubezpieczeniowy Fundusz Gwarancyjny, po wejściu w życie rozporządzenia RODO, dane osobowe dotyczące zdrowia:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "przetwarza, po uzyskaniu zgody Przewodniczącego Komisji Nadzoru Finansowego"
-    },
-    {
-     "id": "o2",
-     "text": "przetwarza, po uzyskaniu zgody Prezesa Urzędu Ochrony Danych Osobowych"
-    },
-    {
-     "id": "o3",
-     "text": "przetwarza z mocy prawa, w zakresie niezbędnym do realizacji określonych zadań ustawowych"
-    },
-    {
-     "id": "o4",
-     "text": "nie przetwarza, z uwagi na ustawowy zakaz"
-    }
-   ],
-   "officialOptionId": null,
-   "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "UFG przetwarza dane osobowe dotyczące zdrowia z mocy ustawy, w zakresie niezbędnym do realizacji wskazanych w niej zadań (art. 98b ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK).",
-    "whyCorrect": "Dane dotyczące zdrowia należą według art. 9 ust. 1 RODO do szczególnych kategorii danych, których przetwarzanie jest co do zasady zabronione, ale art. 9 ust. 2 dopuszcza wyjątki, m.in. gdy przetwarzanie jest niezbędne do dochodzenia roszczeń (lit. f) lub ze względów związanych z ważnym interesem publicznym na podstawie prawa państwa członkowskiego (lit. g). Polska ustawa przewiduje taką podstawę dla Ubezpieczeniowego Funduszu Gwarancyjnego: art. 98b ustawy o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych stanowi, że „Fundusz przetwarza dane osobowe dotyczące zdrowia w zakresie niezbędnym do realizacji zadań, o których mowa w art. 98 ust. 1–2a i art. 102a”. Chodzi m.in. o zaspokajanie roszczeń za szkody na osobie wyrządzone przez nieustalonych lub nieubezpieczonych sprawców (art. 98 ust. 1) oraz prowadzenie bazy danych o wypłaconych odszkodowaniach i świadczeniach (art. 102a). Podstawą jest więc sam przepis ustawy, a nie zgoda jakiegokolwiek organu.",
-    "whyOthersWrong": {
-     "o1": "Przepisy nie uzależniają przetwarzania danych o zdrowiu przez UFG od zgody Przewodniczącego Komisji Nadzoru Finansowego. Podstawą jest bezpośrednio art. 98b ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK.",
-     "o2": "Ani RODO, ani polska ustawa nie wymagają zgody Prezesa Urzędu Ochrony Danych Osobowych na przetwarzanie danych o zdrowiu przez UFG. Wyjątek od zakazu z art. 9 ust. 1 RODO wynika tu z przepisu ustawy (art. 98b), a nie z indywidualnego zezwolenia organu.",
-     "o4": "Nie ma ustawowego zakazu – przeciwnie, art. 98b ustawy o ubezpieczeniach obowiązkowych, UFG i PBUK wprost upoważnia Fundusz do przetwarzania danych dotyczących zdrowia, co jest niezbędne m.in. do likwidacji szkód na osobie."
-    },
-    "sources": [
-     {
-      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
-      "slug": "ustawa_ubezpieczenia_obowiazkowe",
-      "provision": "art. 98b",
-      "url": "https://eli.gov.pl/eli/DU/2003/1152",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
-      "slug": "ustawa_ubezpieczenia_obowiazkowe",
-      "provision": "art. 98 ust. 1 i art. 102a ust. 1",
-      "url": "https://eli.gov.pl/eli/DU/2003/1152",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO)",
-      "slug": "rodo",
-      "provision": "art. 9 ust. 1 i ust. 2 lit. f) i g)",
-      "url": "https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02016R0679-20160504",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_001365",
-   "topic": "II.6",
-   "text": "W przypadku ubezpieczenia Ładunku wg Institute Cargo Clauses C (w redakcji z 2009 r.), zakład ubezpieczeń nie wypłaca odszkodowania między innymi za szkody spowodowane:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "rozmyślnym działaniem osoby trzeciej w celu uszkodzenia lub zniszczenia przedmiotu"
-    },
-    {
-     "id": "o2",
-     "text": "katastrofą środka przewozowego"
-    },
-    {
-     "id": "o3",
-     "text": "zamoczeniem ładunku w skutek opadu deszczu nawalnego"
-    },
-    {
-     "id": "o4",
-     "text": "poświęcenie awarii wspólnej"
-    }
-   ],
-   "officialOptionId": "o1",
-   "currentOptionId": "o1",
-   "status": "confirmed",
-   "statusNote": null,
-   "explanation": {
-    "summary": "Instytutowe Klauzule Ładunkowe (C) z 2009 r. wyłączają m.in. rozmyślne uszkodzenie lub zniszczenie ładunku wskutek bezprawnego czynu jakiejkolwiek osoby.",
-    "whyCorrect": "Instytutowe Klauzule Ładunkowe (ICC, ang. Institute Cargo Clauses) to standardowe londyńskie warunki ubezpieczenia ładunków; wariant C ma najwęższy zakres i obejmuje tylko wymienione w nim ryzyka (tzw. ryzyka nazwane). Klauzula 4.7 ICC (C) z 1.1.2009 stanowi, że ubezpieczenie w żadnym razie nie obejmuje rozmyślnego uszkodzenia lub rozmyślnego zniszczenia przedmiotu ubezpieczenia lub jakiejkolwiek jego części wskutek bezprawnego czynu jakiejkolwiek osoby lub osób. Odpowiedź mówiąca o rozmyślnym działaniu osoby trzeciej w celu uszkodzenia lub zniszczenia przedmiotu odpowiada dokładnie temu wyłączeniu. Dla porównania najszerszy wariant A takiego wyłączenia nie zawiera (jego klauzula 4.7 dotyczy broni jądrowej).",
-    "whyOthersWrong": {
-     "o2": "Katastrofa środka przewozowego jest objęta ochroną: klauzula 1.1 ICC (C) obejmuje m.in. wejście statku na mieliznę, zatonięcie lub wywrócenie się, wywrócenie się lub wykolejenie pojazdu lądowego oraz zderzenie statku lub pojazdu z obiektem zewnętrznym.",
-     "o3": "Uwaga: ICC (C) w ogóle nie wymienia deszczu wśród ryzyk nazwanych, więc za zamoczenie ładunku deszczem odszkodowanie także się nie należy. Wynika to jednak z braku takiego ryzyka w zakresie, a nie z wyłączenia; pytanie wskazuje na wyłączenie opisane wprost w klauzulach, czyli rozmyślne uszkodzenie przez inną osobę (klauzula 4.7).",
-     "o4": "Poświęcenie awarii wspólnej (celowe poświęcenie części ładunku dla ratowania statku i pozostałego ładunku) jest objęte ochroną – wymienia je klauzula 1.2.1 ICC (C), a klauzula 2 obejmuje koszty awarii wspólnej i ratownictwa."
-    },
-    "sources": [
-     {
-      "act": "Instytutowe Klauzule Ładunkowe (C) 1/1/09 (CL384) – polskie tłumaczenie udostępnione przez Allianz Polska",
-      "slug": null,
-      "provision": "klauzula 1.1, 1.2.1, 2 i 4.7",
-      "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/transport-i-komunikacja/mienie/PL-Institute-Cargo-Clauses-C-01012009-CL384.pdf",
-      "checkedOn": "2026-12-16"
-     },
-     {
-      "act": "Instytutowe Klauzule Ładunkowe (A) 1/1/09 (CL382) – polskie tłumaczenie udostępnione przez Allianz Polska",
-      "slug": null,
-      "provision": "klauzula 1 i 4.7",
-      "url": "https://www.allianz.pl/content/dam/onemarketing/cee/azpl/dokumenty/dla-firm/transport-i-komunikacja/mienie/PL-Institute-Cargo-Clauses-A-01012009-CL382.pdf",
-      "checkedOn": "2026-12-16"
-     }
-    ]
-   },
-   "lawChange": null
-  },
-  {
-   "id": "q_001363",
-   "topic": "II.6",
-   "text": "Przepisy właściwego rozporządzenia Ministra Finansów w sprawie obowiązkowego ubezpieczenia OC notariuszy nie zawierają regulacji dotyczących:",
-   "options": [
-    {
-     "id": "o1",
-     "text": "katalogu szkód nieobjętych tym ubezpieczeniem OC notariuszy"
-    },
-    {
-     "id": "o2",
-     "text": "wysokości minimalnej sumy gwarancyjnej ubezpieczenia OC notariuszy"
-    },
-    {
-     "id": "o3",
-     "text": "terminu powstania obowiązku ubezpieczenia OC notariuszy"
-    },
-    {
-     "id": "o4",
-     "text": "zasad przeprowadzania kontroli spełnienia obowiązku zawarcia umowy ubezpieczenia OC notariuszy"
+     "text": "97,0%"
     }
    ],
    "officialOptionId": "o4",
@@ -486,26 +441,26 @@
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Rozporządzenie w sprawie OC notariuszy określa zakres ubezpieczenia z wyłączeniami, termin powstania obowiązku i minimalną sumę gwarancyjną, ale nie reguluje kontroli spełnienia obowiązku – tę reguluje ustawa Prawo o notariacie.",
-    "whyCorrect": "Rozporządzenie Ministra Finansów z 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia OC notariuszy w § 1 samo wskazuje, że określa szczegółowy zakres ubezpieczenia, termin powstania obowiązku ubezpieczenia oraz minimalną sumę gwarancyjną – dokładnie tyle, ile przewiduje upoważnienie z art. 19b Prawa o notariacie. Zasady kontroli spełnienia obowiązku zawarcia umowy są natomiast w samej ustawie: art. 19c Prawa o notariacie zobowiązuje radę izby notarialnej właściwą ze względu na siedzibę kancelarii do przeprowadzania kontroli na podstawie okazanej polisy lub innego dokumentu ubezpieczenia. Art. 19d dodaje nadzór Ministra Sprawiedliwości i coroczne sprawozdania prezesów rad izb. Dlatego to właśnie zasad kontroli brak w rozporządzeniu.",
+    "summary": "Zakłady ubezpieczeń na życie zatrzymują na własnym rachunku prawie całą składkę, bo w ubezpieczeniach życiowych reasekuracja ma niewielkie znaczenie: w 2020 r. wskaźnik zatrzymania składki działu I wynosił ok. 97–98%.",
+    "whyCorrect": "Wskaźnik zatrzymania (retencji) składki to procentowy udział składki na udziale własnym (czyli po odliczeniu części przekazanej reasekuratorom) w składce przypisanej brutto – tak definiuje go UKNF, a za nim PIU. W ubezpieczeniach na życie zakłady rzadko przekazują ryzyko reasekuratorom, dlatego wskaźnik ten jest bardzo wysoki. W Raporcie rocznym PIU 2020, liczonym według definicji UKNF, wskaźnik zatrzymania składki dla działu I wyniósł 98,0% w 2020 r. (98,5% w 2019 r.). Spośród podanych wartości tylko 97% odpowiada temu poziomowi. Niższe wskaźniki są typowe raczej dla ubezpieczeń majątkowych: w dziale II wskaźnik wyniósł w 2020 r. 81,4%.",
     "whyOthersWrong": {
-     "o1": "Katalog szkód nieobjętych ubezpieczeniem jest w § 2 ust. 2 rozporządzenia (m.in. szkody w mieniu osób bliskich, szkody wyrządzone po skreśleniu z listy notariuszy, szkody wskutek działań wojennych i aktów terroru).",
-     "o2": "Minimalną sumę gwarancyjną określa § 4 ust. 1 rozporządzenia: równowartość w złotych 50 000 euro na jedno zdarzenie i na wszystkie zdarzenia w okresie ubezpieczenia.",
-     "o3": "Termin powstania obowiązku ubezpieczenia określa § 3 rozporządzenia: nie później niż w dniu poprzedzającym dzień dokonania pierwszej czynności notarialnej."
+     "o1": "Wskaźnik 67% oznaczałby, że reasekuratorzy przejmują około jednej trzeciej składki życiowej; w rzeczywistości zakłady działu I zatrzymywały ok. 98% składki.",
+     "o2": "Wskaźnik 77% byłby niższy nawet od wskaźnika działu II (81,4% w 2020 r.), w którym reasekuracja jest znacznie powszechniejsza; dla ubezpieczeń na życie to wartość zdecydowanie za niska.",
+     "o3": "Wskaźnik 87% oznaczałby oddawanie reasekuratorom ok. 13% składki, podczas gdy w dziale I cedowano zaledwie ok. 2–3% składki."
     },
     "sources": [
      {
-      "act": "Rozporządzenie Ministra Finansów z dnia 11 grudnia 2003 r. w sprawie obowiązkowego ubezpieczenia odpowiedzialności cywilnej notariuszy (Dz.U. 2003 nr 218 poz. 2148)",
-      "slug": "rozp_2003_2148",
-      "provision": "§ 1, § 2 ust. 2, § 3, § 4 ust. 1",
-      "url": "https://eli.gov.pl/eli/DU/2003/2148",
+      "act": "Polska Izba Ubezpieczeń, Raport roczny PIU 2020",
+      "slug": null,
+      "provision": "rozdz. 3.2 (definicje wskaźników wg UKNF) i rozdz. 3.7.3 Retencja",
+      "url": "https://piu.org.pl/wp-content/uploads/2022/01/Raport-roczny-PIU-2020.pdf",
       "checkedOn": "2026-12-16"
      },
      {
-      "act": "Ustawa z dnia 14 lutego 1991 r. Prawo o notariacie",
-      "slug": "prawo_o_notariacie",
-      "provision": "art. 19b, art. 19c, art. 19d",
-      "url": "https://eli.gov.pl/eli/DU/1991/91",
+      "act": "Polska Izba Ubezpieczeń, Raport roczny PIU 2021",
+      "slug": null,
+      "provision": "rozdz. 3.7.3 Retencja (wskaźnik działu I: 98,0% w 2020 r., 97,8% w 2021 r.)",
+      "url": "https://piu.org.pl/wp-content/uploads/2023/01/Raport-roczny-PIU-2021.pdf",
       "checkedOn": "2026-12-16"
      }
     ]
@@ -513,52 +468,105 @@
    "lawChange": null
   },
   {
-   "id": "q_001890",
+   "id": "q_000885",
    "topic": "I.9",
-   "text": "Ubezpieczony w umowie grupowej może żądać by ubezpieczyciel udzielił mu informacji o postanowieniach zawartej umowy oraz ogólnych warunków ubezpieczenia w zakresie:",
+   "text": "W przypadku umowy ubezpieczenia majątkowego strony mogą zdecydować o objęciu ubezpieczeniem szkód wyrządzonych przez ubezpieczającego umyślnie w przypadku:",
    "options": [
     {
      "id": "o1",
-     "text": "W jakim dotyczą praw i obowiązków ubezpieczonego"
+     "text": "gdy ubezpieczony jest konsumentem"
     },
     {
      "id": "o2",
-     "text": "Wyłącznie informacji o postanowieniach OWU"
+     "text": "ubezpieczenia odpowiedzialności cywilnej"
     },
     {
      "id": "o3",
-     "text": "Między innymi postanowień umowy, które dotyczą wyłącznie relacji między ubezpieczycielem i ubezpieczającym pracodawcą"
+     "text": "ubezpieczenia mienia służącego do zaspokajania podstawowych potrzeb ubezpieczonego i osób najbliższych"
     },
     {
      "id": "o4",
-     "text": "Wyłącznie informacji o postanowieniach Umowy Generalnej"
+     "text": "gdy ubezpieczający zgodzi się na podwyższoną składkę"
     }
    ],
-   "officialOptionId": "o1",
-   "currentOptionId": "o1",
+   "officialOptionId": null,
+   "currentOptionId": "o2",
    "status": "confirmed",
    "statusNote": null,
    "explanation": {
-    "summary": "Ubezpieczony może żądać od ubezpieczyciela informacji o postanowieniach zawartej umowy i ogólnych warunków ubezpieczenia w zakresie, w jakim dotyczą one jego praw i obowiązków.",
-    "whyCorrect": "Art. 808 § 4 Kodeksu cywilnego stanowi, że ubezpieczony może żądać, by ubezpieczyciel udzielił mu informacji o postanowieniach zawartej umowy oraz ogólnych warunków ubezpieczenia (OWU) w zakresie, w jakim dotyczą praw i obowiązków ubezpieczonego. Przepis dotyczy umowy ubezpieczenia na cudzy rachunek, której typowym przykładem jest ubezpieczenie grupowe – np. pracodawca (ubezpieczający) zawiera umowę na rzecz pracowników (ubezpieczonych). Ubezpieczony nie jest stroną umowy, dlatego ustawa daje mu prawo do informacji o tym, co dotyczy jego sytuacji, a nie o całej umowie. Prawo to obejmuje zarówno postanowienia umowy, jak i OWU, ale tylko w części odnoszącej się do praw i obowiązków ubezpieczonego.",
+    "summary": "Tylko w ubezpieczeniu odpowiedzialności cywilnej strony mogą przyjąć inne zasady niż ustawowe zwolnienie ubezpieczyciela przy szkodzie wyrządzonej umyślnie (art. 827 § 2 KC).",
+    "whyCorrect": "Art. 827 § 1 KC stanowi, że ubezpieczyciel jest wolny od odpowiedzialności, jeżeli ubezpieczający wyrządził szkodę umyślnie; przy rażącym niedbalstwie odszkodowanie się nie należy, chyba że umowa lub ogólne warunki ubezpieczenia (OWU, czyli wzorzec umowy ustalony przez ubezpieczyciela) stanowią inaczej albo przemawiają za tym względy słuszności. Art. 827 § 2 KC dodaje: „W ubezpieczeniu odpowiedzialności cywilnej można ustalić inne zasady odpowiedzialności ubezpieczyciela niż określone w § 1”, więc w OC strony mogą objąć ochroną także szkody wyrządzone umyślnie. Takie rozwiązanie służy ochronie poszkodowanego, czyli osoby trzeciej. Przykładem jest obowiązkowe OC posiadaczy pojazdów: ubezpieczyciel płaci poszkodowanemu, a potem może żądać zwrotu od kierowcy, który wyrządził szkodę umyślnie (art. 43 pkt 1 ustawy o ubezpieczeniach obowiązkowych). W pozostałych ubezpieczeniach majątkowych zwolnienie przy winie umyślnej jest bezwzględne, bo postanowienia OWU i umów sprzeczne z przepisami KC o ubezpieczeniu są nieważne (art. 807 § 1 KC).",
     "whyOthersWrong": {
-     "o2": "Art. 808 § 4 k.c. obejmuje zarówno postanowienia zawartej umowy, jak i ogólnych warunków ubezpieczenia, więc ograniczenie prawa do informacji wyłącznie do OWU jest zbyt wąskie.",
-     "o3": "Ubezpieczony może żądać informacji tylko w zakresie, w jakim postanowienia dotyczą jego praw i obowiązków (art. 808 § 4 k.c.). Postanowienia regulujące wyłącznie relacje między ubezpieczycielem a ubezpieczającym pracodawcą nie mieszczą się w tym zakresie.",
-     "o4": "Przepis nie ogranicza informacji do umowy generalnej (umowy ramowej, na podstawie której obejmuje się ochroną kolejne osoby lub ryzyka). Art. 808 § 4 k.c. mówi o postanowieniach zawartej umowy oraz OWU, a granicę wyznaczają prawa i obowiązki ubezpieczonego."
+     "o1": "Status konsumenta nie zmienia zasad z art. 827 KC. Przepisy chroniące konsumentów zabezpieczają go przed niekorzystnymi postanowieniami umowy, ale nie pozwalają objąć ochroną szkód wyrządzonych umyślnie.",
+     "o3": "KC nie przewiduje wyjątku dla mienia służącego zaspokajaniu podstawowych potrzeb. W ubezpieczeniu mienia obowiązuje art. 827 § 1 KC: za szkodę wyrządzoną umyślnie przez ubezpieczającego ubezpieczyciel nie odpowiada i nie można tego zmienić umową (art. 807 § 1 KC).",
+     "o4": "Wyższa składka nie pozwala objąć ochroną szkód umyślnych. Wyjątek od art. 827 § 1 KC zależy od rodzaju ubezpieczenia (OC, art. 827 § 2 KC), a nie od ceny; w innych ubezpieczeniach takie postanowienie byłoby nieważne (art. 807 § 1 KC)."
     },
     "sources": [
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
-      "provision": "art. 808 § 4",
+      "provision": "art. 827 § 1 i § 2",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
       "checkedOn": "2026-12-16"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
-      "provision": "art. 808 § 1",
+      "provision": "art. 807 § 1",
       "url": "https://eli.gov.pl/eli/DU/1964/93",
+      "checkedOn": "2026-12-16"
+     },
+     {
+      "act": "Ustawa z dnia 22 maja 2003 r. o ubezpieczeniach obowiązkowych, Ubezpieczeniowym Funduszu Gwarancyjnym i Polskim Biurze Ubezpieczycieli Komunikacyjnych (t.j. Dz.U. 2026 poz. 783)",
+      "slug": "ustawa_ubezpieczenia_obowiazkowe",
+      "provision": "art. 43 pkt 1",
+      "url": "https://eli.gov.pl/eli/DU/2003/1152",
+      "checkedOn": "2026-12-16"
+     }
+    ]
+   },
+   "lawChange": null
+  },
+  {
+   "id": "q_001122",
+   "topic": "I.9",
+   "text": "Jeżeli ubezpieczający w momencie zawierania umowy ubezpieczenia wiedział, że zajście wypadku w okresie poprzedzającym zawarcie umowy nie było możliwe, umowa:",
+   "options": [
+    {
+     "id": "o1",
+     "text": "jest nieważna"
+    },
+    {
+     "id": "o2",
+     "text": "jest nieważna, ale może być konwalidowana za zgodą ubezpieczyciela"
+    },
+    {
+     "id": "o3",
+     "text": "jest bezskuteczna odnośnie okresu poprzedzajacego zawarcie umowy"
+    },
+    {
+     "id": "o4",
+     "text": "jest bezskuteczna wobec ubezpieczyciela"
+    }
+   ],
+   "officialOptionId": "o3",
+   "currentOptionId": "o3",
+   "status": "confirmed",
+   "statusNote": null,
+   "explanation": {
+    "summary": "Objęcie ubezpieczeniem okresu sprzed zawarcia umowy jest bezskuteczne, jeżeli którakolwiek ze stron wiedziała (lub mogła się dowiedzieć), że wypadek zaszedł albo że odpadła możliwość jego zajścia w tym okresie.",
+    "whyCorrect": "Art. 806 § 2 Kodeksu cywilnego dotyczy tzw. ochrony wstecznej, czyli objęcia ubezpieczeniem okresu poprzedzającego zawarcie umowy. Takie objęcie jest bezskuteczne, jeżeli w chwili zawarcia umowy którakolwiek ze stron wiedziała lub przy zachowaniu należytej staranności mogła się dowiedzieć, że wypadek zaszedł lub że odpadła możliwość jego zajścia w tym okresie. Wiedza ubezpieczającego, że wypadek w okresie wstecznym nie mógł się zdarzyć, mieści się w tej hipotezie. Sankcja dotyczy tylko okresu sprzed zawarcia umowy: umowa w pozostałym zakresie, czyli na okres po jej zawarciu, pozostaje ważna i skuteczna.",
+    "whyOthersWrong": {
+     "o1": "Nieważność całej umowy przewiduje art. 806 § 1 tylko wtedy, gdy zajście przewidzianego w umowie wypadku w ogóle nie jest możliwe. Tu niemożliwy był wypadek jedynie w okresie wstecznym, więc art. 806 § 2 przewiduje łagodniejszą sankcję: bezskuteczność objęcia ochroną tego okresu.",
+     "o2": "Umowa nie jest nieważna, a przepisy o umowie ubezpieczenia nie przewidują tu jej „konwalidacji”, czyli uzdrowienia przez zgodę ubezpieczyciela. Skutek wynika z mocy ustawy: bezskuteczne jest tylko objęcie ochroną okresu sprzed zawarcia umowy (art. 806 § 2).",
+     "o4": "Bezskuteczność nie dotyczy całej umowy ani nie działa tylko wobec ubezpieczyciela. Art. 806 § 2 odnosi ją wyłącznie do objęcia ubezpieczeniem okresu poprzedzającego zawarcie umowy, a ochrona na okres po zawarciu umowy pozostaje skuteczna."
+    },
+    "sources": [
+     {
+      "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
+      "slug": "kodeks_cywilny",
+      "provision": "art. 806 § 1 i § 2",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093",
       "checkedOn": "2026-12-16"
      }
     ]

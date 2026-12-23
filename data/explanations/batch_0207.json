@@ -329,12 +329,12 @@
    "id": "q_002057",
    "officialOptionId": "o2",
    "currentOptionId": "o2",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "key_disputed",
+   "statusNote": "Raporty Urzędu KNF i Polskiej Izby Ubezpieczeń podają za 2017 r. 52,1%, a nie 52,5%; wartość z klucza jest jedynie najbliższa tym danym.",
+   "reviewNote": "Poprawka po kontroli końcowej: Klucz różni się od danych UKNF (Tabela 1) i PIU (52,1%), a żadna inna opcja nie pasuje.",
    "explanation": {
-    "summary": "W 2017 r. trzy największe zakłady działu I (PZU Życie, Open Life, Aviva) miały łącznie około 52% składki przypisanej brutto tego działu, czemu spośród podanych wartości najbliżej odpowiada 52,5%.",
-    "whyCorrect": "Według tabeli 1 raportu Urzędu KNF o sektorze ubezpieczeń za 2017 r. (s. 6) trzy największe zakłady działu I miały udziały: PZU Życie SA – 34,86%, Open Life TU Życie S.A. – 9,58% i Aviva TUnŻ S.A. – 7,65%, czyli łącznie około 52,1%. Raport Polskiej Izby Ubezpieczeń za 2017 r. również podaje, że składki trzech największych zakładów stanowiły 52,1% rynku działu I (pięciu największych – 63,9%). Żadne z tych źródeł nie podaje dokładnie 52,5%, ale jest to jedyny wariant bliski rzeczywistej wartości – pozostałe są niższe o ponad 4 punkty procentowe. Prawdopodobnie autor pytania korzystał z innego zestawienia lub innego zaokrąglenia.",
+    "summary": "Według danych Urzędu KNF i Polskiej Izby Ubezpieczeń trzy największe zakłady działu I (PZU Życie, Open Life, Aviva) miały w 2017 r. łącznie 52,1% składki przypisanej brutto tego działu, a spośród podanych wartości najbliżej tego jest 52,5%.",
+    "whyCorrect": "Według tabeli 1 raportu Urzędu KNF o sektorze ubezpieczeń za 2017 r. (s. 6) trzy największe zakłady działu I miały udziały: PZU Życie SA – 34,86%, Open Life TU Życie S.A. – 9,58% i Aviva TUnŻ S.A. – 7,65%, czyli łącznie około 52,1%. Raport Polskiej Izby Ubezpieczeń za 2017 r. również podaje, że składki trzech największych zakładów stanowiły 52,1% rynku działu I (pięciu największych – 63,9%). Żadne z tych źródeł nie podaje dokładnie 52,5%, ale jest to jedyny wariant bliski rzeczywistej wartości – pozostałe są niższe o ponad 4 punkty procentowe.",
     "whyOthersWrong": {
      "o1": "Wartość 47,8% jest wyraźnie niższa od udziału trzech liderów w 2017 r. (około 52,1%). Zbliżony poziom (około 48%) miały trzy największe zakłady rok wcześniej, w 2016 r. (33,69% + 8,11% + 6,20%).",
      "o3": "Około 44,4% to łączny udział tylko dwóch największych zakładów (PZU Życie i Open Life) w 2017 r., a nie trzech.",
@@ -345,17 +345,18 @@
       "act": "Urząd Komisji Nadzoru Finansowego, raport o sektorze ubezpieczeń po IV kwartale 2017 r. (Warszawa, 29 maja 2018 r.), Tabela 1 „Zakłady ubezpieczeń działu I o największych udziałach w rynku”",
       "slug": null,
       "provision": "s. 6, Tabela 1",
-      "url": "https://intranet.knf.gov.pl/knf/pl/komponenty/img/Raport%20sektor%20ubezpiecze%C5%84%20IVQ%202017_61945.pdf",
-      "checkedOn": "2026-12-16"
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport%20sektor%20ubezpiecze%C5%84%20IVQ%202017_61945.pdf",
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Polska Izba Ubezpieczeń, „Raport Polskiej Izby Ubezpieczeń 2017 r.”, Rysunek 29 i komentarz „Składki trzech największych zakładów stanowiły 52,1% rynku”",
       "slug": null,
       "provision": "s. 62–63",
       "url": "https://piu.org.pl/wp-content/uploads/2021/03/Raport-Roczny-PIU-2017.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {
@@ -451,11 +452,11 @@
    "id": "q_002081",
    "officialOptionId": "o4",
    "currentOptionId": "o4",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "key_disputed",
+   "statusNote": "Urząd KNF podaje za 2017 r. wzrost o 17,73%, a Polska Izba Ubezpieczeń o 18,0%, więc nie 17,4%; wartość z klucza jest jedynie najbliższa tym danym.",
+   "reviewNote": "Poprawka po kontroli końcowej: Klucz różni się od danych UKNF (17,73%) i PIU (18,0%), a żadna inna opcja nie pasuje.",
    "explanation": {
-    "summary": "W 2017 r. składka przypisana brutto w dziale II wzrosła względem 2016 r. o około 17,7% (głównie przez podwyżki cen OC komunikacyjnego), czemu spośród podanych wartości najbliżej odpowiada 17,4%.",
+    "summary": "W 2017 r. składka przypisana brutto w dziale II wzrosła względem 2016 r. o około 17,7% według Urzędu KNF (18,0% według Polskiej Izby Ubezpieczeń), a spośród podanych wartości najbliżej tego jest 17,4%.",
     "whyCorrect": "Dział II to pozostałe ubezpieczenia osobowe oraz ubezpieczenia majątkowe (m.in. OC komunikacyjne, autocasco, ubezpieczenia mienia). Według raportu Urzędu KNF o sektorze ubezpieczeń za 2017 r. (s. 5 i 8) składka przypisana brutto działu II wyniosła 37,79 mld zł i była o 17,73% (o 5,69 mld zł) wyższa niż w 2016 r.; największy przyrost dotyczył OC komunikacyjnego (o 3,15 mld zł) i autocasco (o 1,08 mld zł). Raport Polskiej Izby Ubezpieczeń za 2017 r. podaje wzrost o 18,0%. Żadne z tych źródeł nie podaje dokładnie 17,4%, ale jest to jedyny wariant bliski faktycznej dynamice – pozostałe wskazują wzrost kilkuprocentowy albo spadek.",
     "whyOthersWrong": {
      "o1": "Wzrost o 4,2% jest kilkukrotnie niższy od faktycznego (około 17,7%). O kilka procent (o 3,00%) wzrosła w 2017 r. składka działu I, a nie działu II.",
@@ -467,17 +468,18 @@
       "act": "Urząd Komisji Nadzoru Finansowego, raport o sektorze ubezpieczeń po IV kwartale 2017 r. (Warszawa, 29 maja 2018 r.), rozdz. 2.1.1, „Składka zakładów ubezpieczeń pozostałych osobowych i majątkowych (dział II)”",
       "slug": null,
       "provision": "s. 5 i 8",
-      "url": "https://intranet.knf.gov.pl/knf/pl/komponenty/img/Raport%20sektor%20ubezpiecze%C5%84%20IVQ%202017_61945.pdf",
-      "checkedOn": "2026-12-16"
+      "url": "https://www.knf.gov.pl/knf/pl/komponenty/img/Raport%20sektor%20ubezpiecze%C5%84%20IVQ%202017_61945.pdf",
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Polska Izba Ubezpieczeń, „Raport Polskiej Izby Ubezpieczeń 2017 r.”, rozdz. 3 „Analiza rynku ubezpieczeń”, omówienie Działu II (przy Rysunku 28)",
       "slug": null,
       "provision": "s. 62",
       "url": "https://piu.org.pl/wp-content/uploads/2021/03/Raport-Roczny-PIU-2017.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {
@@ -500,10 +502,10 @@
    "currentOptionId": "o2",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: Art. 3 ust. 3 i 4 ustawy o nadzorze nad rynkiem finansowym: premier nadzoruje Urząd Komisji, którego organem jest KNF; doprecyzowano to w wyjaśnieniu.",
    "explanation": {
-    "summary": "Nadzór nad działalnością Urzędu Komisji Nadzoru Finansowego, którego organem jest KNF, sprawuje Prezes Rady Ministrów (art. 3 ust. 3 ustawy o nadzorze nad rynkiem finansowym).",
-    "whyCorrect": "Zgodnie z art. 3 ust. 1 ustawy o nadzorze nad rynkiem finansowym Urząd Komisji Nadzoru Finansowego jest państwową osobą prawną, która obsługuje Komisję i jej Przewodniczącego. Art. 3 ust. 4 pkt 1 wskazuje, że organem Urzędu jest m.in. Komisja Nadzoru Finansowego, właściwa w sprawach nadzoru nad rynkiem finansowym. Art. 3 ust. 3 stanowi: „Nadzór nad działalnością Urzędu Komisji sprawuje Prezes Rady Ministrów”; w pierwotnym brzmieniu ustawy z 2006 r. przepis mówił wprost o nadzorze nad „działalnością Komisji”, więc odpowiedź się nie zmieniła. Silną pozycję premiera potwierdzają też inne przepisy: Prezes Rady Ministrów powołuje Przewodniczącego KNF na pięcioletnią kadencję (art. 7 ust. 1) i nadaje Urzędowi statut (art. 14).",
+    "summary": "Według ustawy o nadzorze nad rynkiem finansowym Prezes Rady Ministrów sprawuje nadzór nad działalnością Urzędu Komisji Nadzoru Finansowego, którego organem jest KNF (art. 3 ust. 3 i ust. 4 pkt 1).",
+    "whyCorrect": "Art. 3 ust. 3 ustawy o nadzorze nad rynkiem finansowym stanowi: „Nadzór nad działalnością Urzędu Komisji sprawuje Prezes Rady Ministrów”. Urząd Komisji to państwowa osoba prawna obsługująca Komisję, a Komisja Nadzoru Finansowego jest jednym z jego organów (art. 3 ust. 1 i ust. 4 pkt 1). Dawniejsze brzmienie przepisu mówiło wprost o nadzorze nad „działalnością Komisji” i również wskazywało Prezesa Rady Ministrów. Urząd Komisji przedstawia też premierowi coroczne sprawozdanie ze swojej działalności oraz działalności Komisji (art. 4 ust. 2), a Prezes Rady Ministrów powołuje Przewodniczącego KNF na pięcioletnią kadencję (art. 7 ust. 1).",
     "whyOthersWrong": {
      "o1": "Ustawa o nadzorze nad rynkiem finansowym nie wskazuje Komitetu Stabilności Finansowej jako podmiotu nadzorującego KNF. Art. 3 ust. 3 powierza ten nadzór Prezesowi Rady Ministrów.",
      "o3": "Minister Finansów nie sprawuje nadzoru nad KNF; art. 3 ust. 3 wskazuje Prezesa Rady Ministrów.",
@@ -515,21 +517,28 @@
       "slug": "ustawa_nadzor_rynek_finansowy",
       "provision": "art. 3 ust. 3",
       "url": "https://eli.gov.pl/eli/DU/2006/1119",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
       "slug": "ustawa_nadzor_rynek_finansowy",
       "provision": "art. 3 ust. 1 i ust. 4 pkt 1",
       "url": "https://eli.gov.pl/eli/DU/2006/1119",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym",
       "slug": "ustawa_nadzor_rynek_finansowy",
-      "provision": "art. 7 ust. 1",
+      "provision": "art. 4 ust. 2, art. 7 ust. 1",
       "url": "https://eli.gov.pl/eli/DU/2006/1119",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
+     },
+     {
+      "act": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (dawniejsze brzmienie, t.j. Dz.U. 2015 poz. 614)",
+      "slug": null,
+      "provision": "art. 3 ust. 3",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2015/614/text/U/D20150614Lj.pdf",
+      "checkedOn": "2026-12-23"
      }
     ]
    },

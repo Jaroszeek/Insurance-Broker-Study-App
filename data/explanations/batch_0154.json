@@ -411,9 +411,9 @@
    "id": "q_001436",
    "officialOptionId": "o3",
    "currentOptionId": "o3",
-   "status": "confirmed",
-   "statusNote": null,
-   "reviewNote": null,
+   "status": "needs_review",
+   "statusNote": "Sprawdzone warunki ubezpieczycieli liczą okres odszkodowawczy od dnia powstania szkody, a nie od dnia następnego. Na egzaminie z klucza poprawna była odpowiedź o dniu następnym po szkodzie, jedyna wiążąca początek okresu z samą szkodą.",
+   "reviewNote": "Poprawka po kontroli końcowej: OWU Chubb, Generali i PZU rozpoczynają okres odszkodowawczy w dniu szkody, więc odpowiedź z klucza jest tylko częściowo trafna, choć żadna inna nie jest lepsza.",
    "explanation": {
     "summary": "Okres odszkodowawczy w ubezpieczeniu utraty zysku biegnie od wystąpienia szkody w mieniu (w ujęciu pytania od dnia następnego po szkodzie), a nie od zawiadomienia ubezpieczyciela, zgłoszenia roszczenia czy zebrania dokumentów.",
     "whyCorrect": "Okres odszkodowawczy to czas, za który ubezpieczyciel pokrywa utratę zysku wywołaną szkodą w mieniu; trwa, dopóki szkoda wpływa na wyniki firmy, ale nie dłużej niż maksymalny okres odszkodowawczy ustalony w umowie. OWU wiążą jego początek z datą szkody: OWU Utraty Zysku Chubb (I/2026) określają go jako okres, który „rozpoczyna się w dniu powstania szkody w mieniu” (§ 2 ust. 1 pkt 11), a OWU utraty zysku Generali (od 20 stycznia 2022 r.) jako okres „rozpoczynający się w dniu powstania szkody w mieniu” (§ 2 pkt 8). Te warunki mówią o dniu powstania szkody, a odpowiedź egzaminacyjna o dniu następnym, więc na egzaminie trzeba zapamiętać sformułowanie z pytania i to, że jako jedyne wiąże ono początek okresu z samą szkodą. Ma to sens ekonomiczny: spadek obrotu zaczyna się wraz ze szkodą, niezależnie od tego, kiedy ubezpieczony dopełni formalności.",
@@ -428,14 +428,14 @@
       "slug": null,
       "provision": "§ 2 ust. 1 pkt 11 i 12",
       "url": "https://www.chubb.com/content/dam/chubb-sites/chubb-com/pl-pl/hosted-docs/ogolne-warunki-utraty-zysku.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Generali T.U. S.A., Ogólne warunki ubezpieczenia utraty zysku, obowiązujące od 20 stycznia 2022 r.",
       "slug": null,
       "provision": "§ 2 pkt 4 i pkt 8",
       "url": "https://www.generali.pl/media/OWU_utraty_zysku_od_20_01_2022_80037c7906.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
     ]
    },

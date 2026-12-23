@@ -88,13 +88,13 @@
    "officialOptionId": "o2",
    "currentOptionId": "o2",
    "status": "needs_review",
-   "statusNote": "Niezależny sprawdzający nie potwierdził w pełni tego wyjaśnienia – traktuj je ostrożnie i sprawdź wskazany przepis.",
-   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Tekst wyjaśnienia i odpowiedź o2 są poprawne i kompletne (art. 353¹, 509 § 1, 516 KC w bibliotece; projekt KSR pkt 3.4 lit. a i b oraz hasła GUS 1604/1605 pobrane i zgodne; adresy źródeł działają; brak odwołań do liter). Błędny jest proponowany status key_disputed i klucz o1: to błąd mapowania opcji w danych, nie błąd KNF. Skan 2020-02-04 zest. I pyt. 97: C = 'faktoring pełny, właściwy, bez regresu' = o2. Opcja A ma literówkę 'z regresu', a zachłanne dopasowanie w map_options (scripts/merge_questions.py) przypisało jej o2, więc C trafiło na o1. data/questions_merged.json nadal ma officialOptionId=o1. Przy obecnym statusie uczeń zobaczyłby nieprawdziwą informację, że klucz KNF jest błędny.",
+   "statusNote": "To wyjaśnienie wymagało więcej niż dwóch rund poprawek. Obecna wersja przeszła dodatkową niezależną kontrolę, ale w razie wątpliwości sprawdź wskazany przepis.",
+   "reviewNote": "Sprawdzający nie potwierdził wyjaśnienia po 2 rundach poprawek: Tekst wyjaśnienia i odpowiedź o2 są poprawne i kompletne (art. 353¹, 509 § 1, 516 KC w bibliotece; projekt KSR pkt 3.4 lit. a i b oraz hasła GUS 1604/1605 pobrane i zgodne; adresy źródeł działają; brak odwołań do liter). Błędny jest proponowany status key_disputed i klucz o1: to błąd mapowania opcji w danych, nie błąd KNF. Skan 2020-02-04 zest. I pyt. 97: C = 'faktoring pełny, właściwy, bez regresu' = o2. Opcja A ma literówkę 'z regresu', a zachłanne dopasowanie w map_options (scripts/merge_questions.py) przypisało jej o2, więc C trafiło na o1. data/questions_merged.json nadal ma officialOptionId=o1. Przy obecnym statusie uczeń zobaczyłby nieprawdziwą informację, że klucz KNF jest błędny. Poprawka po kontroli końcowej: Klucz KNF zgadza się z projektem Krajowego Standardu Rachunkowości (pkt 3.4) i słownikiem GUS; źródła rozstrzygają odpowiedź, a wcześniejsza rozbieżność wynikała z błędu w danych aplikacji, już poprawionego.",
    "explanation": {
     "summary": "Dwa podstawowe rodzaje faktoringu to faktoring pełny (właściwy, bez regresu), w którym faktor przejmuje ryzyko niewypłacalności dłużnika, oraz faktoring niepełny (niewłaściwy, z regresem), w którym to ryzyko zostaje u klienta.",
     "whyCorrect": "Faktoring to umowa, w której przedsiębiorca (faktorant) przenosi na firmę faktoringową (faktora) swoje należności od odbiorców, zwykle w drodze przelewu wierzytelności (art. 509 § 1 Kodeksu cywilnego), w zamian za szybkie finansowanie. Przepisy nie regulują faktoringu jako osobnego typu umowy – to umowa nienazwana, zawierana w ramach swobody umów (art. 353¹ KC), dlatego jego rodzaje wynikają z praktyki i literatury. Podstawowym kryterium podziału jest to, kto ponosi ryzyko niewypłacalności dłużnika; zgodnie z art. 516 KC zbywca wierzytelności odpowiada za to, że wierzytelność mu przysługuje, a za wypłacalność dłużnika w chwili przelewu tylko o tyle, o ile tę odpowiedzialność na siebie przyjął. W faktoringu pełnym, zwanym też właściwym albo bez regresu, ryzyko to definitywnie przejmuje faktor – gdy dłużnik jest niewypłacalny, faktor nie może z tego powodu żądać zwrotu od klienta (regres to właśnie takie zwrotne dochodzenie pieniędzy od klienta). Projekt Krajowego Standardu Rachunkowości o faktoringu w pkt 3.4 lit. a używa dokładnie tej nazwy: „faktoring bez regresu (pełny, właściwy, prawidłowy)”, a słownik pojęć GUS opisuje faktoring bez regresu jako bezzwrotne przejęcie ryzyka wypłacalności dłużnika przez faktora. Odpowiedź „faktoring pełny, właściwy, bez regresu” zawiera więc trzy zgodne nazwy tego samego rodzaju faktoringu.",
     "whyOthersWrong": {
-     "o1": "Łączy wzajemnie sprzeczne określenia: „niepełny” to inna nazwa faktoringu z regresem (niewłaściwego), a „właściwy” i „bez regresu” opisują faktoring, w którym ryzyko przejmuje faktor. Taki rodzaj faktoringu nie istnieje.",
+     "o1": "Łączy wzajemnie sprzeczne określenia: „niepełny” to inna nazwa faktoringu z regresem (niewłaściwego), a „właściwy” i „bez regresu” opisują faktoring, w którym ryzyko przejmuje faktor. Taka mieszanka nie nazywa żadnego z dwóch podstawowych rodzajów.",
      "o3": "„Pełny” i „właściwy” oznaczają przejęcie ryzyka niewypłacalności dłużnika przez faktora, a „z regresem” – że faktor może żądać zwrotu pieniędzy od klienta, gdy dłużnik nie zapłaci z powodu niewypłacalności. Te określenia się wykluczają.",
      "o4": "„Niewłaściwy” to inna nazwa faktoringu z regresem (niepełnego), więc nie da się go połączyć z określeniami „pełny” i „bez regresu”. Ta odpowiedź miesza cechy obu rodzajów faktoringu."
     },
@@ -104,44 +104,45 @@
       "slug": null,
       "provision": "pkt 3.4 lit. a i b",
       "url": "https://www.gov.pl/attachment/19d9bffe-cafb-43f2-b487-e86ec059cc5d",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Główny Urząd Statystyczny – Słownik pojęć stosowanych w statystyce publicznej: „Faktoring bez regresu”",
       "slug": null,
       "provision": "hasło „Faktoring bez regresu”",
       "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/1604,pojecie.html",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Główny Urząd Statystyczny – Słownik pojęć stosowanych w statystyce publicznej: „Faktoring z regresem”",
       "slug": null,
       "provision": "hasło „Faktoring z regresem”",
       "url": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/1605,pojecie.html",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
       "provision": "art. 509 § 1",
       "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
       "provision": "art. 516",
       "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      },
      {
       "act": "Ustawa z dnia 23 kwietnia 1964 r. – Kodeks cywilny (t.j. Dz.U. 2026 poz. 795)",
       "slug": "kodeks_cywilny",
       "provision": "art. 353¹",
       "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf",
-      "checkedOn": "2026-12-16"
+      "checkedOn": "2026-12-23"
      }
-    ]
+    ],
+    "nonLegal": true
    },
    "lawChange": null,
    "review": {
