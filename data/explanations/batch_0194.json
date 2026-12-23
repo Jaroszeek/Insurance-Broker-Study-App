@@ -61,10 +61,10 @@
    "currentOptionId": "o2",
    "status": "confirmed",
    "statusNote": null,
-   "reviewNote": null,
+   "reviewNote": "Poprawka po kontroli końcowej: spójność z q_002060 (metoda ze wzrostem także w okresie odszkodowawczym)",
    "explanation": {
     "summary": "Sumą ubezpieczenia utraty zysku jest przewidywany zysk brutto (obrót pomniejszony o koszty zmienne) w okresie odszkodowawczym, liczony z danych ostatniego zamkniętego roku i skorygowany o przewidywany wzrost działalności.",
-    "whyCorrect": "W ubezpieczeniu utraty zysku chroni się zysk brutto, czyli obrót pomniejszony o koszty zmienne (koszty, które spadają razem z obrotem). Przykładowo OWU utraty zysku PZU (§ 3 ust. 1 i § 6 ust. 2) każą ustalić sumę ubezpieczenia jako przewidywany zysk brutto w maksymalnym okresie odszkodowawczym, liczony z danych ostatniego zamkniętego roku i skorygowany o tendencje rozwojowe firmy. Ostatni znany rok to 2020 z obrotem 10 mln zł. Przy wzroście o 10% rocznie obrót w 2021 r. wyniesie 11 mln zł, a w 2022 r., czyli w roku ochrony, 12,1 mln zł. Po odjęciu 20% kosztów zmiennych zysk brutto wynosi 12,1 mln zł × 0,8 = 9,68 mln zł, czyli w zaokrągleniu 9,7 mln zł przy 12-miesięcznym okresie odszkodowawczym.",
+    "whyCorrect": "W ubezpieczeniu utraty zysku chroni się zysk brutto, czyli obrót pomniejszony o koszty zmienne (koszty, które spadają razem z obrotem). Przykładowo OWU utraty zysku PZU (§ 3 ust. 1 i § 6 ust. 2) każą ustalić sumę ubezpieczenia jako przewidywany zysk brutto w maksymalnym okresie odszkodowawczym, liczony z danych ostatniego zamkniętego roku i skorygowany o tendencje rozwojowe firmy. Ostatni znany rok to 2020 z obrotem 10 mln zł. Przy wzroście o 10% rocznie obrót w 2021 r. wyniesie 11 mln zł, a w 2022 r., czyli w roku ochrony, 12,1 mln zł. Po odjęciu 20% kosztów zmiennych zysk brutto wynosi 12,1 mln zł × 0,8 = 9,68 mln zł, czyli w zaokrągleniu 9,7 mln zł – taki wynik przyjmuje klucz KNF. To uproszczenie: liczy wzrost tylko do roku ochrony. Szkoda z końca 2022 r. uruchomiłaby okres odszkodowawczy w 2023 r., więc pełna metoda daje ok. 10,65 mln zł (tak KNF liczyła w podobnym pytaniu z 2019 r.), ale tej kwoty nie ma wśród odpowiedzi.",
     "whyOthersWrong": {
      "o1": "8,8 mln zł to 80% obrotu powiększonego o wzrost tylko za jeden rok (11 mln zł × 0,8). Pomija drugi rok wzrostu, czyli rok 2022, w którym trwa ochrona.",
      "o3": "10 mln zł to po prostu obrót z 2020 r. Nie odjęto kosztów zmiennych, które nie wchodzą do zysku brutto, i nie uwzględniono szacowanego wzrostu sprzedaży.",

@@ -176,6 +176,8 @@ def assemble(b):
             elif verdict == "key_disputed":
                 status = "key_disputed"
                 short = "Klucz KNF wygląda na błędny, choć przepisy się nie zmieniły. Wyjaśnienie opisuje odpowiedź zgodną z przepisami."
+                if final == key:
+                    short = "Sprawdzone źródła nie potwierdzają klucza KNF, ale żadna inna opcja też do nich nie pasuje – zaliczana jest odpowiedź z klucza."
                 notes.append("Klucz KNF odczytano ze skanu trzema niezależnymi metodami (piksele + 2 odczyty wizualne) – to nie błąd odczytu.")
             else:
                 status = "needs_review"
@@ -200,6 +202,12 @@ def assemble(b):
         if status == "obsolete":
             short = (law_change or {}).get("description")
             final = key  # no option correct today; archival sessions use the KNF key
+        # Corrections from the final passes (consistency, audit): {id: {reason, and any of explanation/currentOptionId/status/statusNote}}
+        cor = CORRECTIONS.get(qid)
+        if cor:
+            expl = cor.get("explanation", expl); final = cor.get("currentOptionId", final)
+            status = cor.get("status", status); short = cor.get("statusNote", short)
+            notes.append("Poprawka po kontroli końcowej: " + cor["reason"])
         errs = validate(q, expl, final) if status != "obsolete" else []
         if errs:
             problems.append(f"{qid}: " + "; ".join(errs))
@@ -216,6 +224,8 @@ def assemble(b):
     return out, problems
 
 LINTS = []
+_cp = "data/explanations/corrections.json"
+CORRECTIONS = json.load(open(_cp, encoding="utf-8")) if os.path.exists(_cp) else {}
 INCOMPLETE = []
 MISMATCH = []
 
